@@ -1,0 +1,181 @@
+{
+  "timeZone": "America/New_York",
+  "source": "Previously downloaded SSR logs; no new network requests",
+  "series": [
+    {
+      "hour": "2026-11-28, 23",
+      "identifiedRequests": 56,
+      "reports": 56,
+      "merchant": 53,
+      "totalDurationMs": 12370
+    },
+    {
+      "hour": "2026-11-29, 00",
+      "identifiedRequests": 97,
+      "reports": 96,
+      "merchant": 76,
+      "totalDurationMs": 24290
+    },
+    {
+      "hour": "2026-11-29, 01",
+      "identifiedRequests": 82,
+      "reports": 80,
+      "merchant": 72,
+      "totalDurationMs": 18767
+    },
+    {
+      "hour": "2026-11-29, 02",
+      "identifiedRequests": 72,
+      "reports": 72,
+      "merchant": 65,
+      "totalDurationMs": 8454
+    },
+    {
+      "hour": "2026-11-29, 03",
+      "identifiedRequests": 95,
+      "reports": 93,
+      "merchant": 75,
+      "totalDurationMs": 26139
+    },
+    {
+      "hour": "2026-11-29, 04",
+      "identifiedRequests": 203,
+      "reports": 201,
+      "merchant": 147,
+      "totalDurationMs": 30680
+    },
+    {
+      "hour": "2026-11-29, 05",
+      "identifiedRequests": 319,
+      "reports": 314,
+      "merchant": 266,
+      "totalDurationMs": 66258
+    },
+    {
+      "hour": "2026-11-29, 06",
+      "identifiedRequests": 309,
+      "reports": 305,
+      "merchant": 282,
+      "totalDurationMs": 26172
+    },
+    {
+      "hour": "2026-11-29, 07",
+      "identifiedRequests": 353,
+      "reports": 349,
+      "merchant": 312,
+      "totalDurationMs": 32008
+    },
+    {
+      "hour": "2026-11-29, 08",
+      "identifiedRequests": 302,
+      "reports": 298,
+      "merchant": 256,
+      "totalDurationMs": 37385
+    },
+    {
+      "hour": "2026-11-29, 09",
+      "identifiedRequests": 310,
+      "reports": 307,
+      "merchant": 282,
+      "totalDurationMs": 32260
+    },
+    {
+      "hour": "2026-11-29, 10",
+      "identifiedRequests": 285,
+      "reports": 283,
+      "merchant": 222,
+      "totalDurationMs": 30425
+    },
+    {
+      "hour": "2026-11-29, 11",
+      "identifiedRequests": 282,
+      "reports": 278,
+      "merchant": 268,
+      "totalDurationMs": 29571
+    },
+    {
+      "hour": "2026-11-29, 12",
+      "identifiedRequests": 307,
+      "reports": 302,
+      "merchant": 267,
+      "totalDurationMs": 52532
+    },
+    {
+      "hour": "2026-11-29, 13",
+      "identifiedRequests": 510,
+      "reports": 507,
+      "merchant": 247,
+      "totalDurationMs": 27954
+    },
+    {
+      "hour": "2026-11-29, 14",
+      "identifiedRequests": 286,
+      "reports": 283,
+      "merchant": 275,
+      "totalDurationMs": 23601
+    },
+    {
+      "hour": "2026-11-29, 15",
+      "identifiedRequests": 178,
+      "reports": 176,
+      "merchant": 157,
+      "totalDurationMs": 28108
+    },
+    {
+      "hour": "2026-11-29, 16",
+      "identifiedRequests": 159,
+      "reports": 158,
+      "merchant": 147,
+      "totalDurationMs": 15905
+    },
+    {
+      "hour": "2026-11-29, 17",
+      "identifiedRequests": 276,
+      "reports": 274,
+      "merchant": 263,
+      "totalDurationMs": 26133
+    },
+    {
+      "hour": "2026-11-29, 18",
+      "identifiedRequests": 492,
+      "reports": 488,
+      "merchant": 296,
+      "totalDurationMs": 80971
+    },
+    {
+      "hour": "2026-11-29, 19",
+      "identifiedRequests": 351,
+      "reports": 348,
+      "merchant": 321,
+      "totalDurationMs": 30153
+    },
+    {
+      "hour": "2026-11-29, 20",
+      "identifiedRequests": 215,
+      "reports": 214,
+      "merchant": 189,
+      "totalDurationMs": 25207
+    },
+    {
+      "hour": "2026-11-29, 21",
+      "identifiedRequests": 87,
+      "reports": 86,
+      "merchant": 58,
+      "totalDurationMs": 30368
+    },
+    {
+      "hour": "2026-11-29, 22",
+      "identifiedRequests": 146,
+      "reports": 144,
+      "merchant": 55,
+      "totalDurationMs": 51554
+    },
+    {
+      "hour": "2026-11-29, 23",
+      "identifiedRequests": 26,
+      "reports": 26,
+      "merchant": 12,
+      "totalDurationMs": 15999
+    }
+  ]
+}

@@ -1,9 +1,10 @@
 ---
 import { getZoneH1Parts, ZONE_H1_POINTER_ENABLED } from '@/data/semantic/K4-Sem';
-const { title } = Astro.props;
+const { title, breakBefore = '' } = Astro.props;
 const parts = getZoneH1Parts(Astro.url.pathname, title);
+const breakIndex = breakBefore ? parts.after.indexOf(breakBefore) : -1;
 ---
-{parts.before}{parts.target && <a class="zone-h1-link" href={parts.target} data-zone-h1-link style={`--zone-h1-cursor:${ZONE_H1_POINTER_ENABLED ? 'pointer' : 'default'}`}>{parts.span}</a>}{parts.after}
+{parts.before}{parts.target && <a class="zone-h1-link" href={parts.target} data-zone-h1-link style={`--zone-h1-cursor:${ZONE_H1_POINTER_ENABLED ? 'pointer' : 'default'}`}>{parts.span}</a>}{breakIndex >= 0 ? <Fragment>{parts.after.slice(0, breakIndex)}<br />{parts.after.slice(breakIndex)}</Fragment> : parts.after}
 
 <script>
   import { trackEvent } from '@/utils/analytics';

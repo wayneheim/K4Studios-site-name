@@ -1,0 +1,249 @@
+{
+  "checkedAt": "2026-11-30T06:54:02.505Z",
+  "origin": "http://127.0.0.1:4322",
+  "hostedFunctionInvocations": 0,
+  "fixture": "synthetic JPEG/WebP; URL and fallback behavior only",
+  "results": [
+    {
+      "name": "desktop",
+      "width": 1350,
+      "dpr": 1,
+      "failure": "none",
+      "counts": {
+        "m": 33,
+        "s": 2
+      },
+      "targetAttempts": [
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "name": "desktop-retina",
+      "width": 1350,
+      "dpr": 2,
+      "failure": "none",
+      "counts": {
+        "m": 33,
+        "s": 2
+      },
+      "targetAttempts": [
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "name": "mobile-retina",
+      "width": 390,
+      "dpr": 3,
+      "failure": "none",
+      "counts": {
+        "s": 4,
+        "m": 73
+      },
+      "targetAttempts": [
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "name": "medium-jpeg-recovery",
+      "width": 1350,
+      "dpr": 2,
+      "failure": "webp",
+      "counts": {
+        "m": 32,
+        "s": 2
+      },
+      "targetAttempts": [
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 404
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.jpg",
+          "slot": "m",
+          "format": "jpeg",
+          "target": true,
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "name": "large-last-resort",
+      "width": 1350,
+      "dpr": 2,
+      "failure": "medium",
+      "counts": {
+        "m": 32,
+        "l": 1,
+        "s": 2
+      },
+      "targetAttempts": [
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 404
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.jpg",
+          "slot": "m",
+          "format": "jpeg",
+          "target": true,
+          "status": 404
+        },
+        {
+          "path": "/img/i-7Mzzbvp/last-hand-wild-west.jpg",
+          "slot": "l",
+          "format": "jpeg",
+          "target": true,
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "name": "missing-all-no-loop",
+      "width": 1350,
+      "dpr": 2,
+      "failure": "all",
+      "counts": {
+        "m": 32,
+        "l": 1,
+        "s": 2
+      },
+      "targetAttempts": [
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp",
+          "target": true,
+          "status": 404
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.jpg",
+          "slot": "m",
+          "format": "jpeg",
+          "target": true,
+          "status": 404
+        },
+        {
+          "path": "/img/i-7Mzzbvp/last-hand-wild-west.jpg",
+          "slot": "l",
+          "format": "jpeg",
+          "target": true,
+          "status": 404
+        }
+      ],
+      "errors": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

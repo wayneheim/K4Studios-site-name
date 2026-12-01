@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-11-30T16:56:08.436Z",
+  "origin": "https://image-r2-test-20261130--k4studios.netlify.app",
+  "passed": true,
+  "rows": [
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026",
+      "status": 200,
+      "galleryConnected": true,
+      "missingKey": false,
+      "photoCards": 24
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026",
+      "status": 200,
+      "galleryConnected": true,
+      "missingKey": false,
+      "photoCards": 24
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026",
+      "status": 200,
+      "galleryConnected": true,
+      "missingKey": false,
+      "photoCards": 24
+    }
+  ]
+}

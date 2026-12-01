@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-11-30T06:57:52.311Z",
+  "origin": "https://k4-image-preview.wayneheim.workers.dev",
+  "rows": [
+    {
+      "id": "i-7Mzzbvp",
+      "slot": "m",
+      "status": 200,
+      "type": "image/webp",
+      "source": "r2",
+      "width": 599,
+      "height": 415,
+      "bytes": 34620
+    },
+    {
+      "id": "i-rTwWXgw",
+      "slot": "m",
+      "status": 200,
+      "type": "image/webp",
+      "source": "r2",
+      "width": 450,
+      "height": 600,
+      "bytes": 12698
+    }
+  ],
+  "netlifyFunctionInvocations": 0,
+  "productionImageRoutesChanged": false,
+  "passed": true
+}

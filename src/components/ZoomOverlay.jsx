@@ -1,9 +1,10 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import ImagePricingSummary from "./ImagePricingSummary.jsx";
 import { OimBadge } from './ChapterOimBadge.jsx';
+import { getProxySrc as getSharedProxySrc } from '../utils/imageProxyCore.js';
 
 // ✅ Proxy URL helper - never expose SmugMug URLs to crawlers
-const getProxySrc = (id, size = "xl") => `/img/${id}/${size}.jpg`;
+const getProxySrc = (id, size = "xl") => getSharedProxySrc(id, size);
 
 export default function ZoomOverlay({
   onClose,

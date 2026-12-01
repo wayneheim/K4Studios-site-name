@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import CollectionOrderModal from "./commerce/CollectionOrderModal.jsx";
+import { getProxySrc } from '../utils/imageProxyCore.js';
 import {
   SERIES_DEFINITIONS,
   fetchPricingConfig,
@@ -41,7 +42,7 @@ async function fetchPaperAlternative(image) {
   const fallback = {
     title: image.title,
     url: buildPaperGalleryUrl(image.linkedGalleryPath, image.linkedImageId),
-    previewSrc: `/img/${image.linkedImageId}/s.jpg`,
+    previewSrc: getProxySrc(image.linkedImageId, 's'),
     seriesOptions: [],
   };
 

@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-12-01T04:46:44.761Z",
+  "purpose": "Two controlled administrative reads; include in the admin ledger, not public browsing",
+  "rows": [
+    {
+      "route": "/.netlify/functions/pricingConfig",
+      "status": 200,
+      "cacheControl": "no-cache",
+      "bytes": 4782,
+      "pricingSeries": 4
+    },
+    {
+      "route": "/admin/GalleryDataSwapper",
+      "status": 200,
+      "cacheControl": "no-cache",
+      "bytes": 5322
+    }
+  ]
+}

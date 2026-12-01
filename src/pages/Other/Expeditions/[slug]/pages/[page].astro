@@ -1,0 +1,13 @@
+---
+export const prerender = true;
+import ExpeditionGalleryPage from '@/components/ExpeditionGalleryPage.astro';
+import {expeditions} from '@/data/Other/Expeditions/shoots';
+import {getExpeditionGallerySnapshot} from '@/lib/expeditionSnapshots.js';
+export function getStaticPaths() {
+  return expeditions.flatMap(expedition=>Array.from({length:getExpeditionGallerySnapshot(expedition.slug).pageCount-1},(_,index)=>({
+    params:{slug:expedition.slug,page:String(index+2)},props:{expedition,galleryPage:index+2},
+  })));
+}
+const {expedition,galleryPage}=Astro.props;
+---
+<ExpeditionGalleryPage expedition={expedition} galleryPage={galleryPage} />

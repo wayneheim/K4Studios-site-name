@@ -1,0 +1,40 @@
+{
+  "preparedAt": "2026-12-01T04:45:22.708Z",
+  "stage": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\function-budget-remainder\\publish-v3",
+  "previousProductionDeploy": "6b0e50440e55cebea3ed15a8",
+  "scope": "public fixes and approved Expedition refresh",
+  "namespace": "/_astro/function-budget-v1/",
+  "patchedExistingClientModules": [
+    "seriesDefinitions.7dTVLe8M.js",
+    "seriesDefinitions.BSEc9Ork.js"
+  ],
+  "baselineFilesChecked": 12995,
+  "unrelatedContentAndCopyPreserved": true,
+  "adminShellsPreRendered": [
+    "admin/commerce",
+    "admin/CopyrightManager",
+    "admin/GalleryEditor",
+    "admin/GalleryImporter",
+    "admin/GalleryReorderer",
+    "admin/InventoryTracker",
+    "admin/narrative-audio-uploader",
+    "admin/order",
+    "admin/PhotoShootScraper",
+    "admin/picture-show-builder",
+    "admin/print-selector",
+    "admin/series-matcher",
+    "admin/theme-builder",
+    "admin/Videobaker"
+  ],
+  "adminLane": "Standing live-data exception; opens and writes remain dynamic",
+  "publicEngrainedPayloadRecords": 47,
+  "remainingSSR": [
+    "/admin/GalleryDataSwapper",
+    "/admin/gallerydataswapper",
+    "/admin/print/certificate/:certificateId",
+    "/admin/print/certificate/:certificateid",
+    "/api/cart/quote"
+  ],
+  "expeditionRefreshRoutingEnabled": true,
+  "workerPlanUpgraded": false
+}

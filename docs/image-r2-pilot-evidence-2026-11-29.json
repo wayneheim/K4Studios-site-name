@@ -1,0 +1,232 @@
+{
+  "imageId": "i-rTwWXgw",
+  "observedAt": "2026-11-30T02:24:33.230Z",
+  "worker": "https://k4-image-pilot.wayneheim.workers.dev",
+  "bucket": "k4-image-pilot",
+  "scope": "Private replay of previously captured before/after; one publisher; no production routes",
+  "conversionEngine": "local sharp WebP effort 4",
+  "cloudflareTransformsUsed": 0,
+  "accountImagesAllowanceVerified": false,
+  "checks": [
+    {
+      "check": "Private Worker rejects unauthenticated and out-of-scope image requests",
+      "passed": true
+    },
+    {
+      "check": "Cold delivery selects a current JPEG; absent WebP is not mislabeled JPEG",
+      "passed": true
+    },
+    {
+      "check": "before-fullset: two approved WebPs and three unchanged larger JPEGs verified in R2",
+      "passed": true,
+      "variants": {
+        "s": {
+          "width": 225,
+          "height": 300,
+          "bytes": 4182,
+          "quality": 60
+        },
+        "m": {
+          "width": 450,
+          "height": 600,
+          "bytes": 12716,
+          "quality": 50
+        },
+        "l": {
+          "width": 576,
+          "height": 768,
+          "bytes": 112379
+        },
+        "xl": {
+          "width": 576,
+          "height": 768,
+          "bytes": 112379
+        },
+        "x2": {
+          "width": 720,
+          "height": 960,
+          "bytes": 345825
+        }
+      }
+    },
+    {
+      "check": "after-republish: two approved WebPs and three unchanged larger JPEGs verified in R2",
+      "passed": true,
+      "variants": {
+        "s": {
+          "width": 225,
+          "height": 300,
+          "bytes": 4222,
+          "quality": 60
+        },
+        "m": {
+          "width": 450,
+          "height": 600,
+          "bytes": 12698,
+          "quality": 50
+        },
+        "l": {
+          "width": 576,
+          "height": 768,
+          "bytes": 112267
+        },
+        "xl": {
+          "width": 576,
+          "height": 768,
+          "bytes": 112267
+        },
+        "x2": {
+          "width": 720,
+          "height": 960,
+          "bytes": 169068
+        }
+      }
+    },
+    {
+      "check": "Historical revision is warm in the actual Worker Cache API at all five sizes",
+      "passed": true,
+      "locations": [
+        "CMH"
+      ]
+    },
+    {
+      "check": "Source change disables hot stale WebP and selects fresh JPEG while rebuild waits",
+      "passed": true
+    },
+    {
+      "check": "Promotion selects updated R2 bytes despite warm old caches; old ETags get 200, current ETags get 304; HEAD passes",
+      "passed": true
+    },
+    {
+      "check": "Legacy JPEG address remains a direct 200 JPEG after WebP activation",
+      "passed": true
+    }
+  ],
+  "generations": [
+    {
+      "checksum": "b08073c45404966b8479380ad6089d67",
+      "profile": "webp-s60-m50-v1",
+      "assets": {
+        "s": {
+          "key": "generations/i-rTwWXgw/b08073c45404966b8479380ad6089d67/webp-s60-m50-v1/s.webp",
+          "sha256": "84e56d7422c34904a9bca7a78f6abdcbfc144c2d7fbba2afd0d2dbaace7a32d6",
+          "bytes": 4182,
+          "width": 225,
+          "height": 300,
+          "contentType": "image/webp",
+          "quality": 60,
+          "inputBytes": 21511
+        },
+        "m": {
+          "key": "generations/i-rTwWXgw/b08073c45404966b8479380ad6089d67/webp-s60-m50-v1/m.webp",
+          "sha256": "c136f584d4691e4870eeace4d9188214d5c540437a81d065855599d12deebab9",
+          "bytes": 12716,
+          "width": 450,
+          "height": 600,
+          "contentType": "image/webp",
+          "quality": 50,
+          "inputBytes": 69475
+        },
+        "l": {
+          "key": "generations/i-rTwWXgw/b08073c45404966b8479380ad6089d67/webp-s60-m50-v1/l.jpg",
+          "sha256": "ccac4f8dc67d9a1872c98358c120c1af9137251ab46fa9de526104c8b1d23824",
+          "bytes": 112379,
+          "width": 576,
+          "height": 768,
+          "contentType": "image/jpeg",
+          "inputBytes": 112379
+        },
+        "xl": {
+          "key": "generations/i-rTwWXgw/b08073c45404966b8479380ad6089d67/webp-s60-m50-v1/xl.jpg",
+          "sha256": "ccac4f8dc67d9a1872c98358c120c1af9137251ab46fa9de526104c8b1d23824",
+          "bytes": 112379,
+          "width": 576,
+          "height": 768,
+          "contentType": "image/jpeg",
+          "inputBytes": 112379
+        },
+        "x2": {
+          "key": "generations/i-rTwWXgw/b08073c45404966b8479380ad6089d67/webp-s60-m50-v1/x2.jpg",
+          "sha256": "02f5121bddb742b687c4aabde32c317704ceaeeb169de9a41ef1d802898b6579",
+          "bytes": 345825,
+          "width": 720,
+          "height": 960,
+          "contentType": "image/jpeg",
+          "inputBytes": 345825
+        }
+      },
+      "serial": 3
+    },
+    {
+      "checksum": "02ee60eeb3d8c04541e9065104beb6d4",
+      "profile": "webp-s60-m50-v1",
+      "assets": {
+        "s": {
+          "key": "generations/i-rTwWXgw/02ee60eeb3d8c04541e9065104beb6d4/webp-s60-m50-v1/s.webp",
+          "sha256": "6fc4875501363b484fa812bb95c203c190e2a542754e9ca8198f3dd08ec5f623",
+          "bytes": 4222,
+          "width": 225,
+          "height": 300,
+          "contentType": "image/webp",
+          "quality": 60,
+          "inputBytes": 21544
+        },
+        "m": {
+          "key": "generations/i-rTwWXgw/02ee60eeb3d8c04541e9065104beb6d4/webp-s60-m50-v1/m.webp",
+          "sha256": "e928b213acb69c660898235a4076dcbea308a4dba693217f8c8f9900a6054c06",
+          "bytes": 12698,
+          "width": 450,
+          "height": 600,
+          "contentType": "image/webp",
+          "quality": 50,
+          "inputBytes": 69262
+        },
+        "l": {
+          "key": "generations/i-rTwWXgw/02ee60eeb3d8c04541e9065104beb6d4/webp-s60-m50-v1/l.jpg",
+          "sha256": "68b7710049ec1be105b266bbcc9bf720781b1cb4331849e9ed8d7b86b48d6e10",
+          "bytes": 112267,
+          "width": 576,
+          "height": 768,
+          "contentType": "image/jpeg",
+          "inputBytes": 112267
+        },
+        "xl": {
+          "key": "generations/i-rTwWXgw/02ee60eeb3d8c04541e9065104beb6d4/webp-s60-m50-v1/xl.jpg",
+          "sha256": "68b7710049ec1be105b266bbcc9bf720781b1cb4331849e9ed8d7b86b48d6e10",
+          "bytes": 112267,
+          "width": 576,
+          "height": 768,
+          "contentType": "image/jpeg",
+          "inputBytes": 112267
+        },
+        "x2": {
+          "key": "generations/i-rTwWXgw/02ee60eeb3d8c04541e9065104beb6d4/webp-s60-m50-v1/x2.jpg",
+          "sha256": "8a605b0a767bbbe8012b1411b15815eebf18e4047e45b9a7d65a2bc8c485b579",
+          "bytes": 169068,
+          "width": 720,
+          "height": 960,
+          "contentType": "image/jpeg",
+          "inputBytes": 169068
+        }
+      },
+      "serial": 4
+    }
+  ],
+  "deployment": [
+    {
+      "version_id": "719f8381-452e-4c95-a7ed-b301dae2bc90",
+      "percentage": 100
+    }
+  ],
+  "budget": {
+    "cycle": "2026-11",
+    "allowance": 4,
+    "used": 4,
+    "reserved": 0,
+    "remaining": 0,
+    "queued": 0,
+    "provider": "local-sharp-pilot",
+    "cloudflareTransformsUsed": 0
+  },
+  "completedAt": "2026-11-30T02:24:42.146Z"
+}

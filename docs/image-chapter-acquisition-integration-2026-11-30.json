@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-11-30T18:19:45.008Z",
+  "scope": "Real built chapter island; other islands retain SSR markup without hydration",
+  "passed": true,
+  "rows": [
+    {
+      "name": "chapter",
+      "status": 200,
+      "enrollments": 2,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "name": "gallery-home",
+      "status": 200,
+      "enrollments": 0,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "name": "all-grid",
+      "status": 200,
+      "enrollments": 0,
+      "errors": [],
+      "passed": true
+    }
+  ]
+}

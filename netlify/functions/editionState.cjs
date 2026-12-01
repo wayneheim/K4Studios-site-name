@@ -415,3 +415,6 @@ exports.handler = async (event) => {
     return { statusCode: 500, headers, body: JSON.stringify({ error: err.message }) };
   }
 };
+
+// Separate browsing, visitor actions, and administrative/transaction usage.
+exports.handler = require("../lib/function-budget.cjs").withFunctionBudget("editionState", exports.handler);

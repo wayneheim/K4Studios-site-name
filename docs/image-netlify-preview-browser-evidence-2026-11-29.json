@@ -1,0 +1,76 @@
+[
+  {
+    "name": "home",
+    "path": "/",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "visibleImages": 2,
+    "webpResponses": 2,
+    "imageErrors": [],
+    "pageErrors": [
+      "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    ]
+  },
+  {
+    "name": "gallery-home",
+    "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "visibleImages": 6,
+    "webpResponses": 6,
+    "imageErrors": [],
+    "pageErrors": []
+  },
+  {
+    "name": "all",
+    "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "visibleImages": 30,
+    "webpResponses": 23,
+    "imageErrors": [],
+    "pageErrors": []
+  },
+  {
+    "name": "chapter",
+    "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-rTwWXgw",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "visibleImages": 6,
+    "webpResponses": 60,
+    "imageErrors": [],
+    "pageErrors": []
+  },
+  {
+    "name": "all-mobile",
+    "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "visibleImages": 1,
+    "webpResponses": 9,
+    "imageErrors": [],
+    "pageErrors": []
+  },
+  {
+    "name": "chapter-mobile",
+    "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-rTwWXgw",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "visibleImages": 1,
+    "webpResponses": 0,
+    "imageErrors": [],
+    "pageErrors": []
+  }
+]

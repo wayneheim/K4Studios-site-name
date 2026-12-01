@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-11-30T20:25:24.649Z",
+  "checks": {
+    "workers": {
+      "status": 200,
+      "result": {
+        "default_usage_model": "standard",
+        "green_compute": false
+      }
+    },
+    "queues": {
+      "status": 200,
+      "result": {
+        "count": 0,
+        "queues": []
+      }
+    },
+    "images": {
+      "error": "Cloudflare HTTP 403"
+    },
+    "subscriptions": {
+      "error": "Cloudflare HTTP 403"
+    },
+    "r2": {
+      "status": 200,
+      "result": {
+        "infrequentAccess": {
+          "uploaded": {
+            "objects": 0,
+            "payloadSize": 0,
+            "metadataSize": 0
+          },
+          "published": {
+            "objects": 0,
+            "payloadSize": 0,
+            "metadataSize": 0
+          }
+        },
+        "standard": {
+          "uploaded": {
+            "objects": 0,
+            "payloadSize": 0,
+            "metadataSize": 0
+          },
+          "published": {
+            "objects": 17404,
+            "payloadSize": 1953018470,
+            "metadataSize": 612236
+          }
+        }
+      }
+    }
+  }
+}

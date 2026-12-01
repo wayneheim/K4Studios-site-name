@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-12-01T02:28:41.101Z",
+  "deployment": "6b0e2fc095149e6ef3a18e34",
+  "from": "2026-12-01T02:25:03.616Z",
+  "to": "2026-12-01T02:28:40.675Z",
+  "pages": 1,
+  "truncated": false,
+  "ssrLogEntries": 0,
+  "ssrReports": 0,
+  "renderedPathLogEntries": 0,
+  "convertedRouteRenderLogEntries": 0,
+  "limitation": "Provider logs can lag; this short observed window supplements physical-file, dynamic-route-manifest and hosted response checks."
+}

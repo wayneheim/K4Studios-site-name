@@ -1,0 +1,555 @@
+{
+  "checkedAt": "2026-11-30T19:50:57.262Z",
+  "images": 38,
+  "errors": [],
+  "galleries": [
+    {
+      "name": "Mark & Beth Wedding",
+      "url": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "watermarkEnabled": true,
+      "images": [
+        "i-9ZnSqzD",
+        "i-6GkqmLJ",
+        "i-9WzBrqT",
+        "i-Dq6HwJp",
+        "i-MhMbDtL",
+        "i-NCMRvhT",
+        "i-nr48tJT",
+        "i-nxz6Zxg",
+        "i-nZX8jLD",
+        "i-qfFFV9r",
+        "i-qkMT7hL",
+        "i-stghf3f",
+        "i-VGfBgBn",
+        "i-ztNRLR6"
+      ],
+      "count": 14
+    },
+    {
+      "name": "Ivy",
+      "url": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Kid-Pics/Ivy-Pics/Ivy",
+      "watermarkEnabled": true,
+      "images": [
+        "i-6M79wHD",
+        "i-bTt8gx5",
+        "i-fCwv683",
+        "i-jh3tbmr",
+        "i-n9WGTPS"
+      ],
+      "count": 5
+    },
+    {
+      "name": "Models in May",
+      "url": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Models-in-May",
+      "watermarkEnabled": true,
+      "images": [
+        "i-dxqkxdC",
+        "i-FwBg8rF",
+        "i-Gf48H98",
+        "i-m4hMSXM"
+      ],
+      "count": 4
+    },
+    {
+      "name": "Nov 2013",
+      "url": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Archive/ATF/Nov-2013/n-6dZCV",
+      "watermarkEnabled": true,
+      "images": [
+        "i-nrHDS6g",
+        "i-QW5rZBL",
+        "i-t7z2vTB",
+        "i-tjxwJQm"
+      ],
+      "count": 4
+    },
+    {
+      "name": "Courtney and Nick Wedding",
+      "url": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Archive/n-SXJ92S/Courtney-and-Nick-Wedding",
+      "watermarkEnabled": true,
+      "images": [
+        "i-pcH8S3J",
+        "i-S5x62Zc",
+        "i-ZRSNQvG"
+      ],
+      "count": 3
+    },
+    {
+      "name": "Family Reunion",
+      "url": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Heim-Family-Reunion/Family-Reunion",
+      "watermarkEnabled": true,
+      "images": [
+        "i-DNCNfvk",
+        "i-PNs7bP5"
+      ],
+      "count": 2
+    },
+    {
+      "name": "Emma pictures",
+      "url": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Kid-Pics/Emma/Emma-pictures",
+      "watermarkEnabled": true,
+      "images": [
+        "i-MNt956R",
+        "i-MsjQLqX"
+      ],
+      "count": 2
+    },
+    {
+      "name": "Prom-2018",
+      "url": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Prom-2016/Prom-2018",
+      "watermarkEnabled": true,
+      "images": [
+        "i-dQbG65F"
+      ],
+      "count": 1
+    },
+    {
+      "name": "Merzke Wedding",
+      "url": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Archive/n-SXJ92S/Merzke-Wedding/Merzke-Wedding",
+      "watermarkEnabled": true,
+      "images": [
+        "i-kr4C6mL"
+      ],
+      "count": 1
+    },
+    {
+      "name": "Las Vegas Photos",
+      "url": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Las-Vegas/Vegas",
+      "watermarkEnabled": true,
+      "images": [
+        "i-vjBFwm7"
+      ],
+      "count": 1
+    },
+    {
+      "name": "Pictorialist Photos",
+      "url": "https://wayne-heim.smugmug.com/Pictorialist-Photography/Pictorialist-Photos",
+      "watermarkEnabled": false,
+      "images": [
+        "i-zncBGq4"
+      ],
+      "count": 1
+    }
+  ],
+  "rows": [
+    {
+      "imageId": "i-9ZnSqzD",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-6GkqmLJ",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-6M79wHD",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/kwCXBn",
+      "sourceName": "Ivy",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Kid-Pics/Ivy-Pics/Ivy",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ]
+    },
+    {
+      "imageId": "i-bTt8gx5",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/kwCXBn",
+      "sourceName": "Ivy",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Kid-Pics/Ivy-Pics/Ivy",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-DNCNfvk",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/RBtDcX",
+      "sourceName": "Family Reunion",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Heim-Family-Reunion/Family-Reunion",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-9WzBrqT",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-Dq6HwJp",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-fCwv683",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/kwCXBn",
+      "sourceName": "Ivy",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Kid-Pics/Ivy-Pics/Ivy",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ]
+    },
+    {
+      "imageId": "i-dQbG65F",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/wgLd49",
+      "sourceName": "Prom-2018",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Prom-2016/Prom-2018",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-dxqkxdC",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/KQHFWs",
+      "sourceName": "Models in May",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Models-in-May",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ]
+    },
+    {
+      "imageId": "i-FwBg8rF",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/KQHFWs",
+      "sourceName": "Models in May",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Models-in-May",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-Gf48H98",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/KQHFWs",
+      "sourceName": "Models in May",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Models-in-May",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-jh3tbmr",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/kwCXBn",
+      "sourceName": "Ivy",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Kid-Pics/Ivy-Pics/Ivy",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ]
+    },
+    {
+      "imageId": "i-m4hMSXM",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/KQHFWs",
+      "sourceName": "Models in May",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Models-in-May",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-kr4C6mL",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/PPSNfL",
+      "sourceName": "Merzke Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Archive/n-SXJ92S/Merzke-Wedding/Merzke-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-MhMbDtL",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-MNt956R",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/jNFprF",
+      "sourceName": "Emma pictures",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Kid-Pics/Emma/Emma-pictures",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ]
+    },
+    {
+      "imageId": "i-MsjQLqX",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/jNFprF",
+      "sourceName": "Emma pictures",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Kid-Pics/Emma/Emma-pictures",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ]
+    },
+    {
+      "imageId": "i-n9WGTPS",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/kwCXBn",
+      "sourceName": "Ivy",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Kid-Pics/Ivy-Pics/Ivy",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-NCMRvhT",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-nr48tJT",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-nxz6Zxg",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-nrHDS6g",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/zDVswt",
+      "sourceName": "Nov 2013",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Archive/ATF/Nov-2013/n-6dZCV",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-nZX8jLD",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-PNs7bP5",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/RBtDcX",
+      "sourceName": "Family Reunion",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Heim-Family-Reunion/Family-Reunion",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-qfFFV9r",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-pcH8S3J",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/7LVk6R",
+      "sourceName": "Courtney and Nick Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Archive/n-SXJ92S/Courtney-and-Nick-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-qkMT7hL",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-QW5rZBL",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/zDVswt",
+      "sourceName": "Nov 2013",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Archive/ATF/Nov-2013/n-6dZCV",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-S5x62Zc",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/7LVk6R",
+      "sourceName": "Courtney and Nick Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Archive/n-SXJ92S/Courtney-and-Nick-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-stghf3f",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-t7z2vTB",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/zDVswt",
+      "sourceName": "Nov 2013",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Archive/ATF/Nov-2013/n-6dZCV",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-tjxwJQm",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/zDVswt",
+      "sourceName": "Nov 2013",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Archive/ATF/Nov-2013/n-6dZCV",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-VGfBgBn",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-vjBFwm7",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/CFxTPT",
+      "sourceName": "Las Vegas Photos",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Las-Vegas/Vegas",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-zncBGq4",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/th655V",
+      "sourceName": "Pictorialist Photos",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Pictorialist-Photography/Pictorialist-Photos",
+      "sourceWatermarkEnabled": false,
+      "websiteGalleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-ZRSNQvG",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/7LVk6R",
+      "sourceName": "Courtney and Nick Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Archive/n-SXJ92S/Courtney-and-Nick-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-ztNRLR6",
+      "imageWatermarked": true,
+      "sourceAlbum": "/api/v2/album/qQ5bCJ",
+      "sourceName": "Mark & Beth Wedding",
+      "sourceUrl": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding",
+      "sourceWatermarkEnabled": true,
+      "websiteGalleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    }
+  ],
+  "readOnly": true
+}

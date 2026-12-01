@@ -1,0 +1,18 @@
+{
+  "deployedAt": "2026-11-30T20:56:33.396Z",
+  "worker": "k4-image-cloud-test",
+  "origin": "https://k4-image-cloud-test.wayneheim.workers.dev",
+  "queue": "k4-image-work-test",
+  "queueId": "7ff2e552c3b1444fae8fca1ec3caa47e",
+  "versions": [
+    {
+      "version_id": "8f22097b-9a23-43ee-9d27-029adc811b3a",
+      "percentage": 100
+    }
+  ],
+  "conversionEnabled": false,
+  "ownerCredentialsPresent": true,
+  "productionChanged": false,
+  "monthlyTransformCap": 4500,
+  "queueDispatchCapPerDay": 1000
+}

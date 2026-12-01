@@ -1,0 +1,234 @@
+{
+  "startedAt": "2026-11-30T17:18:32.987Z",
+  "imageId": "i-rTwWXgw",
+  "origin": "https://image-r2-test-20261130--k4studios.netlify.app",
+  "productionR2Changed": false,
+  "before": {
+    "source": {
+      "checksum": "02ee60eeb3d8c04541e9065104beb6d4",
+      "serial": 4,
+      "lastUpdated": "2026-11-30T02:03:54+00:00"
+    },
+    "assets": {
+      "s": {
+        "key": "webp/i-rTwWXgw/02ee60eeb3d8c04541e9065104beb6d4/webp-s60-m50-v1/s.webp",
+        "sha256": "6fc4875501363b484fa812bb95c203c190e2a542754e9ca8198f3dd08ec5f623",
+        "width": 225,
+        "height": 300,
+        "bytes": 4222,
+        "inputBytes": 21544,
+        "quality": 60,
+        "contentType": "image/webp",
+        "watermarked": false
+      },
+      "m": {
+        "key": "webp/i-rTwWXgw/02ee60eeb3d8c04541e9065104beb6d4/webp-s60-m50-v1/m.webp",
+        "sha256": "e928b213acb69c660898235a4076dcbea308a4dba693217f8c8f9900a6054c06",
+        "width": 450,
+        "height": 600,
+        "bytes": 12698,
+        "inputBytes": 69262,
+        "quality": 50,
+        "contentType": "image/webp",
+        "watermarked": false
+      },
+      "l": {
+        "key": "display/i-rTwWXgw/02ee60eeb3d8c04541e9065104beb6d4/webp-s60-m50-v1/l.jpg",
+        "sha256": "68b7710049ec1be105b266bbcc9bf720781b1cb4331849e9ed8d7b86b48d6e10",
+        "width": 576,
+        "height": 768,
+        "bytes": 112267,
+        "inputBytes": 112267,
+        "contentType": "image/jpeg",
+        "watermarked": false
+      },
+      "xl": {
+        "key": "display/i-rTwWXgw/02ee60eeb3d8c04541e9065104beb6d4/webp-s60-m50-v1/xl.jpg",
+        "sha256": "68b7710049ec1be105b266bbcc9bf720781b1cb4331849e9ed8d7b86b48d6e10",
+        "width": 576,
+        "height": 768,
+        "bytes": 112267,
+        "inputBytes": 112267,
+        "contentType": "image/jpeg",
+        "watermarked": false
+      },
+      "x2": {
+        "key": "display/i-rTwWXgw/02ee60eeb3d8c04541e9065104beb6d4/webp-s60-m50-v1/x2.jpg",
+        "sha256": "8a605b0a767bbbe8012b1411b15815eebf18e4047e45b9a7d65a2bc8c485b579",
+        "width": 720,
+        "height": 960,
+        "bytes": 169068,
+        "inputBytes": 169068,
+        "contentType": "image/jpeg",
+        "watermarked": false
+      }
+    }
+  },
+  "smugmug": {
+    "checksum": "7d0eac27b2ffdfeb9930c4b959654da7",
+    "serial": 5,
+    "lastUpdated": "2026-11-30T17:14:12+00:00"
+  },
+  "beforeResponses": {
+    "webp": {
+      "status": 200,
+      "type": "image/webp",
+      "etag": "\"e928b213acb69c660898235a4076dcbea308a4dba693217f8c8f9900a6054c06\"",
+      "revision": "02ee60eeb3d8c04541e9065104beb6d4-r4",
+      "source": "r2",
+      "cache": "HIT",
+      "browserCache": "public,max-age=0,must-revalidate",
+      "sha256": "e928b213acb69c660898235a4076dcbea308a4dba693217f8c8f9900a6054c06",
+      "bytes": 12698
+    },
+    "large": {
+      "status": 200,
+      "type": "image/jpeg",
+      "etag": "\"68b7710049ec1be105b266bbcc9bf720781b1cb4331849e9ed8d7b86b48d6e10\"",
+      "revision": "02ee60eeb3d8c04541e9065104beb6d4-r4",
+      "source": "r2",
+      "cache": "MISS",
+      "browserCache": "public,max-age=0,must-revalidate",
+      "sha256": "68b7710049ec1be105b266bbcc9bf720781b1cb4331849e9ed8d7b86b48d6e10",
+      "bytes": 112267
+    },
+    "jpeg": {
+      "status": 200,
+      "type": "image/jpeg",
+      "etag": null,
+      "revision": "02ee60eeb3d8c04541e9065104beb6d4-r4",
+      "source": null,
+      "cache": null,
+      "browserCache": "public,max-age=0,must-revalidate",
+      "sha256": "42057d633219d352a1808db6c96ca6277d69c2bb6306a3cad145a3fafd420da4",
+      "bytes": 76746
+    }
+  },
+  "oldWebpRevalidated": {
+    "status": 304,
+    "type": null,
+    "etag": "\"e928b213acb69c660898235a4076dcbea308a4dba693217f8c8f9900a6054c06\"",
+    "revision": null,
+    "source": null,
+    "cache": null,
+    "browserCache": "public,max-age=0,must-revalidate",
+    "sha256": null,
+    "bytes": 0
+  },
+  "job": {
+    "id": "571f8fd9-93e7-4539-835c-e38fbcb3dfbd",
+    "gallery": "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+    "state": "completed",
+    "result": "205 checked, 1 updated, 0 failed"
+  },
+  "after": {
+    "source": {
+      "checksum": "7d0eac27b2ffdfeb9930c4b959654da7",
+      "serial": 5,
+      "lastUpdated": "2026-11-30T17:14:12+00:00"
+    },
+    "assets": {
+      "s": {
+        "key": "webp/i-rTwWXgw/7d0eac27b2ffdfeb9930c4b959654da7/webp-s60-m50-v1/s.webp",
+        "sha256": "f8dbcdc33dd3b0a1cc8af105f76679edd9a6186478eadc3c693db8c9a1323d40",
+        "width": 225,
+        "height": 300,
+        "bytes": 4668,
+        "inputBytes": 23042,
+        "quality": 60,
+        "contentType": "image/webp",
+        "watermarked": false
+      },
+      "m": {
+        "key": "webp/i-rTwWXgw/7d0eac27b2ffdfeb9930c4b959654da7/webp-s60-m50-v1/m.webp",
+        "sha256": "e533a006939a9ea4b3117ad92f2a7e6ca096958fbd3dce26e5aefa06206f698c",
+        "width": 450,
+        "height": 600,
+        "bytes": 15374,
+        "inputBytes": 76746,
+        "quality": 50,
+        "contentType": "image/webp",
+        "watermarked": false
+      },
+      "l": {
+        "key": "display/i-rTwWXgw/7d0eac27b2ffdfeb9930c4b959654da7/webp-s60-m50-v1/l.jpg",
+        "sha256": "dab81f8a4cceb4559e758865154b3b000a4f34efa344e8aa444585203ecaf773",
+        "width": 576,
+        "height": 768,
+        "bytes": 125842,
+        "inputBytes": 125842,
+        "contentType": "image/jpeg",
+        "watermarked": false
+      },
+      "xl": {
+        "key": "display/i-rTwWXgw/7d0eac27b2ffdfeb9930c4b959654da7/webp-s60-m50-v1/xl.jpg",
+        "sha256": "dab81f8a4cceb4559e758865154b3b000a4f34efa344e8aa444585203ecaf773",
+        "width": 576,
+        "height": 768,
+        "bytes": 125842,
+        "inputBytes": 125842,
+        "contentType": "image/jpeg",
+        "watermarked": false
+      },
+      "x2": {
+        "key": "display/i-rTwWXgw/7d0eac27b2ffdfeb9930c4b959654da7/webp-s60-m50-v1/x2.jpg",
+        "sha256": "eccb29a74e8e54d2ad8b8f51e58f73baea0e491c4e514ba8d3344da9ce56ee24",
+        "width": 720,
+        "height": 960,
+        "bytes": 380491,
+        "inputBytes": 380491,
+        "contentType": "image/jpeg",
+        "watermarked": false
+      }
+    }
+  },
+  "afterResponses": {
+    "webp": {
+      "status": 200,
+      "type": "image/webp",
+      "etag": "\"e533a006939a9ea4b3117ad92f2a7e6ca096958fbd3dce26e5aefa06206f698c\"",
+      "revision": "7d0eac27b2ffdfeb9930c4b959654da7-r5",
+      "source": "r2",
+      "cache": "MISS",
+      "browserCache": "public,max-age=0,must-revalidate",
+      "sha256": "e533a006939a9ea4b3117ad92f2a7e6ca096958fbd3dce26e5aefa06206f698c",
+      "bytes": 15374
+    },
+    "large": {
+      "status": 200,
+      "type": "image/jpeg",
+      "etag": "\"dab81f8a4cceb4559e758865154b3b000a4f34efa344e8aa444585203ecaf773\"",
+      "revision": "7d0eac27b2ffdfeb9930c4b959654da7-r5",
+      "source": "r2",
+      "cache": "MISS",
+      "browserCache": "public,max-age=0,must-revalidate",
+      "sha256": "dab81f8a4cceb4559e758865154b3b000a4f34efa344e8aa444585203ecaf773",
+      "bytes": 125842
+    },
+    "jpeg": {
+      "status": 200,
+      "type": "image/jpeg",
+      "etag": null,
+      "revision": "7d0eac27b2ffdfeb9930c4b959654da7-r5",
+      "source": null,
+      "cache": null,
+      "browserCache": "public,max-age=0,must-revalidate",
+      "sha256": "42057d633219d352a1808db6c96ca6277d69c2bb6306a3cad145a3fafd420da4",
+      "bytes": 76746
+    }
+  },
+  "newWebpRevalidated": {
+    "status": 304,
+    "type": null,
+    "etag": "\"e533a006939a9ea4b3117ad92f2a7e6ca096958fbd3dce26e5aefa06206f698c\"",
+    "revision": null,
+    "source": null,
+    "cache": null,
+    "browserCache": "public,max-age=0,must-revalidate",
+    "sha256": null,
+    "bytes": 0
+  },
+  "currentJpegMatchesSmugmug": true,
+  "passed": true,
+  "checkedAt": "2026-11-30T17:19:54.712Z"
+}

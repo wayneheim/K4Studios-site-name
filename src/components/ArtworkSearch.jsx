@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Search, X } from 'lucide-react';
 import PrintSeriesIcon from './PrintSeriesIcon.jsx';
+import { getProxySrc } from '../utils/imageProxyCore.js';
 
 import '@/styles/artwork-search.css';
 
@@ -388,8 +389,8 @@ export default function ArtworkSearch() {
                       >
                         <span className="ssr-card-media">
                           <img
-                            src={`/img/${record.id}/s.jpg`}
-                            srcSet={`/img/${record.id}/s.jpg 400w, /img/${record.id}/m.jpg 600w`}
+                            src={getProxySrc(record.id, 's')}
+                            srcSet={`${getProxySrc(record.id, 's')} 400w, ${getProxySrc(record.id, 'm')} 600w`}
                             sizes="(max-width: 520px) calc(100vw - 32px), (max-width: 768px) calc((100vw - 48px) / 2), 250px"
                             className="ssr-card-image"
                             alt={location.alt || record.title}

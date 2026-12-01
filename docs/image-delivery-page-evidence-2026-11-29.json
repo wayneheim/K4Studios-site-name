@@ -1,0 +1,76 @@
+[
+  {
+    "name": "home",
+    "path": "/",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "visibleImages": 2,
+    "webpResponses": 5,
+    "imageErrors": [],
+    "pageErrors": []
+  },
+  {
+    "name": "gallery-home",
+    "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "visibleImages": 6,
+    "webpResponses": 18,
+    "imageErrors": [],
+    "pageErrors": [
+      "Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\nhttps://react.dev/link/hydration-mismatch\n\n  <GalleryInfo galleryKey=\"/Galleries...\" entranceData={{title:\"Col...\", ...}}>\n    <section className=\"intro-wrapper\" style={{zIndex:50, ...}}>\n      <motion.div className=\"intro-text\" initial={{opacity:0,x:-40}} animate={{opacity:1,x:0}} ...>\n        <div className=\"intro-text\" style={{opacity:0, ...}} ref={function}>\n          <div\n            className=\"gallery-intro-description\"\n            dangerouslySetInnerHTML={{\n+             __html: \"Explore Color Western Portraits by Wayne Heim through painterly images shaped by long light, fr...\"\n-             __html: \"Explore Color <a href=\\\"/western-portrait-photography\\\" class=\\\"kw-link\\\">Western Portraits</a>...\"\n            }}\n          >\n          ...\n      <motion.div className=\"intro-image\" style={{zIndex:50, ...}} initial={{opacity:0,x:50}} animate={{opacity:1,x:0}} ...>\n        <div className=\"intro-image\" style={{zIndex:50, ...}} ref={function}>\n          <div>\n          <a>\n          <div className=\"theme-bloc...\">\n            <ThemeBlock galleryKey=\"/Galleries...\" galleryData={[...]}>\n              <div className=\"theme-bloc...\" style={{...}}>\n                <style>\n                <div>\n                <div>\n                <div>\n                <div>\n                <div>\n                <div>\n                <div>\n                <div style={{position:\"...\", ...}}>\n                  <strong>\n                  <br>\n+                 ...capture presence before narrative, suggesting larger stories without telling them.\n-                 {\"...capture \"}\n                  ...\n                ...\n    ...\n"
+    ]
+  },
+  {
+    "name": "all",
+    "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "visibleImages": 30,
+    "webpResponses": 22,
+    "imageErrors": [],
+    "pageErrors": []
+  },
+  {
+    "name": "chapter",
+    "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-rTwWXgw",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "visibleImages": 6,
+    "webpResponses": 46,
+    "imageErrors": [],
+    "pageErrors": []
+  },
+  {
+    "name": "all-mobile",
+    "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "visibleImages": 1,
+    "webpResponses": 8,
+    "imageErrors": [],
+    "pageErrors": []
+  },
+  {
+    "name": "chapter-mobile",
+    "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-rTwWXgw",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "visibleImages": 1,
+    "webpResponses": 0,
+    "imageErrors": [],
+    "pageErrors": []
+  }
+]

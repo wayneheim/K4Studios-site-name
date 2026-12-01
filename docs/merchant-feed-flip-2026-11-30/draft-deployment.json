@@ -1,0 +1,15 @@
+{
+  "deployedAt": "2026-11-30T06:22:00.231Z",
+  "productionPromoted": false,
+  "remoteBuildTriggered": false,
+  "publicFeedChanged": false,
+  "uiMode": "normal-cart",
+  "merchantSubmissionReady": false,
+  "site_id": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+  "site_name": "k4studios",
+  "deploy_id": "6b0d14d869562deeb7227b43",
+  "deploy_url": "https://6b0d14d869562deeb7227b43--k4studios.netlify.app",
+  "logs": "https://app.netlify.com/projects/k4studios/deploys/6b0d14d869562deeb7227b43",
+  "function_logs": "https://app.netlify.com/projects/k4studios/logs/functions?scope=deploy:6b0d14d869562deeb7227b43",
+  "edge_function_logs": "https://app.netlify.com/projects/k4studios/logs/edge-functions?scope=deployid:6b0d14d869562deeb7227b43"
+}

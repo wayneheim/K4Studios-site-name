@@ -1,477 +1,271 @@
-// Generates Merchant Center product feed and product sitemap from gallery data.
-// Output:
-// - public/google-merchant-feed.xml
-// - public/product-sitemap.xml
+// Builds a reviewable Merchant Center candidate from the archived live feed and
+// the same catalog/series inventory used by the storefront. This script does
+// not touch public/google-merchant-feed.xml unless --publish is explicit.
 
-import { readFileSync } from "node:fs";
-import { mkdir, readdir, readFile, stat, writeFile } from "node:fs/promises";
+import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { fileURLToPath } from "node:url";
+import { XMLParser } from "fast-xml-parser";
 
-import { galleryDataMap } from "../src/data/galleryMaps/MasterGalleryData.mjs";
+import { listMerchantLandingVariants } from "../src/data/commerce/merchantInventory.js";
+import { galleryData as engrainedGalleryData } from "../src/data/Other/K4-Select-Series/Engrained/Engrained-Series.mjs";
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-
+const SCRIPT_PATH = fileURLToPath(import.meta.url);
+const REPO_ROOT = path.resolve(path.dirname(SCRIPT_PATH), "..");
 const SITE_URL = "https://www.k4studios.com";
-const REPO_ROOT = path.resolve(__dirname, "..");
-const DATA_DIR = path.join(REPO_ROOT, "src", "data");
+const DEFAULT_ARCHIVE = path.join(REPO_ROOT, "docs", "merchant-feed-flip-2026-11-30", "archive", "google-merchant-feed.live-before.xml");
+const DEFAULT_CANDIDATE_DIR = path.join(REPO_ROOT, "docs", "merchant-feed-flip-2026-11-30", "candidate");
 const PUBLIC_DIR = path.join(REPO_ROOT, "public");
-const OUTPUT_FEED = path.join(PUBLIC_DIR, "google-merchant-feed.xml");
-const OUTPUT_SITEMAP = path.join(PUBLIC_DIR, "product-sitemap.xml");
-const K4_SEM_PATH = path.join(REPO_ROOT, "src", "data", "semantic", "K4-Sem.ts");
-const IMAGE_FILENAME_SLUGS_PATH = path.join(REPO_ROOT, "src", "data", "imageFilenameSlugs.json");
-
-const GHOST_IMAGE_ID = "i-k4studios";
-const BACKUP_PATTERN = /[-_\s](copy|bak|backup|old)(\d*|[-_\s].*)?\.mjs$/i;
-const EXCLUDED_FILES = new Set(["MasterGalleryData.mjs"]);
-const ARCHIVE_DATA_DIRS = new Set([
-  path.join(DATA_DIR, "Other", "Photo-Shoots").toLowerCase(),
-]);
-// Google's most specific taxonomy category for physical art prints.
-// Prefer the stable numeric ID so these offers aren't misclassified as
-// photography or other creative services.
 const GOOGLE_PRODUCT_CATEGORY = "500044";
-const SKETCH_SERIES_PRICE_USD = "25.00 USD";
-const SKETCH_SERIES_SIZE = "5 x 7 in";
-const MAX_DESCRIPTION_LENGTH = 5000;
-const MAX_TITLE_LENGTH = 150;
-const ENGRAINED_SERIES_PATH_PATTERN = /\/Other\/K4-Select-Series\/Engrained\/Engrained-Series(?:\/|$)/i;
-const ARCHIVE_GALLERY_PATH_PATTERN = /^\/Other\/Archive(?:\/|$)/i;
+const FIELD_ORDER = [
+  "g:id", "g:title", "g:description", "g:link", "g:image_link", "g:availability", "g:price",
+  "g:condition", "g:brand", "g:mpn", "g:identifier_exists", "g:google_product_category",
+  "g:product_type", "g:size", "g:item_group_id", "g:material", "g:custom_label_0",
+];
+const RETAINED_ALLOWED_DIFFS = new Set(["g:link", "g:item_group_id", "g:material", "g:custom_label_0"]);
 
-function xmlEscape(value = "") {
-  return String(value)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&apos;");
+export function xmlEscape(value = "") {
+  return String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\"/g, "&quot;").replace(/'/g, "&apos;");
+}
+
+export function parseMerchantFeed(xml) {
+  const parsed = new XMLParser({ ignoreAttributes: false, parseTagValue: false, trimValues: true }).parse(xml);
+  const items = parsed?.rss?.channel?.item || [];
+  return (Array.isArray(items) ? items : [items]).map((item) => Object.fromEntries(Object.entries(item).map(([key, value]) => [key, String(value ?? "")])));
 }
 
 function cleanText(value = "") {
-  return String(value || "")
-    .replace(/[\u0000-\u001f]+/g, " ")
-    .replace(/\u00a9/g, "(c)")
-    .replace(/\s+/g, " ")
-    .trim();
+  return String(value || "").replace(/[\u0000-\u001f]+/g, " ").replace(/\s+/g, " ").trim();
 }
 
-function trimAtWord(value = "", maxLength = 160) {
+function trimAtWord(value, length) {
   const text = cleanText(value);
-  if (text.length <= maxLength) return text;
-  const slice = text.slice(0, maxLength + 1);
+  if (text.length <= length) return text;
+  const slice = text.slice(0, length + 1);
   const boundary = slice.lastIndexOf(" ");
-  return (boundary > Math.floor(maxLength * 0.6) ? slice.slice(0, boundary) : text.slice(0, maxLength)).trim();
+  return (boundary > length * 0.6 ? slice.slice(0, boundary) : text.slice(0, length)).trim();
 }
 
-function isHiddenImage(image) {
-  const visibility = String(image?.visibility ?? "").trim().toLowerCase();
-  if (visibility !== "show" && visibility !== "normal") return true;
-  if (String(image?.id || "").trim().toLowerCase() === GHOST_IMAGE_ID) return true;
-  if (image?.hidden === true) return true;
-  if (image?.show === false) return true;
-  return false;
+function baselineImageId(item) {
+  return String(item?.["g:id"] || "").replace(/-sketch$/i, "");
 }
 
-function slugifyImageSegment(value, fallback = "image") {
-  const slug = String(value || "")
-    .replace(/[Ðð]/g, "d")
-    .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/&/g, " and ")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "")
-    .replace(/-{2,}/g, "-")
-    .slice(0, 80)
-    .replace(/-+$/g, "");
-
-  return slug || fallback;
+function titleSubject(record, baseline) {
+  const baselineTitle = cleanText(baseline?.["g:title"] || "").replace(/^Open Edition 5 x 7 Physical Photographic Print\s*-\s*/i, "");
+  return baselineTitle || cleanText(record.image?.title || record.image?.alt || record.offer.imageId || "Fine Art Photograph");
 }
 
-function loadJson(filePath, fallback = {}) {
-  try {
-    return JSON.parse(readFileSync(filePath, "utf8"));
-  } catch {
-    return fallback;
-  }
+function merchantSize(size) {
+  return `${cleanText(size).replace(/\"/g, "").replace(/\s*[xX\u00d7]\s*/g, " x ")} in`;
 }
 
-function extractImageSlugPhraseByPath(source) {
-  const map = {};
-  const entryPattern = /path:\s*"([^"]+)"\s*,\s*imageSlugPhrase:\s*"([^"]+)"/g;
-  for (const match of source.matchAll(entryPattern)) {
-    map[match[1].replace(/\/+$/, "")] = match[2];
-  }
-  return map;
+function productType(galleryPath) {
+  return String(galleryPath || "Fine Art Photography").replace(/^\/+/, "").replace(/-/g, " ").replace(/\//g, " > ");
 }
 
-function loadImageSlugPhraseByPath() {
-  try {
-    return extractImageSlugPhraseByPath(readFileSync(K4_SEM_PATH, "utf8"));
-  } catch {
-    return {};
-  }
-}
-
-const imageFilenameSlugs = loadJson(IMAGE_FILENAME_SLUGS_PATH, {});
-const imageSlugPhraseByPath = loadImageSlugPhraseByPath();
-const PLACEHOLDER_IMAGE_TITLES = new Set(["untitled", "untitled photo", "untitled image", "image", "photo"]);
-const PLACEHOLDER_IMAGE_SLUGS = new Set(["untitled", "untitled-photo", "untitled-image", "image", "photo"]);
-
-function getFallbackPhraseFromGalleryPath(galleryPath) {
-  const parts = String(galleryPath || "").replace(/\/+$/, "").split("/").filter(Boolean);
-  const meaningfulPart = [...parts]
-    .reverse()
-    .find((part) => !/^(gallery|color|black-white|na-color|na-black-white)$/i.test(part));
-  return meaningfulPart
-    ? slugifyImageSegment(meaningfulPart, "k4-fine-art-photography")
-    : "k4-fine-art-photography";
-}
-
-function getSemanticImageUrl(image, galleryPath) {
-  const registrySlug = imageFilenameSlugs[image?.id] || "";
-  const title = cleanText(image?.title || image?.name || "");
-  const titleSlugCandidate = (!registrySlug || PLACEHOLDER_IMAGE_SLUGS.has(String(registrySlug).toLowerCase()))
-    && title
-    && !PLACEHOLDER_IMAGE_TITLES.has(title.toLowerCase())
-      ? slugifyImageSegment(title, "")
-      : "";
-  const titleSlug = slugifyImageSegment(
-    image?.filenameSlug || titleSlugCandidate || registrySlug,
-    String(image?.id || "").replace(/^i-/i, "") || "image"
-  );
-  const normalizedPath = String(galleryPath || "").replace(/\/+$/, "");
-  const phrase = slugifyImageSegment(
-    imageSlugPhraseByPath[normalizedPath] || getFallbackPhraseFromGalleryPath(normalizedPath),
-    "k4-fine-art-photography"
-  );
-  return `${SITE_URL}/img/${image.id}/${titleSlug}-${phrase}.jpg`;
-}
-
-function getMerchantImageUrl(image) {
-  return `${SITE_URL}/img/${image.id}/l.jpg`;
-}
-
-function getDirectSketchCheckoutUrl(value, imageId) {
-  try {
-    const url = new URL(String(value || "").trim());
-    if (url.protocol !== "https:" || url.hostname !== "wayne-heim.smugmug.com") return "";
-    if (!url.pathname.includes(`/${imageId}/`)) return "";
-    return url.toString();
-  } catch {
-    return "";
-  }
-}
-
-function sourceFileToGalleryPath(filePath) {
-  const rel = path.relative(DATA_DIR, filePath).replace(/\\/g, "/").replace(/\.mjs$/i, "");
-  const parts = rel.split("/").filter(Boolean);
-  if (parts.at(-1)?.toLowerCase() === "gallery") parts.pop();
-  let galleryPath = `/${parts.join("/")}`;
-  if (/^\/K4-Select-Series\//i.test(galleryPath)) galleryPath = `/Other${galleryPath}`;
-  return galleryPath;
-}
-
-async function findGalleryDataFiles(dir, files = []) {
-  const entries = await readdir(dir, { withFileTypes: true });
-  for (const entry of entries) {
-    const fullPath = path.join(dir, entry.name);
-    if (entry.isDirectory()) {
-      const normalizedDir = fullPath.toLowerCase();
-      if (!["node_modules", "backups", ".git"].includes(entry.name) && !ARCHIVE_DATA_DIRS.has(normalizedDir)) {
-        await findGalleryDataFiles(fullPath, files);
-      }
-      continue;
-    }
-
-    if (!entry.isFile() || !entry.name.endsWith(".mjs")) continue;
-    if (EXCLUDED_FILES.has(entry.name)) continue;
-    if (BACKUP_PATTERN.test(entry.name)) continue;
-    files.push(fullPath);
-  }
-
-  return files;
-}
-
-function buildCanonicalRoutes() {
-  const routes = new Map();
-  for (const [galleryPath, images] of Object.entries(galleryDataMap || {})) {
-    if (!String(galleryPath || "").startsWith("/") || !Array.isArray(images)) continue;
-    // Archived images are intentionally withdrawn from active galleries and
-    // may no longer have a public image asset. Never advertise them as stock.
-    if (ARCHIVE_GALLERY_PATH_PATTERN.test(galleryPath)) continue;
-    for (const image of images) {
-      const id = typeof image?.id === "string" ? image.id : "";
-      if (!id.startsWith("i-") || id === GHOST_IMAGE_ID || isHiddenImage(image)) continue;
-      if (!routes.has(id)) {
-        routes.set(id, {
-          galleryPath,
-          link: `${SITE_URL}${galleryPath}/${id}`,
-        });
-      }
-    }
-  }
-  return routes;
-}
-
-function scoreImageCopy(image, galleryPath, canonicalGalleryPath) {
-  let score = 0;
-  if (galleryPath === canonicalGalleryPath) score += 100;
-  if (cleanText(image?.title)) score += 20;
-  if (cleanText(image?.description)) score += 20;
-  if (cleanText(image?.alt)) score += 10;
-  if (cleanText(image?.story)) score += 5;
-  return score;
-}
-
-async function loadBestImageCopy(canonicalRoutes) {
-  const bestById = new Map();
-  const files = await findGalleryDataFiles(DATA_DIR);
-
-  for (const file of files) {
-    const galleryPath = sourceFileToGalleryPath(file);
-    let mod;
-    try {
-      mod = await import(pathToFileURL(file).href);
-    } catch {
-      continue;
-    }
-
-    const galleryData = Array.isArray(mod?.galleryData) ? mod.galleryData : [];
-    for (const image of galleryData) {
-      const id = typeof image?.id === "string" ? image.id : "";
-      if (!canonicalRoutes.has(id)) continue;
-      if (isHiddenImage(image)) continue;
-
-      const canonical = canonicalRoutes.get(id);
-      const score = scoreImageCopy(image, galleryPath, canonical.galleryPath);
-      const previous = bestById.get(id);
-      if (!previous || score > previous.score) {
-        bestById.set(id, { image, galleryPath, score });
-      }
-    }
-  }
-
-  return bestById;
-}
-
-function inferProductType(galleryPath = "") {
-  const cleaned = String(galleryPath || "")
-    .replace(/^\/+/, "")
-    .replace(/-/g, " ")
-    .replace(/\//g, " > ");
-  return cleaned || "Fine Art Photography";
-}
-
-function isCopyrightOnlyText(value) {
-  return /^(?:\(c\)|©|copyright)\s*(?:wayne\s+heim)?(?:\s*['’]?\d{2,4})?$/i.test(cleanText(value));
-}
-
-function inferProductSubject(image) {
-  const title = cleanText(image?.title || "");
-  if (title && !isCopyrightOnlyText(title)) return title;
-
-  const alt = cleanText(image?.alt || "");
-  if (alt && !isCopyrightOnlyText(alt)) return alt;
-
-  const descriptionLead = cleanText(image?.description || "").split(/[.!?]/, 1)[0].trim();
-  if (descriptionLead) return descriptionLead;
-
-  return cleanText(image?.id || "Fine Art Photograph");
-}
-
-function inferProductTitle(image) {
-  const subject = inferProductSubject(image)
-    .replace(/\s+by Wayne Heim\s*$/i, "")
-    .replace(/\s+-\s+(?:Sketch Series )?(?:Fine Art )?Print\s*$/i, "")
-    .trim();
-  return trimAtWord(`Open Edition 5 x 7 Physical Photographic Print - ${subject}`, MAX_TITLE_LENGTH);
-}
-
-function inferProductDescription(image) {
-  const subject = inferProductSubject(image);
-  return trimAtWord(
-    `${subject}. This is a finished, open-edition 5 x 7 physical photographic paper print from K4 Studios. The buyer receives a tangible print shipped to the delivery address.`,
-    MAX_DESCRIPTION_LENGTH
-  );
-}
-
-function inferEngrainedProductTitle(image) {
-  const title = cleanText(image?.title || image?.alt || image?.id || "Engrained Fine Art Print");
-  const withSeries = /\b(engrained|wood print|print|prints)\b/i.test(title)
-    ? title
-    : `${title} - Engrained Series Fine Art Wood Print`;
-  return trimAtWord(withSeries, MAX_TITLE_LENGTH);
-}
-
-function inferEngrainedProductDescription(image) {
-  const description = cleanText(image?.description || image?.alt || image?.story || "");
-  const base = description || `${cleanText(image?.title || "Fine art photograph")} by Wayne Heim, offered as an Engrained Series fine art wood print from K4 Studios.`;
-  const suffix = "Engrained Series works are finished fine art prints on Baltic Birch wood panels by Wayne Heim from K4 Studios.";
-  const combined = base.toLowerCase().includes("engrained series") ? base : `${base} ${suffix}`;
-  return trimAtWord(combined, MAX_DESCRIPTION_LENGTH);
-}
-
-function moneyToMerchantPrice(value) {
-  const numeric = Number(String(value || "").replace(/[^0-9.]/g, ""));
-  if (!Number.isFinite(numeric) || numeric <= 0) return "";
-  return `${numeric.toFixed(2)} USD`;
-}
-
-function buildEngrainedProductItem({ image, galleryPath, link }) {
-  const price = moneyToMerchantPrice(image?.price);
-  if (!price) return null;
-
-  const imageLink = getMerchantImageUrl(image);
-  const title = inferEngrainedProductTitle(image);
-  const description = inferEngrainedProductDescription(image);
-  const productType = inferProductType(galleryPath);
-  const size = cleanText(image?.imageSize || "") || "Engrained Series wood panel";
-
+function buildNewItem(record, baseline) {
+  const { offer, image, galleryPath } = record;
+  const subject = titleSubject(record, baseline);
+  const limited = offer.lane === "limited";
+  const title = trimAtWord(`${limited ? "Signed Limited Edition" : offer.seriesLabel} ${merchantSize(offer.size)} Physical ${offer.seriesKey === "engrained" ? "Wood-Panel" : "Photographic"} Print - ${subject}`, 150);
+  const description = trimAtWord(`${subject}. ${offer.product.description} This is a tangible physical artwork shipped to the delivery address.`, 5000);
+  const sourceImageId = offer.seriesKey === "engrained" ? image.id : offer.imageId;
   return {
-    id: `${image.id}-engrained`,
-    title,
-    description,
-    link,
-    imageLink,
-    availability: "in_stock",
-    price,
-    condition: "new",
-    brand: "K4 Studios",
-    mpn: `${image.id}-engrained`,
-    identifierExists: "no",
-    productType,
-    googleProductCategory: GOOGLE_PRODUCT_CATEGORY,
-    size,
+    "g:id": offer.id,
+    "g:title": title,
+    "g:description": description,
+    "g:link": offer.link,
+    "g:image_link": baseline?.["g:image_link"] || `${SITE_URL}/img/${sourceImageId}/l.jpg`,
+    "g:availability": offer.availability,
+    "g:price": `${Number(offer.price).toFixed(2)} ${offer.currency}`,
+    "g:condition": "new",
+    "g:brand": "K4 Studios",
+    "g:mpn": offer.id,
+    "g:identifier_exists": "no",
+    "g:google_product_category": GOOGLE_PRODUCT_CATEGORY,
+    "g:product_type": baseline?.["g:product_type"] || productType(galleryPath),
+    "g:size": merchantSize(offer.size),
+    "g:item_group_id": offer.groupId,
+    "g:material": offer.material,
+    "g:custom_label_0": offer.seriesLabel,
   };
 }
 
-function buildProductItem({ image, galleryPath, link }) {
-  if (image?.noSketch === true) return null;
-  if (ARCHIVE_GALLERY_PATH_PATTERN.test(galleryPath)) return null;
-  // Engrained works are custom inquiry orders, not products that can complete
-  // checkout online. Merchant Center requires advertised in-stock products to
-  // be directly purchasable, so keep them out of this feed.
-  if (ENGRAINED_SERIES_PATH_PATTERN.test(galleryPath)) {
-    return null;
+export function buildCandidateItems({ baselineItems, variants }) {
+  const baselineById = new Map(baselineItems.map((item) => [item["g:id"], item]));
+  const baselineByImageId = new Map(baselineItems.map((item) => [baselineImageId(item), item]));
+  const items = [];
+  const offerById = new Map();
+  for (const record of variants) {
+    const { offer } = record;
+    if (offerById.has(offer.id)) throw new Error(`Duplicate Merchant offer id: ${offer.id}`);
+    offerById.set(offer.id, offer);
+    const exact = baselineById.get(offer.id);
+    const artworkBaseline = baselineByImageId.get(offer.groupId) || baselineByImageId.get(offer.linkedImageId) || baselineByImageId.get(offer.imageId);
+    // Inventory owns the static route contract. Archived bases are consulted
+    // only as metadata fallbacks, never to redirect an Engrained variant onto
+    // its linked paper artwork page.
+    const link = offer.link;
+    if (exact) {
+      items.push({ ...exact, "g:link": link, "g:item_group_id": offer.groupId, "g:material": offer.material, "g:custom_label_0": offer.seriesLabel });
+    } else {
+      items.push(buildNewItem({ ...record, offer: { ...offer, link } }, artworkBaseline));
+    }
   }
+  items.sort((left, right) => left["g:id"].localeCompare(right["g:id"]));
+  return { items, offerById };
+}
 
-  // Only advertise products whose canonical landing page can expose a real,
-  // direct SmugMug checkout for this exact image. Email/inquiry fallbacks are
-  // deliberately ineligible for Merchant Center.
-  const checkoutUrl = getDirectSketchCheckoutUrl(image?.buyLink, image?.id);
-  if (!checkoutUrl) return null;
+export function renderMerchantFeed(items) {
+  const rendered = items.map((item) => {
+    const fields = [...FIELD_ORDER, ...Object.keys(item).filter((key) => !FIELD_ORDER.includes(key))];
+    return `    <item>\n${fields.filter((key) => item[key] !== undefined && item[key] !== "").map((key) => `      <${key}>${xmlEscape(item[key])}</${key}>`).join("\n")}\n    </item>`;
+  }).join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">\n  <channel>\n    <title>K4 Studios Fine Art Prints</title>\n    <link>${SITE_URL}/</link>\n    <description>Physical fine art prints from K4 Studios.</description>\n${rendered}\n  </channel>\n</rss>\n`;
+}
 
-  const imageLink = getMerchantImageUrl(image);
-  const title = inferProductTitle(image);
-  const description = inferProductDescription(image);
-  const productType = inferProductType(galleryPath);
+export function renderProductSitemap(items, lastmod = new Date().toISOString()) {
+  const rendered = items.map((item) => `  <url>\n    <loc>${xmlEscape(item["g:link"])}</loc>\n    <lastmod>${xmlEscape(lastmod)}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`).join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rendered}\n</urlset>\n`;
+}
 
+export function validateCandidateLinks(items, variants) {
+  const expectedById = new Map(variants.map(({ offer }) => [offer.id, offer.link]));
+  return items.flatMap((item) => {
+    const expected = expectedById.get(item["g:id"]);
+    return expected === item["g:link"] ? [] : [{ id: item["g:id"], candidate: item["g:link"], inventory: expected || null }];
+  });
+}
+
+function itemDiff(before, after) {
+  const fields = new Set([...Object.keys(before || {}), ...Object.keys(after || {})]);
+  return [...fields].filter((field) => before?.[field] !== after?.[field]).map((field) => ({ field, before: before?.[field] ?? null, after: after?.[field] ?? null }));
+}
+
+function countLanes(items, offerById) {
+  const counts = { open: 0, limited: 0, engrained: 0, unknown: 0 };
+  for (const item of items) {
+    const lane = offerById?.get(item["g:id"])?.lane || (/-sketch$/i.test(item["g:id"]) ? "open" : "unknown");
+    counts[lane] = (counts[lane] || 0) + 1;
+  }
+  return counts;
+}
+
+export function buildDiffReport({ baselineItems, candidateItems, offerById, engrainedExclusions = [], engrainedWarnings = [] }) {
+  const before = new Map(baselineItems.map((item) => [item["g:id"], item]));
+  const after = new Map(candidateItems.map((item) => [item["g:id"], item]));
+  const retained = [...before.keys()].filter((id) => after.has(id));
+  const deleted = [...before.keys()].filter((id) => !after.has(id));
+  const added = [...after.keys()].filter((id) => !before.has(id));
+  const changed = retained.map((id) => ({ id, changes: itemDiff(before.get(id), after.get(id)) }));
+  const unexpectedChanges = changed.flatMap(({ id, changes }) => changes.filter(({ field }) => !RETAINED_ALLOWED_DIFFS.has(field)).map((change) => ({ id, ...change })));
+  const engrainedGroups = new Set([...offerById.values()].filter((offer) => offer.lane === "engrained").map((offer) => offer.groupId));
+  const paperLimitedGroups = new Set([...offerById.values()].filter((offer) => offer.lane === "limited").map((offer) => offer.groupId));
+  const limitedOpenFeedExclusions = deleted.filter((id) => /-sketch$/i.test(id) && offerById && !offerById.has(id));
+  const engrainedOpenPaperExclusions = limitedOpenFeedExclusions.filter((id) => {
+    const groupId = baselineImageId(before.get(id));
+    return engrainedGroups.has(groupId) && !paperLimitedGroups.has(groupId);
+  });
+  const registryLimitedOpenFeedExclusions = limitedOpenFeedExclusions.filter((id) => !engrainedOpenPaperExclusions.includes(id));
   return {
-    id: `${image.id}-sketch`,
-    title,
-    description,
-    link: `${link}-sketch`,
-    imageLink,
-    availability: "in_stock",
-    price: SKETCH_SERIES_PRICE_USD,
-    condition: "new",
-    brand: "K4 Studios",
-    mpn: `${image.id}-sketch`,
-    identifierExists: "no",
-    productType,
-    googleProductCategory: GOOGLE_PRODUCT_CATEGORY,
-    size: SKETCH_SERIES_SIZE,
+    generatedAt: new Date().toISOString(),
+    gate: { passed: unexpectedChanges.length === 0, unexpectedRetainedFieldChanges: unexpectedChanges.length },
+    counts: {
+      before: baselineItems.length,
+      after: candidateItems.length,
+      retained: retained.length,
+      added: added.length,
+      deleted: deleted.length,
+      beforeByLane: countLanes(baselineItems),
+      afterByLane: countLanes(candidateItems, offerById),
+    },
+    changed,
+    added,
+    deleted,
+    addedDetails: added.map((id) => ({ id, fields: after.get(id) })),
+    deletedDetails: deleted.map((id) => ({ id, fields: before.get(id) })),
+    unexpectedChanges,
+    limitedOpenFeedExclusions,
+    registryLimitedOpenFeedExclusions,
+    engrainedOpenPaperExclusions,
+    engrainedExclusions,
+    engrainedWarnings,
+    decisions: {
+      artistProofs: "Excluded. AP products are synthesized inventory, not approved catalog rungs for this feed flip.",
+      limitedExclusivity: "Artwork with an actually offered Chronicle or Legend size has no Sketch or Foundation feed variants.",
+      engrainedExclusivity: "A valid Engrained release is a limited offer for its linked artwork group; open paper feed variants are excluded even where the current paper-page filter still exposes them.",
+      engrainedInventory: "Visible priced Engrained records are included unless explicitly offline/sold-out. Declared zero inventory is emitted out_of_stock; missing inventory is treated as not declaring an offline state.",
+      publicFeedSafety: "Candidate output only unless --publish is explicitly supplied.",
+    },
   };
 }
 
-async function writeIfChanged(filePath, content) {
-  try {
-    const existing = await readFile(filePath, "utf8");
-    if (existing === content) return false;
-  } catch {
-    // File does not exist yet.
+function renderReportMarkdown(report) {
+  const c = report.counts;
+  return `# Merchant feed candidate report\n\nGate: **${report.gate.passed ? "PASS" : "FAIL"}**\n\n| Metric | Before | Candidate |\n|---|---:|---:|\n| Total | ${c.before} | ${c.after} |\n| Open | ${c.beforeByLane.open} | ${c.afterByLane.open} |\n| Limited | ${c.beforeByLane.limited} | ${c.afterByLane.limited} |\n| Engrained | ${c.beforeByLane.engrained} | ${c.afterByLane.engrained} |\n\n- Retained: ${c.retained}\n- Added: ${c.added}\n- Deleted: ${c.deleted}\n- Retained unexpected field changes: ${report.unexpectedChanges.length}\n- Removed Sketch items for limited-lane artwork: ${report.limitedOpenFeedExclusions.length}\n- Removed for Chronicle/Legend registry lane: ${report.registryLimitedOpenFeedExclusions.length}\n- Removed because linked Engrained is limited: ${report.engrainedOpenPaperExclusions.length}\n- Engrained product exclusions: ${report.engrainedExclusions.length}\n- Engrained data warnings: ${report.engrainedWarnings.length}\n\nAP variants are intentionally excluded. Candidate generation never overwrites the public feed without \`--publish\`.\n\n## Promotion guard\n\n- Regenerate/review candidate: \`node scripts/generate-merchant-products.mjs\`\n- Promote feed and product sitemap: \`node scripts/generate-merchant-products.mjs --publish\`\n\nDo not publish before local landing-page validation. After promotion, the normal build must use explicit publish mode (or an equivalent reviewed promotion step) to keep both public artifacts synchronized.\n`;
+}
+
+function parseArgs(argv) {
+  const options = { archive: DEFAULT_ARCHIVE, outputDir: DEFAULT_CANDIDATE_DIR, publish: false };
+  for (let index = 0; index < argv.length; index += 1) {
+    if (argv[index] === "--archive") options.archive = path.resolve(REPO_ROOT, argv[++index]);
+    else if (argv[index] === "--output-dir") options.outputDir = path.resolve(REPO_ROOT, argv[++index]);
+    else if (argv[index] === "--publish") options.publish = true;
+    else throw new Error(`Unknown argument: ${argv[index]}`);
   }
-  await writeFile(filePath, content, "utf8");
-  return true;
+  return options;
 }
 
-function renderMerchantFeed(products) {
-  const renderedItems = products.map((item) => `    <item>
-      <g:id>${xmlEscape(item.id)}</g:id>
-      <g:title>${xmlEscape(item.title)}</g:title>
-      <g:description>${xmlEscape(item.description)}</g:description>
-      <g:link>${xmlEscape(item.link)}</g:link>
-      <g:image_link>${xmlEscape(item.imageLink)}</g:image_link>
-      <g:availability>${xmlEscape(item.availability)}</g:availability>
-      <g:price>${xmlEscape(item.price)}</g:price>
-      <g:condition>${xmlEscape(item.condition)}</g:condition>
-      <g:brand>${xmlEscape(item.brand)}</g:brand>
-      <g:mpn>${xmlEscape(item.mpn)}</g:mpn>
-      <g:identifier_exists>${xmlEscape(item.identifierExists)}</g:identifier_exists>
-      <g:google_product_category>${xmlEscape(item.googleProductCategory)}</g:google_product_category>
-      <g:product_type>${xmlEscape(item.productType)}</g:product_type>
-      <g:size>${xmlEscape(item.size)}</g:size>
-    </item>`).join("\n");
-
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
-  <channel>
-    <title>K4 Studios Fine Art Prints</title>
-    <link>${SITE_URL}/</link>
-    <description>Finished open-edition physical photographic paper prints from K4 Studios.</description>
-${renderedItems}
-  </channel>
-</rss>
-`;
+function getEngrainedExclusions(includedOfferIds) {
+  return engrainedGalleryData.filter((image) => image?.id && image.id !== "i-k4studios" && !includedOfferIds.has(`${image.id}-engrained`)).map((image) => ({
+    id: image.id,
+    visibility: image.visibility ?? null,
+    availability: image.availability ?? null,
+    reason: !image.linkedImageId ? "missing-linked-paper-image" : !image.price ? "missing-price" : !image.imageSize ? "missing-size" : "hidden-or-offline",
+  }));
 }
 
-function renderProductSitemap(products) {
-  const urlsXml = products.map((item) => `  <url>
-    <loc>${xmlEscape(item.link)}</loc>
-    <lastmod>${new Date().toISOString()}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>`).join("\n");
+function getEngrainedWarnings() {
+  return engrainedGalleryData
+    .filter((image) => image?.id && image.id !== "i-k4studios" && !image.linkedImageId && image.price && image.imageSize)
+    .map((image) => ({ id: image.id, warning: "missing-linked-paper-identity", groupIdFallback: image.id }));
+}
 
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urlsXml}
-</urlset>
-`;
+export async function generateMerchantCandidate(options) {
+  const baselineItems = parseMerchantFeed(await readFile(options.archive, "utf8"));
+  const variants = listMerchantLandingVariants();
+  const { items, offerById } = buildCandidateItems({ baselineItems, variants });
+  const linkMismatches = validateCandidateLinks(items, variants);
+  if (linkMismatches.length > 0) throw new Error(`Candidate route gate failed: ${linkMismatches.length} links do not match static inventory`);
+  const report = buildDiffReport({ baselineItems, candidateItems: items, offerById, engrainedExclusions: getEngrainedExclusions(new Set(items.map((item) => item["g:id"]))), engrainedWarnings: getEngrainedWarnings() });
+  report.gate.candidateLinksMatchInventory = true;
+  if (!report.gate.passed) throw new Error(`Candidate gate failed: ${report.unexpectedChanges.length} unexpected retained field changes`);
+  const publicArtifactDir = options.publish ? PUBLIC_DIR : options.outputDir;
+  await Promise.all([mkdir(options.outputDir, { recursive: true }), mkdir(publicArtifactDir, { recursive: true })]);
+  const feedPath = path.join(publicArtifactDir, "google-merchant-feed.xml");
+  const sitemapPath = path.join(publicArtifactDir, "product-sitemap.xml");
+  const reportPath = path.join(options.outputDir, "merchant-feed-diff.json");
+  const markdownPath = path.join(options.outputDir, "README.md");
+  await Promise.all([
+    writeFile(feedPath, renderMerchantFeed(items), "utf8"),
+    writeFile(sitemapPath, renderProductSitemap(items, report.generatedAt), "utf8"),
+    writeFile(reportPath, `${JSON.stringify(report, null, 2)}\n`, "utf8"),
+    writeFile(markdownPath, renderReportMarkdown(report), "utf8"),
+  ]);
+  return { feedPath, sitemapPath, reportPath, markdownPath, report, feedBytes: (await stat(feedPath)).size };
 }
 
 async function main() {
-  const canonicalRoutes = buildCanonicalRoutes();
-  const bestCopyById = await loadBestImageCopy(canonicalRoutes);
-  const products = [];
-
-  for (const [id, canonical] of canonicalRoutes.entries()) {
-    const source = bestCopyById.get(id);
-    if (!source?.image) continue;
-    const item = buildProductItem({
-      image: source.image,
-      galleryPath: canonical.galleryPath,
-      link: canonical.link,
-    });
-    if (item) products.push(item);
-  }
-
-  products.sort((a, b) => a.link.localeCompare(b.link));
-  await mkdir(PUBLIC_DIR, { recursive: true });
-
-  const feedChanged = await writeIfChanged(OUTPUT_FEED, renderMerchantFeed(products));
-  const sitemapChanged = await writeIfChanged(OUTPUT_SITEMAP, renderProductSitemap(products));
-  const feedStats = await stat(OUTPUT_FEED);
-  const sitemapStats = await stat(OUTPUT_SITEMAP);
-
-  console.log(`[gen:merchant-products] Products: ${products.length}`);
-  console.log(`[gen:merchant-products] ${path.relative(REPO_ROOT, OUTPUT_FEED)} ${feedChanged ? "written" : "unchanged"} (${Math.round(feedStats.size / 1024)} KB)`);
-  console.log(`[gen:merchant-products] ${path.relative(REPO_ROOT, OUTPUT_SITEMAP)} ${sitemapChanged ? "written" : "unchanged"} (${Math.round(sitemapStats.size / 1024)} KB)`);
+  const options = parseArgs(process.argv.slice(2));
+  const result = await generateMerchantCandidate(options);
+  console.log(`[gen:merchant-products] ${options.publish ? "PUBLIC WRITE EXPLICITLY REQUESTED" : "Candidate only; public feed unchanged"}`);
+  console.log(`[gen:merchant-products] Products: ${result.report.counts.after} (${Math.round(result.feedBytes / 1024)} KB)`);
+  console.log(`[gen:merchant-products] Gate: ${result.report.gate.passed ? "PASS" : "FAIL"}`);
+  console.log(`[gen:merchant-products] ${path.relative(REPO_ROOT, result.feedPath)}`);
+  console.log(`[gen:merchant-products] ${path.relative(REPO_ROOT, result.sitemapPath)}`);
+  console.log(`[gen:merchant-products] ${path.relative(REPO_ROOT, result.reportPath)}`);
 }
 
-main().catch((error) => {
-  console.error("[gen:merchant-products] Failed:", error);
-  process.exitCode = 1;
-});
+if (path.resolve(process.argv[1] || "") === SCRIPT_PATH) {
+  main().catch((error) => { console.error("[gen:merchant-products] Failed:", error); process.exitCode = 1; });
+}

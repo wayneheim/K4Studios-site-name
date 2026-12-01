@@ -1,0 +1,1200 @@
+{
+  "observedDate": "2026-11-29",
+  "method": {
+    "browser": "Playwright Chromium; desktop 1440x1000 and mobile emulation 390x844",
+    "simulation": "Intercept /img requests in the test browser only; return 302 to existing first-party /images/5x7sample1.webp. Production response headers and routing are unchanged.",
+    "fixture": "All redirected images use one existing sample WebP; this tests decode and interaction, not artwork-specific appearance or final R2/cache behavior.",
+    "analytics": "Non-GET and analytics/third-party requests suppressed in test browser."
+  },
+  "sourceInventory": {
+    "counts": {
+      "sharedHelperConsumers": 153,
+      "ownUrlConstruction": 20,
+      "literalProxySourceFiles": 17,
+      "galleryShellSourceFiles": 60,
+      "chapterRouteFiles": 57,
+      "allRouteFiles": 30
+    },
+    "own": [
+      {
+        "file": "src\\components\\ArtworkSearch.jsx",
+        "lines": [
+          391,
+          392
+        ]
+      },
+      {
+        "file": "src\\components\\ChapterGalleryBase.jsx",
+        "lines": [
+          128
+        ]
+      },
+      {
+        "file": "src\\components\\EngrainedOrderModal.jsx",
+        "lines": [
+          44
+        ]
+      },
+      {
+        "file": "src\\components\\FeaturedCollection.astro",
+        "lines": [
+          350
+        ]
+      },
+      {
+        "file": "src\\components\\GalleryLightbox.jsx",
+        "lines": [
+          11
+        ]
+      },
+      {
+        "file": "src\\components\\GalleryPreviewStrip.astro",
+        "lines": [
+          293
+        ]
+      },
+      {
+        "file": "src\\components\\GalleryShell-Archive.astro",
+        "lines": [
+          165
+        ]
+      },
+      {
+        "file": "src\\components\\GalleryShellCore.astro",
+        "lines": [
+          370
+        ]
+      },
+      {
+        "file": "src\\components\\TombstoneNav-css.jsx",
+        "lines": [
+          15,
+          25,
+          31
+        ]
+      },
+      {
+        "file": "src\\components\\TombstoneNavMobileBust.jsx",
+        "lines": [
+          25,
+          35,
+          41
+        ]
+      },
+      {
+        "file": "src\\components\\TombstoneNavMobileBustV4.jsx",
+        "lines": [
+          25,
+          35,
+          41
+        ]
+      },
+      {
+        "file": "src\\components\\utils\\getStructuredData.ts",
+        "lines": [
+          25,
+          33,
+          47
+        ]
+      },
+      {
+        "file": "src\\components\\ZoomOverlay.jsx",
+        "lines": [
+          6
+        ]
+      },
+      {
+        "file": "src\\pages\\admin\\series-matcher.astro",
+        "lines": [
+          538
+        ]
+      },
+      {
+        "file": "src\\pages\\Glossary.astro",
+        "lines": [
+          929
+        ]
+      },
+      {
+        "file": "src\\pages\\Other\\Show\\_demo-show backup.astro",
+        "lines": [
+          11
+        ]
+      },
+      {
+        "file": "src\\pages\\Other\\Stories\\_demo-show backup.astro",
+        "lines": [
+          11
+        ]
+      },
+      {
+        "file": "src\\utils\\imageProxy.js",
+        "lines": [
+          116,
+          247
+        ]
+      },
+      {
+        "file": "src\\utils\\imageProxyCore.js",
+        "lines": [
+          33
+        ]
+      },
+      {
+        "file": "src\\utils\\warmImage.ts",
+        "lines": [
+          62
+        ]
+      }
+    ],
+    "literal": [
+      "src\\components\\ImageCarousel.jsx",
+      "src\\pages\\black-and-white-cowboy-photos\\index.astro",
+      "src\\pages\\cowboy-art-prints\\index.astro",
+      "src\\pages\\cowboy-wall-art\\index.astro",
+      "src\\pages\\Historical-Western-Art\\index.astro",
+      "src\\pages\\Narrative-Western-Art\\index.astro",
+      "src\\pages\\OBV-Wild-West.astro",
+      "src\\pages\\Other\\Getting-Past.astro",
+      "src\\pages\\vintage-western-art\\index.astro",
+      "src\\pages\\western-art-prints\\index.astro",
+      "src\\pages\\western-artwork\\index.astro",
+      "src\\pages\\Western-Black-and-White-Photography\\index.astro",
+      "src\\pages\\western-landscape-art\\index.astro",
+      "src\\pages\\Western-Photography-Art\\index.astro",
+      "src\\pages\\Western-Photography-Prints\\index.astro",
+      "src\\pages\\Western-Wall-Art\\index.astro",
+      "src\\utils\\imageProxy.js"
+    ],
+    "helper": [
+      "src\\components\\all-pages\\CommercialCollectionAllPage.astro",
+      "src\\components\\authority\\CornerstoneArticle.astro",
+      "src\\components\\blog\\CornerstoneGalleryDoor.astro",
+      "src\\components\\blog\\CornerstoneVisualBridge.astro",
+      "src\\components\\BlogGalleryPreviewStrip.astro",
+      "src\\components\\BrowseAllGrid.jsx",
+      "src\\components\\ChapterGalleryBase.jsx",
+      "src\\components\\ChapterImageDetailStatic.astro",
+      "src\\components\\commerce\\CollectionOrderModal.jsx",
+      "src\\components\\commerce\\MerchantSketchOrderModal.jsx",
+      "src\\components\\commerce\\NativeCartPage.jsx",
+      "src\\components\\doorway\\CollectionDock.astro",
+      "src\\components\\doorway\\CommercialDoorwayAllPage.astro",
+      "src\\components\\doorway\\FamilyDoorwayPage.astro",
+      "src\\components\\doorway\\KeywordLandingPage.astro",
+      "src\\components\\doorway\\UniversalDoorwayPageTemplate.astro",
+      "src\\components\\FeaturedCollection.astro",
+      "src\\components\\Footer.astro",
+      "src\\components\\gallery\\CollectionJumpGrid.astro",
+      "src\\components\\Gallery-Slideshow-Story.jsx",
+      "src\\components\\GalleryEditorPro.jsx",
+      "src\\components\\GalleryInfo.jsx",
+      "src\\components\\GalleryPreviewStrip.astro",
+      "src\\components\\GalleryShellCore.astro",
+      "src\\components\\HomeCarousel.jsx",
+      "src\\components\\hooks\\useMetaSwap.js",
+      "src\\components\\hybrid\\HybridBookCarousel.jsx",
+      "src\\components\\hybrid\\HybridCatalogTeaser.astro",
+      "src\\components\\ImageBar2-size.jsx",
+      "src\\components\\ImageBar2.jsx",
+      "src\\components\\ImageBar2Home.jsx",
+      "src\\components\\ImageCarousel.jsx",
+      "src\\components\\ImageCommerceModalStatic.astro",
+      "src\\components\\LandingRightImages-dynamic.jsx",
+      "src\\components\\LandingRightImages.jsx",
+      "src\\components\\MobileStoryImages-size.jsx",
+      "src\\components\\MobileStoryImages.jsx",
+      "src\\components\\PictureShowBase.jsx",
+      "src\\components\\PictureShowStoryBuilder.jsx",
+      "src\\components\\RebuiltScrollGrid.jsx",
+      "src\\components\\SeriesOrderModal.jsx",
+      "src\\components\\StoryClosingPage.jsx",
+      "src\\components\\TombstoneNav.jsx",
+      "src\\components\\utils\\getStructuredData.ts",
+      "src\\components\\utils\\sanitizeStoryShowData.ts",
+      "src\\layouts\\BaseLayout.astro",
+      "src\\pages\\american-wild-west.astro",
+      "src\\pages\\Art-of-the-American-West.astro",
+      "src\\pages\\authentic-cowboy-life.astro",
+      "src\\pages\\Blog\\10-oclock-staging.astro",
+      "src\\pages\\Blog\\armature-beneath-the-legend.astro",
+      "src\\pages\\Blog\\collecting-fine-art-photography-beginners-guide.astro",
+      "src\\pages\\Blog\\decor-art-vs-fine-art.astro",
+      "src\\pages\\Blog\\dust-or-desperation.astro",
+      "src\\pages\\Blog\\eye-of-the-hunt.astro",
+      "src\\pages\\Blog\\hearing-the-art.astro",
+      "src\\pages\\Blog\\high-ground-justice.astro",
+      "src\\pages\\Blog\\how-to-display-western-art-in-a-modern-home.astro",
+      "src\\pages\\Blog\\inevitable.astro",
+      "src\\pages\\Blog\\off-the-paper.astro",
+      "src\\pages\\Blog\\one-way-out.astro",
+      "src\\pages\\Blog\\paying-forward-through-story.astro",
+      "src\\pages\\Blog\\signs.astro",
+      "src\\pages\\Blog\\special-delivery.astro",
+      "src\\pages\\Blog\\what-makes-a-fine-art-print-worth-owning.astro",
+      "src\\pages\\Blog\\when-the-medium-disappears.astro",
+      "src\\pages\\Blog\\wood-prints-vs-paper-prints.astro",
+      "src\\pages\\Blog.astro",
+      "src\\pages\\Civil-War-Art.astro",
+      "src\\pages\\collections.astro",
+      "src\\pages\\Contact.astro",
+      "src\\pages\\Cowboy-Photography.astro",
+      "src\\pages\\Galleries\\Fine-Art-Photography\\Architecture.astro",
+      "src\\pages\\Galleries\\Fine-Art-Photography\\Landscapes\\By-Location\\International.astro",
+      "src\\pages\\Galleries\\Fine-Art-Photography\\Landscapes\\By-Location.astro",
+      "src\\pages\\Galleries\\Fine-Art-Photography\\Landscapes\\By-Theme.astro",
+      "src\\pages\\Galleries\\Fine-Art-Photography\\Landscapes.astro",
+      "src\\pages\\Galleries\\Fine-Art-Photography\\Miscellaneous.astro",
+      "src\\pages\\Galleries\\Fine-Art-Photography\\Portraits.astro",
+      "src\\pages\\Galleries\\Fine-Art-Photography\\Transportation.astro",
+      "src\\pages\\Galleries\\Fine-Art-Photography.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Civil-War-Portraits.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Roaring-20s-Portraits.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Western-Cowboy-Portraits\\Color\\_all-backup.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Western-Cowboy-Portraits.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Wild-West\\Native-Americans.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Wild-West\\Western-Narratives\\Black-White\\all-archived-pre-rollout.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Wild-West\\Western-Narratives\\Color\\all-archived-pre-rollout.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Wild-West\\Western-Narratives\\Color\\_all-backup.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Wild-West\\Western-Narratives.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Wild-West.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\WWII\\Machines.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\WWII\\Portraits.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\WWII\\War.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\WWII.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Facing-History.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Landscapes\\By-Location.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Landscapes\\By-Theme.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Landscapes.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Miscellaneous.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography\\Transportation.astro",
+      "src\\pages\\Galleries\\Painterly-Fine-Art-Photography.astro",
+      "src\\pages\\Historical-Western-Art\\index.astro",
+      "src\\pages\\index.astro",
+      "src\\pages\\Masters-of-American-Western-Art.astro",
+      "src\\pages\\Narrative-Western-Art\\index.astro",
+      "src\\pages\\News-Awards.astro",
+      "src\\pages\\One-Image-Movie\\index.astro",
+      "src\\pages\\Other\\Better-Mousetrap.astro",
+      "src\\pages\\Other\\Narrative-Art\\index.astro",
+      "src\\pages\\Other\\Narrative-Art\\[slug].astro",
+      "src\\pages\\Other\\Narrative-Vacuum.astro",
+      "src\\pages\\Other\\One-Image-Movie.astro",
+      "src\\pages\\Other\\Seeing\\the-unfinished-frame.astro",
+      "src\\pages\\Other\\Seeing\\what-the-west-forgot.astro",
+      "src\\pages\\Other\\Show\\Builder-Test-v3.astro",
+      "src\\pages\\Other\\Show\\index.astro",
+      "src\\pages\\Other\\Show\\Lore-and-Legacy-Chapter-1.astro",
+      "src\\pages\\Other\\Show\\Lore-and-Legacy-Chapter-2.astro",
+      "src\\pages\\Other\\Show\\Lore-and-Legacy-Chapter-3.astro",
+      "src\\pages\\Other\\Show\\Lore-and-Legacy-Show.astro",
+      "src\\pages\\Other\\Show\\Outlaws-and-Bandits.astro",
+      "src\\pages\\Other\\Show\\Sagebrush-Grit-and-Grace.astro",
+      "src\\pages\\Other\\Show\\Template\\show-template.astro",
+      "src\\pages\\Other\\Show\\Test-Show-6.astro",
+      "src\\pages\\Other\\Show\\Test-show-v5.astro",
+      "src\\pages\\Other\\Show\\Test-show-v7.astro",
+      "src\\pages\\Other\\Show\\The-Cost-of-the-Journey.astro",
+      "src\\pages\\Other\\Show\\Western-Living-History.astro",
+      "src\\pages\\Other\\Shows\\index.astro",
+      "src\\pages\\Other\\Stories\\Builder-Test-v3.astro",
+      "src\\pages\\Other\\Stories\\index.astro",
+      "src\\pages\\Other\\Stories\\Lore-and-Legacy-Chapter-1.astro",
+      "src\\pages\\Other\\Stories\\Lore-and-Legacy-Chapter-2.astro",
+      "src\\pages\\Other\\Stories\\Lore-and-Legacy-Chapter-3.astro",
+      "src\\pages\\Other\\Stories\\Lore-and-Legacy-Show.astro",
+      "src\\pages\\Other\\Stories\\Outlaws-and-Bandits.astro",
+      "src\\pages\\Other\\Stories\\Sagebrush-Grit-and-Grace.astro",
+      "src\\pages\\Other\\Stories\\Template\\show-template.astro",
+      "src\\pages\\Other\\Stories\\Test-Show-6.astro",
+      "src\\pages\\Other\\Stories\\Test-show-v5.astro",
+      "src\\pages\\Other\\Stories\\Test-show-v7.astro",
+      "src\\pages\\Other\\Stories\\The-Cost-of-the-Journey.astro",
+      "src\\pages\\Other\\Stories\\Western-Living-History.astro",
+      "src\\pages\\Other\\The-Story-Inside-the-Stone.astro",
+      "src\\pages\\Photography-in-Western-Art.astro",
+      "src\\pages\\Pictorialist-Photography.astro",
+      "src\\pages\\wayne-heim-western-fine-art-photography.astro",
+      "src\\pages\\Western-Fine-Art\\index.astro",
+      "src\\pages\\[...gallery]\\all.astro",
+      "src\\utils\\buildDirectImagePayload.js",
+      "src\\utils\\imageAltLookup.ts",
+      "src\\utils\\imageProxy.js"
+    ]
+  },
+  "redirectSimulation": [
+    {
+      "surface": "home",
+      "mobile": false,
+      "url": "https://www.k4studios.com/",
+      "status": 200,
+      "initial": {
+        "proxyElements": 21,
+        "visibleProxyElements": 12,
+        "decodedVisible": 12,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-ML26tVm/s/steam-engine-art-portrait-railroad-fine-art-photography.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ML26tVm/s/steam-engine-art-portrait-railroad-fine-art-photography.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-T6bD4w7/s/weathered-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-T6bD4w7/s/weathered-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 36,
+      "webpResponses": 36,
+      "responseTypes": [
+        "image/webp"
+      ],
+      "pageErrors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "requestSamples": [
+        "/img/i-7Mzzbvp/s/last-hand-wild-west.jpg",
+        "/img/i-7Mzzbvp/s.jpg",
+        "/img/i-7Mzzbvp/m.jpg",
+        "/img/i-7Mzzbvp/l.jpg",
+        "/img/i-g7SCMTD/s/the-pause-inside-the-weather-western-landscape-photography.jpg"
+      ]
+    },
+    {
+      "surface": "gallery-home",
+      "mobile": false,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "status": 200,
+      "initial": {
+        "proxyElements": 9,
+        "visibleProxyElements": 7,
+        "decodedVisible": 7,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 39,
+      "afterScroll": {
+        "proxyElements": 9,
+        "visibleProxyElements": 7,
+        "decodedVisible": 7,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          }
+        ]
+      },
+      "webpResponses": 39,
+      "responseTypes": [
+        "image/webp"
+      ],
+      "pageErrors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "requestSamples": [
+        "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+        "/img/i-ncFcHDM/s.jpg",
+        "/img/i-ncFcHDM/l.jpg",
+        "/img/i-k4b6c5b/s.jpg",
+        "/img/i-k4b6c5b/l.jpg"
+      ]
+    },
+    {
+      "surface": "all",
+      "mobile": false,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "status": 200,
+      "initial": {
+        "proxyElements": 235,
+        "visibleProxyElements": 30,
+        "decodedVisible": 30,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 432,
+            "srcset": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg 400w, /img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.jpg 720w"
+          },
+          {
+            "src": "/img/i-38H7pXm/s/vintage-16-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-38H7pXm/s/vintage-16-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-FrDFN7V/s/fine-art-steam-engine-photography-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-FrDFN7V/s/fine-art-steam-engine-photography-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 42,
+      "afterScroll": {
+        "proxyElements": 235,
+        "visibleProxyElements": 12,
+        "decodedVisible": 12,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 405,
+            "srcset": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg 400w, /img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.jpg 600w"
+          },
+          {
+            "src": "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "width": 405,
+            "srcset": "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg 400w, /img/i-k4b6c5b/m/what-remains-western-cowboy-portrait-art.jpg 600w"
+          },
+          {
+            "src": "/img/i-3SxncXS/s/the-keeper-of-old-winds-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-3SxncXS/s/the-keeper-of-old-winds-western-cowboy-portrait-art.jpg",
+            "width": 405,
+            "srcset": "/img/i-3SxncXS/s/the-keeper-of-old-winds-western-cowboy-portrait-art.jpg 400w, /img/i-3SxncXS/m/the-keeper-of-old-winds-western-cowboy-portrait-art.jpg 600w"
+          }
+        ]
+      },
+      "webpResponses": 54,
+      "responseTypes": [
+        "image/webp"
+      ],
+      "pageErrors": [],
+      "requestSamples": [
+        "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.jpg",
+        "/img/i-dMQWS6q/s/into-the-breach-wwii-reenactment-western-cowboy-portrait-art.jpg",
+        "/img/i-p8JdtJM/s/first-man-landing-wayne-heim-western-cowboy-portrait-art.jpg",
+        "/img/i-5FX3W9r/s/morning-joe-western-cowboy-portrait-art.jpg",
+        "/img/i-LCspRF4/s/day-in-review-western-cowboy-portrait-art.jpg"
+      ]
+    },
+    {
+      "surface": "chapter",
+      "mobile": false,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+      "status": 200,
+      "initial": {
+        "proxyElements": 2,
+        "visibleProxyElements": 1,
+        "decodedVisible": 1,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 4,
+      "navigation": {
+        "before": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "after": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b",
+        "images": {
+          "proxyElements": 2,
+          "visibleProxyElements": 1,
+          "decodedVisible": 1,
+          "brokenVisible": 0,
+          "sources": [
+            {
+              "src": "/img/i-k4b6c5b/what-remains-western-cowboy-portrait-art.jpg",
+              "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/what-remains-western-cowboy-portrait-art.jpg",
+              "width": 648,
+              "srcset": null
+            }
+          ]
+        }
+      },
+      "zoom": {
+        "proxyElements": 3,
+        "visibleProxyElements": 2,
+        "decodedVisible": 2,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-k4b6c5b/l.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/l.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-k4b6c5b/xl.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/xl.jpg",
+            "width": 648,
+            "srcset": null
+          }
+        ]
+      },
+      "webpResponses": 9,
+      "responseTypes": [
+        "image/webp"
+      ],
+      "pageErrors": [],
+      "requestSamples": [
+        "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+        "/img/i-ncFcHDM/l.jpg",
+        "/img/i-k4b6c5b/l.jpg",
+        "/img/i-k4b6c5b/what-remains-western-cowboy-portrait-art.jpg",
+        "/img/i-k4b6c5b/xl.jpg"
+      ]
+    },
+    {
+      "surface": "grid",
+      "mobile": false,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?view=grid",
+      "status": 200,
+      "initial": {
+        "proxyElements": 32,
+        "visibleProxyElements": 6,
+        "decodedVisible": 6,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/m/one-last-look-default.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/m/one-last-look-default.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-k4b6c5b/m/what-remains-default.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/m/what-remains-default.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-3SxncXS/m/the-keeper-of-old-winds-default.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-3SxncXS/m/the-keeper-of-old-winds-default.jpg",
+            "width": 648,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 65,
+      "webpResponses": 65,
+      "responseTypes": [
+        "image/webp"
+      ],
+      "pageErrors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "requestSamples": [
+        "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+        "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+        "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+        "/img/i-3SxncXS/s/the-keeper-of-old-winds-western-cowboy-portrait-art.jpg",
+        "/img/i-6xn5rMd/s/carved-in-stone-western-cowboy-portrait-art.jpg"
+      ]
+    },
+    {
+      "surface": "home",
+      "mobile": true,
+      "url": "https://www.k4studios.com/",
+      "status": 200,
+      "initial": {
+        "proxyElements": 29,
+        "visibleProxyElements": 13,
+        "decodedVisible": 13,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-67Qt8WM/s/held-close-native-american-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-67Qt8WM/s/held-close-native-american-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-8fp2dv2/s/waterfall-in-faroe-photography-by-wayne-heim-faroe-islands-landscape-photography.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-8fp2dv2/s/waterfall-in-faroe-photography-by-wayne-heim-faroe-islands-landscape-photography.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-nZbDC9C/s/held-by-memory-western-cowboy-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-nZbDC9C/s/held-by-memory-western-cowboy-art.jpg",
+            "width": 648,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 38,
+      "webpResponses": 38,
+      "responseTypes": [
+        "image/webp"
+      ],
+      "pageErrors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "requestSamples": [
+        "/img/i-5FX3W9r/s/morning-joe-wild-west.jpg",
+        "/img/i-7Mzzbvp/s/last-hand-wild-west.jpg",
+        "/img/i-7Mzzbvp/s.jpg",
+        "/img/i-7Mzzbvp/m.jpg",
+        "/img/i-7Mzzbvp/l.jpg"
+      ]
+    },
+    {
+      "surface": "gallery-home",
+      "mobile": true,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "status": 200,
+      "initial": {
+        "proxyElements": 9,
+        "visibleProxyElements": 1,
+        "decodedVisible": 1,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 39,
+      "afterScroll": {
+        "proxyElements": 9,
+        "visibleProxyElements": 7,
+        "decodedVisible": 7,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          }
+        ]
+      },
+      "webpResponses": 39,
+      "responseTypes": [
+        "image/webp"
+      ],
+      "pageErrors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "requestSamples": [
+        "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+        "/img/i-ncFcHDM/s.jpg",
+        "/img/i-ncFcHDM/l.jpg",
+        "/img/i-k4b6c5b/s.jpg",
+        "/img/i-k4b6c5b/l.jpg"
+      ]
+    },
+    {
+      "surface": "all",
+      "mobile": true,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "status": 200,
+      "initial": {
+        "proxyElements": 235,
+        "visibleProxyElements": 1,
+        "decodedVisible": 1,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 631,
+            "srcset": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg 400w, /img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.jpg 720w"
+          }
+        ]
+      },
+      "redirectedImages": 30,
+      "afterScroll": {
+        "proxyElements": 235,
+        "visibleProxyElements": 0,
+        "decodedVisible": 0,
+        "brokenVisible": 0,
+        "sources": []
+      },
+      "webpResponses": 35,
+      "responseTypes": [
+        "image/webp"
+      ],
+      "pageErrors": [],
+      "requestSamples": [
+        "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+        "/img/i-dMQWS6q/s/into-the-breach-wwii-reenactment-western-cowboy-portrait-art.jpg",
+        "/img/i-p8JdtJM/s/first-man-landing-wayne-heim-western-cowboy-portrait-art.jpg",
+        "/img/i-5FX3W9r/s/morning-joe-western-cowboy-portrait-art.jpg",
+        "/img/i-LCspRF4/s/day-in-review-western-cowboy-portrait-art.jpg"
+      ]
+    },
+    {
+      "surface": "chapter",
+      "mobile": true,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+      "status": 200,
+      "initial": {
+        "proxyElements": 2,
+        "visibleProxyElements": 1,
+        "decodedVisible": 1,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 648,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 4,
+      "navigation": {
+        "before": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "after": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b",
+        "images": {
+          "proxyElements": 2,
+          "visibleProxyElements": 1,
+          "decodedVisible": 1,
+          "brokenVisible": 0,
+          "sources": [
+            {
+              "src": "/img/i-k4b6c5b/what-remains-western-cowboy-portrait-art.jpg",
+              "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/what-remains-western-cowboy-portrait-art.jpg",
+              "width": 648,
+              "srcset": null
+            }
+          ]
+        }
+      },
+      "webpResponses": 5,
+      "responseTypes": [
+        "image/webp"
+      ],
+      "pageErrors": [],
+      "requestSamples": [
+        "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+        "/img/i-ncFcHDM/l.jpg",
+        "/img/i-k4b6c5b/l.jpg",
+        "/img/i-k4b6c5b/what-remains-western-cowboy-portrait-art.jpg"
+      ]
+    },
+    {
+      "surface": "grid",
+      "mobile": true,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?view=grid",
+      "status": 200,
+      "initial": {
+        "proxyElements": 16,
+        "visibleProxyElements": 2,
+        "decodedVisible": 2,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/m/one-last-look-default.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/m/one-last-look-default.jpg",
+            "width": 648,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-k4b6c5b/m/what-remains-default.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/m/what-remains-default.jpg",
+            "width": 648,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 49,
+      "webpResponses": 49,
+      "responseTypes": [
+        "image/webp"
+      ],
+      "pageErrors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "requestSamples": [
+        "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+        "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+        "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+        "/img/i-3SxncXS/s/the-keeper-of-old-winds-western-cowboy-portrait-art.jpg",
+        "/img/i-6xn5rMd/s/carved-in-stone-western-cowboy-portrait-art.jpg"
+      ]
+    }
+  ],
+  "mobileAllGridFollowup": [
+    {
+      "surface": "all",
+      "mobile": true,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "status": 200,
+      "initial": {
+        "proxyElements": 235,
+        "visibleProxyElements": 1,
+        "decodedVisible": 1,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 631,
+            "srcset": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg 400w, /img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.jpg 720w"
+          }
+        ]
+      },
+      "redirectedImages": 30,
+      "afterScroll": {
+        "proxyElements": 235,
+        "visibleProxyElements": 2,
+        "decodedVisible": 2,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 579,
+            "srcset": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg 400w, /img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.jpg 600w"
+          },
+          {
+            "src": "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "width": 579,
+            "srcset": "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg 400w, /img/i-k4b6c5b/m/what-remains-western-cowboy-portrait-art.jpg 600w"
+          }
+        ]
+      },
+      "webpResponses": 41,
+      "responseTypes": [
+        "image/webp"
+      ],
+      "pageErrors": [],
+      "requestSamples": [
+        "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+        "/img/i-dMQWS6q/s/into-the-breach-wwii-reenactment-western-cowboy-portrait-art.jpg",
+        "/img/i-p8JdtJM/s/first-man-landing-wayne-heim-western-cowboy-portrait-art.jpg",
+        "/img/i-5FX3W9r/s/morning-joe-western-cowboy-portrait-art.jpg",
+        "/img/i-LCspRF4/s/day-in-review-western-cowboy-portrait-art.jpg"
+      ]
+    }
+  ],
+  "normalDeliveryBaseline": [
+    {
+      "surface": "home",
+      "mobile": false,
+      "url": "https://www.k4studios.com/",
+      "status": 200,
+      "initial": {
+        "proxyElements": 21,
+        "visibleProxyElements": 12,
+        "decodedVisible": 12,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-Txh4c8k/s/loose-ends-cowboy-roping-skills-western-cowboy-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-Txh4c8k/s/loose-ends-cowboy-roping-skills-western-cowboy-art.jpg",
+            "width": 221,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-wFV22SQ/s/duty-at-the-desk-wwii-historical-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-wFV22SQ/s/duty-at-the-desk-wwii-historical-portrait-art.jpg",
+            "width": 195,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-zDcr5T3/s/standing-at-ease-native-american-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-zDcr5T3/s/standing-at-ease-native-american-portrait-art.jpg",
+            "width": 220,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 0,
+      "webpResponses": 0,
+      "responseTypes": [],
+      "pageErrors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "requestSamples": []
+    },
+    {
+      "surface": "gallery-home",
+      "mobile": false,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "status": 200,
+      "initial": {
+        "proxyElements": 9,
+        "visibleProxyElements": 7,
+        "decodedVisible": 7,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 576,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 225,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "width": 400,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 0,
+      "afterScroll": {
+        "proxyElements": 9,
+        "visibleProxyElements": 7,
+        "decodedVisible": 7,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 576,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 225,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "width": 400,
+            "srcset": null
+          }
+        ]
+      },
+      "webpResponses": 0,
+      "responseTypes": [],
+      "pageErrors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "requestSamples": []
+    },
+    {
+      "surface": "grid",
+      "mobile": false,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?view=grid",
+      "status": 200,
+      "initial": {
+        "proxyElements": 32,
+        "visibleProxyElements": 6,
+        "decodedVisible": 6,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/m/one-last-look-default.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/m/one-last-look-default.jpg",
+            "width": 450,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-k4b6c5b/m/what-remains-default.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/m/what-remains-default.jpg",
+            "width": 600,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-3SxncXS/m/the-keeper-of-old-winds-default.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-3SxncXS/m/the-keeper-of-old-winds-default.jpg",
+            "width": 600,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 0,
+      "webpResponses": 0,
+      "responseTypes": [],
+      "pageErrors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "requestSamples": []
+    },
+    {
+      "surface": "home",
+      "mobile": true,
+      "url": "https://www.k4studios.com/",
+      "status": 200,
+      "initial": {
+        "proxyElements": 29,
+        "visibleProxyElements": 13,
+        "decodedVisible": 13,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-c5K798H/s/meant-what-i-said-western-cowboy-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-c5K798H/s/meant-what-i-said-western-cowboy-art.jpg",
+            "width": 235,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-3R8rc7C/s/strasbourg-canal-at-sunset-fine-art-architecture-photography.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-3R8rc7C/s/strasbourg-canal-at-sunset-fine-art-architecture-photography.jpg",
+            "width": 399,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-rRdrQBg/s/above-the-divide-native-american-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-rRdrQBg/s/above-the-divide-native-american-portrait-art.jpg",
+            "width": 399,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 0,
+      "webpResponses": 0,
+      "responseTypes": [],
+      "pageErrors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "requestSamples": []
+    },
+    {
+      "surface": "gallery-home",
+      "mobile": true,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "status": 200,
+      "initial": {
+        "proxyElements": 9,
+        "visibleProxyElements": 1,
+        "decodedVisible": 1,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 576,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 0,
+      "afterScroll": {
+        "proxyElements": 9,
+        "visibleProxyElements": 7,
+        "decodedVisible": 7,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 576,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/s/one-last-look-western-cowboy-portrait-art.jpg",
+            "width": 225,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/s/what-remains-western-cowboy-portrait-art.jpg",
+            "width": 400,
+            "srcset": null
+          }
+        ]
+      },
+      "webpResponses": 0,
+      "responseTypes": [],
+      "pageErrors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "requestSamples": []
+    },
+    {
+      "surface": "grid",
+      "mobile": true,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?view=grid",
+      "status": 200,
+      "initial": {
+        "proxyElements": 16,
+        "visibleProxyElements": 2,
+        "decodedVisible": 2,
+        "brokenVisible": 0,
+        "sources": [
+          {
+            "src": "/img/i-ncFcHDM/m/one-last-look-default.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-ncFcHDM/m/one-last-look-default.jpg",
+            "width": 450,
+            "srcset": null
+          },
+          {
+            "src": "/img/i-k4b6c5b/m/what-remains-default.jpg",
+            "currentSrc": "https://www.k4studios.com/img/i-k4b6c5b/m/what-remains-default.jpg",
+            "width": 600,
+            "srcset": null
+          }
+        ]
+      },
+      "redirectedImages": 0,
+      "webpResponses": 0,
+      "responseTypes": [],
+      "pageErrors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "requestSamples": []
+    }
+  ]
+}

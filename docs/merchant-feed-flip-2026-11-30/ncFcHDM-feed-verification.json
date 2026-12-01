@@ -1,0 +1,47 @@
+{
+  "imageId": "i-ncFcHDM",
+  "replacementFeed": [
+    {
+      "id": "i-ncFcHDM-chronicle-11x17-cotton-rag",
+      "groupId": "i-ncFcHDM",
+      "series": "Chronicle Series",
+      "price": "500.00 USD"
+    },
+    {
+      "id": "i-ncFcHDM-chronicle-16x20-cotton-rag",
+      "groupId": "i-ncFcHDM",
+      "series": "Chronicle Series",
+      "price": "1100.00 USD"
+    },
+    {
+      "id": "i-ncFcHDM-chronicle-20x24-cotton-rag",
+      "groupId": "i-ncFcHDM",
+      "series": "Chronicle Series",
+      "price": "1500.00 USD"
+    },
+    {
+      "id": "i-ncFcHDM-legend-30x40-cotton-rag",
+      "groupId": "i-ncFcHDM",
+      "series": "Legend Series",
+      "price": "3800.00 USD"
+    },
+    {
+      "id": "i-ncFcHDM-legend-40x60-cotton-rag",
+      "groupId": "i-ncFcHDM",
+      "series": "Legend Series",
+      "price": "5000.00 USD"
+    },
+    {
+      "id": "i-Shpfdbm-engrained",
+      "groupId": "i-ncFcHDM",
+      "series": "Engrained Series",
+      "price": "3300.00 USD"
+    }
+  ],
+  "archivedCurrentFeed": [
+    {
+      "id": "i-ncFcHDM-sketch",
+      "price": "25.00 USD"
+    }
+  ]
+}

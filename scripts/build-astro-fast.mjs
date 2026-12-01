@@ -1,11 +1,19 @@
 import { spawnSync } from 'node:child_process';
 import os from 'node:os';
+import fs from 'node:fs';
+import {refreshImageEligibility} from './lib/image-eligibility.mjs';
+import {limitSSRRoutes} from './limit-ssr-routes.mjs';
+
+const eligibility = await refreshImageEligibility(process.cwd());
+console.log('[build:image-eligibility] '+JSON.stringify(eligibility));
 
 const npxCmd = process.platform === 'win32' ? 'npx.cmd' : 'npx';
 const kwlinkBuildSeed = process.env.K4_KWLINK_BUILD_SEED || new Date().toISOString();
 
 const env = {
   ...process.env,
+  PUBLIC_IMAGE_R2_ENABLED: process.env.PUBLIC_IMAGE_R2_ENABLED
+    ?? String(JSON.parse(fs.readFileSync(new URL('../src/data/imageDeliveryReady.json', import.meta.url), 'utf8')).enabled === true),
   K4_KWLINK_BUILD_SEED: kwlinkBuildSeed,
   NODE_OPTIONS: process.env.NODE_OPTIONS || '--max-old-space-size=24576',
   UV_THREADPOOL_SIZE: process.env.UV_THREADPOOL_SIZE || String(Math.min(32, Math.max(4, os.cpus().length))),
@@ -28,4 +36,5 @@ if (result.error) {
   process.exit(1);
 }
 
+if (result.status === 0) await limitSSRRoutes();
 process.exit(result.status ?? 1);

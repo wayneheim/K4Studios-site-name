@@ -1245,3 +1245,6 @@ If downloads fail:
     };
   }
 };
+
+// Separate browsing, visitor actions, and administrative/transaction usage.
+exports.handler = require("../lib/function-budget.cjs").withFunctionBudget("copyrightRegistry", exports.handler);

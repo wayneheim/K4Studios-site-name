@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-11-30T08:50:35.393Z",
+  "id": "i-gd64pg2",
+  "rows": [
+    {
+      "slot": "s",
+      "details": {
+        "watermarked": false,
+        "width": 223,
+        "height": 300
+      },
+      "explicit": {
+        "watermarked": false,
+        "width": 223,
+        "height": 300
+      }
+    },
+    {
+      "slot": "m",
+      "details": {
+        "watermarked": false,
+        "width": 335,
+        "height": 450
+      },
+      "explicit": {
+        "watermarked": false,
+        "width": 335,
+        "height": 450
+      }
+    },
+    {
+      "slot": "l",
+      "details": {
+        "watermarked": true,
+        "width": 446,
+        "height": 600
+      },
+      "explicit": {
+        "watermarked": true,
+        "width": 446,
+        "height": 600
+      }
+    },
+    {
+      "slot": "xl",
+      "details": {
+        "watermarked": true,
+        "width": 571,
+        "height": 767
+      },
+      "explicit": {
+        "watermarked": true,
+        "width": 571,
+        "height": 767
+      }
+    },
+    {
+      "slot": "x2",
+      "details": null,
+      "explicit": {
+        "watermarked": true,
+        "width": 714,
+        "height": 960
+      }
+    }
+  ]
+}

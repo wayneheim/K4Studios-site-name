@@ -1,0 +1,1228 @@
+{
+  "checkedAt": "2026-11-30T23:12:04.218Z",
+  "passed": true,
+  "images": 171,
+  "pools": 9,
+  "brokenImageRemoved": true,
+  "removedIds": [
+    "i-rRdrQBg",
+    "i-7Mzzbvp",
+    "i-LmpRvHw",
+    "i-zDcr5T3",
+    "i-nWsP2r2",
+    "i-fdtLTbW",
+    "i-CGRD3jF",
+    "i-hD6jQZZ",
+    "i-7FwpMPD",
+    "i-LhVX3Qt",
+    "i-L9qJ9K3",
+    "i-vRh7JXz",
+    "i-DgSG4Ht",
+    "i-JNBbHjN",
+    "i-rH4MSZg",
+    "i-fsmXzLW",
+    "i-fszvgmq",
+    "i-thtMmjm",
+    "i-pDP765B"
+  ],
+  "fallbacks": [],
+  "rows": [
+    {
+      "pool": "westernCowboy",
+      "id": "i-4Hz6D7k",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-ncFcHDM",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-8NsWqJQ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-5s8Zkrb",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-k4b6c5b",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-xpv7z8j",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-RLZFsxp",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-nZbDC9C",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-Txh4c8k",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-LCspRF4",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-Z54nXZm",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-WfRwfpM",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-jcLJT4J",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-c5K798H",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-67Qt8WM",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-6z4gpF7",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-zTWQkqD",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-NgkC4Zt",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-T6bD4w7",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "westernCowboy",
+      "id": "i-RdsBKX8",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-834cDZ8",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-xhX479V",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-C5ZGjMH",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-GqDJLmF",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-9q7BrTt",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-pvFgTr4",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-vQXXDRJ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-N2LmzLK",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-TkBf43K",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-ShbbBcz",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-vT7SdKj",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-mDZn7Xx",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-DJKJkMb",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-dWHn77W",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-QbSdKQS",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-thK6pDc",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-5jfqH53",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-qSgZ7zD",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-HJ2ZRPj",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-4p3fBxJ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "civilWar",
+      "id": "i-qkhr8Nv",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-p8JdtJM",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-rBtrrtx",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-8QXD4Cq",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-sphS8CJ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-wdnJQwf",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-wp7KTps",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-F33M327",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-JnmQDPd",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-wRxHNc4",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-t6xx8Cq",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-fLNLCcT",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-XNN4GPQ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-74wg6VQ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-LkpNVPS",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-7wSnzbn",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-LMvspP9",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-qrSVhmS",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-wFV22SQ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "wwii",
+      "id": "i-xs6MWcM",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-8zkKqtg",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-KMhKvRb",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-7rWrmHq",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-MhMbDtL",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-WSh3Nqv",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-jRPgZj3",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-k9qB2jV",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-Dc7Xpdw",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-trPHqZK",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-NVz5zk2",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-VqxgW5k",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-DfS7sz2",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-9cZHdvB",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-zKXCVqN",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-zrVCpMP",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-rxnpqCQ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-W7rj9DJ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-qgJkNtv",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-tpvJWLm",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "roaring20s",
+      "id": "i-Pt7whDS",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-fgkX7Jn",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-wqJHvpV",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-GBTSWkW",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-7LZhFkc",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-G6gftd8",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-mSp9WgK",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-mfMVdnH",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-zXsjXwN",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-p5ghtLz",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-5BJh8BQ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-2M68L7c",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-FpmhtnM",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-Jstk9Gx",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-HP6hJm4",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-8sW4rf4",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-GmFFsFL",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-NkNwLM6",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-SNtZNVm",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-nqpGhhX",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-VzhZFL7",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-SfsCh3W",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyLandscapes",
+      "id": "i-zwwCqFz",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-mdDVM3R",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-cBxjW3V",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-QgkMVvX",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-2S2ZbzK",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-PZMQcjb",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-3FrzPRt",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-SPVGpxw",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-FrDFN7V",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-n6PjStj",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-7dRzH7F",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-n6ktVfH",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-rP2QhwJ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-PT5GqfP",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-Dqn5vGG",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-cgh854F",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-qQHjwDz",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-jwzQrKx",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-VJfbx5Z",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "painterlyTransportation",
+      "id": "i-ML26tVm",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-9nbhQs2",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-j4PxV9D",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-gr3rsVB",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-8tvnHvW",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-QfHn5BW",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-6Vj6H86",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-dT6fKnc",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-NQBsdSD",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-X2gSwwB",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-8fp2dv2",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-2N4ghBL",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-HG9sdF8",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-BZZRZwC",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-R6Zh32H",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-5vvB6PH",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-TVtxcrX",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-vGqmqRv",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-MW6s3bR",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-7VD9zVJ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-c8SFXzH",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalLandscapes",
+      "id": "i-SfChdG7",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-pwMVKTQ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-nFzhgqf",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-vbVkS8z",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-PfrKwt2",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-tqSQMQK",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-dTLMtz9",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-X88ZNb4",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-7PT9GwS",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-ghKSGpj",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-GGK9QtB",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-qXc8XpL",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-kPsZTTH",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-NjL3FKh",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-hQ6LXhh",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-Q347VzH",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-6gP4DrL",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-QFBWthj",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalTransportation",
+      "id": "i-t2FVBZ3",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalOther",
+      "id": "i-3R8rc7C",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalOther",
+      "id": "i-kdkL5WG",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalOther",
+      "id": "i-d9wMKtJ",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalOther",
+      "id": "i-DRBBHkV",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalOther",
+      "id": "i-QkG3vmv",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalOther",
+      "id": "i-VbsJ838",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalOther",
+      "id": "i-XV5CXk6",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalOther",
+      "id": "i-cGdLT5v",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalOther",
+      "id": "i-JxKNknz",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalOther",
+      "id": "i-dkBvtw9",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    },
+    {
+      "pool": "traditionalOther",
+      "id": "i-rQDRZP2",
+      "candidate": "m.webp",
+      "status": 200,
+      "type": "image/webp"
+    }
+  ]
+}

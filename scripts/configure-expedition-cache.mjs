@@ -1,0 +1,3 @@
+// Manual specification only. Never retrieve credentials or mutate cache rules.
+const spec={name:'K4 Expedition freshness',zone:'k4studios.com',location:'Caching > Cache Rules > Create rule',expression:'(http.host eq "expeditions-live.k4studios.com") or ((http.host eq "www.k4studios.com") and (starts_with(http.request.uri.path, "/Other/Expeditions") or starts_with(http.request.uri.path, "/__k4exp/")))',cacheEligibility:'Bypass cache',browserTTL:'Respect origin',otherSettings:'Leave unset',position:'Last',save:'Deploy',verification:'Cache-Control must retain max-age=0, s-maxage=60, must-revalidate'};
+console.log(JSON.stringify(spec,null,2));

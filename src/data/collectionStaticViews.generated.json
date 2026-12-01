@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "routes": {
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all.astro",
+      "themes": [
+        "cowboys-horses-b-w",
+        "cowboys-with-horses",
+        "sketches-of-legends"
+      ]
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all.astro",
+      "themes": [
+        "aces-smoke-whiskey",
+        "cowboys-and-horses",
+        "firelight-shadow",
+        "frontier-women",
+        "hardship-sorrow",
+        "law-outlaws",
+        "love-goodbye",
+        "na-narrative-color-images",
+        "sketches-of-legends",
+        "the-chaise",
+        "the-chase",
+        "whispering-reflection",
+        "women-of-the-west"
+      ]
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/all.astro",
+      "themes": [
+        "cowboys-horses-b-w",
+        "cowboys-with-horses",
+        "na-narrative-b-w-images"
+      ]
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all.astro",
+      "themes": [
+        "aces-smoke-whiskey",
+        "cowboys-and-horses",
+        "cowboys-with-horses",
+        "dust-thunder",
+        "firelight-shadow",
+        "frontier-women",
+        "hardship-sorrow",
+        "law-outlaws",
+        "love-goodbye",
+        "na-narrative-color-images",
+        "sketches-of-legends",
+        "the-chaise",
+        "the-chase",
+        "whispering-reflection",
+        "women-of-the-west"
+      ]
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all.astro",
+      "themes": [
+        "cowboys-horses-b-w",
+        "cowboys-with-horses",
+        "na-narrative-b-w-images"
+      ]
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all.astro",
+      "themes": [
+        "aces-smoke-whiskey",
+        "cowboys-and-horses",
+        "cowboys-with-horses",
+        "dust-thunder",
+        "firelight-shadow",
+        "frontier-women",
+        "hardship-sorrow",
+        "law-outlaws",
+        "love-goodbye",
+        "na-narrative-color-images",
+        "sketches-of-legends",
+        "the-chaise",
+        "the-chase",
+        "whispering-reflection",
+        "women-of-the-west"
+      ]
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/all.astro",
+      "themes": [
+        "tanks"
+      ]
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/South/Gallery/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/South/Gallery/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Sunsets/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Sunsets/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/all.astro",
+      "themes": []
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color/all.astro",
+      "themes": []
+    },
+    "/Other/K4-Select-Series/Engrained/Engrained-Series/all": {
+      "component": "/src/pages/Other/K4-Select-Series/Engrained/Engrained-Series/all.astro",
+      "themes": [
+        "lore-and-legacy"
+      ]
+    }
+  }
+}

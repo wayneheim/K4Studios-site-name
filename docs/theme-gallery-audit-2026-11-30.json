@@ -1,0 +1,265 @@
+{
+  "checkedAt": "2026-11-30T21:42:48.441Z",
+  "passed": true,
+  "themes": [
+    {
+      "name": "Cowboys and Horses",
+      "slug": "cowboys-and-horses",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?theme=cowboys-and-horses&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs"
+      ],
+      "assigned": 80,
+      "visible": 72,
+      "firstVisible": "i-7Mzzbvp",
+      "recordedCount": 80,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+      "recordedFirstPresent": true,
+      "passed": true
+    },
+    {
+      "name": "Cowboys & Horses B/W",
+      "slug": "cowboys-horses-b-w",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White?theme=cowboys-horses-b-w&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs",
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs"
+      ],
+      "assigned": 15,
+      "visible": 15,
+      "firstVisible": "i-kxnK2MM",
+      "recordedCount": 15,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White",
+      "recordedFirstPresent": true,
+      "passed": true
+    },
+    {
+      "name": "Tanks",
+      "slug": "tanks",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color?theme=tanks&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color.mjs"
+      ],
+      "assigned": 19,
+      "visible": 19,
+      "firstVisible": "i-pd3hvNk",
+      "recordedCount": 19,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color",
+      "recordedFirstPresent": true,
+      "passed": true
+    },
+    {
+      "name": "Hardship & Sorrow",
+      "slug": "hardship-sorrow",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?theme=hardship-sorrow&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs"
+      ],
+      "assigned": 18,
+      "visible": 17,
+      "firstVisible": "i-k4b6c5b",
+      "recordedCount": 50,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "recordedFirstPresent": false,
+      "passed": true
+    },
+    {
+      "name": "Frontier Women",
+      "slug": "frontier-women",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?theme=frontier-women&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs"
+      ],
+      "assigned": 41,
+      "visible": 40,
+      "firstVisible": "i-6Ffpw9t",
+      "recordedCount": 114,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "recordedFirstPresent": false,
+      "passed": true
+    },
+    {
+      "name": "Law & Outlaws",
+      "slug": "law-outlaws",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?theme=law-outlaws&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs"
+      ],
+      "assigned": 29,
+      "visible": 28,
+      "firstVisible": "i-Dw6Z8ff",
+      "recordedCount": 89,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "recordedFirstPresent": false,
+      "passed": true
+    },
+    {
+      "name": "Dust & Thunder",
+      "slug": "dust-thunder",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color?theme=dust-thunder&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs"
+      ],
+      "assigned": 33,
+      "visible": 28,
+      "firstVisible": "i-KVxkXrV",
+      "recordedCount": 33,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+      "recordedFirstPresent": true,
+      "passed": true
+    },
+    {
+      "name": "Firelight & Shadow",
+      "slug": "firelight-shadow",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?theme=firelight-shadow&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs"
+      ],
+      "assigned": 19,
+      "visible": 18,
+      "firstVisible": "i-pcP7hcf",
+      "recordedCount": 88,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "recordedFirstPresent": false,
+      "passed": true
+    },
+    {
+      "name": "Sketches of Legends",
+      "slug": "sketches-of-legends",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?theme=sketches-of-legends&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs"
+      ],
+      "assigned": 112,
+      "visible": 102,
+      "firstVisible": "i-ncFcHDM",
+      "recordedCount": 146,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "recordedFirstPresent": true,
+      "passed": true
+    },
+    {
+      "name": "Whispering & Reflection",
+      "slug": "whispering-reflection",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?theme=whispering-reflection&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs"
+      ],
+      "assigned": 51,
+      "visible": 49,
+      "firstVisible": "i-3SxncXS",
+      "recordedCount": 115,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "recordedFirstPresent": false,
+      "passed": true
+    },
+    {
+      "name": "Aces, Smoke & Whiskey",
+      "slug": "aces-smoke-whiskey",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?theme=aces-smoke-whiskey&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs"
+      ],
+      "assigned": 18,
+      "visible": 17,
+      "firstVisible": "i-8zFZ3jn",
+      "recordedCount": 47,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "recordedFirstPresent": false,
+      "passed": true
+    },
+    {
+      "name": "Love & Goodbye",
+      "slug": "love-goodbye",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?theme=love-goodbye&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs"
+      ],
+      "assigned": 13,
+      "visible": 13,
+      "firstVisible": "i-pcP7hcf",
+      "recordedCount": 59,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "recordedFirstPresent": false,
+      "passed": true
+    },
+    {
+      "name": "The Chase",
+      "slug": "the-chase",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color?theme=the-chase&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs"
+      ],
+      "assigned": 21,
+      "visible": 18,
+      "firstVisible": "i-v4vRSb8",
+      "recordedCount": 21,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+      "recordedFirstPresent": true,
+      "passed": true
+    },
+    {
+      "name": "Lore & Legacy",
+      "slug": "lore-and-legacy",
+      "dataset": "src/data/Other/K4-Select-Series/Engrained/Engrained-Series.mjs",
+      "url": "/Other/K4-Select-Series/Engrained/Engrained-Series?theme=lore-and-legacy&view=grid",
+      "datasets": [
+        "src/data/Other/K4-Select-Series/Engrained/Engrained-Series.mjs"
+      ],
+      "assigned": 33,
+      "visible": 33,
+      "firstVisible": "i-rxQn29x",
+      "recordedCount": 32,
+      "firstVisibleGallery": "/Other/K4-Select-Series/Engrained/Engrained-Series",
+      "recordedFirstPresent": true,
+      "passed": true
+    },
+    {
+      "name": "NA Narrative Color Images",
+      "slug": "na-narrative-color-images",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color?theme=na-narrative-color-images&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs"
+      ],
+      "assigned": 57,
+      "visible": 51,
+      "firstVisible": "i-7hD9CCh",
+      "recordedCount": 67,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+      "recordedFirstPresent": true,
+      "passed": true
+    },
+    {
+      "name": "NA Narrative B/W Images",
+      "slug": "na-narrative-b-w-images",
+      "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+      "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White?theme=na-narrative-b-w-images&view=grid",
+      "datasets": [
+        "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs"
+      ],
+      "assigned": 15,
+      "visible": 15,
+      "firstVisible": "i-7vSccct",
+      "recordedCount": 15,
+      "firstVisibleGallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White",
+      "recordedFirstPresent": true,
+      "passed": true
+    }
+  ]
+}

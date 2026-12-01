@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-11-30T20:46:49.696Z",
+  "status": 200,
+  "imagesBindingAvailable": true,
+  "info": {
+    "info": {
+      "fileSize": 125842,
+      "width": 576,
+      "height": 768,
+      "format": "image/jpeg"
+    },
+    "transforms": 0
+  },
+  "transformationsUsed": 0,
+  "productionChanged": false
+}

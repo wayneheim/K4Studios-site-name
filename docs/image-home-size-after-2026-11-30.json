@@ -1,0 +1,1651 @@
+{
+  "checkedAt": "2026-11-30T06:51:12.641Z",
+  "origin": "http://127.0.0.1:4322",
+  "hostedFunctionInvocations": 0,
+  "results": [
+    {
+      "config": {
+        "width": 1350,
+        "height": 900,
+        "dpr": 1
+      },
+      "counts": {
+        "m": 53,
+        "s": 3
+      },
+      "requests": [
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-zwwCqFz/m/evening-without-witness-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-wSSQBMx/m/faroe-coast-6-black-and-white-photography-by-wayne-heim-faroe-islands-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-cqrzRwc/m/hay-fever-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-VJfbx5Z/m/fantastic-places-international-across-borders-in-canada-western-canadian-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-mTV4SXC/m/stairs-to-the-lighthouse-photography-by-wayne-heim-newfoundland-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-K6mDKMn/m/reserved-judgment-roaring-20s-portrait-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-5FX3W9r/s.webp",
+          "slot": "s",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-zTWQkqD/m/the-devil-comes-in-daylight-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-3R8rc7C/m/strasbourg-canal-at-sunset-fine-art-architecture-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-c5K798H/m/meant-what-i-said-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-GGK9QtB/m/iron-will-railway-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-qrSVhmS/m/thunder-answered-wwii-military-vehicle-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-zTWQkqD/m/the-devil-comes-in-daylight-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-3R8rc7C/m/strasbourg-canal-at-sunset-fine-art-architecture-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-c5K798H/m/meant-what-i-said-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-GGK9QtB/m/iron-will-railway-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-qrSVhmS/m/thunder-answered-wwii-military-vehicle-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-zTWQkqD/m/the-devil-comes-in-daylight-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-3R8rc7C/m/strasbourg-canal-at-sunset-fine-art-architecture-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-c5K798H/m/meant-what-i-said-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-GGK9QtB/m/iron-will-railway-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-qrSVhmS/m/thunder-answered-wwii-military-vehicle-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-5FX3W9r/s/morning-joe-wild-west.webp",
+          "slot": "s",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-zwwCqFz/m/evening-without-witness-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-wSSQBMx/m/faroe-coast-6-black-and-white-photography-by-wayne-heim-faroe-islands-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-cqrzRwc/m/hay-fever-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-VJfbx5Z/m/fantastic-places-international-across-borders-in-canada-western-canadian-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-mTV4SXC/m/stairs-to-the-lighthouse-photography-by-wayne-heim-newfoundland-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-K6mDKMn/m/reserved-judgment-roaring-20s-portrait-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-zTWQkqD/m/the-devil-comes-in-daylight-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-3R8rc7C/m/strasbourg-canal-at-sunset-fine-art-architecture-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-c5K798H/m/meant-what-i-said-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-GGK9QtB/m/iron-will-railway-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-qrSVhmS/m/thunder-answered-wwii-military-vehicle-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-zTWQkqD/m/the-devil-comes-in-daylight-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-3R8rc7C/m/strasbourg-canal-at-sunset-fine-art-architecture-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-c5K798H/m/meant-what-i-said-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-GGK9QtB/m/iron-will-railway-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-qrSVhmS/m/thunder-answered-wwii-military-vehicle-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-5FX3W9r/s/morning-joe-wild-west.webp",
+          "slot": "s",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-zwwCqFz/m/evening-without-witness-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-wSSQBMx/m/faroe-coast-6-black-and-white-photography-by-wayne-heim-faroe-islands-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-cqrzRwc/m/hay-fever-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-VJfbx5Z/m/fantastic-places-international-across-borders-in-canada-western-canadian-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-mTV4SXC/m/stairs-to-the-lighthouse-photography-by-wayne-heim-newfoundland-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-K6mDKMn/m/reserved-judgment-roaring-20s-portrait-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        }
+      ],
+      "images": [
+        {
+          "src": "http://127.0.0.1:4322/img/i-zTWQkqD/m/the-devil-comes-in-daylight-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-zTWQkqD/m/the-devil-comes-in-daylight-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-3R8rc7C/m/strasbourg-canal-at-sunset-fine-art-architecture-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-3R8rc7C/m/strasbourg-canal-at-sunset-fine-art-architecture-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-c5K798H/m/meant-what-i-said-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-c5K798H/m/meant-what-i-said-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-GGK9QtB/m/iron-will-railway-fine-art-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-GGK9QtB/m/iron-will-railway-fine-art-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-qrSVhmS/m/thunder-answered-wwii-military-vehicle-art.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-qrSVhmS/m/thunder-answered-wwii-military-vehicle-art.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-zTWQkqD/m/the-devil-comes-in-daylight-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-zTWQkqD/m/the-devil-comes-in-daylight-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-3R8rc7C/m/strasbourg-canal-at-sunset-fine-art-architecture-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-3R8rc7C/m/strasbourg-canal-at-sunset-fine-art-architecture-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-c5K798H/m/meant-what-i-said-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-c5K798H/m/meant-what-i-said-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-GGK9QtB/m/iron-will-railway-fine-art-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-GGK9QtB/m/iron-will-railway-fine-art-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 260,
+          "height": 390,
+          "loaded": false
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-qrSVhmS/m/thunder-answered-wwii-military-vehicle-art.jpg",
+          "currentSrc": "",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 260,
+          "height": 390,
+          "loaded": false
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-5FX3W9r/s/morning-joe-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "",
+          "srcset": "",
+          "sizes": "",
+          "class": "tombstone-img",
+          "consumer": "other",
+          "width": 0,
+          "height": 0,
+          "loaded": false
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "(max-width: 768px) 100vw, 320px",
+          "class": "fc-image fc-image--base",
+          "consumer": "featured",
+          "width": 0,
+          "height": 0,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "(max-width: 768px) 100vw, 320px",
+          "class": "fc-image fc-image--base",
+          "consumer": "featured",
+          "width": 271.625,
+          "height": 169.765625,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-zwwCqFz/m/evening-without-witness-western-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-zwwCqFz/m/evening-without-witness-western-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "consumer": "sidebar",
+          "width": 260,
+          "height": 179.828125,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-wSSQBMx/m/faroe-coast-6-black-and-white-photography-by-wayne-heim-faroe-islands-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-wSSQBMx/m/faroe-coast-6-black-and-white-photography-by-wayne-heim-faroe-islands-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "consumer": "sidebar",
+          "width": 260,
+          "height": 179.828125,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-cqrzRwc/m/hay-fever-western-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-cqrzRwc/m/hay-fever-western-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "consumer": "sidebar",
+          "width": 260,
+          "height": 179.828125,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-VJfbx5Z/m/fantastic-places-international-across-borders-in-canada-western-canadian-western-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-VJfbx5Z/m/fantastic-places-international-across-borders-in-canada-western-canadian-western-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "consumer": "sidebar",
+          "width": 260,
+          "height": 179.828125,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-mTV4SXC/m/stairs-to-the-lighthouse-photography-by-wayne-heim-newfoundland-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-mTV4SXC/m/stairs-to-the-lighthouse-photography-by-wayne-heim-newfoundland-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "consumer": "sidebar",
+          "width": 260,
+          "height": 179.828125,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-K6mDKMn/m/reserved-judgment-roaring-20s-portrait-art.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-K6mDKMn/m/reserved-judgment-roaring-20s-portrait-art.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "consumer": "sidebar",
+          "width": 260,
+          "height": 179.828125,
+          "loaded": true
+        }
+      ],
+      "errors": [],
+      "blocked": 9,
+      "fixture": "synthetic JPEG/WebP images; URL/selection checks, not artwork byte savings"
+    },
+    {
+      "config": {
+        "width": 1350,
+        "height": 900,
+        "dpr": 2
+      },
+      "counts": {
+        "m": 53,
+        "s": 3
+      },
+      "requests": [
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-5FX3W9r/s.webp",
+          "slot": "s",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-ZsFmtdj/m/home-on-the-range-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-P3gPGJW/m/wartime-portraits-portrait-wwii-historical-portrait-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-WD9ZmGH/m/keeping-the-peace-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-kQfftQ2/m/pinkerton-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-jKj7pq5/m/reenactment-portraits-historic-reenactor-prints-historical-reenactment-portrait-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-s5wsLGN/m/historic-reenactor-prints-in-fine-art-historical-reenactment-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-8tvnHvW/m/traditional-southern-landscape-photography-in-fine-art-southern-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-nZbDC9C/m/held-by-memory-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-n6ktVfH/m/the-essence-of-vintage-train-photography-for-man-cave-railroad-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-DRBBHkV/m/support-fine-art-architecture-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-8tvnHvW/m/traditional-southern-landscape-photography-in-fine-art-southern-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-nZbDC9C/m/held-by-memory-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-n6ktVfH/m/the-essence-of-vintage-train-photography-for-man-cave-railroad-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-DRBBHkV/m/support-fine-art-architecture-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-8tvnHvW/m/traditional-southern-landscape-photography-in-fine-art-southern-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-nZbDC9C/m/held-by-memory-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-n6ktVfH/m/the-essence-of-vintage-train-photography-for-man-cave-railroad-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-DRBBHkV/m/support-fine-art-architecture-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-5FX3W9r/s/morning-joe-wild-west.webp",
+          "slot": "s",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-ZsFmtdj/m/home-on-the-range-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-P3gPGJW/m/wartime-portraits-portrait-wwii-historical-portrait-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-WD9ZmGH/m/keeping-the-peace-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-kQfftQ2/m/pinkerton-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-jKj7pq5/m/reenactment-portraits-historic-reenactor-prints-historical-reenactment-portrait-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-s5wsLGN/m/historic-reenactor-prints-in-fine-art-historical-reenactment-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-8tvnHvW/m/traditional-southern-landscape-photography-in-fine-art-southern-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-nZbDC9C/m/held-by-memory-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-n6ktVfH/m/the-essence-of-vintage-train-photography-for-man-cave-railroad-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-DRBBHkV/m/support-fine-art-architecture-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-8tvnHvW/m/traditional-southern-landscape-photography-in-fine-art-southern-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-nZbDC9C/m/held-by-memory-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-n6ktVfH/m/the-essence-of-vintage-train-photography-for-man-cave-railroad-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-DRBBHkV/m/support-fine-art-architecture-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-5FX3W9r/s/morning-joe-wild-west.webp",
+          "slot": "s",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-ZsFmtdj/m/home-on-the-range-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-P3gPGJW/m/wartime-portraits-portrait-wwii-historical-portrait-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-WD9ZmGH/m/keeping-the-peace-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-kQfftQ2/m/pinkerton-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-jKj7pq5/m/reenactment-portraits-historic-reenactor-prints-historical-reenactment-portrait-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-s5wsLGN/m/historic-reenactor-prints-in-fine-art-historical-reenactment-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        }
+      ],
+      "images": [
+        {
+          "src": "http://127.0.0.1:4322/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-8tvnHvW/m/traditional-southern-landscape-photography-in-fine-art-southern-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-8tvnHvW/m/traditional-southern-landscape-photography-in-fine-art-southern-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-nZbDC9C/m/held-by-memory-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-nZbDC9C/m/held-by-memory-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-n6ktVfH/m/the-essence-of-vintage-train-photography-for-man-cave-railroad-fine-art-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-n6ktVfH/m/the-essence-of-vintage-train-photography-for-man-cave-railroad-fine-art-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-DRBBHkV/m/support-fine-art-architecture-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-DRBBHkV/m/support-fine-art-architecture-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-8tvnHvW/m/traditional-southern-landscape-photography-in-fine-art-southern-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-8tvnHvW/m/traditional-southern-landscape-photography-in-fine-art-southern-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 591.84375,
+          "height": 390,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-nZbDC9C/m/held-by-memory-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 260,
+          "height": 390,
+          "loaded": false
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-n6ktVfH/m/the-essence-of-vintage-train-photography-for-man-cave-railroad-fine-art-photography.jpg",
+          "currentSrc": "",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 260,
+          "height": 390,
+          "loaded": false
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 260,
+          "height": 390,
+          "loaded": false
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-DRBBHkV/m/support-fine-art-architecture-photography.jpg",
+          "currentSrc": "",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 260,
+          "height": 390,
+          "loaded": false
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-5FX3W9r/s/morning-joe-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "",
+          "srcset": "",
+          "sizes": "",
+          "class": "tombstone-img",
+          "consumer": "other",
+          "width": 0,
+          "height": 0,
+          "loaded": false
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "(max-width: 768px) 100vw, 320px",
+          "class": "fc-image fc-image--base",
+          "consumer": "featured",
+          "width": 0,
+          "height": 0,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "(max-width: 768px) 100vw, 320px",
+          "class": "fc-image fc-image--base",
+          "consumer": "featured",
+          "width": 271.625,
+          "height": 169.765625,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-ZsFmtdj/m/home-on-the-range-western-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-ZsFmtdj/m/home-on-the-range-western-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "consumer": "sidebar",
+          "width": 260,
+          "height": 179.828125,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-P3gPGJW/m/wartime-portraits-portrait-wwii-historical-portrait-art.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-P3gPGJW/m/wartime-portraits-portrait-wwii-historical-portrait-art.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "consumer": "sidebar",
+          "width": 260,
+          "height": 179.828125,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-WD9ZmGH/m/keeping-the-peace-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-WD9ZmGH/m/keeping-the-peace-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "consumer": "sidebar",
+          "width": 260,
+          "height": 179.828125,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-kQfftQ2/m/pinkerton-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-kQfftQ2/m/pinkerton-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "consumer": "sidebar",
+          "width": 260,
+          "height": 179.828125,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-jKj7pq5/m/reenactment-portraits-historic-reenactor-prints-historical-reenactment-portrait-art.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-jKj7pq5/m/reenactment-portraits-historic-reenactor-prints-historical-reenactment-portrait-art.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "consumer": "sidebar",
+          "width": 260,
+          "height": 179.828125,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-s5wsLGN/m/historic-reenactor-prints-in-fine-art-historical-reenactment-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-s5wsLGN/m/historic-reenactor-prints-in-fine-art-historical-reenactment-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "consumer": "sidebar",
+          "width": 260,
+          "height": 179.828125,
+          "loaded": true
+        }
+      ],
+      "errors": [],
+      "blocked": 9,
+      "fixture": "synthetic JPEG/WebP images; URL/selection checks, not artwork byte savings"
+    },
+    {
+      "config": {
+        "width": 390,
+        "height": 844,
+        "dpr": 3
+      },
+      "counts": {
+        "s": 4,
+        "m": 59
+      },
+      "requests": [
+        {
+          "path": "/img/i-5FX3W9r/s/morning-joe-wild-west.webp",
+          "slot": "s",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-TtXPkVK/m/cookie-break-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-5FX3W9r/s.webp",
+          "slot": "s",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-L9qJ9K3/m/7094-locomotive-railroad-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-6z4gpF7/m/a-sheriff-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7VD9zVJ/m/venice-canal-photography-by-wayne-heim-boat-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-4Hz6D7k/m/carried-forward-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-xs6MWcM/m/french-resistance-photography-by-wayne-heim-wwii-battle-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-L9qJ9K3/m/7094-locomotive-railroad-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-6z4gpF7/m/a-sheriff-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7VD9zVJ/m/venice-canal-photography-by-wayne-heim-boat-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-4Hz6D7k/m/carried-forward-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-xs6MWcM/m/french-resistance-photography-by-wayne-heim-wwii-battle-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-L9qJ9K3/m/7094-locomotive-railroad-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-6z4gpF7/m/a-sheriff-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7VD9zVJ/m/venice-canal-photography-by-wayne-heim-boat-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-4Hz6D7k/m/carried-forward-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-xs6MWcM/m/french-resistance-photography-by-wayne-heim-wwii-battle-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-5FX3W9r/s/morning-joe-wild-west.webp",
+          "slot": "s",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-TtXPkVK/m/cookie-break-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-Hk9TrCX/m/what-the-river-couldn-t-take-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-8qwrBSd/m/windy-iceland-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-HqpbFxF/m/capturing-fantastic-places-in-iceland-iceland-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-NHPCPhP/m/carved-slowly-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-BJWt4zd/m/still-enough-to-hear-it-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-NkNwLM6/m/hidden-falls-southern-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-QFBWthj/m/going-away-photograohy-by-wayne-heim-aviation-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-L9qJ9K3/m/7094-locomotive-railroad-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-6z4gpF7/m/a-sheriff-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7VD9zVJ/m/venice-canal-photography-by-wayne-heim-boat-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-4Hz6D7k/m/carried-forward-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-xs6MWcM/m/french-resistance-photography-by-wayne-heim-wwii-battle-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-L9qJ9K3/m/7094-locomotive-railroad-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-6z4gpF7/m/a-sheriff-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7VD9zVJ/m/venice-canal-photography-by-wayne-heim-boat-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-4Hz6D7k/m/carried-forward-native-american-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-xs6MWcM/m/french-resistance-photography-by-wayne-heim-wwii-battle-art.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-5FX3W9r/s/morning-joe-wild-west.webp",
+          "slot": "s",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-TtXPkVK/m/cookie-break-western-cowboy-portrait-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-Hk9TrCX/m/what-the-river-couldn-t-take-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-8qwrBSd/m/windy-iceland-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-HqpbFxF/m/capturing-fantastic-places-in-iceland-iceland-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-NHPCPhP/m/carved-slowly-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-BJWt4zd/m/still-enough-to-hear-it-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-NkNwLM6/m/hidden-falls-southern-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-QFBWthj/m/going-away-photograohy-by-wayne-heim-aviation-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-7Mzzbvp/m/last-hand-wild-west.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-Hk9TrCX/m/what-the-river-couldn-t-take-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-8qwrBSd/m/windy-iceland-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-HqpbFxF/m/capturing-fantastic-places-in-iceland-iceland-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-NHPCPhP/m/carved-slowly-western-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-BJWt4zd/m/still-enough-to-hear-it-western-cowboy-art.webp",
+          "slot": "m",
+          "format": "webp"
+        },
+        {
+          "path": "/img/i-NkNwLM6/m/hidden-falls-southern-landscape-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        },
+        {
+          "path": "/img/i-QFBWthj/m/going-away-photograohy-by-wayne-heim-aviation-fine-art-photography.jpg",
+          "slot": "m",
+          "format": "jpg"
+        }
+      ],
+      "images": [
+        {
+          "src": "http://127.0.0.1:4322/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 317.15625,
+          "height": 200,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-L9qJ9K3/m/7094-locomotive-railroad-fine-art-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-L9qJ9K3/m/7094-locomotive-railroad-fine-art-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 317.15625,
+          "height": 200,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-6z4gpF7/m/a-sheriff-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-6z4gpF7/m/a-sheriff-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 317.15625,
+          "height": 200,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-7VD9zVJ/m/venice-canal-photography-by-wayne-heim-boat-fine-art-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-7VD9zVJ/m/venice-canal-photography-by-wayne-heim-boat-fine-art-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 317.15625,
+          "height": 200,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-4Hz6D7k/m/carried-forward-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-4Hz6D7k/m/carried-forward-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 317.15625,
+          "height": 200,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-xs6MWcM/m/french-resistance-photography-by-wayne-heim-wwii-battle-art.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-xs6MWcM/m/french-resistance-photography-by-wayne-heim-wwii-battle-art.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 317.15625,
+          "height": 200,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-LmpRvHw/m/watching-the-high-ground-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 317.15625,
+          "height": 200,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-L9qJ9K3/m/7094-locomotive-railroad-fine-art-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-L9qJ9K3/m/7094-locomotive-railroad-fine-art-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 317.15625,
+          "height": 200,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-6z4gpF7/m/a-sheriff-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-6z4gpF7/m/a-sheriff-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 317.15625,
+          "height": 200,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-7VD9zVJ/m/venice-canal-photography-by-wayne-heim-boat-fine-art-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-7VD9zVJ/m/venice-canal-photography-by-wayne-heim-boat-fine-art-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 317.15625,
+          "height": 200,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-4Hz6D7k/m/carried-forward-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-4Hz6D7k/m/carried-forward-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 317.15625,
+          "height": 200,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-xs6MWcM/m/french-resistance-photography-by-wayne-heim-wwii-battle-art.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-xs6MWcM/m/french-resistance-photography-by-wayne-heim-wwii-battle-art.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "consumer": "carousel",
+          "width": 317.15625,
+          "height": 200,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-5FX3W9r/s/morning-joe-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-5FX3W9r/s/morning-joe-wild-west.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "tombstone-img",
+          "consumer": "other",
+          "width": 128.75999450683594,
+          "height": 147.39697265625,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "(max-width: 768px) 100vw, 320px",
+          "class": "fc-image fc-image--base",
+          "consumer": "featured",
+          "width": 273.421875,
+          "height": 170.875,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-TtXPkVK/m/cookie-break-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-TtXPkVK/m/cookie-break-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "mobile-inline-img",
+          "consumer": "mobile-story",
+          "width": 280,
+          "height": 350,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-Hk9TrCX/m/what-the-river-couldn-t-take-western-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-Hk9TrCX/m/what-the-river-couldn-t-take-western-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "mobile-inline-img",
+          "consumer": "mobile-story",
+          "width": 280,
+          "height": 350,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-8qwrBSd/m/windy-iceland-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-8qwrBSd/m/windy-iceland-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "mobile-inline-img",
+          "consumer": "mobile-story",
+          "width": 280,
+          "height": 350,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-HqpbFxF/m/capturing-fantastic-places-in-iceland-iceland-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-HqpbFxF/m/capturing-fantastic-places-in-iceland-iceland-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "mobile-inline-img",
+          "consumer": "mobile-story",
+          "width": 280,
+          "height": 350,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-NHPCPhP/m/carved-slowly-western-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-NHPCPhP/m/carved-slowly-western-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "mobile-inline-img",
+          "consumer": "mobile-story",
+          "width": 280,
+          "height": 350,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-BJWt4zd/m/still-enough-to-hear-it-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-BJWt4zd/m/still-enough-to-hear-it-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "mobile-inline-img",
+          "consumer": "mobile-story",
+          "width": 280,
+          "height": 350,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-NkNwLM6/m/hidden-falls-southern-landscape-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-NkNwLM6/m/hidden-falls-southern-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "mobile-inline-img",
+          "consumer": "mobile-story",
+          "width": 280,
+          "height": 350,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-QFBWthj/m/going-away-photograohy-by-wayne-heim-aviation-fine-art-photography.jpg",
+          "currentSrc": "http://127.0.0.1:4322/img/i-QFBWthj/m/going-away-photograohy-by-wayne-heim-aviation-fine-art-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "mobile-inline-img",
+          "consumer": "mobile-story",
+          "width": 280,
+          "height": 350,
+          "loaded": true
+        },
+        {
+          "src": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "http://127.0.0.1:4322/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "(max-width: 768px) 100vw, 320px",
+          "class": "fc-image fc-image--base",
+          "consumer": "featured",
+          "width": 0,
+          "height": 0,
+          "loaded": true
+        }
+      ],
+      "errors": [],
+      "blocked": 9,
+      "fixture": "synthetic JPEG/WebP images; URL/selection checks, not artwork byte savings"
+    }
+  ]
+}

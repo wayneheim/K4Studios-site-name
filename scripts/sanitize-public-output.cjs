@@ -105,7 +105,7 @@ function findCandidatesWithRipgrep(targetDirs) {
 }
 
 let changedFiles = 0;
-const candidates = findCandidatesWithRipgrep(TARGET_DIRS);
+const candidates = process.argv.includes('--walk') ? null : findCandidatesWithRipgrep(TARGET_DIRS);
 
 if (candidates) {
   for (const filePath of candidates) {

@@ -61,7 +61,7 @@ export const seriesStory = [
     subhead: "⌘ The Chronicle Series — Where the Story Settles",
     paragraphs: [
       seriesPrices('chronicle'),
-      `Editions defined by size. When both sizes are offered: ${getEditionSummary('chronicle').disclosure} A single-size artwork keeps that size’s stated limit, plus one artist’s proof.`,
+      `Editions defined by size. When all listed sizes are offered: ${getEditionSummary('chronicle').disclosure} Totals include only the sizes offered for an artwork, with one artist’s proof per offered size.`,
       "The Chronicle Series marks the point where an image crosses from open exploration into recorded history. These works are released as signed, limited editions — formally issued, tracked, and preserved as part of the long-term archive.",
       "Presented at a scale meant to be lived with — not glanced past — Chronicle works establish presence. They slow a room and invite pause, becoming part of the story told by the person who chooses them.",
       "Once issued, Chronicle editions remain in circulation — carrying their history forward, edition by edition, collector by collector."

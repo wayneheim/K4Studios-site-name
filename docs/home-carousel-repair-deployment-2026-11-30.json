@@ -1,0 +1,21 @@
+{
+  "deployedAt": "2026-11-30T23:14:22.216Z",
+  "site_id": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+  "site_name": "k4studios",
+  "deploy_id": "6b0e0332a8df1df9cc0f0271",
+  "deploy_url": "https://6b0e0332a8df1df9cc0f0271--k4studios.netlify.app",
+  "logs": "https://app.netlify.com/projects/k4studios/deploys/6b0e0332a8df1df9cc0f0271",
+  "function_logs": "https://app.netlify.com/projects/k4studios/logs/functions",
+  "edge_function_logs": "https://app.netlify.com/projects/k4studios/logs/edge-functions",
+  "url": "https://www.k4studios.com",
+  "previousProductionDeploy": "6b0df1f459206a68da9372bf",
+  "passed": true,
+  "publicFileChanged": "carouselPools.json",
+  "images": 171,
+  "pools": 9,
+  "remoteBuildTriggered": false,
+  "cloudflarePoolCachePurged": true,
+  "homepageCarouselDecoded": true,
+  "merchantFeedPreserved": true,
+  "workersChanged": false
+}

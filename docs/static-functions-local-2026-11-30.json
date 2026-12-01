@@ -1,0 +1,815 @@
+{
+  "checkedAt": "2026-12-01T03:35:11.515Z",
+  "passed": true,
+  "staticCollections": 29,
+  "staticThemeViews": 83,
+  "legacySketchFiles": 0,
+  "merchant": {
+    "bridge": 3088,
+    "variants": 8108
+  },
+  "rows": [
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/all",
+      "theme": "",
+      "artworks": 30,
+      "bytes": 341317
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81947
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/all",
+      "theme": "",
+      "artworks": 63,
+      "bytes": 615653
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81733
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/all",
+      "theme": "",
+      "artworks": 27,
+      "bytes": 313895
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 82037
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/all",
+      "theme": "",
+      "artworks": 21,
+      "bytes": 263812
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81924
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all",
+      "theme": "",
+      "artworks": 102,
+      "bytes": 932798
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all",
+      "theme": "cowboys-horses-b-w",
+      "artworks": 1,
+      "bytes": 90625
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all",
+      "theme": "cowboys-with-horses",
+      "artworks": 1,
+      "bytes": 90625
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all",
+      "theme": "sketches-of-legends",
+      "artworks": 1,
+      "bytes": 90856
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 82305
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "",
+      "artworks": 205,
+      "bytes": 1709781
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "aces-smoke-whiskey",
+      "artworks": 17,
+      "bytes": 200641
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "cowboys-and-horses",
+      "artworks": 9,
+      "bytes": 144469
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "firelight-shadow",
+      "artworks": 18,
+      "bytes": 221208
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "frontier-women",
+      "artworks": 40,
+      "bytes": 380861
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "hardship-sorrow",
+      "artworks": 17,
+      "bytes": 208599
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "law-outlaws",
+      "artworks": 28,
+      "bytes": 284798
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "love-goodbye",
+      "artworks": 13,
+      "bytes": 178922
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "na-narrative-color-images",
+      "artworks": 8,
+      "bytes": 146845
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "sketches-of-legends",
+      "artworks": 101,
+      "bytes": 819936
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "the-chaise",
+      "artworks": 1,
+      "bytes": 87583
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "the-chase",
+      "artworks": 1,
+      "bytes": 87583
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "whispering-reflection",
+      "artworks": 49,
+      "bytes": 444942
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "women-of-the-west",
+      "artworks": 21,
+      "bytes": 240189
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 82015
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/all",
+      "theme": "",
+      "artworks": 8,
+      "bytes": 147673
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/all",
+      "theme": "cowboys-horses-b-w",
+      "artworks": 0,
+      "bytes": 82342
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/all",
+      "theme": "cowboys-with-horses",
+      "artworks": 0,
+      "bytes": 82347
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/all",
+      "theme": "na-narrative-b-w-images",
+      "artworks": 14,
+      "bytes": 179614
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 82348
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "",
+      "artworks": 22,
+      "bytes": 242877
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "aces-smoke-whiskey",
+      "artworks": 0,
+      "bytes": 81935
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "cowboys-and-horses",
+      "artworks": 0,
+      "bytes": 81941
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "cowboys-with-horses",
+      "artworks": 0,
+      "bytes": 81941
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "dust-thunder",
+      "artworks": 0,
+      "bytes": 81935
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "firelight-shadow",
+      "artworks": 0,
+      "bytes": 81936
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "frontier-women",
+      "artworks": 0,
+      "bytes": 81941
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "hardship-sorrow",
+      "artworks": 0,
+      "bytes": 81935
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "law-outlaws",
+      "artworks": 0,
+      "bytes": 81936
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "love-goodbye",
+      "artworks": 0,
+      "bytes": 81947
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "na-narrative-color-images",
+      "artworks": 50,
+      "bytes": 403692
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "sketches-of-legends",
+      "artworks": 0,
+      "bytes": 81935
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "the-chaise",
+      "artworks": 0,
+      "bytes": 81935
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "the-chase",
+      "artworks": 0,
+      "bytes": 81935
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "whispering-reflection",
+      "artworks": 0,
+      "bytes": 81941
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "women-of-the-west",
+      "artworks": 0,
+      "bytes": 81941
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81935
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all",
+      "theme": "",
+      "artworks": 148,
+      "bytes": 1232922
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all",
+      "theme": "cowboys-horses-b-w",
+      "artworks": 13,
+      "bytes": 178450
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all",
+      "theme": "cowboys-with-horses",
+      "artworks": 13,
+      "bytes": 178444
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all",
+      "theme": "na-narrative-b-w-images",
+      "artworks": 14,
+      "bytes": 178254
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81859
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "",
+      "artworks": 372,
+      "bytes": 2674696
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "aces-smoke-whiskey",
+      "artworks": 30,
+      "bytes": 272649
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "cowboys-and-horses",
+      "artworks": 63,
+      "bytes": 486299
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "cowboys-with-horses",
+      "artworks": 15,
+      "bytes": 176586
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "dust-thunder",
+      "artworks": 27,
+      "bytes": 254441
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "firelight-shadow",
+      "artworks": 66,
+      "bytes": 499798
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "frontier-women",
+      "artworks": 78,
+      "bytes": 585549
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "hardship-sorrow",
+      "artworks": 34,
+      "bytes": 296137
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "law-outlaws",
+      "artworks": 55,
+      "bytes": 423040
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "love-goodbye",
+      "artworks": 46,
+      "bytes": 378062
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "na-narrative-color-images",
+      "artworks": 50,
+      "bytes": 402352
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "sketches-of-legends",
+      "artworks": 44,
+      "bytes": 354357
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "the-chaise",
+      "artworks": 16,
+      "bytes": 190970
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "the-chase",
+      "artworks": 16,
+      "bytes": 190964
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "whispering-reflection",
+      "artworks": 67,
+      "bytes": 496279
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "women-of-the-west",
+      "artworks": 44,
+      "bytes": 358430
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81796
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/all",
+      "theme": "",
+      "artworks": 52,
+      "bytes": 514220
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 82626
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/all",
+      "theme": "",
+      "artworks": 52,
+      "bytes": 528695
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/all",
+      "theme": "tanks",
+      "artworks": 18,
+      "bytes": 223563
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 82355
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/all",
+      "theme": "",
+      "artworks": 205,
+      "bytes": 1861265
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 82328
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/all",
+      "theme": "",
+      "artworks": 145,
+      "bytes": 1306823
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81845
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/all",
+      "theme": "",
+      "artworks": 115,
+      "bytes": 1054404
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 82152
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/all",
+      "theme": "",
+      "artworks": 194,
+      "bytes": 1791446
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81975
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery/all",
+      "theme": "",
+      "artworks": 19,
+      "bytes": 249659
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 82145
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/all",
+      "theme": "",
+      "artworks": 21,
+      "bytes": 259535
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81639
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/all",
+      "theme": "",
+      "artworks": 16,
+      "bytes": 220559
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81801
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/South/Gallery/all",
+      "theme": "",
+      "artworks": 16,
+      "bytes": 220510
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/South/Gallery/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81770
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/all",
+      "theme": "",
+      "artworks": 63,
+      "bytes": 586689
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81816
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains/all",
+      "theme": "",
+      "artworks": 12,
+      "bytes": 173253
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81569
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Sunsets/all",
+      "theme": "",
+      "artworks": 12,
+      "bytes": 173010
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Sunsets/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81680
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/all",
+      "theme": "",
+      "artworks": 24,
+      "bytes": 279849
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81766
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/all",
+      "theme": "",
+      "artworks": 64,
+      "bytes": 643326
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81870
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars/all",
+      "theme": "",
+      "artworks": 9,
+      "bytes": 161462
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81288
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/all",
+      "theme": "",
+      "artworks": 30,
+      "bytes": 349223
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81715
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color/all",
+      "theme": "",
+      "artworks": 45,
+      "bytes": 466258
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 81400
+    },
+    {
+      "route": "/Other/K4-Select-Series/Engrained/Engrained-Series/all",
+      "theme": "",
+      "artworks": 47,
+      "bytes": 298493
+    },
+    {
+      "route": "/Other/K4-Select-Series/Engrained/Engrained-Series/all",
+      "theme": "lore-and-legacy",
+      "artworks": 32,
+      "bytes": 202579
+    },
+    {
+      "route": "/Other/K4-Select-Series/Engrained/Engrained-Series/all",
+      "theme": "__empty",
+      "artworks": 0,
+      "bytes": 72590
+    }
+  ],
+  "expeditionRows": [
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026",
+      "images": 24,
+      "bytes": 75988
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026/pages/2",
+      "images": 24,
+      "bytes": 75939
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026/pages/3",
+      "images": 24,
+      "bytes": 75933
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026/pages/4",
+      "images": 24,
+      "bytes": 75974
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026/pages/5",
+      "images": 24,
+      "bytes": 75946
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026/pages/6",
+      "images": 24,
+      "bytes": 75923
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026/pages/7",
+      "images": 24,
+      "bytes": 75794
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026/pages/8",
+      "images": 24,
+      "bytes": 75782
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026/pages/9",
+      "images": 24,
+      "bytes": 75775
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026/pages/10",
+      "images": 24,
+      "bytes": 75765
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026/pages/11",
+      "images": 7,
+      "bytes": 53543
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026",
+      "images": 24,
+      "bytes": 74344
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026/pages/2",
+      "images": 24,
+      "bytes": 74214
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026/pages/3",
+      "images": 24,
+      "bytes": 74205
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026/pages/4",
+      "images": 24,
+      "bytes": 74199
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026/pages/5",
+      "images": 16,
+      "bytes": 63886
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026",
+      "images": 24,
+      "bytes": 74477
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026/pages/2",
+      "images": 24,
+      "bytes": 74290
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026/pages/3",
+      "images": 24,
+      "bytes": 74283
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026/pages/4",
+      "images": 24,
+      "bytes": 74325
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026/pages/5",
+      "images": 19,
+      "bytes": 67826
+    }
+  ],
+  "dynamicRoutes": [
+    {
+      "route": "/_server-islands/[name]",
+      "component": "_server-islands.astro"
+    },
+    {
+      "route": "/_image",
+      "component": "node_modules/astro/dist/assets/endpoint/generic.js"
+    },
+    {
+      "route": "/admin/gallerydataswapper",
+      "component": "src/pages/admin/GalleryDataSwapper.astro"
+    },
+    {
+      "route": "/admin/print/certificate/[certificateid]",
+      "component": "src/pages/admin/print/certificate/[certificateId].astro"
+    },
+    {
+      "route": "/api/cart/quote",
+      "component": "src/pages/api/cart/quote.ts"
+    }
+  ],
+  "hostedRequests": 0
+}

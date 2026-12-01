@@ -1,0 +1,1307 @@
+{
+  "startedAt": "2026-11-30T20:01:36.315Z",
+  "checked": 38,
+  "clean": 37,
+  "watermarked": 1,
+  "unknown": 0,
+  "errors": [],
+  "rows": [
+    {
+      "imageId": "i-6GkqmLJ",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-6M79wHD",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 400,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 600,
+          "height": 450
+        },
+        "l": {
+          "watermarked": false,
+          "width": 800,
+          "height": 600
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 1024,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 1280,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-9WzBrqT",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 223,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 446,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 571,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 571,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 713,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-9ZnSqzD",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-bTt8gx5",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 400,
+          "height": 286
+        },
+        "m": {
+          "watermarked": false,
+          "width": 600,
+          "height": 429
+        },
+        "l": {
+          "watermarked": false,
+          "width": 800,
+          "height": 572
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 1024,
+          "height": 732
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 1280,
+          "height": 916
+        }
+      }
+    },
+    {
+      "imageId": "i-DNCNfvk",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 400,
+          "height": 278
+        },
+        "m": {
+          "watermarked": false,
+          "width": 600,
+          "height": 417
+        },
+        "l": {
+          "watermarked": false,
+          "width": 800,
+          "height": 555
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 1024,
+          "height": 711
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 1280,
+          "height": 889
+        }
+      }
+    },
+    {
+      "imageId": "i-Dq6HwJp",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-dQbG65F",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 375,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 563,
+          "height": 450
+        },
+        "l": {
+          "watermarked": false,
+          "width": 960,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 960,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 1200,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-dxqkxdC",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-fCwv683",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-FwBg8rF",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-Gf48H98",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-jh3tbmr",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 400,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 600,
+          "height": 450
+        },
+        "l": {
+          "watermarked": false,
+          "width": 800,
+          "height": 600
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 1024,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 1280,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-kr4C6mL",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 227,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 340,
+          "height": 450
+        },
+        "l": {
+          "watermarked": false,
+          "width": 453,
+          "height": 600
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 580,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 725,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-m4hMSXM",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 400,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 600,
+          "height": 450
+        },
+        "l": {
+          "watermarked": false,
+          "width": 800,
+          "height": 600
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 1024,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 1280,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-MhMbDtL",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-MNt956R",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-MsjQLqX",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-n9WGTPS",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 216,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 433,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 554,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 554,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 692,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-NCMRvhT",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 228,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 456,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 583,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 583,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 729,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-nr48tJT",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-nrHDS6g",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 199,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 399,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 511,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 511,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 638,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-nxz6Zxg",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-nZX8jLD",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-pcH8S3J",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 240,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 480,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 614,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 614,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 768,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-PNs7bP5",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 400,
+          "height": 293
+        },
+        "m": {
+          "watermarked": false,
+          "width": 600,
+          "height": 440
+        },
+        "l": {
+          "watermarked": false,
+          "width": 800,
+          "height": 587
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 1024,
+          "height": 751
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 1280,
+          "height": 939
+        }
+      }
+    },
+    {
+      "imageId": "i-qfFFV9r",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 213,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 427,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 546,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 546,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 683,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-qkMT7hL",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-QW5rZBL",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 209,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 417,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 534,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 534,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 667,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-S5x62Zc",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 214,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 429,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 549,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 549,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 686,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-stghf3f",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-t7z2vTB",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 199,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 399,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 511,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 511,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 638,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-tjxwJQm",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 199,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 399,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 511,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 511,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 638,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-VGfBgBn",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 240,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 480,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 614,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 614,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 768,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-vjBFwm7",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 400,
+          "height": 220
+        },
+        "m": {
+          "watermarked": false,
+          "width": 600,
+          "height": 330
+        },
+        "l": {
+          "watermarked": false,
+          "width": 800,
+          "height": 441
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 1024,
+          "height": 564
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 1280,
+          "height": 705
+        }
+      }
+    },
+    {
+      "imageId": "i-zncBGq4",
+      "state": "watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 199,
+          "height": 299
+        },
+        "m": {
+          "watermarked": true,
+          "width": 399,
+          "height": 600
+        },
+        "l": {
+          "watermarked": true,
+          "width": 399,
+          "height": 600
+        },
+        "xl": {
+          "watermarked": true,
+          "width": 399,
+          "height": 600
+        },
+        "x2": {
+          "watermarked": true,
+          "width": 638,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-ZRSNQvG",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    },
+    {
+      "imageId": "i-ztNRLR6",
+      "state": "clean",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ],
+      "slots": {
+        "s": {
+          "watermarked": false,
+          "width": 225,
+          "height": 300
+        },
+        "m": {
+          "watermarked": false,
+          "width": 450,
+          "height": 600
+        },
+        "l": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "xl": {
+          "watermarked": false,
+          "width": 576,
+          "height": 768
+        },
+        "x2": {
+          "watermarked": false,
+          "width": 720,
+          "height": 960
+        }
+      }
+    }
+  ],
+  "imageDownloads": 0,
+  "productionChanged": false,
+  "checkedAt": "2026-11-30T20:01:40.563Z",
+  "passed": true
+}

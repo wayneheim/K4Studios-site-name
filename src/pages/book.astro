@@ -1,0 +1,114 @@
+---
+export const prerender = true;
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import LandingHeader from "@/components/Landing-Header.jsx";
+import SiteFooter from "@/components/Footer.astro";
+import CornerstoneCollectionNav from "@/components/blog/CornerstoneCollectionNav.astro";
+import "@/styles/global.css";
+
+const meta = {
+  seoTitle: "STORY — The Story Continues | Wayne Heim",
+  seoDescription: "Step back inside the moments, explore the artwork, and discover more of the journey with Wayne Heim and K4 Studios.",
+  canonicalUrl: "https://www.k4studios.com/book",
+  robots: "noindex, follow",
+};
+---
+
+<BaseLayout title={meta.seoTitle} meta={meta} disableAutoBreadcrumbs={true}>
+  <main class="book-page">
+    <div class="drawer-mode">
+      <LandingHeader client:load breadcrumb="STORY" />
+    </div>
+    <section class="book-context" aria-labelledby="book-title">
+      <h1 id="book-title">STORY</h1>
+      <div class="book-rule" aria-hidden="true"></div>
+      <p class="book-themes">Weight · Cost · Sacrifice · Endurance</p>
+      <p class="book-people">The cook · The rider · The mother · The one who stood watch</p>
+      <p class="book-witness">Seen · Heard · Felt · Carried</p>
+      <p class="book-dedication">the names no one wrote down</p>
+    </section>
+
+    <div class="book-collections">
+      <CornerstoneCollectionNav focusKey="western-narrative-color" />
+    </div>
+
+    <SiteFooter title="STORY | The Story Continues" />
+  </main>
+</BaseLayout>
+
+<style>
+  .book-page {
+    min-height: 100svh;
+    padding-bottom: 1rem;
+    background: #fff;
+    color: #602e13;
+    font-family: "Glegoo", Georgia, serif;
+    text-align: center;
+  }
+
+  .book-context {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: clamp(3.5rem, 9vh, 6rem) 1.25rem 0;
+  }
+
+  .book-page :global(.landing-header .rhs:has(.nav-bar.open)) {
+    z-index: 20;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(4rem, 12vw, 6.25rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: 0.025em;
+  }
+
+  .book-rule {
+    width: 12rem;
+    max-width: 48%;
+    height: 1px;
+    margin: 1.6rem auto 1.75rem;
+    background: #c9bca8;
+  }
+
+  .book-themes,
+  .book-people,
+  .book-witness {
+    margin: 0.9rem 0;
+    color: #82634b;
+    text-transform: uppercase;
+    line-height: 1.9;
+  }
+
+  .book-themes,
+  .book-witness {
+    font-size: 0.875rem;
+    letter-spacing: 0.2em;
+  }
+
+  .book-people {
+    font-size: 0.875rem;
+    letter-spacing: 0.035em;
+  }
+
+  .book-dedication {
+    margin: 1.1rem 0 0;
+    font-size: 0.9375rem;
+    line-height: 1.8;
+    color: #7c6d5c;
+  }
+
+  .book-collections {
+    width: calc(100% - 2.5rem);
+    max-width: 1200px;
+    margin: 3.5rem auto 2rem;
+  }
+
+  @media (max-width: 540px) {
+    .book-themes,
+    .book-witness { letter-spacing: 0.1em; }
+    .book-people { max-width: 20rem; margin-inline: auto; }
+    .book-collections { width: calc(100% - 1.5rem); margin-top: 2.5rem; }
+  }
+</style>

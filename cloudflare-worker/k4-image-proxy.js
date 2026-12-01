@@ -22,6 +22,8 @@
 // ═══════════════════════════════════════════════════════════════════════════
 // SHARED MODULES (Phase 1 extraction)
 // ═══════════════════════════════════════════════════════════════════════════
+import { resolveR2Delivery } from './src/images/r2-delivery.js';
+import { handleImageView } from './src/images/acquisition.js';
 import {
   ALLOWED_BOTS,
   BLOCKED_BOTS,
@@ -525,7 +527,7 @@ function parseImageRoute(pathname) {
   // /img/i-xxxxx/slugified-title-gallery-phrase.jpg
   // /img/i-xxxxx/s/slugified-title-gallery-phrase.jpg
   // /img/i-xxxxx/m/slugified-title-gallery-phrase.jpg
-  const semanticSizedMatch = pathname.match(/^\/img\/((?:OG|TW|PN|SD)-)?(i-[a-zA-Z0-9-]+)\/(s|m)\/([^/?#]+\.jpe?g)\/?$/i);
+  const semanticSizedMatch = pathname.match(/^\/img\/((?:OG|TW|PN|SD)-)?(i-[a-zA-Z0-9-]+)\/(s|m)\/([^/?#]+\.(?:jpe?g|webp))\/?$/i);
   const legacyOrDefaultMatch = semanticSizedMatch
     ? null
     : pathname.match(/^\/img\/((?:OG|TW|PN|SD)-)?(i-[a-zA-Z0-9-]+)\/([^/?#]+)\/?$/i);
@@ -536,8 +538,8 @@ function parseImageRoute(pathname) {
   const canonicalImageId = match[2];
   const explicitSemanticSize = semanticSizedMatch ? match[3].toLowerCase() : null;
   const routeTail = semanticSizedMatch ? (match[4] || '') : (match[3] || '');
-  const sizeMatch = explicitSemanticSize ? null : routeTail.match(/^(s|m|l|xl|src)(?:\.jpe?g)?$/i);
-  const semanticMatch = routeTail.match(/^[a-z0-9][a-z0-9-]*\.jpe?g$/i);
+  const sizeMatch = explicitSemanticSize ? null : routeTail.match(/^(s|m|l|xl|src|x2)(?:\.(?:jpe?g|webp))?$/i);
+  const semanticMatch = routeTail.match(/^[a-z0-9][a-z0-9-]*\.(?:jpe?g|webp)$/i);
   if (!sizeMatch && !semanticMatch) return null;
   const size = explicitSemanticSize || (sizeMatch ? sizeMatch[1].toLowerCase() : 'l');
 
@@ -548,7 +550,7 @@ function parseImageRoute(pathname) {
   const assetSource = prefix ? prefix.toLowerCase() : null;
 
   const semanticSlug = semanticMatch ? routeTail : null;
-  return { imageId, canonicalImageId, size, assetSource, semanticSlug };
+  return { imageId, canonicalImageId, size, assetSource, semanticSlug, format: /\.webp$/i.test(routeTail) ? 'webp' : 'jpg' };
 }
 
 function rewriteLegacyProxyToImgRequest(request) {
@@ -605,7 +607,7 @@ function resolveImageUrls(manifest, imageId, requestedSize) {
   return urls;
 }
 
-async function proxyImage(smugMugUrl, request, size = null) {
+async function proxyImage(smugMugUrl, request, size = null, options = {}) {
   const imageResponse = await fetch(smugMugUrl, {
     // Search preview systems sometimes probe images with HEAD. Fetch the same
     // upstream object as GET so HEAD inherits the stable image path and cache.
@@ -615,12 +617,13 @@ async function proxyImage(smugMugUrl, request, size = null) {
       // requester Accept header allows SmugMug to return WebP behind JPG URLs.
       Accept: UPSTREAM_IMAGE_ACCEPT,
       "User-Agent": "K4-Image-Proxy-Worker/1.0",
+      ...(options.fresh && { 'Cache-Control': 'no-cache' }),
       ...(request.headers.get("Referer") && { Referer: request.headers.get("Referer") })
     },
     // Cache at CF edge for 1 year regardless of SmugMug's cache headers
     cf: {
-      cacheTtl: 31536000,       // 1 year in seconds (matches browser Cache-Control)
-      cacheEverything: true     // Cache even with SmugMug's private/no-cache headers
+      cacheTtl: options.fresh ? 0 : 31536000,
+      cacheEverything: !options.fresh
     }
   });
 
@@ -664,6 +667,12 @@ async function proxyImage(smugMugUrl, request, size = null) {
 }
 
 function adaptImageResponseForRequestMethod(response, request) {
+  if (response.headers.has('X-K4-Revision') || new URL(request.url).searchParams.has('__k4delivery')) {
+    const headers = new Headers(response.headers);
+    headers.set('Cache-Control', 'public, max-age=0, must-revalidate');
+    if (response.status === 200 && headers.get('ETag') && request.headers.get('If-None-Match') === headers.get('ETag')) return new Response(null, { status: 304, headers });
+    return new Response(request.method === 'HEAD' ? null : response.body, { status: response.status, headers });
+  }
   if (request.method !== 'HEAD') return response;
 
   return new Response(null, {
@@ -673,7 +682,7 @@ function adaptImageResponseForRequestMethod(response, request) {
   });
 }
 
-async function proxyImageWithFallback(smugMugUrls, request, size = null) {
+async function proxyImageWithFallback(smugMugUrls, request, size = null, options = {}) {
   if (!Array.isArray(smugMugUrls) || smugMugUrls.length === 0) {
     return {
       response: new Response("Image not found", {
@@ -696,7 +705,7 @@ async function proxyImageWithFallback(smugMugUrls, request, size = null) {
   };
   for (const url of smugMugUrls) {
     try {
-      const { response, meta } = await proxyImage(url, request, size);
+      const { response, meta } = await proxyImage(url, request, size, options);
       if (response.status === 200) {
         return { response, meta };
       }
@@ -1049,6 +1058,10 @@ async function handleImageRequest(request, ctx, env) {
   const url = new URL(request.url);
   const route = parseImageRoute(url.pathname);
 
+  if (route && ((route.format === 'webp' && env?.IMAGE_R2_ENABLED !== 'true') || (route.size === 'x2' && env?.IMAGE_R2_X2_ENABLED !== 'true'))) {
+    return new Response('Image format or size not enabled', { status: 404, headers: { 'Cache-Control': 'no-store' } });
+  }
+
   if (!route) {
     return new Response("Invalid image route", {
       status: 400,
@@ -1145,9 +1158,9 @@ async function handleImageRequest(request, ctx, env) {
   // This prevents cache fragmentation when the same underlying image is requested with
   // different attribution prefixes (OG/TW/PN/SD).
   const canonicalUrl = new URL(request.url);
-  canonicalUrl.pathname = `/img/${route.canonicalImageId}/${route.size}.jpg`;
+  canonicalUrl.pathname = `/img/${route.canonicalImageId}/${route.size}.${route.format}`;
   canonicalUrl.searchParams.set("__k4v", IMAGE_CACHE_KEY_VERSION);
-  const canonicalRequest = new Request(canonicalUrl.toString(), {
+  let canonicalRequest = new Request(canonicalUrl.toString(), {
     method: 'GET',
     headers: request.headers
   });
@@ -1292,10 +1305,19 @@ async function handleImageRequest(request, ctx, env) {
     console.error('Selective friction error:', e);
   }
 
+  // Resolve an enrolled revision before ANY byte-cache lookup. Disabled by default.
+  const r2Delivery = await resolveR2Delivery(request, route, env || {}, ctx);
+  if (r2Delivery?.revision) {
+    canonicalUrl.searchParams.set('__k4rev', r2Delivery.revision);
+    canonicalRequest = new Request(canonicalUrl.toString(), { method: 'GET', headers: request.headers });
+  }
+  if (r2Delivery?.response && r2Delivery.response.status !== 200) return adaptImageResponseForRequestMethod(r2Delivery.response, request);
+  if (route.format === 'webp' && !r2Delivery?.response) return new Response('Current WebP unavailable', { status: 404, headers: { 'Cache-Control': 'no-store' } });
+
   // Cache lookup must happen on the canonical key.
   // Order: request -> detect prefix -> strip prefix -> canonical id -> cache lookup -> manifest lookup.
   try {
-    const cached = await caches.default.match(canonicalRequest);
+    const cached = r2Delivery?.response || await caches.default.match(canonicalRequest);
     if (cached) {
       let upgraded = ensureNoAIHeaders(cached, route.size === 'xl');
 
@@ -1374,8 +1396,7 @@ async function handleImageRequest(request, ctx, env) {
     // Image bytes only need the origin manifest. imageIdMap is used by HTML
     // canonical/404 handling, not by binary image responses. Keeping it out of
     // this hot path avoids an unnecessary fetch + JSON parse on cold isolates.
-    const manifest = await getManifest(ctx);
-    const smugMugUrls = resolveImageUrls(manifest, route.canonicalImageId, route.size);
+    const smugMugUrls = r2Delivery?.sourceUrls?.length ? r2Delivery.sourceUrls : resolveImageUrls(await getManifest(ctx), route.canonicalImageId, route.size);
 
     if (smugMugUrls.length === 0) {
       queueImageProxyFetchLog(ctx, env, request, {
@@ -1466,8 +1487,13 @@ async function handleImageRequest(request, ctx, env) {
       }
     }
 
-    const { response: upstreamResponse, meta: upstreamMeta } = await proxyImageWithFallback(smugMugUrls, canonicalRequest, route.size);
+    const { response: upstreamResponse, meta: upstreamMeta } = await proxyImageWithFallback(smugMugUrls, canonicalRequest, route.size, { fresh: Boolean(r2Delivery?.revision) });
     let response = upstreamResponse;
+
+    if (response?.status === 200 && r2Delivery?.revision) {
+      const headers = new Headers(response.headers); headers.set('X-K4-Revision', r2Delivery.revision);
+      response = new Response(response.body, { status: 200, headers });
+    }
 
     if (response?.status === 200) {
       response = ensureNoAIHeaders(response, route.size === 'xl');
@@ -3632,6 +3658,8 @@ export default {
       });
     }
     const url = new URL(request.url);
+
+    if (url.pathname === '/__k4img/view') return handleImageView(request, env || {});
 
     // -----------------------------------------------------
     // Legacy namespace trust + probe rejection (ingress)

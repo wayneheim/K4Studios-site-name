@@ -1,10 +1,9 @@
-import { useEffect, useState, useMemo } from "react";
-import { warmImage } from "../utils/warmImage";
+import { useEffect, useState } from "react";
 import { getSemanticImageUrl } from "../utils/imageProxy.js";
 import "../styles/landing-right-images.css";
 
 // ✅ Proxy URL helper - never expose SmugMug URLs to crawlers
-const getSidebarImageSrc = (image, imageId, size = "s") =>
+const getSidebarImageSrc = (image, imageId, size = "m") =>
   imageId ? getSemanticImageUrl({ ...image, id: imageId }, { galleryPath: image.galleryPath || getGalleryPathFromImageHref(image.href) }, size) : "";
 
 // Extract image ID from href like "/Galleries/.../i-abc123"
@@ -101,23 +100,19 @@ const handleTrackedNavigation = (event, href, tracker) => {
  * 
  * On each page load, picks a random subset from the pool for display.
  */
-export default function LandingRightImages({ heading = "", images = [], displayCount, dynamicSpacing = true, showTitles = false }) {
+export default function LandingRightImages({ heading = "", images = [], displayCount, dynamicSpacing = true, showTitles = false, desktopOnly = false }) {
   // Client-side: pick random subset from pool on mount
   const [displayImages, setDisplayImages] = useState([]);
   
   useEffect(() => {
     const count = displayCount || images.length;
-    const shuffled = shuffleArray(images);
-    setDisplayImages(shuffled.slice(0, count));
-  }, [images, displayCount]);
-  
-  // Warm all displayed images on mount (sidebar only shows ~5)
-  useEffect(() => {
-    displayImages.forEach(img => {
-      const imageId = img.id || extractIdFromHref(img.href);
-      if (imageId) warmImage(imageId, 's');
-    });
-  }, [displayImages]);
+    const media = window.matchMedia('(min-width: 768px)');
+    const update = () => setDisplayImages(!desktopOnly || media.matches ? shuffleArray(images).slice(0, count) : []);
+    update();
+    if (!desktopOnly) return;
+    media.addEventListener('change', update);
+    return () => media.removeEventListener('change', update);
+  }, [images, displayCount, desktopOnly]);
 
   return (
     <aside className="sidebar-thumbnails" data-dynamic-sidebar={dynamicSpacing ? true : undefined}>
@@ -128,7 +123,8 @@ export default function LandingRightImages({ heading = "", images = [], displayC
       {displayImages.map(({ href, id, alt, title, story, description, galleryPath }, index) => {
         // Get ID from prop or extract from href
         const imageId = id || extractIdFromHref(href);
-        const imageSrc = getSidebarImageSrc({ href, id, alt, title, story, description, galleryPath }, imageId, 's');
+        const image = { href, id, alt, title, story, description, galleryPath };
+        const imageSrc = getSidebarImageSrc(image, imageId, 'm');
         const caption = title || alt || '';
         const hoverText = showTitles ? getStoryTeaser(story) || undefined : title;
         const imageAlt = getImageAltText({ alt, title, description });
@@ -144,6 +140,7 @@ export default function LandingRightImages({ heading = "", images = [], displayC
           >
             <img
               src={imageSrc}
+              data-k4-fallback-src={getSidebarImageSrc(image, imageId, 'l')}
               alt={imageAlt}
               title={hoverText}
               className="thumb-img"

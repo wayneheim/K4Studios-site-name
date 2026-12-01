@@ -1,0 +1,18 @@
+{
+  "status": "approved-design",
+  "approvedDate": "2026-11-29",
+  "variants": {
+    "s": {
+      "format": "webp",
+      "quality": 60,
+      "resize": false
+    },
+    "m": {
+      "format": "webp",
+      "quality": 50,
+      "resize": false
+    }
+  },
+  "comparisonEncoder": "sharp WebP, effort 4",
+  "productionDeployed": false
+}

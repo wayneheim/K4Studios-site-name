@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-11-30T21:09:02.778Z",
+  "productionDeploy": "6b0da86231e1120a8e9bd70e",
+  "productionWorkers": {
+    "k4-image-proxy": [
+      {
+        "version_id": "eb9e5078-444c-4a4b-bea3-b71235975a1a",
+        "percentage": 100
+      }
+    ],
+    "k4-analytics": [
+      {
+        "version_id": "6482b478-7ebc-48b5-b583-78879f4663a4",
+        "percentage": 100
+      }
+    ]
+  },
+  "productionChanged": false,
+  "testCloud": {
+    "enabled": true,
+    "initialized": true,
+    "budget": {
+      "provider": "cloudflare-images",
+      "cloudflareVerified": true,
+      "accountUsageKnown": false,
+      "cloudflareRemaining": 4497,
+      "cloudflareTransformsUsed": 3,
+      "limit": 4500,
+      "cycle": "2026-11",
+      "resetsAt": "2026-12-01T00:00:00.000Z",
+      "dailyDispatchRemaining": 992,
+      "dailyDispatchResetsAt": "2026-12-01T00:00:00.000Z",
+      "remainingLabel": "Our cloud cap remaining"
+    },
+    "ownerConnected": true
+  },
+  "localUtility": "http://127.0.0.1:4340",
+  "readyImages": 3178,
+  "passed": true
+}

@@ -1,5 +1,4 @@
 import { useEffect, useMemo } from "react";
-import { warmImage } from "../utils/warmImage";
 import { getSemanticImageUrl } from "../utils/imageProxy.js";
 import "../styles/MobileStoryImages.css";
 
@@ -73,7 +72,7 @@ const resolveImageHref = (match) => {
   return `${galleryBase}/i-${imageId.replace(/^i-/, "")}`;
 };
 
-const getMobileImageSrc = (image, size = "s") =>
+const getMobileImageSrc = (image, size = "m") =>
   image?.id ? getSemanticImageUrl(image, { galleryPath: image.galleryPath || getGalleryPathFromImageHref(resolveImageHref(image)) }, size) : "";
 
 const getImageAltText = (image) => {
@@ -96,28 +95,22 @@ export default function MobileStoryImages({ images = [], displayCount }) {
   // Shuffle pool once on mount for this page load
   const shuffledImages = useMemo(() => shuffleArray(images), [images]);
   
-  // Warm first few mobile images immediately on mobile
   useEffect(() => {
-    if (window.innerWidth > 768) return;
-    
-    // Warm first 3 images that will be inserted
-    const maxToWarm = Math.min(3, displayCount || shuffledImages.length);
-    shuffledImages.slice(0, maxToWarm).forEach(img => {
-      if (img?.id) {
-        warmImage(img.id, 's');
-      }
-    });
-  }, [shuffledImages, displayCount]);
-  
-  useEffect(() => {
-    if (window.innerWidth > 768) {
-      return;
-    }
+    const media = window.matchMedia('(max-width: 767px)');
+    const inserted = new Set();
+    let retryTimer;
+    const clearInserted = () => {
+      window.clearTimeout(retryTimer);
+      inserted.forEach(container => container.remove());
+      inserted.clear();
+    };
 
     const tryInsertImages = () => {
+      if (!media.matches) return;
       const storyBlocks = document.querySelectorAll(".story-block");
       if (!storyBlocks.length || !shuffledImages.length) {
-        return setTimeout(tryInsertImages, 300);
+        retryTimer = window.setTimeout(tryInsertImages, 300);
+        return;
       }
 
       let insertedCount = 0;
@@ -131,6 +124,7 @@ export default function MobileStoryImages({ images = [], displayCount }) {
         insertedCount++;
 
         const container = document.createElement("div");
+        inserted.add(container);
         container.className = "mobile-inline-img-wrapper mobile-only";
 
         const link = document.createElement("a");
@@ -143,7 +137,8 @@ export default function MobileStoryImages({ images = [], displayCount }) {
         });
 
         const img = document.createElement("img");
-        img.src = match.id ? getMobileImageSrc(match, 's') : (match.srcS || match.srcM || match.srcL || match.src);
+        if (match.id) img.setAttribute('data-k4-fallback-src', getMobileImageSrc(match, 'l'));
+        img.src = match.id ? getMobileImageSrc(match, 'm') : (match.srcM || match.srcL || match.src);
         img.alt = getImageAltText(match);
         img.className = "mobile-inline-img";
         img.width = 280;  // Explicit dimensions to prevent CLS
@@ -163,7 +158,10 @@ export default function MobileStoryImages({ images = [], displayCount }) {
       });
     };
 
-    tryInsertImages();
+    const update = () => { clearInserted(); tryInsertImages(); };
+    update();
+    media.addEventListener('change', update);
+    return () => { media.removeEventListener('change', update); clearInserted(); };
   }, [shuffledImages, displayCount]);
 
   return null;

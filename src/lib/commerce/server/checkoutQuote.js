@@ -10,11 +10,13 @@ export function calculateCheckoutQuote({ verifiedItems, destination, shippingCon
   const merchandiseSubtotalCents = verifiedItems.reduce((total, item) => total + item.lineTotalCents, 0);
   const baseShipping = calculateShipping({ items: verifiedItems, destination, config: shippingConfig });
   const merchandiseDiscountCents = promotion?.merchandiseDiscountCents || 0;
-  const shippingDiscountCents = promotion?.shippingDiscountCents || 0;
-  if (![merchandiseDiscountCents, shippingDiscountCents].every((cents) => Number.isSafeInteger(cents) && cents >= 0)
-    || merchandiseDiscountCents > merchandiseSubtotalCents || shippingDiscountCents > baseShipping.shippingCents) throw new Error("Invalid promotion discount.");
+  const promotionShippingDiscountCents = promotion?.shippingDiscountCents || 0;
+  if (![merchandiseDiscountCents, promotionShippingDiscountCents].every((cents) => Number.isSafeInteger(cents) && cents >= 0)
+    || merchandiseDiscountCents > merchandiseSubtotalCents || promotionShippingDiscountCents > baseShipping.shippingCents) throw new Error("Invalid promotion discount.");
+  const combinedShippingDiscountCents = baseShipping.combinedShippingDiscountCents || 0;
+  const shippingDiscountCents = combinedShippingDiscountCents + promotionShippingDiscountCents;
   const merchandiseCents = merchandiseSubtotalCents - merchandiseDiscountCents;
-  const shipping = Object.freeze({ ...baseShipping, subtotalCents: baseShipping.shippingCents, discountCents: shippingDiscountCents, shippingCents: baseShipping.shippingCents - shippingDiscountCents });
+  const shipping = Object.freeze({ ...baseShipping, discountCents: shippingDiscountCents, shippingCents: baseShipping.shippingCents - promotionShippingDiscountCents });
   const tax = calculateTax({
     merchandiseCents,
     shippingCents: shipping.shippingCents,
@@ -26,14 +28,16 @@ export function calculateCheckoutQuote({ verifiedItems, destination, shippingCon
   if (shipping.mode !== tax.mode) throw new Error("Shipping and tax configuration modes do not match.");
 
   return Object.freeze({
-    quoteVersion: 3,
+    quoteVersion: 4,
     mode: tax.mode,
     currency: "USD",
     merchandiseCents,
     merchandiseSubtotalCents,
     merchandiseDiscountCents,
-    shippingSubtotalCents: baseShipping.shippingCents,
+    shippingSubtotalCents: baseShipping.subtotalCents,
     shippingDiscountCents,
+    combinedShippingDiscountCents,
+    promotionShippingDiscountCents,
     promotion,
     shippingCents: shipping.shippingCents,
     taxCents: tax.taxCents,

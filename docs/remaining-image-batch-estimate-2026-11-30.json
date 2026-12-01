@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-11-30T08:23:24.440Z",
+  "scope": "Visible permanent /Galleries datasets; Expeditions and /Other archives excluded",
+  "namedUnique": 3132,
+  "alreadyPorted": 789,
+  "remaining": {
+    "images": 2343,
+    "conversions": 4686,
+    "displayObjects": 11715,
+    "estimatedStoredBytes": 1720239613,
+    "estimatedDownloadedJpegBytes": 1920440764,
+    "estimatedWebpBytes": 79989533,
+    "steadyBatchMedianHours": 1.4,
+    "steadyBatchP90Hours": 4.5
+  },
+  "namedPlusEngrained": {
+    "totalUnique": 3179,
+    "extraEngrainedOnly": 47,
+    "remaining": {
+      "images": 2390,
+      "conversions": 4780,
+      "displayObjects": 11950,
+      "estimatedStoredBytes": 1754747193,
+      "estimatedDownloadedJpegBytes": 1958964330,
+      "estimatedWebpBytes": 81594103,
+      "steadyBatchMedianHours": 1.4,
+      "steadyBatchP90Hours": 4.5
+    }
+  },
+  "missingMappedSlots": {
+    "s": 122,
+    "m": 125,
+    "l": 123,
+    "xl": 0
+  },
+  "imagesWithAnyMissingMappedSlot": 126,
+  "sample": {
+    "completed": 789,
+    "totals": {
+      "bytes": 579286835,
+      "inputBytes": 646704124,
+      "webpBytes": 26936296,
+      "webpInputBytes": 94353585
+    },
+    "secondsPerImageMedian": 2.099,
+    "secondsPerImageP90": 6.847,
+    "measuredIntervals": 787,
+    "earliest": "2026-11-30T02:41:11.649Z",
+    "latest": "2026-11-30T03:25:17.640Z"
+  },
+  "cloudflareTransforms": 0,
+  "netlifyFunctionCallsForBatch": 0,
+  "estimatesNotExact": true,
+  "batchStarted": false,
+  "accountStorage": {
+    "existingBytes": 643209177,
+    "projectedAfterMainNamedBytes": 2363448790,
+    "projectedAfterNamedAndEngrainedBytes": 2397956370,
+    "standardFreeStorageGB": 10,
+    "pricingSource": "https://developers.cloudflare.com/r2/pricing/",
+    "operationsQuotaHeadroomNotMeasured": true
+  }
+}

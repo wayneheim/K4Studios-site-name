@@ -21,6 +21,7 @@ import { resolveImageCommerce } from "@/data/commerceResolver.js";
 import ChapterGalleryDirect from "@/components/ChapterGalleryDirect.jsx";
 import { buildDirectImagePayload } from "@/utils/buildDirectImagePayload.js";
 import { sanitizeRepeatedSeoCopy } from "@/utils/repetitiveSeoCopy";
+import { withSelectedMerchantOffer } from "@/utils/merchantVariantSchema.js";
 
 interface Props {
   allImages: any[];
@@ -31,6 +32,7 @@ interface Props {
   entranceData?: any;
   initialImageId?: string;
   merchantSketch?: boolean;
+  merchantVariantOffer?: any;
 }
 
 const {
@@ -42,6 +44,7 @@ const {
   entranceData = {},
   initialImageId,
   merchantSketch = false,
+  merchantVariantOffer = null,
 } = Astro.props;
 
 /** ----------------------------------------------------------------
@@ -146,8 +149,10 @@ const usedEntranceData = {
 const siteBase = import.meta.env.SITE || "https://www.k4studios.com";
 const pathOnly = Astro.url.pathname;
 const lastSegment = pathOnly.split("/").pop() || "";
-const isImagePage = lastSegment.startsWith("i-");
-const canonicalPath = isImagePage ? `${previewPath}/${lastSegment}` : previewPath;
+const isImagePage = lastSegment.startsWith("i-") || Boolean(merchantVariantOffer && currentImage);
+const canonicalPath = merchantVariantOffer
+  ? new URL(merchantVariantOffer.link).pathname
+  : isImagePage ? `${previewPath}/${lastSegment}` : previewPath;
 const baseGalleryUrl = `${siteBase}${previewPath.replace(/\/$/, "")}`;
 const hasActiveThemeFilter = Astro.url.searchParams.has("theme");
 const hasActiveQueryFilter = Astro.url.searchParams.has("theme") || Astro.url.searchParams.has("view");
@@ -163,7 +168,7 @@ const collectionContextEntry = getCollectionContextEntry(previewPath);
 const collectionContextUrl = collectionContextEntry?.collectionUrl
   ? `${siteBase}${collectionContextEntry.collectionUrl}`
   : undefined;
-const imageCommerce = currentImage
+const baseImageCommerce = currentImage
   ? resolveImageCommerce({
       image: currentImage,
       galleryPath: previewPath,
@@ -171,6 +176,9 @@ const imageCommerce = currentImage
       merchantSketch,
     })
   : null;
+const imageCommerce = merchantVariantOffer
+  ? withSelectedMerchantOffer(baseImageCommerce, merchantVariantOffer)
+  : baseImageCommerce;
 
 /** ---------------------------------------------------------------
  * Detect if this is an image page or shared theme link
@@ -267,7 +275,7 @@ function splitImageSchema(json: string | undefined) {
 }
 
 const imageStructuredDataEntries = currentImage
-  ? splitImageSchema(imageStructuredData)
+  ? splitImageSchema(imageStructuredData).filter(entry => !merchantSketch || entry.label !== "artwork-license")
   : [];
 
 const sketchTier = imageCommerce?.mode === "standard"

@@ -62,6 +62,7 @@ export default function TombstoneNav({
   subtitle = null,
   pageContext: propPageContext = null,
   dividerMaxWidth = null,
+  warmClickThrough = true,
 } = {}) {
   const gridClass = `tile-grid${items.length === 2 ? ' two-tiles' : ''}`;
 
@@ -113,10 +114,10 @@ export default function TombstoneNav({
       const match = thumbUrl.match(/\/img\/(i-[^/]+)/);
       if (match) {
         warmImage(match[1], 's'); // Display size
-        warmImage(match[1], 'l'); // Click-through hero
+        if (warmClickThrough) warmImage(match[1], 'l'); // Click-through hero
       }
     });
-  }, [selectedThumbs]);
+  }, [selectedThumbs, warmClickThrough]);
 
   // ── Wheelhouse focus: compute visual order to center the focused tile ──
   const focusIndex = focusKey ? items.findIndex(item => item.focusKey === focusKey) : -1;

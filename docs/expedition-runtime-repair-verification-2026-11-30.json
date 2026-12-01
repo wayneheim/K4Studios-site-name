@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-11-30T16:44:09.449Z",
+  "productionDeployId": "6b0d19e4b36a46869ae6a181",
+  "productionEnvironmentKeyPresent": true,
+  "verificationCredential": "existing local SmugMug key; no credential exported to Netlify",
+  "productionCredentialEqualityVerified": false,
+  "productionDeployed": false,
+  "hostedFunctionInvocations": 0,
+  "apiCalls": 24,
+  "rows": [
+    {
+      "checkout": "tmp\\expedition-runtime-repair-verified",
+      "route": "/Other/Expeditions/echoes-of-the-west-2026",
+      "status": 200,
+      "galleryConnected": true,
+      "imageCount": 24,
+      "visibleRange": "1–24 of 247 "
+    },
+    {
+      "checkout": "tmp\\expedition-runtime-repair-verified",
+      "route": "/Other/Expeditions/fiddlers-green-2026",
+      "status": 200,
+      "galleryConnected": true,
+      "imageCount": 24,
+      "visibleRange": "1–24 of 112 "
+    },
+    {
+      "checkout": "tmp\\expedition-runtime-repair-verified",
+      "route": "/Other/Expeditions/obv-wild-west-2026",
+      "status": 200,
+      "galleryConnected": true,
+      "imageCount": 24,
+      "visibleRange": "1–24 of 115 "
+    },
+    {
+      "checkout": "tmp\\image-netlify-preview",
+      "route": "/Other/Expeditions/echoes-of-the-west-2026",
+      "status": 200,
+      "galleryConnected": true,
+      "imageCount": 24,
+      "visibleRange": "1–24 of 247 "
+    },
+    {
+      "checkout": "tmp\\image-netlify-preview",
+      "route": "/Other/Expeditions/fiddlers-green-2026",
+      "status": 200,
+      "galleryConnected": true,
+      "imageCount": 24,
+      "visibleRange": "1–24 of 112 "
+    },
+    {
+      "checkout": "tmp\\image-netlify-preview",
+      "route": "/Other/Expeditions/obv-wild-west-2026",
+      "status": 200,
+      "galleryConnected": true,
+      "imageCount": 24,
+      "visibleRange": "1–24 of 115 "
+    }
+  ],
+  "passed": true
+}

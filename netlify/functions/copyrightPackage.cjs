@@ -235,3 +235,6 @@ exports.handler = async (event) => {
     };
   }
 };
+
+// Separate browsing, visitor actions, and administrative/transaction usage.
+exports.handler = require("../lib/function-budget.cjs").withFunctionBudget("copyrightPackage", exports.handler);

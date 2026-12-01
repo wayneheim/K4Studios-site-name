@@ -1,4 +1,6 @@
 ---
+import { normalizeImageDeliveryUrl } from '../utils/imageDelivery.js';
+
 interface Props {
   title: string;
   src?: string;
@@ -24,6 +26,7 @@ const {
   crop = false,
   objectPosition = "center center",
 } = Astro.props;
+const displaySrc = normalizeImageDeliveryUrl(src);
 ---
 
 <figure
@@ -40,7 +43,7 @@ const {
       <a class="essay-artwork-placeholder__link" href={href} aria-label={`Open ${title} artwork detail page`}>
         <img
           class:list={[crop && "essay-artwork-placeholder__image--crop"]}
-          src={src}
+          src={displaySrc}
           alt={alt || ""}
           loading={placement === "hero" ? "eager" : "lazy"}
           style={crop ? `object-position: ${objectPosition}` : undefined}
@@ -49,7 +52,7 @@ const {
     ) : (
       <img
         class:list={[crop && "essay-artwork-placeholder__image--crop"]}
-        src={src}
+        src={displaySrc}
         alt={alt || ""}
         loading={placement === "hero" ? "eager" : "lazy"}
         style={crop ? `object-position: ${objectPosition}` : undefined}

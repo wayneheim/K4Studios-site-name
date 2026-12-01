@@ -338,7 +338,8 @@ export default function PayPalSandboxCheckout({ cart, onQuote }) {
         <div className="mt-4 space-y-1 rounded-md border border-stone-200 bg-white p-3 text-sm">
           <div className="flex justify-between"><span>Merchandise</span><span>{formatCurrency((quote.merchandiseSubtotalCents ?? quote.merchandiseCents) / 100)}</span></div>
           {quote.merchandiseDiscountCents > 0 && <div className="flex justify-between text-emerald-800"><span>Print discount</span><span>−{formatCurrency(quote.merchandiseDiscountCents / 100)}</span></div>}
-          <div className="flex justify-between"><span>Shipping</span><span>{formatCurrency(quote.shippingCents / 100)}</span></div>
+          <div className="flex justify-between"><span>Shipping</span><span>{formatCurrency((quote.combinedShippingDiscountCents > 0 ? quote.shippingCents + quote.combinedShippingDiscountCents : quote.shippingCents) / 100)}</span></div>
+          {quote.combinedShippingDiscountCents > 0 && <div className="flex justify-between text-emerald-800"><span>Combined shipping discount (15%)</span><span>−{formatCurrency(quote.combinedShippingDiscountCents / 100)}</span></div>}
           <div className="flex justify-between"><span>Tax ({quote.tax.ratePercent.toFixed(2)}%)</span><span>{formatCurrency(quote.taxCents / 100)}</span></div>
           <div className="flex justify-between border-t border-stone-200 pt-2 font-bold"><span>Total</span><span>{formatCurrency(quote.totalCents / 100)}</span></div>
           {quote.promotion && <p className="pt-1 text-xs text-emerald-800">{quote.promotion.name}{quote.promotion.code ? ` (${quote.promotion.code})` : ""}{quote.shippingDiscountCents > 0 ? ` · shipping savings ${formatCurrency(quote.shippingDiscountCents / 100)}` : ""}</p>}

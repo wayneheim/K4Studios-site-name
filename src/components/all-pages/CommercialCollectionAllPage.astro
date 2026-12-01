@@ -13,6 +13,7 @@ import ArchiveContext from "@/components/ArchiveContext.astro";
 import LandingHeader from "@/components/Landing-Header.jsx";
 import { getGalleryDoorwayLink } from "@/data/galleryDoorwayLinks.js";
 import { extractImageId, getSemanticImageUrl } from "@/utils/imageProxy.js";
+import { getJumpbarThumbnail } from "@/utils/jumpbarThumbnails.js";
 import { getArtworkAltForImageSource } from "@/utils/imageAltLookup";
 import { getCollectionImageGalleryGraph } from "@/components/utils/getStructuredData.ts";
 import {
@@ -43,6 +44,7 @@ const {
   preserveArtworkStrings = false,
   gatewayAdditionalParagraphs = [],
   renderCollectionIntro = true,
+  activeThemeSlug = '',
 } = Astro.props as {
   rawGalleryData: any[];
   entranceData?: any;
@@ -70,7 +72,10 @@ const {
   preserveArtworkStrings?: boolean;
   gatewayAdditionalParagraphs?: string[];
   renderCollectionIntro?: boolean;
+  activeThemeSlug?: string;
 };
+
+// Ordinary collections and theme selections are physical build-time HTML.
 
 // ✅ Filter out ghosts and hidden (archived) images
 const galleryData = rawGalleryData.filter((img: any) => 
@@ -79,7 +84,6 @@ const galleryData = rawGalleryData.filter((img: any) =>
   img.id !== "i-k4studios"
 );
 
-const activeThemeSlug = Astro.url.searchParams.get("theme") || "";
 const filteredGalleryData = activeThemeSlug
   ? galleryData.filter((img: any) => Boolean(img?.themes?.[activeThemeSlug]))
   : galleryData;
@@ -388,6 +392,7 @@ const generatedPageMeta = {
 const pageMeta = {
   ...generatedPageMeta,
   ...(pageMetaOverride || {}),
+  ...(activeThemeSlug ? { robots: 'noindex, follow' } : {}),
 };
 
 const compactBreadcrumbHtml = breadcrumbHtml
@@ -445,8 +450,10 @@ const compactBreadcrumbHtml = breadcrumbHtml
           <span id="dock-start" class="dock-anchor" aria-hidden="true"></span>
           {sectionDockItems.map((item: any, idx: number) => {
             const displayTitle = [item.title, item.subtitle].filter(Boolean).join(' ');
-            const imageAlt = getArtworkAltForImageSource(item.thumb, displayTitle);
+            const imageAlt = getArtworkAltForImageSource(getJumpbarThumbnail(item.thumb, item.href) || item.thumb, displayTitle);
             const distance = Math.abs(idx - dockCenterIndex);
+            const dockImageSrc = getJumpbarThumbnail(item.thumb, item.href) || forceImageSize(item.thumb, 's');
+            const loadDockImageImmediately = item.current || distance <= 2;
             const dockClass = [
               'dock-card',
               item.current ? 'is-center is-current' : '',
@@ -465,9 +472,9 @@ const compactBreadcrumbHtml = breadcrumbHtml
               >
                 <div class="dock-tombstone">
                   <img
-                    src={forceImageSize(item.thumb, 's')}
+                    src={dockImageSrc}
                     alt={imageAlt}
-                    loading={item.current || distance <= 2 ? 'eager' : 'lazy'}
+                    loading={loadDockImageImmediately ? 'eager' : 'lazy'}
                     width="140"
                     height="160"
                   />
@@ -662,7 +669,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
                     class="ssr-card-image"
                     src={imageUrl}
                     srcset={srcsetParts || undefined}
-                    sizes="(max-width: 520px) calc(100vw - 32px), (max-width: 768px) calc((100vw - 48px) / 2), 250px"
+                    sizes="(max-width: 768px) calc((100vw - 72px) / 2), 250px"
                     alt={altText}
                     loading="lazy"
                     decoding="async"

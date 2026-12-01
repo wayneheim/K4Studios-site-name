@@ -1,0 +1,37 @@
+---
+export const prerender = true;
+import GalleryShellCore from '@/components/GalleryShellCore.astro';
+import ChapterGalleryDirect from '@/components/ChapterGalleryDirect.jsx';
+import { buildDirectImagePayload } from '@/utils/buildDirectImagePayload.js';
+import { getDirectChapterConfig } from '@/data/chapterDirectConfigs.js';
+import { listMerchantLandingVariants } from '@/data/commerce/merchantInventory.js';
+
+export function getStaticPaths() {
+  return listMerchantLandingVariants().map(entry => ({
+    params: { gallery: entry.galleryPath.slice(1), imageId: entry.image.id, variant: entry.productKey },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const config = getDirectChapterConfig(entry.galleryPath);
+if (!config) throw Error('Merchant variant has no chapter viewer configuration');
+---
+<GalleryShellCore
+  allImages={entry.allImages}
+  galleryPath={entry.galleryPath}
+  initialImageId={entry.image.id}
+  merchantVariantOffer={entry.offer}
+  landingData={{}}
+  entranceData={{ title: config.titleBase, description: entry.image.description || entry.image.title }}
+  baseFallbackDescription="Fine art photographic print by Wayne Heim."
+>
+  <ChapterGalleryDirect
+    slot="chapter-viewer"
+    client:load
+    initialImageId={entry.image.id}
+    galleryPath={entry.galleryPath}
+    initialMerchantProductKey={entry.productKey}
+    directImagePayload={buildDirectImagePayload({ allImages: entry.allImages, initialImageId: entry.image.id, galleryPath: entry.galleryPath })}
+  />
+</GalleryShellCore>

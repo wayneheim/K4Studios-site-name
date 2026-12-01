@@ -1,0 +1,71 @@
+{
+  "checkedAt": "2026-11-30T23:21:41.961Z",
+  "files": [
+    {
+      "name": "desktop3.webp",
+      "bytes": 15884,
+      "width": 1127,
+      "height": 403,
+      "format": "webp"
+    },
+    {
+      "name": "desktop2.webp",
+      "bytes": 33932,
+      "width": 1127,
+      "height": 403,
+      "format": "webp"
+    },
+    {
+      "name": "mobile.webp",
+      "bytes": 2790,
+      "width": 449,
+      "height": 221,
+      "format": "webp"
+    },
+    {
+      "name": "mobile2.webp",
+      "bytes": 9862,
+      "width": 449,
+      "height": 221,
+      "format": "webp"
+    }
+  ],
+  "rows": [
+    {
+      "name": "desktop",
+      "dpr": 1,
+      "src": "https://www.k4studios.com/images/desktop3.webp",
+      "naturalWidth": 1127,
+      "naturalHeight": 403,
+      "displayWidth": 1200,
+      "displayHeight": 390,
+      "objectFit": "cover",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "name": "desktop-retina",
+      "dpr": 2,
+      "src": "https://www.k4studios.com/images/desktop3.webp",
+      "naturalWidth": 1127,
+      "naturalHeight": 403,
+      "displayWidth": 1200,
+      "displayHeight": 390,
+      "objectFit": "cover",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "name": "mobile",
+      "dpr": 3,
+      "src": "https://www.k4studios.com/images/mobile.webp",
+      "naturalWidth": 449,
+      "naturalHeight": 221,
+      "displayWidth": 390,
+      "displayHeight": 200,
+      "objectFit": "cover",
+      "filter": "none",
+      "opacity": "1"
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "startedAt": "2026-12-01T04:56:07.105Z",
+  "imageId": "i-WkSzw97",
+  "slug": "fiddlers-green-2026",
+  "baselineContainedImage": false,
+  "observations": [
+    {
+      "kind": "source",
+      "status": 200,
+      "code": 200,
+      "image": {
+        "key": "WkSzw97",
+        "title": "",
+        "timestamps": {
+          "Date": "2026-12-01T04:54:43+00:00",
+          "DateTimeUploaded": "2026-12-01T04:54:43+00:00",
+          "DateTimeOriginal": "2026-08-28T17:19:20+00:00",
+          "LastUpdated": "2026-12-01T04:54:46+00:00"
+        },
+        "fields": [
+          "Title",
+          "Caption",
+          "Keywords",
+          "KeywordArray",
+          "Watermark",
+          "Latitude",
+          "Longitude",
+          "Altitude",
+          "Hidden",
+          "ThumbnailUrl",
+          "FileName",
+          "Processing",
+          "UploadKey",
+          "Date",
+          "DateTimeUploaded",
+          "DateTimeOriginal",
+          "Format",
+          "OriginalHeight",
+          "OriginalWidth",
+          "OriginalSize",
+          "LastUpdated",
+          "Collectable",
+          "IsArchive",
+          "IsVideo",
+          "ComponentFileTypes",
+          "CanEdit",
+          "CanBuy",
+          "Protected",
+          "EZProject",
+          "Watermarked",
+          "ImageKey",
+          "Serial",
+          "Status",
+          "SubStatus",
+          "CanShare",
+          "Comments",
+          "ShowKeywords",
+          "FormattedValues",
+          "PreferredDisplayFileExtension",
+          "Uri",
+          "UriDescription",
+          "Uris",
+          "AlbumKey",
+          "Movable",
+          "Origin",
+          "WebUri"
+        ]
+      }
+    },
+    {
+      "url": "https://www.k4studios.com/Other/Expeditions/fiddlers-green-2026",
+      "status": 200,
+      "observedAt": "2026-12-01T04:56:07.650Z",
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "imagePresent": false,
+      "revision": "abce4720377f2d068126",
+      "photos": 24
+    },
+    {
+      "url": "https://www.k4studios.com/Other/Expeditions/revision.json",
+      "status": 200,
+      "observedAt": "2026-12-01T04:56:07.605Z",
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "data": {
+        "revision": "abce4720377f2d068126",
+        "contentHash": "abce4720377f2d0681261c6c9ef21b5487ec8e50d6b200562302c6d8618a0b1e",
+        "pages": {
+          "echoes-of-the-west-2026": 11,
+          "fiddlers-green-2026": 5,
+          "obv-wild-west-2026": 5
+        },
+        "publishedAt": "2026-12-01T03:38:23.870Z"
+      }
+    },
+    {
+      "url": "https://expeditions-live.k4studios.com/status.json",
+      "status": 200,
+      "observedAt": "2026-12-01T04:56:07.566Z",
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "data": {
+        "lastCheck": "2026-12-01T04:55:15.869Z",
+        "lastSuccess": "2026-12-01T04:55:15.869Z",
+        "lastChange": "2026-12-01T03:38:24.013Z",
+        "revision": "abce4720377f2d068126",
+        "galleries": {
+          "echoes-of-the-west-2026": {
+            "slug": "echoes-of-the-west-2026",
+            "title": "Echoes of the West 2026",
+            "mode": "auto",
+            "lastChange": "2026-11-28T05:25:51.000Z",
+            "lastCheck": "2026-12-01T04:50:15.919Z",
+            "tier": "5 minutes",
+            "intervalMs": 300000,
+            "nextDue": "2026-12-01T04:55:15.919Z",
+            "due": false,
+            "marker": {
+              "ImageCount": 247,
+              "LastUpdated": "2026-11-28T05:18:20+00:00",
+              "ImagesLastUpdated": "2026-11-28T05:25:51+00:00",
+              "SortMethod": "Date Uploaded",
+              "SortDirection": "Descending",
+              "Title": "Echoes of the West 2026 Expedition"
+            },
+            "contentHash": "0251ed1bfaddb7f4544101f9a987b1c43e14b751419543a650cd8df52387f4b6",
+            "pending": false
+          },
+          "fiddlers-green-2026": {
+            "slug": "fiddlers-green-2026",
+            "title": "Fiddlers Green 2026",
+            "mode": "auto",
+            "lastChange": "2026-11-30T03:51:21.000Z",
+            "lastCheck": "2026-12-01T04:50:15.919Z",
+            "tier": "5 minutes",
+            "intervalMs": 300000,
+            "nextDue": "2026-12-01T04:55:15.919Z",
+            "due": false,
+            "marker": {
+              "ImageCount": 112,
+              "LastUpdated": "2026-11-30T03:49:37+00:00",
+              "ImagesLastUpdated": "2026-11-30T03:51:21+00:00",
+              "SortMethod": "Date Uploaded",
+              "SortDirection": "Descending",
+              "Title": "Fiddlers Green 2026 Expedition"
+            },
+            "contentHash": "1ca5760ec0e65ae4827d886b40039f2051b3e2ef6480a32abd82559f12ccf223",
+            "pending": false
+          },
+          "obv-wild-west-2026": {
+            "slug": "obv-wild-west-2026",
+            "title": "OBV Wild West 2026",
+            "mode": "auto",
+            "lastChange": "2026-11-25T01:08:27.000Z",
+            "lastCheck": "2026-12-01T04:50:15.919Z",
+            "tier": "5 minutes",
+            "intervalMs": 300000,
+            "nextDue": "2026-12-01T04:55:15.919Z",
+            "due": false,
+            "marker": {
+              "ImageCount": 115,
+              "LastUpdated": "2026-11-25T01:07:45+00:00",
+              "ImagesLastUpdated": "2026-11-25T01:08:27+00:00",
+              "SortMethod": "Date Uploaded",
+              "SortDirection": "Descending",
+              "Title": "OBV Wild West 2026 Expedition"
+            },
+            "contentHash": "bd7c0dda580403c36180c17944be60ecbb1702bea5f2074cf88d851a6315473e",
+            "pending": false
+          }
+        },
+        "lastRun": {
+          "trigger": "scheduled",
+          "apiRequests": 0,
+          "htmlWrites": 0,
+          "dataWrites": 0,
+          "metadataWrites": 1,
+          "r2Reads": 2,
+          "published": false,
+          "noChange": true,
+          "checkedGalleries": 0,
+          "pendingGalleries": 0,
+          "elapsedMs": 111,
+          "error": null
+        },
+        "daily": {
+          "2026-12-01": {
+            "scheduledExecutions": 15,
+            "manualExecutions": 6,
+            "apiRequests": 61,
+            "htmlWrites": 22,
+            "dataWrites": 3,
+            "metadataWrites": 22,
+            "r2Reads": 21,
+            "noChangeRuns": 20,
+            "failedRuns": 0
+          }
+        }
+      }
+    }
+  ],
+  "productionDeploy": "6b0e50e79445b2c7eac8f0f4",
+  "productionPublishedAt": "2026-12-01T04:46:20.904Z",
+  "browser": {
+    "openedAt": "2026-12-01T04:57:53.625Z",
+    "initiallyPresent": false,
+    "firstSeenAt": "2026-12-01T05:00:57.350Z",
+    "uploadTimestamp": "2026-12-01T04:54:43+00:00",
+    "elapsedSeconds": 374.35,
+    "openPageAutoUpdated": true,
+    "thumbnailLoaded": true,
+    "lightboxLoaded": true,
+    "serverlessRequests": [],
+    "revision": "e9247cca354b6ea70294"
+  },
+  "verification": {
+    "verifiedAt": "2026-12-01T05:01:11.493Z",
+    "passed": true,
+    "uploadTimestamp": "2026-12-01T04:54:43+00:00",
+    "firstObservedLive": "2026-12-01T05:00:57.350Z",
+    "elapsedSeconds": 374.35,
+    "galleryTotal": 113,
+    "existingPhotosPreserved": 112,
+    "newestFirst": true,
+    "paginationMatchesOrderedSnapshot": true,
+    "pages": [
+      {
+        "page": 1,
+        "photographs": 24,
+        "first": "WkSzw97",
+        "last": "hvxrCcc"
+      },
+      {
+        "page": 2,
+        "photographs": 24,
+        "first": "9BJr2pc",
+        "last": "v8JKwBT"
+      },
+      {
+        "page": 3,
+        "photographs": 24,
+        "first": "qK9fkwj",
+        "last": "LtrNcdT"
+      },
+      {
+        "page": 4,
+        "photographs": 24,
+        "first": "qVp6kFw",
+        "last": "H5RR9Fs"
+      },
+      {
+        "page": 5,
+        "photographs": 17,
+        "first": "X96mCPq",
+        "last": "7XF2NrG"
+      }
+    ],
+    "indexPreviewUpdated": true,
+    "openPageAutoUpdated": true,
+    "realThumbnailAndLightboxLoaded": true,
+    "productionDeploy": "6b0e50e79445b2c7eac8f0f4",
+    "sitePublishDuringTest": false,
+    "manualRefreshDuringTest": false,
+    "scheduledExecutionsSinceInitialObservation": 1,
+    "revisionPublishedAt": "2026-12-01T05:00:15.940Z",
+    "revision": "e9247cca354b6ea70294",
+    "workerFix": {
+      "deployedAt": "2026-12-01T04:57:53.313Z",
+      "versionId": "50da062e-fa70-4b21-ab0e-8448d2074476",
+      "reason": "Use five-minute clock slots so dispatch jitter cannot skip active-gallery checks",
+      "schedules": {
+        "schedules": [
+          {
+            "cron": "*/5 * * * *",
+            "created_on": "2026-12-01T03:39:21.915074Z",
+            "modified_on": "2026-12-01T03:39:21.915074Z"
+          }
+        ]
+      },
+      "netlifyPublished": false,
+      "manualRefreshTriggered": false,
+      "templatesRewritten": false
+    },
+    "disclosure": "A dispatch-jitter scheduling bug was corrected in the existing Cloudflare worker during this test. Its schedule was preserved; no manual refresh, site build, or Netlify publish occurred.",
+    "rows": [
+      {
+        "url": "https://www.k4studios.com/Other/Expeditions/revision.json",
+        "observedAt": "2026-12-01T05:01:10.534Z",
+        "status": 200,
+        "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate"
+      },
+      {
+        "url": "https://expeditions-live.k4studios.com/revisions/e9247cca354b6ea70294/data/fiddlers-green-2026.json",
+        "observedAt": "2026-12-01T05:01:10.657Z",
+        "status": 200,
+        "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate"
+      },
+      {
+        "url": "https://www.k4studios.com/Other/Expeditions/fiddlers-green-2026",
+        "observedAt": "2026-12-01T05:01:10.724Z",
+        "status": 200,
+        "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate"
+      },
+      {
+        "url": "https://www.k4studios.com/Other/Expeditions/fiddlers-green-2026?page=2",
+        "observedAt": "2026-12-01T05:01:10.780Z",
+        "status": 200,
+        "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate"
+      },
+      {
+        "url": "https://www.k4studios.com/Other/Expeditions/fiddlers-green-2026?page=3",
+        "observedAt": "2026-12-01T05:01:10.905Z",
+        "status": 200,
+        "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate"
+      },
+      {
+        "url": "https://www.k4studios.com/Other/Expeditions/fiddlers-green-2026?page=4",
+        "observedAt": "2026-12-01T05:01:11.021Z",
+        "status": 200,
+        "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate"
+      },
+      {
+        "url": "https://www.k4studios.com/Other/Expeditions/fiddlers-green-2026?page=5",
+        "observedAt": "2026-12-01T05:01:11.145Z",
+        "status": 200,
+        "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate"
+      },
+      {
+        "url": "https://www.k4studios.com/Other/Expeditions",
+        "observedAt": "2026-12-01T05:01:11.188Z",
+        "status": 200,
+        "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate"
+      },
+      {
+        "url": "https://expeditions-live.k4studios.com/status.json",
+        "observedAt": "2026-12-01T05:01:11.286Z",
+        "status": 200,
+        "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate"
+      }
+    ],
+    "refreshRun": {
+      "trigger": "scheduled",
+      "apiRequests": 4,
+      "htmlWrites": 6,
+      "dataWrites": 1,
+      "metadataWrites": 2,
+      "r2Reads": 6,
+      "published": true,
+      "noChange": false,
+      "checkedGalleries": 3,
+      "pendingGalleries": 0,
+      "elapsedMs": 3440,
+      "error": null
+    },
+    "revisionTimestampMeaning": "Reported revision timestamp identifies refresh run start; upload latency is measured to actual browser observation, not that timestamp.",
+    "netlifyLogSample": {
+      "from": "2026-12-01T04:54:43.000Z",
+      "to": "2026-12-01T05:02:26.975Z",
+      "rows": [
+        {
+          "function": "ssr",
+          "reportLines": 0,
+          "expeditionRenderLines": 0,
+          "sketchRenderLines": 0,
+          "truncated": false
+        },
+        {
+          "function": "smart-404",
+          "reportLines": 0,
+          "expeditionRenderLines": 0,
+          "sketchRenderLines": 0,
+          "truncated": false
+        },
+        {
+          "function": "smart-404-lookup",
+          "reportLines": 0,
+          "expeditionRenderLines": 0,
+          "sketchRenderLines": 0,
+          "truncated": false
+        }
+      ],
+      "limitation": "Short sampled provider-log window, subject to ingestion lag. This does not replace seven complete billing days."
+    }
+  }
+}

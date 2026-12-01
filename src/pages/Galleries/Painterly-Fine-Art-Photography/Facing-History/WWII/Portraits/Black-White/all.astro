@@ -1,5 +1,6 @@
 ---
-export const prerender = false;
+export const prerender = true;
+const activeThemeSlug = Astro.props.collectionTheme || "";
 
 import CommercialCollectionAllPage from "@/components/all-pages/CommercialCollectionAllPage.astro";
 import { galleryData as rawGalleryData } from "@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White.mjs";
@@ -35,4 +36,4 @@ const copy = {
 };
 ---
 
-<CommercialCollectionAllPage rawGalleryData={rawGalleryData} entranceData={entranceData} basePath={basePath} canonicalPath={canonicalPath} breadcrumbHtml={breadcrumbHtml} breadcrumbStructuredItems={breadcrumbStructuredItems} sectionDockItems={sectionDockItems} dockCenterIndex={dockCenterIndex} currentDockTitle="The WWII Black and White Portraits" archiveContext={{ categoryUrl: "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits", categoryName: "WWII Portraits" }} identity={{ collectionName: "WWII Portraits", variantName: "Black & White", variantDescriptor: `${variantDescriptor} WWII portrait`, gatewayBrandLabel: "WWII Portrait Fine Art Prints - Black & White Collection" }} copy={copy} />
+<CommercialCollectionAllPage activeThemeSlug={activeThemeSlug} rawGalleryData={rawGalleryData} entranceData={entranceData} basePath={basePath} canonicalPath={canonicalPath} breadcrumbHtml={breadcrumbHtml} breadcrumbStructuredItems={breadcrumbStructuredItems} sectionDockItems={sectionDockItems} dockCenterIndex={dockCenterIndex} currentDockTitle="The WWII Black and White Portraits" archiveContext={{ categoryUrl: "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits", categoryName: "WWII Portraits" }} identity={{ collectionName: "WWII Portraits", variantName: "Black & White", variantDescriptor: `${variantDescriptor} WWII portrait`, gatewayBrandLabel: "WWII Portrait Fine Art Prints - Black & White Collection" }} copy={copy} />

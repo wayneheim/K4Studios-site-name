@@ -1,4 +1,4 @@
-export function calculateShipping({ items, destination, config }) {
+function calculateBaseShipping({ items, destination, config }) {
   if (!["sandbox", "live"].includes(config?.mode)) throw new Error("A valid commerce shipping mode is required.");
   if (String(destination?.countryCode || "").trim().toUpperCase() !== "US") {
     throw new Error("K4 checkout currently ships only within the United States.");
@@ -60,5 +60,24 @@ export function calculateShipping({ items, destination, config }) {
     charges,
     shippingCents: charges.reduce((total, charge) => total + charge.amountCents, 0),
   });
+}
+
+export function calculateShipping({ items, destination, config }) {
+  const base = calculateBaseShipping({ items, destination, config });
+  const eligible = item => item.editionType === "open" && !item.editionLimit
+    && item.seriesKey !== "engrained" && item.fulfillment !== "engrained";
+  const eligibleQuantity = items.filter(eligible).reduce((sum, item) => sum + item.quantity, 0);
+  let combinedShippingDiscountCents = 0;
+  if (eligibleQuantity >= 5) {
+    const excludedItems = items.filter(item => !eligible(item));
+    const excludedShipping = excludedItems.length
+      ? calculateBaseShipping({ items: excludedItems, destination, config }).shippingCents : 0;
+    // Preserve the full shipping charge for limited editions and Engrained.
+    const eligibleShipping = Math.max(0, base.shippingCents - excludedShipping);
+    combinedShippingDiscountCents = Math.round(eligibleShipping * 15 / 100);
+  }
+  return Object.freeze({ ...base, subtotalCents: base.shippingCents,
+    combinedShippingDiscountCents, eligibleQuantity,
+    shippingCents: base.shippingCents - combinedShippingDiscountCents });
 }
 

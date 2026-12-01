@@ -1,0 +1,37 @@
+{
+  "preparedAt": "2026-11-30T17:14:01.923Z",
+  "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits",
+  "file": "tmp/image-netlify-preview/dist/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/index.html",
+  "beforeSha256": "d3aa2b8044fc21727a3ea85a16d1a01db4bbd14babd1ec77daa83dc1f4c658eb",
+  "afterSha256": "f6f7986ef0133b126a2060abe3c297f1eceaa50321dcd79d10d855186f35f2c6",
+  "beforeHeading": "<h1 class=\"page-title fade-in reveal-on-scroll\" data-astro-cid-wikc6p67><a class=\"zone-h1-link\" href=\"/Civil-War-Art\" data-zone-h1-link style=\"--zone-h1-cursor:pointer\" data-astro-cid-6wjeplca>Civil War Art</a> — Portraits in Historically Themed Fine Art Photography by Wayne Heim<script type=\"module\" src=\"/_astro/ZoneH1Text.astro_astro_type_script_index_0_lang.B652aWZQ.js\"></script></h1>",
+  "afterHeading": "<h1 class=\"page-title fade-in reveal-on-scroll\" data-astro-cid-wikc6p67><a class=\"zone-h1-link\" href=\"/Civil-War-Art\" data-zone-h1-link style=\"--zone-h1-cursor:pointer\" data-astro-cid-6wjeplca>Civil War Art</a> — Portraits in Historically Themed <br>Fine Art Photography by Wayne Heim<script type=\"module\" src=\"/_astro/ZoneH1Text.astro_astro_type_script_index_0_lang.B652aWZQ.js\"></script></h1>",
+  "onlyHeadingMarkupChanged": true,
+  "productionChanged": false,
+  "checkedAt": "2026-11-30T17:14:55.426Z",
+  "passed": true,
+  "browserChecks": [
+    {
+      "viewport": 1350,
+      "text": "Civil War Art — Portraits in Historically Themed Fine Art Photography by Wayne Heim",
+      "breaks": 1,
+      "themedTop": 574,
+      "fineTop": 606.796875,
+      "scrollWidth": 1200,
+      "width": 1200,
+      "link": "/Civil-War-Art",
+      "passed": true
+    },
+    {
+      "viewport": 390,
+      "text": "Civil War Art — Portraits in Historically Themed Fine Art Photography by Wayne Heim",
+      "breaks": 1,
+      "themedTop": 497.578125,
+      "fineTop": 539.171875,
+      "scrollWidth": 358,
+      "width": 358,
+      "link": "/Civil-War-Art",
+      "passed": true
+    }
+  ]
+}

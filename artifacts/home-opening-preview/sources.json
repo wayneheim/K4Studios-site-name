@@ -1,0 +1,24 @@
+[
+  {
+    "role": "native",
+    "id": "i-7hD9CCh",
+    "file": "artifacts\\home-opening-preview\\native-i-7hD9CCh-x2.jpg",
+    "width": 720,
+    "height": 960
+  },
+  {
+    "role": "mountain",
+    "id": "i-xfBNqVW",
+    "file": "artifacts\\home-opening-preview\\mountain-i-xfBNqVW-x2.jpg",
+    "width": 720,
+    "height": 960
+  },
+  {
+    "role": "train",
+    "id": "i-tqSQMQK",
+    "title": "Progress, Interrupted",
+    "file": "artifacts\\home-opening-preview\\train-i-tqSQMQK-xl.jpg",
+    "width": 1024,
+    "height": 768
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "createdAt": "2026-11-30T05:47:42.626Z",
+  "origin": "http://127.0.0.1:4342",
+  "hostedFunctionInvocations": 0,
+  "imagePixels": "local placeholder; prices and interaction only",
+  "samples": [
+    {
+      "lane": "open",
+      "imageId": "i-C5ZGjMH",
+      "price": 150,
+      "productKey": "foundation-11x14-lustre",
+      "path": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/i-C5ZGjMH/print/foundation-11x14-lustre",
+      "static": true,
+      "selectedModalMatches": true
+    },
+    {
+      "lane": "Chronicle",
+      "imageId": "i-DRBBHkV",
+      "price": 1100,
+      "productKey": "chronicle-16x20-cotton-rag",
+      "path": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Architecture/Gallery/i-DRBBHkV/print/chronicle-16x20-cotton-rag",
+      "static": true,
+      "selectedModalMatches": true
+    },
+    {
+      "lane": "Legend",
+      "imageId": "i-xpv7z8j",
+      "price": 5000,
+      "productKey": "legend-40x60-cotton-rag",
+      "path": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-xpv7z8j/print/legend-40x60-cotton-rag",
+      "static": true,
+      "selectedModalMatches": true
+    },
+    {
+      "lane": "Engrained",
+      "imageId": "i-Lk9XZKB",
+      "price": 1650,
+      "productKey": "engrained-i-Lk9XZKB",
+      "path": "https://www.k4studios.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-Lk9XZKB/print/engrained-i-Lk9XZKB",
+      "static": true,
+      "selectedModalMatches": true
+    },
+    {
+      "lane": "open-only landscape",
+      "imageId": "i-wqJHvpV",
+      "price": 75,
+      "productKey": "foundation-8x10-pearl",
+      "path": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery/i-wqJHvpV/print/foundation-8x10-pearl",
+      "static": true,
+      "selectedModalMatches": true
+    }
+  ],
+  "errors": [],
+  "dropdownNavigation": {
+    "staysOnDeployment": true,
+    "productKey": "sketch-5x7-pearl"
+  },
+  "chapterNavigation": {
+    "clearsVariantPath": true,
+    "hidesPreviousOffer": true
+  },
+  "homepage": {
+    "path": "/",
+    "status": 200,
+    "delivery": "static",
+    "bytes": 199220
+  },
+  "ssrSpotCheck": {
+    "path": "/Western-Wall-Art",
+    "status": 200,
+    "delivery": "local-ssr",
+    "bytes": 537914
+  },
+  "server": {
+    "staticRequests": 361,
+    "localSsrRequests": 1,
+    "blockedExternalRequests": 0
+  },
+  "blockedBrowserExternalRequests": 56,
+  "passed": true
+}

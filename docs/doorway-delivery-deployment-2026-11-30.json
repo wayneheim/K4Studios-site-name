@@ -1,0 +1,28 @@
+{
+  "deployedAt": "2026-11-30T08:36:30.289Z",
+  "site_id": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+  "site_name": "k4studios",
+  "deploy_id": "6b0d34a6f216974cafc31b9e",
+  "deploy_url": "https://image-r2-test-20261130--k4studios.netlify.app",
+  "logs": "https://app.netlify.com/projects/k4studios/deploys/6b0d34a6f216974cafc31b9e",
+  "function_logs": "https://app.netlify.com/projects/k4studios/logs/functions?scope=deploy:6b0d34a6f216974cafc31b9e",
+  "edge_function_logs": "https://app.netlify.com/projects/k4studios/logs/edge-functions?scope=deployid:6b0d34a6f216974cafc31b9e",
+  "productionPromoted": false,
+  "remoteBuildTriggered": false,
+  "productionImageProxyChanged": false,
+  "productionAnalyticsChanged": false,
+  "merchantFeedPreserved": true,
+  "westernWallArtStatic": true,
+  "localSmoke": [
+    {
+      "route": "/",
+      "delivery": "static",
+      "status": 200
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "delivery": "local-ssr",
+      "status": 200
+    }
+  ]
+}

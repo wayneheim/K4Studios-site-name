@@ -1,0 +1,619 @@
+{
+  "observedDate": "2026-11-29",
+  "worker": {
+    "name": "k4-image-proxy",
+    "deployment": {
+      "id": "95e3d1fe-7873-481f-9fdc-014149b6600b",
+      "source": "wrangler",
+      "strategy": "percentage",
+      "author_email": "wayneheim@aol.com",
+      "annotations": {
+        "workers/message": "Extend confirmed rotating-crawler block to Paris IPv6 pool",
+        "workers/triggered_by": "deployment"
+      },
+      "versions": [
+        {
+          "version_id": "eb9e5078-444c-4a4b-bea3-b71235975a1a",
+          "percentage": 100
+        }
+      ],
+      "created_on": "2026-11-17T22:41:52.330877Z"
+    },
+    "sourceSha256": "f4bcb1cab8698d5899bf82283429fbe80a2c2fec7923d7d24c6680679133f21e",
+    "settings": {
+      "placement": {},
+      "compatibility_date": "2024-01-01",
+      "compatibility_flags": [],
+      "usage_model": "standard",
+      "tags": [
+        "cf:service=k4-image-proxy"
+      ],
+      "tail_consumers": [],
+      "logpush": false,
+      "annotations": {
+        "workers/message": "Extend confirmed rotating-crawler block to Paris IPv6 pool",
+        "workers/triggered_by": "version_upload"
+      },
+      "bindings": [
+        {
+          "name": "ADMIN_PASS",
+          "type": "secret_text"
+        },
+        {
+          "name": "ANALYTICS",
+          "type": "service",
+          "service": "k4-analytics"
+        },
+        {
+          "name": "ANALYTICS_ENABLED",
+          "type": "plain_text",
+          "text": "true"
+        },
+        {
+          "name": "DATAFORSEO_LOGIN",
+          "type": "secret_text"
+        },
+        {
+          "name": "DATAFORSEO_PASSWORD",
+          "type": "secret_text"
+        },
+        {
+          "name": "DB",
+          "type": "d1",
+          "database_id": "f2c159b0-b0f1-4056-934c-90e9b8a92e14"
+        },
+        {
+          "name": "IMAGE_VERIFIED_BOT_BYPASS",
+          "type": "plain_text",
+          "text": "true"
+        },
+        {
+          "name": "K4_FRICTION_TEST_TOKEN",
+          "type": "secret_text"
+        }
+      ]
+    },
+    "routes": [
+      {
+        "id": "c47935d256214f5e8e84d0bbc4b30a78",
+        "pattern": "k4studios.com/img/*",
+        "script": "k4-image-proxy",
+        "request_limit_fail_open": false
+      },
+      {
+        "id": "9b6d48abf49f4c6fbdd8084384426a03",
+        "pattern": "www.k4studios.com/img/*",
+        "script": "k4-image-proxy",
+        "request_limit_fail_open": false
+      },
+      {
+        "id": "794daa18324542b488e6f2b39698e563",
+        "pattern": "edge.k4studios.com/__k4track/event*",
+        "script": "k4-analytics",
+        "request_limit_fail_open": false
+      },
+      {
+        "id": "20f42c1be16d44d69a2c590f55bdd928",
+        "pattern": "edge.k4studios.com/edge-event*",
+        "script": "k4-analytics",
+        "request_limit_fail_open": false
+      },
+      {
+        "id": "52cfeaedb5aa4e718d368ed8901e5d7f",
+        "pattern": "edge.k4studios.com/__k4stats*",
+        "script": "k4-analytics",
+        "request_limit_fail_open": false
+      },
+      {
+        "id": "f44de901c94c453d9475cc22b59a5ba0",
+        "pattern": "edge.k4studios.com/_state*",
+        "script": "k4-analytics",
+        "request_limit_fail_open": false
+      },
+      {
+        "id": "acd82b0e02bd40108679b9a55360c9a3",
+        "pattern": "edge.k4studios.com/__k4e*",
+        "script": "k4-analytics",
+        "request_limit_fail_open": false
+      },
+      {
+        "id": "6d6be9a1f2334aafa51d2d8418b529c7",
+        "pattern": "edge.k4studios.com/track*",
+        "script": "k4-analytics",
+        "request_limit_fail_open": false
+      }
+    ],
+    "schedules": {
+      "schedules": [
+        {
+          "cron": "0 6 * * *",
+          "created_on": "2026-02-14T02:50:12.901363Z",
+          "modified_on": "2026-02-14T02:50:12.901363Z"
+        }
+      ]
+    },
+    "workersAccountSettings": {
+      "default_usage_model": "standard",
+      "green_compute": false
+    },
+    "billingPlanVerified": false,
+    "cacheRulesVerified": false
+  },
+  "manifest": {
+    "count": 3230,
+    "slotOriginDesignators": {
+      "s": {
+        "S": 3088,
+        "M": 7,
+        "L": 1
+      },
+      "m": {
+        "M": 1772,
+        "L": 1309,
+        "XL": 10
+      },
+      "l": {
+        "L": 1782,
+        "XL": 1313,
+        "M": 1
+      },
+      "xl": {
+        "XL": 3021,
+        "L": 75
+      },
+      "src": {
+        "XL": 3157,
+        "L": 73
+      }
+    },
+    "portraitMapping": {
+      "s": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/KPZv9kkdJZF5rb7mPGF7jmLV222CRxSzpC8n2qXJq/S/cowboy%20photography%20painting_HF29245-250-S.jpg",
+      "m": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/M7QxZ3VQRcVfqZKGVxdT9vfz9wHZFG8qvVtnR6c5v/L/cowboy%20photography%20painting_HF29245-250-L.jpg",
+      "l": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/KNVfXXkzZWQPzsknRPt6jKWTWbr7q9gSJHFHLd8kr/XL/cowboy%20photography%20painting_HF29245-250-XL.jpg",
+      "xl": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/KNVfXXkzZWQPzsknRPt6jKWTWbr7q9gSJHFHLd8kr/XL/cowboy%20photography%20painting_HF29245-250-XL.jpg",
+      "src": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/KNVfXXkzZWQPzsknRPt6jKWTWbr7q9gSJHFHLd8kr/XL/cowboy%20photography%20painting_HF29245-250-XL.jpg"
+    },
+    "landscapeMapping": {
+      "s": "/Galleries/Fine-Art-Photography/Architecture/Gallery/i-QkG3vmv/4/MhGWxQrSBTHzxSwhchKJmr4pPpSHZnDsXfgp8Tgdb/S/_IMG3022-S.jpg",
+      "m": "/Galleries/Fine-Art-Photography/Architecture/Gallery/i-QkG3vmv/4/Kq4qWThvGQPFwxwNXqGm4dmHdqD22z8ZxVHTBb7FQ/M/_IMG3022-M.jpg",
+      "l": "/Galleries/Fine-Art-Photography/Architecture/Gallery/i-QkG3vmv/4/McShS2qts8jbpKNRkgTb5j74LHnHv6ZdmcxRSX4dS/L/_IMG3022-L.jpg",
+      "xl": "/Galleries/Fine-Art-Photography/Architecture/Gallery/i-QkG3vmv/4/Kj4mjtBf3tDZZwprL2rZcqMVXn6kkWLQT5sr3XSzP/XL/_IMG3022-XL.jpg",
+      "src": "/Galleries/Fine-Art-Photography/Architecture/Gallery/i-QkG3vmv/4/Kj4mjtBf3tDZZwprL2rZcqMVXn6kkWLQT5sr3XSzP/XL/_IMG3022-XL.jpg"
+    }
+  },
+  "smugmug": {
+    "access": "Public API key works; owner OAuth access-token values are empty.",
+    "replacementTestPerformed": false,
+    "portraitSizes": {
+      "ImageSizeTiny": {
+        "width": 100,
+        "height": 100,
+        "watermarked": false,
+        "url": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/LMvqcxpXpnw4Hf9Vh8DVDjf3STGPVwm2TBBrf6t3K/Ti/cowboy%20photography%20painting_HF29245-250-Ti.jpg"
+      },
+      "ImageSizeThumb": {
+        "width": 150,
+        "height": 150,
+        "watermarked": false,
+        "url": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/M5SFvDjq4GNTTqJDBQMtnq8R9mBRLQDGnFgr2rqrz/Th/cowboy%20photography%20painting_HF29245-250-Th.jpg"
+      },
+      "ImageSizeSmall": {
+        "width": 225,
+        "height": 300,
+        "watermarked": false,
+        "url": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/KPZv9kkdJZF5rb7mPGF7jmLV222CRxSzpC8n2qXJq/S/cowboy%20photography%20painting_HF29245-250-S.jpg"
+      },
+      "ImageSizeMedium": {
+        "width": 338,
+        "height": 450,
+        "watermarked": false,
+        "url": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/L3Z79SxkWdnkQZrQMcjJQKMwfNkxQP6P4JDxvs9gj/M/cowboy%20photography%20painting_HF29245-250-M.jpg"
+      },
+      "ImageSizeLarge": {
+        "width": 450,
+        "height": 600,
+        "watermarked": false,
+        "url": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/M7QxZ3VQRcVfqZKGVxdT9vfz9wHZFG8qvVtnR6c5v/L/cowboy%20photography%20painting_HF29245-250-L.jpg"
+      },
+      "ImageSizeXLarge": {
+        "width": 576,
+        "height": 768,
+        "watermarked": false,
+        "url": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/KNVfXXkzZWQPzsknRPt6jKWTWbr7q9gSJHFHLd8kr/XL/cowboy%20photography%20painting_HF29245-250-XL.jpg"
+      }
+    },
+    "landscapeSizes": {
+      "ImageSizeTiny": {
+        "width": 100,
+        "height": 66,
+        "watermarked": false,
+        "url": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Architecture/Gallery/i-QkG3vmv/4/NXpR88BVq7329gK8fMpcDxjrWCKkSWpLcrtdFpTCp/Ti/_IMG3022-Ti.jpg"
+      },
+      "ImageSizeThumb": {
+        "width": 149,
+        "height": 99,
+        "watermarked": false,
+        "url": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Architecture/Gallery/i-QkG3vmv/4/ML5j8fhtwSsPHNGctvKCZXxRrxSjSh9KvKhQ329LJ/Th/_IMG3022-Th.jpg"
+      },
+      "ImageSizeSmall": {
+        "width": 400,
+        "height": 265,
+        "watermarked": false,
+        "url": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Architecture/Gallery/i-QkG3vmv/4/MhGWxQrSBTHzxSwhchKJmr4pPpSHZnDsXfgp8Tgdb/S/_IMG3022-S.jpg"
+      },
+      "ImageSizeMedium": {
+        "width": 599,
+        "height": 397,
+        "watermarked": false,
+        "url": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Architecture/Gallery/i-QkG3vmv/4/Kq4qWThvGQPFwxwNXqGm4dmHdqD22z8ZxVHTBb7FQ/M/_IMG3022-M.jpg"
+      },
+      "ImageSizeLarge": {
+        "width": 800,
+        "height": 530,
+        "watermarked": true,
+        "url": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Architecture/Gallery/i-QkG3vmv/4/McShS2qts8jbpKNRkgTb5j74LHnHv6ZdmcxRSX4dS/L/_IMG3022-L.jpg"
+      },
+      "ImageSizeXLarge": {
+        "width": 1024,
+        "height": 678,
+        "watermarked": true,
+        "url": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Architecture/Gallery/i-QkG3vmv/4/Kj4mjtBf3tDZZwprL2rZcqMVXn6kkWLQT5sr3XSzP/XL/_IMG3022-XL.jpg"
+      }
+    },
+    "freshnessSamples": [
+      {
+        "ImageKey": "ncFcHDM",
+        "LastUpdated": "2025-05-01T01:48:45+00:00",
+        "Serial": 2,
+        "ArchivedMD5Present": false
+      },
+      {
+        "ImageKey": "Dw9TGRH",
+        "LastUpdated": "2026-11-28T05:18:38+00:00",
+        "Serial": 0,
+        "ArchivedMD5Present": false
+      }
+    ],
+    "rateLimitSample": {
+      "cache-control": "private, no-store, no-cache, max-age=0, must-revalidate",
+      "date": "Sun, 29 Nov 2026 22:18:05 GMT",
+      "server": "nginx",
+      "x-cache": "Miss from cloudfront",
+      "x-ratelimit-remaining": "99990",
+      "x-ratelimit-reset": "1795994227"
+    },
+    "expeditionSamples": {
+      "echoes": {
+        "album": {
+          "name": "Echoes of the West 2026 Expedition",
+          "key": "SqqxTN",
+          "total": 247,
+          "sortMethod": "Date Uploaded",
+          "sortDirection": "Descending"
+        },
+        "images": [
+          {
+            "ImageKey": "Dw9TGRH",
+            "LastUpdated": "2026-11-28T05:18:38+00:00"
+          },
+          {
+            "ImageKey": "Bg5KWtk",
+            "LastUpdated": "2026-11-28T05:18:25+00:00"
+          }
+        ],
+        "sizeDetails": {
+          "/api/v2/image/Dw9TGRH-0!sizedetails?_shorturis=": {
+            "ImageSizeTiny": {
+              "width": 100,
+              "height": 100,
+              "watermarked": false
+            },
+            "ImageSizeThumb": {
+              "width": 150,
+              "height": 150,
+              "watermarked": false
+            },
+            "ImageSizeSmall": {
+              "width": 222,
+              "height": 300,
+              "watermarked": false
+            },
+            "ImageSizeMedium": {
+              "width": 334,
+              "height": 450,
+              "watermarked": true
+            },
+            "ImageSizeLarge": {
+              "width": 445,
+              "height": 600,
+              "watermarked": true
+            }
+          },
+          "/api/v2/image/Bg5KWtk-0!sizedetails?_shorturis=": {
+            "ImageSizeTiny": {
+              "width": 100,
+              "height": 100,
+              "watermarked": false
+            },
+            "ImageSizeThumb": {
+              "width": 150,
+              "height": 150,
+              "watermarked": false
+            },
+            "ImageSizeSmall": {
+              "width": 400,
+              "height": 279,
+              "watermarked": false
+            },
+            "ImageSizeMedium": {
+              "width": 600,
+              "height": 419,
+              "watermarked": true
+            },
+            "ImageSizeLarge": {
+              "width": 800,
+              "height": 559,
+              "watermarked": true
+            }
+          }
+        }
+      },
+      "fiddlers": {
+        "album": {
+          "name": "Fiddlers Green 2026 Expedition",
+          "key": "jMLWV5",
+          "total": 106,
+          "sortMethod": "Date Uploaded",
+          "sortDirection": "Descending"
+        },
+        "images": [
+          {
+            "ImageKey": "VmbmHdH",
+            "LastUpdated": "2026-11-09T16:05:59+00:00"
+          },
+          {
+            "ImageKey": "jjkpM3B",
+            "LastUpdated": "2026-11-08T04:04:17+00:00"
+          }
+        ],
+        "sizeDetails": {
+          "/api/v2/image/VmbmHdH-2!sizedetails?_shorturis=": {
+            "ImageSizeTiny": {
+              "width": 100,
+              "height": 100,
+              "watermarked": false
+            },
+            "ImageSizeThumb": {
+              "width": 150,
+              "height": 150,
+              "watermarked": false
+            },
+            "ImageSizeSmall": {
+              "width": 213,
+              "height": 300,
+              "watermarked": false
+            },
+            "ImageSizeMedium": {
+              "width": 320,
+              "height": 450,
+              "watermarked": true
+            },
+            "ImageSizeLarge": {
+              "width": 427,
+              "height": 600,
+              "watermarked": true
+            }
+          },
+          "/api/v2/image/jjkpM3B-0!sizedetails?_shorturis=": {
+            "ImageSizeTiny": {
+              "width": 100,
+              "height": 100,
+              "watermarked": false
+            },
+            "ImageSizeThumb": {
+              "width": 150,
+              "height": 150,
+              "watermarked": false
+            },
+            "ImageSizeSmall": {
+              "width": 225,
+              "height": 300,
+              "watermarked": false
+            },
+            "ImageSizeMedium": {
+              "width": 338,
+              "height": 450,
+              "watermarked": true
+            },
+            "ImageSizeLarge": {
+              "width": 450,
+              "height": 600,
+              "watermarked": true
+            }
+          }
+        }
+      },
+      "obv": {
+        "album": {
+          "name": "OBV Wild West 2026 Expedition",
+          "key": "hXH8Wx",
+          "total": 115,
+          "sortMethod": "Date Uploaded",
+          "sortDirection": "Descending"
+        },
+        "images": [
+          {
+            "ImageKey": "MTnkbbW",
+            "LastUpdated": "2026-11-20T21:37:41+00:00"
+          },
+          {
+            "ImageKey": "gcx5g9X",
+            "LastUpdated": "2026-11-20T21:38:08+00:00"
+          }
+        ],
+        "sizeDetails": {
+          "/api/v2/image/MTnkbbW-0!sizedetails?_shorturis=": {
+            "ImageSizeTiny": {
+              "width": 100,
+              "height": 100,
+              "watermarked": false
+            },
+            "ImageSizeThumb": {
+              "width": 150,
+              "height": 150,
+              "watermarked": false
+            },
+            "ImageSizeSmall": {
+              "width": 198,
+              "height": 300,
+              "watermarked": false
+            },
+            "ImageSizeMedium": {
+              "width": 297,
+              "height": 450,
+              "watermarked": true
+            },
+            "ImageSizeLarge": {
+              "width": 396,
+              "height": 600,
+              "watermarked": true
+            },
+            "ImageSizeXLarge": {
+              "width": 507,
+              "height": 768,
+              "watermarked": true
+            }
+          },
+          "/api/v2/image/gcx5g9X-1!sizedetails?_shorturis=": {
+            "ImageSizeTiny": {
+              "width": 100,
+              "height": 100,
+              "watermarked": false
+            },
+            "ImageSizeThumb": {
+              "width": 150,
+              "height": 150,
+              "watermarked": false
+            },
+            "ImageSizeSmall": {
+              "width": 400,
+              "height": 300,
+              "watermarked": false
+            },
+            "ImageSizeMedium": {
+              "width": 600,
+              "height": 450,
+              "watermarked": true
+            },
+            "ImageSizeLarge": {
+              "width": 800,
+              "height": 600,
+              "watermarked": true
+            },
+            "ImageSizeXLarge": {
+              "width": 1024,
+              "height": 768,
+              "watermarked": true
+            }
+          }
+        }
+      }
+    },
+    "expeditionByteChecks": [
+      {
+        "size": "ImageSizeSmall",
+        "width": 222,
+        "height": 300,
+        "watermarked": false,
+        "status": 200,
+        "bytes": 33266,
+        "sha256": "7fe4d513aced007723049d5e8857631739b00c972e5c7c4922ebb1b53ed01fd8",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-type": "image/jpeg",
+          "date": "Sun, 29 Nov 2026 22:19:24 GMT",
+          "etag": "\"24331fda2c82110f7c052385cd30fd12\"",
+          "last-modified": "Sat, 28 Nov 2026 05:18:38 GMT"
+        }
+      },
+      {
+        "size": "ImageSizeMedium",
+        "width": 334,
+        "height": 450,
+        "watermarked": true,
+        "status": 200,
+        "bytes": 66068,
+        "sha256": "c50b2c770db467d12d8b5cd87cf9763df1d4378ea65d1beb6daa171f211db2f8",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-type": "image/jpeg",
+          "date": "Sat, 28 Nov 2026 19:52:18 GMT",
+          "last-modified": "Sat, 28 Nov 2026 05:18:38 GMT"
+        }
+      },
+      {
+        "size": "ImageSizeLarge",
+        "width": 445,
+        "height": 600,
+        "watermarked": true,
+        "status": 200,
+        "bytes": 109700,
+        "sha256": "8c7058d400bf38a44df4793451cbdb4f596a300e23bdcd857bcc823295c22fa1",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-type": "image/jpeg",
+          "date": "Sun, 29 Nov 2026 22:19:25 GMT",
+          "last-modified": "Sat, 28 Nov 2026 05:18:38 GMT"
+        }
+      }
+    ]
+  },
+  "r2": {
+    "bucket": "k4studios-audio",
+    "objectCount": 66,
+    "bytes": 60337498,
+    "decimalGB": 0.060337498,
+    "GiB": 0.056193673983216286,
+    "listRequests": 1,
+    "bytesByClass": {
+      "STANDARD": 60337498
+    },
+    "observedAt": "2026-11-29T22:18:04.099Z"
+  },
+  "d1": [
+    {
+      "uuid": "aae2fc13-6b8b-49fd-8716-1cd308c7278e",
+      "name": "k4-commerce-live",
+      "created_at": "2026-10-31T02:46:47.789Z",
+      "version": "production",
+      "jurisdiction": null,
+      "num_tables": 0,
+      "file_size": 479232
+    },
+    {
+      "uuid": "b59568c8-a6de-43d4-8cf0-9d6ef881dc0f",
+      "name": "k4-commerce-sandbox",
+      "created_at": "2026-10-30T00:54:22.168Z",
+      "version": "production",
+      "jurisdiction": null,
+      "num_tables": 0,
+      "file_size": 278528
+    },
+    {
+      "uuid": "f2c159b0-b0f1-4056-934c-90e9b8a92e14",
+      "name": "k4-analytics",
+      "created_at": "2026-02-07T22:39:28.927Z",
+      "version": "production",
+      "jurisdiction": null,
+      "num_tables": 0,
+      "file_size": 486858752
+    }
+  ],
+  "queues": [],
+  "localWarmerLastRecordedSuccess": {
+    "lastWarm": 1795042272511,
+    "successCount": 741,
+    "failCount": 0,
+    "totalCount": 741
+  }
+}

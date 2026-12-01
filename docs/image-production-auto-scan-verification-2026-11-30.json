@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-11-30T22:06:40.620Z",
+  "jobId": "a86223a8-78ff-4d71-83c3-825d60211dff",
+  "gallery": "Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+  "budgetBefore": "4497",
+  "reviewUnchanged": true,
+  "buttonPassed": true,
+  "verifiedAt": "2026-11-30T22:08:58.207Z",
+  "state": "completed",
+  "result": "4 checked, 0 updated, 0 failed",
+  "error": null,
+  "dispatch": {
+    "notBefore": null,
+    "wakeAfter": null,
+    "leaseUntil": null,
+    "cursor": 4,
+    "claimId": "7a065bcb-ae96-49bb-af83-1d53428edb96"
+  },
+  "cloudEnabled": true,
+  "ownerConnected": true,
+  "budget": {
+    "provider": "cloudflare-images",
+    "cloudflareVerified": true,
+    "accountUsageKnown": false,
+    "cloudflareRemaining": 4497,
+    "cloudflareTransformsUsed": 3,
+    "limit": 4500,
+    "cycle": "2026-11",
+    "resetsAt": "2026-12-01T00:00:00.000Z",
+    "dailyDispatchRemaining": 970,
+    "dailyDispatchResetsAt": "2026-12-01T00:00:00.000Z",
+    "remainingLabel": "Our cloud cap remaining"
+  },
+  "passed": true
+}

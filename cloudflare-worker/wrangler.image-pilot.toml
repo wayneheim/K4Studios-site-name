@@ -1,0 +1,15 @@
+name = "k4-image-pilot"
+main = "image-pilot/worker.js"
+account_id = "c5ae1f4fcace74d8a47cae50fc60a198"
+compatibility_date = "2026-11-29"
+workers_dev = true
+preview_urls = false
+routes = []
+
+[[r2_buckets]]
+binding = "PILOT_IMAGES"
+bucket_name = "k4-image-pilot"
+
+# PILOT_TOKEN is a Worker secret; never put its value in this file.
+# Conversion happens in the local pilot runner using the approved sharp encoder.
+# No Images binding: provider allowance/plan visibility must be verified before activation.

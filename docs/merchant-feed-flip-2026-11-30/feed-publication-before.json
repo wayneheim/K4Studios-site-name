@@ -1,0 +1,6 @@
+{
+  "recordedAt": "2026-11-30T06:38:23.016Z",
+  "productionDeployId": "6b0d14d869562deeb7227b43",
+  "feedSha256": "02c390d5635deb41e62a7942498286f56aa565523b86ce771ce3fb2fee1a1955",
+  "rollbackFolder": "feed-publication-before"
+}

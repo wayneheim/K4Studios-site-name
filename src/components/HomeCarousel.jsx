@@ -9,19 +9,18 @@
  * 3. #418 React hydration errors (client:only="react" in Astro)
  * 
  * Selection strategy:
- * - Always start with 1 cowboy image (hero position)
- * - Pick from alternating pools (painterly/traditional) for variety
+ * - Western images occupy every odd-numbered position, starting with the hero
+ * - Alternate with three different collection pools for variety
  * - Use session storage to avoid showing same images on navigation
  */
 
 import { useEffect, useRef, useState } from "react";
 import "../styles/ImageBar2.css";
-import { warmImage } from "../utils/warmImage";
 import { getSemanticImageUrl } from "../utils/imageProxy.js";
 
 // ✅ Proxy URL helper - never expose SmugMug URLs to crawlers
 const getGalleryPathFromImageHref = (href = "") => String(href || "").replace(/\/i-[a-zA-Z0-9-]+\/?$/, "");
-const getCarouselImageSrc = (image, size = "s") =>
+const getCarouselImageSrc = (image, size = "m") =>
   image?.id ? getSemanticImageUrl(image, { galleryPath: image.galleryPath || getGalleryPathFromImageHref(image.href) }, size) : "";
 
 // Fisher-Yates shuffle
@@ -93,8 +92,8 @@ function getImageAltText(image) {
 }
 
 // Select carousel slides from pools with variety
-// Strategy: 1 cowboy (hero) + 4 images from 4 different random pools + 1 cowboy (not adjacent)
-function selectSlides(pools, heroWebpSrcs) {
+// Three Western/other pairs keep odd positions Western, including across the loop.
+function selectSlides(pools) {
   const slides = [];
   const usedIds = new Set();
   
@@ -116,21 +115,7 @@ function selectSlides(pools, heroWebpSrcs) {
     return pick;
   };
   
-  // 1. Pick FIRST cowboy (hero position)
-  const cowboy1 = pickFromPool(pools.westernCowboy);
-  if (cowboy1) {
-    const heroSrc = getCarouselImageSrc(cowboy1, 's');
-    slides.push({
-      ...cowboy1,
-      src: heroSrc,
-      srcS: heroSrc,
-      fetchpriority: 'high',
-      loading: undefined,
-      className: 'k4-home-carousel-img k4-home-carousel-img--1 loaded'
-    });
-  }
-  
-  // 2. Pick 4 random pools from the available categories (excluding westernCowboy)
+  // Shuffle the other collections so each pair draws from a different pool.
   const allPoolNames = shuffle([
     'painterlyLandscapes',
     'traditionalLandscapes', 
@@ -140,32 +125,27 @@ function selectSlides(pools, heroWebpSrcs) {
     'painterlyTransportation',
     'roaring20s',
     'traditionalOther'
-  ]).slice(0, 4);
+  ]);
   
-  // 3. Pick 1 image from each of the 4 selected pools, inserting cowboy2 at position 4
-  for (let i = 0; i < allPoolNames.length; i++) {
-    // Insert second cowboy at position 4 (index 3, after 3 other images)
-    if (slides.length === 3) {
-      const cowboy2 = pickFromPool(pools.westernCowboy);
-      if (cowboy2) {
-        slides.push({
-          ...cowboy2,
-          fetchpriority: undefined,
-          loading: 'lazy',
-          className: `k4-home-carousel-img k4-home-carousel-img--${slides.length + 1}`
-        });
-      }
-    }
-    
-    const pick = pickFromPool(pools[allPoolNames[i]]);
-    if (pick) {
+  for (const poolName of allPoolNames) {
+    const other = pickFromPool(pools[poolName]);
+    if (!other) continue;
+    const western = pickFromPool(pools.westernCowboy);
+    if (!western) break;
+
+    // Add complete pairs so a sparse pool cannot shift the alternating order.
+    for (const pick of [western, other]) {
+      const isHero = slides.length === 0;
+      const heroSrc = isHero ? getCarouselImageSrc(pick, 'm') : undefined;
       slides.push({
         ...pick,
-        fetchpriority: undefined,
-        loading: 'lazy',
-        className: `k4-home-carousel-img k4-home-carousel-img--${slides.length + 1}`
+        ...(isHero ? { src: heroSrc, srcM: heroSrc } : {}),
+        fetchpriority: isHero ? 'high' : undefined,
+        loading: isHero ? undefined : 'lazy',
+        className: `k4-home-carousel-img k4-home-carousel-img--${slides.length + 1}${isHero ? ' loaded' : ''}`
       });
     }
+    if (slides.length === 6) break;
   }
   
   // Save used IDs to session storage for next page load variety
@@ -189,7 +169,7 @@ export default function HomeCarousel() {
     fetch('/carouselPools.json')
       .then(res => res.json())
       .then(data => {
-        const selected = selectSlides(data.pools, data.heroWebpSrcs, 7);
+        const selected = selectSlides(data.pools);
         setSlides(selected);
         
         // Mark as ready for duplication (infinite scroll effect)
@@ -212,31 +192,6 @@ export default function HomeCarousel() {
       clearTimeout(scaleTimer);
     };
   }, []);
-
-  // Phase 3: Warm carousel images immediately (s size to match display)
-  useEffect(() => {
-    if (!slides.length) return;
-    
-    // Warm immediately - carousel images are user-facing
-    slides.forEach(slide => {
-      if (slide.id) warmImage(slide.id, 's');
-    });
-    
-    // Also warm 'm' size in idle for responsive scaling
-    const warmMedium = () => {
-      slides.forEach(slide => {
-        if (slide.id) warmImage(slide.id, 'm');
-      });
-    };
-    
-    if ('requestIdleCallback' in window) {
-      const id = requestIdleCallback(warmMedium, { timeout: 1500 });
-      return () => cancelIdleCallback(id);
-    } else {
-      const timer = setTimeout(warmMedium, 300);
-      return () => clearTimeout(timer);
-    }
-  }, [slides]);
 
   if (!slides.length) {
     // Return a placeholder with same dimensions to prevent CLS
@@ -283,7 +238,8 @@ export default function HomeCarousel() {
           >
             <a href={s.href} title={isDuplicate ? undefined : altText} aria-label={isDuplicate ? undefined : altText} tabIndex={isDuplicate ? -1 : undefined} onClick={isDuplicate ? undefined : (event) => handleTrackedNavigation(event, s.href, () => trackHomeHeroNavigation(s.href, s.id || null))}>
               <img
-                src={s.id ? getCarouselImageSrc(s, 's') : (s.srcS || s.src)}
+                src={s.id ? getCarouselImageSrc(s, 'm') : (s.srcM || s.srcL || s.src)}
+                data-k4-fallback-src={s.id ? getCarouselImageSrc(s, 'l') : s.srcL}
                 alt={altText}
                 itemProp="contentUrl"
                 loading={s.loading}

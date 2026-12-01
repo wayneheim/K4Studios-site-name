@@ -1,3 +1,4 @@
+import functionBudget from "../lib/function-budget.cjs";
 import nodemailer from 'nodemailer';
 
 const ALLOWED_PLATFORMS = new Map([
@@ -174,7 +175,7 @@ function logBlockedRequest(reason, event, body = {}) {
   });
 }
 
-export async function handler(event) {
+async function handlerImplementation(event) {
   if (event.httpMethod !== 'POST') {
     return jsonResponse(405, { error: 'Method not allowed' });
   }
@@ -246,3 +247,5 @@ Page: ${page}`,
     return jsonResponse(500, { error: 'Failed to send email' });
   }
 }
+
+export const handler = functionBudget.withFunctionBudget("share-notify", handlerImplementation);

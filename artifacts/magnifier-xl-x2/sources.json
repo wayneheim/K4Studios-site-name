@@ -1,0 +1,30 @@
+{
+  "imageId": "i-LCspRF4",
+  "title": "Day in Review",
+  "zoom": 1.75,
+  "lensSize": 180,
+  "sources": [
+    {
+      "slot": "xl",
+      "width": 565,
+      "height": 768,
+      "bytes": 139876
+    },
+    {
+      "slot": "x2",
+      "width": 707,
+      "height": 960,
+      "bytes": 400449
+    },
+    {
+      "slot": "x4",
+      "width": 1507,
+      "height": 2048,
+      "bytes": 1765345,
+      "watermarked": false,
+      "apiUsable": false,
+      "downloadedAt": "2026-11-30T23:49:16.172Z",
+      "sha256": "ecd076100bd1b1e03374f95906a8bb389e4fbab2a947398097625db496c62715"
+    }
+  ]
+}

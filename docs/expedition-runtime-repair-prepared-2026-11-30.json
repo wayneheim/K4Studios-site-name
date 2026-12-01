@@ -1,0 +1,38 @@
+{
+  "preparedAt": "2026-11-30T16:41:31.662Z",
+  "productionDeployId": "6b0d19e4b36a46869ae6a181",
+  "productionStaticFilesVerified": 15757,
+  "productionEdgeFilesVerified": 3,
+  "publishedGeneratedConfigSha": "5d6fa05bbc5bb300054829e21cf7d324aa05db12",
+  "baselineConfigUnchanged": true,
+  "repairDirectory": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\expedition-runtime-repair-verified",
+  "patched": [
+    {
+      "checkout": "tmp\\expedition-runtime-repair-verified",
+      "file": ".netlify\\build\\chunks\\smugmug_SiNmOJMm.mjs",
+      "before": "function requireApiKey() {\n  {\n    throw new Error(\"SMUGMUG_API_KEY is missing from the server environment.\");\n  }\n}",
+      "after": "function requireApiKey() {\n  const apiKey = process.env.SMUGMUG_API_KEY?.trim();\n  if (!apiKey) throw new Error(\"SMUGMUG_API_KEY is missing from the server environment.\");\n  return apiKey;\n}"
+    },
+    {
+      "checkout": "tmp\\expedition-runtime-repair-verified",
+      "file": ".netlify\\v1\\functions\\ssr\\.netlify\\build\\chunks\\smugmug_SiNmOJMm.mjs",
+      "before": "function requireApiKey() {\n  {\n    throw new Error(\"SMUGMUG_API_KEY is missing from the server environment.\");\n  }\n}",
+      "after": "function requireApiKey() {\n  const apiKey = process.env.SMUGMUG_API_KEY?.trim();\n  if (!apiKey) throw new Error(\"SMUGMUG_API_KEY is missing from the server environment.\");\n  return apiKey;\n}"
+    },
+    {
+      "checkout": "tmp\\image-netlify-preview",
+      "file": ".netlify\\build\\chunks\\smugmug_BJEqj2_V.mjs",
+      "before": "function requireApiKey() {\n  const apiKey = process.env.SMUGMUG_API_KEY?.trim();\n  if (!apiKey) throw new Error(\"SMUGMUG_API_KEY is missing from the server environment.\");\n  return apiKey;\n}",
+      "after": "function requireApiKey() {\n  const apiKey = process.env.SMUGMUG_API_KEY?.trim();\n  if (!apiKey) throw new Error(\"SMUGMUG_API_KEY is missing from the server environment.\");\n  return apiKey;\n}"
+    },
+    {
+      "checkout": "tmp\\image-netlify-preview",
+      "file": ".netlify\\v1\\functions\\ssr\\.netlify\\build\\chunks\\smugmug_BJEqj2_V.mjs",
+      "before": "function requireApiKey() {\n  {\n    throw new Error(\"SMUGMUG_API_KEY is missing from the server environment.\");\n  }\n}",
+      "after": "function requireApiKey() {\n  const apiKey = process.env.SMUGMUG_API_KEY?.trim();\n  if (!apiKey) throw new Error(\"SMUGMUG_API_KEY is missing from the server environment.\");\n  return apiKey;\n}"
+    }
+  ],
+  "productionEnvironmentUnchanged": true,
+  "testBranchRuntimeKeyConfigured": false,
+  "productionDeployed": false
+}

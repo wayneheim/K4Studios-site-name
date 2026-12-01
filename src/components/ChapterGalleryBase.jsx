@@ -24,8 +24,10 @@ function getSisterGalleryPath(path) {
   return null;
 }
 import { warmImage } from "../utils/warmImage";
+import { observeChapterAcquisition } from "../utils/imageAcquisition.js";
+import { getProxySrc as getSharedProxySrc } from "../utils/imageProxyCore.js";
 import { trackEvent, emitActionPixel, emitChapterViewPixel } from "../utils/analytics";
-import { useState, useRef, useEffect, useMemo, lazy, Suspense } from "react";
+import { useState, useRef, useEffect, useMemo, useCallback, lazy, Suspense } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Grid, Notebook, CircleX, SquareChevronLeft, SquareChevronRight, Info, ZoomIn } from "lucide-react";
 import { sitemapMatches } from "../data/sitemapMatches.ts";
@@ -54,6 +56,7 @@ import useMetaSwap from "./hooks/useMetaSwap.js";
 import { siteNav } from "../data/siteNav.js";
 import { useImageFallbackRedirect } from "./utils/useImageFallbackRedirect.js";
 import { themes } from "../data/themes/themes.mjs";
+import { getThemeGalleryPath } from "../utils/themeLinks.mjs";
 import blogImageMap from "../data/blogImageMap.js";
 import { getChapterDoorwayLink } from "../data/chapterDoorwayLinks.js";
 import { isWesternImagePath, westernImageAttributionText } from "../data/wayneEntity.js";
@@ -73,6 +76,7 @@ const SeriesOrderModal = lazy(() => import("./SeriesOrderModal.jsx"));
 const SeriesInfoPopup = lazy(() => import("./SeriesInfoPopup.jsx"));
 
 const normalizeRoutedImageId = (value) => String(value || '').replace(/-sketch$/i, '');
+const isChapterDetailPathname = (value) => /\/i-[a-zA-Z0-9_-]+(?:\/print\/[^/?#]+)?\/?$/i.test(String(value || ''));
 
 function GalleryImageFrame({
   plain = false,
@@ -121,11 +125,7 @@ function GalleryImageFrame({
    This ensures SmugMug URLs never appear in rendered HTML
    ========================================================= */
 function getProxySrc(imageId, size = 'm') {
-  if (!imageId) return '';
-  // Validate size
-  const validSizes = ['s', 'm', 'l', 'xl', 'src'];
-  const safeSize = validSizes.includes(size) ? size : 'm';
-  return `/img/${imageId}/${safeSize}.jpg`;
+  return getSharedProxySrc(imageId, size);
 }
 
 function getViewerDisplaySrc(image, galleryPath) {
@@ -230,7 +230,7 @@ function GalleryTour({ sectionKey, imageId, openNonce = 0, onClose }) {
     };
   }, [isOpen, idx, steps]);
 
-  if (typeof window !== "undefined" && !/\/i-[a-zA-Z0-9_-]+$/i.test(window.location.pathname)) return null;
+  if (typeof window !== "undefined" && !isChapterDetailPathname(window.location.pathname)) return null;
   if (typeof window === "undefined" || !isOpen || !steps[idx]) return null;
 
   const pad = 12, tipW = 320, tipH = 120;
@@ -426,6 +426,7 @@ export default function ChapterGalleryBase({
   galleryKey,
   initialImageId,
   merchantSketchVariant = false,
+  initialMerchantProductKey = null,
 }) {
   const sectionUrl = findSectionUrl(basePath);
   const isImageDetailRender = Boolean(
@@ -468,6 +469,11 @@ export default function ChapterGalleryBase({
   // Gallery-specific events (nav, zoom, etc.) still use track() with galleryId
 
   const chapterImageRef = useRef(null);
+  const [chapterImageElement, setChapterImageElement] = useState(null);
+  const attachChapterImage = useCallback(node => {
+    chapterImageRef.current = node;
+    setChapterImageElement(node);
+  }, []);
 
   // Load series registry immediately so series badges reflect assigned tiers on first page load.
   const hasDirectGalleryLoader = Boolean(directImagePayload?.currentImage && typeof loadFullGallery === "function");
@@ -635,6 +641,19 @@ export default function ChapterGalleryBase({
     return filtered;
   }, [rawData, loadedRawData, directImagePayload, isDirectDataMode, themeSlug]);
 
+  // Keep saved theme links usable after their images move to another gallery.
+  useEffect(() => {
+    if (!activeTheme || galleryData.length || isImageDetailRender) return;
+    if (isDirectDataMode && !Array.isArray(loadedRawData)) return;
+    const destination = getThemeGalleryPath(activeTheme);
+    if (!destination || destination.toLowerCase() === String(basePath || '').replace(/\/$/, '').toLowerCase()) return;
+    const url = new URL(window.location.href);
+    url.pathname = destination;
+    url.searchParams.set('theme', activeTheme.slug);
+    url.searchParams.set('view', 'grid');
+    window.location.replace(url.href);
+  }, [activeTheme, galleryData.length, isImageDetailRender, isDirectDataMode, loadedRawData, basePath]);
+
   const ensureFullGalleryLoaded = async () => {
     if (!isDirectDataMode) return galleryData;
     if (Array.isArray(loadedRawData)) return loadedRawData;
@@ -697,10 +716,15 @@ export default function ChapterGalleryBase({
     return 0;
   })();
   const [currentIndex, setCurrentIndex] = useState(initialIndex);
+  const initialMerchantImageId = normalizeRoutedImageId(initialImageId).toLowerCase();
+  const [selectedMerchantProductKey, setSelectedMerchantProductKey] = useState(() => (
+    initialMerchantProductKey ? String(initialMerchantProductKey) : null
+  ));
   const [isExpanded, setIsExpanded] = useState(false);
   const [showNotes, setShowNotes] = useState(false);
   // Start hydration from the same mode SSR rendered; URL params switch this after mount.
   const [viewMode, setViewMode] = useState("flip");
+  const initialGridPendingRef = useRef(false);
   const [isZoomed, setIsZoomed] = useState(false);
   const [showArrowHint, setShowArrowHint] = useState(false);
   const [matColor, setMatColor] = useState("white");
@@ -722,7 +746,11 @@ export default function ChapterGalleryBase({
     }
     // Force grid view if theme or view=grid is present
     if ((hasTheme || hasViewGrid) && viewMode !== "grid") {
-      ensureFullGalleryLoaded().finally(() => setViewMode("grid"));
+      initialGridPendingRef.current = true;
+      ensureFullGalleryLoaded().finally(() => {
+        setViewMode("grid");
+        initialGridPendingRef.current = false;
+      });
     }
   }, []); // Run once after hydration
 
@@ -855,6 +883,17 @@ export default function ChapterGalleryBase({
   const [showEngrainedInfoPopup, setShowEngrainedInfoPopup] = useState(false);
   const [enableEntryAnimation, setEnableEntryAnimation] = useState(false);
 
+  // A Merchant Center variant belongs only to the chapter used to enter the viewer.
+  // Once chapter navigation begins, ordering returns to the ordinary unselected flow.
+  useEffect(() => {
+    if (!selectedMerchantProductKey) return;
+    const activeImageId = String(currentImageId || '').toLowerCase();
+    if (!initialMerchantImageId || activeImageId !== initialMerchantImageId) {
+      setSelectedMerchantProductKey(null);
+    }
+  }, [currentImageId, initialMerchantImageId, selectedMerchantProductKey]);
+
+
   const isCurrentLandscape = currentImageDimensions?.orientation === "horizontal";
   const desktopLandscapeFrameMaxWidth = windowWidth >= 1280 ? "615px" : "585px";
   const desktopLandscapeImageMaxWidth = windowWidth >= 1280 ? "590px" : "560px";
@@ -865,8 +904,12 @@ export default function ChapterGalleryBase({
   const notesBtnRef = useRef(null);
   const qualifiedViewTimerRef = useRef(null);
 
-  // Effect to borrow notes content from widget to popup (one-way move)
-  // SEO only cares about initial SSR state - after that, DOM can change freely
+  // Notes belong to the current chapter; navigation and overlays start closed.
+  useEffect(() => {
+    setShowNotes(false);
+  }, [currentImageId, basePath, viewMode, hasEnteredChapters, isZoomed, showStoryShow, showPricingModal, showSeriesOrderModal]);
+
+  // Borrow the existing notes while open, then return them to their owner.
   useEffect(() => {
     if (!showNotes) return;
     
@@ -875,10 +918,19 @@ export default function ChapterGalleryBase({
     const popupContainer = document.getElementById('notes-popup-container');
     
     if (canonicalNotes && popupContainer && !popupContainer.contains(canonicalNotes)) {
-      // Move notes content to popup (stays there permanently)
+      const originalParent = canonicalNotes.parentNode;
+      const nextSibling = canonicalNotes.nextSibling;
+      const previousMaxHeight = canonicalNotes.style.maxHeight;
       canonicalNotes.classList.add('notes-in-popup');
       canonicalNotes.style.maxHeight = 'none';
       popupContainer.appendChild(canonicalNotes);
+      return () => {
+        if (originalParent?.isConnected && popupContainer.contains(canonicalNotes)) {
+          originalParent.insertBefore(canonicalNotes, nextSibling?.parentNode === originalParent ? nextSibling : null);
+        }
+        canonicalNotes.classList.remove('notes-in-popup');
+        canonicalNotes.style.maxHeight = previousMaxHeight;
+      };
     }
   }, [showNotes, currentIndex, galleryData]);
 
@@ -943,6 +995,7 @@ export default function ChapterGalleryBase({
     e?.stopPropagation();
     e?.preventDefault?.();
     if (tourOpen()) return;
+    setShowNotes(false);
     setIsExpanded(false);
     const newIndex = Math.max(currentIndex - 1, 0);
     if (galleryData[newIndex]?.__placeholder) {
@@ -963,6 +1016,7 @@ export default function ChapterGalleryBase({
     e?.stopPropagation();
     e?.preventDefault?.();
     if (tourOpen()) return;
+    setShowNotes(false);
     setIsExpanded(false);
     const newIndex = Math.min(currentIndex + 1, galleryData.length - 1);
     if (galleryData[newIndex]?.__placeholder) {
@@ -985,6 +1039,7 @@ export default function ChapterGalleryBase({
     e?.stopPropagation();
     e?.preventDefault?.();
     if (tourOpen()) return;
+    setShowNotes(false);
     await ensureFullGalleryLoaded();
     setViewMode("grid");
     track("grid_open");
@@ -1017,7 +1072,7 @@ export default function ChapterGalleryBase({
   // Initial index
   useEffect(() => {
     if (!galleryData.length) return;
-    const match = window.location.pathname.match(/\/(i-[a-zA-Z0-9_-]+)$/);
+    const match = window.location.pathname.match(/\/(i-[a-zA-Z0-9_-]+)(?:\/print\/[^/?#]+)?\/?$/);
     const idFromURL = normalizeRoutedImageId(match ? match[1] : initialImageId);
     if (idFromURL) {
       // Case-insensitive comparison to handle URL case variations
@@ -1054,22 +1109,29 @@ export default function ChapterGalleryBase({
   // Push URL (but not when in grid view via URL param - shared theme links stay on grid)
   useEffect(() => {
     const imageId = galleryData[currentIndex]?.id;
-    const alreadyOnImage = /\/i-[a-zA-Z0-9_-]+$/.test(window.location.pathname);
+    const alreadyOnImage = isChapterDetailPathname(window.location.pathname);
     // Don't push URL when viewing grid via ?view=grid (shared theme links)
-    if (viewMode === "grid") return;
+    if (viewMode === "grid" || initialGridPendingRef.current) return;
     if (!imageId || (!hasEnteredChapters && !alreadyOnImage) || !basePath) return;
     const merchantMatch = window.location.pathname.match(/\/(i-[a-zA-Z0-9]+)-sketch$/i);
     const preserveMerchantVariant = merchantMatch && merchantMatch[1].toLowerCase() === imageId.toLowerCase();
-    const newUrl = `${basePath}/${imageId}${preserveMerchantVariant ? '-sketch' : ''}`;
+    const preserveSelectedProduct = Boolean(
+      selectedMerchantProductKey
+      && initialMerchantImageId
+      && imageId.toLowerCase() === initialMerchantImageId
+    );
+    const newUrl = preserveSelectedProduct
+      ? `${basePath}/${imageId}/print/${encodeURIComponent(selectedMerchantProductKey)}`
+      : `${basePath}/${imageId}${preserveMerchantVariant ? '-sketch' : ''}`;
     if (window.location.pathname !== newUrl) window.history.pushState(null, "", newUrl);
-  }, [currentIndex, hasEnteredChapters, basePath, galleryData, viewMode]);
+  }, [currentIndex, hasEnteredChapters, basePath, galleryData, viewMode, initialMerchantImageId, selectedMerchantProductKey]);
 
   // Always emit chapter_view when the active image changes.
   // This is the most reliable signal for next/prev and internal navigation.
   // Dedupe is enforced in src/utils/analytics.ts (per-image per-session).
   useEffect(() => {
     if (viewMode === "grid") return;
-    const alreadyOnImage = /\/i-[a-zA-Z0-9_-]+$/.test(window.location.pathname);
+    const alreadyOnImage = isChapterDetailPathname(window.location.pathname);
     // Guardrail: preview-strip selection can change currentIndex before the user
     // actually enters chapters. Do not count those as chapter views.
     if (!hasEnteredChapters && !alreadyOnImage) return;
@@ -1099,7 +1161,7 @@ export default function ChapterGalleryBase({
 
     if (viewMode === "grid") return;
 
-    const alreadyOnImage = /\/i-[a-zA-Z0-9_-]+$/.test(window.location.pathname);
+    const alreadyOnImage = isChapterDetailPathname(window.location.pathname);
     if (!hasEnteredChapters && !alreadyOnImage) return;
 
     const imageId = galleryData[currentIndex]?.id;
@@ -1158,6 +1220,15 @@ export default function ChapterGalleryBase({
     };
   }, [currentIndex, galleryData, viewMode, galleryKey, hasEnteredChapters]);
 
+  useEffect(() => observeChapterAcquisition(chapterImageElement, {
+    imageId: galleryData[currentIndex]?.id,
+    gallery: basePath,
+    mode: viewMode,
+    slideshow: showStoryShow || isZoomed || showPricingModal || showSeriesOrderModal,
+    entered: hasEnteredChapters,
+    pathname: window.location.pathname,
+  }), [chapterImageElement, currentIndex, galleryData, basePath, viewMode, showStoryShow, isZoomed, showPricingModal, showSeriesOrderModal, hasEnteredChapters, currentDisplayImageUrl]);
+
   // Only swap to image-specific metadata when the chapter viewer is the active page mode.
   const entry = galleryData[currentIndex];
   const shouldSwapMeta = hasEnteredChapters && viewMode === "flip";
@@ -1168,10 +1239,10 @@ export default function ChapterGalleryBase({
     const introEl = document.getElementById("intro-section");
     const isIntroVisible = introEl && !introEl.classList.contains("section-hidden");
     const isViewingImageZero = currentIndex === 0;
-    if (isIntroVisible && isViewingImageZero && /\/i-/.test(window.location.pathname) && basePath) {
+    if (isIntroVisible && isViewingImageZero && /\/i-/.test(window.location.pathname) && basePath && !selectedMerchantProductKey) {
       window.history.replaceState(null, "", basePath);
     }
-  }, [currentIndex, basePath]);
+  }, [currentIndex, basePath, selectedMerchantProductKey]);
 
   // Back/forward support
   useEffect(() => {
@@ -1183,11 +1254,26 @@ export default function ChapterGalleryBase({
       const intro = document.getElementById("intro-section");
       const chapter = document.getElementById("chapter-section");
 
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('view') === 'grid') {
+        setThemeSlug(params.get('theme'));
+        setHasEnteredChapters(true);
+        setViewMode('grid');
+        if (header) header.classList.add('section-hidden');
+        if (intro) intro.classList.add('section-hidden');
+        if (chapter) {
+          chapter.style.display = 'block';
+          chapter.classList.remove('section-hidden');
+          chapter.classList.add('section-visible');
+        }
+        return;
+      }
+
       // PATCH: Detect broken lowercase URL redirect artifacts
       // If we land on an image URL where the path (minus ID) is all lowercase,
       // it's likely the broken intermediate redirect state - skip it
       if (id && basePath) {
-        const pathWithoutId = pathname.replace(/\/i-[a-zA-Z0-9_-]+$/, '');
+        const pathWithoutId = pathname.replace(/\/i-[a-zA-Z0-9_-]+(?:\/print\/[^/?#]+)?\/?$/, '');
         const isLowercasePath = pathWithoutId === pathWithoutId.toLowerCase() && 
                                 pathWithoutId !== basePath;
         if (isLowercasePath) {
@@ -1273,7 +1359,7 @@ export default function ChapterGalleryBase({
     if (!galleryData?.length) return;
     if (typeof window !== "undefined") {
       const params = new URLSearchParams(window.location.search);
-      const isImageDetailPath = /\/i-[a-zA-Z0-9_-]+\/?$/.test(window.location.pathname);
+      const isImageDetailPath = isChapterDetailPathname(window.location.pathname);
       const isSharedGridView = params.get("view") === "grid" || params.has("theme");
       if (isImageDetailPath || isSharedGridView) return;
     }
@@ -1424,6 +1510,7 @@ export default function ChapterGalleryBase({
               setMatColor={setMatColor}
               onClose={() => setIsZoomed(false)}
               onOrder={() => {
+                setShowNotes(false);
                 setIsZoomed(false);
                 if (isEngrainedSeries) setShowPricingModal(true);
                 else setShowSeriesOrderModal(true);
@@ -1545,7 +1632,7 @@ export default function ChapterGalleryBase({
                           style={{ width: 'fit-content', maxWidth: '100%', margin: '0 auto' }}
                         >
                           <img
-                            ref={chapterImageRef}
+                            ref={attachChapterImage}
                             src={currentDisplayImageUrl || getProxySrc(galleryData[currentIndex]?.id, 'l')}
                             alt={galleryData[currentIndex]?.alt || galleryData[currentIndex]?.title}
                             itemProp="image contentUrl"
@@ -1579,6 +1666,7 @@ export default function ChapterGalleryBase({
                             onClick={() => {
                               // Disable zoom on mobile - users don't know to click, and matt preview makes images too small
                               if (!isMobile && !isLandscapeMobile) {
+                                setShowNotes(false);
                                 setIsZoomed(true);
                                 const imageId = galleryData[currentIndex]?.id;
                                 // XL zoom is counted from the user intent click (beacon), not from loading the XL image.
@@ -1648,6 +1736,7 @@ export default function ChapterGalleryBase({
                                 if (moreDetails) moreDetails.removeAttribute('open');
                               }}
                               aria-label="View Collector Notes"
+                              aria-expanded={showNotes}
                               title={showNotes ? "Hide Collector Notes" : "View Collector Notes"}
                               className={`desktop-only-element absolute top-2 right-3 w-8 h-9 border border-gray-300 bg-white text-gray-400 rounded-md shadow hover:bg-gray-200 transition z-30 flex items-center justify-center ${showCollectorHint ? 'collector-hint-ring' : ''}`}
                               style={{ boxShadow: "0 2px 6px rgba(80,60,30,0.10)", transform: "translateX(50px)", top: 8 + desktopOimOffset }}
@@ -1751,7 +1840,7 @@ export default function ChapterGalleryBase({
                               style={{
                                 position: 'absolute',
                                 zIndex: 100000,
-                                top: '46px',
+                                top: 46 + desktopOimOffset,
                                 right: '-390px',
                                 backgroundColor: '#f7f5f1',
                                 border: '1px solid rgba(151, 153, 156, 1)',
@@ -1762,6 +1851,19 @@ export default function ChapterGalleryBase({
                                 transition: 'opacity 0.2s ease'
                               }}
                             >
+                              <button
+                                type="button"
+                                aria-label="Close Collector Notes"
+                                title="Close Collector Notes"
+                                className="absolute top-2 right-2 w-8 h-8 flex items-center justify-center rounded-full text-gray-500 hover:text-red-700 hover:bg-gray-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-700 transition-colors"
+                                onClick={(event) => {
+                                  event.stopPropagation();
+                                  setShowNotes(false);
+                                  notesBtnRef.current?.focus({ preventScroll: true });
+                                }}
+                              >
+                                <CircleX size={24} aria-hidden="true" />
+                              </button>
                               {/* Container for borrowed notes content from widget */}
                               <div id="notes-popup-container" className="notes-popup-content" />
                             </div>
@@ -1984,6 +2086,7 @@ export default function ChapterGalleryBase({
                         onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#76807b")}
                         onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#bbb6b1")}
                         onClick={() => {
+                          setShowNotes(false);
                           if (isEngrainedSeries) {
                             setShowPricingModal(true);
                           } else {
@@ -2123,6 +2226,7 @@ export default function ChapterGalleryBase({
                               onClick={async () => {
                                 track('slideshow_start', { pageType: 'image', imageId: galleryData[currentIndex]?.id, trigger: 'play_slideshow' });
                                 if (!tourOpen()) {
+                                  setShowNotes(false);
                                   await ensureFullGalleryLoaded();
                                   setShowStoryShow(true);
                                 }
@@ -2183,6 +2287,7 @@ export default function ChapterGalleryBase({
                             onClick={async () => {
                               track('slideshow_start', { pageType: 'image', imageId: galleryData[currentIndex]?.id, trigger: 'play_slideshow' });
                               if (!tourOpen()) {
+                                setShowNotes(false);
                                 await ensureFullGalleryLoaded();
                                 setShowStoryShow(true);
                               }
@@ -2342,6 +2447,7 @@ export default function ChapterGalleryBase({
                         style={{ margin: 0 }}
                         onToggle={(e) => {
                           if (e.target.open) {
+                            setShowNotes(false);
                             const currentId = galleryData[currentIndex]?.id || null;
                             track("more_info_open", { imageId: currentId, pageType: 'image', trigger: 'more_about_toggle' });
                             
@@ -2468,6 +2574,7 @@ export default function ChapterGalleryBase({
                             collectionOverview={!isImageDetailRender && !hasEnteredChapters && !isMerchantSketchVariant}
                             pricing={summaryPricing}
                             onOrder={() => {
+                              setShowNotes(false);
                               if (isEngrainedSeries) setShowPricingModal(true);
                               else setShowSeriesOrderModal(true);
                               track("order_clicked", {
@@ -2798,6 +2905,8 @@ export default function ChapterGalleryBase({
               <Suspense fallback={null}>
                 <RebuiltScrollGrid
                   galleryData={galleryData}
+                  galleryKey={basePath}
+                  theme={activeTheme}
                   onCardClick={(i) => {
                     if (tourOpen()) return;
                     setCurrentIndex(i);

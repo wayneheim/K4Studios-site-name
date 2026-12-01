@@ -1,0 +1,16 @@
+---
+export const prerender = true;
+import manifest from '@/data/collectionStaticViews.generated.json';
+
+export function getStaticPaths() {
+  return Object.entries(manifest.routes).flatMap(([route, entry]) =>
+    [...entry.themes, '__empty'].map(theme => ({
+      params: {collection: route.replace(/^\//, '').replace(/\/all$/, ''), theme},
+      props: {component: entry.component, collectionTheme: theme},
+    })));
+}
+const loaders = import.meta.glob('/src/pages/**/all.astro');
+const {component, collectionTheme} = Astro.props;
+const Collection = (await loaders[component]()).default;
+---
+<Collection collectionTheme={collectionTheme} />

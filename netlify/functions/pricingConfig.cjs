@@ -94,3 +94,6 @@ exports.handler = async (event) => {
     body: JSON.stringify({ error: "Method not allowed" }),
   };
 };
+
+// Separate browsing, visitor actions, and administrative/transaction usage.
+exports.handler = require("../lib/function-budget.cjs").withFunctionBudget("pricingConfig", exports.handler);

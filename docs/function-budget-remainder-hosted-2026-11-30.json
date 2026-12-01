@@ -1,0 +1,97 @@
+{
+  "checkedAt": "2026-12-01T04:44:00.635Z",
+  "origin": "https://www.k4studios.com",
+  "passed": true,
+  "rows": [
+    {
+      "route": "/pricingConfig.json",
+      "status": 200,
+      "cacheControl": "public, max-age=86400, must-revalidate",
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+      "location": null,
+      "bytes": 5080
+    },
+    {
+      "route": "/data/engrainedData.json",
+      "status": 200,
+      "cacheControl": "public,max-age=86400,must-revalidate",
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=200",
+      "location": null,
+      "bytes": 183754
+    },
+    {
+      "route": "/budget-dead-url-check-20261130",
+      "status": 404,
+      "cacheControl": "public,max-age=3600,must-revalidate",
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=404; stored",
+      "location": null,
+      "bytes": 51718
+    },
+    {
+      "route": "/Galleries/Unknown/i-NoSuch123",
+      "status": 404,
+      "cacheControl": "public,max-age=3600,must-revalidate",
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=404; stored",
+      "location": null,
+      "bytes": 51718
+    },
+    {
+      "route": "/Galleries/Fine-Art-Photography/Architecture/Gallery/i-2NT6fPf",
+      "status": 200,
+      "cacheControl": "public,max-age=3600,must-revalidate",
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+      "location": null,
+      "bytes": 71018
+    },
+    {
+      "route": "/Photography-Galleries/Unknown/i-2NT6fPf",
+      "status": 301,
+      "cacheControl": null,
+      "cacheStatus": null,
+      "location": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Architecture/Gallery/i-2NT6fPf",
+      "bytes": 0
+    },
+    {
+      "route": "/order-confirmation",
+      "status": 200,
+      "cacheControl": "public,max-age=3600,must-revalidate",
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+      "location": null,
+      "bytes": 20693
+    },
+    {
+      "route": "/admin/GalleryEditor",
+      "status": 403,
+      "cacheControl": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+      "cacheStatus": null,
+      "location": null,
+      "bytes": 5661,
+      "adminShellAtOrigin": 200,
+      "publicCloudflareProtection": 403
+    },
+    {
+      "route": "/Galleries/Test/i-budgetUnknown-sketch",
+      "status": 301,
+      "cacheControl": null,
+      "cacheStatus": null,
+      "location": "https://www.k4studios.com/Galleries/Test/i-budgetUnknown",
+      "bytes": 0
+    },
+    {
+      "route": "/internal/merchant-sketch/test",
+      "status": 410,
+      "cacheControl": null,
+      "cacheStatus": null,
+      "location": null,
+      "bytes": 4
+    }
+  ],
+  "remainingSSR": [
+    "/admin/GalleryDataSwapper",
+    "/admin/gallerydataswapper",
+    "/admin/print/certificate/:certificateId",
+    "/admin/print/certificate/:certificateid",
+    "/api/cart/quote"
+  ],
+  "limitation": "Physical files and explicit SSR path allowlist establish serving behavior; sampled provider logs are a separate check."
+}

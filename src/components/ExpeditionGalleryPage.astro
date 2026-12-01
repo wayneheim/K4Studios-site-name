@@ -5,37 +5,24 @@ import ExpeditionOrderModal from "@/components/commerce/ExpeditionOrderModal.jsx
 import ExpeditionExploreMore from "@/components/ExpeditionExploreMore.astro";
 import LandingHeader from "@/components/Landing-Header.jsx";
 import SiteFooter from "@/components/Footer.astro";
-import { getPublicSmugMugGalleryPage } from "@/lib/smugmug";
+import { getExpeditionGallerySnapshot } from "@/lib/expeditionSnapshots.js";
 import type { Expedition } from "@/data/Other/Expeditions/shoots";
 import { getExpeditionProducts } from "@/data/commerce/catalog.js";
 import "@/styles/global.css";
 
-const { expedition, testMode = false } = Astro.props as {
+const { expedition, testMode = false, galleryPage = 1 } = Astro.props as {
   expedition: Expedition;
   testMode?: boolean;
+  galleryPage?: number;
 };
 const galleryPath = new URL(expedition.galleryUrl).pathname;
 const PAGE_SIZE = 24;
 const copyrightYear = new Date().getFullYear();
 const expeditionProducts = getExpeditionProducts(expedition.slug);
 const commerceApiBase = String(import.meta.env.PUBLIC_K4_COMMERCE_API_BASE || "").replace(/\/$/, "");
-const requestedPage = Number.parseInt(Astro.url.searchParams.get("page") || "1", 10);
-const page = Number.isFinite(requestedPage) && requestedPage > 0 ? requestedPage : 1;
-
-let gallery;
-let loadError = "";
-
-try {
-  gallery = await getPublicSmugMugGalleryPage({
-    nickname: "wayne-heim",
-    galleryPath,
-    page,
-    pageSize: PAGE_SIZE,
-  });
-} catch (error) {
-  loadError = error instanceof Error ? error.message : "The SmugMug gallery could not be loaded.";
-  console.error("[SmugMug proof of concept]", error);
-}
+const gallery = getExpeditionGallerySnapshot(expedition.slug, galleryPage);
+const page = gallery.page;
+const loadError = "";
 
 const pageNumbers = gallery
   ? Array.from({ length: gallery.pageCount }, (_, index) => index + 1)

@@ -1,0 +1,187 @@
+﻿{
+    "checkedAt":  "2026-11-30T21:42:15.585Z",
+    "passed":  true,
+    "results":  [
+                    {
+                        "slug":  "cowboys-and-horses",
+                        "visible":  72,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "cowboys-horses-b-w",
+                        "visible":  15,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "tanks",
+                        "visible":  19,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "hardship-sorrow",
+                        "visible":  17,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "frontier-women",
+                        "visible":  40,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "law-outlaws",
+                        "visible":  28,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "dust-thunder",
+                        "visible":  28,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "firelight-shadow",
+                        "visible":  18,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "sketches-of-legends",
+                        "visible":  102,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "whispering-reflection",
+                        "visible":  49,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "aces-smoke-whiskey",
+                        "visible":  17,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "love-goodbye",
+                        "visible":  13,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "the-chase",
+                        "visible":  18,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "lore-and-legacy",
+                        "visible":  33,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "na-narrative-color-images",
+                        "visible":  51,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "na-narrative-b-w-images",
+                        "visible":  15,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "dust-thunder",
+                        "visible":  28,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "dust-thunder",
+                        "visible":  28,
+                        "width":  390,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "cowboys-and-horses",
+                        "visible":  72,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "cowboys-and-horses",
+                        "visible":  72,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "cowboys-and-horses",
+                        "visible":  72,
+                        "width":  390,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "cowboys-and-horses",
+                        "visible":  72,
+                        "width":  390,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "cowboys-horses-b-w",
+                        "visible":  15,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "cowboys-horses-b-w",
+                        "visible":  15,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "cowboys-horses-b-w",
+                        "visible":  15,
+                        "width":  390,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "cowboys-horses-b-w",
+                        "visible":  15,
+                        "width":  390,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "the-chase",
+                        "visible":  18,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "the-chase",
+                        "visible":  18,
+                        "width":  1440,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "the-chase",
+                        "visible":  18,
+                        "width":  390,
+                        "passed":  true
+                    },
+                    {
+                        "slug":  "the-chase",
+                        "visible":  18,
+                        "width":  390,
+                        "passed":  true
+                    }
+                ],
+    "scope":  "Local isolated components with external requests blocked; all 16 theme grids, saved Dust \u0026 Thunder links, and mixed-gallery card navigation with browser Back on desktop and mobile."
+}

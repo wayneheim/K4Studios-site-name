@@ -563,3 +563,6 @@ exports.handler = async (event) => {
   });
   return createBranded404Response(event, 'notfound');
 };
+
+// Separate browsing, visitor actions, and administrative/transaction usage.
+exports.handler = require("../lib/function-budget.cjs").withFunctionBudget("smart-404", exports.handler);

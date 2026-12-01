@@ -1,0 +1,26 @@
+{
+  "publishedAt": "2026-11-30T06:39:22.628Z",
+  "site_id": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+  "site_name": "k4studios",
+  "deploy_id": "6b0d19e4b36a46869ae6a181",
+  "deploy_url": "https://6b0d19e4b36a46869ae6a181--k4studios.netlify.app",
+  "logs": "https://app.netlify.com/projects/k4studios/deploys/6b0d19e4b36a46869ae6a181",
+  "function_logs": "https://app.netlify.com/projects/k4studios/logs/functions",
+  "edge_function_logs": "https://app.netlify.com/projects/k4studios/logs/edge-functions",
+  "url": "https://www.k4studios.com",
+  "previousProductionDeployId": "6b0d14d869562deeb7227b43",
+  "feedUrl": "https://www.k4studios.com/google-merchant-feed.xml",
+  "itemCount": 8108,
+  "groupCount": 3134,
+  "feedSha256": "5f9676dc89811deaec3dd62ef5a7fdc1ed33f66a9b565894511e1798d8511292",
+  "sitemapSha256": "295f70b2bb5dac70eed8237af1217cea664907d17c5e12565bd0e6521f0f07bd",
+  "changedPublicFiles": [
+    "google-merchant-feed.xml",
+    "product-sitemap.xml"
+  ],
+  "remoteBuildTriggered": false,
+  "pageSourcesChanged": false,
+  "legacyInterfaceChanged": false,
+  "merchantProcessingConfirmed": false,
+  "temporaryLegacyMismatchAcceptedByWayne": true
+}

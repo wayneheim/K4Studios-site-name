@@ -40,3 +40,7 @@ database_id = "f2c159b0-b0f1-4056-934c-90e9b8a92e14"
 # Development settings
 [dev]
 port = 8788
+
+[[r2_buckets]]
+binding = "IMAGE_REGISTRY"
+bucket_name = "k4-images"

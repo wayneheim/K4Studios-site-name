@@ -14,6 +14,10 @@ export function buildSearchImageGallery(html, pageUrl, name) {
         if (url.hostname === 'www.k4studios.com' || url.hostname === 'k4studios.com') {
           url.hostname = 'www.k4studios.com';
           url.pathname = url.pathname.replace(/(\/img\/i-[A-Za-z0-9]+\/)(s|m)(?=\/|\.|$)/, '$1l');
+          // Search uses the stable JPEG endpoint. Promoting a WebP thumbnail to
+          // L must not invent an L.webp derivative that the proxy never serves.
+          url.pathname = url.pathname.replace(/\.webp$/i, '.jpg');
+          url.searchParams.delete('__k4delivery');
           images.set(match[1], { '@type': 'ImageObject', contentUrl: url.href, ...(attrs.alt ? { caption: attrs.alt } : {}) });
         }
       }

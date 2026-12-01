@@ -1046,5 +1046,9 @@ const jsonLdScripts = [
       })();
     </script>
 
+    <script>
+      import { installImageDeliveryFallback } from '../utils/imageDelivery.js';
+      installImageDeliveryFallback(document, window.location.origin);
+    </script>
   </body>
 </html>

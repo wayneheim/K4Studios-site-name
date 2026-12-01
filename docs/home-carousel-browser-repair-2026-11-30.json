@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-11-30T23:13:17.657Z",
+  "passed": true,
+  "rows": [
+    {
+      "failureInjected": false,
+      "imageId": "i-3R8rc7C",
+      "decoded": true,
+      "requests": [
+        "/img/i-3R8rc7C/m/strasbourg-canal-at-sunset-fine-art-architecture-photography.webp"
+      ]
+    },
+    {
+      "failureInjected": true,
+      "imageId": "i-3R8rc7C",
+      "decoded": true,
+      "requests": [
+        "/img/i-3R8rc7C/m/strasbourg-canal-at-sunset-fine-art-architecture-photography.webp",
+        "/img/i-3R8rc7C/m/strasbourg-canal-at-sunset-fine-art-architecture-photography.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-11-30T16:47:57.390Z",
+  "rows": [
+    {
+      "origin": "http://127.0.0.1:4342",
+      "urlPath": "/Narrative-Western-Art",
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "before": "The wagons had carried them beyond the familiar, but not beyond uncertainty.\n\nFor one quiet moment, the fire offered warmth, the canvas promised shelter, and the open land seemed willing to become a home. Yet beyond that small circle of light, the prairie stretched beneath a gathering sky-vast, beautiful, and entirely indifferent to their plans.\n\nThe West offered possibility without guarantees. Every promise came paired with a threat.",
+      "after": "The wagons had carried them beyond the familiar, but not beyond uncertainty.\n\nFor one quiet moment, the fire offered warmth, the canvas promised shelter, and the open land seemed willing to become a home. Yet beyond that small circle of light, the prairie stretched beneath a gathering sky-vast, beautiful, and entirely indifferent to their plans.\n\nThe West offered possibility without guarantees. Every promise came paired with a threat."
+    },
+    {
+      "origin": "http://127.0.0.1:4344",
+      "urlPath": "/Narrative-Western-Art",
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "before": "The wagons had carried them beyond the familiar, but not beyond uncertainty.\n\nFor one quiet moment, the fire offered warmth, the canvas promised shelter, and the open land seemed willing to become a home. Yet beyond that small circle of light, the prairie stretched beneath a gathering sky-vast, beautiful, and entirely indifferent to their plans.\n\nThe West offered possibility without guarantees. Every promise came paired with a threat.",
+      "after": "The wagons had carried them beyond the familiar, but not beyond uncertainty.\n\nFor one quiet moment, the fire offered warmth, the canvas promised shelter, and the open land seemed willing to become a home. Yet beyond that small circle of light, the prairie stretched beneath a gathering sky-vast, beautiful, and entirely indifferent to their plans.\n\nThe West offered possibility without guarantees. Every promise came paired with a threat."
+    },
+    {
+      "origin": "http://127.0.0.1:4342",
+      "urlPath": "/One-Image-Movie",
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "before": "He lies on the floor, lungs burning - a cough like gravel, the taste of blood. The rough tenderness of survival, where hopes and promises are measured in sips, not sermons. Fever is not the only thing that spreads. Silence weighs heavier than the acrid scent of smoke and despair. Conviction does not waiver, nor does it question. As light halos his courage and conviction, the details of fate and finality lurk in the shadows and silence.",
+      "after": "He lies on the floor, lungs burning - a cough like gravel, the taste of blood. The rough tenderness of survival, where hopes and promises are measured in sips, not sermons. Fever is not the only thing that spreads. Silence weighs heavier than the acrid scent of smoke and despair. Conviction does not waiver, nor does it question. As light halos his courage and conviction, the details of fate and finality lurk in the shadows and silence."
+    },
+    {
+      "origin": "http://127.0.0.1:4344",
+      "urlPath": "/One-Image-Movie",
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "before": "He lies on the floor, lungs burning - a cough like gravel, the taste of blood. The rough tenderness of survival, where hopes and promises are measured in sips, not sermons. Fever is not the only thing that spreads. Silence weighs heavier than the acrid scent of smoke and despair. Conviction does not waiver, nor does it question. As light halos his courage and conviction, the details of fate and finality lurk in the shadows and silence.",
+      "after": "He lies on the floor, lungs burning - a cough like gravel, the taste of blood. The rough tenderness of survival, where hopes and promises are measured in sips, not sermons. Fever is not the only thing that spreads. Silence weighs heavier than the acrid scent of smoke and despair. Conviction does not waiver, nor does it question. As light halos his courage and conviction, the details of fate and finality lurk in the shadows and silence."
+    },
+    {
+      "origin": "http://127.0.0.1:4342",
+      "urlPath": "/Art-of-the-American-West",
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "before": "What breaks first: the trail, the day, or a man&#x27;s resolve? Funny, how the hardest part of any journey isn&#x27;t what&#x27;s ahead-it&#x27;s what you carry with you and what you left behind. Fact is, the real trouble&#x27;s between my ears, decisions that can&#x27;t be unmade. At this point, only thing certain is the ache in my bones and the twelve cans of beans I got to get us to Laramie before the snow flies.",
+      "after": "What breaks first: the trail, the day, or a man's resolve? Funny, how the hardest part of any journey isn't what's ahead-it's what you carry with you and what you left behind. Fact is, the real trouble's between my ears, decisions that can't be unmade. At this point, only thing certain is the ache in my bones and the twelve cans of beans I got to get us to Laramie before the snow flies."
+    },
+    {
+      "origin": "http://127.0.0.1:4344",
+      "urlPath": "/Art-of-the-American-West",
+      "status": 200,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "before": "What breaks first: the trail, the day, or a man&#x27;s resolve? Funny, how the hardest part of any journey isn&#x27;t what&#x27;s ahead-it&#x27;s what you carry with you and what you left behind. Fact is, the real trouble&#x27;s between my ears, decisions that can&#x27;t be unmade. At this point, only thing certain is the ache in my bones and the twelve cans of beans I got to get us to Laramie before the snow flies.",
+      "after": "What breaks first: the trail, the day, or a man's resolve? Funny, how the hardest part of any journey isn't what's ahead-it's what you carry with you and what you left behind. Fact is, the real trouble's between my ears, decisions that can't be unmade. At this point, only thing certain is the ache in my bones and the twelve cans of beans I got to get us to Laramie before the snow flies."
+    }
+  ]
+}

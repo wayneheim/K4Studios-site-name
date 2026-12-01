@@ -1,0 +1,100 @@
+{
+  "checkedAt": "2026-11-30T18:20:02.109Z",
+  "origin": "http://127.0.0.1:4344",
+  "scope": "Real built carousel, other islands retain SSR markup",
+  "hostedFunctionInvocations": 0,
+  "passed": true,
+  "results": [
+    {
+      "name": "narrative-desktop",
+      "width": 1350,
+      "slides": 7,
+      "failure": null,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "existingWarnings": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "passed": true
+    },
+    {
+      "name": "narrative-mobile",
+      "width": 390,
+      "slides": 7,
+      "failure": null,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "existingWarnings": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "passed": true
+    },
+    {
+      "name": "same-size-jpeg-fallback",
+      "width": 1350,
+      "slides": 1,
+      "failure": "webp",
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "existingWarnings": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "passed": true
+    },
+    {
+      "name": "large-last-resort",
+      "width": 1350,
+      "slides": 1,
+      "failure": "medium",
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "existingWarnings": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "passed": true
+    },
+    {
+      "name": "all-missing-no-loop",
+      "width": 1350,
+      "slides": 1,
+      "failure": "all",
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "existingWarnings": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "passed": true
+    },
+    {
+      "name": "movie-compact",
+      "width": 1350,
+      "slides": 1,
+      "failure": null,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "existingWarnings": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "passed": true
+    },
+    {
+      "name": "shared-keyword-carousel",
+      "width": 1350,
+      "slides": 1,
+      "failure": null,
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "existingWarnings": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "passed": true
+    }
+  ]
+}

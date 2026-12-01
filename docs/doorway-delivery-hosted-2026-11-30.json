@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-11-30T09:31:02.843Z",
+  "origin": "https://image-r2-test-20261130--k4studios.netlify.app",
+  "mode": "hosted static HTML checks",
+  "hostedPageGets": 4,
+  "westernWallArtStatic": true,
+  "contentPreserved": true,
+  "rows": [
+    {
+      "route": "/Western-Wall-Art",
+      "status": 200,
+      "ttfbMs": 384,
+      "delivery": null,
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+      "htmlSha256": "f625da6c44b7c89ff6a1f75beb021a57b110a5260df1e078f420c46be71ef149",
+      "artworkCards": 80,
+      "gridImages": 75
+    },
+    {
+      "route": "/cowboy-wall-art",
+      "status": 200,
+      "ttfbMs": 258,
+      "delivery": null,
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+      "htmlSha256": "c9becbe887fa92a855d1ffa1ba9bc60b56c991627bea4c8d630ea3a72a26b040",
+      "artworkCards": 80,
+      "gridImages": 76
+    },
+    {
+      "route": "/WWII-Photography",
+      "status": 200,
+      "ttfbMs": 234,
+      "delivery": null,
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+      "htmlSha256": "0b723312ce2dc980ed4a298b7a49e2f6c15f5921465d636acf92fa0e349bf19e",
+      "artworkCards": 96,
+      "gridImages": 90
+    },
+    {
+      "route": "/Western-Fine-Art",
+      "status": 200,
+      "ttfbMs": 216,
+      "delivery": null,
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+      "htmlSha256": "3580997bbe1723fa09d7bfcaa3c9b8193d240ae8c4d3efe2ab963b72230df34b",
+      "artworkCards": 96,
+      "gridImages": 90
+    }
+  ],
+  "browserResults": [],
+  "passed": true
+}

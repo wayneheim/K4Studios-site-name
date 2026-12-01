@@ -129,3 +129,6 @@ exports.handler = async function handler(event) {
     }
   };
 };
+
+// Separate browsing, visitor actions, and administrative/transaction usage.
+exports.handler = require("../lib/function-budget.cjs").withFunctionBudget("pdf-download", exports.handler);

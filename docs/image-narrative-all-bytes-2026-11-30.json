@@ -1,0 +1,381 @@
+{
+  "checkedAt": "2026-11-30T07:25:45.248Z",
+  "netlifyPageGets": 2,
+  "cloudflareImageHeads": 22,
+  "cloudflareImageGets": 22,
+  "measurement": "R2 WebP/input JPEG byte counts from verified local registry; unported navigation JPEG sizes and dimensions measured from Worker GET bodies. Browser selection from loopback compiled artifact, not a live Lighthouse speed test.",
+  "rows": [
+    {
+      "lane": "Color",
+      "width": 1350,
+      "dpr": 1,
+      "phases": [
+        {
+          "name": "initial",
+          "webpCount": 14,
+          "webpBytes": 149300,
+          "equivalentJpegBytes": 515023,
+          "webpSavingsPercent": 71,
+          "unportedJpegBytes": 835361,
+          "totalProxyImageBytes": 984661,
+          "allProxySavingsPercent": 27.1
+        },
+        {
+          "name": "scrolled",
+          "webpCount": 38,
+          "webpBytes": 430372,
+          "equivalentJpegBytes": 1420103,
+          "webpSavingsPercent": 69.7,
+          "unportedJpegBytes": 835361,
+          "totalProxyImageBytes": 1265733,
+          "allProxySavingsPercent": 43.9
+        }
+      ]
+    },
+    {
+      "lane": "Color",
+      "width": 1350,
+      "dpr": 2,
+      "phases": [
+        {
+          "name": "initial",
+          "webpCount": 15,
+          "webpBytes": 254410,
+          "equivalentJpegBytes": 950400,
+          "webpSavingsPercent": 73.2,
+          "unportedJpegBytes": 835361,
+          "totalProxyImageBytes": 1089771,
+          "allProxySavingsPercent": 39
+        },
+        {
+          "name": "scrolled",
+          "webpCount": 39,
+          "webpBytes": 886860,
+          "equivalentJpegBytes": 3223131,
+          "webpSavingsPercent": 72.5,
+          "unportedJpegBytes": 835361,
+          "totalProxyImageBytes": 1722221,
+          "allProxySavingsPercent": 57.6
+        }
+      ]
+    },
+    {
+      "lane": "Color",
+      "width": 390,
+      "dpr": 3,
+      "phases": [
+        {
+          "name": "initial",
+          "webpCount": 8,
+          "webpBytes": 80194,
+          "equivalentJpegBytes": 276133,
+          "webpSavingsPercent": 71,
+          "unportedJpegBytes": 835361,
+          "totalProxyImageBytes": 915555,
+          "allProxySavingsPercent": 17.6
+        },
+        {
+          "name": "scrolled",
+          "webpCount": 23,
+          "webpBytes": 479206,
+          "equivalentJpegBytes": 1692636,
+          "webpSavingsPercent": 71.7,
+          "unportedJpegBytes": 835361,
+          "totalProxyImageBytes": 1314567,
+          "allProxySavingsPercent": 48
+        }
+      ]
+    },
+    {
+      "lane": "Black-White",
+      "width": 1350,
+      "dpr": 2,
+      "phases": [
+        {
+          "name": "initial",
+          "webpCount": 15,
+          "webpBytes": 335530,
+          "equivalentJpegBytes": 947086,
+          "webpSavingsPercent": 64.6,
+          "unportedJpegBytes": 835361,
+          "totalProxyImageBytes": 1170891,
+          "allProxySavingsPercent": 34.3
+        },
+        {
+          "name": "scrolled",
+          "webpCount": 39,
+          "webpBytes": 912428,
+          "equivalentJpegBytes": 2783286,
+          "webpSavingsPercent": 67.2,
+          "unportedJpegBytes": 835361,
+          "totalProxyImageBytes": 1747789,
+          "allProxySavingsPercent": 51.7
+        }
+      ]
+    }
+  ],
+  "unportedJpegs": [
+    {
+      "id": "i-zwwCqFz",
+      "path": "/img/i-zwwCqFz/s/evening-without-witness-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 35183,
+      "width": 400,
+      "height": 193,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 131
+    },
+    {
+      "id": "i-wkRb273",
+      "path": "/img/i-wkRb273/s/the-essence-of-route-66-car-photography-prints-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 35579,
+      "width": 400,
+      "height": 297,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 165
+    },
+    {
+      "id": "i-LcWbnLw",
+      "path": "/img/i-LcWbnLw/s/fine-art-painterly-portrait-photography-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 24531,
+      "width": 400,
+      "height": 300,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 139
+    },
+    {
+      "id": "i-zk7zXP3",
+      "path": "/img/i-zk7zXP3/s/the-last-warmth-in-the-grass-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 61857,
+      "width": 400,
+      "height": 290,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 182
+    },
+    {
+      "id": "i-38H7pXm",
+      "path": "/img/i-38H7pXm/s/vintage-16-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 24167,
+      "width": 240,
+      "height": 300,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 83
+    },
+    {
+      "id": "i-FrDFN7V",
+      "path": "/img/i-FrDFN7V/s/fine-art-steam-engine-photography-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 16098,
+      "width": 225,
+      "height": 300,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 90
+    },
+    {
+      "id": "i-ZNSFtRg",
+      "path": "/img/i-ZNSFtRg/s/end-of-the-day-color-show-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 41584,
+      "width": 400,
+      "height": 298,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 96
+    },
+    {
+      "id": "i-Pgks2np",
+      "path": "/img/i-Pgks2np/s/iceland-landscape-international-across-borders-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 38614,
+      "width": 226,
+      "height": 300,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 113
+    },
+    {
+      "id": "i-R5L4KXL",
+      "path": "/img/i-R5L4KXL/s/glory-on-the-move-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 59862,
+      "width": 370,
+      "height": 300,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 86
+    },
+    {
+      "id": "i-WSh3Nqv",
+      "path": "/img/i-WSh3Nqv/s/phoning-it-in-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 26884,
+      "width": 225,
+      "height": 300,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 88
+    },
+    {
+      "id": "i-GqDJLmF",
+      "path": "/img/i-GqDJLmF/s/between-orders-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 21425,
+      "width": 225,
+      "height": 300,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 90
+    },
+    {
+      "id": "i-tpvJWLm",
+      "path": "/img/i-tpvJWLm/s/havana-post-cigars-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 32255,
+      "width": 375,
+      "height": 300,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 97
+    },
+    {
+      "id": "i-M7RwTB4",
+      "path": "/img/i-M7RwTB4/s/calibrating-the-moment-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 51693,
+      "width": 400,
+      "height": 294,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 75
+    },
+    {
+      "id": "i-qrSVhmS",
+      "path": "/img/i-qrSVhmS/s/thunder-answered-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 21585,
+      "width": 225,
+      "height": 300,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 77
+    },
+    {
+      "id": "i-szkNqt6",
+      "path": "/img/i-szkNqt6/s/capturing-wwii-photography-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 43759,
+      "width": 399,
+      "height": 297,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 83
+    },
+    {
+      "id": "i-j5WQwdQ",
+      "path": "/img/i-j5WQwdQ/s/hands-of-care-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 20571,
+      "width": 244,
+      "height": 299,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 84
+    },
+    {
+      "id": "i-p8JdtJM",
+      "path": "/img/i-p8JdtJM/s/first-man-landing-wayne-heim-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 40517,
+      "width": 400,
+      "height": 245,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 68
+    },
+    {
+      "id": "i-xfBNqVW",
+      "path": "/img/i-xfBNqVW/s/the-sun-reflecting-through-the-trees-in-canada-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 39833,
+      "width": 225,
+      "height": 300,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 84
+    },
+    {
+      "id": "i-dMQWS6q",
+      "path": "/img/i-dMQWS6q/s/into-the-breach-wwii-reenactment-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 52872,
+      "width": 399,
+      "height": 289,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 88
+    },
+    {
+      "id": "i-GV5XPtF",
+      "path": "/img/i-GV5XPtF/s/the-weight-of-water-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 42851,
+      "width": 400,
+      "height": 300,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 92
+    },
+    {
+      "id": "i-XzhTJPf",
+      "path": "/img/i-XzhTJPf/s/weathered-home-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 39981,
+      "width": 400,
+      "height": 254,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 73
+    },
+    {
+      "id": "i-RjSqqDt",
+      "path": "/img/i-RjSqqDt/s/triangles-western-cowboy-art.jpg",
+      "status": 200,
+      "bytes": 63660,
+      "width": 400,
+      "height": 284,
+      "source": null,
+      "type": "image/jpeg",
+      "getMs": 102
+    }
+  ],
+  "firstHostedPage": {
+    "url": "https://image-r2-test-20261130--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+    "status": 200,
+    "ttfbMs": 8449,
+    "bodyBytes": 2768238,
+    "contentEncoding": "br",
+    "cacheControl": "no-cache",
+    "age": "8",
+    "webpImageTags": 380
+  },
+  "hostedPage": {
+    "url": "https://image-r2-test-20261130--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+    "status": 200,
+    "ttfbMs": 4938,
+    "bodyBytes": 2768238,
+    "contentEncoding": "br",
+    "cacheControl": "no-cache",
+    "age": "5",
+    "webpImageTags": 380
+  }
+}

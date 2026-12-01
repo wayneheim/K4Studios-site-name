@@ -1,0 +1,498 @@
+{
+  "imageKey": "i-rTwWXgw",
+  "before": {
+    "observedAt": "2026-11-30T02:03:32.158Z",
+    "imageKey": "i-rTwWXgw",
+    "label": "before-fullset",
+    "ownerVerified": true,
+    "x2Discovery": "explicit X2 endpoint; size list omitted it",
+    "freshness": {
+      "Date": "2025-09-08T13:52:40+00:00",
+      "DateTimeUploaded": "2025-09-08T13:52:40+00:00",
+      "DateTimeOriginal": "2025-08-22T17:30:39+00:00",
+      "LastUpdated": "2026-01-20T22:03:32+00:00",
+      "Serial": 3,
+      "ArchivedMD5": "b08073c45404966b8479380ad6089d67"
+    },
+    "ownerSizes": {
+      "ImageSizeTiny": {
+        "width": 100,
+        "height": 100,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "45c46ef20fe3735c3e2d6da06946d7280802862731573dd93afdcbd6c4b86cb9"
+      },
+      "ImageSizeThumb": {
+        "width": 150,
+        "height": 150,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "ea21021cc85b31aad1b2fe4b117ef893cdaf6e47583518822b88e938026bc1e6"
+      },
+      "ImageSizeSmall": {
+        "width": 225,
+        "height": 300,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "bb19a3b7107ddada6725a4d0a089659e0f697353fa1db6ab3e52d7011bb8859d"
+      },
+      "ImageSizeMedium": {
+        "width": 338,
+        "height": 450,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "6a51bbc32dc9cc4b81247eb53914ece81572349550bc9498090500d9a8dd85ab"
+      },
+      "ImageSizeLarge": {
+        "width": 450,
+        "height": 600,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "d261705b62542238023e4173f224b95d69940cb7af194714a588c226c8d51a6b"
+      },
+      "ImageSizeXLarge": {
+        "width": 576,
+        "height": 768,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "d761decddb9edeec6284661d3ad3d5095f7fd45b2afbba40a8df8ba9fd5b54ca"
+      },
+      "ImageSizeOriginal": {
+        "width": 3888,
+        "height": 5184,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "9408f8599e6446cb8f15a163f9a593144400af52b059c25ecd607aa561b1021c"
+      },
+      "ImageSizeX2Large": {
+        "width": 720,
+        "height": 960,
+        "watermarked": false,
+        "usable": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "3ebb971f43f35de09a25a2d84426a95260e7c44d49be4a5e2661a57910b51ef5"
+      }
+    },
+    "publicSizes": {
+      "ImageSizeTiny": {
+        "width": 100,
+        "height": 100,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "45c46ef20fe3735c3e2d6da06946d7280802862731573dd93afdcbd6c4b86cb9"
+      },
+      "ImageSizeThumb": {
+        "width": 150,
+        "height": 150,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "ea21021cc85b31aad1b2fe4b117ef893cdaf6e47583518822b88e938026bc1e6"
+      },
+      "ImageSizeSmall": {
+        "width": 225,
+        "height": 300,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "bb19a3b7107ddada6725a4d0a089659e0f697353fa1db6ab3e52d7011bb8859d"
+      },
+      "ImageSizeMedium": {
+        "width": 338,
+        "height": 450,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "6a51bbc32dc9cc4b81247eb53914ece81572349550bc9498090500d9a8dd85ab"
+      },
+      "ImageSizeLarge": {
+        "width": 450,
+        "height": 600,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "d261705b62542238023e4173f224b95d69940cb7af194714a588c226c8d51a6b"
+      },
+      "ImageSizeXLarge": {
+        "width": 576,
+        "height": 768,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "d761decddb9edeec6284661d3ad3d5095f7fd45b2afbba40a8df8ba9fd5b54ca"
+      }
+    },
+    "apiHeaders": {
+      "cache-control": "private, no-store, no-cache, max-age=0, must-revalidate",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Mon, 30 Nov 2026 02:03:32 GMT",
+      "x-ratelimit-remaining": "99956",
+      "x-ratelimit-reset": "1796006941"
+    },
+    "downloads": {
+      "ImageSizeSmall": {
+        "status": 200,
+        "bytes": 21511,
+        "jpeg": true,
+        "width": 225,
+        "height": 300,
+        "sha256": "6a7f8291b77b97b0ba0c983dd2905ec17135fe1bf053288fcbc0d019b06af5cc",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-length": "21511",
+          "content-type": "image/jpeg",
+          "date": "Mon, 30 Nov 2026 02:03:33 GMT",
+          "etag": "\"72dbe9e9924f8da64f824d956a176dff\"",
+          "last-modified": "Tue, 20 Jan 2026 22:03:32 GMT"
+        }
+      },
+      "ImageSizeMedium": {
+        "status": 200,
+        "bytes": 41081,
+        "jpeg": true,
+        "width": 338,
+        "height": 450,
+        "sha256": "701db59b7a36af0b444a1bcd95f817a336ac9fe1f89ec0be56d3ea2f755da4c6",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-length": "41081",
+          "content-type": "image/jpeg",
+          "date": "Mon, 30 Nov 2026 02:03:33 GMT",
+          "etag": "\"0f65400fedb463556e8f024ba76a60ac\"",
+          "last-modified": "Tue, 20 Jan 2026 22:03:32 GMT"
+        }
+      },
+      "ImageSizeLarge": {
+        "status": 200,
+        "bytes": 69475,
+        "jpeg": true,
+        "width": 450,
+        "height": 600,
+        "sha256": "3cb0ba522ee6289bb8fdf67a72d5d85bd99c8468f6c37b7f9daad30860f0db5a",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-length": "69475",
+          "content-type": "image/jpeg",
+          "date": "Sun, 29 Nov 2026 02:30:14 GMT",
+          "etag": "\"3d1f6bca8d08c1d2e18312a55b84aede\"",
+          "last-modified": "Tue, 20 Jan 2026 22:03:32 GMT"
+        }
+      },
+      "ImageSizeXLarge": {
+        "status": 200,
+        "bytes": 112379,
+        "jpeg": true,
+        "width": 576,
+        "height": 768,
+        "sha256": "ccac4f8dc67d9a1872c98358c120c1af9137251ab46fa9de526104c8b1d23824",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-length": "112379",
+          "content-type": "image/jpeg",
+          "date": "Mon, 16 Nov 2026 03:41:28 GMT",
+          "etag": "\"3443b9d8bde1c30bd4841f6b60510c9f\"",
+          "last-modified": "Tue, 20 Jan 2026 22:03:32 GMT"
+        }
+      },
+      "ImageSizeX2Large": {
+        "status": 200,
+        "bytes": 345825,
+        "jpeg": true,
+        "width": 720,
+        "height": 960,
+        "sha256": "02f5121bddb742b687c4aabde32c317704ceaeeb169de9a41ef1d802898b6579",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-length": "345825",
+          "content-type": "image/jpeg",
+          "date": "Mon, 30 Nov 2026 02:03:33 GMT",
+          "last-modified": "Tue, 20 Jan 2026 22:03:32 GMT"
+        }
+      }
+    }
+  },
+  "after": {
+    "observedAt": "2026-11-30T02:04:17.507Z",
+    "imageKey": "i-rTwWXgw",
+    "label": "after-republish",
+    "ownerVerified": true,
+    "x2Discovery": "explicit X2 endpoint; size list omitted it",
+    "freshness": {
+      "Date": "2025-09-08T13:52:40+00:00",
+      "DateTimeUploaded": "2025-09-08T13:52:40+00:00",
+      "DateTimeOriginal": "2025-08-22T17:30:39+00:00",
+      "LastUpdated": "2026-11-30T02:03:54+00:00",
+      "Serial": 4,
+      "ArchivedMD5": "02ee60eeb3d8c04541e9065104beb6d4"
+    },
+    "ownerSizes": {
+      "ImageSizeTiny": {
+        "width": 100,
+        "height": 100,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "ebb464d881547a4322e0b48aba7607705905ba401e6cdbe62cd3340fa2091be8"
+      },
+      "ImageSizeThumb": {
+        "width": 150,
+        "height": 150,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "00be73f693858ace3c4f67335dec7d6c2cc3fec25965c4d1ab73fab10ae85c21"
+      },
+      "ImageSizeSmall": {
+        "width": 225,
+        "height": 300,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "ec12e1f12d6b8ded8b21c15e0c32834ba9a6d8b8e3303aa69761239fdc3e1674"
+      },
+      "ImageSizeMedium": {
+        "width": 338,
+        "height": 450,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "c4c81c64e6ba93b8c2efac5df3f1c7ecf436b42ee28e97806fe1c5feeb9100dd"
+      },
+      "ImageSizeLarge": {
+        "width": 450,
+        "height": 600,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "ea3b5bfbcf3ac1f0cbc0c228f0531d1f5554118d61131453b90e1a9f74891148"
+      },
+      "ImageSizeXLarge": {
+        "width": 576,
+        "height": 768,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "53d7c023782e01d0350a02d0a553bf0459a6988243051b8047c395fdc25a522b"
+      },
+      "ImageSizeOriginal": {
+        "width": 3888,
+        "height": 5184,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "4ee6ad751a50a249f6aedc3746d56611f5afa6e0c2e8a40802cf219f95a1f340"
+      },
+      "ImageSizeX2Large": {
+        "width": 720,
+        "height": 960,
+        "watermarked": false,
+        "usable": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "19fac6688f8b1f83ae77f5d4d525b3855f3d9a1e964216ec1cd0d8429016a412"
+      }
+    },
+    "publicSizes": {
+      "ImageSizeTiny": {
+        "width": 100,
+        "height": 100,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "ebb464d881547a4322e0b48aba7607705905ba401e6cdbe62cd3340fa2091be8"
+      },
+      "ImageSizeThumb": {
+        "width": 150,
+        "height": 150,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "00be73f693858ace3c4f67335dec7d6c2cc3fec25965c4d1ab73fab10ae85c21"
+      },
+      "ImageSizeSmall": {
+        "width": 225,
+        "height": 300,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "ec12e1f12d6b8ded8b21c15e0c32834ba9a6d8b8e3303aa69761239fdc3e1674"
+      },
+      "ImageSizeMedium": {
+        "width": 338,
+        "height": 450,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "c4c81c64e6ba93b8c2efac5df3f1c7ecf436b42ee28e97806fe1c5feeb9100dd"
+      },
+      "ImageSizeLarge": {
+        "width": 450,
+        "height": 600,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "ea3b5bfbcf3ac1f0cbc0c228f0531d1f5554118d61131453b90e1a9f74891148"
+      },
+      "ImageSizeXLarge": {
+        "width": 576,
+        "height": 768,
+        "watermarked": false,
+        "hasUrl": true,
+        "sourceUrlSha256": "53d7c023782e01d0350a02d0a553bf0459a6988243051b8047c395fdc25a522b"
+      }
+    },
+    "apiHeaders": {
+      "cache-control": "private, no-store, no-cache, max-age=0, must-revalidate",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Mon, 30 Nov 2026 02:04:17 GMT",
+      "x-ratelimit-remaining": "99951",
+      "x-ratelimit-reset": "1796006941"
+    },
+    "downloads": {
+      "ImageSizeSmall": {
+        "status": 200,
+        "bytes": 21544,
+        "jpeg": true,
+        "width": 225,
+        "height": 300,
+        "sha256": "32228d4029cd3b4bd8eb0b5b4dc42aa0eace9a358bbb11ddec874046db3c0f5b",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-length": "21544",
+          "content-type": "image/jpeg",
+          "date": "Mon, 30 Nov 2026 02:04:18 GMT",
+          "last-modified": "Mon, 30 Nov 2026 02:03:54 GMT"
+        }
+      },
+      "ImageSizeMedium": {
+        "status": 200,
+        "bytes": 41186,
+        "jpeg": true,
+        "width": 338,
+        "height": 450,
+        "sha256": "005f66a34ae53f41e512613538906483af6730c3e9476382e9bef6d432f9afca",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-length": "41186",
+          "content-type": "image/jpeg",
+          "date": "Mon, 30 Nov 2026 02:04:18 GMT",
+          "last-modified": "Mon, 30 Nov 2026 02:03:54 GMT"
+        }
+      },
+      "ImageSizeLarge": {
+        "status": 200,
+        "bytes": 69262,
+        "jpeg": true,
+        "width": 450,
+        "height": 600,
+        "sha256": "67f417a85e98325ffc83fe7c2cbc78d1caff544f247bbe74806386179abbfebd",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-length": "69262",
+          "content-type": "image/jpeg",
+          "date": "Mon, 30 Nov 2026 02:04:19 GMT",
+          "last-modified": "Mon, 30 Nov 2026 02:03:54 GMT"
+        }
+      },
+      "ImageSizeXLarge": {
+        "status": 200,
+        "bytes": 112267,
+        "jpeg": true,
+        "width": 576,
+        "height": 768,
+        "sha256": "68b7710049ec1be105b266bbcc9bf720781b1cb4331849e9ed8d7b86b48d6e10",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-length": "112267",
+          "content-type": "image/jpeg",
+          "date": "Mon, 30 Nov 2026 02:04:19 GMT",
+          "etag": "\"bbc737c5d37252ed079b1054cad8a07b\"",
+          "last-modified": "Mon, 30 Nov 2026 02:03:54 GMT"
+        }
+      },
+      "ImageSizeX2Large": {
+        "status": 200,
+        "bytes": 169068,
+        "jpeg": true,
+        "width": 720,
+        "height": 960,
+        "sha256": "8a605b0a767bbbe8012b1411b15815eebf18e4047e45b9a7d65a2bc8c485b579",
+        "headers": {
+          "cache-control": "public, max-age=31536000",
+          "content-length": "169068",
+          "content-type": "image/jpeg",
+          "date": "Mon, 30 Nov 2026 02:04:19 GMT",
+          "last-modified": "Mon, 30 Nov 2026 02:03:54 GMT"
+        }
+      }
+    }
+  },
+  "changes": [
+    {
+      "field": "Date",
+      "before": "2025-09-08T13:52:40+00:00",
+      "after": "2025-09-08T13:52:40+00:00",
+      "changed": false
+    },
+    {
+      "field": "DateTimeUploaded",
+      "before": "2025-09-08T13:52:40+00:00",
+      "after": "2025-09-08T13:52:40+00:00",
+      "changed": false
+    },
+    {
+      "field": "DateTimeOriginal",
+      "before": "2025-08-22T17:30:39+00:00",
+      "after": "2025-08-22T17:30:39+00:00",
+      "changed": false
+    },
+    {
+      "field": "LastUpdated",
+      "before": "2026-01-20T22:03:32+00:00",
+      "after": "2026-11-30T02:03:54+00:00",
+      "changed": true
+    },
+    {
+      "field": "Serial",
+      "before": 3,
+      "after": 4,
+      "changed": true
+    },
+    {
+      "field": "ArchivedMD5",
+      "before": "b08073c45404966b8479380ad6089d67",
+      "after": "02ee60eeb3d8c04541e9065104beb6d4",
+      "changed": true
+    }
+  ],
+  "variants": [
+    {
+      "size": "ImageSizeSmall",
+      "sameSourceUrl": false,
+      "sameFileBytes": false,
+      "differentPixelChannels": 116115,
+      "meanAbsoluteChannelDifference": 1.055437037037037,
+      "beforeBytes": 21511,
+      "afterBytes": 21544
+    },
+    {
+      "size": "ImageSizeMedium",
+      "sameSourceUrl": false,
+      "sameFileBytes": false,
+      "differentPixelChannels": 279492,
+      "meanAbsoluteChannelDifference": 1.1792088538242385,
+      "beforeBytes": 41081,
+      "afterBytes": 41186
+    },
+    {
+      "size": "ImageSizeLarge",
+      "sameSourceUrl": false,
+      "sameFileBytes": false,
+      "differentPixelChannels": 533143,
+      "meanAbsoluteChannelDifference": 1.5535333333333334,
+      "beforeBytes": 69475,
+      "afterBytes": 69262
+    },
+    {
+      "size": "ImageSizeXLarge",
+      "sameSourceUrl": false,
+      "sameFileBytes": false,
+      "differentPixelChannels": 709136,
+      "meanAbsoluteChannelDifference": 0.9820300443672839,
+      "beforeBytes": 112379,
+      "afterBytes": 112267
+    },
+    {
+      "size": "ImageSizeX2Large",
+      "sameSourceUrl": false,
+      "sameFileBytes": false,
+      "differentPixelChannels": 1558682,
+      "meanAbsoluteChannelDifference": 1.9608338155864198,
+      "beforeBytes": 345825,
+      "afterBytes": 169068
+    }
+  ],
+  "conclusion": "One real replacement verified: LastUpdated, Serial, and ArchivedMD5 changed; Date and DateTimeUploaded did not. Use content revision fields rather than upload date for this tested workflow."
+}

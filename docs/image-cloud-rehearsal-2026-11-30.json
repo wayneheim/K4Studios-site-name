@@ -1,0 +1,79 @@
+{
+  "checkedAt": "2026-11-30T20:56:52.576Z",
+  "status": 200,
+  "result": {
+    "state": "ready",
+    "changed": true
+  },
+  "run": "ff53e3cd-4a67-452b-ae94-9e8ddb632ecd",
+  "prefix": "manager/cloud/rehearsal/ff53e3cd-4a67-452b-ae94-9e8ddb632ecd/",
+  "assets": {
+    "s": {
+      "key": "webp/i-rTwWXgw/7d0eac27b2ffdfeb9930c4b959654da7/webp-s60-m50-l75-v2/s.webp",
+      "sha256": "75e50d66ed7bba82a6c3b0960703f0943c8ebc01836c7317239e229b8ea3392c",
+      "width": 225,
+      "height": 300,
+      "bytes": 5858,
+      "inputBytes": 23042,
+      "quality": 60,
+      "contentType": "image/webp",
+      "watermarked": false
+    },
+    "m": {
+      "key": "webp/i-rTwWXgw/7d0eac27b2ffdfeb9930c4b959654da7/webp-s60-m50-l75-v2/m.webp",
+      "sha256": "75bbea6891279b1385b00782d8a0f1e66c4292d2c68d49e51cca483abf936651",
+      "width": 450,
+      "height": 600,
+      "bytes": 16606,
+      "inputBytes": 76746,
+      "quality": 50,
+      "contentType": "image/webp",
+      "watermarked": false
+    },
+    "l": {
+      "key": "webp/i-rTwWXgw/7d0eac27b2ffdfeb9930c4b959654da7/webp-s60-m50-l75-v2/l.webp",
+      "sha256": "5f0a8d76843cc6d27240f2ece47fd284fb26cda3551bc5c0c5b4e70f8fc71277",
+      "width": 576,
+      "height": 768,
+      "bytes": 41954,
+      "inputBytes": 125842,
+      "quality": 75,
+      "contentType": "image/webp",
+      "watermarked": false
+    },
+    "xl": {
+      "key": "display/i-rTwWXgw/7d0eac27b2ffdfeb9930c4b959654da7/webp-s60-m50-l75-v2/xl.jpg",
+      "sha256": "dab81f8a4cceb4559e758865154b3b000a4f34efa344e8aa444585203ecaf773",
+      "width": 576,
+      "height": 768,
+      "bytes": 125842,
+      "inputBytes": 125842,
+      "contentType": "image/jpeg",
+      "watermarked": false
+    },
+    "x2": {
+      "key": "display/i-rTwWXgw/7d0eac27b2ffdfeb9930c4b959654da7/webp-s60-m50-l75-v2/x2.jpg",
+      "sha256": "eccb29a74e8e54d2ad8b8f51e58f73baea0e491c4e514ba8d3344da9ce56ee24",
+      "width": 720,
+      "height": 960,
+      "bytes": 380491,
+      "inputBytes": 380491,
+      "contentType": "image/jpeg",
+      "watermarked": false
+    }
+  },
+  "budget": {
+    "provider": "cloudflare-images",
+    "cloudflareVerified": true,
+    "accountUsageKnown": false,
+    "cloudflareRemaining": 4497,
+    "cloudflareTransformsUsed": 3,
+    "limit": 4500,
+    "cycle": "2026-11",
+    "resetsAt": "2026-12-01T00:00:00.000Z",
+    "dailyDispatchRemaining": 1000,
+    "dailyDispatchResetsAt": "2026-12-01T00:00:00.000Z",
+    "remainingLabel": "Our cloud cap remaining"
+  },
+  "publicRegistryChanged": false
+}

@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-11-30T08:06:34.740Z",
+  "origin": "https://image-r2-test-20261130--k4studios.netlify.app",
+  "deployId": "6b0d2d7a9c66e431c50779ec",
+  "narrative": {
+    "status": 200,
+    "staticDockIcons": 31,
+    "webpGridImages": 372,
+    "cacheControl": "public,max-age=0,must-revalidate",
+    "cacheStatus": "\"Netlify Durable\"; hit; ttl=86376, \"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+    "robotsHeader": null
+  },
+  "assets": [
+    {
+      "url": "/jumpbar/i-R5L4KXL-b91d6b855fd1.webp",
+      "status": 200,
+      "bytes": 14162,
+      "width": 224,
+      "height": 256,
+      "cacheControl": "public,max-age=31536000,immutable"
+    },
+    {
+      "url": "/jumpbar/i-LCspRF4-195113c5aadb.webp",
+      "status": 200,
+      "bytes": 5100,
+      "width": 224,
+      "height": 256,
+      "cacheControl": "public,max-age=31536000,immutable"
+    }
+  ],
+  "homepagePreserved": true,
+  "productionUnchanged": true,
+  "productionDeployId": "6b0d19e4b36a46869ae6a181",
+  "hostedPageGets": 2,
+  "hostedStaticIconGets": 2,
+  "hostedBrowserCrawl": false,
+  "remoteBuildTriggered": false,
+  "passed": true
+}

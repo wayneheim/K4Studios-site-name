@@ -1,6 +1,7 @@
 ---
 import { getArtworkAltForImageSource } from "@/utils/imageAltLookup";
 import { extractImageId, getSemanticImageUrl } from "@/utils/imageProxy.js";
+import { getJumpbarThumbnail } from "@/utils/jumpbarThumbnails.js";
 
 type JumpItem = {
   title?: string;
@@ -49,7 +50,7 @@ const forceImageSize = (src = "", size = "s") => {
       <span class="dock-anchor" aria-hidden="true"></span>
       {items.map((item, index) => {
         const displayTitle = [item.title, item.subtitle].filter(Boolean).join(" ");
-        const imageAlt = getArtworkAltForImageSource(item.thumb, displayTitle);
+        const imageAlt = getArtworkAltForImageSource(getJumpbarThumbnail(item.thumb, item.href) || item.thumb, displayTitle);
         const distance = centerIndex >= 0 ? Math.abs(index - centerIndex) : Number.POSITIVE_INFINITY;
         const dockClass = [
           "dock-card",
@@ -72,7 +73,7 @@ const forceImageSize = (src = "", size = "s") => {
           >
             <div class="dock-tombstone">
               <img
-                src={forceImageSize(item.thumb, "s")}
+                src={getJumpbarThumbnail(item.thumb, item.href) || forceImageSize(item.thumb, "s")}
                 alt={imageAlt}
                 loading={item.current || item.focused || distance <= 2 ? "eager" : "lazy"}
                 width="140"

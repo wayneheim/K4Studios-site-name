@@ -4,6 +4,7 @@ import { createHash, randomBytes, timingSafeEqual } from 'node:crypto';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import dotenv from 'dotenv';
+import fs from 'node:fs';
 import { COMMERCE_ORIGIN, loadCommerceCredential } from './editorpro-commerce-credential.mjs';
 
 const COOKIE = 'k4_editor_session';
@@ -12,7 +13,7 @@ const digest = (text) => createHash('sha256').update(text).digest();
 const escapeHtml = (text) => text.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const safeReturn = (value) => value?.startsWith('/') && !value.startsWith('//') && !/[\\\x00-\x20\x7f]/.test(value) ? value : '/admin/GalleryEditor';
 
-export function createEditorGateway({ password, hostname, upstream = 'http://127.0.0.1:8888', commerceToken = null, commerceOrigin = COMMERCE_ORIGIN }) {
+export function createEditorGateway({ password, hostname, upstream = 'http://127.0.0.1:8888', commerceToken = null, commerceOrigin = COMMERCE_ORIGIN, expeditionToken = null, expeditionOrigin = 'https://k4-expedition-refresh.wayneheim.workers.dev' }) {
   if (!password || password.length < 20) throw new Error('EDITORPRO_PASSWORD must contain at least 20 characters');
   if (!hostname || !/^[a-z0-9.-]+$/.test(hostname)) throw new Error('Invalid EditorPro hostname');
   const target = new URL(upstream);
@@ -92,6 +93,20 @@ export function createEditorGateway({ password, hostname, upstream = 'http://127
     if (url.pathname === '/_editorpro/session' && req.method === 'GET') {
       return reply(res, 200, JSON.stringify({authenticated:true,commerce:!!commerceToken,mode:'live'}), {'Content-Type':'application/json'});
     }
+    if (url.pathname === '/admin/expedition-refresh' && req.method === 'GET') {
+      return reply(res,200,fs.readFileSync(new URL('./expedition-refresh-admin.html',import.meta.url),'utf8'),{'Content-Type':'text/html; charset=utf-8'});
+    }
+    if (url.pathname.startsWith('/_editorpro/expeditions/')) {
+      if (!validOrigin(req) || req.headers['sec-fetch-site'] === 'cross-site') return reply(res,403,JSON.stringify({error:'Invalid origin'}),{'Content-Type':'application/json'});
+      const action=url.pathname.slice('/_editorpro/expeditions'.length);
+      if (!((req.method==='GET'&&action==='/admin/status')||(req.method==='POST'&&['/admin/refresh','/admin/policy'].includes(action)))) return reply(res,404,'Unknown refresh action');
+      if(!expeditionToken)return reply(res,503,JSON.stringify({error:'Expedition refresh access is not configured.'}),{'Content-Type':'application/json'});
+      try {
+        let body='';for await(const chunk of req){body+=chunk.toString();if(Buffer.byteLength(body)>4096)return reply(res,413,'Request too large');}if(body)JSON.parse(body);
+        const response=await fetch(new URL(action,expeditionOrigin),{method:req.method,redirect:'manual',signal:AbortSignal.timeout(60000),headers:{Authorization:'Bearer '+expeditionToken,'Content-Type':'application/json'},...(body?{body}:{})});
+        return reply(res,response.status,await response.text(),{'Content-Type':'application/json; charset=utf-8'});
+      }catch{return reply(res,502,JSON.stringify({error:'Live refresh service unavailable. Previous published gallery retained.'}),{'Content-Type':'application/json'});}
+    }
     if (url.pathname.startsWith('/_editorpro/commerce/')) {
       if (!validOrigin(req) || req.headers['sec-fetch-site'] === 'cross-site') return reply(res,403,JSON.stringify({error:'Invalid origin'}),{'Content-Type':'application/json'});
       const path = url.pathname.slice('/_editorpro/commerce'.length);
@@ -152,6 +167,8 @@ if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.m
   dotenv.config({ path: '.env.local', quiet: true });
   const port = Number(process.env.EDITORPRO_AUTH_PORT || 8890);
   const hostname = process.env.EDITORPRO_PUBLIC_HOST || 'editorpro-dev.k4studios.com';
-  const server = createEditorGateway({ password: process.env.EDITORPRO_PASSWORD, hostname, commerceToken: loadCommerceCredential() });
+  const refreshAuth=resolve('tmp/function-budget-remainder/expedition-refresh-auth.json');
+  const expeditionToken=fs.existsSync(refreshAuth)?JSON.parse(fs.readFileSync(refreshAuth)).token:null;
+  const server = createEditorGateway({ password: process.env.EDITORPRO_PASSWORD, hostname, commerceToken: loadCommerceCredential(), expeditionToken });
   server.listen(port, '127.0.0.1', () => console.log(`EditorPro password gateway: 127.0.0.1:${port} -> 127.0.0.1:8888 (${hostname})`));
 }

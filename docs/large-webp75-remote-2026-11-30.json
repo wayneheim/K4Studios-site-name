@@ -1,0 +1,115 @@
+{
+  "checkedAt": "2026-11-30T18:13:22.153Z",
+  "passed": true,
+  "productionChanged": false,
+  "rows": [
+    {
+      "id": "i-rTwWXgw",
+      "slot": "l",
+      "format": "webp",
+      "status": 200,
+      "bytes": 39590,
+      "source": "r2",
+      "passed": true
+    },
+    {
+      "id": "i-rTwWXgw",
+      "slot": "l",
+      "format": "jpg",
+      "status": 200,
+      "bytes": 125842,
+      "source": null,
+      "passed": true
+    },
+    {
+      "id": "i-rTwWXgw",
+      "slot": "xl",
+      "format": "jpg",
+      "status": 200,
+      "bytes": 125842,
+      "source": "r2",
+      "passed": true
+    },
+    {
+      "id": "i-rTwWXgw",
+      "slot": "m",
+      "format": "webp",
+      "status": 200,
+      "bytes": 15374,
+      "source": "r2",
+      "passed": true
+    },
+    {
+      "id": "i-xpv7z8j",
+      "slot": "l",
+      "format": "webp",
+      "status": 200,
+      "bytes": 24210,
+      "source": "r2",
+      "passed": true
+    },
+    {
+      "id": "i-xpv7z8j",
+      "slot": "l",
+      "format": "jpg",
+      "status": 200,
+      "bytes": 81670,
+      "source": null,
+      "passed": true
+    },
+    {
+      "id": "i-xpv7z8j",
+      "slot": "xl",
+      "format": "jpg",
+      "status": 200,
+      "bytes": 130003,
+      "source": "r2",
+      "passed": true
+    },
+    {
+      "id": "i-xpv7z8j",
+      "slot": "m",
+      "format": "webp",
+      "status": 200,
+      "bytes": 10110,
+      "source": "r2",
+      "passed": true
+    },
+    {
+      "id": "i-7Mzzbvp",
+      "slot": "l",
+      "format": "webp",
+      "status": 200,
+      "bytes": 90566,
+      "source": "r2",
+      "passed": true
+    },
+    {
+      "id": "i-7Mzzbvp",
+      "slot": "l",
+      "format": "jpg",
+      "status": 200,
+      "bytes": 191502,
+      "source": null,
+      "passed": true
+    },
+    {
+      "id": "i-7Mzzbvp",
+      "slot": "xl",
+      "format": "jpg",
+      "status": 200,
+      "bytes": 301521,
+      "source": "r2",
+      "passed": true
+    },
+    {
+      "id": "i-7Mzzbvp",
+      "slot": "m",
+      "format": "webp",
+      "status": 200,
+      "bytes": 34620,
+      "source": "r2",
+      "passed": true
+    }
+  ]
+}

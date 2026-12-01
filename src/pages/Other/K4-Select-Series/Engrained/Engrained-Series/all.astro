@@ -1,5 +1,6 @@
 ---
-export const prerender = false;
+export const prerender = true;
+const activeThemeSlug = Astro.props.collectionTheme || "";
 
 import CommercialCollectionAllPage from "@/components/all-pages/CommercialCollectionAllPage.astro";
 import { galleryData } from "@/data/Other/K4-Select-Series/Engrained/Engrained-Series.mjs";
@@ -62,7 +63,7 @@ const copy = {
 };
 ---
 
-<CommercialCollectionAllPage
+<CommercialCollectionAllPage activeThemeSlug={activeThemeSlug}
   rawGalleryData={rawGalleryData}
   entranceData={entranceData}
   basePath={basePath}

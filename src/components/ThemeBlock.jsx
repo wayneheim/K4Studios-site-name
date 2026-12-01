@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { themes } from "@/data/themes/themes.mjs";
 import { trackEvent } from "../utils/analytics";
+import { getThemeGalleryPath, themeMatchesGallery } from "../utils/themeLinks.mjs";
 
 /**
  * ThemeBlock - displays themes available for a gallery
@@ -18,42 +19,8 @@ export default function ThemeBlock({ galleryKey }) {
   // How many to show before "More..."
   const VISIBLE_COUNT = 5;
 
-  // Filter themes that match this gallery's dataset path
-  // galleryKey might be a URL path like "/Galleries/Painterly-.../Western-Cowboy-Portraits"
-  // dataset in themes.mjs is like "src/data/Galleries/Painterly-.../Color.mjs"
-  // We extract the key part and do a partial match
-  const galleryThemes = themes.filter((t) => {
-    if (t.visible === false) return false;
-    if (!t.dataset || !galleryKey) return false;
-    
-    // Normalize both for comparison - strip src/data, /Galleries prefix, and .mjs suffix
-    const normalizedDataset = t.dataset
-      .toLowerCase()
-      .replace(/\\/g, "/")
-      .replace(/^src\/data\/galleries\//i, "")
-      .replace(/\.mjs$/i, "");
-    
-    const normalizedKey = galleryKey
-      .toLowerCase()
-      .replace(/\\/g, "/")
-      .replace(/^\/galleries\//i, "")
-      .replace(/\/$/, "");
-    
-    // Check if the dataset contains the gallery key (theme belongs to this gallery section)
-    const match = normalizedDataset.includes(normalizedKey) || normalizedKey.includes(normalizedDataset);
-    
-    // Debug logging
-    if (typeof window !== "undefined" && window.location.search.includes("debug=themes")) {
-      console.log("ThemeBlock match check:", { 
-        theme: t.name, 
-        normalizedDataset, 
-        normalizedKey, 
-        match 
-      });
-    }
-    
-    return match;
-  });
+  // A relocated theme can retain its place in an existing gallery's theme list.
+  const galleryThemes = themes.filter((theme) => themeMatchesGallery(theme, galleryKey));
 
   if (!galleryThemes.length) return null;
 
@@ -157,7 +124,7 @@ export default function ThemeBlock({ galleryKey }) {
           {galleryThemes.map((t, index) => {
             // Build the theme URL - navigate to grid view with theme filter
             // Shows collection overview with theme name, description, and all images
-            const datasetPath = t.dataset.replace(/^src\/data\/Galleries\//, '/Galleries/').replace(/^src\/data\/Other\//, '/Other/').replace(/\.mjs$/, '');
+            const datasetPath = getThemeGalleryPath(t);
             const themeUrl = `${datasetPath}?theme=${t.slug}&view=grid`;
             
             // Determine if this theme should be visually hidden (but still in DOM for SEO)

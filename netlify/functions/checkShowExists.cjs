@@ -1,7 +1,8 @@
+import functionBudget from "../lib/function-budget.cjs";
 import { existsSync } from "fs";
 import path from "path";
 
-export async function handler(event) {
+async function handlerImplementation(event) {
   try {
     const { filename } = JSON.parse(event.body || "{}");
     if (!filename) return { statusCode: 400, body: "Filename required" };
@@ -14,3 +15,5 @@ export async function handler(event) {
     return { statusCode: 500, body: JSON.stringify({ error: err.message }) };
   }
 }
+
+export const handler = functionBudget.withFunctionBudget("checkShowExists", handlerImplementation);

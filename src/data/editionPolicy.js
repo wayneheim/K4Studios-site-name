@@ -42,7 +42,7 @@ export function getEditionSummary(seriesKey, sizes = Object.keys(limits[seriesKe
   const shorthand = entries.length ? `${entries.map(entry => entry.limit).join(' + ')} + ${ap} AP` : '';
   const disclosure = !entries.length ? '' : entries.length === 1
     ? `Strictly limited to ${total} numbered prints of this artwork worldwide, in a single individually numbered edition at ${entries[0].size}, plus one artist’s proof.`
-    : `Strictly limited to ${total} numbered prints of this artwork worldwide, comprising two individually numbered editions — ${breakdown} — plus one artist’s proof in each size.`;
+    : `Strictly limited to ${total} numbered prints of this artwork worldwide, comprising ${entries.length === 2 ? 'two' : entries.length === 3 ? 'three' : entries.length} individually numbered editions — ${breakdown} — plus one artist’s proof in each size.`;
   return { entries, total, ap, shorthand, disclosure, tooltip: `${breakdown}. Each size is numbered independently, with one artist’s proof (AP) outside its numbered edition. Sold-out sizes cannot borrow from another size. Totals cover only the sizes offered in this series for this artwork.` };
 }
 

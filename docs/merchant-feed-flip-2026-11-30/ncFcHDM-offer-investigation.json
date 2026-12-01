@@ -1,0 +1,205 @@
+{
+  "image": {
+    "id": "i-ncFcHDM",
+    "title": "One Last Look"
+  },
+  "sources": {
+    "src/data/seriesRegistry.json": {
+      "assignments": [
+        [
+          "i-ncFcHDM:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+          "s-RrUq6DC"
+        ],
+        [
+          "i-ncFcHDM:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color copy.mjs",
+          "s-RrUq6DC"
+        ]
+      ],
+      "records": {
+        "s-RrUq6DC": {
+          "tiers": [
+            "sketch",
+            "chronicle",
+            "foundation",
+            "legend"
+          ],
+          "excludeSizes": {
+            "chronicle": [],
+            "legend": []
+          }
+        }
+      },
+      "offered": [
+        "chronicle",
+        "legend"
+      ],
+      "resolved": [
+        "chronicle",
+        "legend"
+      ]
+    },
+    "public/data/seriesRegistry.json": {
+      "assignments": [
+        [
+          "i-ncFcHDM:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+          "s-RrUq6DC"
+        ],
+        [
+          "i-ncFcHDM:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color copy.mjs",
+          "s-RrUq6DC"
+        ]
+      ],
+      "records": {
+        "s-RrUq6DC": {
+          "tiers": [
+            "sketch",
+            "chronicle",
+            "foundation",
+            "legend"
+          ],
+          "excludeSizes": {
+            "chronicle": [],
+            "legend": []
+          }
+        }
+      },
+      "offered": [
+        "chronicle",
+        "legend"
+      ],
+      "resolved": [
+        "chronicle",
+        "legend"
+      ]
+    },
+    "tmp/merchant-feed-flip-preview/public/data/seriesRegistry.json": {
+      "assignments": [
+        [
+          "i-ncFcHDM:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+          "s-RrUq6DC"
+        ],
+        [
+          "i-ncFcHDM:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color copy.mjs",
+          "s-RrUq6DC"
+        ]
+      ],
+      "records": {
+        "s-RrUq6DC": {
+          "tiers": [
+            "sketch",
+            "chronicle",
+            "foundation",
+            "legend"
+          ],
+          "excludeSizes": {
+            "chronicle": [],
+            "legend": []
+          }
+        }
+      },
+      "offered": [
+        "chronicle",
+        "legend"
+      ],
+      "resolved": [
+        "chronicle",
+        "legend"
+      ]
+    },
+    "tmp/merchant-feed-flip-preview/dist/data/seriesRegistry.json": {
+      "assignments": [
+        [
+          "i-ncFcHDM:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+          "s-RrUq6DC"
+        ],
+        [
+          "i-ncFcHDM:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color copy.mjs",
+          "s-RrUq6DC"
+        ]
+      ],
+      "records": {
+        "s-RrUq6DC": {
+          "tiers": [
+            "sketch",
+            "chronicle",
+            "foundation",
+            "legend"
+          ],
+          "excludeSizes": {
+            "chronicle": [],
+            "legend": []
+          }
+        }
+      },
+      "offered": [
+        "chronicle",
+        "legend"
+      ],
+      "resolved": [
+        "chronicle",
+        "legend"
+      ]
+    },
+    "live": {
+      "assignments": [
+        [
+          "i-ncFcHDM:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+          "s-RrUq6DC"
+        ],
+        [
+          "i-ncFcHDM:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color copy.mjs",
+          "s-RrUq6DC"
+        ]
+      ],
+      "records": {
+        "s-RrUq6DC": {
+          "tiers": [
+            "sketch",
+            "chronicle",
+            "foundation",
+            "legend"
+          ],
+          "excludeSizes": {
+            "chronicle": [],
+            "legend": []
+          }
+        }
+      },
+      "offered": [
+        "chronicle",
+        "legend"
+      ]
+    }
+  },
+  "candidateOffers": [
+    {
+      "series": "chronicle",
+      "price": 500
+    },
+    {
+      "series": "chronicle",
+      "price": 1100
+    },
+    {
+      "series": "chronicle",
+      "price": 1500
+    },
+    {
+      "series": "legend",
+      "price": 3800
+    },
+    {
+      "series": "legend",
+      "price": 5000
+    }
+  ],
+  "livePage": {
+    "status": 200,
+    "location": null,
+    "bytes": 74150,
+    "staticTiers": [
+      "chronicle",
+      "legend"
+    ]
+  }
+}

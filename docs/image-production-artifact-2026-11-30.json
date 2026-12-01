@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-11-30T21:54:05.343Z",
+  "passed": true,
+  "remoteBuildTriggered": false,
+  "readyImages": 3178,
+  "eligibleImages": 3179,
+  "galleries": 54,
+  "merchantFeedPreserved": true,
+  "feedSha256": "5f9676dc89811deaec3dd62ef5a7fdc1ed33f66a9b565894511e1798d8511292",
+  "sitemapSha256": "295f70b2bb5dac70eed8237af1217cea664907d17c5e12565bd0e6521f0f07bd",
+  "civilWarTitleBreak": true,
+  "productionRobots": true,
+  "rows": [
+    {
+      "route": "/",
+      "static": true,
+      "imageCount": 3,
+      "webpImages": 3
+    },
+    {
+      "route": "/Narrative-Western-Art",
+      "static": true,
+      "imageCount": 5,
+      "webpImages": 5
+    },
+    {
+      "route": "/Western-Wall-Art",
+      "static": true,
+      "imageCount": 80,
+      "webpImages": 80
+    }
+  ]
+}

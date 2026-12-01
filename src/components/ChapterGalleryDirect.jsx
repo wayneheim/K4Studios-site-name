@@ -3,7 +3,13 @@ import { getDirectChapterConfig } from "@/data/chapterDirectConfigs.js";
 
 const galleryLoaders = import.meta.glob("../data/**/*.mjs");
 
-export default function ChapterGalleryDirect({ directImagePayload, initialImageId, galleryPath, merchantSketchVariant = false }) {
+export default function ChapterGalleryDirect({
+  directImagePayload,
+  initialImageId,
+  galleryPath,
+  merchantSketchVariant = false,
+  initialMerchantProductKey = null,
+}) {
   const directConfig = getDirectChapterConfig(galleryPath);
 
   if (!directConfig) {
@@ -29,6 +35,7 @@ export default function ChapterGalleryDirect({ directImagePayload, initialImageI
       swipeHintKey={directConfig.swipeHintKey}
       initialImageId={initialImageId}
       merchantSketchVariant={merchantSketchVariant}
+      initialMerchantProductKey={initialMerchantProductKey}
     />
   );
 }

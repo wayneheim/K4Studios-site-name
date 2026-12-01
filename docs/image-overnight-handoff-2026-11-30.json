@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-11-30T09:37:22.044Z",
+  "productionUnchanged": true,
+  "productionDeployId": "6b0d19e4b36a46869ae6a181",
+  "productionWorkers": {
+    "k4-image-proxy": [
+      {
+        "version_id": "eb9e5078-444c-4a4b-bea3-b71235975a1a",
+        "percentage": 100
+      }
+    ],
+    "k4-analytics": [
+      {
+        "version_id": "6482b478-7ebc-48b5-b583-78879f4663a4",
+        "percentage": 100
+      }
+    ]
+  },
+  "productionImageFlags": {
+    "IMAGE_R2_ENABLED": "unset (disabled)",
+    "IMAGE_R2_X2_ENABLED": "unset (disabled)",
+    "IMAGE_ACQUISITION_ENABLED": "unset (disabled)"
+  },
+  "previewDeployId": "6b0d4134f6a9689ad2dc6246",
+  "progress": {
+    "scope": "named-collections-and-engrained",
+    "profile": "webp-s60-m50-v1",
+    "total": 3179,
+    "ready": 2342,
+    "running": 1,
+    "queued": 656,
+    "failed": 180,
+    "conversionsPrepared": 4965,
+    "displayFilesPrepared": 11995,
+    "requiredDisplayFiles": 15895,
+    "slots": [
+      "s",
+      "m",
+      "l",
+      "xl",
+      "x2"
+    ],
+    "cloudflareTransformsUsed": 0,
+    "encoder": "local-sharp",
+    "bucket": "k4-images",
+    "updatedAt": "2026-11-30T09:37:21.580Z",
+    "stopped": false
+  },
+  "testScan": {
+    "id": "ff63f00e-ec11-482b-9b2b-44893f67f950",
+    "state": "queued",
+    "remote": true
+  },
+  "batchRunning": true,
+  "completionWatcherRunning": true,
+  "preventsSystemSleep": true
+}

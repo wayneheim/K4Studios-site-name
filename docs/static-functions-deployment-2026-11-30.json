@@ -1,0 +1,19 @@
+{
+  "site_id": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+  "site_name": "k4studios",
+  "deploy_id": "6b0e2fc095149e6ef3a18e34",
+  "deploy_url": "https://6b0e2fc095149e6ef3a18e34--k4studios.netlify.app",
+  "logs": "https://app.netlify.com/projects/k4studios/deploys/6b0e2fc095149e6ef3a18e34",
+  "function_logs": "https://app.netlify.com/projects/k4studios/logs/functions",
+  "edge_function_logs": "https://app.netlify.com/projects/k4studios/logs/edge-functions",
+  "url": "https://www.k4studios.com",
+  "deployedAt": "2026-12-01T02:25:03.616Z",
+  "previousProductionDeploy": "6b0e076345c5886b0b382f05",
+  "remoteBuildTriggered": false,
+  "workersChanged": false,
+  "staticCollections": 29,
+  "staticThemeViews": 83,
+  "staticExpeditionPages": 21,
+  "retiredSketchPages": 3088,
+  "feedPreserved": true
+}

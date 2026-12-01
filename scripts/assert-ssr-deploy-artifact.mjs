@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { assertMerchantBridgeArtifact } from './assert-merchant-bridge-artifact.mjs';
 
 const workspaceRoot = process.cwd();
 const candidates = [
@@ -23,3 +24,13 @@ if (!artifact) {
 }
 
 console.log(`[deploy:ssr-guard] PASS: ${path.relative(workspaceRoot, artifact)}`);
+if (artifact.endsWith('.mjs') && /path:\s*['"]\/\*['"]/.test(fs.readFileSync(artifact,'utf8'))) {
+  console.error('[deploy:ssr-guard] REFUSING DEPLOY: the SSR function still captures unmatched public URLs. Run scripts/limit-ssr-routes.mjs.');
+  process.exit(1);
+}
+try {
+  assertMerchantBridgeArtifact(workspaceRoot);
+} catch (error) {
+  console.error('[deploy:merchant-guard] REFUSING DEPLOY: ' + error.message);
+  process.exit(1);
+}

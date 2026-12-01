@@ -54,6 +54,22 @@ export const FOUNDATION_PRINT_PRODUCTS = Object.freeze([
 
 export const CHRONICLE_PRINT_PRODUCTS = Object.freeze([
   {
+    productKey: "chronicle-11x17-cotton-rag",
+    seriesKey: "chronicle",
+    seriesLabel: "Chronicle Series",
+    size: '11" x 17"',
+    finish: "Moab Entrada Bright Rag",
+    medium: "290gsm archival cotton rag fine art paper",
+    unitPrice: 500,
+    currency: "USD",
+    checkoutEnabled: true,
+    edition: getSizeEditionLabel("chronicle", '11" x 17"'),
+    editionLimit: getSizeEditionLimit("chronicle", '11" x 17"'),
+    fulfillment: "k4-manual",
+    description:
+      "A signed and numbered limited edition on Moab Entrada Bright Rag, a smooth, museum-grade 100% cotton fine art paper. The image scales proportionately to fit within 11 x 17 inches, preserving its original aspect ratio without cropping.",
+  },
+  {
     productKey: "chronicle-16x20-cotton-rag",
     seriesKey: "chronicle",
     seriesLabel: "Chronicle Series",

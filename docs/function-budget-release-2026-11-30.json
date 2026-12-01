@@ -1,0 +1,262 @@
+{
+  "reportedAt": "2026-12-01T05:02:24.078Z",
+  "packetStatus": "OPEN: seven complete post-release billing days pending; timed real upload passed",
+  "production": {
+    "site_id": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+    "site_name": "k4studios",
+    "deploy_id": "6b0e50e79445b2c7eac8f0f4",
+    "deploy_url": "https://6b0e50e79445b2c7eac8f0f4--k4studios.netlify.app",
+    "logs": "https://app.netlify.com/projects/k4studios/deploys/6b0e50e79445b2c7eac8f0f4",
+    "function_logs": "https://app.netlify.com/projects/k4studios/logs/functions",
+    "edge_function_logs": "https://app.netlify.com/projects/k4studios/logs/edge-functions",
+    "url": "https://www.k4studios.com",
+    "deployedAt": "2026-12-01T04:46:21.920Z",
+    "draft": false,
+    "scope": "public fixes and approved Expedition refresh",
+    "previousProductionDeploy": "6b0e50440e55cebea3ed15a8",
+    "expeditionRefreshRoutingEnabled": true,
+    "unrelatedContentAndCopyPreserved": true,
+    "remoteBuildTriggered": false,
+    "remainingSSR": [
+      "/admin/GalleryDataSwapper",
+      "/admin/gallerydataswapper",
+      "/admin/print/certificate/:certificateId",
+      "/admin/print/certificate/:certificateid",
+      "/api/cart/quote"
+    ],
+    "adminLane": "Standing live-data exception; dynamic reads/writes retained; 14 shells pre-rendered"
+  },
+  "publicRefreshFirstActivatedAt": "2026-12-01T04:43:12.409Z",
+  "publicServing": {
+    "sketch": "301 to cousin without suffix; retired internal renderer 410; 3,088 legacy files removed",
+    "collections": "29 converted collection routes and 83 theme views are physical build-generated HTML. Existing additional static collections are preserved.",
+    "expeditions": "Background-published R2 HTML/data snapshots. These are NOT build-time static pages. Existing Edge delivers saved objects without Astro SSR or request-time SmugMug calls. All 21 pages and 474 photos verified before any acceptance-test upload.",
+    "images": "Build transform incorrectly rewrote Expedition image URLs to unregistered /img IDs. Deployed repair restores working original SmugMug thumbnails/lightboxes; future builds preserve those IDs. Actual browser verified 3 index previews, 72 first-page photos and 3 lightboxes.",
+    "pricing": "Public reads only /pricingConfig.json. Wayne explicitly retained Save -> build -> deploy; not automatic on Save. The current public browser cache policy can retain a cached copy for 24h.",
+    "engrained": "Physical JSON, full 47 records and fields preserved, max-age=86400,must-revalidate",
+    "deadURLs": "Native static 404. Legacy smart-404 function fallback rules removed; known artwork recovery remains in existing Edge.",
+    "orderConfirmation": "Physical HTML shell; existing URL/sessionStorage behavior retained",
+    "frameworkSystemEndpoints": "Unused /_image and server-island endpoints excluded from SSR admission",
+    "currentExpeditionPhotographs": 475,
+    "currentFiddlersGreenPhotographs": 113,
+    "originalPhotographsPreserved": 474
+  },
+  "remainingSSR": [
+    {
+      "lane": "Admin (one standing budgeted exception)",
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/print/certificate/[certificateId]"
+      ],
+      "admittedPaths": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "reason": "Current dataset selection and certificate generation; live data on open and writes preserved. Fourteen other existing admin shells pre-rendered; their data APIs stay live.",
+      "cache": "No shared cache for dynamic admin responses. Observed Data Swapper response: no-cache; EditorPro gateway: no-store. Certificate endpoint has no source cache override and remains in the same admin lane.",
+      "measuredBudget": "One instrumented admin read in the short post-release sample; includes the controlled pricing verification. A measured complete-day budget is pending, never inferred from old mixed SSR totals."
+    },
+    {
+      "lane": "Transaction",
+      "route": "/api/cart/quote",
+      "reason": "Validate submitted cart against authoritative price and availability at purchase time",
+      "cache": "no-store",
+      "expectedDaily": "One invocation per quote request, including invalid requests; no scheduled calls. Daily measurement pending."
+    }
+  ],
+  "directNetlifyFunctions": [
+    {
+      "lane": "Admin, plus explicitly unclassified mixed availability reads",
+      "functions": [
+        "checkShowExists",
+        "contentClassificationRegistry",
+        "copyrightPackage",
+        "copyrightRegistry",
+        "deleteShowData",
+        "editionState",
+        "engrainedData",
+        "importGalleryItems",
+        "photoShootScraper",
+        "pricingConfig",
+        "purgeGalleryCache",
+        "saveGalleryBackup",
+        "saveShowData",
+        "seriesRegistry",
+        "updateArchive",
+        "updateGalleryItem",
+        "updateGalleryOrder",
+        "updateThemes",
+        "uploadToR2",
+        "visualIndex"
+      ],
+      "reason": "Live administrative reads/writes and public purchase-time inventory checks. Same standing admin exception; public mixed inventory reads are not relabelled as admin.",
+      "cache": "Live admin loaders use no-store; observed pricing function returns no-cache. No new shared cache introduced.",
+      "daily": "Use the single measured admin lane above. Historical mixed seriesRegistry/engrainedData reads remain unclassified."
+    },
+    {
+      "lane": "Explicit visitor transactions",
+      "functions": [
+        "image-like",
+        "share-notify",
+        "pdf-download"
+      ],
+      "reason": "Requested like notification, share notification or PDF generation; no automatic page-view calls",
+      "cache": "Action responses; no shared cache configured",
+      "baselineDailySample": [
+        {
+          "function": "image-like",
+          "count": 3
+        },
+        {
+          "function": "pdf-download",
+          "count": 3
+        },
+        {
+          "function": "share-notify",
+          "count": 0
+        }
+      ],
+      "daily": "Measured actions only; no fixed forecast asserted."
+    },
+    {
+      "lane": "Order notification",
+      "functions": [
+        "order-email"
+      ],
+      "reason": "Send a requested transaction notification",
+      "cache": "Action response; no shared cache configured",
+      "daily": "Baseline sample 0; measure actual calls."
+    },
+    {
+      "lane": "Retired public fallbacks",
+      "functions": [
+        "smart-404",
+        "smart-404-lookup"
+      ],
+      "reason": "Deployment retains the existing direct functions for compatibility, but public routing/client browsing no longer calls them",
+      "expectedDailyFromNewBrowsing": 0,
+      "observedPostrelease": [
+        {
+          "function": "smart-404",
+          "reports": 0,
+          "instrumented": [],
+          "truncated": false,
+          "merchantSketchRenderLogLines": 0,
+          "expeditionRenderLogLines": 0
+        },
+        {
+          "function": "smart-404-lookup",
+          "reports": 0,
+          "instrumented": [],
+          "truncated": false,
+          "merchantSketchRenderLogLines": 0,
+          "expeditionRenderLogLines": 0
+        }
+      ]
+    }
+  ],
+  "meters": {
+    "netlifyServerlessPublicBrowsingTarget": 0,
+    "existingNetlifyEdge": "Existing per-request Edge routing is a separate meter; this is not described as zero Edge usage.",
+    "cloudflareSchedule": "24*60/5 = 288 wake executions/day before retries; only due galleries checked; no extra retry executions added",
+    "netlifyScheduledRefresh": 0,
+    "smugNoChangeCurrent3": "ceil(3/25)*288 = 288 HTTP metadata requests/day, 864 album objects inspected",
+    "smugNoChange100Active": "ceil(100/25)*288 = 1,152 HTTP metadata requests/day, 28,800 album objects inspected",
+    "smug100Closed": "0 API calls; 288 cheap Cloudflare wakes/day",
+    "ceiling": "40 SmugMug HTTP requests/run; large simultaneous changes may queue. No under-eight-minute promise for 100 simultaneously changed galleries.",
+    "r2NoChange": "One status-record write/run; no HTML/data/revision-pointer rewrite. Public delivery operations and admin requests recorded separately.",
+    "freshness": "Active healthy gallery target <=465 seconds: 300 schedule +45 job +60 revision cache +60 visible page check. Open dialogs defer reload. Older tiers use their stated interval; closed galleries need Refresh now. Existing browser copies cached before the cache exception require revalidation.",
+    "failedRefresh": "Keep the previous complete revision; never select partial staged objects. Retry at a later due wake. Cold delivery failure falls back to the repaired physical build snapshot.",
+    "planUpgrade": false
+  },
+  "adminControl": {
+    "url": "https://editorpro-dev.k4studios.com/admin/expedition-refresh",
+    "authentication": "Existing EditorPro password/session. Refresh service credential stays server-side.",
+    "features": [
+      "Live status on open",
+      "Refresh now per gallery, including Closed",
+      "Auto / Pinned / Closed overrides",
+      "Last change, last check, tier, next due"
+    ],
+    "verification": "Authenticated live panel and three current galleries verified. Gateway/tunnel runs on this PC."
+  },
+  "accounting": {
+    "task": {
+      "TaskName": "K4 Function Budget - bounded eight days",
+      "State": "Ready",
+      "WakeToRun": true,
+      "StartWhenAvailable": true,
+      "InteractiveLogin": "Interactive",
+      "NextRunTime": "2026-12-01T11:15:00.0000000-05:00",
+      "StartBoundaries": [
+        "2026-12-01T11:15:00-05:00",
+        "2026-12-01T23:15:00-05:00",
+        "2026-12-01T00:00:00"
+      ],
+      "EndBoundaries": [
+        "2026-12-09T00:00:00",
+        "2026-12-09T00:00:00",
+        "2026-12-09T00:00:00"
+      ]
+    },
+    "collections": "2 scheduled local collections/day Dec 1-8. Wake, missed-run and sign-in catch-up enabled; completed slots skipped. OS must run and user must sign in; no scheduler can collect while fully powered off. Retention gaps are reported.",
+    "providerData": "Netlify counts by function, instrumented ledgers, provider daily usage; separate Cloudflare Worker counters, refresh status and R2 operations. Raw logs and credentials not persisted.",
+    "latestCollection": "2026-12-01T04:48:07.672Z",
+    "issues": [],
+    "currencyBillingTotals": "Unavailable from these APIs; not invented or replaced by usage counts.",
+    "sevenDayGate": "Pending seven complete post-release days, with platform date boundaries and partial days labelled."
+  },
+  "acceptance": {
+    "knownAndUnlistedSketch": "PASS live",
+    "retiredRenderer410": "PASS live",
+    "allExpeditionMembershipOrderPagination": "PASS live: 21 pages /474 photos",
+    "realImagesAndLightboxes": "PASS live",
+    "collectionsAndTheme": "PASS live, saved HTML",
+    "publicSSRLogs": "No reports in short observed post-release sample; not seven-day proof",
+    "noChangeRun": "PASS live: one batched metadata read, zero HTML/data writes, one status write",
+    "timedRealUpload": {
+      "status": "PASS",
+      "imageId": "i-WkSzw97",
+      "uploadTimestamp": "2026-12-01T04:54:43+00:00",
+      "firstObservedLive": "2026-12-01T05:00:57.350Z",
+      "elapsedSeconds": 374.35,
+      "noSitePublish": true,
+      "noManualRefresh": true,
+      "openPageAutoUpdated": true,
+      "thumbnailAndLightboxLoaded": true,
+      "orderingAndPaginationVerified": true,
+      "evidence": "docs/expedition-upload-test-WkSzw97.json"
+    },
+    "sevenCompleteDays": "PENDING"
+  },
+  "evidence": [
+    "docs/expedition-refresh-hosted-2026-11-30.json",
+    "docs/expedition-image-repair-hosted-2026-11-30.json",
+    "docs/function-budget-remainder-hosted-2026-11-30.json",
+    "docs/function-budget-postrelease-logs-2026-11-30.json",
+    "docs/expedition-refresh-impact-2026-11-30.json",
+    "docs/function-budget-accounting-task-2026-11-30.json",
+    "docs/expedition-upload-test-WkSzw97.json",
+    "docs/expedition-scheduler-fix-2026-11-30.json"
+  ],
+  "credentialBoundary": "Production CF token was not read for the cache exception. Automatic review rejected the attempted credential-read command before execution; Wayne configured the cache rule manually. Unsafe fallback script replaced by a manual specification.",
+  "schedulerCorrection": {
+    "deployedAt": "2026-12-01T04:57:53.313Z",
+    "versionId": "50da062e-fa70-4b21-ab0e-8448d2074476",
+    "reason": "Use five-minute clock slots so dispatch jitter cannot skip active-gallery checks",
+    "schedules": {
+      "schedules": [
+        {
+          "cron": "*/5 * * * *",
+          "created_on": "2026-12-01T03:39:21.915074Z",
+          "modified_on": "2026-12-01T03:39:21.915074Z"
+        }
+      ]
+    },
+    "netlifyPublished": false,
+    "manualRefreshTriggered": false,
+    "templatesRewritten": false
+  }
+}

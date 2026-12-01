@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useMemo } from "react";
 import { motion } from "framer-motion";
 import { SERIES_DEFINITIONS, SERIES_ICONS, getEffectiveSeries, loadSeriesRegistry } from "../data/seriesDefinitions.js";
 import { getSemanticImageUrl } from "@/utils/imageProxy.js";
@@ -7,6 +7,8 @@ import { trackEvent, emitActionPixel } from "../utils/analytics";
 import ChapterOimBadge from './ChapterOimBadge.jsx';
 import contentClassificationRegistry from '../data/contentClassificationRegistry.json';
 import { isOimImage } from '../utils/contentReview.mjs';
+import { mergeThemeImages } from '../utils/themeImages.mjs';
+import { loadAdditionalThemeGalleries } from '../data/themes/themeGalleryLoaders.js';
 
 const BATCH_SIZES = { 1: 6, 2: 8, 3: 9 };
 const GRID_WARM_COUNT = 3;
@@ -34,13 +36,14 @@ const cardVariants = {
 };
 
 export default function RebuiltScrollGrid({
-  galleryData,
+  galleryData: sourceGalleryData,
   onCardClick,
   initialImageIndex = 0,
   galleryKey = "default",
   onClose,
   isEngrainedSeries = false,
   // Optional theme props for shared theme links (grid landing view)
+  theme = null,
   themeName = null,
   themeIntroLead = null,
   themeIntroFollow = null,
@@ -51,6 +54,30 @@ export default function RebuiltScrollGrid({
   themeImageCountLabel = null,
   themeImageCount = null,
 }) {
+  const hasAdditionalGalleries = Boolean(theme?.additionalDatasets?.length);
+  const [additionalGalleries, setAdditionalGalleries] = useState([]);
+  const [themeLoading, setThemeLoading] = useState(hasAdditionalGalleries);
+  const [themeLoadError, setThemeLoadError] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    setAdditionalGalleries([]);
+    setThemeLoadError(false);
+    setThemeLoading(hasAdditionalGalleries);
+    if (hasAdditionalGalleries) {
+      loadAdditionalThemeGalleries(theme).then(sources => {
+        if (!cancelled) setAdditionalGalleries(sources);
+      }).catch(() => {
+        if (!cancelled) setThemeLoadError(true);
+      }).finally(() => {
+        if (!cancelled) setThemeLoading(false);
+      });
+    }
+    return () => { cancelled = true; };
+  }, [theme, hasAdditionalGalleries]);
+  const galleryData = useMemo(() => hasAdditionalGalleries
+    ? mergeThemeImages(theme, [{ dataset: theme.dataset, galleryData: sourceGalleryData }, ...additionalGalleries])
+    : sourceGalleryData, [theme, hasAdditionalGalleries, sourceGalleryData, additionalGalleries]);
+  const displayedThemeCount = hasAdditionalGalleries ? galleryData.length : themeImageCount;
   const fireThemeStoryPixel = () => {
     emitActionPixel('theme_lore_legacy_audio_click', null, {
       galleryId: '/Other/Show/Lore-and-Legacy-Show',
@@ -90,7 +117,7 @@ export default function RebuiltScrollGrid({
     // Force semantic M-size grid URLs.
     // Do not trust entry.src here because some datasets still carry larger
     // legacy proxy variants, which can silently upsize the whole grid.
-    return getSemanticImageUrl(entry, { galleryPath: galleryKey }, 'm');
+    return getSemanticImageUrl(entry, { galleryPath: entry.themeGalleryPath || galleryKey }, 'm');
   };
 
   const getParentGalleryUrl = () => {
@@ -326,8 +353,11 @@ export default function RebuiltScrollGrid({
     );
   };
 
+  if (themeLoading) return <p className="py-10 text-center" role="status">Loading theme images…</p>;
+
   return (
     <section className="bg-white py-10 px-6">
+      {themeLoadError && <p role="status" className="mb-4 text-center">Some theme images could not be loaded. Refresh to try again.</p>}
       {/* Theme Header - shown when viewing a shared theme collection */}
       {themeName && (
         <header 
@@ -401,9 +431,9 @@ export default function RebuiltScrollGrid({
               {themeImageCountLabel}
             </p>
           ) : (
-            themeImageCount && (
+            displayedThemeCount && (
               <p className="mt-2 text-xs text-gray-400">
-                {themeImageCount} image{themeImageCount !== 1 ? 's' : ''} in this collection
+                {displayedThemeCount} image{displayedThemeCount !== 1 ? 's' : ''} in this collection
               </p>
             )
           )}
@@ -572,7 +602,7 @@ export default function RebuiltScrollGrid({
             const rowIndex = Math.floor(globalIndex / colCount);
             const rowAnchor = globalIndex % colCount === 0;
             const gridSrc = getPreferredSrc(entry, colCount);
-            const markedOim = isOimImage(entry?.id, galleryKey, contentClassificationRegistry);
+            const markedOim = isOimImage(entry?.id, entry.themeGalleryPath || galleryKey, contentClassificationRegistry);
             
             // Check if this is a new card that needs animation
             const isNewCard = entry?.id && !animatedIds.current.has(entry.id);
@@ -606,6 +636,10 @@ export default function RebuiltScrollGrid({
                       pageType: 'image',
                       theme: isThemeGrid ? String(themeName) : null,
                     });
+                  }
+                  if (hasAdditionalGalleries) {
+                    window.location.assign(`${entry.themeGalleryPath}/${entry.id}`);
+                    return;
                   }
                   onCardClick?.(globalIndex);
                 }}

@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-11-30T18:10:03.843Z",
+  "passed": true,
+  "rows": [
+    {
+      "scenario": "visible",
+      "enrollments": 1,
+      "passed": true
+    },
+    {
+      "scenario": "visible-webp",
+      "enrollments": 1,
+      "passed": true
+    },
+    {
+      "scenario": "offscreen",
+      "enrollments": 0,
+      "passed": true
+    },
+    {
+      "scenario": "unloaded",
+      "enrollments": 0,
+      "passed": true
+    },
+    {
+      "scenario": "grid",
+      "enrollments": 0,
+      "passed": true
+    },
+    {
+      "scenario": "slideshow",
+      "enrollments": 0,
+      "passed": true
+    },
+    {
+      "scenario": "preload",
+      "enrollments": 0,
+      "passed": true
+    },
+    {
+      "scenario": "small",
+      "enrollments": 0,
+      "passed": true
+    },
+    {
+      "scenario": "hidden",
+      "enrollments": 0,
+      "passed": true
+    },
+    {
+      "scenario": "cleanup",
+      "enrollments": 0,
+      "passed": true
+    }
+  ]
+}

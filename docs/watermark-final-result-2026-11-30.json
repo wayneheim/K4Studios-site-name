@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-11-30T20:03:29.419Z",
+  "rechecked": 38,
+  "newlyMigrated": 37,
+  "totalReady": 3178,
+  "remaining": [
+    {
+      "image_id": "i-zncBGq4",
+      "state": "failed",
+      "last_error": "Source derivative is watermarked"
+    }
+  ],
+  "sampleServedHashesVerified": true,
+  "productionChanged": false,
+  "passed": true,
+  "remainingPhotoUrl": "https://wayne-heim.smugmug.com/Pictorialist-Photography/Pictorialist-Photos/i-zncBGq4"
+}

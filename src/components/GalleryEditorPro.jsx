@@ -16,6 +16,7 @@ import {
 } from "../utils/galleryEditorTurbo.mjs";
 import {
   getConfiguredSeries,
+  getSeriesWithEnabledSizes,
   getEffectiveSeries as resolveEffectiveSeries,
 } from "../data/seriesAvailability.js";
 
@@ -274,8 +275,8 @@ function getEffectiveSeries(image) {
   return resolveEffectiveSeries(image);
 }
 
-function getStoredSeriesTiers(image) {
-  const baseTiers = getConfiguredSeries(image)
+function getStoredSeriesTiers(image, excludedSizes = image?._excludeSizes || {}) {
+  const baseTiers = getSeriesWithEnabledSizes(getConfiguredSeries(image), excludedSizes)
     .filter(t => ["foundation", "chronicle", "legend"].includes(t));
   return image?.noSketch ? baseTiers : ["sketch", ...baseTiers];
 }
@@ -414,7 +415,7 @@ function PerSizeEditionTracker({
 }
 
 /* ---------- Series & Status Panel ---------- */
-function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpenPricing, galleryPath, onBeforeSave }) {
+export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpenPricing, galleryPath, onBeforeSave }) {
   const [editionStates, setEditionStates] = useState({});
   // Per-size pending changes: { "chronicle": { "16x20": 5 } }
   const [pendingSoldBySize, setPendingSoldBySize] = useState({});
@@ -459,6 +460,7 @@ function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpenPricin
         const states = {};
         for (const [tier, tierData] of Object.entries(editionData)) {
           states[tier] = {
+            ...tierData,
             artistProofsBySize: tierData.artistProofsBySize || {},
             soldBySize: tierData.soldBySize || {},
             printedBySize: tierData.printedBySize || {},
@@ -496,7 +498,7 @@ function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpenPricin
     }));
   }
 
-  const effectiveSeries = getEffectiveSeries(current);
+  const effectiveSeries = getSeriesWithEnabledSizes(getEffectiveSeries(current), excludeSizes);
   const currentStatus = current?.status || "active";
   const isRetired = currentStatus === "retired";
   
@@ -537,7 +539,7 @@ function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpenPricin
   // Toggle series membership
   function toggleSeries(seriesKey) {
     if (!backupMade || isRetired) return;
-    if (isSeriesLocked(seriesKey)) return;
+    if (isSeriesLocked(seriesKey) && effectiveSeries.includes(seriesKey)) return;
 
     if (seriesKey === "sketch") {
       onUpdate("noSketch", !current.noSketch);
@@ -546,13 +548,20 @@ function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpenPricin
       const currentSeries = getConfiguredSeries(current)
         .filter(s => ["foundation", "chronicle", "legend"].includes(s));
       let newSeries;
-      if (currentSeries.includes(seriesKey)) {
+      if (effectiveSeries.includes(seriesKey)) {
         newSeries = currentSeries.filter(s => s !== seriesKey);
       } else {
-        newSeries = [...currentSeries, seriesKey];
+        newSeries = [...currentSeries.filter(s => s !== seriesKey), seriesKey];
+        const sizes = SERIES_SIZES[seriesKey] || [];
+        if (['chronicle', 'legend'].includes(seriesKey) && sizes.every(size => (excludeSizes[seriesKey] || []).includes(size))) {
+          // Reopen its declared or reserved sizes, preserving historical limits.
+          const previousSizes = editionStates[seriesKey]?.declaredSizes || Object.keys(editionStates[seriesKey]?.artistProofsBySize || {});
+          setExcludeSizes(prev => ({ ...prev, [seriesKey]: previousSizes.length ? sizes.filter(size => !previousSizes.includes(size)) : [] }));
+          setPendingExcludeSizes(true);
+        }
         // Edition data is now stored in seriesRegistry and auto-created when P/S values are set
       }
-      onUpdate("availableSeries", newSeries.length > 0 ? newSeries : undefined);
+      onUpdate("availableSeries", newSeries);
       setPendingSeriesChange(true);
       // NOTE: Series registration happens at save time via batch or individual save
       // We cannot do immediate registration here because writing to seriesRegistry.json
@@ -564,21 +573,20 @@ function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpenPricin
   function toggleSizeExclusion(seriesKey, size) {
     if (!backupMade || isRetired) return;
     
-    setExcludeSizes(prev => {
-      const currentExclusions = prev[seriesKey] || [];
-      let newExclusions;
-      if (currentExclusions.includes(size)) {
-        // Remove from exclusions (make available)
-        newExclusions = currentExclusions.filter(s => s !== size);
-      } else {
-        // Add to exclusions (make unavailable)
-        newExclusions = [...currentExclusions, size];
+    const currentExclusions = excludeSizes[seriesKey] || [];
+    const newExclusions = currentExclusions.includes(size)
+      ? currentExclusions.filter(s => s !== size)
+      : [...currentExclusions, size];
+    const nextExclusions = { ...excludeSizes, [seriesKey]: newExclusions };
+    setExcludeSizes(nextExclusions);
+    if (['chronicle', 'legend'].includes(seriesKey)) {
+      const currentSeries = getConfiguredSeries(current).filter(s => s !== 'sketch');
+      const nextSeries = getSeriesWithEnabledSizes(currentSeries, nextExclusions);
+      if (nextSeries.length !== currentSeries.length) {
+        onUpdate('availableSeries', nextSeries);
+        setPendingSeriesChange(true);
       }
-      return {
-        ...prev,
-        [seriesKey]: newExclusions
-      };
-    });
+    }
     setPendingExcludeSizes(true);
   }
 
@@ -653,7 +661,7 @@ function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpenPricin
       
       // NOW register the series (saves tiers + excludeSizes)
       // This write to seriesRegistry.json will trigger HMR, but P/S is already saved
-      const storedTiers = getStoredSeriesTiers(current);
+      const storedTiers = getStoredSeriesTiers(current, excludeSizes);
       
       const regRes = await fetch("/.netlify/functions/seriesRegistry", {
         method: "POST",

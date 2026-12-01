@@ -1,0 +1,94 @@
+{
+  "status": "approved-with-amendment",
+  "approvedBy": "Wayne",
+  "scope": [
+    "Expedition index",
+    "three galleries",
+    "pagination",
+    "revision checks"
+  ],
+  "mechanism": "Cloudflare scheduled refresh publishes HTML/data snapshots to public-only R2. The existing Netlify Edge routing function delivers saved R2 objects; no public SSR or SmugMug call, and no visitor-triggered Cloudflare Worker execution.",
+  "intervalMinutes": 5,
+  "cloudflareScheduledExecutionsPerDay": 288,
+  "netlifyScheduledExecutionsPerDay": 0,
+  "netlifyServerlessBrowsingInvocationsTarget": 0,
+  "existingNetlifyEdgeRouting": "Separate meter; reported independently",
+  "smugMugRequestCeilingPerRun": 40,
+  "jobDeadlineSeconds": 45,
+  "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+  "staleWhileRevalidate": false,
+  "freshnessTargetHealthySeconds": 480,
+  "visiblePageRevisionCheckSeconds": 60,
+  "activeDialogBehavior": "Defer refresh until lightbox/order dialog closes",
+  "failureBehavior": "Keep the complete last successful revision, publish no partial galleries, retry on the next scheduled run",
+  "noChangeAmendment": "A refresh run that finds no SmugMug change must not republish snapshots or rewrite R2 HTML/data objects. Update only the last-check/last-success record. Full publish happens only on a detected change.",
+  "vocabulary": "Periodically published snapshots; not build-time static HTML",
+  "planUpgradeApproved": false,
+  "acceptancePending": [
+    "runtime and delivery verification",
+    "timed new-image upload test without site publish",
+    "seven complete days of separate platform and browsing/transaction accounting"
+  ],
+  "perGalleryAmendment": {
+    "approvedBy": "Wayne",
+    "model": "Base wake every five minutes; only due galleries checked. Metadata multi-get batches of at most 25.",
+    "tiers": [
+      {
+        "quietDays": "0?29",
+        "interval": "5 minutes"
+      },
+      {
+        "quietDays": "30?59",
+        "interval": "1 day"
+      },
+      {
+        "quietDays": "60?89",
+        "interval": "7 days"
+      },
+      {
+        "quietDays": "90?119",
+        "interval": "15 days"
+      },
+      {
+        "quietDays": "120?149",
+        "interval": "30 days"
+      },
+      {
+        "quietDays": "150?179",
+        "interval": "60 days"
+      },
+      {
+        "quietDays": "180+",
+        "interval": "closed/manual only"
+      }
+    ],
+    "boundaryNote": "A tier transition uses elapsed time since last check. A 60-day interval can extend beyond automatic closure at day 180; closure takes precedence.",
+    "overrides": [
+      "Auto walk-down",
+      "Pinned active",
+      "Closed / manual"
+    ],
+    "manualRefresh": "Immediate single-gallery check regardless of tier. Detected content change resets Auto to five minutes, including a manually refreshed Closed gallery. Pinned remains pinned.",
+    "admin": "Existing authenticated EditorPro gateway; status read on open, explicit Refresh now and policy saves. No refresh service credential in browser.",
+    "snapshotBehavior": "Unchanged run writes only status.json. Changed gallery writes only its HTML/data plus the updated index and revision pointer; unchanged galleries retain their previous revision.",
+    "imageFiles": "Image-file replacement continues through existing delivery/proxy/R2 behavior. This scheduler does not impose a freshness guarantee on the separate image-file delivery path.",
+    "requestBudgets": {
+      "wakes": "24 ? 60 / 5 = 288 Cloudflare scheduled executions/day; 0 scheduled Netlify invocations",
+      "current3NoChange": "ceil(3/25) ? 288 = 288 SmugMug HTTP metadata requests/day; 864 album objects inspected/day",
+      "projected100AllActiveNoChange": "ceil(100/25) ? 288 = 1,152 SmugMug HTTP metadata requests/day; 28,800 album objects inspected/day",
+      "projected100AllClosed": "288 Cloudflare wakes/day; zero SmugMug requests; status record only",
+      "dueOnly": "Per day: sum over the 288 wakes of ceil(dueGalleryCount/25). A wake with zero due galleries makes zero SmugMug calls.",
+      "changedGalleryCost": "For each changed gallery, ceil(imageCount/100) image-list requests plus one validation metadata request, in addition to the batched due check. Never more than 40 total requests/run.",
+      "r2NoChange": "288 status-record writes/day and 576 status/pointer reads/day; zero HTML/data/pointer rewrites. Admin and delivery reads are separate.",
+      "adminCalls": "One status request on open; one action request plus one status request per click, against Cloudflare, not Netlify. No scheduled admin polling."
+    },
+    "capacity": "Current three galleries fit within one run. At 100 galleries, simultaneous bulk changes can exceed the 40-request/run cap and queue across later wakes. The eight-minute target is NOT promised for that bulk-change case. Raising the cap or adding executions requires another approval.",
+    "freshness": "Healthy active gallery: at most 300s schedule + 45s processing + 60s revision visibility + 60s visible-page poll = 465s, provided no queue/provider outage. Older tiers wait their stated interval; Closed needs Refresh now. Open dialogs defer reload until closed. Previously cached 24h browser HTML cannot be invalidated remotely."
+  },
+  "deliveryClarification": {
+    "existingEdge": "Same existing Edge invocation on each matched public page request; reported separately from the legacy Netlify serverless functions cap. No additional Edge route or function introduced.",
+    "R2": "At most one pointer read per warm isolate per 60 seconds, plus one saved-page read per revision/path/isolate per 60 seconds. Cold isolates and cache eviction add delivery reads. There is no claim of a fixed daily delivery count; actual R2 operations are collected.",
+    "failure": "If a saved HTML object cannot be fetched, serve the repaired physical build snapshot without SSR. Revision/status fetch failure returns 503; the browser keeps its current gallery.",
+    "cache": "max-age=0, s-maxage=60, must-revalidate. In-memory caches never stack pointer Age; pages are keyed by immutable revision."
+  }
+}

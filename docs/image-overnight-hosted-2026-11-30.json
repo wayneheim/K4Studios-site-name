@@ -1,0 +1,118 @@
+{
+  "checkedAt": "2026-11-30T09:27:41.385Z",
+  "origin": "https://image-r2-test-20261130--k4studios.netlify.app",
+  "requests": [
+    {
+      "path": "/__k4stats",
+      "method": "GET",
+      "status": 401,
+      "location": null,
+      "cache": "no-store",
+      "netlifyFunction": null
+    },
+    {
+      "path": "/__k4stats",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "cache": "no-store",
+      "netlifyFunction": null
+    },
+    {
+      "path": "/__k4stats/images/summary",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "cache": "no-store",
+      "netlifyFunction": null
+    },
+    {
+      "path": "/__k4img/view",
+      "method": "POST",
+      "status": 200,
+      "location": null,
+      "cache": "no-store",
+      "netlifyFunction": null
+    },
+    {
+      "path": "/__k4img/view",
+      "method": "POST",
+      "status": 200,
+      "location": null,
+      "cache": "no-store",
+      "netlifyFunction": null
+    },
+    {
+      "path": "/__k4img/view",
+      "method": "POST",
+      "status": 200,
+      "location": null,
+      "cache": "no-store",
+      "netlifyFunction": null
+    },
+    {
+      "path": "/img/i-5TtKShN/m.webp?__k4delivery=r2-20261129",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "cache": "public,max-age=0,must-revalidate",
+      "netlifyFunction": null
+    },
+    {
+      "path": "/img/i-5TtKShN/l.jpg?__k4delivery=r2-20261129",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "cache": "public,max-age=0,must-revalidate",
+      "netlifyFunction": null
+    },
+    {
+      "path": "/img/i-5TtKShN/x2.jpg",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "cache": null,
+      "netlifyFunction": null
+    }
+  ],
+  "productionChanged": false,
+  "manager": {
+    "galleries": 54,
+    "progress": {
+      "scope": "named-collections-and-engrained",
+      "profile": "webp-s60-m50-v1",
+      "total": 3179,
+      "ready": 2058,
+      "running": 1,
+      "queued": 1057,
+      "failed": 63,
+      "conversionsPrepared": 4215,
+      "displayFilesPrepared": 10391,
+      "requiredDisplayFiles": 15895,
+      "slots": [
+        "s",
+        "m",
+        "l",
+        "xl",
+        "x2"
+      ],
+      "cloudflareTransformsUsed": 0,
+      "encoder": "local-sharp",
+      "bucket": "k4-images",
+      "updatedAt": "2026-11-30T09:26:19.927Z",
+      "stopped": false
+    },
+    "runnerConnected": true
+  },
+  "scanJob": {
+    "id": "ff63f00e-ec11-482b-9b2b-44893f67f950",
+    "gallery": "Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+    "state": "queued",
+    "images": 4
+  },
+  "browser": {
+    "passed": true,
+    "errors": []
+  },
+  "passed": true
+}

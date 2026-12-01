@@ -666,3 +666,6 @@ exports.removeImage = removeImage;
 exports.getAllHashes = getAllHashes;
 exports.hammingDistance = hammingDistance;
 exports.visualDistance = visualDistance;
+
+// Separate browsing, visitor actions, and administrative/transaction usage.
+exports.handler = require("../lib/function-budget.cjs").withFunctionBudget("visualIndex", exports.handler);

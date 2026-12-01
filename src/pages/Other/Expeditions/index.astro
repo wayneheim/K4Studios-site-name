@@ -1,34 +1,16 @@
 ---
-export const prerender = false;
+export const prerender = true;
 
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import ExpeditionExploreMore from "@/components/ExpeditionExploreMore.astro";
 import LandingHeader from "@/components/Landing-Header.jsx";
 import SiteFooter from "@/components/Footer.astro";
 import { expeditions } from "@/data/Other/Expeditions/shoots";
-import { getPublicSmugMugGalleryPage } from "@/lib/smugmug";
+import { getExpeditionGallerySnapshot } from "@/lib/expeditionSnapshots.js";
 import "@/styles/global.css";
 
-Astro.response.headers.set(
-  "Cache-Control",
-  "public, max-age=0, s-maxage=60, stale-while-revalidate=30",
-);
-
-const previewResults = await Promise.allSettled(
-  expeditions.map(async (shoot) => {
-    const gallery = await getPublicSmugMugGalleryPage({
-      nickname: "wayne-heim",
-      galleryPath: new URL(shoot.galleryUrl).pathname,
-      page: 1,
-      pageSize: 1,
-      includePrices: false,
-    });
-
-    return [shoot.slug, gallery.images[0]] as const;
-  }),
-);
 const expeditionPreviews = new Map(
-  previewResults.flatMap((result) => result.status === "fulfilled" ? [result.value] : []),
+  expeditions.map(shoot=>[shoot.slug,getExpeditionGallerySnapshot(shoot.slug).images[0]]),
 );
 
 const canonicalUrl = "https://www.k4studios.com/Other/Expeditions";

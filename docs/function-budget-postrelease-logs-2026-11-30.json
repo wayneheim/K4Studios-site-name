@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-01T04:48:18.145Z",
+  "from": "2026-12-01T04:43:12.409Z",
+  "results": [
+    {
+      "function": "ssr",
+      "reports": 0,
+      "instrumented": [],
+      "truncated": false,
+      "merchantSketchRenderLogLines": 0,
+      "expeditionRenderLogLines": 0
+    },
+    {
+      "function": "pricingConfig",
+      "reports": 1,
+      "instrumented": [
+        {
+          "ledger": "transaction",
+          "kind": "administrative-read",
+          "method": "GET"
+        }
+      ],
+      "truncated": false,
+      "merchantSketchRenderLogLines": 0,
+      "expeditionRenderLogLines": 0
+    },
+    {
+      "function": "smart-404",
+      "reports": 0,
+      "instrumented": [],
+      "truncated": false,
+      "merchantSketchRenderLogLines": 0,
+      "expeditionRenderLogLines": 0
+    },
+    {
+      "function": "smart-404-lookup",
+      "reports": 0,
+      "instrumented": [],
+      "truncated": false,
+      "merchantSketchRenderLogLines": 0,
+      "expeditionRenderLogLines": 0
+    }
+  ],
+  "limitation": "Short observed window only; provider log lag possible. Not seven complete billing days."
+}

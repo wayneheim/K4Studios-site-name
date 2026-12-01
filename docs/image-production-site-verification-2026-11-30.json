@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-11-30T22:09:08.034Z",
+  "productionDeploy": "6b0df1f459206a68da9372bf",
+  "passed": true,
+  "rows": [
+    {
+      "route": "/",
+      "status": 200,
+      "webp": true,
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored"
+    },
+    {
+      "route": "/Narrative-Western-Art",
+      "status": 200,
+      "webp": true,
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored"
+    },
+    {
+      "route": "/Western-Wall-Art",
+      "status": 200,
+      "webp": true,
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored"
+    },
+    {
+      "theme": "dust-thunder",
+      "publicImages": 28,
+      "passed": true
+    },
+    {
+      "theme": "the-chase",
+      "publicImages": 18,
+      "passed": true
+    },
+    {
+      "theme": "cowboys-and-horses",
+      "publicImages": 72,
+      "passed": true
+    },
+    {
+      "theme": "cowboys-horses-b-w",
+      "publicImages": 15,
+      "passed": true
+    }
+  ],
+  "narrativeAllCache": [
+    {
+      "status": 200,
+      "cacheStatus": "\"Netlify Durable\"; fwd=uri-miss; stored, \"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+      "cacheControl": "public,max-age=0,must-revalidate"
+    },
+    {
+      "status": 200,
+      "cacheStatus": "\"Netlify Edge\"; hit; ttl=86400",
+      "cacheControl": "public,max-age=0,must-revalidate"
+    }
+  ],
+  "merchantFeedPreserved": true,
+  "legacySketchWorks": true,
+  "desktopCollectorNotes": true,
+  "existingHydrationWarningCount": 5
+}

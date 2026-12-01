@@ -1,10 +1,11 @@
+import functionBudget from "../lib/function-budget.cjs";
 // netlify/functions/deleteShowData.js
 // Deletes a Picture Show and removes it from the stories index
 
 import fs from "fs";
 import path from "path";
 
-export async function handler(event) {
+async function handlerImplementation(event) {
   if (event.httpMethod !== "POST") {
     return { statusCode: 405, body: JSON.stringify({ error: "Method not allowed" }) };
   }
@@ -114,3 +115,5 @@ export async function handler(event) {
     return { statusCode: 500, body: JSON.stringify({ error: err.message }) };
   }
 }
+
+export const handler = functionBudget.withFunctionBudget("deleteShowData", handlerImplementation);

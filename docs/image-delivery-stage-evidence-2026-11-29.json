@@ -1,0 +1,100 @@
+{
+  "imageId": "i-28HMKqF",
+  "stage": "https://k4-image-stage.wayneheim.workers.dev",
+  "versions": [
+    {
+      "version_id": "f22096e7-7624-4dfe-b8f5-714e2af9a353",
+      "percentage": 100
+    }
+  ],
+  "checks": [
+    {
+      "path": "/img/i-28HMKqF/s.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 3616,
+      "source": "r2",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "conditionalStatus": 304,
+      "headStatus": 200
+    },
+    {
+      "path": "/img/i-28HMKqF/m.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 10394,
+      "source": "r2",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "conditionalStatus": 304,
+      "headStatus": 200
+    },
+    {
+      "path": "/img/i-28HMKqF/s/artwork-test.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 3616,
+      "source": "r2",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "conditionalStatus": 304,
+      "headStatus": 200
+    },
+    {
+      "path": "/img/i-28HMKqF/m/artwork-test.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 10394,
+      "source": "r2",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "conditionalStatus": 304,
+      "headStatus": 200
+    },
+    {
+      "path": "/img/i-28HMKqF/artwork-test.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 103095,
+      "source": "r2",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "conditionalStatus": 304,
+      "headStatus": 200
+    },
+    {
+      "path": "/img/i-28HMKqF/xl.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 103095,
+      "source": "r2",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "conditionalStatus": 304,
+      "headStatus": 200
+    },
+    {
+      "path": "/img/i-28HMKqF/src.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 103095,
+      "source": "r2",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "conditionalStatus": 304,
+      "headStatus": 200
+    },
+    {
+      "path": "/img/i-28HMKqF/x2.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 163954,
+      "source": "r2",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "conditionalStatus": 304,
+      "headStatus": 200
+    },
+    {
+      "path": "/img/i-28HMKqF/s.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 20014,
+      "source": null,
+      "cacheControl": "public, max-age=0, must-revalidate"
+    }
+  ]
+}

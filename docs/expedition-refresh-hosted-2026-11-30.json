@@ -1,0 +1,226 @@
+{
+  "checkedAt": "2026-12-01T05:01:12.631Z",
+  "origin": "https://www.k4studios.com",
+  "passed": true,
+  "totalPhotographs": 475,
+  "galleryPages": 21,
+  "rows": [
+    {
+      "route": "/Other/Expeditions/revision.json",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": null
+    },
+    {
+      "route": "/Other/Expeditions",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "e9247cca354b6ea70294"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026?page=2",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026?page=3",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026?page=4",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026?page=5",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026?page=6",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026?page=7",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026?page=8",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026?page=9",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026?page=10",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026?page=11",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "e9247cca354b6ea70294"
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026?page=2",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "e9247cca354b6ea70294"
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026?page=3",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "e9247cca354b6ea70294"
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026?page=4",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "e9247cca354b6ea70294"
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026?page=5",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "e9247cca354b6ea70294"
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026?page=2",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026?page=3",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026?page=4",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026?page=5",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "e9247cca354b6ea70294"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026?page=2",
+      "status": 200,
+      "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+      "cacheStatus": null,
+      "age": null,
+      "revision": "abce4720377f2d068126"
+    },
+    {
+      "route": "/expedition-refresh.v1.js",
+      "status": 200,
+      "cacheControl": "public, max-age=86400, must-revalidate",
+      "cacheStatus": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+      "age": "1033",
+      "revision": null
+    }
+  ],
+  "limitation": "Membership/order is compared with the current published snapshot, so legitimate uploads do not fail against an old build count. This general check does not time an upload; dedicated upload evidence and provider logs are separate."
+}

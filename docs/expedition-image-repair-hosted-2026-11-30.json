@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-01T04:46:10.443Z",
+  "passed": true,
+  "realPublicImages": true,
+  "rows": [
+    {
+      "route": "/Other/Expeditions",
+      "imagesLoaded": 3,
+      "lightboxLoaded": false,
+      "failedImages": 0
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026",
+      "imagesLoaded": 24,
+      "lightboxLoaded": true,
+      "failedImages": 0
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026",
+      "imagesLoaded": 24,
+      "lightboxLoaded": true,
+      "failedImages": 0
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026",
+      "imagesLoaded": 24,
+      "lightboxLoaded": true,
+      "failedImages": 0
+    }
+  ]
+}

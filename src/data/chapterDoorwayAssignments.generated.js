@@ -14956,7 +14956,7 @@ export const chapterDoorwayCursors = {
 };
 
 export const chapterDoorwayAssignmentMeta = {
-  "generatedAt": "2026-11-23T07:14:47.053Z",
+  "generatedAt": "2026-11-30T21:45:14.693Z",
   "assignedCount": 2988,
   "themeCounts": {
     "nativeAmerican": 30,

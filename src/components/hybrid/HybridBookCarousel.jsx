@@ -13,10 +13,10 @@
  *   - Pauses on hover
  *   - First slide visible immediately (no hydration gate)
  *
- * Images use /img/{id}/l — never xl.
+ * Image previews use M, with the shared WebP/JPEG recovery and L fallback.
  */
 import { useState, useEffect, useRef, useCallback } from "react";
-import { getSemanticImageUrl } from "../../utils/imageProxy.js";
+import { extractImageId, getSemanticImageUrl } from "../../utils/imageProxy.js";
 import { trackEvent } from "../../utils/analytics.ts";
 
 const INTERVAL_MS = 8500;
@@ -94,6 +94,12 @@ export default function HybridBookCarousel({
   if (!slides.length) return null;
 
   const current = slides[active];
+  const imageId = current.id || extractImageId(current.src || '');
+  const proxyPreview = imageId && (!current.src || extractImageId(current.src));
+  const imageContext = { galleryPath: getGalleryPathFromImageHref(current.href) || galleryBasePath };
+  const previewImage = { ...current, id: imageId };
+  const imageSrc = proxyPreview ? getSemanticImageUrl(previewImage, imageContext, 'm') : current.src;
+  const imageFallback = proxyPreview ? getSemanticImageUrl(previewImage, imageContext, 'l') : undefined;
   const chapterLink = current.href || (current.id
     ? `${galleryBasePath}/${current.id}`
     : galleryBasePath);
@@ -115,7 +121,8 @@ export default function HybridBookCarousel({
         >
           <a href={chapterLink} aria-label={`View "${current.title}"`}>
             <img
-              src={current.src || getSemanticImageUrl(current, { galleryPath: getGalleryPathFromImageHref(current.href) || galleryBasePath })}
+              src={imageSrc}
+              data-k4-fallback-src={imageFallback}
               alt={current.alt || current.title}
               width="960"
               height="640"
@@ -210,7 +217,7 @@ export default function HybridBookCarousel({
           display: flex;
           align-items: stretch;
           gap: 0;
-          height: 650px;
+          height: 480px;
           border-radius: 12px;
           overflow: hidden;
           background: #f9f7f4;
@@ -261,7 +268,7 @@ export default function HybridBookCarousel({
           padding: 2.5rem 2rem;
           font-family: 'Glegoo', serif;
           overflow: hidden;
-          min-height: 650px;
+          min-height: 480px;
         }
 
         .hybrid-book-text-swipe {

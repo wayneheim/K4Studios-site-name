@@ -2,6 +2,7 @@
 export const prerender = true;
 
 import BaseLayout from "@/layouts/BaseLayout.astro";
+import { normalizeImageDeliveryUrl } from '@/utils/imageDelivery.js';
 
 const pageTitle = "Stories of the Frontier and Old West at Old Bedford Village";
 const pageDescription =
@@ -104,7 +105,7 @@ const meta = {
     <section class="hero">
       <div class="hero-image-wrap">
         <img
-          src={heroImage}
+          src={normalizeImageDeliveryUrl(heroImage)}
           alt="Painterly frontier scene used as a placeholder for Old Bedford Village Wild West Weekend imagery."
           loading="eager"
         />
@@ -130,7 +131,7 @@ const meta = {
       <aside class="feature-panel" aria-label="Wild West Weekend highlights">
         <figure class="feature-panel-image">
           <img
-            src="https://www.k4studios.com/img/i-5LTzhJ6/m.jpg"
+            src={normalizeImageDeliveryUrl("https://www.k4studios.com/img/i-5LTzhJ6/m.jpg")}
             alt="Placeholder cowboy portrait for the Old Bedford Village Wild West Weekend page."
             loading="lazy"
           />
@@ -148,7 +149,7 @@ const meta = {
         </div>
         <figure class="feature-panel-image feature-panel-image-secondary">
           <img
-            src="https://www.k4studios.com/img/i-B7ZSdfs/m.jpg"
+            src={normalizeImageDeliveryUrl("https://www.k4studios.com/img/i-B7ZSdfs/m.jpg")}
             alt="Placeholder Western narrative image for Old Bedford Village visitor stories."
             loading="lazy"
           />
@@ -195,7 +196,7 @@ const meta = {
         aria-label="View this Western narrative fine art photograph by Wayne Heim"
       >
         <img
-          src="https://www.k4studios.com/img/i-rhqqrfz/l.jpg"
+          src={normalizeImageDeliveryUrl("https://www.k4studios.com/img/i-rhqqrfz/l.jpg")}
           alt="Placeholder Western reenactment image for Old Bedford Village Wild West Weekend."
           loading="lazy"
         />
@@ -219,7 +220,7 @@ const meta = {
       <div class="k4-image-grid">
         {k4ProfileImages.map((image) => (
           <a href={image.href} aria-label={image.alt}>
-            <img src={image.src} alt={image.alt} loading="lazy" />
+            <img src={normalizeImageDeliveryUrl(image.src)} alt={image.alt} loading="lazy" />
           </a>
         ))}
       </div>

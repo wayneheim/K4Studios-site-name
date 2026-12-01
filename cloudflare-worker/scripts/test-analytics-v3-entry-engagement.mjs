@@ -259,7 +259,7 @@ assert.ok(!/<a[^>]*class="image-row[^>]*>[\s\S]*?<details/.test(imageHtml.split(
 assert.equal(buildV3RollupBatch([{ ...base, event_type:'native_checkout_quote', target_id:'/cart' }]).images.length, 0, 'Legacy events must not guess the last viewed image');
 console.log('Per-image shopping passed: explicit multi-item attribution, deduplication, zero view inflation, safe links, no legacy guessing.');
 
-// The image dollar follows its shopper's progress, while image-event counts remain exact.
+// Image marker colors follow only image events, regardless of other session progress.
 const optionId = Number(db.prepare('SELECT MAX(id) id FROM raw_events').get().id) + 1;
 insert({ ...base, id: optionId, event_type:'order_native_cart_opened', target_id:'i-options', page:'/gallery' });
 await updateV3Rollups(env, { maxRows:1 });
@@ -268,14 +268,18 @@ assert.equal(linked.shoppingEvents.order_native_cart_opened,1);
 assert.equal(linked.shoppingEvents.native_checkout_quote,0);
 assert.equal(linked.shoppingProgress.native_checkout_quote,1);
 let linkedHtml = renderDashboardV3({summary:{topImages:[linked]}});
-assert.ok(linkedHtml.includes('<summary style="color:#f0cf63;'), 'The image and shopper now agree on quote-stage yellow');
-assert.ok(linkedHtml.includes('other shopping steps are not necessarily for this image'));
+assert.ok(linkedHtml.includes('<summary style="color:#8ca8dc;'), 'A quote for another image must not change this image marker');
+assert.ok(linkedHtml.includes('Color reflects only the events listed below.'));
 insert({ ...base, id:optionId+1, event_type:'native_payment_start', target_id:'/cart', page:'/cart' });
 await updateV3Rollups(env, { maxRows:1 });
 linked = (await getV3CoreSummary(env, { now })).topImages.find(r=>r.imageId==='i-options');
-assert.equal(linked.shoppingProgress.native_payment_start,1, 'Later progress must update the image color without a new image event');
+assert.equal(linked.shoppingProgress.native_payment_start,1, 'Session progress is retained independently of image events');
 assert.equal(linked.shoppingEvents.native_payment_start,0, 'Do not manufacture image-specific payment events');
-assert.ok(renderDashboardV3({summary:{topImages:[linked]}}).includes('<summary style="color:#f2ac55;'));
+assert.ok(renderDashboardV3({summary:{topImages:[linked]}}).includes('<summary style="color:#8ca8dc;'), 'Payment elsewhere must leave this image blue');
+const otherOrder = {...linked, shoppingProgress:{native_order_complete:1}};
+assert.ok(renderDashboardV3({summary:{topImages:[otherOrder]}}).includes('<summary style="color:#8ca8dc;'), 'Completion elsewhere must leave this image blue');
+const thisOrder = {...otherOrder, shoppingEvents:{...linked.shoppingEvents,native_order_complete:1}};
+assert.ok(renderDashboardV3({summary:{topImages:[thisOrder]}}).includes('<summary style="color:#66dc82;'), 'Completion explicitly attributed to this image makes it green');
 const refs = JSON.parse(db.prepare("SELECT shopping_activity FROM analytics_v3_daily_images WHERE image_id='i-options'").get().shopping_activity)._sessions;
 assert.deepEqual(refs,['session-1']);
-console.log('Shopper progress colors passed: quote yellow, later payment orange, exact image events retained, session linkage preserved.');
+console.log('Image progress colors passed: other-image quotes/payments/orders stay blue; image-specific completion turns green.');

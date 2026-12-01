@@ -1,137 +1,41 @@
 type ImageIdMap = Record<string, string[] | string>;
+import collectionViews from './_shared/collectionStaticViews.generated.js';
+import expeditionPages from './_shared/expeditionStaticPages.generated.js';
 
-const PUBLIC_SITE_ORIGIN = 'https://www.k4studios.com';
-
-function hasApprovedSketchProduct(html: string): boolean {
-  const schemaMatch = html.match(
-    /<script[^>]*data-k4-schema="sketch-product"[^>]*>([\s\S]*?)<\/script>/i
-  );
-  if (!schemaMatch) return false;
-
-  try {
-    const schema = JSON.parse(schemaMatch[1]);
-    const types = Array.isArray(schema?.['@type']) ? schema['@type'] : [schema?.['@type']];
-    const price = Number(schema?.offers?.price);
-    return (
-      types.includes('Product') &&
-      /-sketch$/i.test(String(schema?.sku || '')) &&
-      Number.isFinite(price) &&
-      price > 0 &&
-      String(schema?.offers?.availability || '').endsWith('/InStock')
-    );
-  } catch {
-    return false;
-  }
+type ExpeditionRevision = {revision:string;pages:Record<string,number>;galleries?:Record<string,string>};
+let expeditionRevision: ExpeditionRevision | null = null;
+let expeditionRevisionExpires = 0;
+let expeditionRevisionLoading: Promise<ExpeditionRevision|null> | null = null;
+const expeditionFiles = new Map<string,{body:ArrayBuffer;type:string;expires:number}>();
+async function expeditionSnapshotResponse(key:string):Promise<Response|null> {
+  const saved=expeditionFiles.get(key);
+  const policy='public, max-age=0, s-maxage=60, must-revalidate';
+  if(saved && Date.now()<saved.expires)return new Response(saved.body.slice(0),{headers:{'Content-Type':saved.type,'Cache-Control':policy}});
+  try{
+    const response=await fetch('https://expeditions-live.k4studios.com/'+key,{signal:AbortSignal.timeout(4000)});
+    if(!response.ok)return null;
+    const body=await response.arrayBuffer(),type=response.headers.get('content-type')||'application/octet-stream';
+    // Bounded delivery cache only: the HTML/data was already published in R2.
+    if(expeditionFiles.size>=100)expeditionFiles.delete(expeditionFiles.keys().next().value!);
+    expeditionFiles.set(key,{body,type,expires:Date.now()+60000});
+    return new Response(body.slice(0),{headers:{'Content-Type':type,'Cache-Control':policy}});
+  }catch{return null;}
 }
-
-function rewriteSketchProductSchema(html: string, variantUrl: string): string {
-  return html.replace(
-    /(<script[^>]*data-k4-schema="sketch-product"[^>]*>)([\s\S]*?)(<\/script>)/i,
-    (_match, open, json, close) => {
-      try {
-        const schema = JSON.parse(json);
-        const baseName = String(schema.name || 'Fine Art Photograph')
-          .replace(/\s*-\s*(?:Sketch Series Print|Open Edition 5 x 7 Physical Photographic Print)\s*$/i, '')
-          .trim();
-        schema['@id'] = `${variantUrl}#product-sketch`;
-        schema.name = `${baseName} - Open Edition 5 x 7 Physical Photographic Print`;
-        schema.description = 'A finished, open-edition 5 x 7 physical photographic paper print. The buyer receives a tangible print shipped to the delivery address.';
-        schema.mainEntityOfPage = { '@type': 'WebPage', '@id': variantUrl };
-        delete schema.isRelatedTo;
-        if (schema.offers && typeof schema.offers === 'object') {
-          schema.offers['@id'] = `${variantUrl}#offer-sketch`;
-          schema.offers.name = 'Open Edition 5 x 7 Physical Photographic Print';
-          schema.offers.url = variantUrl;
-        }
-        return `${open}${JSON.stringify(schema).replace(/</g, '\\u003c')}${close}`;
-      } catch {
-        return _match;
-      }
-    }
-  );
-}
-
-function stripMerchantEditorialPanels(html: string): string {
-  return html
-    .replace(/<button\b(?=[^>]*\btitle="(?:View|Hide) Collector Notes")[^>]*>[\s\S]*?<\/button>\s*/gi, '')
-    .replace(/<section\b(?=[^>]*\bdata-k4-merchant-strip="collector-notes")[^>]*>[\s\S]*?<\/section>\s*/gi, '')
-    .replace(/<a\b(?=[^>]*\bdata-k4-merchant-strip="featured-blog-link")[^>]*>[\s\S]*?<\/a>\s*/gi, '')
-    .replace(/<nav\b(?=[^>]*\bdata-k4-merchant-strip="related-navigation")[^>]*>[\s\S]*?<\/nav>\s*/gi, '');
-}
-
-function stripPublicSmugMugCheckoutReferences(html: string, variantUrl: string): string {
-  // The base artwork response still contains legacy lab-order URLs in hidden
-  // fallback markup and serialized hydration props. Merchant pages use K4's
-  // native cart, so none of those public SmugMug checkout references belong in
-  // the transformed response. Keep the private fulfillment map server-side for
-  // Wayne's order email, but make the customer/crawler response K4-only.
-  return html
-    .replace(/\sdata-k4-sketch-checkout="[^"]*"/gi, '')
-    .replace(/https:\/\/wayne-heim\.smugmug\.com\/[^"'\\\s<&]+/gi, variantUrl);
-}
-
-async function renderMerchantSketchVariant(request: Request, pathname: string): Promise<Response> {
-  if (!['GET', 'HEAD'].includes(request.method)) {
-    return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
-  }
-
-  const requestUrl = new URL(request.url);
-  const isLocalPreview = ['localhost', '127.0.0.1'].includes(requestUrl.hostname);
-  const sourceOrigin = isLocalPreview ? requestUrl.origin : PUBLIC_SITE_ORIGIN;
-  const basePath = pathname.replace(/-sketch$/i, '');
-  const baseResponse = await fetch(`${sourceOrigin}${basePath}`, {
-    method: 'GET',
-    headers: request.headers,
-    redirect: 'follow',
-  });
-  const contentType = baseResponse.headers.get('content-type') || '';
-  if (!baseResponse.ok || !contentType.toLowerCase().includes('text/html')) {
-    return new Response('Not Found', { status: 404, headers: { 'X-Robots-Tag': 'noindex' } });
-  }
-
-  // The ordinary image route already knows how to repair an image placed under
-  // the wrong gallery. Preserve that canonical correction instead of silently
-  // following it and serving the Merchant variant at a non-canonical URL.
-  const resolvedBaseUrl = new URL(baseResponse.url);
-  if (normalizePath(resolvedBaseUrl.pathname).toLowerCase() !== normalizePath(basePath).toLowerCase()) {
-    const canonicalSketchPath = `${normalizePath(resolvedBaseUrl.pathname)}-sketch`;
-    return Response.redirect(`${requestUrl.origin}${canonicalSketchPath}${requestUrl.search}`, 301);
-  }
-
-  // Ordinary artwork pages are prerendered; headers cannot change their offers.
-  // Render the Merchant variant through a dedicated, non-cached SSR route.
-  const sourceHeaders = new Headers(request.headers);
-  sourceHeaders.set('X-K4-Merchant-Sketch', '1');
-  const merchantResponse = await fetch(`${sourceOrigin}/internal/merchant-sketch${basePath}`, {
-    headers: sourceHeaders,
-  });
-  if (!merchantResponse.ok) return new Response('Not Found', { status: 404, headers: { 'X-Robots-Tag': 'noindex' } });
-  const sourceHtml = await merchantResponse.text();
-  if (!hasApprovedSketchProduct(sourceHtml)) {
-    return new Response('Not Found', { status: 404, headers: { 'X-Robots-Tag': 'noindex' } });
-  }
-
-  const variantUrl = `${sourceOrigin}${pathname}`;
-  let html = sourceHtml.replace(
-    /<script[^>]*data-k4-schema="artwork-license"[^>]*>[\s\S]*?<\/script>\s*/i,
-    ''
-  );
-  html = rewriteSketchProductSchema(html, variantUrl);
-  html = stripMerchantEditorialPanels(html);
-  html = stripPublicSmugMugCheckoutReferences(html, variantUrl);
-  html = html
-    .replace(/(<link\s+rel="canonical"\s+href=")[^"]*(")/i, `$1${variantUrl}$2`)
-    .replace(/(<meta\s+property="og:url"\s+content=")[^"]*(")/i, `$1${variantUrl}$2`)
-    .replace(/(<meta\s+name="twitter:url"\s+content=")[^"]*(")/i, `$1${variantUrl}$2`);
-
-  const headers = new Headers(baseResponse.headers);
-  headers.delete('content-length');
-  headers.set('content-type', 'text/html; charset=utf-8');
-  headers.set('cache-control', 'no-store');
-  headers.set('X-K4-Merchant-Variant', 'sketch-physical-product');
-
-  if (request.method === 'HEAD') return new Response(null, { status: 200, headers });
-  return new Response(html, { status: 200, headers });
+async function getExpeditionRevision(): Promise<ExpeditionRevision|null> {
+  if (expeditionRevision && Date.now() < expeditionRevisionExpires) return expeditionRevision;
+  if (!expeditionRevisionLoading) expeditionRevisionLoading = (async () => {
+    try {
+      const response = await fetch('https://expeditions-live.k4studios.com/revision.json', {signal:AbortSignal.timeout(4000)});
+      if (!response.ok) return expeditionRevision;
+      const next = await response.json() as ExpeditionRevision;
+      if (!/^[a-f0-9]{20}$/.test(next.revision) || !next.pages || Object.values(next.pages).some(count=>!Number.isInteger(count)||count<1)) return expeditionRevision;
+      expeditionRevision = next;
+      // Honor shared-cache Age rather than stacking another full minute.
+      expeditionRevisionExpires = Date.now() + Math.max(1,60-(Number(response.headers.get('age'))||0))*1000;
+    } catch { /* Retain the complete previous revision on an upstream outage. */ }
+    return expeditionRevision;
+  })().finally(()=>{expeditionRevisionLoading=null;});
+  return expeditionRevisionLoading;
 }
 
 let imageIdMapCache: ImageIdMap | null = null;
@@ -306,6 +210,9 @@ function pickCanonicalGalleryPath(requestedPath: string, candidates: string[]): 
 export default async function smart404Edge(request: Request, context: { next: () => Promise<Response> }) {
   const url = new URL(request.url);
   const pathname = normalizePath(url.pathname);
+  if (pathname.startsWith('/internal/merchant-sketch')) {
+    return new Response('Gone', {status:410, headers:{'X-Robots-Tag':'noindex'}});
+  }
   const shouldNoindexThemeFilteredView =
     request.method === 'GET' &&
     isThemeFilteredGalleryView(url) &&
@@ -315,10 +222,66 @@ export default async function smart404Edge(request: Request, context: { next: ()
     return context.next();
   }
 
-  // Astro does not generate duplicate -sketch pages. Transform only the labeled
-  // schema blocks while preserving the normal page markup and hydration.
+  // The Merchant replacement is serving. Retire all legacy Sketch renderers.
   if (/\/i-[A-Za-z0-9]+-sketch$/i.test(pathname)) {
-    return renderMerchantSketchVariant(request, pathname);
+    if (!['GET', 'HEAD'].includes(request.method)) {
+      return new Response('Method Not Allowed', {status:405, headers:{Allow:'GET, HEAD'}});
+    }
+    const target = new URL(request.url);
+    target.pathname = pathname.replace(/-sketch$/i, '');
+    return Response.redirect(target, 301);
+  }
+
+  if (pathname === '/Other/Expeditions/revision.json' || pathname === '/Other/Expeditions/status.json') {
+    const response=await expeditionSnapshotResponse(pathname.split('/').at(-1)!);
+    return response||new Response('Temporarily unavailable',{status:503,headers:{'Cache-Control':'no-store'}});
+  }
+  const livePath = pathname.match(/^\/Other\/Expeditions(?:\/([^/]+)(?:\/pages\/(\d+))?)?$/);
+  if (livePath && !['echoes-api-test'].includes(livePath[1])) {
+    const revision = await getExpeditionRevision();
+    if (revision) {
+      const slug = livePath[1];
+      if (!slug || revision.pages[slug]) {
+        const requested = Number.parseInt(url.searchParams.get('page') || livePath[2] || '1',10);
+        const page = slug ? Math.min(Math.max(1,Number.isFinite(requested)?requested:1),revision.pages[slug]) : 1;
+        const resource = 'Other/Expeditions'+(slug?'/'+slug+(page>1?'/pages/'+page:''):'')+'/index.html';
+        const selectedRevision = slug ? revision.galleries?.[slug] || revision.revision : revision.revision;
+        if (!/^[a-f0-9]{20}$/.test(selectedRevision)) return;
+        const response=await expeditionSnapshotResponse('revisions/'+selectedRevision+'/'+resource);
+        if(response)return response;
+      }
+    }
+    // If a cold edge cannot reach the publisher, retain the complete build snapshot.
+  }
+
+  const expeditionSlug = pathname.match(/^\/Other\/Expeditions\/([^/]+)$/)?.[1];
+  const pageCount = expeditionSlug ? expeditionPages[expeditionSlug as keyof typeof expeditionPages] : 0;
+  const requestedPage = Number.parseInt(url.searchParams.get('page') || '1', 10);
+  if (pageCount && requestedPage > 1) {
+    const target = new URL(request.url);
+    target.pathname = pathname + '/pages/' + Math.min(requestedPage, pageCount);
+    target.search = '';
+    return target;
+  }
+
+  // Preserve existing query links using saved HTML, with no serverless render.
+  const collection = collectionViews.routes[pathname as keyof typeof collectionViews.routes];
+  const theme = url.searchParams.get('theme');
+  if (collection && theme) {
+    const target = new URL(request.url);
+    target.pathname = pathname + '/themes/' + (collection.themes.includes(theme) ? theme : '__empty');
+    target.search = '';
+    return target;
+  }
+  if (/\/all\/themes\//.test(pathname)) {
+    const split = pathname.lastIndexOf('/themes/');
+    const base = pathname.slice(0, split);
+    const saved = collectionViews.routes[base as keyof typeof collectionViews.routes];
+    const selected = pathname.slice(split + 8);
+    if (!saved || (selected !== '__empty' && !saved.themes.includes(selected))) {
+      return new Response('Not Found', {status:404, headers:{'X-Robots-Tag':'noindex'}});
+    }
+    return addThemeFilteredGalleryNoindex(await context.next());
   }
 
   const imageId = extractImageId(pathname);

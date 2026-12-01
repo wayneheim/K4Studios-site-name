@@ -1,0 +1,25 @@
+[
+  {
+    "name": "desktop",
+    "passed": true,
+    "dialog": {
+      "width": 720,
+      "scroll": 718,
+      "client": 718
+    }
+  },
+  {
+    "name": "mobile",
+    "passed": true,
+    "dialog": {
+      "width": 354,
+      "scroll": 352,
+      "client": 352
+    }
+  },
+  {
+    "responsiveJpegFallback": true,
+    "reusedImageElement": true,
+    "repeatOriginalUrl": true
+  }
+]

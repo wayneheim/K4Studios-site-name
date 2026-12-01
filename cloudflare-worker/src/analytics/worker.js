@@ -15,6 +15,7 @@ import {
 } from "./v2/legacy-patterns.js";
 import { shouldPersistAnalyticsEvent } from "../shared/analytics-write-gate.js";
 import { handleOrderTrackerRequest } from "./orders/route.js";
+import { handleImageManagerRequest } from "./images/route.js";
 
 var __defProp = Object.defineProperty;
 var __name = (target, value) => __defProp(target, "name", { value, configurable: true });
@@ -10719,6 +10720,9 @@ var worker_default = {
       if (!checkBasicAuth2(request, env)) {
         return requireAuth2();
       }
+    }
+    if (url.pathname.startsWith("/__k4stats/images/")) {
+      return handleImageManagerRequest(request, env);
     }
     if (url.pathname === "/__k4stats/orders" || url.pathname.startsWith("/__k4stats/orders/")) {
       return handleOrderTrackerRequest(request, env);

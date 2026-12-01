@@ -11,6 +11,7 @@
  *  - slug: URL-safe identifier (used in URLs and as key in image.themes)
  *  - description: SEO description for the theme
  *  - dataset: Path to the gallery .mjs file this theme draws from
+ *  - additionalDatasets: Other public galleries contributing selected images
  *  - visible: Whether theme appears in dropdowns/buttons (true/false)
  *  - createdAt / updatedAt: Timestamps
  *
@@ -28,9 +29,10 @@ export const themes = [
     "name": "Cowboys and Horses",
     "slug": "cowboys-and-horses",
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "additionalDatasets": ["src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs"],
     "description": "The partnership between rider and mount — moments of trust, labor, and movement that defined Western life. These images explore connection and survival, revealing the quiet bond beneath frontier mythology.",
     "visible": true,
-    "imageCount": 85,
+    "imageCount": 80,
     "firstImage": "i-7Mzzbvp",
     "createdAt": "2025-12-07T03:38:46.821Z",
     "updatedAt": "2025-12-07T03:38:46.821Z"
@@ -39,9 +41,10 @@ export const themes = [
     "name": "Cowboys & Horses B/W",
     "slug": "cowboys-horses-b-w",
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs",
+    "additionalDatasets": ["src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs"],
     "description": "Black and white portraits exploring the elemental relationship between cowboy and horse — stripped of color, reduced to form, gesture, and the unspoken communication of the working West.",
     "visible": true,
-    "imageCount": 16,
+    "imageCount": 15,
     "firstImage": "i-kxnK2MM",
     "createdAt": "2025-12-07T04:08:17.039Z",
     "updatedAt": "2025-12-07T04:38:21.750Z"
@@ -93,10 +96,11 @@ export const themes = [
   {
     "name": "Dust & Thunder",
     "slug": "dust-thunder",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "galleryKeys": ["/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits"],
     "description": "Motion, grit, and raw kinetic power — dust clouds rising, hooves striking earth, bodies in urgent movement. These images capture the West at full velocity, where stillness was a luxury few could afford.",
     "visible": true,
-    "imageCount": 34,
+    "imageCount": 33,
     "firstImage": "i-KVxkXrV",
     "createdAt": "2025-12-09T20:01:47.516Z",
     "updatedAt": "2025-12-09T22:12:08.274Z"
@@ -160,6 +164,7 @@ export const themes = [
     "name": "The Chase",
     "slug": "the-chase",
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "additionalDatasets": ["src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs"],
     "description": "Pursuit and flight across the frontier — outlaws running, posses closing in, and the kinetic tension of Western justice in motion. These images freeze the moment between escape and capture.",
     "visible": true,
     "imageCount": 21,

@@ -383,6 +383,10 @@ function stripNestedTags(html: string): { cleaned: string; changed: boolean } {
 // it was caused by components using window.innerWidth during render instead of in useEffect
 export const onRequest: MiddlewareHandler = async (context, next) => {
   const { pathname, search } = context.url;
+  const budgetRoute = pathname === '/api/cart/quote' ? '/api/cart/quote'
+    : /^\/admin\/print\/certificate\//i.test(pathname) ? '/admin/print/certificate/[certificateId]'
+    : /^\/admin\/gallerydataswapper$/i.test(pathname) ? '/admin/GalleryDataSwapper' : '';
+  if (budgetRoute) console.log(JSON.stringify({event:'k4_function_budget',function:'ssr',route:budgetRoute,method:context.request.method,ledger:'transaction',kind:budgetRoute.startsWith('/admin/')?'administrative':'cart-validation'}));
   const shouldNoindexContactQuery = pathname === "/Contact" && (
     context.url.searchParams.has("license") || context.url.searchParams.has("title")
   );

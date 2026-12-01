@@ -12,6 +12,23 @@
   margin: 0 auto 0.35rem auto;
 }
 
+.menu-row:has(> a[href="/Other/Expeditions"]) {
+  background: #e5eee6;
+  box-shadow: inset 3px 0 #63816a;
+}
+
+.nav-wrapper a.menu-link[href="/Other/Expeditions"] {
+  background: transparent;
+  color: #365a40;
+  font-weight: 700;
+}
+
+.nav-wrapper a.menu-link[href="/Other/Expeditions"]:hover,
+.nav-wrapper a.menu-link[href="/Other/Expeditions"]:focus-visible {
+  background: #d3e2d5;
+  color: #25462e;
+}
+
 .nav-item{
   border: 1px solid #b6ae9f;
 }

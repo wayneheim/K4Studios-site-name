@@ -1,0 +1,295 @@
+{
+  "registry": [
+    {
+      "id": "i-7Mzzbvp",
+      "enrolled": true,
+      "state": "ready",
+      "assets": {
+        "s": {
+          "width": 400,
+          "height": 277,
+          "bytes": 18944
+        },
+        "m": {
+          "width": 599,
+          "height": 415,
+          "bytes": 34620
+        },
+        "l": {
+          "width": 800,
+          "height": 554,
+          "bytes": 191502
+        },
+        "xl": {
+          "width": 1024,
+          "height": 709,
+          "bytes": 301521
+        },
+        "x2": {
+          "width": 1280,
+          "height": 886,
+          "bytes": 474428
+        }
+      }
+    },
+    {
+      "id": "i-dTLMtz9",
+      "enrolled": false,
+      "assets": null
+    },
+    {
+      "id": "i-jvKjdZd",
+      "enrolled": false,
+      "assets": null
+    }
+  ],
+  "results": [
+    {
+      "config": {
+        "width": 1350,
+        "height": 900,
+        "dpr": 1
+      },
+      "images": [
+        {
+          "src": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/s/last-hand-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/s/last-hand-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "rendered": {
+            "width": 591.171875,
+            "height": 390
+          },
+          "natural": {
+            "width": 400,
+            "height": 277
+          },
+          "loaded": true
+        },
+        {
+          "src": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/s/last-hand-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "currentSrc": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/s/last-hand-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "srcset": "",
+          "sizes": "",
+          "class": "",
+          "rendered": {
+            "width": 591.171875,
+            "height": 390
+          },
+          "natural": {
+            "width": 400,
+            "height": 277
+          },
+          "loaded": true
+        },
+        {
+          "src": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/s/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "srcset": "/img/i-7Mzzbvp/s/last-hand-wild-west.webp?__k4delivery=r2-20261129 400w, /img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129 600w, /img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129 1024w",
+          "sizes": "(max-width: 768px) 100vw, 320px",
+          "class": "fc-image fc-image--base",
+          "rendered": {
+            "width": 0,
+            "height": 0
+          },
+          "natural": {
+            "width": 320,
+            "height": 221
+          },
+          "loaded": true
+        },
+        {
+          "src": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/s/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "srcset": "/img/i-7Mzzbvp/s/last-hand-wild-west.webp?__k4delivery=r2-20261129 400w, /img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129 600w, /img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129 1024w",
+          "sizes": "(max-width: 768px) 100vw, 320px",
+          "class": "fc-image fc-image--base",
+          "rendered": {
+            "width": 271.625,
+            "height": 169.765625
+          },
+          "natural": {
+            "width": 320,
+            "height": 221
+          },
+          "loaded": true
+        },
+        {
+          "src": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-jvKjdZd/s/stu-lagil-canyon-god-rays-iceland-landscape-photography.jpg",
+          "currentSrc": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-jvKjdZd/s/stu-lagil-canyon-god-rays-iceland-landscape-photography.jpg",
+          "srcset": "",
+          "sizes": "",
+          "class": "thumb-img loaded",
+          "rendered": {
+            "width": 260,
+            "height": 180.5
+          },
+          "natural": {
+            "width": 399,
+            "height": 277
+          },
+          "loaded": true
+        }
+      ],
+      "network": [
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/s/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "type": "Image",
+          "initiator": "parser"
+        },
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "type": "Image",
+          "initiator": "parser"
+        },
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129",
+          "type": "Image",
+          "initiator": "parser"
+        },
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-jvKjdZd/s/stu-lagil-canyon-god-rays-iceland-landscape-photography.jpg",
+          "type": "Image",
+          "initiator": "parser"
+        },
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-jvKjdZd/s.jpg",
+          "type": "Image",
+          "initiator": "parser"
+        },
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/s/last-hand-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "type": "Image",
+          "initiator": "parser"
+        },
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/s.webp?__k4delivery=r2-20261129",
+          "type": "Image",
+          "initiator": "parser"
+        },
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/m.webp?__k4delivery=r2-20261129",
+          "type": "Image",
+          "initiator": "parser"
+        }
+      ]
+    },
+    {
+      "config": {
+        "width": 412,
+        "height": 823,
+        "dpr": 1.75
+      },
+      "images": [
+        {
+          "src": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129",
+          "srcset": "/img/i-7Mzzbvp/s/last-hand-wild-west.webp?__k4delivery=r2-20261129 400w, /img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129 600w, /img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129 1024w",
+          "sizes": "(max-width: 768px) 100vw, 320px",
+          "class": "fc-image fc-image--base",
+          "rendered": {
+            "width": 273.421875,
+            "height": 170.875
+          },
+          "natural": {
+            "width": 321,
+            "height": 222
+          },
+          "loaded": true
+        },
+        {
+          "src": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129",
+          "srcset": "/img/i-7Mzzbvp/s/last-hand-wild-west.webp?__k4delivery=r2-20261129 400w, /img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129 600w, /img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129 1024w",
+          "sizes": "(max-width: 768px) 100vw, 320px",
+          "class": "fc-image fc-image--base",
+          "rendered": {
+            "width": 0,
+            "height": 0
+          },
+          "natural": {
+            "width": 321,
+            "height": 222
+          },
+          "loaded": true
+        }
+      ],
+      "network": [
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129",
+          "type": "Image",
+          "initiator": "parser"
+        },
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/s/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "type": "Image",
+          "initiator": "parser"
+        },
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "type": "Image",
+          "initiator": "parser"
+        }
+      ]
+    },
+    {
+      "config": {
+        "width": 390,
+        "height": 844,
+        "dpr": 3
+      },
+      "images": [
+        {
+          "src": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129",
+          "srcset": "/img/i-7Mzzbvp/s/last-hand-wild-west.webp?__k4delivery=r2-20261129 400w, /img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129 600w, /img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129 1024w",
+          "sizes": "(max-width: 768px) 100vw, 320px",
+          "class": "fc-image fc-image--base",
+          "rendered": {
+            "width": 273.421875,
+            "height": 170.875
+          },
+          "natural": {
+            "width": 304,
+            "height": 210
+          },
+          "loaded": true
+        },
+        {
+          "src": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "currentSrc": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129",
+          "srcset": "/img/i-7Mzzbvp/s/last-hand-wild-west.webp?__k4delivery=r2-20261129 400w, /img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129 600w, /img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129 1024w",
+          "sizes": "(max-width: 768px) 100vw, 320px",
+          "class": "fc-image fc-image--base",
+          "rendered": {
+            "width": 0,
+            "height": 0
+          },
+          "natural": {
+            "width": 304,
+            "height": 210
+          },
+          "loaded": true
+        }
+      ],
+      "network": [
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/last-hand-wild-west.jpg?__k4delivery=r2-20261129",
+          "type": "Image",
+          "initiator": "parser"
+        },
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/s/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "type": "Image",
+          "initiator": "parser"
+        },
+        {
+          "url": "https://image-r2-test-20261129--k4studios.netlify.app/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+          "type": "Image",
+          "initiator": "parser"
+        }
+      ]
+    }
+  ]
+}

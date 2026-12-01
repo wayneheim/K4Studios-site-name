@@ -1,0 +1,76 @@
+[
+  {
+    "origin": "http://127.0.0.1:4342",
+    "checkedAt": "2026-11-30T07:04:45.230Z",
+    "videoSourceSha256": "3a65a3f18dad220aa60c311d4815d3c31f6638411e9afb27a8c0804dde7031ed",
+    "results": [
+      {
+        "target": "TombstoneNav",
+        "errors": []
+      },
+      {
+        "target": "LandingRightImages",
+        "errors": []
+      },
+      {
+        "target": "HomeCarousel",
+        "errors": []
+      },
+      {
+        "target": "MobileStoryImages",
+        "errors": []
+      },
+      {
+        "target": "VideoModalCta",
+        "errors": [
+          "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+        ]
+      },
+      {
+        "target": "ShareDrawer",
+        "errors": []
+      },
+      {
+        "target": "Landing-HeaderHome",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "origin": "http://127.0.0.1:4343",
+    "checkedAt": "2026-11-30T07:04:49.056Z",
+    "videoSourceSha256": "3a65a3f18dad220aa60c311d4815d3c31f6638411e9afb27a8c0804dde7031ed",
+    "results": [
+      {
+        "target": "TombstoneNav",
+        "errors": []
+      },
+      {
+        "target": "LandingRightImages",
+        "errors": []
+      },
+      {
+        "target": "HomeCarousel",
+        "errors": []
+      },
+      {
+        "target": "MobileStoryImages",
+        "errors": []
+      },
+      {
+        "target": "VideoModalCta",
+        "errors": [
+          "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+        ]
+      },
+      {
+        "target": "ShareDrawer",
+        "errors": []
+      },
+      {
+        "target": "Landing-HeaderHome",
+        "errors": []
+      }
+    ]
+  }
+]

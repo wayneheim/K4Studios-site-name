@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-11-30T08:00:02.003Z",
+  "origin": "http://127.0.0.1:4344",
+  "hostedFunctionInvocations": 0,
+  "icons": 74,
+  "libraryBytes": 523726,
+  "profile": {
+    "width": 224,
+    "height": 256,
+    "quality": 60,
+    "objectPosition": "center 15%"
+  },
+  "pages": [
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "icons": 31,
+      "links": 31,
+      "uniqueIconBytes": 242098
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all",
+      "icons": 31,
+      "links": 31,
+      "uniqueIconBytes": 242098
+    },
+    {
+      "path": "/Western-Wall-Art",
+      "icons": 15,
+      "links": 15,
+      "uniqueIconBytes": 100314
+    },
+    {
+      "path": "/Western-Fine-Art",
+      "icons": 0,
+      "reason": "Existing template disables its dock; verified no image requests are introduced"
+    },
+    {
+      "path": "/Narrative-Western-Art",
+      "icons": 9,
+      "links": 9,
+      "uniqueIconBytes": 46962
+    },
+    {
+      "path": "/WWII-Photography",
+      "icons": 0,
+      "reason": "Existing template disables its dock; verified no image requests are introduced"
+    },
+    {
+      "path": "/Blog/what-is-western-art",
+      "icons": 31,
+      "links": 31,
+      "uniqueIconBytes": 242098
+    }
+  ],
+  "passed": true
+}

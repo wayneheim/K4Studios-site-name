@@ -103,10 +103,10 @@ do not increment image-view totals. This browser change requires Netlify deploy.
 
 Every image row reserves a 22px marker column so thumbnails stay aligned.
 Image shopping counters retain a deduplicated `_sessions` list. The image query
-uses those day/session primary keys to read the shopper's furthest progress
-from compact session summaries. This controls marker color; the popup retains
-the exact image events and explains that other shopping steps may involve
-other cart items. No raw-event scan is added to dashboard reads.
+uses those day/session primary keys to retain the shopper's broader progress
+from compact session summaries. Image marker colors use only the image's own
+shopping events, matching the popup. An order for a different cart item cannot
+turn this image green. No raw-event scan is added to dashboard reads.
 
 Geography rows also show up to five distinct-visitor stars: cyan for new, green
 for returning, gray for unknown. Counts above five have a + popover containing

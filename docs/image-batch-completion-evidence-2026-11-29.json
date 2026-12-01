@@ -1,0 +1,47 @@
+{
+  "verifiedAt": "2026-11-30T03:42:49.393Z",
+  "images": 789,
+  "bySlot": {
+    "s": {
+      "count": 789,
+      "bytes": 7909402
+    },
+    "m": {
+      "count": 789,
+      "bytes": 19026894
+    },
+    "l": {
+      "count": 789,
+      "bytes": 110582534
+    },
+    "xl": {
+      "count": 789,
+      "bytes": 143769769
+    },
+    "x2": {
+      "count": 789,
+      "bytes": 297998236
+    }
+  },
+  "totalFiles": 3945,
+  "cloudflareImageTransforms": 0,
+  "encoder": "local-sharp",
+  "readinessEnabled": false,
+  "privateBucket": {
+    "managed": {
+      "enabled": false,
+      "bucketId": "38b0f2f7c2d64c91840f64262444a342",
+      "domain": "pub-38b0f2f7c2d64c91840f64262444a342.r2.dev"
+    },
+    "custom": {
+      "domains": []
+    }
+  },
+  "stageVersions": [
+    {
+      "version_id": "f22096e7-7624-4dfe-b8f5-714e2af9a353",
+      "percentage": 100
+    }
+  ],
+  "unauthenticatedStageStatus": 401
+}

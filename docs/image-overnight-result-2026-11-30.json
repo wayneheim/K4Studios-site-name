@@ -1,0 +1,3321 @@
+{
+  "startedAt": "2026-11-30T09:38:11.998Z",
+  "productionChanged": false,
+  "cloudflareTransforms": 0,
+  "run": {
+    "log": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\image-migration\\named-batch.stdout.log",
+    "productionChanged": false,
+    "scope": "named-collections-and-engrained",
+    "cloudflareTransforms": 0,
+    "launcherPid": 14904,
+    "startedAt": "2026-11-30T08:41:47.2811755Z",
+    "completedAt": "2026-11-30T10:01:14.8947225Z",
+    "preventsSystemSleep": true,
+    "state": "needs-review",
+    "heartbeatAt": "2026-11-30T10:01:06.0550322Z",
+    "exitCode": null,
+    "errorLog": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\image-migration\\named-batch.stderr.log",
+    "workerPid": 51816
+  },
+  "states": {
+    "ready": 2783,
+    "failed": 396,
+    "queued": 0,
+    "running": 0
+  },
+  "total": 3179,
+  "exportedReadyImages": 2783,
+  "assetMetadataVerified": true,
+  "exceptions": [
+    {
+      "imageId": "i-gd64pg2",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color",
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-CvnVxzQ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-N3945FQ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-MhMbDtL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-wp7KTps",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-xJ2ncLF",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-9DrbLRG",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-QdTk3tx",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-x66BqR2",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-F33M327",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-74wg6VQ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-Q8VzmZb",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-3Cq3WxQ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-z7QmfM5",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-kvdDsK8",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-q9gwvwQ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-TD5LPgq",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-Wd8cVgw",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-TFGwMrt",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-vVTBSzp",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-MG2RBSQ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-nVVdKFm",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-tw6hmdK",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-jFZMg3C",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-qfPmmsJ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-pBMmvMZ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-mtJrXvg",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-tpBwQzL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-gzc77Jk",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-djZrQxQ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-7k6tvvL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-fZ2J8wr",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-zXsjXwN",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-zncBGq4",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-dxqkxdC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ]
+    },
+    {
+      "imageId": "i-MsjQLqX",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ]
+    },
+    {
+      "imageId": "i-fCwv683",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ]
+    },
+    {
+      "imageId": "i-6M79wHD",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ]
+    },
+    {
+      "imageId": "i-jh3tbmr",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ]
+    },
+    {
+      "imageId": "i-MNt956R",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits"
+      ]
+    },
+    {
+      "imageId": "i-X2gSwwB",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-SfChdG7",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-RSbm8WZ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-KmSDnWP",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-SDNCNQ5",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-7ZQqVws",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-bxc3S9M",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-CNhJtLS",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-bb6zG8J",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-WMnSL5c",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-Z6JpCvW",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-vLs8Ngj",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-vZC2GK7",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-C42pbCN",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-f82Jczr",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-SCgDCs2",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-fTtjrxB",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-bHsxCJ9",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-JzJQ9fz",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-rbB747M",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-VZtrKd5",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-XJDcZSr",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-hmB6HFt",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-jH75mBX",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland"
+      ]
+    },
+    {
+      "imageId": "i-QfHn5BW",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-HG9sdF8",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-MW6s3bR",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-fFXHHbL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-zWLGTKr",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-mTV4SXC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color",
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-jpptgFS",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-KJ8CCgP",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-4DspwhB",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-S4NsS8J",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-VpQXM8V",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-NVCw96z",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-CGTT8xr",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-6v5353T",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-MrMvnZL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-rkfH3Nc",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-BTPWxsz",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-HCG5PRx",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-4b73W23",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-Mcbt4wC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-zLXHHCN",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-ZzfQpTX",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-BFBxLHw",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-HskLV54",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-j3wMxB9",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-5JKmkZd",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-bRGTmKv",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-JW39KK8",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland"
+      ]
+    },
+    {
+      "imageId": "i-vcmfFCM",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-6Vj6H86",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-BZZRZwC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-nVXX6Fn",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-KVgw4cV",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-gHjq9S9",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-xbVp2GS",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-QGSJxwc",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-8tvnHvW",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-ckNQLBL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-F5qnBrS",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-sbMQznL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-tF8fFm4",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-R5vHcxf",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-4SmFT2v",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains"
+      ]
+    },
+    {
+      "imageId": "i-XVdVWhm",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-jb5HQM7",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-6Qt5RcK",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-2znG97v",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains"
+      ]
+    },
+    {
+      "imageId": "i-BzsKZNR",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains",
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-XhWrKdZ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-3R8rc7C",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water",
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-84LZftr",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-SxbNjWC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-B7S6VwV",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-nVDRCrB",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-rjmZMZt",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-769JJbV",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-vTD9xH2",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-qphwtVw",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-d28cHrD",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-d6pmNSC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-zKFhFwm",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-hbpLcDk",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-dQPHNF9",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-dFpB9q5",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-MhCq8Qk",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-CpzLgtc",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-NcmRLfC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-xLRF9pS",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-w9Hk7c3",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-NcT4vCM",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-hJgwV5X",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-sB8KkPF",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-8CNn2ms",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-XV5CXk6",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water",
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-bgwcgXg",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-QXKpsCV",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-sfdNcst",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-cXx8mjF",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-5Jcmr7n",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-ffMkqcf",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-HZfr8Pp",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-PTKKNJK",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-kcgmSq6",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-PbBpwRz",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-d9wMKtJ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water",
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-rQDRZP2",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water",
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-7VD9zVJ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water",
+        "Galleries/Fine-Art-Photography/Transportation/Boats",
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-fsmXzLW",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-Jhzph7p",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-N3tD58d",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-wQbPWRb",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-388rDcL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-LDhHKV5",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-Cpxtcp3",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-S5VXSLg",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-qBQrF2V",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-ZPSdpnH",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-X35gPrM",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-jJpmmzj",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-5rfQTgH",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-x4ZHpcB",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-bVZTc34",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-GbJTFrX",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-d97Lvs5",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-9rpxxN9",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-VrhMdzV",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-pnp5Z79",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-jCWwbVC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-MrcXxgX",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-WTzWmSr",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-qTZBmxD",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-mKkQhqC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-dG5zDPC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-wmVjBm8",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-B8MhZMS",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-8t6Gg8h",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-Bm9GTTT",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-6brnssc",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-VtTWVJf",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-zdsdnTv",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-MZXx696",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-f9xQRZJ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-MTB6xvk",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-9BJXt7k",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-736PQff",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-BcfMhpJ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-BcKsHPB",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-GQj3L9p",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-qJt7BwZ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-t9xpbJg",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-dvccHH3",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-Zpwjr25",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-9pskTBh",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-Kf2LS9q",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-LP5x7MS",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water"
+      ]
+    },
+    {
+      "imageId": "i-2hVf7F4",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Sunsets"
+      ]
+    },
+    {
+      "imageId": "i-tZLkQzn",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color",
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-VhDJfhj",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-XFRSBrL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-83tPbLW",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-nxGfZNp",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-TRtWkLG",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-TPsBSVZ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-xh9HRXJ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-5xqVf2N",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-HSgTpdm",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-JDqV2sQ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-v33BRwG",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-gWV8wV3",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-rW68r3t",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color"
+      ]
+    },
+    {
+      "imageId": "i-VQR6R5v",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-c8XWk8P",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-vjBFwm7",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-nxz6Zxg",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-kPXCbrd",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-ZXBnkzr",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-ZRSNQvG",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-hpMXkWC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-3xJqH6t",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-4z3tZgc",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-n9WGTPS",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-bTt8gx5",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-qfFFV9r",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-NCMRvhT",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-6GkqmLJ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Color"
+      ]
+    },
+    {
+      "imageId": "i-RNzNnCf",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-mMZDVvM",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-5FHtCVg",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-dQbG65F",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-gjVgKTL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-CjRTfF3",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-Gf48H98",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-z8JXFZ2",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-TzLS9r7",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-FthDrjJ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-4k3RNmc",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-9ZnSqzD",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-9WzBrqT",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-nZX8jLD",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-qkMT7hL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-pcH8S3J",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-Dq6HwJp",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-bVC4M8w",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-stghf3f",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-qBH8D5h",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White",
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-JcqCMM3",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-m4hMSXM",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-ztNRLR6",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-VFWQsdm",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-vsZPHzr",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-x7Nj6FH",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-FwBg8rF",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-bfMNVrv",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-ZGmLsjg",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-DNCNfvk",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-PNs7bP5",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-S5x62Zc",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-VGfBgBn",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-nr48tJT",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Black-White"
+      ]
+    },
+    {
+      "imageId": "i-4gKdf3V",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-2ZFJZNj",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-Q9FtWZH",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-2KDvpNm",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-krZ5VMv",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-47ZthJv",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-mL3cFDF",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-Ph9wSQ2",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-XtFSMcg",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-KvVGmvX",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-ft5fC69",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-pk47rW4",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-QR9ctvg",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-k7s8Zg4",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-9n8DJRb",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-vQ9LLVL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-pg52Vcg",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-dDgBwcp",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-f8CRdFh",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-bsQkK6z",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-nRvvWrZ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-QW5rZBL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-VTf5zR7",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-kr4C6mL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-KSjJXBB",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-kvfSCpN",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors",
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-pqBnWFd",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-7VwVNCk",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-VC8KtTj",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-tKZP3Hq",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-39mSbkS",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-fjmNj9W",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-7rkr8Z6",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-XNtPzD7",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-qpKS7tN",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-ZkcTsDM",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-qNCs79W",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-pjp2Fn2",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-kBjb67r",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-r6sLgbF",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-XncvD6D",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-wm9Z2Mw",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-w9C8ZWP",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-b3jMQNM",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Portraits/Reenactors"
+      ]
+    },
+    {
+      "imageId": "i-X3Cn7X9",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Transportation/Boats"
+      ]
+    },
+    {
+      "imageId": "i-6DDjGcH",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Transportation/Cars"
+      ]
+    },
+    {
+      "imageId": "i-mN4NQNP",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Transportation/Military"
+      ]
+    },
+    {
+      "imageId": "i-72mDffp",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Transportation/Military"
+      ]
+    },
+    {
+      "imageId": "i-dTLMtz9",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Transportation/Planes"
+      ]
+    },
+    {
+      "imageId": "i-QFBWthj",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Transportation/Planes"
+      ]
+    },
+    {
+      "imageId": "i-GfVVjJz",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Transportation/Planes"
+      ]
+    },
+    {
+      "imageId": "i-VXDQLcR",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Transportation/Planes"
+      ]
+    },
+    {
+      "imageId": "i-nKNphs8",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Transportation/Planes"
+      ]
+    },
+    {
+      "imageId": "i-kdkL5WG",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-QkG3vmv",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-VX7fW9d",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-DRBBHkV",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-VbsJ838",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-cGdLT5v",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-sbmJt9r",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-8JBjk6p",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-C6srdp6",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-wS2s9zK",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-gW6Drbm",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-BHDHLVB",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-FTxZTPq",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-hR2z9FK",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-KsG2qNv",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-VBm2bg7",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-HRVSDSc",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-2NT6fPf",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-3DWdjDb",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-5gxKbqh",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-54qW72n",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-7wvRTpR",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-Cm3LPhJ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-RgdMkhT",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-WwsR9Q8",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-3XJGN8s",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-kL5zPRR",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-7jFd3GL",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-Vt563w6",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-pcdT7DZ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-qMjzwHC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-KHbCmS4",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-XnwwX98",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-3JtKnsk",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-VpHcxGd",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-4mqhqMP",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-HwrRpsv",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-RqPhH9F",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-jtJR9Qz",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-zNQvqk6",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-vF6XNgd",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-Hk6CHqx",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Architecture/Gallery"
+      ]
+    },
+    {
+      "imageId": "i-Hphs4MG",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-Wb83z2F",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-3rkF4sr",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-c9vMmpR",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-nVRCHfW",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-Kpp5Cng",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-nrHDS6g",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-t7z2vTB",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-tjxwJQm",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-Xmg6KXg",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-HK7xfGs",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-ZHDn4Vc",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-md8ZgWw",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-dHgZxHz",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-fCLCVTd",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-tq35N2V",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-wdX7NqC",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-VwdVQq4",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-w5SWcBG",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-qXZcTNM",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-rgv9nLk",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Reenactments"
+      ]
+    },
+    {
+      "imageId": "i-9x2P85T",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-7tpCc48",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-BZ4RgGh",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-NHRCp22",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-CCNhBwc",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-rhLNhpZ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-5JVMpJZ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-V92pfNN",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-dTH9cj4",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-tVmdphq",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-bkZm3zs",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-TJLXpHJ",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-vPmTJp8",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-fMTtsT7",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-mQZ9rNb",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Pets"
+      ]
+    },
+    {
+      "imageId": "i-Vq3RmbR",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Wildlife"
+      ]
+    },
+    {
+      "imageId": "i-n8bjD4g",
+      "state": "failed",
+      "reason": "Source derivative is watermarked",
+      "galleries": [
+        "Galleries/Fine-Art-Photography/Miscellaneous/Wildlife"
+      ]
+    }
+  ],
+  "hostedImages": [
+    {
+      "imageId": "i-xqbdC8P",
+      "slot": "m",
+      "status": 200,
+      "source": "r2",
+      "contentType": "image/webp"
+    },
+    {
+      "imageId": "i-xqbdC8P",
+      "slot": "l",
+      "status": 200,
+      "source": "r2",
+      "contentType": "image/jpeg"
+    }
+  ],
+  "testScan": {
+    "id": "ff63f00e-ec11-482b-9b2b-44893f67f950",
+    "kind": "scan",
+    "gallery": "Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+    "label": "Fine-Art-Photography / Landscapes / By-Location / South / Gallery",
+    "state": "completed",
+    "createdAt": "2026-11-30T09:27:47.771Z",
+    "freeOnly": true,
+    "remote": true,
+    "claimId": "3276fc3c-a50e-4d40-95dc-207b37af65ec",
+    "result": "3 checked, 0 updated, 0 failed",
+    "completedAt": "2026-11-30T10:01:19.016Z"
+  },
+  "accountStorage": {
+    "infrequentAccess": {
+      "uploaded": {
+        "objects": 0,
+        "payloadSize": 0,
+        "metadataSize": 0
+      },
+      "published": {
+        "objects": 0,
+        "payloadSize": 0,
+        "metadataSize": 0
+      }
+    },
+    "standard": {
+      "uploaded": {
+        "objects": 0,
+        "payloadSize": 0,
+        "metadataSize": 0
+      },
+      "published": {
+        "objects": 7919,
+        "payloadSize": 1117545324,
+        "metadataSize": 374563
+      }
+    }
+  },
+  "productionDeployId": "6b0d19e4b36a46869ae6a181",
+  "state": "needs-review",
+  "completedAt": "2026-11-30T10:01:34.873Z"
+}

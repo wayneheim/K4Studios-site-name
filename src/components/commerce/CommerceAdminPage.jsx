@@ -19,6 +19,7 @@ const SHIPPING_FIELDS = [
   ["sketch-5x7-pearl", 'Sketch 5" × 7"'],
   ["foundation-8x10-pearl", 'Foundation 8" × 10"'],
   ["foundation-11x14-lustre", 'Foundation 11" × 14"'],
+  ["chronicle-11x17-cotton-rag", 'Chronicle 11" × 17"'],
   ["chronicle-16x20-cotton-rag", 'Chronicle 16" × 20"'],
   ["chronicle-20x24-cotton-rag", 'Chronicle 20" × 24"'],
   ["legend-30x40-cotton-rag", 'Legend 30" × 40"'],

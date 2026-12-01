@@ -1,0 +1,35 @@
+{
+  "deployedAt": "2026-11-30T23:32:18.115Z",
+  "site_id": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+  "site_name": "k4studios",
+  "deploy_id": "6b0e076345c5886b0b382f05",
+  "deploy_url": "https://6b0e076345c5886b0b382f05--k4studios.netlify.app",
+  "logs": "https://app.netlify.com/projects/k4studios/deploys/6b0e076345c5886b0b382f05",
+  "function_logs": "https://app.netlify.com/projects/k4studios/logs/functions",
+  "edge_function_logs": "https://app.netlify.com/projects/k4studios/logs/edge-functions",
+  "url": "https://www.k4studios.com",
+  "previousProductionDeploy": "6b0e0332a8df1df9cc0f0271",
+  "changedPublicFiles": [
+    "index.html",
+    "images/home-opening-preview-v2.webp",
+    "images/home-opening-preview-v2-2x.webp"
+  ],
+  "assets": [
+    {
+      "name": "home-opening-preview-v2.webp",
+      "width": 1200,
+      "height": 429,
+      "bytes": 82830
+    },
+    {
+      "name": "home-opening-preview-v2-2x.webp",
+      "width": 2400,
+      "height": 858,
+      "bytes": 304110
+    }
+  ],
+  "remoteBuildTriggered": false,
+  "cloudflareHomepageCachePurged": true,
+  "approvedGraphicPreserved": true,
+  "workersChanged": false
+}

@@ -1,0 +1,17 @@
+# Carousel preview and Expedition repair — November 30, 2026
+
+The live Expedition galleries failed because the locally prebuilt server compiled the build-time SmugMug key lookup into an unconditional missing-key error. The key already existed in Netlify's production function environment. `src/lib/smugmug.ts` now checks the runtime environment first and retains Astro's local development fallback.
+
+Wayne separately approved the live Expedition-only repair and the test-branch key setting. The repair was prepared from the saved production artifact. All 15,757 public files and three edge bundle/config files matched the published checksums; the platform-generated resolved Netlify configuration was tracked separately. Only the server's key lookup and its packaged copy were patched. The deployment root was relocated for the isolated repair; public files, routes, prices and Merchant feed stayed intact. No R2, carousel or Cloudflare Worker rollout was included in this live repair.
+
+Production repair: `6b0da86231e1120a8e9bd70e`, replacing `6b0d19e4b36a46869ae6a181`. Live checks confirmed Echoes of the West, Fiddlers Green and OBV each render 24 photo cards without a missing-key error. See `expedition-runtime-repair-deployment-2026-11-30.json` and `expedition-live-repair-verification-2026-11-30.json`.
+
+The approved test-only environment change adds `SMUGMUG_API_KEY` for the existing `image-r2-test-20261130` branch. Production's environment value and the existing scopes were unchanged. The initial automatic approval rejection was resolved by Wayne's explicit approval; no workaround was used to transfer the credential before that approval.
+
+The Narrative Western Art top carousel used the separate `HybridBookCarousel` component, which requested L by default. Its old JPEGs were already served from R2; the size selection was the issue. The shared component now requests M through the existing WebP selector, with same-size JPEG recovery and L only as the final fallback. Explicit local poster images are preserved. The standard desktop frame is 480px rather than 650px, with matching text minimum height. `object-fit: contain` preserves image proportions. Existing compact and mobile layout overrides remain.
+
+Local browser checks cover all seven Narrative slides on desktop and mobile, same-size JPEG recovery, L recovery, a bounded all-missing case, and the shared Movie/authority uses. A preexisting React hydration warning is reproduced on the archived live build and isolated separately; it is not represented as fixed by this change. No carousel view enrolls an image for migration.
+
+The carousel and R2 remain on the test alias, https://image-r2-test-20261130--k4studios.netlify.app/ . See `image-hybrid-carousel-local-2026-11-30.json`, the carousel preview deployment receipt, and the hosted verification evidence for the final preview checks.
+
+Final test deployment: `6b0da94620e50e9b0f9bd349`. Hosted browser verification checked all seven Narrative slides: each decoded as M WebP, returned `image/webp` from R2, and used the 480px frame with `contain`. The portrait from scene five was visually checked. All three test Expedition galleries also rendered 24 photo cards. Production remained on the separately approved Expedition-only repair throughout this test deployment; both production Cloudflare Workers were unchanged. All builds were local and neither deployment used Netlify build minutes.

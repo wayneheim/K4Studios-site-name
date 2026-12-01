@@ -1,3 +1,4 @@
+import functionBudget from "../lib/function-budget.cjs";
 import nodemailer from 'nodemailer';
 import fetch from 'node-fetch';
 
@@ -260,7 +261,7 @@ function formatLocationSummary(geoContext) {
   return [geoContext.city, region, country].filter(Boolean).join(', ');
 }
 
-export async function handler(event, context) {
+async function handlerImplementation(event, context) {
   if (event.httpMethod !== 'POST') {
     return jsonResponse(405, { error: 'Method not allowed' });
   }
@@ -396,3 +397,5 @@ Netlify Request ID: ${requestId}` : ''}`,
     return jsonResponse(200, { success: true, emailSent: false, emailError: err.message });
   }
 }
+
+export const handler = functionBudget.withFunctionBudget("image-like", handlerImplementation);

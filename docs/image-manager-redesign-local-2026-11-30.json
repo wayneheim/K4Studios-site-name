@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-11-30T22:45:20.659Z",
+  "passed": true,
+  "rows": [
+    {
+      "name": "desktop",
+      "passed": true,
+      "dimensions": {
+        "width": 840,
+        "scroll": 838,
+        "client": 838
+      },
+      "attentionExplicit": true,
+      "historyCollapsedByDefault": true,
+      "scanAndReviewSeparate": true
+    },
+    {
+      "name": "mobile",
+      "passed": true,
+      "dimensions": {
+        "width": 362,
+        "scroll": 360,
+        "client": 360
+      },
+      "attentionExplicit": true,
+      "historyCollapsedByDefault": true,
+      "scanAndReviewSeparate": true
+    },
+    {
+      "name": "no-holds",
+      "passed": true,
+      "dimensions": {
+        "width": 840,
+        "scroll": 838,
+        "client": 838
+      },
+      "attentionExplicit": false,
+      "historyCollapsedByDefault": true,
+      "scanAndReviewSeparate": true
+    },
+    {
+      "name": "local",
+      "passed": true,
+      "dimensions": {
+        "width": 840,
+        "scroll": 838,
+        "client": 838
+      },
+      "attentionExplicit": true,
+      "historyCollapsedByDefault": true,
+      "scanAndReviewSeparate": true
+    },
+    {
+      "name": "quota-reached",
+      "passed": true,
+      "dimensions": {
+        "width": 840,
+        "scroll": 838,
+        "client": 838
+      },
+      "attentionExplicit": true,
+      "historyCollapsedByDefault": true,
+      "scanAndReviewSeparate": true
+    }
+  ]
+}

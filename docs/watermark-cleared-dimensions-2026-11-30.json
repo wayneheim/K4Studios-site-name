@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-11-30T19:42:01.395Z",
+  "id": "i-gd64pg2",
+  "rows": [
+    {
+      "slot": "s",
+      "apiWidth": 223,
+      "apiHeight": 300,
+      "watermarked": false,
+      "actualWidth": 223,
+      "actualHeight": 300,
+      "format": "jpeg",
+      "bytes": 24962,
+      "file": "tmp/smugmug-owner-tests/watermark-cleared-i-gd64pg2-s.jpg"
+    },
+    {
+      "slot": "m",
+      "apiWidth": 335,
+      "apiHeight": 450,
+      "watermarked": false,
+      "actualWidth": 335,
+      "actualHeight": 450,
+      "format": "jpeg",
+      "bytes": 49168,
+      "file": "tmp/smugmug-owner-tests/watermark-cleared-i-gd64pg2-m.jpg"
+    },
+    {
+      "slot": "l",
+      "apiWidth": 446,
+      "apiHeight": 599,
+      "watermarked": false,
+      "actualWidth": 446,
+      "actualHeight": 599,
+      "format": "jpeg",
+      "bytes": 82339,
+      "file": "tmp/smugmug-owner-tests/watermark-cleared-i-gd64pg2-l.jpg"
+    },
+    {
+      "slot": "xl",
+      "apiWidth": 571,
+      "apiHeight": 767,
+      "watermarked": false,
+      "actualWidth": 571,
+      "actualHeight": 767,
+      "format": "jpeg",
+      "bytes": 136368,
+      "file": "tmp/smugmug-owner-tests/watermark-cleared-i-gd64pg2-xl.jpg"
+    },
+    {
+      "slot": "x2",
+      "apiWidth": 714,
+      "apiHeight": 960,
+      "watermarked": false,
+      "actualWidth": 714,
+      "actualHeight": 959,
+      "format": "jpeg",
+      "bytes": 218405,
+      "uri": "/api/v2/image/gd64pg2-4!sizex2large",
+      "explicit": {
+        "width": 714,
+        "height": 959,
+        "watermarked": false
+      },
+      "file": "tmp/smugmug-owner-tests/watermark-cleared-i-gd64pg2-x2.jpg"
+    }
+  ]
+}

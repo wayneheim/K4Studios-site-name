@@ -1,8 +1,9 @@
+import functionBudget from "../lib/function-budget.cjs";
 // /netlify/functions/uploadToR2.js
 import 'dotenv/config';
 import { S3Client, PutObjectCommand } from '@aws-sdk/client-s3';
 
-export async function handler(event) {
+async function handlerImplementation(event) {
   if (event.httpMethod !== 'POST') {
     return { statusCode: 405, body: 'Method Not Allowed' };
   }
@@ -138,3 +139,5 @@ export async function handler(event) {
     return { statusCode: 500, body: JSON.stringify({ error: err.message }) };
   }
 }
+
+export const handler = functionBudget.withFunctionBudget("uploadToR2", handlerImplementation);

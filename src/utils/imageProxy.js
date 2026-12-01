@@ -18,6 +18,7 @@
 import { getImageSlugPhraseForPath } from '../data/semantic/K4-Sem.ts';
 import imageFilenameSlugs from '../data/imageFilenameSlugs.json';
 import imageIdMap from '../data/imageIdMap.json';
+import { selectImageDeliveryUrl } from './imageDelivery.js';
 
 export const USE_SEMANTIC_IMAGE_URLS = true;
 
@@ -113,11 +114,13 @@ export function normalizeImageSrc(src, size = 'm') {
 export function getProxySrc(imageId, size = 'm') {
   if (!imageId) return '';
   const safeSize = VALID_SIZES.includes(size) ? size : 'm';
-  return `${IMAGE_BASE}/img/${imageId}/${safeSize}.jpg`;
+  return selectImageDeliveryUrl(imageId, safeSize, `${IMAGE_BASE}/img/${imageId}/${safeSize}.jpg`);
 }
 
 export function getLegacyImageUrl(imageId, size = 'm') {
-  return getProxySrc(imageId, size);
+  if (!imageId) return '';
+  const safeSize = VALID_SIZES.includes(size) ? size : 'm';
+  return `${IMAGE_BASE}/img/${imageId}/${safeSize}.jpg`;
 }
 
 export function slugifyImageSegment(value, fallback = 'image') {
@@ -219,7 +222,7 @@ export function getSemanticImageUrl(image, galleryContext = {}, sizeOrOptions = 
   } = options;
 
   if (!useSemantic || safeSize === 'xl' || safeSize === 'src') {
-    const legacyUrl = getProxySrc(imageId, safeSize);
+    const legacyUrl = selectImageDeliveryUrl(imageId, safeSize, getLegacyImageUrl(imageId, safeSize), { forceJpeg: options.format === 'jpeg' });
     return absolute ? new URL(legacyUrl, origin).toString() : legacyUrl;
   }
 
@@ -244,7 +247,7 @@ export function getSemanticImageUrl(image, galleryContext = {}, sizeOrOptions = 
   );
   const filename = `${titleSlug}-${phrase}.jpg`;
   const sizeSegment = safeSize === 'l' ? '' : `/${safeSize}`;
-  const semanticUrl = `${IMAGE_BASE}/img/${imageId}${sizeSegment}/${filename}`;
+  const semanticUrl = selectImageDeliveryUrl(imageId, safeSize, `${IMAGE_BASE}/img/${imageId}${sizeSegment}/${filename}`, { forceJpeg: options.format === 'jpeg' });
 
   return absolute ? new URL(semanticUrl, origin).toString() : semanticUrl;
 }

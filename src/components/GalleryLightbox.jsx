@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useMemo } from "react";
 import { siteNav } from "../data/siteNav.ts";
+import { getProxySrc as getSharedProxySrc } from "../utils/imageProxyCore.js";
 
 const DATA_ROOTS = [
   "/src/data/Galleries",
@@ -8,7 +9,7 @@ const DATA_ROOTS = [
 ];
 
 // ✅ Proxy URL helper - never expose SmugMug URLs to crawlers
-const getProxySrc = (id, size = "s") => `/img/${id}/${size}.jpg`;
+const getProxySrc = (id, size = "s") => getSharedProxySrc(id, size);
 
 // ✅ Use proxy URLs for grid thumbnails
 function pickImage(item) {

@@ -1,7 +1,8 @@
+import functionBudget from "../lib/function-budget.cjs";
 import fs from "fs";
 import path from "path";
 
-export async function handler(event) {
+async function handlerImplementation(event) {
   try {
     const { filename, content, astroFilename, astroContent } = JSON.parse(event.body || "{}");
 
@@ -103,3 +104,5 @@ export async function handler(event) {
     return { statusCode: 500, body: JSON.stringify({ error: err.message }) };
   }
 }
+
+export const handler = functionBudget.withFunctionBudget("saveShowData", handlerImplementation);

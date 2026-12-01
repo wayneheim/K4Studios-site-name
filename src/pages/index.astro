@@ -71,9 +71,10 @@ function getProxySrc(imageId: string, size: string = 'm'): string {
 // Featured Western collection image ("Last Hand").
 const featuredCowboyImage = {
   id: "i-7Mzzbvp",
-  src: getProxySrc("i-7Mzzbvp", "xl"),
+  src: getProxySrc("i-7Mzzbvp", "m"),
   srcM: getProxySrc("i-7Mzzbvp", "m"),
   srcS: getProxySrc("i-7Mzzbvp", "s"),
+  srcL: getProxySrc("i-7Mzzbvp", "l"),
   alt: "Painterly Western image of three cowboys on horseback racing forward, guns drawn, in a cloud of dust on the open prairie.",
   width: 600,
   height: 400
@@ -171,7 +172,9 @@ if (!meta.twitterUrl) meta.twitterUrl = "https://www.k4studios.com/";
       <picture class="carousel-overlay">
         <source media="(max-width: 768px)" srcset="/images/mobile.webp">
         <img
-          src="/images/desktop3.webp"
+          src="/images/home-opening-preview-v2.webp"
+          srcset="/images/home-opening-preview-v2.webp 1200w, /images/home-opening-preview-v2-2x.webp 2400w"
+          sizes="(max-width: 1200px) 100vw, 1200px"
           alt="K4 Studios fine art photography preview showing Western portraits, mountain landscapes, and classic Americana artwork"
           class="lcp-placeholder-img"
           fetchpriority="high"
@@ -199,7 +202,7 @@ if (!meta.twitterUrl) meta.twitterUrl = "https://www.k4studios.com/";
     </section>
 
     <div class="py-5">
-      <TombstoneNav client:load items={landingWestern.tombstones} />
+      <TombstoneNav client:load items={landingWestern.tombstones} warmClickThrough={false} />
     </div>
 
     <section class="home-cowboy-mobile" aria-label="Western Cowboy Collection">
@@ -285,6 +288,7 @@ if (!meta.twitterUrl) meta.twitterUrl = "https://www.k4studios.com/";
             heading="Explore Other Themes"
             images={sanitizeForClient(featheredImages)}
             displayCount={6}
+            desktopOnly={true}
           />
         </div>
 

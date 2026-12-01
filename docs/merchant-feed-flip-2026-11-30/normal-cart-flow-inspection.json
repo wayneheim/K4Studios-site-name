@@ -1,0 +1,37 @@
+{
+  "pageType": "ordinary chapter, no Merchant variant",
+  "rows": [
+    "5\" x 7\"See on WallPearl$251AddAdd to Cart",
+    "8\" x 10\"See on WallPearl$751AddAdd to Cart",
+    "11\" x 14\"See on WallLustre$1501AddAdd to Cart"
+  ],
+  "selectionInputs": 0,
+  "cart": {
+    "version": 1,
+    "items": [
+      {
+        "lineId": "i-C5ZGjMH:foundation-11x14-lustre",
+        "productKey": "foundation-11x14-lustre",
+        "imageId": "i-C5ZGjMH",
+        "imageTitle": "The Burden of Rank",
+        "productDescription": "An 11 x 14 photographic print on Fujicolor Professional DP II Lustre paper, with vibrant color, a substantial feel, and a fingerprint-resistant finish.",
+        "imageSrc": "/img/i-C5ZGjMH/m/the-burden-of-rank-civil-war-portrait-art.jpg",
+        "seriesKey": "foundation",
+        "seriesLabel": "Foundation Series",
+        "edition": "Open edition",
+        "editionType": "open",
+        "size": "11\" x 14\"",
+        "finish": "Lustre",
+        "shippingRateKey": "foundation-11x14-lustre",
+        "unitPrice": 150,
+        "currency": "USD",
+        "catalogScope": "collection",
+        "expeditionSlug": "",
+        "quantity": 1
+      }
+    ],
+    "updatedAt": "2026-11-30T06:06:42.902Z"
+  },
+  "cartViewIncludes150": true,
+  "externalTrafficBlocked": true
+}

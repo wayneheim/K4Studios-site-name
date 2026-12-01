@@ -1,0 +1,24 @@
+{
+  "site_id": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+  "site_name": "k4studios",
+  "deploy_id": "6b0e4fda3eedd70fe5e77a49",
+  "deploy_url": "https://function-budget-remainder-20261130--k4studios.netlify.app",
+  "logs": "https://app.netlify.com/projects/k4studios/deploys/6b0e4fda3eedd70fe5e77a49",
+  "function_logs": "https://app.netlify.com/projects/k4studios/logs/functions?scope=deploy:6b0e4fda3eedd70fe5e77a49",
+  "edge_function_logs": "https://app.netlify.com/projects/k4studios/logs/edge-functions?scope=deployid:6b0e4fda3eedd70fe5e77a49",
+  "deployedAt": "2026-12-01T04:41:26.134Z",
+  "draft": true,
+  "scope": "public fixes and approved Expedition refresh",
+  "previousProductionDeploy": "6b0e4cf05d0ec7036d88f6b0",
+  "expeditionRefreshRoutingEnabled": true,
+  "unrelatedContentAndCopyPreserved": true,
+  "remoteBuildTriggered": false,
+  "remainingSSR": [
+    "/admin/GalleryDataSwapper",
+    "/admin/gallerydataswapper",
+    "/admin/print/certificate/:certificateId",
+    "/admin/print/certificate/:certificateid",
+    "/api/cart/quote"
+  ],
+  "adminLane": "Standing live-data exception; dynamic reads/writes retained; 14 shells pre-rendered"
+}

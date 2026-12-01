@@ -1,3 +1,5 @@
+import { getOfferedEditionSizes } from './editionPolicy.js';
+
 export const DEFAULT_AVAILABLE_SERIES = ["foundation"];
 
 const MANAGED_SERIES = new Set(["sketch", "foundation", "chronicle", "legend"]);
@@ -50,11 +52,19 @@ export function getEffectiveSeries(image, seriesRecord = null) {
 }
 
 // Public offers are separate from stored assignments used by the editor.
+export function getSeriesWithEnabledSizes(series, excludedSizes = {}) {
+  return series.filter(tier => !['chronicle', 'legend'].includes(tier) || getOfferedEditionSizes(tier, excludedSizes).length > 0);
+}
+
 export function getOfferedSeries(image, seriesRecord = null, { merchantSketch = false } = {}) {
   const series = getEffectiveSeries(image, seriesRecord);
   if (merchantSketch) return series.includes("sketch") ? ["sketch"] : [];
-  const limited = series.filter((tier) => tier === "chronicle" || tier === "legend");
-  return limited.length > 0 ? limited : series;
+  const excludedSizes = seriesRecord?.excludeSizes || image?._excludeSizes || {};
+  const isLimited = tier => tier === "chronicle" || tier === "legend";
+  // Disabled limited tiers must not hide the artwork's open-edition offers.
+  // Sales counts are deliberately ignored: selling out does not reopen a work.
+  const limited = getSeriesWithEnabledSizes(series, excludedSizes).filter(isLimited);
+  return limited.length > 0 ? limited : series.filter(tier => !isLimited(tier));
 }
 
 export function resolveImageSeries({ image, galleryPath, registry, merchantSketch = false }) {

@@ -16,6 +16,7 @@ import LandingHeader from "@/components/Landing-Header.jsx";
 import RelatedCollections from "@/components/doorway/RelatedCollections.astro";
 import VideoStoryWidget from "@/components/VideoStoryWidget.astro";
 import { extractImageId, getSemanticImageUrl } from "@/utils/imageProxy.js";
+import { getJumpbarThumbnail } from "@/utils/jumpbarThumbnails.js";
 import { getArtworkAltForImageSource } from "@/utils/imageAltLookup";
 import {
   getFormattedLowestStandardPrintPrice,
@@ -790,7 +791,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
             }
 
             const displayTitle = [item.title, item.subtitle].filter(Boolean).join(' ');
-            const imageAlt = getArtworkAltForImageSource(item.thumb, displayTitle);
+            const imageAlt = getArtworkAltForImageSource(getJumpbarThumbnail(item.thumb, item.href) || item.thumb, displayTitle);
             const dockActionLabel = item.dockPrefix === "" ? displayTitle : `${item.dockPrefix || "Browse"} ${displayTitle}`;
             const distance = Math.abs(idx - dockCenterIndex);
             const dockClass = [
@@ -813,7 +814,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
               >
                 <div class="dock-tombstone">
                   <img
-                    src={forceImageSize(item.thumb, 's')}
+                    src={getJumpbarThumbnail(item.thumb, item.href) || forceImageSize(item.thumb, 's')}
                     alt={imageAlt}
                     loading={item.current || distance <= 1 ? 'eager' : 'lazy'}
                     width="140"
@@ -1014,7 +1015,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
                   class="ssr-card-image"
                   src={imageUrl} 
                   srcset={srcsetParts || undefined}
-                  sizes="(max-width: 520px) calc(100vw - 32px), (max-width: 768px) calc((100vw - 48px) / 2), 250px"
+                  sizes="(max-width: 768px) calc((100vw - 72px) / 2), 250px"
                   alt={altText} 
                   loading="lazy" 
                   decoding="async"
@@ -1174,7 +1175,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
                           class="ssr-card-image"
                           src={imageUrl}
                           srcset={srcsetParts || undefined}
-                          sizes="(max-width: 520px) calc(100vw - 32px), (max-width: 768px) calc((100vw - 48px) / 2), 250px"
+                          sizes="(max-width: 768px) calc((100vw - 72px) / 2), 250px"
                           alt={altText}
                           loading="lazy"
                           decoding="async"
@@ -1373,7 +1374,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
             }
 
             const displayTitle = [item.title, item.subtitle].filter(Boolean).join(' ');
-            const imageAlt = getArtworkAltForImageSource(item.thumb, displayTitle);
+            const imageAlt = getArtworkAltForImageSource(getJumpbarThumbnail(item.thumb, item.href) || item.thumb, displayTitle);
             const dockActionLabel = item.dockPrefix === "" ? displayTitle : `${item.dockPrefix || "Browse"} ${displayTitle}`;
             const distance = Math.abs(idx - dockCenterIndex);
             const dockClass = [
@@ -1396,7 +1397,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
               >
                 <div class="dock-tombstone">
                   <img
-                    src={forceImageSize(item.thumb, 's')}
+                    src={getJumpbarThumbnail(item.thumb, item.href) || forceImageSize(item.thumb, 's')}
                     alt={imageAlt}
                     loading={item.current || distance <= 1 ? 'eager' : 'lazy'}
                     width="140"

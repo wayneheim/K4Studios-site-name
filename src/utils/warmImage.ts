@@ -16,6 +16,8 @@
  * All IDs and sizes MUST be validated before warming.
  */
 
+import { getProxySrc } from './imageProxyCore.js';
+
 const warmed = new Set<string>();
 
 // Keep strong references to in-flight preloads so the browser doesn't
@@ -59,5 +61,5 @@ export function warmImage(
 
   // IMPORTANT: Warm the canonical URL so it hits the same Cloudflare cache key
   // the real <img> requests will use.
-  img.src = `/img/${trimmedId}/${size}.jpg`;
+  img.src = getProxySrc(trimmedId, size);
 }

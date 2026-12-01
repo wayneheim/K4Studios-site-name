@@ -38,7 +38,7 @@ test('sample opens above its parent, traps focus, closes independently, and fits
         window.parentKeys = 0;
         window.addEventListener('keydown', () => window.parentKeys++);
         const root = createRoot(document.getElementById('app'));
-        window.showFullSummary = (showLimited = true) => root.render(<ImagePricingSummary commerce={{ mode: 'standard', imageTitle: 'Limited edition test', tiers: [{ key: 'chronicle', pricing: [{ size: '16" x 20"', price: 1100 }, { size: '20" x 24"', price: 1500 }] }, { key: 'legend', pricing: [{ size: '30" x 40"', price: 3800 }, { size: '40" x 60"', price: 5000 }] }] }} showLimited={showLimited} onOrder={() => window.orders++} />);
+        window.showFullSummary = (showLimited = true) => root.render(<ImagePricingSummary commerce={{ mode: 'standard', imageTitle: 'Limited edition test', tiers: [{ key: 'chronicle', pricing: [{ size: '11" x 17"', price: 500 }, { size: '16" x 20"', price: 1100 }, { size: '20" x 24"', price: 1500 }] }, { key: 'legend', pricing: [{ size: '30" x 40"', price: 3800 }, { size: '40" x 60"', price: 5000 }] }] }} showLimited={showLimited} onOrder={() => window.orders++} />);
         window.showOrder = () => root.render(<CollectionOrderModal isOpen image={{ id: 'i-test', title: 'Test artwork' }} displaySeries={['sketch', 'foundation', 'chronicle', 'legend']} onClose={() => window.parentClosed = true} trackEvent={() => window.orders++} />);
         root.render(<>
           <ImagePricingSummary commerce={{ mode: 'standard', imageTitle: 'Test artwork', tiers: [{ key: 'sketch', pricing: [{ size: '5" x 7"', price: 25 }] }] }} onOrder={() => window.orders++} />
@@ -95,6 +95,8 @@ test('sample opens above its parent, traps focus, closes independently, and fits
     await page.evaluate(() => window.showOrder());
     const ordering = page.locator('[data-k4-native-collection-cart]');
     await ordering.waitFor();
+    assert.equal(await ordering.getByText(/Edition of 40 \+ 1 AP . 40 remaining/).count(), 1);
+    assert.equal(await ordering.getByText('$500', { exact: true }).count(), 1);
     assert.equal(await ordering.getByRole('button', { name: /See on Wall/ }).count(), 7);
     await ordering.getByRole('button', { name: 'See on Wall for 16 x 20 prints', exact: true }).click();
     await dialog.waitFor();
@@ -115,8 +117,8 @@ test('sample opens above its parent, traps focus, closes independently, and fits
     assert.equal(await summary.getByText('Editions defined by size', { exact: true }).count(), 2);
     for (const limit of [30, 20, 15, 5]) assert.equal(await summary.getByText(`Edition of ${limit} + 1 AP`, { exact: true }).count(), 1);
     assert.equal(await summary.locator('[data-pricing-series="legend"]').evaluate(group => getComputedStyle(group).borderTopStyle), 'dashed');
-    assert.deepEqual(await summary.locator('[data-pricing-size]').evaluateAll(rows => rows.map(row => row.getAttribute('data-pricing-size'))), ['16" x 20"', '20" x 24"', '30" x 40"', '40" x 60"']);
-    for (const price of ['$1,100', '$1,500', '$3,800', '$5,000']) assert.equal(await summary.getByText(price, { exact: true }).count(), 1);
+    assert.deepEqual(await summary.locator('[data-pricing-size]').evaluateAll(rows => rows.map(row => row.getAttribute('data-pricing-size'))), ['11" x 17"', '16" x 20"', '20" x 24"', '30" x 40"', '40" x 60"']);
+    for (const price of ['$500', '$1,100', '$1,500', '$3,800', '$5,000']) assert.equal(await summary.getByText(price, { exact: true }).count(), 1);
     assert.equal(await summary.getByRole('button', { name: /See on Wall/ }).count(), 4);
     assert.equal(await summary.getByText(/Sizes from|from \$/).count(), 0);
     await summary.getByRole('button', { name: 'Place Order', exact: true }).click();

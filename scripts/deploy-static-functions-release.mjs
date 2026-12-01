@@ -1,0 +1,20 @@
+import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';import {finished} from 'node:stream/promises';
+import {readTokenFromKeychain} from '../node_modules/netlify-cli/node_modules/@netlify/dev-utils/dist/main.js';
+const root=process.cwd(),siteId='0849dde2-1b6e-4016-b0f4-1d609f1b8283';
+const read=file=>JSON.parse(fs.readFileSync(file)),prepared=read('docs/static-functions-prepared-2026-11-30.json');
+assert.equal(read('docs/static-functions-local-2026-11-30.json').passed,true);
+assert.equal(prepared.unrelatedPublicFilesPreserved,true);
+const config=read(path.join(process.env.APPDATA,'netlify/Config/config.json'));
+const saved=await readTokenFromKeychain(config.userId),token=process.env.NETLIFY_AUTH_TOKEN||(saved.status==='found'?saved.token:config.users?.[config.userId]?.auth?.token);
+assert.ok(token,'Saved authentication unavailable');
+async function published(){const r=await fetch('https://api.netlify.com/api/v1/sites/'+siteId,{headers:{Authorization:'Bearer '+token},signal:AbortSignal.timeout(20000)});assert.ok(r.ok);return(await r.json()).published_deploy;}
+const before=await published();assert.equal(before.id,prepared.previousProductionDeploy,'Production changed since preparation');
+const stdout=fs.createWriteStream('tmp/function-static-release/deploy.json'),stderr=fs.createWriteStream('tmp/function-static-release/deploy.log');
+const child=spawn(process.execPath,[path.join(root,'node_modules/netlify-cli/bin/run.js'),'deploy','--cwd',prepared.stage,'--no-build','--prod','--dir',path.join(prepared.stage,'dist'),'--site',siteId,'--message','Static collections and Expeditions; retire Sketch rendering with permanent artwork redirects','--json'],{cwd:root,windowsHide:true,env:{...process.env,NETLIFY_AUTH_TOKEN:token,NETLIFY_TELEMETRY_DISABLED:'1'},stdio:['ignore','pipe','pipe']});
+child.stdout.pipe(stdout);child.stderr.pipe(stderr);
+const code=await new Promise((resolve,reject)=>{child.on('error',reject);child.on('close',resolve);});await Promise.all([finished(stdout),finished(stderr)]);
+assert.equal(code,0,'Inspect the deployment log before retrying');
+const deployment=read('tmp/function-static-release/deploy.json'),after=await published();assert.equal(after.id,deployment.deploy_id);
+const result={...deployment,deployedAt:after.published_at,previousProductionDeploy:before.id,remoteBuildTriggered:false,workersChanged:false,staticCollections:29,staticThemeViews:83,staticExpeditionPages:21,retiredSketchPages:3088,feedPreserved:true};
+fs.writeFileSync('docs/static-functions-deployment-2026-11-30.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));

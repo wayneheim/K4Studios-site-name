@@ -1,0 +1,40 @@
+{
+  "deployedAt": "2026-11-30T22:06:29.948Z",
+  "site_id": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+  "site_name": "k4studios",
+  "deploy_id": "6b0df1f459206a68da9372bf",
+  "deploy_url": "https://6b0df1f459206a68da9372bf--k4studios.netlify.app",
+  "logs": "https://app.netlify.com/projects/k4studios/deploys/6b0df1f459206a68da9372bf",
+  "function_logs": "https://app.netlify.com/projects/k4studios/logs/functions",
+  "edge_function_logs": "https://app.netlify.com/projects/k4studios/logs/edge-functions",
+  "url": "https://www.k4studios.com",
+  "previousProductionDeploy": "6b0da86231e1120a8e9bd70e",
+  "productionDeploy": "6b0df1f459206a68da9372bf",
+  "remoteBuildTriggered": false,
+  "workers": {
+    "k4-image-proxy": [
+      {
+        "version_id": "37183edb-7aef-4473-be1a-5cbda9368fef",
+        "percentage": 100
+      }
+    ],
+    "k4-analytics": [
+      {
+        "version_id": "3aff2420-1c47-42f3-a245-f4a3c899eb95",
+        "percentage": 100
+      }
+    ],
+    "k4-image-cloud-test": [
+      {
+        "version_id": "314d7bf0-c0b2-4eff-b534-fe2381c23926",
+        "percentage": 100
+      }
+    ]
+  },
+  "workerVersionEvidence": "Wrangler uploaded/deployed messages and current version IDs; live endpoint checks",
+  "readyImages": 3178,
+  "watermarkHolds": 1,
+  "merchantFeedPreserved": true,
+  "staticSketchPages": 3088,
+  "staticMerchantVariants": 8108
+}

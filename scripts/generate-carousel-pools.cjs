@@ -26,7 +26,7 @@ const HERO_WEBP_SRCS = {
 function isPublicVisibleImage(img) {
   if (!img || img.id === 'i-k4studios') return false;
   const visibility = String(img.visibility ?? '').trim().toLowerCase();
-  return visibility === 'show' || visibility === 'normal';
+  return (visibility === 'show' || visibility === 'normal') && img.show !== false && img.hidden !== true;
 }
 
 const WESTERN_POOL_PATHS = [

@@ -1,0 +1,14 @@
+{
+  "completedAt": "2026-11-30T06:15:25.335Z",
+  "uiMode": "normal-cart",
+  "sourceHashes": {
+    "src/components/GalleryShellCore.astro": "598d25a3f518fd3fa4da032fb5a1efec0597dedafe86f162499a724c3a9de2b9",
+    "src/components/ChapterGalleryBase.jsx": "55f4ed7fc55c355eb5bbd4ea2cc12c7cfd810d9f2c125a95606a2498d37c4d51",
+    "src/components/SeriesOrderModal.jsx": "2ad734b622d3b44858043280ce9476958f1e45b1ebb5a3783f2143b44a41362d",
+    "src/components/EngrainedOrderModal.jsx": "dd874913ddfaa41a1ead3b7159408fd23b641a0362f0b3485916f32407528cbc",
+    "src/components/commerce/CollectionOrderModal.jsx": "920ad91e64b842a20632cd9b737931104117bcc3f9aa62660634676e40ed28e1",
+    "src/pages/[...gallery]/[imageId]/print/[variant].astro": "e13947f0553f813f0999ca688413e8c59accd26b22a1757722d1d42c608acd39"
+  },
+  "remoteBuildTriggered": false,
+  "feedPublicationApproved": false
+}

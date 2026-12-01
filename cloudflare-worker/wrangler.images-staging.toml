@@ -1,0 +1,18 @@
+name = "k4-image-stage"
+main = "src/images/staging-worker.js"
+account_id = "c5ae1f4fcace74d8a47cae50fc60a198"
+compatibility_date = "2026-11-29"
+workers_dev = true
+preview_urls = false
+routes = []
+
+[vars]
+IMAGE_R2_ENABLED = "true"
+IMAGE_R2_X2_ENABLED = "true"
+ANALYTICS_ENABLED = "false"
+
+[[r2_buckets]]
+binding = "IMAGE_REGISTRY"
+bucket_name = "k4-images"
+
+# IMAGE_STAGE_TOKEN is a secret. X2 is enabled only behind staging authentication.

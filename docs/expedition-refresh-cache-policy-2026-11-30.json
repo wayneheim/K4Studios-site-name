@@ -1,0 +1,13 @@
+{
+  "verifiedAt": "2026-12-01T04:19:58.172Z",
+  "configuredBy": "Wayne manually in Cloudflare dashboard",
+  "credentialReadFromNetlify": false,
+  "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+  "outerCache": "DYNAMIC",
+  "ruleName": "K4 Expedition freshness",
+  "scope": [
+    "expeditions-live.k4studios.com",
+    "www.k4studios.com/Other/Expeditions",
+    "www.k4studios.com/__k4exp/"
+  ]
+}

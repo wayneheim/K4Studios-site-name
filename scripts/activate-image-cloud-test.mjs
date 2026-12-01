@@ -1,0 +1,11 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';
+if(fs.existsSync('tmp/image-migration/batch.lock'))throw Error('Local publisher is still active');
+const config=JSON.parse(fs.readFileSync('tmp/image-migration/cloud/deployment.json')),auth=JSON.parse(fs.readFileSync('tmp/image-migration/cloud/auth.json')),policy=JSON.parse(fs.readFileSync('tmp/image-migration/cloud/verified-policy.json'));
+assert.equal(config.worker,'k4-image-cloud-test');assert.equal(config.origin,'https://k4-image-cloud-test.wayneheim.workers.dev');
+const proof=JSON.parse(fs.readFileSync('docs/image-cloud-rehearsal-2026-11-30.json'));assert.equal(proof.status,200);assert.equal(proof.result.state,'ready');assert.equal(proof.publicRegistryChanged,false);
+const headers={Authorization:'Bearer '+auth.token,'Content-Type':'application/json'};
+const owner=await fetch(config.origin+'/owner-status',{headers,signal:AbortSignal.timeout(30000)});assert.equal(owner.status,200);assert.equal((await owner.json()).ownerVerified,true);
+const response=await fetch(config.origin+'/configure',{method:'POST',headers,body:JSON.stringify(policy),signal:AbortSignal.timeout(30000)});assert.equal(response.status,200);assert.equal((await response.json()).enabled,true);
+const status=await fetch(config.origin+'/status',{headers,signal:AbortSignal.timeout(30000)});assert.equal(status.status,200);const current=await status.json();assert.equal(current.enabled,true);assert.equal(current.ownerConnected,true);
+const report={enabledAt:new Date().toISOString(),worker:config.worker,scope:'Test R2 acquisition and test Stats only',automaticExecutor:'Cloudflare Images',manualExecutor:'Local utility Sharp',monthlyCap:4500,dailyNativeQueueDispatchCap:1000,budget:current.budget,sourceOwnerVerified:true,productionChanged:false};
+fs.writeFileSync('docs/image-cloud-test-activation-2026-11-30.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

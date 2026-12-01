@@ -1,0 +1,12 @@
+Opening carousel preview rebuilt from the three original display photographs.
+
+Native American: i-7hD9CCh — At the Water's Edge
+Mountain: i-xfBNqVW — Winter Light
+Train: i-tqSQMQK — Progress, Interrupted
+
+opening-preview-2400.webp: optimized web preview, quality 85.
+opening-preview-2400.png: lossless export.
+opening-preview-editable.svg: self-contained editable layout with the source JPEGs embedded.
+original-opening-preview.webp: current live reference at 1127 x 403.
+
+Composition follows the current three-panel strip, with white frame and shadow. Photo pixels are not AI-generated or retouched. The separate source JPEGs are included; no original/master image was fetched. The website has not been changed.

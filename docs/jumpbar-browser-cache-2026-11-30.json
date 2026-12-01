@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-11-30T08:00:08.433Z",
+  "origin": "http://127.0.0.1:4344",
+  "hostedRequests": 0,
+  "rows": [
+    {
+      "width": 1350,
+      "javaScriptEnabled": false,
+      "icons": 31,
+      "iconCacheHits": 31,
+      "totalRefreshIconResponses": 31,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "javaScriptEnabled": false,
+      "icons": 31,
+      "iconCacheHits": 31,
+      "totalRefreshIconResponses": 31,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,5 +1,6 @@
 ---
-export const prerender = false;
+export const prerender = true;
+const activeThemeSlug = Astro.props.collectionTheme || "";
 
 import CommercialCollectionAllPage from "@/components/all-pages/CommercialCollectionAllPage.astro";
 import { galleryData as rawGalleryData } from "@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs";
@@ -56,7 +57,7 @@ const copy = {
 };
 ---
 
-<CommercialCollectionAllPage
+<CommercialCollectionAllPage activeThemeSlug={activeThemeSlug}
   rawGalleryData={rawGalleryData}
   entranceData={entranceData}
   basePath={basePath}

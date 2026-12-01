@@ -1,0 +1,16 @@
+{
+  "archivedAt": "2026-11-30T05:10:13.653Z",
+  "source": "https://www.k4studios.com/google-merchant-feed.xml",
+  "local": {
+    "file": "google-merchant-feed.local-before.xml",
+    "bytes": 3304032,
+    "sha256": "02c390d5635deb41e62a7942498286f56aa565523b86ce771ce3fb2fee1a1955"
+  },
+  "live": {
+    "file": "google-merchant-feed.live-before.xml",
+    "bytes": 3304032,
+    "sha256": "02c390d5635deb41e62a7942498286f56aa565523b86ce771ce3fb2fee1a1955"
+  },
+  "identical": true,
+  "revert": "Restore google-merchant-feed.live-before.xml byte-for-byte to public/google-merchant-feed.xml for the live-feed revert."
+}

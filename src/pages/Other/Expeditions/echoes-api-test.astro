@@ -1,5 +1,5 @@
 ---
-export const prerender = false;
+export const prerender = true;
 
 import ExpeditionGalleryPage from "@/components/ExpeditionGalleryPage.astro";
 import { expeditions } from "@/data/Other/Expeditions/shoots";
@@ -10,10 +10,7 @@ if (!expedition) {
   throw new Error("Echoes of the West expedition configuration is missing.");
 }
 
-Astro.response.headers.set(
-  "Cache-Control",
-  "public, max-age=0, s-maxage=60, stale-while-revalidate=30",
-);
+// The diagnostic page also uses the build snapshot; no request-time API call.
 ---
 
 <ExpeditionGalleryPage expedition={expedition} testMode />

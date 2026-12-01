@@ -1,0 +1,148 @@
+{
+  "checkedAt": "2026-11-30T04:30:39.025Z",
+  "timeZone": "America/New_York",
+  "currentUsage": {
+    "invocations": {
+      "used": 95059,
+      "included": 125000,
+      "unit": "requests"
+    },
+    "runtime": {
+      "used": 17901,
+      "included": 360000,
+      "unit": "seconds"
+    }
+  },
+  "dailyLedgerTotal": 95059,
+  "firstDayAtOrAbove50Percent": {
+    "date": "2026-11-23",
+    "requests": 2761,
+    "cumulative": 63422
+  },
+  "firstDayAtOrAbove75Percent": {
+    "date": "2026-11-29",
+    "requests": 5753,
+    "cumulative": 95059
+  },
+  "recentDays": [
+    {
+      "date": "2026-11-22",
+      "requests": 2263,
+      "cumulative": 60661
+    },
+    {
+      "date": "2026-11-23",
+      "requests": 2761,
+      "cumulative": 63422
+    },
+    {
+      "date": "2026-11-24",
+      "requests": 3813,
+      "cumulative": 67235
+    },
+    {
+      "date": "2026-11-25",
+      "requests": 9503,
+      "cumulative": 76738
+    },
+    {
+      "date": "2026-11-26",
+      "requests": 7235,
+      "cumulative": 83973
+    },
+    {
+      "date": "2026-11-27",
+      "requests": 2265,
+      "cumulative": 86238
+    },
+    {
+      "date": "2026-11-28",
+      "requests": 3068,
+      "cumulative": 89306
+    },
+    {
+      "date": "2026-11-29",
+      "requests": 5753,
+      "cumulative": 95059
+    }
+  ],
+  "checks": [
+    {
+      "name": "emailWindow",
+      "status": 200,
+      "data": {
+        "data": [
+          {
+            "name": "",
+            "errors": 0,
+            "successes": 0,
+            "count": 2,
+            "avg_duration": 2552,
+            "max_duration": 0,
+            "sum_duration": 5104,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0
+          },
+          {
+            "name": "ssr",
+            "errors": 0,
+            "successes": 0,
+            "count": 88,
+            "avg_duration": 348.625,
+            "max_duration": 0,
+            "sum_duration": 30679,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0
+          },
+          {
+            "name": "pricingConfig",
+            "errors": 0,
+            "successes": 0,
+            "count": 9,
+            "avg_duration": 179.66666666666666,
+            "max_duration": 0,
+            "sum_duration": 1617,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "imagePreviewBranch",
+      "status": 200,
+      "data": {
+        "data": [
+          {
+            "name": "pricingConfig",
+            "errors": 0,
+            "successes": 0,
+            "count": 3,
+            "avg_duration": 142,
+            "max_duration": 0,
+            "sum_duration": 426,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0
+          },
+          {
+            "name": "ssr",
+            "errors": 0,
+            "successes": 0,
+            "count": 3,
+            "avg_duration": 3075.3333333333335,
+            "max_duration": 0,
+            "sum_duration": 9226,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0
+          }
+        ]
+      }
+    }
+  ],
+  "interpretation": "The current daily ledger places the 50% threshold on November 23 and 75% on November 29. Close notification delivery times do not establish that the corresponding usage occurred between them. Delayed notification or historical backfill remains an inference."
+}

@@ -1,0 +1,139 @@
+{
+  "from": "2026-11-29T04:14:05.181Z",
+  "to": "2026-11-30T04:14:05.181Z",
+  "scope": "Management API only; production default branch logs; these are log counts, not verified billing totals",
+  "results": [
+    {
+      "name": "ssr",
+      "status": 200,
+      "pages": 106,
+      "truncated": false,
+      "logEntries": 10582,
+      "reportEntries": 5738,
+      "startEntries": 0,
+      "identifiedRequestIds": 5798,
+      "types": {
+        "report": 5738,
+        "line": 4844
+      },
+      "loggedRequestCategories": {
+        "merchant-sketch": {
+          "logEntries": 4663,
+          "identifiedRequests": 4663
+        },
+        "gallery-all": {
+          "logEntries": 68,
+          "identifiedRequests": 68
+        },
+        "other-rendered-paths": {
+          "logEntries": 6,
+          "identifiedRequests": 6
+        },
+        "other-log-lines": {
+          "logEntries": 36,
+          "identifiedRequests": 36
+        },
+        "expeditions": {
+          "logEntries": 71,
+          "identifiedRequests": 71
+        }
+      },
+      "topLoggedPaths": [
+        [
+          "/Other/Expeditions/echoes-of-the-west-2026",
+          26
+        ],
+        [
+          "/Other/Expeditions/fiddlers-green-2026",
+          22
+        ],
+        [
+          "/Other/Expeditions/obv-wild-west-2026",
+          12
+        ],
+        [
+          "/Other/Expeditions",
+          11
+        ],
+        [
+          "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all",
+          9
+        ],
+        [
+          "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/all",
+          8
+        ],
+        [
+          "/Western-Wall-Art",
+          6
+        ],
+        [
+          "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/all",
+          6
+        ],
+        [
+          "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/all",
+          6
+        ],
+        [
+          "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all",
+          5
+        ],
+        [
+          "/internal/merchant-sketch/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-7rWrmHq",
+          5
+        ],
+        [
+          "/internal/merchant-sketch/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-tW6nVS9",
+          4
+        ],
+        [
+          "/internal/merchant-sketch/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-8JSFvtM",
+          4
+        ],
+        [
+          "/internal/merchant-sketch/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-zH8SD79",
+          4
+        ],
+        [
+          "/internal/merchant-sketch/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-364tqsH",
+          4
+        ],
+        [
+          "/internal/merchant-sketch/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-dsqgfVj",
+          4
+        ],
+        [
+          "/internal/merchant-sketch/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/i-Lj6wfwt",
+          4
+        ],
+        [
+          "/internal/merchant-sketch/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-8zkKqtg",
+          4
+        ],
+        [
+          "/internal/merchant-sketch/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland/i-fTtjrxB",
+          4
+        ],
+        [
+          "/internal/merchant-sketch/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color/i-qQHjwDz",
+          4
+        ]
+      ],
+      "levels": {
+        "INFO": 10546,
+        "ERROR": 36
+      },
+      "entryFields": [
+        "type",
+        "ts",
+        "level",
+        "request_id",
+        "netlify_request_id",
+        "message"
+      ],
+      "firstTimestamp": 1795925698237,
+      "lastTimestamp": 1796011938171
+    }
+  ]
+}

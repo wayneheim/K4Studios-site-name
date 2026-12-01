@@ -1,0 +1,176 @@
+{
+  "checkedAt": "2026-11-30T09:18:29.694Z",
+  "origin": "http://127.0.0.1:4344",
+  "mode": "loopback artifact and browser checks",
+  "hostedPageGets": 0,
+  "westernWallArtStatic": true,
+  "contentPreserved": true,
+  "rows": [
+    {
+      "route": "/Western-Wall-Art",
+      "status": 200,
+      "ttfbMs": 17,
+      "delivery": "static",
+      "cacheStatus": null,
+      "htmlSha256": "f625da6c44b7c89ff6a1f75beb021a57b110a5260df1e078f420c46be71ef149",
+      "artworkCards": 80,
+      "gridImages": 75
+    },
+    {
+      "route": "/cowboy-wall-art",
+      "status": 200,
+      "ttfbMs": 7,
+      "delivery": "static",
+      "cacheStatus": null,
+      "htmlSha256": "c9becbe887fa92a855d1ffa1ba9bc60b56c991627bea4c8d630ea3a72a26b040",
+      "artworkCards": 80,
+      "gridImages": 76
+    },
+    {
+      "route": "/WWII-Photography",
+      "status": 200,
+      "ttfbMs": 1,
+      "delivery": "static",
+      "cacheStatus": null,
+      "htmlSha256": "0b723312ce2dc980ed4a298b7a49e2f6c15f5921465d636acf92fa0e349bf19e",
+      "artworkCards": 96,
+      "gridImages": 90
+    },
+    {
+      "route": "/Western-Fine-Art",
+      "status": 200,
+      "ttfbMs": 4,
+      "delivery": "static",
+      "cacheStatus": null,
+      "htmlSha256": "3580997bbe1723fa09d7bfcaa3c9b8193d240ae8c4d3efe2ab963b72230df34b",
+      "artworkCards": 96,
+      "gridImages": 90
+    }
+  ],
+  "browserResults": [
+    {
+      "route": "/Western-Wall-Art",
+      "width": 390,
+      "dpr": 2,
+      "gridCount": 5,
+      "sampledImages": 8,
+      "slots": [
+        "s",
+        "m"
+      ],
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "existingWarnings": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "passed": true
+    },
+    {
+      "route": "/Western-Wall-Art",
+      "width": 1350,
+      "dpr": 2,
+      "gridCount": 5,
+      "sampledImages": 12,
+      "slots": [
+        "m"
+      ],
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "existingWarnings": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "passed": true
+    },
+    {
+      "route": "/cowboy-wall-art",
+      "width": 390,
+      "dpr": 2,
+      "gridCount": 4,
+      "sampledImages": 8,
+      "slots": [
+        "s"
+      ],
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "existingWarnings": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "passed": true
+    },
+    {
+      "route": "/cowboy-wall-art",
+      "width": 1350,
+      "dpr": 2,
+      "gridCount": 4,
+      "sampledImages": 4,
+      "slots": [
+        "m"
+      ],
+      "errors": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "existingWarnings": [
+        "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ],
+      "passed": true
+    },
+    {
+      "route": "/WWII-Photography",
+      "width": 390,
+      "dpr": 2,
+      "gridCount": 6,
+      "sampledImages": 8,
+      "slots": [
+        "m",
+        "s"
+      ],
+      "errors": [],
+      "existingWarnings": [],
+      "passed": true
+    },
+    {
+      "route": "/WWII-Photography",
+      "width": 1350,
+      "dpr": 2,
+      "gridCount": 6,
+      "sampledImages": 9,
+      "slots": [
+        "m"
+      ],
+      "errors": [],
+      "existingWarnings": [],
+      "passed": true
+    },
+    {
+      "route": "/Western-Fine-Art",
+      "width": 390,
+      "dpr": 2,
+      "gridCount": 6,
+      "sampledImages": 8,
+      "slots": [
+        "s",
+        "m"
+      ],
+      "errors": [],
+      "existingWarnings": [],
+      "passed": true
+    },
+    {
+      "route": "/Western-Fine-Art",
+      "width": 1350,
+      "dpr": 2,
+      "gridCount": 6,
+      "sampledImages": 8,
+      "slots": [
+        "m"
+      ],
+      "errors": [],
+      "existingWarnings": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

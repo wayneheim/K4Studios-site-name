@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-11-30T21:54:51.632Z",
+  "passed": true,
+  "ssrAllPage": true,
+  "ssrAllPageCache": "public, durable, max-age=86400, stale-while-revalidate=60",
+  "chapterDesktopNotes": true,
+  "externalRequestsBlocked": true
+}

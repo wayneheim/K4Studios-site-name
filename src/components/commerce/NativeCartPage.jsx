@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { ArrowLeft, Minus, Plus, ShieldCheck, ShoppingBag, Trash2 } from "lucide-react";
 import { normalizeImageSrc } from "../../utils/imageProxyCore.js";
 import {
+  emptyCart,
   formatCurrency,
   getCartCount,
   getCartSubtotal,
@@ -14,12 +15,13 @@ import { trackEvent } from "../../utils/analytics.ts";
 import ImageId from "./ImageId.jsx";
 
 export default function NativeCartPage() {
-  const [cart, setCart] = useState(() => loadCart());
+  const [cart, setCart] = useState(() => emptyCart());
   const [returnHref, setReturnHref] = useState("/Galleries");
   const [checkoutQuote, setCheckoutQuote] = useState(null);
 
   useEffect(() => {
     const initialCart = loadCart();
+    setCart(initialCart);
     if (initialCart.items.length) {
       trackEvent("native_cart_view", { pageType: "other", trigger: "cart_with_items", cartImageIds: initialCart.items.map(item => item.imageId) });
     }
@@ -100,8 +102,9 @@ export default function NativeCartPage() {
             <div className="mt-4 space-y-2 border-b border-stone-200 pb-4 text-sm">
               <div className="flex justify-between text-stone-600"><span>Print subtotal</span><span>{formatCurrency(subtotal)}</span></div>
               {checkoutQuote?.merchandiseDiscountCents > 0 && <div className="flex justify-between text-emerald-800"><span>Print discount</span><span>−{formatCurrency(checkoutQuote.merchandiseDiscountCents / 100)}</span></div>}
-              {checkoutQuote?.promotion && <p className="text-xs text-emerald-800">{checkoutQuote.promotion.name}{checkoutQuote.shippingDiscountCents > 0 ? ` · shipping savings ${formatCurrency(checkoutQuote.shippingDiscountCents / 100)}` : ""}</p>}
-              <div className="flex justify-between text-stone-500"><span>Shipping</span><span>{checkoutQuote ? formatCurrency(checkoutQuote.shippingCents / 100) : "Calculated at checkout"}</span></div>
+              {checkoutQuote?.combinedShippingDiscountCents > 0 && <div className="flex justify-between text-emerald-800"><span>Combined shipping discount (15%)</span><span>−{formatCurrency(checkoutQuote.combinedShippingDiscountCents / 100)}</span></div>}
+              {checkoutQuote?.promotion && <p className="text-xs text-emerald-800">{checkoutQuote.promotion.name}{checkoutQuote.promotion.shippingDiscountCents > 0 ? ` · shipping savings ${formatCurrency(checkoutQuote.promotion.shippingDiscountCents / 100)}` : ""}</p>}
+              <div className="flex justify-between text-stone-500"><span>Shipping</span><span>{checkoutQuote ? formatCurrency((checkoutQuote.shippingCents + (checkoutQuote.combinedShippingDiscountCents || 0)) / 100) : "Calculated at checkout"}</span></div>
               <div className="flex justify-between text-stone-500"><span>Applicable tax</span><span>{checkoutQuote ? formatCurrency(checkoutQuote.taxCents / 100) : "Calculated at checkout"}</span></div>
             </div>
             <div className="mt-4 flex items-center justify-between"><span className="font-semibold text-stone-700">{checkoutQuote ? "Order total" : "Current subtotal"}</span><span className="text-2xl font-semibold text-stone-900">{formatCurrency(checkoutQuote ? checkoutQuote.totalCents / 100 : subtotal)}</span></div>

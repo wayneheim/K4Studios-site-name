@@ -1,3 +1,11 @@
+/jumpbar/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/img/*
+  Cache-Control: public, max-age=0, must-revalidate
+  CDN-Cache-Control: no-store
+  Netlify-CDN-Cache-Control: no-store
+
 /og/*
   Content-Type: image/jpeg
   Cache-Control: public, max-age=31536000

@@ -1,0 +1,43 @@
+{
+  "id": "6b0cf600e3979e47476e9169",
+  "state": "ready",
+  "buildId": null,
+  "publishedAt": null,
+  "context": "branch-deploy",
+  "functions": [
+    "checkShowExists",
+    "contentClassificationRegistry",
+    "copyrightPackage",
+    "copyrightRegistry",
+    "deleteShowData",
+    "editionState",
+    "engrainedData",
+    "image-like",
+    "importGalleryItems",
+    "order-email",
+    "pdf-download",
+    "photoShootScraper",
+    "pricingConfig",
+    "purgeGalleryCache",
+    "saveGalleryBackup",
+    "saveShowData",
+    "seriesRegistry",
+    "share-notify",
+    "smart-404-lookup",
+    "smart-404",
+    "updateArchive",
+    "updateGalleryItem",
+    "updateGalleryOrder",
+    "updateThemes",
+    "uploadToR2",
+    "visualIndex",
+    "ssr"
+  ],
+  "summary": [
+    "1 new file uploaded",
+    "201 redirect rules processed",
+    "11 header rules processed",
+    "27 functions deployed",
+    "1 edge function deployed"
+  ]
+}

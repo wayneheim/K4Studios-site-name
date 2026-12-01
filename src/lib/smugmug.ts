@@ -52,7 +52,11 @@ function relatedUri(value: SmugMugRelatedUri) {
 }
 
 function requireApiKey() {
-  const apiKey = import.meta.env.SMUGMUG_API_KEY?.trim();
+  // Prebuilt deployments do not inherit Netlify's build environment. Read the
+  // server's function environment at request time, with the local Astro value
+  // as a development fallback. This module is used only by server routes.
+  const apiKey = (typeof process !== 'undefined' ? process.env.SMUGMUG_API_KEY?.trim() : '')
+    || import.meta.env.SMUGMUG_API_KEY?.trim();
 
   if (!apiKey) {
     throw new Error("SMUGMUG_API_KEY is missing from the server environment.");

@@ -22,6 +22,12 @@
 # POSTing into the local 404 handler.
 ##############################
 [[redirects]]
+from = "/__k4img/view"
+to = "https://k4-image-proxy.wayneheim.workers.dev/__k4img/view"
+status = 200
+force = true
+
+[[redirects]]
 from = "/__k4e"
 to = "https://k4-analytics.wayneheim.workers.dev/__k4e"
 status = 200
@@ -418,18 +424,6 @@ status = 301
 force = true
 
 [[redirects]]
-from = "/Other/*/i-:id"
-to = "/.netlify/functions/smart-404?id=:id&path=/Other/:splat/i-:id"
-status = 404
-force = true
-
-[[redirects]]
-from = "/Other/*/i-:id/A"
-to = "/.netlify/functions/smart-404?id=:id&path=/Other/:splat/i-:id/A"
-status = 404
-force = true
-
-[[redirects]]
 from = "/Other/Photo-Shoots"
 to = "/410.html"
 status = 410
@@ -604,6 +598,12 @@ for = "/*"
   [headers.values]
   Cache-Control = "public, max-age=3600, must-revalidate"
 
+# Content-hashed navigation icons override the global HTML fallback.
+[[headers]]
+for = "/jumpbar/*"
+  [headers.values]
+  Cache-Control = "public, max-age=31536000, immutable"
+
 
 ##############################
 # ✅ Legacy & Backup Path Fixes (Add-on)
@@ -706,13 +706,6 @@ status = 301
 force = true
 
 # --- Old Photography-Galleries structure ---
-[[redirects]]
-from = "/Photography-Galleries/*/i-:id"
-to = "/.netlify/functions/smart-404?id=:id&path=/Photography-Galleries/:splat/i-:id"
-status = 404
-force = true
-
-# --- Retired photoshoot/service archive ---
 [[redirects]]
 from = "/Photoshootsandevents/*"
 to = "/410.html"
@@ -847,6 +840,19 @@ force = true
   node_bundler = "esbuild"
   external_node_modules = ["archiver"]
 
+[functions.pricingConfig]
+  included_files = ["src/data/pricingConfig.json"]
+
+[[headers]]
+  for = "/data/engrainedData.json"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, must-revalidate"
+
+[[headers]]
+  for = "/expedition-refresh.v1.js"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, must-revalidate"
+
 [[edge_functions]]
   function = "smart-404-edge"
   path = "/Galleries/*"
@@ -862,6 +868,10 @@ force = true
 [[edge_functions]]
   function = "smart-404-edge"
   path = "/Photography-Galleries/*"
+
+[[edge_functions]]
+  function = "smart-404-edge"
+  path = "/internal/merchant-sketch*"
 
 # TEMPORARILY DISABLED - testing SSR breakage
 # [[edge_functions]]

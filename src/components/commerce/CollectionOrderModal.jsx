@@ -515,7 +515,7 @@ export default function CollectionOrderModal({
               </div>
             )}
 
-            <p className="mt-5 text-center text-[11px] leading-relaxed text-stone-500">Listed dimensions indicate the maximum image dimension. Shipping and applicable tax are calculated during secure checkout.</p>
+            <p className="mt-5 text-center text-[11px] leading-relaxed text-stone-500">Images scale proportionately to fit within the listed dimensions, preserving their original aspect ratio without cropping. Shipping and applicable tax are calculated during secure checkout.</p>
           </div>
         ) : (
           <div className="p-4 sm:p-5">

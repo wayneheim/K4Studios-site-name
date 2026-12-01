@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-11-30T22:08:56.926Z",
+  "origin": "https://www.k4studios.com",
+  "passed": true,
+  "rows": [
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026",
+      "status": 200,
+      "galleryConnected": true,
+      "missingKey": false,
+      "photoCards": 24
+    },
+    {
+      "route": "/Other/Expeditions/fiddlers-green-2026",
+      "status": 200,
+      "galleryConnected": true,
+      "missingKey": false,
+      "photoCards": 24
+    },
+    {
+      "route": "/Other/Expeditions/obv-wild-west-2026",
+      "status": 200,
+      "galleryConnected": true,
+      "missingKey": false,
+      "photoCards": 24
+    }
+  ]
+}

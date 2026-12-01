@@ -5,6 +5,8 @@
  * when SSR/build code needs semantic filenames.
  */
 
+import { selectImageDeliveryUrl } from './imageDelivery.js';
+
 const VALID_SIZES = ['s', 'm', 'l', 'xl', 'src'];
 
 const configuredImageBase = import.meta.env?.PUBLIC_IMAGE_PROXY_ORIGIN;
@@ -30,11 +32,13 @@ export function extractImageId(url) {
 export function getProxySrc(imageId, size = 'm') {
   if (!imageId) return '';
   const safeSize = VALID_SIZES.includes(size) ? size : 'm';
-  return `${IMAGE_BASE}/img/${imageId}/${safeSize}.jpg`;
+  return selectImageDeliveryUrl(imageId, safeSize, `${IMAGE_BASE}/img/${imageId}/${safeSize}.jpg`);
 }
 
 export function getLegacyImageUrl(imageId, size = 'm') {
-  return getProxySrc(imageId, size);
+  if (!imageId) return '';
+  const safeSize = VALID_SIZES.includes(size) ? size : 'm';
+  return `${IMAGE_BASE}/img/${imageId}/${safeSize}.jpg`;
 }
 
 export function normalizeImageSrc(src, size = 'm') {

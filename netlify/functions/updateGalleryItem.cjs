@@ -372,3 +372,6 @@ exports.handler = async (event) => {
     return { statusCode: 500, body: String((err && err.stack) || err) };
   }
 };
+
+// Separate browsing, visitor actions, and administrative/transaction usage.
+exports.handler = require("../lib/function-budget.cjs").withFunctionBudget("updateGalleryItem", exports.handler);

@@ -4,6 +4,7 @@ export const SHIPPING_PRODUCT_KEYS = Object.freeze([
   "sketch-5x7-pearl",
   "foundation-8x10-pearl",
   "foundation-11x14-lustre",
+  "chronicle-11x17-cotton-rag",
   "chronicle-16x20-cotton-rag",
   "chronicle-20x24-cotton-rag",
   "legend-30x40-cotton-rag",
@@ -23,7 +24,9 @@ function validateCents(value, label) {
 export function validateShippingRates(rates) {
   const productRatesCents = Object.fromEntries(SHIPPING_PRODUCT_KEYS.map((key) => [
     key,
-    validateCents(rates?.productRatesCents?.[key], `Shipping rate for ${key}`),
+    // Existing rate sets predate 11x17; use the current smaller Chronicle rate
+    // until its own rate is saved in commerce admin.
+    validateCents(rates?.productRatesCents?.[key] ?? (key === "chronicle-11x17-cotton-rag" ? rates?.productRatesCents?.["chronicle-16x20-cotton-rag"] : undefined), `Shipping rate for ${key}`),
   ]));
   const engrainedBandsCents = Object.fromEntries(ENTRAINED_BAND_KEYS.map((key) => [
     key,

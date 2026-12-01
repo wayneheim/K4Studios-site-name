@@ -34,32 +34,24 @@ export function getSeriesPricingList(seriesKey, pricingData, excludeSizes = null
   }));
 }
 
-// Fetch runtime config (pricing + all copy) from server or static fallback
+// Public reads use the published static configuration. Admin saves retain
+// their separate POST endpoint; browsing must never probe a function first.
 export async function fetchPricingConfig() {
-  // Try Netlify function first (works for local dev and writes)
-  try {
-    const res = await fetch("/.netlify/functions/pricingConfig", { cache: "no-store" });
-    if (res.ok) {
-      const data = await res.json();
-      // Check if we actually got useful data (not just empty defaults)
-      if (data.infoCopy || data.cardCopy || (data.pricing && Object.keys(data.pricing).length > 0)) {
-        return {
-          pricing: data.pricing || null,
-          descriptions: data.descriptions || null,
-          cardCopy: data.cardCopy || null,
-          infoCopy: data.infoCopy || null,
-        };
-      }
-      // Function returned empty data, fall through to static file
-      console.warn("[seriesDefinitions] Function returned empty data, trying static fallback");
+  // Wayne's standing admin exception: tools read live state when opened.
+  const admin = typeof window !== 'undefined' && /^\/admin(?:\/|$)/i.test(window.location.pathname);
+  if (admin) {
+    try {
+      const response = await fetch('/.netlify/functions/pricingConfig', { cache: 'no-store' });
+      if (!response.ok) throw new Error('Live admin pricing is unavailable');
+      const data = await response.json();
+      return { pricing:data.pricing || null, descriptions:data.descriptions || null, cardCopy:data.cardCopy || null, infoCopy:data.infoCopy || null };
+    } catch (error) {
+      console.error('[seriesDefinitions] Live admin pricing could not be loaded:', error);
+      return { pricing:null, descriptions:null, cardCopy:null, infoCopy:null };
     }
-  } catch (err) {
-    console.warn("[seriesDefinitions] Function failed, trying static fallback:", err.message);
   }
-
-  // Fallback to static file (works in production)
   try {
-    const res = await fetch("/pricingConfig.json", { cache: "no-store" });
+    const res = await fetch("/pricingConfig.json");
     if (res.ok) {
       const data = await res.json();
       return {
@@ -70,7 +62,7 @@ export async function fetchPricingConfig() {
       };
     }
   } catch (err) {
-    console.error("[seriesDefinitions] Static fallback also failed:", err);
+    console.error("[seriesDefinitions] Static pricing could not be loaded:", err);
   }
 
   return { pricing: null, descriptions: null, cardCopy: null, infoCopy: null };

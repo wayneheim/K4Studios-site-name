@@ -1,0 +1,290 @@
+{
+  "checkedAt": "2026-11-30T04:34:30.600Z",
+  "timeZone": "America/New_York",
+  "localEvents": [
+    {
+      "event": "Local owner OAuth helper started",
+      "time": "2026-11-29T20:43:06-05:00"
+    },
+    {
+      "event": "50% email (Wayne supplied)",
+      "time": "2026-11-29T20:46:00-05:00"
+    },
+    {
+      "event": "First saved owner API/pixel snapshot",
+      "time": "2026-11-29T20:51:11-05:00"
+    },
+    {
+      "event": "Second source-replacement snapshot",
+      "time": "2026-11-29T21:04:19-05:00"
+    },
+    {
+      "event": "75% email (Wayne supplied)",
+      "time": "2026-11-29T21:35:00-05:00"
+    },
+    {
+      "event": "Initial image batch started (local log creation)",
+      "time": "2026-11-29T21:35:50-05:00"
+    },
+    {
+      "event": "Five-size batch started (local log creation)",
+      "time": "2026-11-29T21:41:28-05:00"
+    },
+    {
+      "event": "Netlify preview local build started",
+      "time": "2026-11-29T22:51:15-05:00"
+    }
+  ],
+  "netlifyDeploys": [
+    {
+      "id": "6b0cf600e3979e47476e9169",
+      "createdAt": "2026-11-30T04:05:20.083Z",
+      "publishedAt": null,
+      "context": "branch-deploy",
+      "state": "ready",
+      "branch": "image-r2-test-20261129",
+      "title": "R2 image preview - include isolated SSR and edge artifacts",
+      "buildId": null
+    },
+    {
+      "id": "6b0cf471c13484b83e2fdbcb",
+      "createdAt": "2026-11-30T03:58:41.110Z",
+      "publishedAt": null,
+      "context": "branch-deploy",
+      "state": "ready",
+      "branch": "image-r2-test-20261129",
+      "title": "R2 image delivery testing - local prebuilt draft",
+      "buildId": null
+    },
+    {
+      "id": "6b0bc354638569c7b3679d9d",
+      "createdAt": "2026-11-29T06:16:52.390Z",
+      "publishedAt": "2026-11-29T06:18:33.798Z",
+      "context": "production",
+      "state": "ready",
+      "branch": "main",
+      "title": null,
+      "buildId": null
+    },
+    {
+      "id": "6b0bb9b8811889fd0b8997da",
+      "createdAt": "2026-11-29T05:35:52.784Z",
+      "publishedAt": "2026-11-29T05:37:41.071Z",
+      "context": "production",
+      "state": "ready",
+      "branch": "main",
+      "title": null,
+      "buildId": null
+    },
+    {
+      "id": "6b078562f85fefbc069875e0",
+      "createdAt": "2026-11-26T01:03:30.030Z",
+      "publishedAt": "2026-11-26T01:04:03.076Z",
+      "context": "production",
+      "state": "ready",
+      "branch": "main",
+      "title": "STORY book page complete local build; mobile menu stacking correction",
+      "buildId": null
+    },
+    {
+      "id": "6b0783c5b8591b74110fd7f7",
+      "createdAt": "2026-11-26T00:56:37.768Z",
+      "publishedAt": "2026-11-26T00:58:28.706Z",
+      "context": "production",
+      "state": "ready",
+      "branch": "main",
+      "title": "Publish STORY book page with shared header/footer and collections jump bar; complete local build",
+      "buildId": null
+    },
+    {
+      "id": "6b0639c76f82c2ec908cee9b",
+      "createdAt": "2026-11-25T01:28:39.835Z",
+      "publishedAt": "2026-11-25T01:30:26.271Z",
+      "context": "production",
+      "state": "ready",
+      "branch": "main",
+      "title": "Expedition menu accent; local build and cart verification",
+      "buildId": null
+    },
+    {
+      "id": "6b0636d646e79808655b0242",
+      "createdAt": "2026-11-25T01:16:06.921Z",
+      "publishedAt": "2026-11-25T01:16:48.626Z",
+      "context": "deploy-preview",
+      "state": "ready",
+      "branch": "main",
+      "title": "Combined shipping discount checkout display",
+      "buildId": null
+    },
+    {
+      "id": "6b063643b3d854747db81f57",
+      "createdAt": "2026-11-25T01:13:39.291Z",
+      "publishedAt": null,
+      "context": "deploy-preview",
+      "state": "ready",
+      "branch": "main",
+      "title": "Combined shipping discount checkout display",
+      "buildId": null
+    },
+    {
+      "id": "6b062e79a33f817fe9e8bf1d",
+      "createdAt": "2026-11-25T00:40:25.879Z",
+      "publishedAt": "2026-11-25T00:41:57.693Z",
+      "context": "deploy-preview",
+      "state": "ready",
+      "branch": "main",
+      "title": "Restore missing Expedition ordering assets without build",
+      "buildId": null
+    },
+    {
+      "id": "6b053c984b347e1105f43000",
+      "createdAt": "2026-11-24T07:28:24.860Z",
+      "publishedAt": "2026-11-24T07:28:44.770Z",
+      "context": "deploy-preview",
+      "state": "ready",
+      "branch": "main",
+      "title": "Collector field note contextual links and definitions",
+      "buildId": null
+    },
+    {
+      "id": "6b053bd89bf15991436d7706",
+      "createdAt": "2026-11-24T07:25:12.143Z",
+      "publishedAt": "2026-11-24T07:25:47.238Z",
+      "context": "deploy-preview",
+      "state": "ready",
+      "branch": "main",
+      "title": "Decor field note November 24 prebuilt revision",
+      "buildId": null
+    },
+    {
+      "id": "6b04fa8209c3cd50c6a43581",
+      "createdAt": "2026-11-24T02:46:26.733Z",
+      "publishedAt": "2026-11-24T02:47:47.755Z",
+      "context": "deploy-preview",
+      "state": "ready",
+      "branch": "main",
+      "title": "Decor field note final prebuilt",
+      "buildId": null
+    },
+    {
+      "id": "6b04f9932fd4085b122c79cf",
+      "createdAt": "2026-11-24T02:42:27.498Z",
+      "publishedAt": null,
+      "context": "deploy-preview",
+      "state": "ready",
+      "branch": "main",
+      "title": "Decor field note verified prebuilt",
+      "buildId": null
+    },
+    {
+      "id": "6b04f76b5689de83ba2fd820",
+      "createdAt": "2026-11-24T02:33:15.647Z",
+      "publishedAt": null,
+      "context": "production",
+      "state": "prepared",
+      "branch": "main",
+      "title": "Decor field note prebuilt body only",
+      "buildId": null
+    },
+    {
+      "id": "6b04f52607e28c616cc35be3",
+      "createdAt": "2026-11-24T02:23:34.249Z",
+      "publishedAt": null,
+      "context": "deploy-preview",
+      "state": "uploading",
+      "branch": "main",
+      "title": "Decor field note: Wayne revised body only",
+      "buildId": null
+    },
+    {
+      "id": "6b04f51aebdd3c26be3d5d1a",
+      "createdAt": "2026-11-24T02:23:22.011Z",
+      "publishedAt": null,
+      "context": "deploy-preview",
+      "state": "error",
+      "branch": "main",
+      "title": "Decor field note: Wayne revised body only",
+      "buildId": null
+    },
+    {
+      "id": "6b04cbd0b1ea802ab3e56f9c",
+      "createdAt": "2026-11-23T23:27:12.138Z",
+      "publishedAt": "2026-11-23T23:30:49.805Z",
+      "context": "production",
+      "state": "ready",
+      "branch": "main",
+      "title": "Update edition size pools, OIM tracking, and pictorialist copy",
+      "buildId": "6b04cbd0b1ea802ab3e56f9a"
+    },
+    {
+      "id": "6b04b2f52a4c5eb2bd91a2b6",
+      "createdAt": "2026-11-23T21:41:09.683Z",
+      "publishedAt": "2026-11-23T22:31:22.472Z",
+      "context": "deploy-preview",
+      "state": "ready",
+      "branch": "main",
+      "title": null,
+      "buildId": null
+    },
+    {
+      "id": "6b04b0ea758a7d276516d0ad",
+      "createdAt": "2026-11-23T21:32:26.129Z",
+      "publishedAt": null,
+      "context": "deploy-preview",
+      "state": "ready",
+      "branch": "main",
+      "title": null,
+      "buildId": null
+    },
+    {
+      "id": "6b04af8a88c98ecd1d34b691",
+      "createdAt": "2026-11-23T21:26:34.483Z",
+      "publishedAt": null,
+      "context": "deploy-preview",
+      "state": "ready",
+      "branch": "main",
+      "title": null,
+      "buildId": null
+    },
+    {
+      "id": "6b04af28c87afbfc5dea1f2e",
+      "createdAt": "2026-11-23T21:24:56.393Z",
+      "publishedAt": null,
+      "context": "deploy-preview",
+      "state": "error",
+      "branch": "main",
+      "title": null,
+      "buildId": null
+    },
+    {
+      "id": "6b049ad06179ca66f2cd923c",
+      "createdAt": "2026-11-23T19:58:08.628Z",
+      "publishedAt": "2026-11-23T20:02:16.101Z",
+      "context": "production",
+      "state": "ready",
+      "branch": "main",
+      "title": "Increase red OIM grid CTA weight",
+      "buildId": "6b049ad06179ca66f2cd923a"
+    },
+    {
+      "id": "6b0499805017713352a227e7",
+      "createdAt": "2026-11-23T19:52:32.199Z",
+      "publishedAt": "2026-11-23T19:57:26.161Z",
+      "context": "production",
+      "state": "ready",
+      "branch": "main",
+      "title": "Add shared OIM-1 definition footnote below marked grids",
+      "buildId": "6b0499805017713352a227e5"
+    },
+    {
+      "id": "6b04986bc639452f5d52d519",
+      "createdAt": "2026-11-23T19:47:55.951Z",
+      "publishedAt": "2026-11-23T19:53:30.680Z",
+      "context": "production",
+      "state": "ready",
+      "branch": "main",
+      "title": "Soften OIM-1 caption and emphasize grid CTA",
+      "buildId": "6b04986bc639452f5d52d517"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-01T04:20:04.145Z",
+  "passed": true,
+  "mode": "offline loopback and synthetic new-photo fixtures; not the timed SmugMug upload acceptance test",
+  "initialPhotos": 247,
+  "fixturePhotos": 265,
+  "lightboxNavigation": true,
+  "activeDialogRefreshDeferred": true,
+  "openPageUpdatesAfterDialogCloses": true,
+  "paginationGrows": true,
+  "orderOptions": 5,
+  "hostedFunctionInvocations": 0,
+  "externalRequestsFulfilledLocally": 57
+}

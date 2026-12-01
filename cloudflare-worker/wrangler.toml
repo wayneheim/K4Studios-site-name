@@ -18,6 +18,10 @@ service = "k4-analytics"
 [vars]
 ANALYTICS_ENABLED = "true"
 IMAGE_VERIFIED_BOT_BYPASS = "true"
+IMAGE_R2_ENABLED = "true"
+IMAGE_R2_X2_ENABLED = "false"
+IMAGE_ACQUISITION_ENABLED = "true"
+IMAGE_VIEW_ORIGINS = "https://www.k4studios.com"
 # MANIFEST_CACHE_TTL = "3600"
 
 # D1 Database for analytics
@@ -25,6 +29,10 @@ IMAGE_VERIFIED_BOT_BYPASS = "true"
 binding = "DB"
 database_name = "k4-analytics"
 database_id = "f2c159b0-b0f1-4056-934c-90e9b8a92e14"
+
+[[r2_buckets]]
+binding = "IMAGE_REGISTRY"
+bucket_name = "k4-images"
 
 # Development settings
 [dev]
@@ -43,6 +51,10 @@ port = 8787
 [env.production.vars]
 ANALYTICS_ENABLED = "true"
 IMAGE_VERIFIED_BOT_BYPASS = "true"
+IMAGE_R2_ENABLED = "true"
+IMAGE_R2_X2_ENABLED = "false"
+IMAGE_ACQUISITION_ENABLED = "true"
+IMAGE_VIEW_ORIGINS = "https://www.k4studios.com"
 
 [[env.production.services]]
 binding = "ANALYTICS"
@@ -52,3 +64,7 @@ service = "k4-analytics"
 binding = "DB"
 database_name = "k4-analytics"
 database_id = "f2c159b0-b0f1-4056-934c-90e9b8a92e14"
+
+[[env.production.r2_buckets]]
+binding = "IMAGE_REGISTRY"
+bucket_name = "k4-images"

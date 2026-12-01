@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-30T22:47:21.297Z",
+  "passed": true,
+  "versions": [
+    {
+      "version_id": "8c3f40f1-c2ee-4a60-9ac1-8a5430bf0ea0",
+      "percentage": 100
+    }
+  ],
+  "heldImage": {
+    "imageId": "i-zncBGq4",
+    "reason": "Source derivative is watermarked",
+    "gallery": "Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+    "galleryLabel": "Painterly-Fine-Art-Photography / Landscapes / By-Location / West / Gallery",
+    "imageUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-zncBGq4"
+  },
+  "protectedRetryRoute": true,
+  "noScansQueued": true,
+  "noReviewChanges": true,
+  "netlifyBuildTriggered": false,
+  "rows": [
+    {
+      "name": "desktop",
+      "passed": true,
+      "redButton": true,
+      "heldImageIdentified": true,
+      "singleImageAction": true,
+      "historyCollapsed": true,
+      "dimensions": {
+        "width": 840,
+        "scroll": 838,
+        "client": 838
+      }
+    },
+    {
+      "name": "mobile",
+      "passed": true,
+      "redButton": true,
+      "heldImageIdentified": true,
+      "singleImageAction": true,
+      "historyCollapsed": true,
+      "dimensions": {
+        "width": 362,
+        "scroll": 360,
+        "client": 360
+      }
+    }
+  ]
+}

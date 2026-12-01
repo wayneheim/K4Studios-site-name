@@ -159,3 +159,18 @@ test('local commerce credential is protected by Windows DPAPI',{skip:process.pla
   assert.equal(protectedValue.includes(token),false);
   assert.equal(protectCommerceCredential(protectedValue,true),token);
 });
+
+test('Expedition controls require EditorPro login and keep the refresh credential off the client',async()=>{
+ const token='fixture-refresh-token',calls=[];
+ const service=http.createServer(async(req,res)=>{let body='';for await(const chunk of req)body+=chunk;calls.push({path:req.url,authorization:req.headers.authorization,body});res.setHeader('Content-Type','application/json');res.end(JSON.stringify({galleries:{},saved:true}));});service.listen(0,'127.0.0.1');await once(service,'listening');
+ const gateway=createEditorGateway({password,hostname,expeditionToken:token,expeditionOrigin:`http://127.0.0.1:${service.address().port}`});gateway.listen(0,'127.0.0.1');await once(gateway,'listening');const origin=`http://127.0.0.1:${gateway.address().port}`;
+ try{
+  assert.equal((await fetch(origin+'/_editorpro/expeditions/admin/status')).status,401);
+  const login=await fetch(origin+'/_editorpro/login',{method:'POST',redirect:'manual',headers:{origin,'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({password})});const cookie=login.headers.get('set-cookie').split(';')[0];
+  const page=await fetch(origin+'/admin/expedition-refresh',{headers:{cookie}});assert.equal(page.status,200);const html=await page.text();assert.ok(html.includes('Refresh now'));assert.ok(!html.includes(token));
+  const status=await fetch(origin+'/_editorpro/expeditions/admin/status',{headers:{cookie}});assert.equal(status.status,200);assert.equal(calls[0].authorization,'Bearer '+token);assert.ok(!(await status.text()).includes(token));
+  const refresh=await fetch(origin+'/_editorpro/expeditions/admin/refresh',{method:'POST',headers:{cookie,origin,'Content-Type':'application/json'},body:JSON.stringify({slug:'test'})});assert.equal(refresh.status,200);assert.equal(JSON.parse(calls[1].body).slug,'test');
+  assert.equal((await fetch(origin+'/_editorpro/expeditions/admin/templates',{method:'POST',headers:{cookie,origin}})).status,404);
+  assert.equal((await fetch(origin+'/_editorpro/expeditions/admin/policy',{method:'POST',headers:{cookie,origin:'https://wrong.example'},body:'{}'})).status,403);assert.equal(calls.length,2);
+ }finally{gateway.closeAllConnections();gateway.close();service.closeAllConnections();service.close();}
+});

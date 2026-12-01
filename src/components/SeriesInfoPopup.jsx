@@ -140,7 +140,7 @@ export default function SeriesInfoPopup({ isOpen, onClose, scrollToSeries = null
                     </p>
                     {def.editionLimits && <details className="text-sm text-stone-600 mb-3">
                       <summary title={getEditionSummary(seriesKey).tooltip}>{SIZE_EDITION_LABEL} · {getEditionSummary(seriesKey).shorthand}</summary>
-                      <p>When both sizes are offered: {getEditionSummary(seriesKey).disclosure} When only one size is offered, its limit stays the same and only that size’s AP is reserved.</p>
+                      <p>When all sizes are offered: {getEditionSummary(seriesKey).disclosure} Totals include only the sizes offered for an artwork, with one AP per offered size.</p>
                     </details>}
 
                     {/* Series Description */}

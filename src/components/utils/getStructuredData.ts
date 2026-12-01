@@ -1,7 +1,9 @@
 // src/components/utils/getStructuredData.ts
 import { getSemanticImageUrl, USE_SEMANTIC_IMAGE_URLS } from "../../utils/imageProxy.js";
 import { themes } from "../../data/themes/themes.mjs";
+import { getThemeGalleryPath, themeMatchesGallery } from "../../utils/themeLinks.mjs";
 import { getK4MerchantReturnPolicy, getSketchOfferShippingDetails, resolveImageCommerce } from "../../data/commerceResolver.js";
+import { buildSelectedMerchantProduct } from "../../utils/merchantVariantSchema.js";
 import { siteNav } from "../../data/siteNav.ts";
 
 // Helper to convert image to proxy URL (never expose SmugMug URLs in structured data)
@@ -667,7 +669,7 @@ export function getStructuredData({
     if (data.width) obj.width = data.width;
     if (data.height) obj.height = data.height;
 
-    const printProduct = buildSketchProductNode(data, proxyUrl) || buildLimitedPrintProductNode(data, proxyUrl);
+    const printProduct = buildSelectedMerchantProduct(data, proxyUrl) || buildSketchProductNode(data, proxyUrl) || buildLimitedPrintProductNode(data, proxyUrl);
 
     if (!printProduct) {
       return stringifySchema(obj);
@@ -1051,21 +1053,7 @@ export function getFAQPageStructuredData(items: FAQItem[] = [], pageUrl?: string
 export function getThemeItemListStructuredData(galleryKey: string, name = "Gallery Themes", pageUrl = galleryKey): string {
   if (!galleryKey) return "";
 
-  const normalizedKey = galleryKey
-    .toLowerCase()
-    .replace(/\\/g, "/")
-    .replace(/^\/galleries\//i, "")
-    .replace(/\/$/, "");
-
-  const galleryThemes = themes.filter((theme: any) => {
-    if (theme.visible === false || !theme.dataset) return false;
-    const normalizedDataset = theme.dataset
-      .toLowerCase()
-      .replace(/\\/g, "/")
-      .replace(/^src\/data\/galleries\//i, "")
-      .replace(/\.mjs$/i, "");
-    return normalizedDataset.includes(normalizedKey) || normalizedKey.includes(normalizedDataset);
-  });
+  const galleryThemes = themes.filter((theme: any) => themeMatchesGallery(theme, galleryKey));
 
   if (!galleryThemes.length) return "";
 
@@ -1077,10 +1065,7 @@ export function getThemeItemListStructuredData(galleryKey: string, name = "Galle
     description: "Curated visual themes available in this One-Image Movie gallery.",
     numberOfItems: galleryThemes.length,
     itemListElement: galleryThemes.map((theme: any, index: number) => {
-      const datasetPath = theme.dataset
-        .replace(/^src\/data\/Galleries\//, "/Galleries/")
-        .replace(/^src\/data\/Other\//, "/Other/")
-        .replace(/\.mjs$/, "");
+      const datasetPath = getThemeGalleryPath(theme);
       return {
         "@type": "ListItem",
         position: index + 1,

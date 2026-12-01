@@ -1,3 +1,4 @@
+import functionBudget from "../lib/function-budget.cjs";
 import crypto from "node:crypto";
 import nodemailer from "nodemailer";
 
@@ -278,7 +279,7 @@ https://www.k4studios.com/admin/commerce
 Do not fulfill an order marked on hold until the PayPal event has been reviewed.`;
 }
 
-export async function handler(event) {
+async function handlerImplementation(event) {
   if (event.httpMethod !== "POST") return response(405, { error: "Method not allowed." });
   const signingSecrets = [
     process.env.ORDER_EMAIL_SHARED_SECRET,
@@ -360,3 +361,5 @@ export async function handler(event) {
   });
 }
 
+
+export const handler = functionBudget.withFunctionBudget("order-email", handlerImplementation);
