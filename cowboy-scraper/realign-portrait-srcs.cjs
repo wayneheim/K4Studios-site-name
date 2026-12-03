@@ -13,7 +13,7 @@ const match = fileRaw.match(/export const galleryData = (\[.*\]);/s);
 if (!match) throw new Error('galleryData array not found');
 const galleryData = JSON.parse(match[1]);
 
-const fieldsToAlign = ["src", "srcXL", "srcL", "srcM", "srcS", "srcOriginal"];
+const fieldsToAlign = ["src", "srcXL", "srcX2", "srcL", "srcM", "srcS", "srcOriginal"];
 const idMap = {};
 for (const rec of galleryData) {
   if (rec.id) idMap[rec.id] = rec;

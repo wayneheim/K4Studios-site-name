@@ -22,6 +22,7 @@ function toDirectImage(entry, galleryPath) {
     srcM,
     srcL,
     srcXL,
+    srcX2,
     srcOriginal,
     image,
     imageUrl,

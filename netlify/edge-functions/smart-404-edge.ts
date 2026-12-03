@@ -1,6 +1,8 @@
 type ImageIdMap = Record<string, string[] | string>;
 import collectionViews from './_shared/collectionStaticViews.generated.js';
 import expeditionPages from './_shared/expeditionStaticPages.generated.js';
+import expeditionRegistry from '../../src/data/Other/Expeditions/registry.json' with {type:'json'};
+const buildOnlyExpeditions=new Set(expeditionRegistry.filter(expedition=>expedition.refreshIntegration==='pending').map(expedition=>expedition.slug));
 
 type ExpeditionRevision = {revision:string;pages:Record<string,number>;galleries?:Record<string,string>};
 let expeditionRevision: ExpeditionRevision | null = null;
@@ -237,7 +239,10 @@ export default async function smart404Edge(request: Request, context: { next: ()
     return response||new Response('Temporarily unavailable',{status:503,headers:{'Cache-Control':'no-store'}});
   }
   const livePath = pathname.match(/^\/Other\/Expeditions(?:\/([^/]+)(?:\/pages\/(\d+))?)?$/);
-  if (livePath && !['echoes-api-test'].includes(livePath[1])) {
+  // New conversions remain on saved build HTML until refresh integration is
+  // separately approved. Show their cards on the saved index as well.
+  if (livePath && !['echoes-api-test'].includes(livePath[1])
+    && !(livePath[1] ? buildOnlyExpeditions.has(livePath[1]) : buildOnlyExpeditions.size>0)) {
     const revision = await getExpeditionRevision();
     if (revision) {
       const slug = livePath[1];

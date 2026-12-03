@@ -9,6 +9,7 @@ import { parseArgs } from 'node:util';
 import { createPageSpecificSourceResolver, isExcludedSitemapSource } from './lib/page-specific-sitemap-sources.mjs';
 import { createFileTimestampReader } from './lib/sitemap-file-timestamps.mjs';
 import { applyPublishedLastmodFloor } from './lib/sitemap-lastmod-floors.mjs';
+import { expeditionSitemapRoutes } from './lib/expedition-sitemap-routes.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -39,7 +40,7 @@ const DOORWAY_REGISTRY_FILE = path.resolve(__dirname, '..', 'src', 'data', 'door
 const COMMERCIAL_INTENT_DOORWAY_FILE = path.resolve(__dirname, '..', 'src', 'data', 'doorway', 'commercialIntentPages.ts');
 const SITE_NAV_FILE = path.resolve(__dirname, '..', 'src', 'data', 'siteNav.js');
 const VIDEO_REGISTRY_FILE = path.resolve(__dirname, '..', 'src', 'data', 'videos', 'videoRegistry.ts');
-const EXPEDITIONS_REGISTRY_FILE = path.resolve(__dirname, '..', 'src', 'data', 'Other', 'Expeditions', 'shoots.ts');
+const EXPEDITIONS_REGISTRY_FILE = path.resolve(__dirname, '..', 'src', 'data', 'Other', 'Expeditions', 'registry.json');
 const DYNAMIC_ALL_ROUTE_FILE = path.resolve(__dirname, '..', 'src', 'pages', '[...gallery]', 'all.astro');
 
 const GHOST_IMAGE_ID = 'i-k4studios';
@@ -142,18 +143,9 @@ const EXCLUDE_PATTERNS = [
 
 async function loadDynamicExpeditionRoutes() {
   try {
-    const source = await readFile(EXPEDITIONS_REGISTRY_FILE, 'utf8');
-    const lastmod = undefined; // Registry enumerates URLs; the final pass attributes dates.
-    const slugs = [...source.matchAll(/\bslug:\s*["']([^"']+)["']/g)]
-      .map((match) => match[1]?.trim())
-      .filter(Boolean);
-
-    return [...new Set(slugs)].map((slug) => ({
-      loc: `${SITE_URL}/Other/Expeditions/${slug}`,
-      lastmod,
-      changefreq: 'weekly',
-      priority: 0.6,
-    }));
+    const registry = JSON.parse(await readFile(EXPEDITIONS_REGISTRY_FILE, 'utf8'));
+    // Registry enumerates URLs; the final pass attributes page-specific dates.
+    return expeditionSitemapRoutes(registry,SITE_URL);
   } catch (error) {
     console.error('Error loading Expedition routes:', error.message);
     return [];

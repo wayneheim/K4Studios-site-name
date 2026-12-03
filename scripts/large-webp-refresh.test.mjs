@@ -22,7 +22,7 @@ test('L75 generation survives republish and failed verification without serving 
  const cacheMap=new Map(),cache={async match(req){return cacheMap.get(req.url)?.clone();},async put(req,res){cacheMap.set(req.url,res.clone());}};
  const resolve=()=>resolveR2Delivery(new Request('https://test.invalid/img/'+id+'/l.webp'),{canonicalImageId:id,size:'l',format:'webp'},{IMAGE_R2_ENABLED:'true',IMAGE_REGISTRY:bucket},{},cache);
  const store={
-  async get(key){if(corrupt&&key===`webp/${id}/${checksum()}/${profile}/l.webp`)return Buffer.from('invalid-transfer');return objects.get(key)||null;},
+  async get(key){if(corrupt&&key===`webp/${id}/${checksum()}/${profile}/l/image.webp`)return Buffer.from('invalid-transfer');return objects.get(key)||null;},
   async put(key,bytes){
    objects.set(key,Buffer.from(bytes));
    if(key.startsWith('registry/')){

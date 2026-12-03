@@ -1,5 +1,6 @@
 import { getSizeEditionLimit, getSizeEditionLabel, ENGRAINED_EDITION_LIMIT } from "../editionPolicy.js";
 import { buildArtistProofProduct } from '../editionPolicy.js';
+import expeditionRegistry from '../Other/Expeditions/registry.json' with {type:'json'};
 
 export const MERCHANT_SKETCH_PRODUCT = Object.freeze({
   productKey: "sketch-5x7-pearl",
@@ -196,11 +197,7 @@ const EXPEDITION_PRODUCT_TEMPLATES = Object.freeze([
   },
 ]);
 
-export const EXPEDITION_SLUGS = Object.freeze([
-  "echoes-of-the-west-2026",
-  "fiddlers-green-2026",
-  "obv-wild-west-2026",
-]);
+export const EXPEDITION_SLUGS = Object.freeze(expeditionRegistry.map(expedition=>expedition.slug));
 
 export const EXPEDITION_PRINT_PRODUCTS = Object.freeze(
   EXPEDITION_SLUGS.flatMap((expeditionSlug) => EXPEDITION_PRODUCT_TEMPLATES.map((template) => Object.freeze({

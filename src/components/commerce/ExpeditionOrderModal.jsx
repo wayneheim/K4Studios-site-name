@@ -5,16 +5,26 @@ import { addCartItem, formatCurrency, getCartCount, loadCart } from "../../lib/c
 import { getCommerceApiBase } from "../../lib/commerce/checkoutApi.js";
 import { trackEvent } from "../../utils/analytics.ts";
 import ImageId from "./ImageId.jsx";
+import { loadExpeditionReleases } from "../../lib/expeditionReleases.js";
+import { releasedImage } from "../../utils/expeditionRelease.mjs";
 
 export default function ExpeditionOrderModal({ expeditionSlug, expeditionTitle }) {
   const baseProducts = useMemo(() => getExpeditionProducts(expeditionSlug), [expeditionSlug]);
   const [products, setProducts] = useState(baseProducts);
   const [image, setImage] = useState(null);
   const [quantities, setQuantities] = useState({});
+  const [availabilityError, setAvailabilityError] = useState("");
   const [cartCount, setCartCount] = useState(() => getCartCount(loadCart()));
 
   useEffect(() => {
-    const onOpen = (event) => setImage(event.detail || null);
+    const onOpen = async (event) => {
+      try {
+        const release = releasedImage(await loadExpeditionReleases(expeditionSlug), event.detail?.id);
+        if (release) {window.location.assign(release.href); return;}
+        setAvailabilityError("");
+        setImage(event.detail || null);
+      } catch {setAvailabilityError("Print availability could not be checked. Please try again.");}
+    };
     const onCart = () => setCartCount(getCartCount(loadCart()));
     window.addEventListener("k4:expedition-order-open", onOpen);
     window.addEventListener("k4:cart-updated", onCart);
@@ -22,7 +32,7 @@ export default function ExpeditionOrderModal({ expeditionSlug, expeditionTitle }
       window.removeEventListener("k4:expedition-order-open", onOpen);
       window.removeEventListener("k4:cart-updated", onCart);
     };
-  }, []);
+  }, [expeditionSlug]);
 
   useEffect(() => {
     const base = getCommerceApiBase();
@@ -48,7 +58,12 @@ export default function ExpeditionOrderModal({ expeditionSlug, expeditionTitle }
     ...current,
     [key]: Math.max(1, Math.min(10, quantityFor(key) + amount)),
   }));
-  const addProduct = (product) => {
+  const addProduct = async (product) => {
+    try {
+      const release = releasedImage(await loadExpeditionReleases(expeditionSlug), image.id);
+      if (release) {setImage(null); window.location.assign(release.href); return;}
+    } catch {setAvailabilityError("Print availability could not be checked. Please try again."); return;}
+    setAvailabilityError("");
     addCartItem(loadCart(), buildCartItem(product, image, quantityFor(product.productKey)));
     setCartCount(getCartCount(loadCart()));
     trackEvent("native_cart_add", {
@@ -73,8 +88,12 @@ export default function ExpeditionOrderModal({ expeditionSlug, expeditionTitle }
         </header>
 
         <div className="p-5">
+          {availabilityError && <p role="alert" className="mb-4 text-sm text-red-800">{availabilityError}</p>}
           <div className="flex gap-4 border-b border-stone-200 pb-5">
-            <img src={image.src} alt="" className="h-28 w-36 bg-stone-100 object-contain" />
+            <span className="expedition-watermarked inline-flex h-28 w-36 shrink-0 items-center justify-center bg-stone-100">
+              <img src={image.src} alt="" className="max-h-full max-w-full object-contain" draggable="false" />
+              <img className="expedition-watermark" src="/images/26water.png" width="315" height="150" alt="" aria-hidden="true" draggable="false" />
+            </span>
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#8a3d2b]">Pre-release Expedition photograph</p>
               <h3 className="mt-2 text-lg font-semibold text-stone-900">{image.title}</h3>

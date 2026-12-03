@@ -59,12 +59,16 @@ async function fixture(){
 test('cloud converts only S/M/L at 60/50/75, verifies all five objects, and preserves same-size JPEG sources',async()=>{
  const f=await fixture();f.setStale(true);assert.equal((await f.generation()).state,'ready');const pointer=await f.bucket.json('registry/'+f.id+'.json');assert.ok(currentImageReady(pointer));assert.deepEqual(f.encoded.map(o=>o.quality),[60,50,75]);assert.ok(f.calls.some(path=>path.endsWith('!sizelarge')));
  for(const slot of ['xl','x2'])assert.equal(pointer.active.assets[slot].sha256,await sha256(f.inputs.get('1:'+slot)));
+ for(const slot of ['s','m','l','xl','x2']){
+  const asset=pointer.active.assets[slot],name=['s','m','l'].includes(slot)?'test.webp':'test.jpg';
+  assert.equal(asset.filename,name);assert.ok(asset.key.endsWith('/'+slot+'/'+name));
+ }
  assert.ok(![...f.bucket.data.keys()].some(key=>/^display\/.+\/(s|m|l)\.jpg$/.test(key)));assert.equal(pointer.source.urls.l,'https://photos.smugmug.com/test/i-fixture/stable/L/test.jpg');
  const calls=f.encoded.length;assert.equal((await f.generation()).changed,false);assert.equal(f.encoded.length,calls,'ready assets do not transform on views');
 });
 test('new watermark holds use no quota; failed byte verification never promotes a generation',async()=>{
  const f=await fixture();f.setWatermark(true);await assert.rejects(f.generation(),/watermarked/);assert.equal(f.encoded.length,0);assert.equal(await f.bucket.json('manager/cloud/budget/'+new Date().toISOString().slice(0,7)+'.json'),undefined);
- f.setWatermark(false);f.bucket.corrupt=`webp/${f.id}/${'1'.repeat(32)}/webp-s60-m50-l75-v2/l.webp`;await assert.rejects(f.generation(),/R2 verification failed/);assert.equal(await f.bucket.json('registry/'+f.id+'.json'),undefined);
+ f.setWatermark(false);f.bucket.corrupt=`webp/${f.id}/${'1'.repeat(32)}/webp-s60-m50-l75-v2/l/test.webp`;await assert.rejects(f.generation(),/R2 verification failed/);assert.equal(await f.bucket.json('registry/'+f.id+'.json'),undefined);
 });
 test('unchanged source URLs still invalidate cached old pixels before an exhausted budget defers regeneration',async()=>{
  const f=await fixture();await f.generation();const pointer=await f.bucket.json('registry/'+f.id+'.json'),oldHash=pointer.active.assets.l.sha256;

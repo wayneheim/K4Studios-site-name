@@ -62,6 +62,7 @@ function normalizeItem(raw) {
   if (raw.alt != null) out.alt = normalizeSmartPunctuation(raw.alt);
   if (raw.src != null || raw.url != null) out.src = normalizeSmartPunctuation(raw.src || raw.url);
   if (raw.srcXL != null) out.srcXL = normalizeSmartPunctuation(raw.srcXL);
+  if (raw.srcX2 != null) out.srcX2 = normalizeSmartPunctuation(raw.srcX2);
   if (raw.srcL != null) out.srcL = normalizeSmartPunctuation(raw.srcL);
   if (raw.srcM != null) out.srcM = normalizeSmartPunctuation(raw.srcM);
   if (raw.srcS != null) out.srcS = normalizeSmartPunctuation(raw.srcS);
@@ -454,6 +455,7 @@ export default function GalleryOrderer({ datasetPath = "" }) {
         : [],
       src: it.src ?? it.url ?? "",
       srcXL: it.srcXL ?? "",
+      ...(it.srcX2 != null ? { srcX2: it.srcX2 } : {}),
       srcL: it.srcL ?? "",
       srcM: it.srcM ?? "",
       srcS: it.srcS ?? "",

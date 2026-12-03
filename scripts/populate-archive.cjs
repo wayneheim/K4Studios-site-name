@@ -63,6 +63,7 @@ function normalizeForArchive(img, sourceGalleryPath) {
   if (img.story != null) out.story = img.story;
   if (img.src != null) out.src = img.src;
   if (img.srcXL != null) out.srcXL = img.srcXL;
+  if (img.srcX2 != null) out.srcX2 = img.srcX2;
   if (img.srcL != null) out.srcL = img.srcL;
   if (img.srcM != null) out.srcM = img.srcM;
   if (img.srcS != null) out.srcS = img.srcS;

@@ -34,6 +34,7 @@ function makeKey(imageId, galleryPath) {
   return `${imageId}:${normPath}`;
 }
 
+function createRegistryHandler(fs = require('fs/promises')) {
 async function readRegistry() {
   try {
     const data = await fs.readFile(REGISTRY_PATH, "utf8");
@@ -68,7 +69,7 @@ async function writeRegistry(registry) {
   await fs.writeFile(REGISTRY_PATH, JSON.stringify(registry, null, 2), "utf8");
 }
 
-exports.handler = async (event) => {
+const handler = async (event) => {
   const headers = {
     "Content-Type": "application/json",
     "Access-Control-Allow-Origin": "*",
@@ -819,4 +820,7 @@ exports.handler = async (event) => {
 };
 
 // Separate browsing, visitor actions, and administrative/transaction usage.
-exports.handler = require("../lib/function-budget.cjs").withFunctionBudget("seriesRegistry", exports.handler);
+return handler;
+}
+exports.createRegistryHandler = createRegistryHandler;
+exports.handler = require("../lib/function-budget.cjs").withFunctionBudget("seriesRegistry", createRegistryHandler());

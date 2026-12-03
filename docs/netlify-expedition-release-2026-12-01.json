@@ -1,0 +1,88 @@
+{
+  "checkedAt": "2026-12-02T04:05:17.603Z",
+  "netlify": {
+    "siteId": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+    "deployId": "6b0f966f2599b6beef83eb08",
+    "previousDeploy": "6b0e50e79445b2c7eac8f0f4",
+    "url": "https://www.k4studios.com",
+    "deployUrl": "https://6b0f966f2599b6beef83eb08--k4studios.netlify.app",
+    "remoteBuild": false,
+    "freshFunctionBundles": true
+  },
+  "build": {
+    "passed": true,
+    "collections": 29,
+    "expeditionGalleryPages": 21,
+    "merchantVariantPagesChecked": 8111
+  },
+  "expeditions": {
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "rows": [
+      {
+        "slug": "echoes-of-the-west-2026",
+        "realGridPhoto": true,
+        "realLightboxPhoto": true,
+        "watermark": true,
+        "released": 0,
+        "orderingOpened": true
+      },
+      {
+        "slug": "fiddlers-green-2026",
+        "realGridPhoto": true,
+        "realLightboxPhoto": true,
+        "watermark": true,
+        "released": 0,
+        "orderingOpened": true
+      },
+      {
+        "slug": "obv-wild-west-2026",
+        "realGridPhoto": true,
+        "realLightboxPhoto": true,
+        "watermark": true,
+        "released": 1,
+        "orderingOpened": true
+      }
+    ],
+    "errors": []
+  },
+  "commerce": {
+    "versionId": "472dfc3e-b77f-4b6e-ab2a-b4cf60a7e641",
+    "graduatedOBVImage": "i-gcx5g9X",
+    "quoteStatus": 400,
+    "graduationEnforced": true
+  },
+  "imageProxy": {
+    "status": "Awaiting approval for two-URL cache refresh; new Narrative Color photo missing in old manifest cache",
+    "prepared": "tmp/image-manifest-publication/prepared.json"
+  },
+  "remainingSSR": [
+    {
+      "lane": "Admin (single standing live-data exception)",
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "cache": "Existing no shared administrative response cache; certificate has no explicit source cache override",
+      "dailyBudget": "Complete-day measurement remains pending; prior instrumented sample recorded one admin read. This release adds no automatic admin requests."
+    },
+    {
+      "lane": "Transaction",
+      "route": "/api/cart/quote",
+      "cache": "no-store in source; returns CDN 404 in both previous and current deployment; no current client references this path",
+      "expectedDaily": "0 from current clients; production checkout uses the live commerce worker"
+    }
+  ],
+  "platformBudgets": {
+    "Netlify": "Zero added public browsing function invocations; no new schedules. Admin and explicit transaction reads/writes remain dynamic.",
+    "Cloudflare": {
+      "commerce": "Existing email-outbox schedule unchanged: 12/hour x 24 = 288/day; checkout remains request-driven, no-store",
+      "expeditionRefresh": "Existing three-gallery schedule unchanged: 12/hour x 24 = 288/day; no new refresh registrations",
+      "expeditionDelivery": "Previously approved R2 snapshots; public, max-age=0, s-maxage=60, must-revalidate; not described as build-time static"
+    }
+  },
+  "newConversionRefresh": "Pending by Wayne instruction; new conversions still require build/publish until separately enabled",
+  "realOrdersCreated": false
+}

@@ -4,6 +4,7 @@ import React, { useState, useEffect, useMemo, useCallback } from "react";
 import { createPortal } from "react-dom";
 import ArtistProofControls from './ArtistProofControls.jsx';
 import { ENGRAINED_EDITION_LIMIT } from '../data/editionPolicy.js';
+import { useNavigationSave } from '../utils/useNavigationSave.js';
 
 // Edition size for all Engrained prints
 const EDITION_SIZE = ENGRAINED_EDITION_LIMIT;
@@ -657,12 +658,13 @@ function MetadataSyncModal({ isOpen, onClose, engrainedItem, masterItem, masterG
 }
 
 /* ---------- EngrainedStatusPanel ---------- */
-export default function EngrainedStatusPanel({ current, backupMade, onUpdate, onSave, galleryPath, onBeforeSave }) {
+export default function EngrainedStatusPanel({ current, backupMade, onUpdate, onSave, galleryPath, onBeforeSave, navigationSaves }) {
   // Inventory state: { printed: 0, sold: 0, inStock: 0 }
   const [inventory, setInventory] = useState({ printed: 0, sold: 0, inStock: 0 });
   const [artistProof, setArtistProof] = useState(undefined);
   const [pendingChanges, setPendingChanges] = useState(false);
   const [loading, setLoading] = useState(false);
+  useNavigationSave(navigationSaves, { imageId: current?.id, galleryPath, kind: 'engrained', priority: 0 }, pendingChanges || loading, saveInventory);
   
   // Local state for price/size fields (tracks if changed from original)
   const [localImageSize, setLocalImageSize] = useState("");
@@ -794,7 +796,7 @@ export default function EngrainedStatusPanel({ current, backupMade, onUpdate, on
   }
 
   async function saveInventory() {
-    if (!current?.id) return;
+    if (!current?.id || !backupMade || loading) return false;
     onBeforeSave?.(); // Save resume state before HMR triggers
     setLoading(true);
     
@@ -802,12 +804,13 @@ export default function EngrainedStatusPanel({ current, backupMade, onUpdate, on
       // 1. Save inventory to editionState.json (canonical source for P/S tracking)
       // First, ensure the edition state exists (create if needed)
       const checkRes = await fetch(`/.netlify/functions/editionState?imageId=${encodeURIComponent(current.id)}`);
+      if (!checkRes.ok) throw new Error(await checkRes.text());
       const checkData = await checkRes.json();
       
       if (!checkData.states?.engrained) {
         // Create the edition state first
         console.log("[EditionState] Creating new engrained state for", current.id);
-        await fetch("/.netlify/functions/editionState", {
+        const createResponse = await fetch("/.netlify/functions/editionState", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
@@ -816,10 +819,11 @@ export default function EngrainedStatusPanel({ current, backupMade, onUpdate, on
             series: "engrained"
           })
         });
+        if (!createResponse.ok) throw new Error(await createResponse.text());
       }
       
       // Set printed count
-      await fetch("/.netlify/functions/editionState", {
+      const printedResponse = await fetch("/.netlify/functions/editionState", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -829,9 +833,10 @@ export default function EngrainedStatusPanel({ current, backupMade, onUpdate, on
           data: { printed: inventory.printed }
         })
       });
+      if (!printedResponse.ok) throw new Error(await printedResponse.text());
       
       // Set sold count  
-      await fetch("/.netlify/functions/editionState", {
+      const soldResponse = await fetch("/.netlify/functions/editionState", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -841,6 +846,7 @@ export default function EngrainedStatusPanel({ current, backupMade, onUpdate, on
           data: { sold: inventory.sold }
         })
       });
+      if (!soldResponse.ok) throw new Error(await soldResponse.text());
       
       console.log("[EditionState] Saved P/S:", { imageId: current.id, printed: inventory.printed, sold: inventory.sold });
       
@@ -861,6 +867,7 @@ export default function EngrainedStatusPanel({ current, backupMade, onUpdate, on
             patch
           })
         });
+        if (!res.ok) throw new Error(await res.text());
         
         if (res.ok) {
           // Update the current item in the editor with metadata fields
@@ -874,11 +881,14 @@ export default function EngrainedStatusPanel({ current, backupMade, onUpdate, on
       }
       
       setPendingChanges(false);
+      return true;
     } catch (err) {
       console.error("Failed to save Engrained data:", err);
+      alert(`Engrained data could not be saved.\n\n${err.message}`);
+      return false;
+    } finally {
+      setLoading(false);
     }
-    
-    setLoading(false);
   }
 
   async function handleLinkSelect({ linkedImageId, linkedGalleryPath, masterImage: master }) {
@@ -1036,7 +1046,7 @@ export default function EngrainedStatusPanel({ current, backupMade, onUpdate, on
       </div>
 
       {/* Year Created */}
-      <ArtistProofControls imageId={current.id} seriesKey="engrained" value={artistProof} disabled={!backupMade || loading} onSaved={() => loadEditionState(current.id)} />
+      <ArtistProofControls navigationSaves={navigationSaves} galleryPath={galleryPath} imageId={current.id} seriesKey="engrained" value={artistProof} disabled={!backupMade || loading} onSaved={() => loadEditionState(current.id)} />
       <div className="mb-4">
         <label className="block text-xs opacity-70 mb-1">Year Created</label>
         <input

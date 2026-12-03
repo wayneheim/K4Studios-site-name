@@ -1,0 +1,27 @@
+/* Shared sizing for Expedition previews. The original image files stay clean. */
+.expedition-watermarked {
+  position: relative;
+  --expedition-watermark-width: 60%;
+  --expedition-watermark-opacity: 0.8;
+}
+.expedition-watermarked > img.expedition-watermark {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: var(--expedition-watermark-width);
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  object-fit: contain;
+  opacity: var(--expedition-watermark-opacity);
+  filter: drop-shadow(0 0 3px rgb(0 0 0 / 55%))
+          drop-shadow(0 0 9px rgb(0 0 0 / 35%));
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+}

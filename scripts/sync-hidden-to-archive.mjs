@@ -102,6 +102,7 @@ function normalizeImage(raw, sourceGalleryPath) {
   
   if (raw.src != null || raw.url != null) out.src = raw.src || raw.url;
   if (raw.srcXL != null) out.srcXL = raw.srcXL;
+  if (raw.srcX2 != null) out.srcX2 = raw.srcX2;
   if (raw.srcL != null) out.srcL = raw.srcL;
   if (raw.srcM != null) out.srcM = raw.srcM;
   if (raw.srcS != null) out.srcS = raw.srcS;
@@ -189,7 +190,7 @@ async function main() {
       // Update existing - ensure visibility is "show" in archive
       const existing = archiveData[existingIndex];
       if (existing.visibility !== 'show') {
-        archiveData[existingIndex] = normalizeImage(img, sourcePath);
+        archiveData[existingIndex] = { ...existing, ...normalizeImage(img, sourcePath) };
         updated++;
         console.log(`  ♻️ Updated ${img.id} (was hidden in archive)`);
       }

@@ -1,0 +1,12 @@
+---
+export const prerender = true;
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PhotoShootScraper from "@/components/PhotoShootScraper.jsx";
+---
+
+<BaseLayout title="Photo Shoot Scraper v22 — Browser version">
+  <div class="pt-6">
+    <a href="/admin/PhotoShootScraper" class="block px-6 py-3 text-blue-700 underline">Photo Shoot Scraper 26-api</a>
+    <PhotoShootScraper client:load />
+  </div>
+</BaseLayout>

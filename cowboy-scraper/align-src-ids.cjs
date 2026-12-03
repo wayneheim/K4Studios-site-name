@@ -16,7 +16,7 @@ if (start === -1 || end === -1) throw new Error('galleryData array not found');
 const jsonStr = fileRaw.substring(start + 'export const galleryData = '.length, end + 1);
 const galleryData = JSON.parse(jsonStr);
 
-const fieldsToAlign = ["src", "srcXL", "srcL", "srcM", "srcS", "srcOriginal"];
+const fieldsToAlign = ["src", "srcXL", "srcX2", "srcL", "srcM", "srcS", "srcOriginal"];
 
 let updated = 0;
 for (const rec of galleryData) {

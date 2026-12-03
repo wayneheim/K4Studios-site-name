@@ -8,7 +8,7 @@
     "gen:jumpbar": "node scripts/generate-jumpbar-thumbnails.mjs",
     "gen:carousel-pools": "node scripts/generate-carousel-pools.cjs && node scripts/audit-carousel-pools.mjs",
     "dev": "astro dev --host",
-    "dev:netlify": "netlify dev",
+    "dev:netlify": "npm exec --yes --package=node@22.23.5 -- node node_modules/netlify-cli/bin/run.js dev",
     "dev:editorpro-tunnel": "node scripts/editorpro-tunnel.mjs",
     "setup:editorpro-commerce": "node scripts/setup-editorpro-commerce.mjs",
     "test:editorpro": "node --test scripts/editorpro-auth-proxy.test.mjs",

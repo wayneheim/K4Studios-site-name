@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import vm from "node:vm";
 import { transformSync } from "esbuild";
+import functionBudget from "../../netlify/lib/function-budget.cjs";
 
 // Netlify compiles this function's ES imports despite its legacy .cjs suffix.
 const source = readFileSync(new URL("../../netlify/functions/order-email.cjs", import.meta.url), "utf8");
@@ -19,6 +20,7 @@ async function renderEmail(items, notificationType = "merchant_order_paid", deta
     module,
     exports: module.exports,
     require(name) {
+      if (name === "../lib/function-budget.cjs") return functionBudget;
       if (name === "node:crypto") return crypto;
       if (name === "nodemailer") return {
         createTransport: () => ({ sendMail: async (message) => { sent.push(message); } }),

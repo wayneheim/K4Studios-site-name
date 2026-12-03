@@ -1,0 +1,8 @@
+---
+export const prerender = true;
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ExpeditionConverter from '@/components/ExpeditionConverter.jsx';
+---
+<BaseLayout title="Create Expedition">
+  <ExpeditionConverter client:only="react" />
+</BaseLayout>

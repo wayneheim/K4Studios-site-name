@@ -1,0 +1,41 @@
+{
+  "deployedAt": "2026-12-02T03:15:46.420Z",
+  "worker": "k4-commerce-live",
+  "origin": "https://k4-commerce-live.wayneheim.workers.dev",
+  "configuration": "cloudflare-commerce/wrangler.live.toml",
+  "versionId": "16a8f95b-46e0-4c83-9655-dbe592451d0b",
+  "scope": "Registry-based Expedition print products and per-source graduation checkout checks",
+  "authorization": "Wayne requested worker update; automatic Expedition refresh integration explicitly left pending",
+  "credentials": "Existing Wrangler OAuth; process-only inherited token cleared; saved secrets preserved",
+  "tests": {
+    "passed": 59,
+    "emailHarnessUpdated": true
+  },
+  "health": {
+    "status": 200,
+    "mode": "live",
+    "livePaymentsEnabled": true
+  },
+  "config": {
+    "status": 200,
+    "configured": true,
+    "livePaymentsEnabled": true,
+    "expeditionPriceOptions": 5
+  },
+  "servingInventory": {
+    "netlify": {
+      "deployed": false,
+      "SSRRoutesChanged": [],
+      "addedBrowsingInvocationsPerDay": 0
+    },
+    "cloudflare": {
+      "commerce": "Existing transaction/admin JSON endpoints; Cache-Control: no-store; no HTML SSR routes introduced; transaction traffic remains request-driven",
+      "scheduledCommerce": "Existing email outbox schedule unchanged: 12 executions/hour x 24 hours = 288 executions/day",
+      "addedBrowsingInvocationsPerDay": 0,
+      "expeditionRefresh": "Not deployed or modified; integration for newly converted Expeditions remains pending"
+    }
+  },
+  "websitePublished": false,
+  "realOrdersCreated": false,
+  "followup": "Future newly registered Expeditions still require the site and commerce worker to be published with that new registry entry."
+}

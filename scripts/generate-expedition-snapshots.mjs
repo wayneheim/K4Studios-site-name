@@ -3,6 +3,8 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {build} from 'esbuild';
 import dotenv from 'dotenv';
+import converter from '../netlify/lib/expedition-converter.cjs';
+import scrapeParser from '../netlify/lib/photo-shoot-26-api.cjs';
 
 export async function generateExpeditionSnapshots(root=process.cwd()) {
   const localFile=path.join(root,'.env.local');
@@ -12,10 +14,21 @@ export async function generateExpeditionSnapshots(root=process.cwd()) {
   const {getPublicSmugMugGalleryPage,expeditions}=await import('data:text/javascript;base64,'+Buffer.from(bundled.outputFiles[0].text).toString('base64'));
   const previousKey=process.env.SMUGMUG_API_KEY,previousWarn=console.warn;
   const galleries={},pages={};
+  const savedFile=path.join(root,'src/data/Other/Expeditions/gallerySnapshots.generated.json');
+  const saved=fs.existsSync(savedFile)?JSON.parse(fs.readFileSync(savedFile,'utf8')):{galleries:{}};
   try {
     process.env.SMUGMUG_API_KEY=key;
     console.warn=()=>{}; // Upstream URLs may contain an API key; keep them out of logs.
     for(const expedition of expeditions){
+      if(expedition.refreshIntegration==='pending'){
+        // Interim, explicitly selected by Wayne: converted galleries use their
+        // saved master until refresh registration receives separate approval.
+        const records=scrapeParser.parseGalleryData(fs.readFileSync(path.join(root,expedition.sourceDataset),'utf8'))
+          .filter(image=>image.id.toLowerCase()!=='i-k4studios');
+        galleries[expedition.slug]=converter.sourceSnapshot(records,expedition,saved.galleries[expedition.slug]?.images||[]);
+        pages[expedition.slug]=Math.max(1,Math.ceil(records.length/24));
+        continue;
+      }
       const options={nickname:'wayne-heim',galleryPath:new URL(expedition.galleryUrl).pathname,pageSize:100,includePrices:false};
       const first=await getPublicSmugMugGalleryPage({...options,page:1});
       const images=[...first.images];

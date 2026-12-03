@@ -17,12 +17,13 @@ const OUTPUT_PATH = path.join(__dirname, "..", "public", "data", "engrainedData.
 const SMUGMUG_IMAGE_ID = /^i-[A-Za-z0-9]{7}$/;
 
 function withPublicProxyImages(item) {
+  const { srcX2, srcOriginal, ...displayItem } = item;
   if (!SMUGMUG_IMAGE_ID.test(item?.id || "")) {
-    return item;
+    return displayItem;
   }
 
   const imageId = item.id;
-  const { srcXL, ...publicItem } = item;
+  const { srcXL, ...publicItem } = displayItem;
   return {
     ...publicItem,
     src: `/img/${imageId}/l.jpg`,

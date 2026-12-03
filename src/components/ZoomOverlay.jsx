@@ -615,16 +615,15 @@ export default function ZoomOverlay({
           </div>
           )}
 
-          {!isEngrained && (
-            <ImagePricingSummary
-              commerce={commerce}
-              collectionLabel={collectionLabel}
-              onOrder={onOrder}
-              compact
-              previewSource="zoom"
-              showLimited={showLimitedPricing}
-            />
-          )}
+          <ImagePricingSummary
+            commerce={commerce}
+            engrainedImage={isEngrained ? imageData : null}
+            collectionLabel={collectionLabel}
+            onOrder={onOrder}
+            compact
+            previewSource="zoom"
+            showLimited={showLimitedPricing}
+          />
 
           {!isEngrained && (
           <div style={{ marginTop: 10, marginBottom: 15 }}>

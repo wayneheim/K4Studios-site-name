@@ -19,6 +19,7 @@ export function sanitizeStoryShowData<T extends Record<string, any>>(items: T[] 
     if (!item || typeof item !== "object") return item;
 
     const next = { ...item };
+    delete next.srcX2;
     const imageId = item.id || item.linkedImageId;
 
     for (const [field, size] of Object.entries(IMAGE_FIELDS)) {

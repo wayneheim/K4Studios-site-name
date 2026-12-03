@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import stage from "../src/images/staging-worker.js";
 import crypto from 'node:crypto';
+import {imageAssetLocation,IMAGE_PROFILE} from '../src/images/profiles.js';
 
 function fixture() {
   const objects = new Map();
@@ -99,6 +100,20 @@ test("native R2 transport preserves bytes and rejects malformed metadata", async
     ).status,
     204,
   );
+});
+
+test('private transfers accept preserved source basenames in isolated size folders',async()=>{
+  const f=fixture(),id='i-test',checksum='a'.repeat(32);
+  for(const slot of ['s','m','l','xl','x2']) {
+    const name=`_HF26695-Edit-${slot.toUpperCase()}.jpg`;
+    const asset=imageAssetLocation(id,checksum,IMAGE_PROFILE,slot,`https://photos.smugmug.com/Example/${id}/1/token/${slot.toUpperCase()}/${name}`);
+    const path='/objects/'+asset.key.split('/').map(encodeURIComponent).join('/');
+    assert.equal((await f.call(path,'PUT',Buffer.from('fixture '+slot))).status,204);
+    const response=await f.call(path);
+    assert.equal(await response.text(),'fixture '+slot);
+    assert.equal(response.headers.get('Content-Type'),['s','m','l'].includes(slot)?'image/webp':'image/jpeg');
+    assert.equal((await f.call(path,'DELETE')).status,403);
+  }
 });
 test('retired L deletion requires active current-revision WebP and verified bytes, and rejects other sizes',async()=>{
  const f=fixture(),checksum='a'.repeat(32),profile='webp-s60-m50-l75-v2';

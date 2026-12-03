@@ -1,11 +1,11 @@
 ---
 export const prerender = true;
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import PhotoShootScraper from "@/components/PhotoShootScraper.jsx";
+import PhotoShootScraperApi from "@/components/PhotoShootScraperApi.jsx";
 ---
 
-<BaseLayout title="Photo Shoot Scraper">
+<BaseLayout title="Photo Shoot Scraper 26-api">
   <div class="pt-6">
-    <PhotoShootScraper client:load />
+    <PhotoShootScraperApi client:load />
   </div>
 </BaseLayout>

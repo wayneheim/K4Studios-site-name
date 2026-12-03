@@ -1,4 +1,4 @@
-import {IMAGE_PROFILE,IMAGE_SLOTS} from '../profiles.js';import {currentImageReady} from '../acquisition.js';
+import {IMAGE_PROFILE,IMAGE_SLOTS,imageAssetLocation} from '../profiles.js';import {currentImageReady} from '../acquisition.js';
 import {createOwnerApi,imageSources,displayUrl,SIZE_FIELDS} from './smugmug.js';import {reserveTransforms,read} from './ledger.js';import {reserveStorage} from './storage.js';
 export const sha256=async bytes=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(n=>n.toString(16).padStart(2,'0')).join('');
 const stream=bytes=>new Response(bytes).body;
@@ -47,7 +47,7 @@ export async function prepareCloudImage(env,item,kind,policy,{api=createOwnerApi
    if(new TextDecoder().decode(bytes.slice(0,4))!=='RIFF'||new TextDecoder().decode(bytes.slice(8,12))!=='WEBP')throw Error('Output validation failed');
    const output=await env.IMAGES.info(stream(bytes));if(output.width!==size.Width||output.height!==size.Height)throw Error('Output validation failed');
   }
-  const asset={key:`${quality?'webp':'display'}/${item.id}/${checksum}/${IMAGE_PROFILE}/${slot}.${quality?'webp':'jpg'}`,sha256:await sha256(bytes),width:size.Width,height:size.Height,bytes:bytes.byteLength,inputBytes:input.bytes.byteLength,...(quality?{quality}:{}),contentType:quality?'image/webp':'image/jpeg',watermarked:false};
+  const asset={...imageAssetLocation(item.id,checksum,IMAGE_PROFILE,slot,size.Url),sha256:await sha256(bytes),width:size.Width,height:size.Height,bytes:bytes.byteLength,inputBytes:input.bytes.byteLength,...(quality?{quality}:{}),contentType:quality?'image/webp':'image/jpeg',watermarked:false};
   await storage(env,bytes.byteLength);await assertLease();await bucket.put(asset.key,bytes,{httpMetadata:{contentType:asset.contentType}});
   const verify=await bucket.get(asset.key);if(!verify||await sha256(await verify.arrayBuffer())!==asset.sha256)throw Error('R2 verification failed');assets[slot]=asset;
  }

@@ -117,6 +117,15 @@ test("shared error fallback preserves semantic names, responsive URL query and J
   assert.equal(imageJpegFallbackUrl("/img/i-test/m.jpg"), null);
 });
 
+test('actual photo basenames retain underscores and case through WebP selection and JPG fallback',()=>{
+  const jpeg='/img/i-test/m/_HF26695-Edit-M.jpg?existing=1';
+  const webp=selectImageDeliveryUrl('i-test','m',jpeg,{registry,enabled:true});
+  assert.equal(new URL(webp,'https://www.k4studios.com').pathname,'/img/i-test/m/_HF26695-Edit-M.webp');
+  const fallback=new URL(imageJpegFallbackUrl(webp));
+  assert.equal(fallback.pathname,'/img/i-test/m/_HF26695-Edit-M.jpg');
+  assert.equal(fallback.searchParams.get('existing'),'1');
+});
+
 test('a preview tries medium WebP, medium JPEG, then declared large JPEG only on failures', () => {
   const image = {
     tagName:'IMG',src:'https://www.k4studios.com/img/i-test/m/title.webp',currentSrc:'',srcset:'',

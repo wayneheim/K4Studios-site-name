@@ -30,7 +30,7 @@ const masterData = extractGalleryData(masterRaw);
 const fixedData = extractGalleryData(fixedRaw);
 
 const fixedMap = Object.fromEntries(fixedData.map(img => [img.id, img]));
-const fields = ['sortOrder', 'srcXL', 'srcL', 'srcM', 'srcS', 'srcOriginal'];
+const fields = ['sortOrder', 'srcXL', 'srcX2', 'srcL', 'srcM', 'srcS', 'srcOriginal'];
 
 let updated = 0;
 let skipped = 0;

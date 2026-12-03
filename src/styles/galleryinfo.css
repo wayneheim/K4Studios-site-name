@@ -234,6 +234,11 @@ details[open] .arrow-icon {
 }
 
 @media (max-width: 767px) {
+  .intro-wrapper > .intro-image {
+    order: -1;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+  }
   .theme-block-desktop {
     display: none !important;
   }

@@ -9,6 +9,7 @@ export interface ImageVariants {
   srcM?: string;
   srcL?: string;
   srcXL?: string;
+  srcX2?: string; // owner API capture; excluded from public presentation data
   srcOriginal?: string; // we will populate (previous src value) if we change src
   [key: string]: any; // allow additional metadata
 }
@@ -54,7 +55,7 @@ export function sanitizeForClient<T extends ImageVariants>(images: T[]): Partial
     galleryPath: img.galleryPath,
     description: img.description,
     keywords: img.keywords,
-    // Explicitly exclude: src, srcS, srcM, srcL, srcXL, srcOriginal, buyLink
+    // Explicitly exclude: src, srcS, srcM, srcL, srcXL, srcX2, srcOriginal, buyLink
   } as Partial<T>));
 }
 
@@ -78,6 +79,6 @@ export function sanitizeCarouselForClient<T extends ImageVariants>(images: T[]):
     audioPending: img.audioPending,
     imageObjectPosition: img.imageObjectPosition,
     imageScale: img.imageScale,
-    // Explicitly exclude: src, srcS, srcM, srcL, srcXL, srcOriginal, buyLink
+    // Explicitly exclude: src, srcS, srcM, srcL, srcXL, srcX2, srcOriginal, buyLink
   } as Partial<T>));
 }

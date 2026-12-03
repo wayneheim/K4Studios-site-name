@@ -7,6 +7,8 @@ import collectorNotesByImage from "../../../data/commerce/collectorNotes.generat
 import { expeditions } from "../../../data/Other/Expeditions/shoots.ts";
 import { dollarsToCents } from "./money.js";
 import { getSizeCount, buildArtistProofProduct } from '../../../data/editionPolicy.js';
+import { releasedImage } from '../../../utils/expeditionRelease.mjs';
+import { getExpeditionGraduationIndex } from '../../expeditionGraduationData.js';
 
 const SITE_ORIGIN = "https://www.k4studios.com";
 
@@ -86,6 +88,7 @@ export function verifyCartItems(rawItems) {
     const expedition = getExpedition(product);
     if (product.catalogScope === "expedition") {
       if (!expedition) throw new Error("This Expedition print is no longer available.");
+      if (releasedImage(getExpeditionGraduationIndex(expedition.slug), imageId)) throw new Error("This photograph has been released. Visit the named collections for current print options.");
     } else if (product.seriesKey === "engrained") {
       if (!engrainedRecord) throw new Error("This Engrained edition is no longer available.");
       const sold = product.editionType === 'ap' ? Number(engrainedRecord.artistProof?.sold) || 0 : Number(engrainedRecord.inventory?.sold) || 0;

@@ -1,14 +1,25 @@
 import { useEffect, useState } from 'react';
 import { artistProofState, validateArtistProof } from '../data/editionPolicy.js';
+import { useNavigationSave } from '../utils/useNavigationSave.js';
 
-export default function ArtistProofControls({ imageId, seriesKey, size, value, disabled = false, onSaved }) {
-  const [proof, setProof] = useState(() => artistProofState(value));
-  const [dirty, setDirty] = useState(false);
+export default function ArtistProofControls({ imageId, seriesKey, size, value, disabled = false, onSaved, navigationSaves, galleryPath, queuedProof, onQueuedChange, onQueuedSaved }) {
+  const [proof, setProof] = useState(() => artistProofState(queuedProof ?? value));
+  const [dirty, setDirty] = useState(queuedProof !== undefined);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');
-  useEffect(() => { setProof(artistProofState(value)); setDirty(false); setError(''); }, [imageId, seriesKey, size, value]);
-  const update = patch => { setProof(current => ({ ...current, ...patch })); setDirty(true); setError(''); };
+  useEffect(() => { setProof(artistProofState(queuedProof ?? value)); setDirty(queuedProof !== undefined); setError(''); }, [imageId, seriesKey, size]);
+  useEffect(() => { if (onQueuedChange && queuedProof === undefined) setDirty(false); }, [queuedProof]);
+  useEffect(() => {
+    if (!dirty && !saving) setProof(artistProofState(value));
+  }, [value]);
+  useNavigationSave(navigationSaves, { imageId, galleryPath, kind: 'proof', priority: 1 }, dirty || saving, save);
+  const update = patch => {
+    const next = { ...proof, ...patch };
+    setProof(next); setDirty(true); setError('');
+    onQueuedChange?.({ seriesKey, size, value: next });
+  };
   async function save() {
+    if (disabled || saving) return false;
     setSaving(true);
     try {
       const data = validateArtistProof(proof);
@@ -18,9 +29,15 @@ export default function ArtistProofControls({ imageId, seriesKey, size, value, d
       });
       const result = await response.json();
       if (!response.ok) throw new Error(result.error || 'Unable to save AP.');
+      onQueuedSaved?.({ seriesKey, size, value: proof });
       setDirty(false); await onSaved?.();
-    } catch (error) { setError(error.message); }
-    setSaving(false);
+      return true;
+    } catch (error) {
+      setError(error.message);
+      return false;
+    } finally {
+      setSaving(false);
+    }
   }
   return <fieldset className="mt-2 rounded border border-stone-300 bg-white/70 p-2 text-xs" disabled={disabled || saving}>
     <legend className="font-semibold">Artist’s Proof · 1 reserved</legend>

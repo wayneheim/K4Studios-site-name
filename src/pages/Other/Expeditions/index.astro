@@ -8,6 +8,7 @@ import SiteFooter from "@/components/Footer.astro";
 import { expeditions } from "@/data/Other/Expeditions/shoots";
 import { getExpeditionGallerySnapshot } from "@/lib/expeditionSnapshots.js";
 import "@/styles/global.css";
+import "@/styles/expedition-watermark.css";
 
 const expeditionPreviews = new Map(
   expeditions.map(shoot=>[shoot.slug,getExpeditionGallerySnapshot(shoot.slug).images[0]]),
@@ -104,12 +105,13 @@ const breadcrumbData = {
           <p>
             These Expedition Galleries offer participants, families, collectors, and visitors an early look
             at that work, with selected photographs available at special <strong>Pre-Release Pricing</strong>
-            while they remain in the gallery.
+            before their release into a finished collection.
           </p>
           <p>
             As certain images reveal a larger story, they may be selected for further development through
             final curation, title, narrative, and editioning. When an image enters the permanent K4 Studios
-            fine-art collection, it leaves the Expedition Gallery and Pre-Release Pricing ends.
+            fine-art collection, it is marked Released and links to its collection listing. Pre-Release
+            Pricing ends for that image.
           </p>
         </div>
       </section>
@@ -130,9 +132,10 @@ const breadcrumbData = {
 
             return (
             <article class="shoot-card">
-              <div class="card-media">
+              <div class="card-media expedition-watermarked">
                 {previewSrc ? (
                   <img
+                    class="expedition-photo"
                     src={previewSrc}
                     alt={previewAlt}
                     width={apiPreview?.width}
@@ -148,6 +151,7 @@ const breadcrumbData = {
                     <span class="placeholder-caption">Expedition Gallery</span>
                   </div>
                 )}
+                {previewSrc && <img class="expedition-watermark" src="/images/26water.png" width="315" height="150" alt="" aria-hidden="true" draggable="false" />}
                 <span class="card-number">{String(index + 1).padStart(2, "0")}</span>
               </div>
 
@@ -346,7 +350,7 @@ const breadcrumbData = {
       background: #332d27;
     }
 
-    .card-media img { width: 100%; height: 100%; object-fit: cover; }
+    .card-media .expedition-photo { width: 100%; height: 100%; object-fit: cover; }
 
     .image-placeholder {
       position: absolute;

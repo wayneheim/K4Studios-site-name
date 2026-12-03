@@ -1,0 +1,32 @@
+{
+  "auditedAt": "2026-11-29T05:41:24.178Z",
+  "checks": [
+    {
+      "check": "Live pricing, backfill and Series copy",
+      "eligible": 510,
+      "excluded": 11
+    },
+    {
+      "check": "Server enforces $500, edition of 40, and artwork exclusions"
+    },
+    {
+      "check": "Live cart adds distinct sizes and updates quantities",
+      "subtotalCents": 210000
+    },
+    {
+      "check": "Live checkout quotes shipping/tax and renders PayPal payment control",
+      "merchandiseCents": 210000,
+      "shippingCents": 7500,
+      "taxCents": 14681,
+      "totalCents": 232181
+    },
+    {
+      "check": "Live cart removes items and returns to empty state"
+    },
+    {
+      "check": "Previously disabled Chronicle artwork offers its three open-edition products"
+    }
+  ],
+  "status": "passed",
+  "ordersCreated": 0
+}

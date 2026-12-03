@@ -7,7 +7,8 @@
  * - Scan the entire file for SmugMug URLs and build a map of id -> urls by size.
  * - Prefer the set (by base path) that has the most complete sizes for a given id.
  * - For each item, if we have URLs for its id, replace src* to the mapped ones.
- * - Set `src` to the best available of S/M/L/XL (consistent with generateMasterGalleryData.cjs behavior).
+ * - Preserve `src` when it belongs to the item, including an X2 URL.
+ * - Fill missing or mismatched `src` from XL, then L/M/S; never downgrade a valid `src`.
  *
  * Usage:
  *   node scripts/fix-gallery-smugmug-ids.cjs <path-to-gallery.mjs>
@@ -133,8 +134,12 @@ function main() {
     if (urls.srcM) item.srcM = urls.srcM;
     if (urls.srcS) item.srcS = urls.srcS;
 
-    // pick best src display: prefer S, then M, L, XL (to match generateMasterGalleryData precedence)
-    item.src = item.srcS || item.srcM || item.srcL || item.srcXL || item.src || '';
+    // src may hold X2 independently of the display variants. Only repair it
+    // when missing or assigned to another image; preserve a matching URL.
+    const srcMatchesId = typeof item.src === 'string' && item.src.includes(`/${id}/`);
+    if (!srcMatchesId) {
+      item.src = item.srcXL || item.srcL || item.srcM || item.srcS || '';
+    }
 
     const after = { src: item.src, srcXL: item.srcXL, srcL: item.srcL, srcM: item.srcM, srcS: item.srcS };
     if (JSON.stringify(before) !== JSON.stringify(after)) fixes++;

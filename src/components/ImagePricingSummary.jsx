@@ -1,4 +1,5 @@
 import { getStandardPrintSeries } from '../data/pricing/printSeries.js';
+import { buildEngrainedCartProduct } from '../data/commerce/catalog.js';
 import DisplayPreviewButton from './DisplayPreviewButton.jsx';
 import './ImagePricingSummary.css';
 import { SIZE_EDITION_LABEL, getEditionSummary, getSizeEditionLimit } from '../data/editionPolicy.js';
@@ -22,6 +23,7 @@ function getOffers(tiers) {
 
 export default function ImagePricingSummary({
   commerce,
+  engrainedImage = null,
   collectionLabel,
   onOrder,
   compact = false,
@@ -30,12 +32,27 @@ export default function ImagePricingSummary({
   pricing = null,
   previewSource = 'pricing',
 }) {
-  if (!commerce || commerce.mode !== "standard") return null;
+  const engrainedProduct = engrainedImage ? buildEngrainedCartProduct({
+    ...engrainedImage,
+    engrainedId: engrainedImage.id,
+  }) : null;
+  if (!engrainedProduct && (!commerce || commerce.mode !== "standard")) return null;
+  const imageTitle = engrainedImage?.title || commerce?.imageTitle || "this artwork";
+  const imageId = engrainedImage?.id || commerce?.imageId;
 
   const tiers = collectionOverview
     ? getStandardPrintSeries(pricing ? { pricing } : undefined).map(series => ({ key: series.key, pricing: series.sizes }))
-    : commerce.tiers;
-  const seriesGroups = getStandardPrintSeries()
+    : commerce?.tiers;
+  const seriesGroups = engrainedProduct ? [{
+    key: "engrained",
+    name: engrainedProduct.seriesLabel,
+    editionLabel: engrainedProduct.edition,
+    offers: [{
+      seriesKey: "engrained",
+      size: engrainedProduct.size,
+      price: engrainedProduct.unitPrice,
+    }],
+  }] : getStandardPrintSeries()
     .filter((series) => showLimited || !SIGNED_SERIES.has(series.key))
     .map((series) => ({
       ...series,
@@ -57,7 +74,7 @@ export default function ImagePricingSummary({
   return (
     <section
       className="image-pricing-summary"
-      aria-label={`Sizes and pricing for ${collectionOverview ? collectionLabel || "this collection" : commerce.imageTitle || "this artwork"}`}
+      aria-label={`Sizes and pricing for ${collectionOverview ? collectionLabel || "this collection" : imageTitle}`}
       data-pricing-scope={collectionOverview ? "collection" : "artwork"}
       style={{
         width: "100%",
@@ -95,7 +112,7 @@ export default function ImagePricingSummary({
         </p>
       )}
 
-      {seriesGroups.map(({ key, name, offers }, index) => (
+      {seriesGroups.map(({ key, name, offers, editionLabel }, index) => (
         <div key={key} data-pricing-series={key} style={{
           paddingTop: index > 0 ? "0.75rem" : "0.38rem",
           marginTop: index > 0 ? "0.45rem" : 0,
@@ -104,13 +121,13 @@ export default function ImagePricingSummary({
         }}>
           <h4 style={{ margin: 0, color: "#716964", fontSize: "0.9rem", fontWeight: 400, lineHeight: 1.25 }}>{name}</h4>
           <div style={{ color: "#9a928d", fontSize: "0.72rem", lineHeight: 1.35 }}>
-            {SIGNED_SERIES.has(key) ? SIZE_EDITION_LABEL : 'Open Edition'}
+            {editionLabel || (SIGNED_SERIES.has(key) ? SIZE_EDITION_LABEL : 'Open Edition')}
           </div>
           {offers.map((offer) => (
             <div key={`${offer.seriesKey}:${offer.size}`} style={rowStyle} data-pricing-size={offer.size}>
               <div style={{ color: "#9a928d", fontSize: "0.8rem", lineHeight: 1.35 }}>
                 {formatSize(offer.size)}
-                <DisplayPreviewButton size={offer.size} imageId={commerce.imageId} source={previewSource} />
+                {key !== "engrained" && <DisplayPreviewButton size={offer.size} imageId={imageId} source={previewSource} />}
                 {SIGNED_SERIES.has(key) && <span style={{ display: 'block' }}>Edition of {getSizeEditionLimit(key, offer.size)} + 1 AP</span>}
               </div>
               <div style={{ color: "#716964", fontSize: "0.86rem", whiteSpace: "nowrap", textAlign: "right" }}>

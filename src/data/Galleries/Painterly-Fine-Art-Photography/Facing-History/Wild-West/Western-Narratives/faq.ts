@@ -1,6 +1,20 @@
 export const westernFAQ = [
 
   {
+    q: "Is narrative Western photography staged?",
+    a: [
+      `No. Staged photography invents a scene and performs it for the camera. Narrative Western photography is created with living historians — real people, real places, real gear — and built from frontier history rather than fabricated for effect. What is authored is the telling: the choice of moment, the composition, the light, and the painterly handling. The result is not a reenactment posed for the camera but an interrupted moment in a story already underway — one the viewer is asked to finish.`
+    ],
+  },
+
+  {
+    q: "How is narrative Western photography different from documentary Western photography?",
+    a: [
+      `Documentary Western photography records the West as it is found — ranch work, land, and daily life observed and reported. Narrative Western photography is authored: the photograph is built around a story, with a before and an after pressing on the visible moment. It is historically grounded rather than reportage — the point is not to document an event but to open one.`
+    ],
+  },
+
+  {
     q: "What are Western Narratives in this section?",
     a: [
       `Western Narratives is the story-driven branch of the Wild West section. These images are built around implication, atmosphere, and consequence rather than simple identification of cowboy, outlaw, rider, or frontier setting.`,

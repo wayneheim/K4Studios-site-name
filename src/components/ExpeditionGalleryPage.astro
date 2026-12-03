@@ -9,6 +9,7 @@ import { getExpeditionGallerySnapshot } from "@/lib/expeditionSnapshots.js";
 import type { Expedition } from "@/data/Other/Expeditions/shoots";
 import { getExpeditionProducts } from "@/data/commerce/catalog.js";
 import "@/styles/global.css";
+import "@/styles/expedition-watermark.css";
 
 const { expedition, testMode = false, galleryPage = 1 } = Astro.props as {
   expedition: Expedition;
@@ -114,14 +115,15 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
         <p class="eyebrow">Expedition Pre-Release</p>
         <h1>{expedition.title}</h1>
         <p class="lede">
-          Photographs in this Expedition are available at special pre-release pricing while they remain
-          here. New photographs will continue to be added—check back often.
+          Unreleased photographs in this Expedition are available at special pre-release pricing.
+          Released photographs link to their finished collection listings. New photographs will
+          continue to be added—check back often.
         </p>
         <aside class="release-note">
           <strong>Selected for release?</strong>
           <span>
-            When an image is chosen for a finished K4 collection, it leaves the Expedition and
-            pre-release pricing ends.
+            Released images link to the named collections. Expedition pre-release
+            pricing and options end when an image is released.
           </span>
         </aside>
 
@@ -147,9 +149,8 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
                 <h2 id="gallery-pricing-title">Expedition Prints</h2>
                 <p class="eyebrow pricing-subtitle">Pre-Release Sizes and Pricing</p>
                 <p>
-                  Special sizes and pricing are available while an image remains in this Expedition. If
-                  selected for a finished K4 collection, the image leaves the Expedition and becomes
-                  available at standard gallery pricing.
+                  Special sizes and pricing apply to unreleased photographs. Released images link to
+                  the named collections and use standard gallery pricing.
                 </p>
               </div>
               <ul class="price-grid">
@@ -210,12 +211,14 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
             </div>
           )}
 
-          <section class="image-grid" aria-label={`${expedition.title} photographs`}>
+          <p class="release-status" data-expedition-release-status role="status" aria-live="polite"></p>
+          <section class="image-grid" data-expedition-slug={expedition.slug} aria-label={`${expedition.title} photographs`}>
             {gallery?.images.map((image, index) => (
               <article class="image-card">
                 <button
                   class="image-button"
                   type="button"
+                  disabled
                   data-lightbox-open
                   data-large-src={image.srcL}
                   data-image-id={image.key}
@@ -223,10 +226,11 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
                   aria-label={`Preview Image ${reverseImageNumber(index)} from ${expedition.title}`}
                 >
                   <span
-                    class="image-frame"
+                    class="image-frame expedition-watermarked"
                     style={`--image-aspect: ${image.width || 1} / ${image.height || 1};`}
                   >
                     <img
+                      class="expedition-photo"
                       src={image.thumbnailUrl}
                       alt={`Pre-release photograph from ${expedition.title}, Image ${reverseImageNumber(index)}`}
                       width={image.width}
@@ -235,6 +239,7 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
                       decoding="async"
                       draggable="false"
                     />
+                    <img class="expedition-watermark" src="/images/26water.png" width="315" height="150" alt="" aria-hidden="true" draggable="false" />
                   </span>
                   <span class="image-meta">
                     <span class="preview-label">Image {reverseImageNumber(index)}</span>
@@ -304,7 +309,10 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
     </form>
     <div class="lightbox-content">
       <div class="lightbox-image-wrap">
-        <img data-lightbox-image src="" alt="" draggable="false" />
+        <span class="lightbox-photo expedition-watermarked">
+          <img class="lightbox-photo-image" data-lightbox-image src="" alt="" draggable="false" />
+          <img class="expedition-watermark" src="/images/26water.png" width="315" height="150" alt="" aria-hidden="true" draggable="false" />
+        </span>
         <button
           class="lightbox-nav lightbox-prev"
           type="button"
@@ -361,6 +369,8 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
   </div>
 
   <script>
+    import {initializeExpeditionReleases} from '@/lib/expeditionReleases.js';
+    void initializeExpeditionReleases(document.querySelector('.image-grid'));
     const dialog = document.querySelector("[data-lightbox]");
     const dialogImage = dialog?.querySelector("[data-lightbox-image]");
     const dialogTitle = dialog?.querySelector("[data-lightbox-title]");
@@ -373,6 +383,8 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
     const imageCounter = dialog?.querySelector("[data-image-counter]");
     const protectionMessage = document.querySelector("[data-image-protection]");
     const previewButtons = Array.from(document.querySelectorAll("[data-lightbox-open]"));
+    const availableIndexes = () => previewButtons.flatMap((button, index) =>
+      button instanceof HTMLButtonElement && button.isConnected && !button.disabled && !button.dataset.releasedUrl ? [index] : []);
     const paginationLinks = Array.from(document.querySelectorAll(".pagination a[href]"));
     let activeIndex = 0;
     let slideshowTimer;
@@ -455,9 +467,11 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
       }, 3200);
     };
 
-    const showImage = (index) => {
-      if (previewButtons.length === 0) return;
+    const showImage = (index, direction = 1) => {
+      const available = availableIndexes();
+      if (!available.length) return false;
       activeIndex = (index + previewButtons.length) % previewButtons.length;
+      while (!available.includes(activeIndex)) activeIndex = (activeIndex + direction + previewButtons.length) % previewButtons.length;
       const button = previewButtons[activeIndex];
       if (!(button instanceof HTMLElement)) return;
 
@@ -474,13 +488,14 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
       if (dialogTitle) dialogTitle.textContent = title;
       if (dialogImageId) dialogImageId.textContent = imageIdAt(activeIndex) || "";
       if (imageCounter) {
-        imageCounter.textContent = `${activeIndex + 1} of ${previewButtons.length}`;
+        imageCounter.textContent = `${available.indexOf(activeIndex) + 1} of ${available.length}`;
       }
 
-      const followingButton = previewButtons[(activeIndex + 1) % previewButtons.length];
+      const followingButton = previewButtons[available[(available.indexOf(activeIndex) + 1) % available.length]];
       if (followingButton instanceof HTMLElement && followingButton.dataset.largeSrc) {
         new Image().src = followingButton.dataset.largeSrc;
       }
+      return true;
     };
 
     const stopSlideshow = () => {
@@ -517,7 +532,8 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
     previewButtons.forEach((button, index) => {
       button.addEventListener("click", () => {
         if (!(dialog instanceof HTMLDialogElement)) return;
-        showImage(index);
+        if (!(button instanceof HTMLButtonElement) || button.disabled || button.dataset.releasedUrl || !button.isConnected) return;
+        if (!showImage(index)) return;
         trackExpeditionEvent("grid_image_click", {
           index: activeIndex,
           trigger: "expedition_thumbnail",
@@ -528,7 +544,7 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
     });
 
     const navigateImage = (offset, eventName, trigger) => {
-      showImage(activeIndex + offset);
+      if (!showImage(activeIndex + offset, offset < 0 ? -1 : 1)) return;
       trackExpeditionEvent(eventName, { index: activeIndex, trigger });
       trackDisplayedImage(trigger);
     };
@@ -542,7 +558,7 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
     slideshowButton?.addEventListener("click", toggleSlideshow);
     dialogOrder?.addEventListener("click", () => {
       const button = previewButtons[activeIndex];
-      if (!(button instanceof HTMLElement)) return;
+      if (!(button instanceof HTMLElement) || !availableIndexes().includes(activeIndex)) return;
       if (dialog instanceof HTMLDialogElement && dialog.open) dialog.close();
       window.dispatchEvent(new CustomEvent("k4:expedition-order-open", {
         detail: {
@@ -619,6 +635,17 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
     };
 
     expeditionCards.forEach((card) => {
+      // Older master scrapes may not have dimensions. Use the loaded photo's
+      // intrinsic ratio so the shared hover preview still expands correctly.
+      const photo = card.querySelector('.expedition-photo');
+      const frame = card.querySelector('.image-frame');
+      const updateAspect = () => {
+        if (photo instanceof HTMLImageElement && frame instanceof HTMLElement && photo.naturalWidth && photo.naturalHeight) {
+          frame.style.setProperty('--image-aspect', `${photo.naturalWidth} / ${photo.naturalHeight}`);
+        }
+      };
+      photo?.addEventListener('load', updateAspect);
+      updateAspect();
       card.addEventListener("pointerenter", (event) => {
         if (event.pointerType !== "mouse") return;
         window.clearTimeout(hoverExpandTimer);
@@ -675,6 +702,39 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
   </script>
 
   <style>
+    .release-status { margin: 0; color: #8a3d2b; }
+    .release-status:not(:empty) { margin: 1rem 0; }
+    .release-status :global(button) { text-decoration: underline; }
+    :global(.expedition-released-badge) {
+      position: absolute; top: 0.65rem; left: 0.65rem; z-index: 2;
+      padding: 0.3rem 0.65rem; border-radius: 3px;
+      background: #2f6b47; color: #fff; font-size: 0.75rem; font-weight: 700;
+      box-shadow: 0 1px 5px #0003;
+    }
+    .image-grid :global(a.image-button) { text-decoration: none; cursor: pointer; }
+    :global(.expedition-released-overlay) {
+      position: absolute; inset: 0; z-index: 1; display: flex;
+      flex-direction: column; justify-content: center; align-items: center;
+      gap: 0.8rem; padding: 2.8rem 1.2rem 1.2rem;
+      background: rgb(24 34 28 / 52%); color: #fff;
+      font-size: 0.9rem; line-height: 1.65; text-align: center;
+      opacity: 0; transition: opacity 200ms ease; pointer-events: none;
+    }
+    :global(.expedition-released-overlay strong) {
+      color: #d6f1df; text-decoration: underline; text-underline-offset: 3px;
+    }
+    .image-grid :global(a.image-button:hover .expedition-released-overlay),
+    .image-grid :global(a.image-button:focus-visible .expedition-released-overlay) { opacity: 1; }
+    .image-grid :global(a.image-button:hover .image-frame .expedition-photo),
+    .image-grid :global(a.image-button:focus-visible .image-frame .expedition-photo) { filter: grayscale(0.7) brightness(0.8); }
+    @media (hover: none) {
+      :global(.expedition-released-overlay) {
+        top: auto; gap: 0.3rem; padding: 0.7rem; font-size: 0.75rem; opacity: 1;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      :global(.expedition-released-overlay) { transition: none; }
+    }
     .poc-page {
       min-height: 100vh;
       color: #2d2924;
@@ -784,24 +844,26 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
     }
 
     .image-frame {
+      position: relative;
       display: grid;
       width: 100%;
       aspect-ratio: 1;
       overflow: hidden;
+      border-radius: 8px;
       place-items: center;
       background: #221f1c;
       box-shadow: 0 9px 28px rgba(39, 30, 22, 0.12);
       transition: aspect-ratio 1200ms cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    .image-frame img {
+    .image-frame .expedition-photo {
       display: block;
       width: 100%;
       height: 100%;
       object-fit: cover;
       object-position: center 42%;
       user-select: none;
-      transition: transform 240ms ease, opacity 240ms ease;
+      transition: transform 240ms ease, opacity 240ms ease, filter 240ms ease;
       -webkit-user-drag: none;
       -webkit-touch-callout: none;
     }
@@ -811,8 +873,8 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
       transition-duration: 720ms;
     }
 
-    .image-button:hover .image-frame img,
-    .image-button:focus-visible .image-frame img {
+    .image-button:hover .image-frame .expedition-photo,
+    .image-button:focus-visible .image-frame .expedition-photo {
       opacity: 0.9;
       transform: scale(1.015);
     }
@@ -990,7 +1052,13 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
       background: #1d1a17;
     }
 
-    .lightbox-image-wrap img {
+    .lightbox-photo {
+      display: inline-block;
+      max-width: 100%;
+      line-height: 0;
+    }
+
+    .lightbox-photo-image {
       display: block;
       max-width: 100%;
       max-height: calc(100vh - 76px);
@@ -1002,7 +1070,7 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
       -webkit-touch-callout: none;
     }
 
-    .lightbox-image-wrap img.is-transitioning {
+    .lightbox-photo-image.is-transitioning {
       opacity: 0;
     }
 
@@ -1367,8 +1435,8 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
         padding: 14px;
       }
 
-      .lightbox-image-wrap img {
-        max-height: 100%;
+      .lightbox-photo-image {
+        max-height: calc(66vh - 28px);
       }
 
       .lightbox-nav {

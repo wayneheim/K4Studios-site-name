@@ -1,3 +1,4 @@
+const { mergeStoredRecord } = require("../lib/gallery-preserved-fields.cjs");
 // netlify/functions/updateArchive.js
 // Manages the Archive gallery - adds/removes images when they're hidden/unhidden
 //
@@ -110,6 +111,7 @@ function normalizeImage(raw, sourceGalleryPath) {
   // Image sources
   if (raw.src != null || raw.url != null) out.src = normalizeSmartPunctuation(raw.src || raw.url);
   if (raw.srcXL != null) out.srcXL = normalizeSmartPunctuation(raw.srcXL);
+  if (raw.srcX2 != null) out.srcX2 = normalizeSmartPunctuation(raw.srcX2);
   if (raw.srcL != null) out.srcL = normalizeSmartPunctuation(raw.srcL);
   if (raw.srcM != null) out.srcM = normalizeSmartPunctuation(raw.srcM);
   if (raw.srcS != null) out.srcS = normalizeSmartPunctuation(raw.srcS);
@@ -149,7 +151,8 @@ exports.handler = async (event) => {
     let archiveData = [];
     try {
       const code = await fs.readFile(ARCHIVE_PATH, "utf8");
-      archiveData = extractArrayFromMjs(code) || [];
+      archiveData = extractArrayFromMjs(code);
+      if (!Array.isArray(archiveData)) throw new Error("Could not parse Archive galleryData; file unchanged");
     } catch (err) {
       if (err.code !== "ENOENT") throw err;
       // File doesn't exist yet, start fresh with ghost
@@ -174,7 +177,7 @@ exports.handler = async (event) => {
       const existingIndex = archiveData.findIndex(img => img.id === imageId);
       if (existingIndex >= 0) {
         // Update existing entry - ensure visibility is "show"
-        archiveData[existingIndex] = normalizeImage(imageData, sourceGalleryPath);
+        archiveData[existingIndex] = mergeStoredRecord(archiveData[existingIndex], normalizeImage(imageData, sourceGalleryPath));
         console.log(`[updateArchive] Updated existing archive entry for ${imageId}`);
       } else {
         // Add new entry
@@ -334,7 +337,7 @@ exports.handler = async (event) => {
         const existingIndex = archiveData.findIndex(e => e.id === img.id);
         
         if (existingIndex >= 0) {
-          archiveData[existingIndex] = normalized;
+          archiveData[existingIndex] = mergeStoredRecord(archiveData[existingIndex], normalized);
           updatedCount++;
           console.log(`[updateArchive] Sync-updated ${img.id}`);
         } else {

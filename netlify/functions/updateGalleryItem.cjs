@@ -3,7 +3,7 @@ const fs = require("fs/promises");
 const path = require("path");
 const recast = require("recast");
 const babelParser = require("@babel/parser");
-const visualIndex = require("./visualIndex");
+const visualIndex = require("./visualIndex.cjs");
 
 /* ===== new: path guards & helpers ===== */
 const ALLOWED_ROOTS = ["src/data/Galleries", "src/pages/Other", "src/data/Other"]; // support all trees used by editors
@@ -36,6 +36,11 @@ function parse(code) {
 function getStringValue(node) {
   if (!node) return null;
   if (node.type === "StringLiteral") return node.value;
+  if (node.type === "TaggedTemplateExpression" && node.tag?.type === "MemberExpression"
+      && node.tag.object?.name === "String" && node.tag.property?.name === "raw"
+      && node.quasi.expressions.length === 0) {
+    return node.quasi.quasis.map(q => q.value.raw).join("");
+  }
   if (node.type === "TemplateLiteral") {
     const raw = node.quasis.map((q) => q.value.cooked ?? q.value.raw).join("");
     return raw;
@@ -67,7 +72,8 @@ function setProp(obj, name, valueNode) {
   }
 }
 
-exports.handler = async (event) => {
+function createGalleryItemHandler(io = fs, { stageOnly = false } = {}) {
+const handler = async (event) => {
   // GET: Fetch gallery data for reading
   if (event.httpMethod === "GET") {
     try {
@@ -81,7 +87,7 @@ exports.handler = async (event) => {
         return { statusCode: 400, body: e.message };
       }
       
-      const code = await fs.readFile(absPath, "utf8");
+      const code = await io.readFile(absPath, "utf8");
       const ast = parse(code);
       
       // Find the galleryData array
@@ -112,6 +118,29 @@ exports.handler = async (event) => {
         }
       });
       
+      if (event.queryStringParameters?.action === "fetchImageUrls") {
+        if (process.env.NETLIFY_DEV !== "true") {
+          return { statusCode: 403, body: JSON.stringify({ error: "Image URL fetching is available in the local admin tools only." }) };
+        }
+        const imageId = event.queryStringParameters?.id;
+        if (!items.some(item => item.id === imageId)) {
+          return { statusCode: 404, body: JSON.stringify({ error: "Image not found in the selected dataset." }) };
+        }
+        const { fetchImageUrls } = require("../lib/smugmug-image-urls.cjs");
+        const fields = String(event.queryStringParameters?.fields || "").split(",").filter(Boolean);
+        try {
+          const result = await fetchImageUrls(imageId, fields);
+          return { statusCode: 200, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" }, body: JSON.stringify(result) };
+        } catch (error) {
+          // Never return OAuth headers, API response bodies, or fetch exception URLs.
+          const controlled = /^(Invalid image URL fields\.|Invalid image ID\.|Image URL fetching is available in the local admin tools only\.|The saved SmugMug owner (?:connection (?:was not found|is incomplete)|identity could not be verified)\.)$/.test(error.message);
+          const message = controlled ? error.message : /^SmugMug HTTP (401|403)$/.test(error.message)
+            ? "SmugMug owner access was rejected. Reconnect the saved owner authorization."
+            : "SmugMug could not return the image URLs. Existing values are unchanged; try again.";
+          return { statusCode: 502, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ error: message }) };
+        }
+      }
+
       return {
         statusCode: 200,
         headers: { 
@@ -131,7 +160,15 @@ exports.handler = async (event) => {
   if (event.httpMethod !== "POST") return { statusCode: 405, body: "Method Not Allowed" };
 
   try {
-    const { datasetPath, id, patch } = JSON.parse(event.body || "{}");
+    const body = JSON.parse(event.body || "{}");
+    if (body.action === 'saveEditorBatch' && !stageOnly) {
+      const { saveGalleryEditorBatch } = require('../lib/gallery-editor-batch.cjs');
+      return await saveGalleryEditorBatch(body, {
+        fs: io, resolveDatasetAbsolute, createGalleryItemHandler,
+        createRegistryHandler: require('./seriesRegistry.cjs').createRegistryHandler,
+      });
+    }
+    const { datasetPath, id, patch } = body;
     if (!datasetPath || !id || !patch) return { statusCode: 400, body: "Missing datasetPath, id, or patch" };
 
     // safe resolve (accepts Galleries + Other, normalizes slashes, blocks traversal)
@@ -142,7 +179,7 @@ exports.handler = async (event) => {
       return { statusCode: 400, body: e.message };
     }
 
-    const code = await fs.readFile(absPath, "utf8");
+    const code = await io.readFile(absPath, "utf8");
     const ast = parse(code);
 
     // find: export const galleryData = [ ... ]
@@ -182,8 +219,13 @@ exports.handler = async (event) => {
     }
     if (!target) return { statusCode: 404, body: `Item id ${id} not found in ${datasetPath}` };
 
+    if (Object.keys(patch).length === 0) {
+      return { statusCode: 200, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ok: true, unchanged: true, id }) };
+    }
+
     // Check if this is a delete operation (status === "removed")
     if (patch.status === "removed") {
+      if (!stageOnly) {
       // Remove from series registry first
       try {
         const seriesRegistry = require("./seriesRegistry");
@@ -208,13 +250,14 @@ exports.handler = async (event) => {
       } catch (vizErr) {
         console.warn("[updateGalleryItem] Failed to remove from visual index:", vizErr.message);
       }
+      }
       
       // Remove the entire entry from the array
       arrNode.elements.splice(targetIndex, 1);
       
       // Write back
       const output = recast.print(ast, { quote: "double" }).code;
-      await fs.writeFile(absPath, output, "utf8");
+      await io.writeFile(absPath, output, "utf8");
       
       return {
         statusCode: 200,
@@ -237,6 +280,18 @@ exports.handler = async (event) => {
     if (patch.alt != null) setProp(target, "alt", makeStringNode(patch.alt, usesTemplate));
     if (patch.description != null) setProp(target, "description", makeStringNode(patch.description, usesTemplate));
     if (patch.story != null) setProp(target, "story", makeStringNode(patch.story, usesTemplate));
+
+    // Omitted source fields stay unchanged, including X2 on older records.
+    // An explicit null removes a URL; an empty string deliberately clears it.
+    for (const field of ["src", "srcXL", "srcL", "srcM", "srcS", "srcX2", "srcOriginal"]) {
+      if (!Object.prototype.hasOwnProperty.call(patch, field) || patch[field] === undefined) continue;
+      if (patch[field] === null) {
+        const existing = getProp(target, field);
+        if (existing) target.properties = target.properties.filter(p => p !== existing);
+      } else {
+        setProp(target, field, makeStringNode(String(patch[field]), usesTemplate));
+      }
+    }
 
     if (patch.collectorNotes != null || patch.notes != null) {
       const noteVal = patch[notesKey] ?? patch.collectorNotes ?? patch.notes;
@@ -337,16 +392,14 @@ exports.handler = async (event) => {
 
     // write back
     const output = recast.print(ast, { quote: "double" }).code;
-    console.log('[updateGalleryItem] Writing to', absPath, 'for id:', id);
-    console.log('[updateGalleryItem] Patch applied:', JSON.stringify(patch));
-    await fs.writeFile(absPath, output, "utf8");
-    console.log('[updateGalleryItem] File written successfully');
+    await io.writeFile(absPath, output, "utf8");
+    if (!stageOnly) console.log('[updateGalleryItem] File written successfully for', id);
 
     // Generate visual fingerprint for similarity detection
     try {
       const srcProp = getProp(target, "src");
       const imageUrl = getStringValue(srcProp?.value);
-      if (imageUrl && imageUrl.startsWith("http")) {
+      if (!stageOnly && imageUrl && imageUrl.startsWith("http")) {
         // Run visual indexing in background (don't block response)
         visualIndex.indexImage(id, imageUrl, datasetPath)
           .then(result => {
@@ -374,4 +427,7 @@ exports.handler = async (event) => {
 };
 
 // Separate browsing, visitor actions, and administrative/transaction usage.
-exports.handler = require("../lib/function-budget.cjs").withFunctionBudget("updateGalleryItem", exports.handler);
+return handler;
+}
+exports.createGalleryItemHandler = createGalleryItemHandler;
+exports.handler = require("../lib/function-budget.cjs").withFunctionBudget("updateGalleryItem", createGalleryItemHandler());

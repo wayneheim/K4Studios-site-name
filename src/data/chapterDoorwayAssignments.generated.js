@@ -14940,12 +14940,17 @@ export const chapterDoorwayAssignments = {
     "theme": "engrained",
     "href": "/Engrained",
     "frameIndex": 1
+  },
+  "i-gcx5g9X": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 0
   }
 };
 
 export const chapterDoorwayCursors = {
   "nativeAmerican": 32,
-  "western": 805,
+  "western": 806,
   "civilWar": 92,
   "wwii": 729,
   "roaring20s": 48,
@@ -14956,11 +14961,11 @@ export const chapterDoorwayCursors = {
 };
 
 export const chapterDoorwayAssignmentMeta = {
-  "generatedAt": "2026-11-30T21:45:14.693Z",
-  "assignedCount": 2988,
+  "generatedAt": "2026-12-02T03:38:13.266Z",
+  "assignedCount": 2989,
   "themeCounts": {
     "nativeAmerican": 30,
-    "western": 759,
+    "western": 760,
     "civilWar": 92,
     "wwii": 726,
     "roaring20s": 48,

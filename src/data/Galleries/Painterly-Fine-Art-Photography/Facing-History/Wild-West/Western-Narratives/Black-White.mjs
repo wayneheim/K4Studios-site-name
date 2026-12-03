@@ -34,7 +34,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-mqQxwNn/0/Kwqqv4rb62p4JxjTpgWgfPWGWDFHhFsW3LRBHPznL/S/_HF23312-1246-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-mqQxwNn/A",
-
     "keywords": [
       "Western Cowboy Portraits",
       "outlaw portraits",
@@ -52,14 +51,13 @@ export const galleryData = [
       "painterly Western images",
       "painterly Western photograph"
     ],
-
-    "story": "The window holds nothing yet — only the road, the dust, and the wait.\nWhat he's waiting for hasn't arrived yet - but it will. Out here, you learn the difference.\n\nThe weight in his hands is familiar. Not a threat. Not a promise. Just a tool that has already earned its place. The kind of thing you don't talk about once you understand it.\n\nNothing moves.\nThat's the answer for now.",
+    "story": "The window holds nothing yet - only the road, the dust, and the wait.\nWhat he's waiting for hasn't arrived yet - but it will. Out here, you learn the difference.\n\nThe weight in his hands is familiar. Not a threat. Not a promise. Just a tool that has already earned its place. The kind of thing you don't talk about once you understand it.\n\nNothing moves.\nThat's the answer for now.",
     "notes": "This work draws strength from restraint - an approach rooted in the pictorialist tradition and echoed in the controlled narrative authority of Frederic Remington's quieter compositions. Rather than dramatizing action, the image allows tension to accumulate through posture, light, and unresolved expectation.\n\nThe framing and tonal discipline emphasize presence over performance, aligning the piece with cinematic Western stills where meaning emerges in what is withheld. The subject's authority is not declared; it is assumed, earned, and patiently maintained.\n\nAs part of a narrative-driven body of Western fine art photography, this image rewards prolonged viewing - inviting collectors who value atmosphere, canon awareness, and psychological depth within contemporary interpretations of the American West.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 0,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-HfQ5NVR",
@@ -108,7 +106,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-nZbDC9C/3/NKfD2D6xFMwkHP6QTHzNNCwNN5kFwzdB9p5tkhsLT/S/_HF20466-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Native-Americans/n-3qSRW8/i-nZbDC9C/A",
-
     "keywords": [
       "Native American art prints",
       "Native American fine art photography",
@@ -121,19 +118,16 @@ export const galleryData = [
       "Native American tradition",
       "Native American wall art"
     ],
-
-    "story": "A past not left behind — standing side by side, close enough to feel yet just beyond reach. Standing true. That which was given — legacy not to be carried lightly. Each settling into the hands, the shoulders, every breath — not as burden, but as presence. Some things are not simply remembered. They are held.",
+    "story": "A past not left behind - standing side by side, close enough to feel yet just beyond reach. Standing true. That which was given - legacy not to be carried lightly. Each settling into the hands, the shoulders, every breath - not as burden, but as presence. Some things are not simply remembered. They are held.",
     "notes": "Time settles into this image through posture and gaze rather than action. The seated position lowers the energy of the frame, creating a sense of grounded presence that contrasts with the upward direction of the figure's attention. The softened tonal field removes distraction, allowing the viewer to engage with the quiet weight of experience. This is a work that invites slow looking, where meaning emerges through stillness rather than narrative progression.",
     "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 2,
-
     "themes": {
       "na-narrative-b-w-images": 5
     },
-
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-qMQf7b6",
@@ -586,7 +580,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-hrx5g4S/6/KS6XrcVnhFZpw3XSVB3nKdBTb4JtbtjswTtmVR7Ph/S/_HF20502-Enhanced-NR-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-hrx5g4S/A",
-
     "keywords": [
       "American frontier",
       "cowboy art",
@@ -609,18 +602,15 @@ export const galleryData = [
       "frontier photography",
       "western grit"
     ],
-
     "story": "Just inside the doorway, the badge catches what little light the afternoon gives. Arms relaxed, eyes steady, the sheriff takes in every word - silent, patient, impossible to read.\n\nNo interruption, no rush. Out here, judgment waits for the whole story. Folks know he'll listen, but what he decides to do with what he hears - that's another matter entirely.",
     "notes": "The figure's quiet posture and shadowed doorway evoke the long visual tradition of Western lawmen portrayed as observers first and enforcers second. Rather than dramatizing confrontation, the composition centers on presence - the calm authority of someone accustomed to hearing both sides before judgment is passed.\n\nSubtle lighting and restrained contrast give the portrait a painterly atmosphere, emphasizing the badge, weathered features, and period clothing. The effect recalls classic frontier portrait traditions where character and restraint carry the narrative weight of the scene.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 15,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-dLDF4Q6",
@@ -833,7 +823,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-stm5tCK/0/LbPLsBNwXvCsPPK9qm5FDD2d9chrTFTQJhz6LHFVV/S/_HF20974-Edit-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-stm5tCK/A",
-
     "keywords": [
       "american frontier",
       "frontier life",
@@ -851,23 +840,18 @@ export const galleryData = [
       "narrative Western art",
       "cinematic stills"
     ],
-
-    "story": "One hand rises — not to command, but to commit. The land does not argue. The direction is chosen, and in that choice the future narrows into a single line. She watches, understanding that once the path is named, there is no clean way to unname it.",
+    "story": "One hand rises - not to command, but to commit. The land does not argue. The direction is chosen, and in that choice the future narrows into a single line. She watches, understanding that once the path is named, there is no clean way to unname it.",
     "notes": "The raised gesture functions as a compositional anchor, guiding the eye while implying consequence beyond the frame. Influenced by the narrative restraint seen in artists such as Frederic Remington and N.C. Wyeth, the image avoids spectacle in favor of implication. The painterly handling softens transitions while preserving structure, allowing land, figure, and gesture to share equal weight.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "show",
     "sortOrder": 21,
-
     "themes": {
       "na-narrative-b-w-images": 10
     },
-
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-k5zmxS5",
@@ -916,7 +900,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-M95HTNH/0/MpRhMrZWvPWFsG9DLjt8WNjTvRT7FCXFRJcdRqVnV/S/_DSF9690-Edit-2-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-M95HTNH/A",
-
     "keywords": [
       "Black And White Cowboy Art",
       "Black And White Cowboy Photography",
@@ -939,18 +922,15 @@ export const galleryData = [
       "painterly Western images",
       "Explore Western Photography"
     ],
-
     "story": "Unflinching. Not for the wind in the trees, not for the world's expectations. They called her delicate. She calls herself done with waiting.\n\nWith boots planted and spine tall, she stands in the clearing like a challenge - to the past, to the present, to anyone still unsure if she belongs. Her defiance isn't spoken, it's etched in the line she won't cross.",
     "notes": "This portrait fuses classical pictorialism with modern feminist undertones, inviting viewers to reconsider the archetype of the cowgirl not as sidekick, but as sovereign. The misty blur lends a dreamlike veneer, but the subject's expression is resolute - a contradiction that elevates the piece.\n\nIn an era where assertiveness from women was often erased from the record, this image restores it with elegance and quiet power. A striking addition to any fine art collection focused on Western storytelling, historical reclamation, and the evolving face of American identity.",
     "rating": 5,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 23,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-TzGJNJz",
@@ -964,7 +944,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-TzGJNJz/0/Kzmkm3svJms2nCJPXDc839ZQtZsWcbqt4TdFsZpK4/S/_WHO0760-1136-1137-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-TzGJNJz/A",
-
     "keywords": [
       "cowboy art",
       "cowboy portraits",
@@ -979,20 +958,17 @@ export const galleryData = [
       "narrative Western art",
       "wild west photography"
     ],
-
     "story": "Dawn breaks thin and gray across the pass. The wild tangle of brush and cottonwoods casts shadows of discontent. Dust clings, rifle steady. He scans the horizon - watchful, silent, every sense tuned for movement in the morning stillness. Somewhere out there lies the truth, the path that must be followed. For now, the land speaks in whispers.",
     "notes": "Echoing the visual storytelling of classic illustrators and Western masters like Wyeth and Remington, this image balances tension and restraint within its composition. Heim's use of painterly light and subdued palette draws out both the emotional gravity and subtle details - the dust on boots, the readiness in the rider's posture. The framing - caught between shadows and the first light of day - invites collectors to experience not just a scene, but the psychological pause between action and consequence. This work stands as a testament to the power of narrative quietude in Western art, elevating the mythos of the lone pursuer into high art.",
     "rating": 3,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 24,
-
     "themes": {
       "cowboys-with-horses": 2,
       "cowboys-horses-b-w": 2
     },
-
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-kxnK2MM",
@@ -1043,7 +1019,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-DLnxMgZ/0/KbxXnSJfHrWBXgVg5dM6VjCrqFNzKwbfQZqQ5zW6R/S/_HF26558-983-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-DLnxMgZ/A",
-
     "keywords": [
       "American frontier",
       "cowboy art",
@@ -1060,20 +1035,17 @@ export const galleryData = [
       "cinematic western",
       "rugged spirit"
     ],
-
     "story": "The open plain ahead, the law at his back, and nothing left to gamble but speed. Dust churns in his wake as he gambles everything on speed and nerve. There's another rider gaining ground, relentless as a shadow. For the outlaw, each shot of adrenaline is borrowed time - a last, wild push before fate calls in its debt.",
     "notes": "Composition channels the energy and grit of classic frontier illustration - notice the blur of hooves, the tension in the rider's grip, and the charged gaze as he barrels through dust and danger. Painterly technique elevates the moment, layering movement and light to conjure both the chaos and poetry of escape. For collectors, this piece stands as a visual homage to the lawless legends of the West - a snapshot of desperation, resolve, and the endless chase that defines the American outlaw myth.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 26,
-
     "themes": {
       "cowboys-with-horses": 5,
       "cowboys-horses-b-w": 5
     },
-
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-N77wcxb",
@@ -1449,7 +1421,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-RMdScDd/0/KtjWfWrwzC4nGgrG25Z4nFzDsWjn5vfhhSzcb926V/S/_DSF9039-Enhanced-NR-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-RMdScDd/A",
-
     "keywords": [
       "cowboy art",
       "cowboy artwork",
@@ -1468,18 +1439,15 @@ export const galleryData = [
       "frontier life",
       "cinematic stills"
     ],
-
-    "story": "A while now, rooted to the spot — not movin', not speakin', just watchin'. Just watchin - .\n\nSome say he's waitin - on a man who owes him blood.\nOthers think he's tryin - to talk himself outta somethin he's already decided to do. Either way, the hand near his gun hasn't moved an inch. And whatever's out there - it sure as hell has his full attention.",
+    "story": "A while now, rooted to the spot - not movin', not speakin', just watchin'. Just watchin - .\n\nSome say he's waitin - on a man who owes him blood.\nOthers think he's tryin - to talk himself outta somethin he's already decided to do. Either way, the hand near his gun hasn't moved an inch. And whatever's out there - it sure as hell has his full attention.",
     "notes": "This portrait is a masterclass in restrained storytelling. The pose is deceptively calm, but there's pressure building behind the eyes - a tension that lives between memory and intent. The rough-hewn textures of the wood and the softened grain of the photograph nod to Pictorialist traditions, while the character's stance and costuming anchor it firmly in the mythos of the American West.\n\nLight and shadow carry equal narrative weight here, turning a quiet moment into a crucible of decision. For collectors, this piece embodies the emotional ambiguity and visual depth that define Western fine art at its highest level - less a picture of a cowboy, more a study in resolve, regret, and reckoning.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 36,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-hXKvJHC",
@@ -1646,7 +1614,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-BBZjZD6/3/LzXqdbXkntFDvHgzfW7dFhTsZjXv9HqM9vJcVZchB/S/_ANA0584-Edit-Edit-3-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-BBZjZD6/A",
-
     "keywords": [
       "American frontier",
       "cowboy art",
@@ -1670,18 +1637,15 @@ export const galleryData = [
       "wild west painterly photography",
       "wild west photography"
     ],
-
-    "story": "The ranch morning holds still — saddle ready, horizon wide, instinct doing the work. Years of routine make the moment feel effortless, yet the readiness in his stance tells another story - this is work built on instinct and repetition.",
+    "story": "The ranch morning holds still - saddle ready, horizon wide, instinct doing the work. Years of routine make the moment feel effortless, yet the readiness in his stance tells another story - this is work built on instinct and repetition.",
     "notes": "This composition captures the poised anticipation of a working cowboy in a rare moment before action. The framing emphasizes the sturdy rail as both a physical anchor and a visual lead-in to the subject, while the slight forward lean suggests readiness. Textural detail in the weathered wood contrasts with the smoother tonal gradations of the cowboy's attire, underscoring the interplay between environment and subject. High ISO rendering adds a film-like grain that enhances authenticity without overwhelming the finer details.",
     "rating": 5,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 41,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-xfqTp8K",
@@ -1956,7 +1920,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-BQw2kzC/19/K4VRH5nKQBvN3f5Z7q7xZ44DzNWxjRjrJ4RWd3zzq/S/_HF20116-Edit-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-BQw2kzC/A",
-
     "keywords": [
       "American frontier",
       "cowboy art",
@@ -1980,18 +1943,15 @@ export const galleryData = [
       "frontier photography",
       "western grit"
     ],
-
-    "story": "Sun's dropped, but the grass still moves out there. Old rifle feels heavier when there's nothing to shoot at, heavier still when you've outlasted the herds. Too much silence for anyone but the wind. Memories drift in with the dusk — faces, stampedes, nights colder than this. The vigil is habit. He's not sure how to do anything else. And sometimes, a man's only job is to wait.",
+    "story": "Sun's dropped, but the grass still moves out there. Old rifle feels heavier when there's nothing to shoot at, heavier still when you've outlasted the herds. Too much silence for anyone but the wind. Memories drift in with the dusk - faces, stampedes, nights colder than this. The vigil is habit. He's not sure how to do anything else. And sometimes, a man's only job is to wait.",
     "notes": "The hunter's pose, equal parts rest and readiness, echoes the classic Western painters but with a modern, psychological touch: a portrait of a man who has outlasted the herds, still keeping watch for something that may never return.\n\nLight and composition are painterly, with subtle gradations softening the tension between figure and land. The empty space around him feels as important as the subject himself - much like the postwar works of Russell or the existential quiet of Ansel Adams - human studies. Here, the rifle is less a weapon than an anchor, a reminder of vanished herds and uncounted miles.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 48,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-N3S92fb",
@@ -2005,7 +1965,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-N3S92fb/1/NMbC628qBbzSp289z4j2Jrs6vnKfL9qpN4gzTHNXQ/S/_O1H0439-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-N3S92fb/A",
-
     "keywords": [
       "cowboy art",
       "cowboy portraits",
@@ -2022,18 +1981,15 @@ export const galleryData = [
       "cowboys",
       "Explore Western Photography"
     ],
-
-    "story": "Patchwork light, hat tipped low, thumb circling the rim of his mug — creaks in the floorboards, minutes in the dust.\n\nThe wait isn't new; it's a skill, like riding or shooting - one learned slow, by necessity and repetition.\n\nOut here, patience is its own kind of power - because sometimes, the only thing to do is wait until it's your turn again.",
+    "story": "Patchwork light, hat tipped low, thumb circling the rim of his mug - creaks in the floorboards, minutes in the dust.\n\nThe wait isn't new; it's a skill, like riding or shooting - one learned slow, by necessity and repetition.\n\nOut here, patience is its own kind of power - because sometimes, the only thing to do is wait until it's your turn again.",
     "notes": "A meditation on time, sunlight, and the slow demands of frontier life.\n\nThe angled beams, slouched hat, and worn hands recall the contemplative quietude of Laura Gilpin and Wyeth's interiors, where the true subject is often the pause between moments. Painterly shadows and floorboard geometry heighten the sense of solitude and expectancy, making the viewer a participant in the act of waiting.\n\nWorks like this endure because they capture not action, but anticipation - reminding us that endurance, not excitement, is the heartbeat of the West.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 49,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-PvHHPSq",
@@ -2081,7 +2037,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2025/i-d7DbWRC/0/LsdDfvTf7Rh8qpC5Mvsv7wb5QQhFddvW6KwR9jZ4W/S/_HF23855-738-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2025/i-d7DbWRC/A",
-
     "keywords": [
       "frontier life",
       "American frontier",
@@ -2099,14 +2054,13 @@ export const galleryData = [
       "cowboy portraits",
       "cowboy artwork"
     ],
-
-    "story": "Behind the camera, steady as the horizon — one eye searching, one eye hidden, both tuned to the wild rhythm of the frontier.\n\nDust drifts and light shifts, but his focus never wavers; every frame is a wager against time, a chance to hold a piece of the West before it slips away.\n\nSome chase glory with a gun - he captures it, quietly, through glass and nerve.",
+    "story": "Behind the camera, steady as the horizon - one eye searching, one eye hidden, both tuned to the wild rhythm of the frontier.\n\nDust drifts and light shifts, but his focus never wavers; every frame is a wager against time, a chance to hold a piece of the West before it slips away.\n\nSome chase glory with a gun - he captures it, quietly, through glass and nerve.",
     "notes": "A rare glimpse at the maker, not just the myth - a portrait that honors those who preserved the West one frame at a time.\n\nThe direct gaze, sturdy stance, and era-accurate camera evoke the spirit of early pioneers like Timothy O - Sullivan and Laura Gilpin, where documentation becomes its own form of authorship. Painterly light and soft edges transform technical process into narrative, elevating the photographer to a subject worthy of legend.\n\nSuch images last because they reveal the West not only as it was lived, but as it was seen - and saved - by the ones behind the glass.",
     "rating": 3,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 51,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-Vpmx6ck",
@@ -2323,7 +2277,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-6mQrB7h/3/MfxFKLs97PR7H6XLJMSVGv7KWBHJBdN6qTSTp8bVp/S/_HF29317-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-6mQrB7h/A",
-
     "keywords": [
       "American frontier",
       "frontier life",
@@ -2337,18 +2290,15 @@ export const galleryData = [
       "painterly Western photography",
       "painterly Western images"
     ],
-
-    "story": "The note comes out wrong the first time. It usually does. Bow unsteady, fingers certain of nothing yet — but the tune underneath is already hers, waiting on her hands to learn what her ear decided an hour ago. Patience stands over her, arms folded. Not softness. The other kind of love — the kind that stays in the room until it lands. Outside, the frontier goes on without them. Inside, one more try.",
+    "story": "The note comes out wrong the first time. It usually does. Bow unsteady, fingers certain of nothing yet - but the tune underneath is already hers, waiting on her hands to learn what her ear decided an hour ago. Patience stands over her, arms folded. Not softness. The other kind of love - the kind that stays in the room until it lands. Outside, the frontier goes on without them. Inside, one more try.",
     "notes": "This piece highlights the quiet rituals of frontier life - a lesson in patience and perseverance set to music. The composition draws the eye to the exchange between teacher and student, using soft, directional light to emphasize the intimacy of the moment. The violin, an unusual prop in cowboy imagery, hints at the cultural threads that wove through even the harshest landscapes. Notice the contrast between the girl's focused posture and the gentle authority of her mentor, as well as the subtle interplay of shadow and texture across the cabin interior. This is Western fine art at its most cinematic: a painterly photograph that captures not just what the West looked like, but what it felt like to live and learn there.",
     "rating": 3,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 57,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-KWLFPL9",
@@ -2480,7 +2430,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-tMGHpqv/0/LLzQ7tPtSnf9rBWbVdg9dwN8HdQ3r77PnFrGcNDrW/S/_HF21068-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-tMGHpqv/A",
-
     "keywords": [
       "western cowboy art",
       "frontier life",
@@ -2497,23 +2446,18 @@ export const galleryData = [
       "cowboys",
       "cowboy art"
     ],
-
-    "story": "Ahead, where the trail narrows to a single line — gone before anyone thinks to follow.\n\nThe grass parts, the ground opens, and the decision has already been made. Whatever follows will follow on its own time. She does not slow for permission, nor does she check to see who agrees.\n\nSome paths aren't chosen. They're claimed by the one willing to go first.",
+    "story": "Ahead, where the trail narrows to a single line - gone before anyone thinks to follow.\n\nThe grass parts, the ground opens, and the decision has already been made. Whatever follows will follow on its own time. She does not slow for permission, nor does she check to see who agrees.\n\nSome paths aren't chosen. They're claimed by the one willing to go first.",
     "notes": "The composition is built on forward movement, with the lead figure placed slightly ahead and separated from the second rider, creating a natural sense of progression through space. This spacing establishes hierarchy without overt emphasis, allowing the viewer to read direction and intent through positioning alone.\n\nThere is a strong connection to traditional Western compositions where figures move through landscape rather than confront the viewer. The diagonal flow created by the horse and terrain carries the eye upward and forward, reinforcing a sense of travel rather than momentary action.\n\nSoftened tonal transitions and controlled contrast keep the image grounded in atmosphere, aligning with a pictorialist approach that favors cohesion over sharp delineation. The result is a piece that prioritizes continuity and movement through environment, inviting the viewer to follow rather than observe from a distance.",
     "rating": 5,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "show",
     "sortOrder": 61,
-
     "themes": {
       "na-narrative-b-w-images": 1
     },
-
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-qpF8JQN",
@@ -2527,7 +2471,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-qpF8JQN/3/LRWHXnXrBQkBTzjfd8SRMQPJWmWQ2Dw76kRmX8Lh7/S/_HF29382-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-qpF8JQN/A",
-
     "keywords": [
       "American frontier",
       "frontier life",
@@ -2545,23 +2488,20 @@ export const galleryData = [
       "western grit",
       "western art"
     ],
-
-    "story": "Sleeves rolled, hands steady despite the hurry pressing in from every side. One gesture — small, precise — and the girl mirrors him, watching closely, afraid to miss the moment that matters. Blood, cloth, breath. Instructions come quietly, timed between movements rather than spoken over them. Two fingers correct her grip, then let go — trusting the lesson to land. They work without looking up. Learning happens in the doing.",
+    "story": "Sleeves rolled, hands steady despite the hurry pressing in from every side. One gesture - small, precise - and the girl mirrors him, watching closely, afraid to miss the moment that matters. Blood, cloth, breath. Instructions come quietly, timed between movements rather than spoken over them. Two fingers correct her grip, then let go - trusting the lesson to land. They work without looking up. Learning happens in the doing.",
     "notes": "The composition centers on proximity and shared focus, drawing attention to the exchange of knowledge between teacher and apprentice. Their posture and eye contact form a quiet visual dialogue, emphasizing instruction through action rather than words. Soft tonal transitions and restrained contrast reinforce the pictorialist atmosphere, allowing gesture and human connection to carry the emotional weight of the scene.",
     "rating": 5,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 62,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-8NsWqJQ",
     "title": "At Full Draw",
-    "description": "A Native American warrior at full draw fills the frame — buffalo-horn headdress, painted face, the longbow stretched across the picture like a held note. Wayne Heim's painterly black and white treatment strips the scene to muscle, horn, and intent: Native American fine art photography that confronts rather than poses, a warrior portrait made as fine art wall art for collectors who want the West at its most direct.\n\n© Wayne Heim",
+    "description": "A Native American warrior at full draw fills the frame - buffalo-horn headdress, painted face, the longbow stretched across the picture like a held note. Wayne Heim's painterly black and white treatment strips the scene to muscle, horn, and intent: Native American fine art photography that confronts rather than poses, a warrior portrait made as fine art wall art for collectors who want the West at its most direct.\n\n© Wayne Heim",
     "alt": "Native American warrior wearing a buffalo-horn headdress and striped face paint, drawing a longbow at full stretch with a shield on his back, a tipi edge behind him, in a painterly black and white portrait.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-8NsWqJQ/0/K7XTDHVRfmJ6r9fQptQSLP6tnmjD5ms88Wv6nKzrF/XL/_HF27362-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-8NsWqJQ/0/K7XTDHVRfmJ6r9fQptQSLP6tnmjD5ms88Wv6nKzrF/XL/_HF27362-Edit-XL.jpg",
@@ -2570,27 +2510,21 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-8NsWqJQ/0/M4GzLswrsPjXmSmBZhfrtSMdpXdDwZm9jcLp66fgd/S/_HF27362-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-8NsWqJQ/A",
-
     "keywords": [
       "Native American art prints; Native American fine art photography; Native American photography; Native American portraits; painterly Native American portraits; Native American heritage art; Native American tradition; spirit of the West; Native American wall art; Native American warrior portrait"
     ],
-
     "story": "The string knows the rest.\n\nHis arm does not shake. It has forgotten how.\n\nWhatever stands in front of that arrow has already decided.\nIt just hasn't said so out loud.",
-    "notes": "The longbow is the composition's engine — a single diagonal that enters one edge of the frame and leaves the other, with the sitter's extended arm doubling it, so the whole picture leans into the draw. Against the genre's habit of profile views and averted gazes, this portrait is frontal and confrontational: the painted face meets the viewer at the exact moment of greatest tension. The high-key, washed background works like a studio backdrop dragged outdoors, isolating horn, feather, and muscle in hard tonal contrast while the shield's curve behind the shoulder quietly echoes the bow's arc.",
+    "notes": "The longbow is the composition's engine - a single diagonal that enters one edge of the frame and leaves the other, with the sitter's extended arm doubling it, so the whole picture leans into the draw. Against the genre's habit of profile views and averted gazes, this portrait is frontal and confrontational: the painted face meets the viewer at the exact moment of greatest tension. The high-key, washed background works like a studio backdrop dragged outdoors, isolating horn, feather, and muscle in hard tonal contrast while the shield's curve behind the shoulder quietly echoes the bow's arc.",
     "rating": 5,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "show",
     "sortOrder": 63,
-
     "themes": {
       "na-narrative-b-w-images": 4
     },
-
-    contentSource: "ai"
+    "contentSource": "ai"
   },
   {
     "id": "i-w3n5cvx",
@@ -2676,7 +2610,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2025/i-863RbPv/0/MBw9rfXFP57nsXXtWDNNtBr9xtk5q7H5BpwJQ3Cv6/S/_O2H3934-719-720-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2025/i-863RbPv/A",
-
     "keywords": [
       "cowboy art",
       "frontier life",
@@ -2692,14 +2625,13 @@ export const galleryData = [
       "cowboy artwork prints",
       "cowboy fine art prints"
     ],
-
     "story": "A hush falls just after the shot, the kind that weighs heavy in the cool morning light. He doesn't look up, doesn't blink, just cycles the rifle and keeps his eyes on what comes next. Measured breath. Counted rounds. The world kept at arm's length by focus alone. Behind the hat brim and smoke, it's tomorrow he's aiming for, not just the target in his sights. On the frontier, every shot is a lesson and every lesson is a step toward a future nobody can guarantee.",
     "notes": "This piece merges the tactile immediacy of pictorialist photography with the narrative depth of Western legend. Notice the composition - the layered fencing, the sharp focus on the marksman, the vapor trail of smoke, all held in a painterly wash of light and shadow.\n\nIt's an image that refuses to simplify the West. Instead, it acknowledges the mix of tension and routine, the necessity of vigilance, and the rare beauty of a moment both dangerous and ordinary. Every texture, every glint on the rifle, every wisp of smoke, invites closer looking.\n\nA strong addition for collectors who value technical craft, narrative resonance, and a modern vision of the Western canon - where each image asks not just what happened, but what happens next.",
     "rating": 3,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 66,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-Pd3vWBk",
@@ -2713,7 +2645,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-Pd3vWBk/0/KmhNmHgpC6fb7fcHw8K5TwSTcb24BpgdXtmPmWZND/S/_WHO1631-1200-1201-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-Pd3vWBk/A",
-
     "keywords": [
       "painterly Western photography",
       "fine art Western photography",
@@ -2731,14 +2662,13 @@ export const galleryData = [
       "western themed art",
       "authentic frontier art prints"
     ],
-
     "story": "Ears straining to listen past the walls, past the dark.\nThe rifle is steady because it has to be - because whatever comes next will not ask twice.\n\nThis isn't fear. It's accounting. A quiet measure of what she owes to the room behind her and what she's willing to give the night.\n\nShe holds the line.\nNot for glory. For what waits in the light.",
     "notes": "This image draws from the pictorialist tradition, using controlled softness and directional light to heighten psychological tension rather than dramatize action. Shadow functions as a narrative force, compressing space and focusing attention on intent rather than outcome.\n\nThe composition carries echoes of Frederic Remington's quieter interior moments and the moral resolve found in Andrew Wyeth's figurative work - where restraint and posture communicate authority more powerfully than motion.\n\nBy centering vigilance as an act of care, the work invites prolonged viewing. It rewards collectors drawn to Western fine art that values interior strength, moral gravity, and the unseen labor of protection that defined frontier life.",
     "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 67,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-Bq4p96c",
@@ -2752,7 +2682,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Pennsylvania-Cowboy-Weekend/i-Bq4p96c/1/KDVr2QXCkWTSNDDzhvQQx5Kq3WG28bmzVSpdGPVXs/S/_HF22202-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-Bq4p96c/A",
-
     "keywords": [
       "american frontier",
       "cowboy art",
@@ -2770,18 +2699,15 @@ export const galleryData = [
       "western fine art",
       "western themed art"
     ],
-
     "story": "They stand close without trying to - close in the way people do when the road has already taught them how to lean. The rifle rests easy on one shoulder, not raised, not abandoned, just present. Behind them, the train waits, steel and steam holding the promise of motion without urgency. There's no hurry in this moment. The world can move later. For now, they share the quiet between departures, heads angled toward the same distance, each trusting the other to watch what they might miss. Whatever lies ahead will be faced side by side, not because it was planned, but because it makes sense.",
     "notes": "This piece explores companionship as a functional and emotional anchor within frontier life. The figures are composed as a single visual unit, their proximity creating balance and shared weight within the frame. The relaxed presence of the rifle signals readiness without alarm, reinforcing a life shaped by awareness rather than conflict.\n\nWayne Heim's painterly approach softens detail while preserving structure, allowing grain, tone, and atmosphere to carry the narrative. The image aligns with pictorialist traditions, transforming a specific moment into an enduring archetype of partnership and endurance.\n\nRather than dramatizing intimacy, the work honors quiet alignment - two people moving forward together because it is practical, natural, and necessary. It's a study in mutual reliance, where strength is multiplied through closeness and the journey is understood as something best faced side by side.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 68,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-vgJmVxZ",
@@ -2830,7 +2756,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-pdW6WgR/0/KpdVf6gHDz7QnhbdBrrMpbKMFjxD9RWgvQZq2Mm8F/S/_O1H0289-Enhanced-NR-Edit-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-pdW6WgR/A",
-
     "keywords": [
       "cowboy art",
       "cowboy portraits",
@@ -2848,18 +2773,15 @@ export const galleryData = [
       "cowboy artwork",
       "Explore Western Photography"
     ],
-
-    "story": "The street doesn't hurry — only he does, jaw set tighter with every passing minute.\n\nDust swirls and boots scuff, but nobody's in a hurry but him; the day drags on, and patience wears thin in the waiting.\n\nSometimes it's not the trouble that breaks a man, but the time spent staring it down.",
+    "story": "The street doesn't hurry - only he does, jaw set tighter with every passing minute.\n\nDust swirls and boots scuff, but nobody's in a hurry but him; the day drags on, and patience wears thin in the waiting.\n\nSometimes it's not the trouble that breaks a man, but the time spent staring it down.",
     "notes": "A study in the tension between action and delay - this is the quiet battle every cowboy knows.\n\nThe slouched posture, set jaw, and restless hand echo the narrative Western portraits of Stoecklein and Rockwell, where anticipation becomes a character of its own. Painterly tonality and subtle period detail root the image firmly in the Old West, while the mood is unmistakably timeless.\n\nWorks like this persist because they capture the cost of waiting - the way a single hour can stretch, test, and reveal a man more than any gunfight.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 70,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-K2f4VC2",
@@ -2873,7 +2795,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Pennsylvania-Cowboy-Weekend/i-K2f4VC2/0/MLJjhDq7s46KhKQBvLc4tnFFhLn5vCsZk7jg5hhQf/S/_O1H3668-Edit-2-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-K2f4VC2/A",
-
     "keywords": [
       "Black and White Cowboy Art",
       "Black and White Cowboy Photography",
@@ -2891,18 +2812,15 @@ export const galleryData = [
       "cowboy fine art prints",
       "cowboy artwork prints"
     ],
-
-    "story": "Dust at his boots, morning sun barely cutting the valley fog — every shadow a threat, every sound a misstep, the frontier patient and so is he.",
+    "story": "Dust at his boots, morning sun barely cutting the valley fog - every shadow a threat, every sound a misstep, the frontier patient and so is he.",
     "notes": "This image captures the quiet tension and disciplined vigilance of the frontier. Compositionally, the cowboy's stance, rifle, and gaze draw the viewer into a moment of anticipation, a story unspoken yet fully understood. The sepia-toned, painterly treatment evokes the narrative portraiture of Remington and early Americana photography, highlighting both the grit and resolve required to survive in the West. For collectors, this work exemplifies narrative Western art where every line, gesture, and shadow tells a story of patience, readiness, and the watchful eye of a true frontiersman.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 71,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-m3DqTjX",
@@ -3029,7 +2947,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-Gqw3s5s/2/KbvSHxzpgntqc88MNCwJLpHxLMjK7zzG6Hkk2hWhx/S/_O1H0371-Edit-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-Gqw3s5s/A",
-
     "keywords": [
       "cowboy art",
       "cowboy portraits",
@@ -3047,18 +2964,15 @@ export const galleryData = [
       "Explore Western Photography",
       "cowboy artwork"
     ],
-
-    "story": "The old cabin creaks in the half-light, rifle across his lap — each sound magnified by memory and caution.\n\nYears on the frontier have taught him that real danger announces itself with silence, not sound; he scans the tree line, every muscle still but ready.\n\nThere's a peace to vigilance - hard-earned and lonely - because what you watch over, you hold at the cost of sleep.",
+    "story": "The old cabin creaks in the half-light, rifle across his lap - each sound magnified by memory and caution.\n\nYears on the frontier have taught him that real danger announces itself with silence, not sound; he scans the tree line, every muscle still but ready.\n\nThere's a peace to vigilance - hard-earned and lonely - because what you watch over, you hold at the cost of sleep.",
     "notes": "A portrait of vigilance and earned solitude - guarding the edge between comfort and the unknown.\n\nThe slant of light, furrowed brow, and steady grip evoke the narrative tension of Remington and the stoic realism of Edward S. Curtis, where every shadow holds a memory of trials survived. Painterly monochrome and cabin geometry create a mood both intimate and on alert, capturing the threshold between peace and peril.\n\nWorks like this endure because they honor not just the action, but the endless, unseen labor of keeping watch - a duty as old as the frontier itself.",
     "rating": 5,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 75,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-7kjvcxD",
@@ -3109,7 +3023,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2025/i-QsNP7mR/0/LnqSvfLQbDNZhRF7VwHWh2cdHfbrpx8K6sDZVptX9/S/_O2H2798-853-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2025/i-QsNP7mR/A",
-
     "keywords": [
       "american frontier",
       "the american west",
@@ -3127,14 +3040,13 @@ export const galleryData = [
       "pictorialist tradition",
       "rugged spirit"
     ],
-
     "story": "Leaning into the post the way you lean into time - \nnot to stop it, just to feel where it's passing.\n\nNothing urgent yet.\nJust the weight of being present when something finally is.\n\nHe stays there, listening to the space between moments,\nholding the post not out of habit,\nbut because this is where he's meant to be when the day decides to turn.",
     "notes": "This image is built on compositional restraint, using a single vertical element to anchor both posture and narrative. The post becomes a quiet counterweight to the figure, reinforcing stillness, patience, and readiness without overt action.\n\nSoft atmospheric diffusion and subdued contrast place the work within the pictorialist tradition, where tone and presence outweigh description. The controlled handling of light recalls the measured restraint found in Wyeth's quieter figures - moments where posture carries as much meaning as action - while avoiding illustration or sentimentality.\n\nWhat emerges is a study in waiting as discipline. The figure is not idle, but attentive, occupying a precise moment where nothing happens, yet everything remains possible.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 77,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-nnV6qtS",
@@ -3148,7 +3060,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-nnV6qtS/0/KTt35M6VnFtGRmGMnLhDWdWGDdVp9wbwK5MXCQ7qx/S/_HF21312-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-nnV6qtS/A",
-
     "keywords": [
       "painterly Western photography",
       "fine art Western photography",
@@ -3166,20 +3077,17 @@ export const galleryData = [
       "western fine art",
       "western themed art"
     ],
-
     "story": "The trail speaks low here, in dust and stillness, asking nothing fast of anyone.\nThe horse waits. The land doesn't rush him.\n\nDust tells its story in pieces - weight, direction, a pause where someone thought better of moving fast. He listens with his hands, not his eyes.\n\nThat's enough.\nThe rest will come when it's ready.",
     "notes": "Softened edges and directional light privilege intent over action, turning the act of tracking into a psychological study.\n\nThe composition recalls the quiet authority found in Frederic Remington's less theatrical figures and the observational discipline of early documentary Western imagery - where knowledge of the land replaces spectacle.\n\nBy centering competence as a form of character, the work invites prolonged viewing. It rewards collectors drawn to Western fine art that values patience, earned skill, and the subtle intelligence required to move through frontier spaces without leaving a mark.",
     "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 78,
-
     "themes": {
       "cowboys-with-horses": 15,
       "cowboys-horses-b-w": 15
     },
-
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-tfZTHXq",
@@ -3193,7 +3101,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-tfZTHXq/1/NG386n8HbkDkgrkrgVjpVZ9kqvW78WXh9d8hrQRT8/S/_WHO1264-895-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Native-Americans/n-3qSRW8/i-tfZTHXq/A",
-
     "keywords": [
       "Native American fine art photography",
       "Native American photography",
@@ -3206,19 +3113,16 @@ export const galleryData = [
       "Native American tradition",
       "Western Native American gallery"
     ],
-
     "story": "Everything narrows. Breath thins. The world quiets to a single line. Nothing pulls forward or back. The decision has already been made. The rest is holding.",
     "notes": "Focus defines this image through compression of time and attention. The act of aiming becomes less about action and more about sustained control, where the figure holds the moment in suspension. The softened tonal field removes distraction, allowing the viewer to remain inside the tension of concentration. This restraint aligns with pictorial traditions that favor psychological weight over narrative release, rewarding prolonged engagement through stillness and intent.",
     "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 79,
-
     "themes": {
       "na-narrative-b-w-images": 13
     },
-
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-5qMPjFM",
@@ -3232,7 +3136,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Pennsylvania-Cowboy-Weekend/i-5qMPjFM/0/MkJXZtTRtRfS9bLZddk65JDwJM6FtL2RMQNFMWVXq/S/_HF22111-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-5qMPjFM/A",
-
     "keywords": [
       "americana photography",
       "fine art western photography",
@@ -3250,18 +3153,15 @@ export const galleryData = [
       "western cowboy art",
       "historic themed photography"
     ],
-
-    "story": "The train rattles west with a rhythm older than memory, iron and timber carving new paths through untamed country. By the railcar's edge — eyes sharp beneath a weathered cap, one hand steady on the rifle. Most folks see a soldier. He sees a moving frontier - payroll bags behind him, danger always ahead, the fate of men and money hanging in the balance. Every passing mile is a promise and a risk. Out here, duty is more than a uniform. It's grit, resolve, and a willingness to face whatever waits around the next bend.",
+    "story": "The train rattles west with a rhythm older than memory, iron and timber carving new paths through untamed country. By the railcar's edge - eyes sharp beneath a weathered cap, one hand steady on the rifle. Most folks see a soldier. He sees a moving frontier - payroll bags behind him, danger always ahead, the fate of men and money hanging in the balance. Every passing mile is a promise and a risk. Out here, duty is more than a uniform. It's grit, resolve, and a willingness to face whatever waits around the next bend.",
     "notes": "The composition uses the strong linear perspective of the train railing to draw the viewer directly into the guard's watchful stance. His posture and steady aim establish a quiet tension that reflects the risks surrounding frontier expansion and rail transport. Soft tonal transitions and restrained contrast echo pictorialist influences while reinforcing the sense of duty and vigilance embedded in the scene.",
     "rating": 3,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 80,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-cxmJsHf",
@@ -3275,7 +3175,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-cxmJsHf/2/MzSKZj2kdkvpFHhSkN9bt6HDj8sqtp3Wf5nZxR2Z2/S/_HF27565-Edit-2-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-cxmJsHf/A",
-
     "keywords": [
       "american frontier",
       "frontier portraits",
@@ -3293,18 +3192,15 @@ export const galleryData = [
       "historical Western portrait",
       "narrative Western art"
     ],
-
-    "story": "The sound has not left him yet. Breath is drawn, metal is raised, and everything that follows is suspended in a single instant — the narrow space where intention outweighs action, where the decision is complete, even if the world has not responded.",
+    "story": "The sound has not left him yet. Breath is drawn, metal is raised, and everything that follows is suspended in a single instant - the narrow space where intention outweighs action, where the decision is complete, even if the world has not responded.",
     "notes": "The compressed framing and disciplined tonal range recall pictorialist principles, where mood and psychological presence guide interpretation more than explicit action. The image aligns with the narrative intelligence found in artists such as Frederic Remington and N.C. Wyeth - not through imitation, but through shared understanding that authority can reside in stillness. As a single-frame narrative, Held Note functions as a cinematic still - an image that invites the viewer to linger in the moment before history commits itself.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "show",
     "sortOrder": 81,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-dTzLRVW",
@@ -3318,7 +3214,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-dTzLRVW/1/M9QMXZ6djFDKGm268JzKbb2W6T3v84LMJqkG5vdfx/S/_WHO2926-1147-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-dTzLRVW/A",
-
     "keywords": [
       "American frontier",
       "cowboy art",
@@ -3336,14 +3231,13 @@ export const galleryData = [
       "cowboys",
       "western cowboy art"
     ],
-
     "story": "Not even a blink as the weight settles into his hands.\n\nThere's a moment - shorter than a breath - where every choice he didn't make still has time to speak. The rock at his back is cold. The angle ahead is wrong. None of that changes what comes next.\n\nAfter this, the world will rearrange itself. Right now, it's perfectly still.",
     "notes": "This work centers on the suspended instant before consequence, using compressed space and directional light to heighten psychological intensity. The figure's posture and grip convey resolve without exaggeration, allowing tension to emerge through restraint rather than action.\n\nEchoing the narrative weight found in classic Western illustration and early cinematic composition, the image aligns with traditions that favor implication over resolution. It offers collectors a study in moral brinkmanship - where character is revealed not by what happens, but by what is about to.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 82,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-KNRMjjD",
@@ -3464,7 +3358,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-qJLHBWD/0/K3NMNQbJskGDkTfK2GXqK3W52z5jCHm388LGKFXPh/S/_O2H0142-Enhanced-NR-Edit-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-qJLHBWD/A",
-
     "keywords": [
       "cowboy art",
       "cowboy artwork",
@@ -3476,18 +3369,15 @@ export const galleryData = [
       "American frontier",
       "Western fine art"
     ],
-
-    "story": "Nobody sees the signal — just the blur of a hand and the sudden hush of men who'd already guessed where this was heading. The bandana's pulled high, but the eyes give everything away: calculation, grit, and the hard promise of what comes next. The dust doesn't settle, not yet. Every figure in the scene is caught between fight and flight, watching the gun and the story it's about to write. Some moments define a reputation; others are over before anyone knows who started it.",
+    "story": "Nobody sees the signal - just the blur of a hand and the sudden hush of men who'd already guessed where this was heading. The bandana's pulled high, but the eyes give everything away: calculation, grit, and the hard promise of what comes next. The dust doesn't settle, not yet. Every figure in the scene is caught between fight and flight, watching the gun and the story it's about to write. Some moments define a reputation; others are over before anyone knows who started it.",
     "notes": "This portrait captures the electric charge of Western legend - the split-second where law and lawlessness balance on a hair trigger. Inspired by the drama of vintage pulp and the narrative restraint of Remington, every detail is sculpted in light: the shadowed bandana, the steely gaze, the half-turned faces behind.\n\nThe image refuses clich - , instead embracing ambiguity - was he provoked, or is this a story of opportunity? The painterly treatment lends texture and timelessness, making the moment both immediate and mythic.\n\nFor collectors, this piece offers cinematic suspense and art-historical depth - a showstopper for anyone drawn to the psychological edge of the Western canon.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 86,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-FJWqP6b",
@@ -3535,7 +3425,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-rZpSGr2/0/M53gc444ngChgbTHXjFvPKWCSkBNWhxpgTfw8bR3J/S/_O2H3282-Enhanced-NR-312-314-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-rZpSGr2/A",
-
     "keywords": [
       "cowboy art",
       "cowboy portraits",
@@ -3547,18 +3436,15 @@ export const galleryData = [
       "frontier life",
       "Western fine art"
     ],
-
-    "story": "Smoke curls from the muzzle before the echo has faded, bodies littering the grass around him — friends, strangers, all part of a story that can't be unwritten. In this moment, there's no time for doubt or mercy - just the hollow certainty that comes when the only way out is through. The others watch from the ground or cover their faces, caught between the cost of survival and the memory of what it took. The West doesn't forgive or forget. Once the dust settles, the only truth left is who's still standing.",
+    "story": "Smoke curls from the muzzle before the echo has faded, bodies littering the grass around him - friends, strangers, all part of a story that can't be unwritten. In this moment, there's no time for doubt or mercy - just the hollow certainty that comes when the only way out is through. The others watch from the ground or cover their faces, caught between the cost of survival and the memory of what it took. The West doesn't forgive or forget. Once the dust settles, the only truth left is who's still standing.",
     "notes": "This image stands at the intersection of narrative and artifact - melding the raw action of classic Western lore with the pictorialist's sense of mood and ambiguity. Every figure, every shadow in the grass, speaks to the cost of choices made in an instant.\n\nLight and focus are wielded to amplify drama: the lone shooter framed against the open field, his gesture both triumphant and haunted. The painterly treatment softens nothing, instead revealing the textures and emotional charge of the scene.\n\nAn essential addition for collectors drawn to the psychological intensity and high stakes of the Western canon, - No Going Back - is both story and question - a reminder that history is shaped by those who act when retreat is no longer an option.",
     "rating": 3,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 88,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-4sbVfhW",
@@ -3572,7 +3458,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/West-Virginia/Hardwood/Hardwood-Spring-2023/i-4sbVfhW/1/MbpRgSDKtpMvQN5WTDVBfnHW76kSLm59bHDbzRdV4/S/_O1H0785-Edit-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-4sbVfhW/A",
-
     "keywords": [
       "cowboy art",
       "cowboy artwork",
@@ -3584,18 +3469,15 @@ export const galleryData = [
       "Western fine art",
       "Western themed art"
     ],
-
-    "story": "Soft needles underfoot, the hush between distant sounds — patience as a weapon, no bravado, no wasted motion. Just the silent calculation of someone who's learned that patience is a weapon all its own. There's tension in the way he leans, the rifle angled but not quite raised, eyes sweeping the woods for movement that might never come. Out here, the West rewards those who let the world come to them before they act. In the end, it's not the gunfire folks remember. It's the long moments before, when nothing happens - yet everything could.",
+    "story": "Soft needles underfoot, the hush between distant sounds - patience as a weapon, no bravado, no wasted motion. Just the silent calculation of someone who's learned that patience is a weapon all its own. There's tension in the way he leans, the rifle angled but not quite raised, eyes sweeping the woods for movement that might never come. Out here, the West rewards those who let the world come to them before they act. In the end, it's not the gunfire folks remember. It's the long moments before, when nothing happens - yet everything could.",
     "notes": "This piece is a study in controlled tension - reminiscent of Remington's narrative restraint and the pictorialist tradition's focus on atmosphere over action. Every texture, from the grain of the tree to the soft edges of the scene, serves to immerse the viewer in the slow-burning drama of the waiting game.\n\nWhat elevates the image is its refusal to rush: the cowboy's stance, the direction of his gaze, the poised rifle - all invite the collector to inhabit a story that values anticipation as much as outcome.\n\nIdeal for collections that emphasize the psychological drama of the American West, - Watching and Waiting - is as much about what isn't happening as what might, holding the eye in a moment of narrative suspense.",
     "rating": 3,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 89,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-7zpT5Hs",
@@ -3757,7 +3639,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/West-Virginia/Hardwood/Hardwood-2024/i-bhb655B/1/MXgL3gNZ3QnvRPjGTfJ2NS48CtLCX8q79QMZ45Ztr/S/_O2H2141-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-bhb655B/A",
-
     "keywords": [
       "cowboy art",
       "cowboy portraits",
@@ -3769,18 +3650,15 @@ export const galleryData = [
       "western grit",
       "cowboy artwork"
     ],
-
-    "story": "Cards scattered on the table, a lamp throwing slow shadows — tonight luck's not his, but it's not getting to him. Laughter from the next table, a lamp throwing slow shadows across his face, the quiet resolve of someone who's been here before. Outside, the wind rattles against the boards; in here, it's all part of the game.\n\nA knowing half-smile lingers - one hand ready for the next deal, the other content to let the night drift on, easy as old boots. Out West, a bad hand's just a story in the making.",
+    "story": "Cards scattered on the table, a lamp throwing slow shadows - tonight luck's not his, but it's not getting to him. Laughter from the next table, a lamp throwing slow shadows across his face, the quiet resolve of someone who's been here before. Outside, the wind rattles against the boards; in here, it's all part of the game.\n\nA knowing half-smile lingers - one hand ready for the next deal, the other content to let the night drift on, easy as old boots. Out West, a bad hand's just a story in the making.",
     "notes": "Channeling the tradition of Remington's barroom narratives and the moody tension of early pictorialist photographers, this piece finds its weight in atmosphere and story. Notice the composition - the play of lamp-light, the subtle framing by scattered cards, the casual yet practiced hand on the bottle.\n\nWayne Heim's painterly process adds a timeless, tactile quality, evoking both the romance and risk of the old saloon. For the collector, this is Western art with true narrative gravitas: a moment where luck, resilience, and humor come together - inviting the viewer to imagine what comes after the last card falls.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 94,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-G7vCDcw",
@@ -3794,7 +3672,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-G7vCDcw/0/K8pTV9Xvz537sJVmsFjPDXcWn7XpcD4xV4hQwm3kq/S/_HF21393-1250-1251-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-G7vCDcw/A",
-
     "keywords": [
       "painterly Western photography",
       "fine art Western photography",
@@ -3812,14 +3689,13 @@ export const galleryData = [
       "western themed art",
       "authentic frontier art prints"
     ],
-
     "story": "Releasing the weight all at once.\nNot the pain - that stays - but the effort of holding himself together.\n\nHer hands steady him the way the walls do, the way the lamp does. Nothing hurried. Nothing wasted. This is what remains when the night closes in.\n\nHe breathes.\nThat is enough for now.",
     "notes": "The lamplit interior compresses space, allowing care itself to function as the central action.\n\nBy centering rest as an earned state rather than relief, the image invites prolonged viewing. It rewards collectors drawn to Western fine art that values intimacy, consequence, and the fragile acts of care that sustain life on the frontier.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 95,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-RKgJWdw",
@@ -3874,7 +3750,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-sGtzTtH/3/KvPnJzPbsxZbMG8HJqm69Fbp3DfNSrX4WfSS7LVbT/S/_O2H2257-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-sGtzTtH/A",
-
     "keywords": [
       "American frontier",
       "cowboy art",
@@ -3892,18 +3767,15 @@ export const galleryData = [
       "western cowboys",
       "western themed art"
     ],
-
-    "story": "The hands know the way by now — no ceremony, no doubt, only the next step.\nThere's no need to.\n\nThe motion has been repeated enough times to live somewhere deeper than thought. Fingers move, pause, adjust - each step carried out without ceremony or doubt.\n\nWhatever comes next will arrive soon enough. For now, the work is all that matters.",
+    "story": "The hands know the way by now - no ceremony, no doubt, only the next step.\nThere's no need to.\n\nThe motion has been repeated enough times to live somewhere deeper than thought. Fingers move, pause, adjust - each step carried out without ceremony or doubt.\n\nWhatever comes next will arrive soon enough. For now, the work is all that matters.",
     "notes": "The downward gaze and contained posture redirect attention to gesture and texture, inviting the viewer to read meaning into the smallest movements.\n\nThe softened tonal range and quiet composition align with pictorialist sensibilities, favoring atmosphere and implication over sharp detail. By withholding overt narrative cues, the image creates a durable tension - one rooted in experience, repetition, and the unspoken confidence that comes from knowing exactly what must be done.",
     "rating": 3,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 97,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-shXMJQg",
@@ -3955,7 +3827,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-gvxp8b8/3/LFvsVwQ37pzVPFmZnxJMcQJsh73hrwDCgZJ7LW73B/S/_HF29501-Enhanced-NR-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-gvxp8b8/A",
-
     "keywords": [
       "cowboy art",
       "cowboy artwork",
@@ -3967,18 +3838,15 @@ export const galleryData = [
       "rugged spirit",
       "frontier life"
     ],
-
-    "story": "Alone, the evidence heavy in his hands — the badge isn't visible, but its shadow lingers, reminding him that every shortcut comes due, sooner or later. There's no drama here, just the quiet reckoning that follows a string of wrong choices. In the hush of the jailhouse, he counts the cost - not in dollars, but in the slow realization that the frontier keeps its own ledgers. Justice in the West moves at its own pace, but it always arrives. Sometimes, the greatest lesson is found in the waiting.",
+    "story": "Alone, the evidence heavy in his hands - the badge isn't visible, but its shadow lingers, reminding him that every shortcut comes due, sooner or later. There's no drama here, just the quiet reckoning that follows a string of wrong choices. In the hush of the jailhouse, he counts the cost - not in dollars, but in the slow realization that the frontier keeps its own ledgers. Justice in the West moves at its own pace, but it always arrives. Sometimes, the greatest lesson is found in the waiting.",
     "notes": "This portrait distills the quiet gravity of Western justice - eschewing spectacle for the weight of consequence. Inspired by the pictorialist tradition and classic Americana, every detail - the beard, the suspenders, the bowed head - tells a story of regret and reckoning.\n\nThe painterly rendering emphasizes texture and emotion over action, inviting collectors to pause and reflect on the deeper truths of the frontier. - Crime Doesn't Pay - is both a cautionary tale and a masterful work of Western art - perfect for those who value narrative, mood, and the enduring lessons of the Old West.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 99,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-CT5ds2V",
@@ -3992,7 +3860,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-CT5ds2V/0/LnSqQdKwRZhS3c3hLVBmKt5rqNdVGmkSBm4jL8b6R/S/_HF29662-277-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-CT5ds2V/A",
-
     "keywords": [
       "cowboy portraits",
       "Western Cowboy Portraits",
@@ -4005,24 +3872,19 @@ export const galleryData = [
       "narrative Western art",
       "western cowboy art"
     ],
-
     "story": "Morning on the trail, the horse steady beneath him and the horizon doing its slow work. Dust rises along the trail, curling around his boots, his horse shifting beneath him with quiet patience.\n\n - This is how it begins, - he murmurs, voice low, more to himself than anyone else. Each step of the horse, each whisper of wind through the trees tells a story he has learned to read over long days on the frontier.\n\nThe trail stretches before him, endless and unspoken. He tightens his grip on the reins - not for control, but for readiness. Out here, every rider learns that patience, observation, and trust in one's mount are as vital as courage.",
     "notes": "This photograph highlights the quiet resilience and experience of the frontier cowboy. The composition, from the horse's movement to the rider's poised posture, channels traditions of narrative portraiture found in Frederic Remington and early Western photography. \n\nLight, shadow, and atmosphere convey the rhythm and uncertainty of the trail, reinforcing both the literal and psychological journey of a cowboy. Collectors will appreciate the depth, narrative strength, and painterly execution, making it an emblematic piece of narrative Western art.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 100,
-
     "themes": {
       "cowboys-with-horses": 7,
       "cowboys-horses-b-w": 7
     },
-
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-J5qRTMq",
@@ -4070,7 +3932,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2025/i-Q9hVLPk/0/MpQ5MTjj6Q72KX97wLDcx8xB2KR9x8NgJrMnrq7Nc/S/_O2H0605-781-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2025/i-Q9hVLPk/A",
-
     "keywords": [
       "American frontier",
       "cowboy portraits",
@@ -4083,14 +3944,13 @@ export const galleryData = [
       "Western Cowboy Art",
       "Western portraits"
     ],
-
     "story": "Still as the street itself, umbrella in hand, reading every shift and whisper around her. Each subtle shift in posture, each whisper of a boot against the wooden planks, tells a story she has learned to read. Years of frontier life have trained her gaze - patient, discerning, unflinching. She watches not out of fear, but because seeing everything is what keeps a person alive out here.",
     "notes": "This photograph embodies the intersection of observation and narrative tension in Western art. The composition, with the subject's posture, hat, and umbrella, echoes classical portraiture while remaining distinctly painterly and cinematic. Light and shadow accentuate both presence and introspection, creating a layered story. Collectors will recognize the work as a testament to attentiveness, resilience, and the narrative richness of frontier life.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 102,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-pqcmRth",
@@ -4104,7 +3964,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-pqcmRth/4/LfqZBtctwXKvcvzGS7SJWGXHWtr7hnq6Vz32dLJMG/S/_HF20624-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-pqcmRth/A",
-
     "keywords": [
       "cowboy artwork",
       "cowboy art",
@@ -4115,18 +3974,15 @@ export const galleryData = [
       "frontier life",
       "American frontier portraits"
     ],
-
-    "story": "The doorway, the slouched hat, the wind-untamed hair — and sunlight gathering on the porch around a small, knowing smile. There's a comfort between them - history hinted at, not spoken aloud. She sits steady, hands folded, eyes bright and knowing. The world feels paused: a moment of peace for a woman used to order and a man shaped by the wildness just beyond the schoolhouse walls. Out here, lessons come in many forms. Sometimes, the best ones are learned after class is over.",
+    "story": "The doorway, the slouched hat, the wind-untamed hair - and sunlight gathering on the porch around a small, knowing smile. There's a comfort between them - history hinted at, not spoken aloud. She sits steady, hands folded, eyes bright and knowing. The world feels paused: a moment of peace for a woman used to order and a man shaped by the wildness just beyond the schoolhouse walls. Out here, lessons come in many forms. Sometimes, the best ones are learned after class is over.",
     "notes": "This piece is a study in contrasts - softness and wildness, education and adventure - framed by the timeless ritual of the porch visit. The composition nods to Americana photography and the tradition of pictorialist portraiture, using gentle light and relaxed posture to evoke a mood of shared stories and quiet bonds.\n\nEvery detail - the teacher's calm, the cowboy's easy stance, the play of sunlight on old wood - invites the viewer to wonder about the past and imagine what's next. It's a rare portrait that honors both the discipline of learning and the call of the open West.\n\nPerfect for collections seeking more than action - - The Teacher's Visitor - is about connection, gratitude, and the moments that make a frontier life whole.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 103,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-6wdPMth",
@@ -4209,7 +4065,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/West-Virginia/Hardwood/Hardwood-Spring-2023/i-FhwDm6k/6/NGD4ps4Kst733hshr7qt98X55F9HhQLJP85VF9C2T/S/_O1H0781-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-FhwDm6k/A",
-
     "keywords": [
       "cowboy art",
       "cowboy artwork",
@@ -4227,18 +4082,15 @@ export const galleryData = [
       "cowboy painting art",
       "cowboy portrait"
     ],
-
-    "story": "Leaf mold underfoot, hat brim low, breath shallow — pressed close to the biggest tree in the clearing. Somewhere in the woods, a shot cracks - he flinches, but stays focused, hands tight on the rifle and boots sunk in leaf mold.\n\nEvery muscle is a wire. Out here, survival isn't just about bravado - it's about patience, position, and knowing when to vanish into the shadows. Sunlight flickers on his badge, but it's grit that keeps him upright.\n\nA heartbeat in the silence, then another. On the frontier, cover is more than protection - it's the only promise the land ever makes.",
+    "story": "Leaf mold underfoot, hat brim low, breath shallow - pressed close to the biggest tree in the clearing. Somewhere in the woods, a shot cracks - he flinches, but stays focused, hands tight on the rifle and boots sunk in leaf mold.\n\nEvery muscle is a wire. Out here, survival isn't just about bravado - it's about patience, position, and knowing when to vanish into the shadows. Sunlight flickers on his badge, but it's grit that keeps him upright.\n\nA heartbeat in the silence, then another. On the frontier, cover is more than protection - it's the only promise the land ever makes.",
     "notes": "This image is a study in tension and survival - every line, shadow, and fold of clothing constructed for both narrative and mood. The composition draws from the pictorialist tradition and echoes the suspense of classic Westerns, blending technical craft with storytelling.\n\nLook for the details: the careful positioning, the textures of bark and fabric, the interplay of focus and blur that pulls the viewer into the moment. - Taking Cover - is ideal for collections that emphasize drama, risk, and the psychological depth of the Old West.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 106,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-FKmvVCn",
@@ -4252,7 +4104,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/West-Virginia/Hardwood/Hardwood-Spring-2023/i-FKmvVCn/6/KvhrzKswKZqbnWrKgVWNgsChB8JZcGczDksDf8z6n/S/_O1H0778-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-FKmvVCn/A",
-
     "keywords": [
       "cowboy art",
       "cowboy artwork",
@@ -4270,18 +4121,15 @@ export const galleryData = [
       "Western Cowboy Portraits",
       "fine art Western photography"
     ],
-
-    "story": "Shell by shell, breath by breath — the woods holding silent while the next move gets ready. You can feel the pulse of anticipation - each shell a promise, each breath another chance for things to go right or wrong.\n\nThe West is a place of pauses like this: a heartbeat before the chaos, the subtle click of metal echoing louder than any gunfire. Out here, getting ready isn't a ritual - it's a survival instinct, sharpened by grit and necessity.\n\nIt's what you do before anyone else moves. It's the difference between the story told and the name forgotten.",
+    "story": "Shell by shell, breath by breath - the woods holding silent while the next move gets ready. You can feel the pulse of anticipation - each shell a promise, each breath another chance for things to go right or wrong.\n\nThe West is a place of pauses like this: a heartbeat before the chaos, the subtle click of metal echoing louder than any gunfire. Out here, getting ready isn't a ritual - it's a survival instinct, sharpened by grit and necessity.\n\nIt's what you do before anyone else moves. It's the difference between the story told and the name forgotten.",
     "notes": " - Getting Ready - captures the silent choreography of survival - drawing from the pictorialist tradition and the narrative power of classic Western photography. Every element - the grip on the rifle, the tension in the shoulders, the stillness before action - invites the viewer to inhabit a world balanced between danger and resolve.\n\nCollectors will appreciate the technical mastery: careful framing, textured light, and the palpable mood that lingers long after the shot is fired. This piece is for those who value the moments of preparation as much as the legend that follows.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 107,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-KG7ZwXT",
@@ -4332,7 +4180,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-BzhQxMz/0/Lg5bGG5Q2SmdLsSnJtszBZW5s9BgPMTdbKHPGPZKx/S/_WHO6157-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-BzhQxMz/A",
-
     "keywords": [
       "American frontier",
       "cowboy art",
@@ -4349,20 +4196,17 @@ export const galleryData = [
       "pictorialist tradition",
       "wild west photography"
     ],
-
-    "story": "Half-shadowed by pine, the ground cooling his bones — the day stretching as long as it needs to.\n\nThe horse stands nearby - waiting, unmoved - familiar with the rhythm of a pause that means more than rest. Out here, every still moment has its own purpose, even if no one says what it is.\n\nPatience isn't just a virtue; it's a way of marking time when you know the West never runs by your clock.",
+    "story": "Half-shadowed by pine, the ground cooling his bones - the day stretching as long as it needs to.\n\nThe horse stands nearby - waiting, unmoved - familiar with the rhythm of a pause that means more than rest. Out here, every still moment has its own purpose, even if no one says what it is.\n\nPatience isn't just a virtue; it's a way of marking time when you know the West never runs by your clock.",
     "notes": "This image invites the viewer into a rare moment of pause - one where endurance, rather than action, becomes the measure of a cowboy's resolve. The interplay of natural forms and soft light underscores a narrative of resilience: patience as an essential tool of survival and self-possession.\n\nIn the lineage of Western and pictorialist masters, the composition resists spectacle, focusing instead on lived experience and the truth of waiting. Through subtle gesture and setting, it honors the countless unseen moments that stitch together the legend of the American West.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 109,
-
     "themes": {
       "cowboys-with-horses": 10,
       "cowboys-horses-b-w": 10
     },
-
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-phBP9Mt",
@@ -4444,7 +4288,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-5xcvjQJ/0/NNcQ9KJjDDCNkQDfchrkmJ8csHnkHxf5sFj8qRj4R/S/_WHO0135-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-5xcvjQJ/A",
-
     "keywords": [
       "American frontier",
       "frontier life",
@@ -4461,19 +4304,16 @@ export const galleryData = [
       "cowboy art",
       "fine art Western photography"
     ],
-
     "story": "Slowing his steps with no mention of why.\nThe ground looks different from where she walks - roots taller, shadows longer, questions closer to the surface.\n\nShe tightens her grip, not afraid, just learning.\nEvery pause is a lesson. Every forward step is permission.\n\nHe doesn't explain the world to her.\nHe lets her meet it at her own height.",
     "notes": "The lowered viewpoint is central to the structure of the image, shifting authority away from the adult and placing the viewer within the child's experience. This compositional decision aligns with traditions that favor lived perspective over observation from a distance.\n\nSoft focus and tonal restraint draw from pictorialist principles, allowing atmosphere to carry meaning without overt direction. The image resists dramatization, instead grounding itself in continuity - how knowledge, movement, and understanding are passed quietly from one generation to the next.\n\nThere is a subtle departure here from the dominant Western canon of conquest and scale. Instead, the work leans into human passage, where significance is found not in expansion, but in the act of being led forward through unfamiliar ground.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 112,
-
     "themes": {
       "na-narrative-b-w-images": 9
     },
-
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-Q9ddntR",
@@ -4601,7 +4441,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRB2hNj/3/L3ndWMNbhRkhMwb9w34KHzwtMhJrktB32w8nXPdLs/S/_HF26699-Edit-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRB2hNj/A",
-
     "keywords": [
       "American frontier",
       "cowboy art",
@@ -4619,20 +4458,17 @@ export const galleryData = [
       "cowboy artwork",
       "cowboys"
     ],
-
-    "story": "Midday hush, boots loose in the stirrups — the language of dust and sage, read one hoofbeat at a time.\n\nThe horse moves without hurry, shaped by habit and a thousand small understandings - when to trust the path, when to pause, and when to simply keep going. His thoughts are as spare as the country itself, set to the rhythm of hoofbeats and the sun's slow turning.\n\nSome men chase new trails. Others become part of the old ones.",
+    "story": "Midday hush, boots loose in the stirrups - the language of dust and sage, read one hoofbeat at a time.\n\nThe horse moves without hurry, shaped by habit and a thousand small understandings - when to trust the path, when to pause, and when to simply keep going. His thoughts are as spare as the country itself, set to the rhythm of hoofbeats and the sun's slow turning.\n\nSome men chase new trails. Others become part of the old ones.",
     "notes": "This work stands in the lineage of both Remington and early Western pictorialists, emphasizing narrative restraint and compositional clarity. The light and open brush evoke a sense of timelessness, anchoring the cowboy as both a witness and a participant in the land's ongoing story.\n\nFor collectors, the image offers a meditation on authenticity and continuity - on what it means to inhabit a tradition rather than merely reenact it. It is a quietly authoritative addition to any Western art collection, inviting viewers to contemplate the virtues of steadiness, humility, and belonging.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 116,
-
     "themes": {
       "cowboys-with-horses": 12,
       "cowboys-horses-b-w": 12
     },
-
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-rR76nKr",
@@ -4683,7 +4519,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-vPsFX8r/0/MXBWXBXzPc7hFndzjG4ZsvMgMJcv9CMSnvM4bhjq5/S/_HF27565-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-vPsFX8r/A",
-
     "keywords": [
       "american frontier",
       "frontier portraits",
@@ -4701,18 +4536,15 @@ export const galleryData = [
       "historical Western portrait",
       "narrative Western art"
     ],
-
-    "story": "The note rises before the day fully arrives. Breath, metal, and intention meet in a moment that cannot be retrieved once released. He does not look to confirm who hears it - he knows they will. The pause between darkness and motion holds — where history does not announce itself loudly, but arrives all the same.",
+    "story": "The note rises before the day fully arrives. Breath, metal, and intention meet in a moment that cannot be retrieved once released. He does not look to confirm who hears it - he knows they will. The pause between darkness and motion holds - where history does not announce itself loudly, but arrives all the same.",
     "notes": "The restrained gesture and disciplined tonal control recall the compositional intelligence of artists such as Frederic Remington and N.C. Wyeth - not through imitation, but through shared understanding that anticipation often holds greater power than resolution. The photograph's painterly handling softens transitions without sacrificing structure, placing it within a pictorialist-informed approach while remaining grounded in photographic authorship. As a single-frame narrative, Signal at First Light functions as a cinematic still - an image that invites the viewer to inhabit the moment just before history begins to move.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "show",
     "sortOrder": 118,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-58vzHcQ",
@@ -4763,7 +4595,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-vnbxvkh/0/NNC8nzD52txWKKvfhDdDDzdRSk6FxpFgQsPzhTWHS/S/_O2H0192-203-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-vnbxvkh/A",
-
     "keywords": [
       "cowboy art",
       "cowboy artwork",
@@ -4781,18 +4612,15 @@ export const galleryData = [
       "painterly technique",
       "cowboy painting art"
     ],
-
-    "story": "Between the cars, the train's wheels grinding their slow rhythm — one hand steady, the other ready, risks tallied in every shadow past the windows. Only his back to see — and the silent promise that nobody rides alone. Out here, trust is measured by who stands with you when trouble finds its way aboard. On the frontier, the most valuable thing a man can offer is his word - and the courage to keep it.",
+    "story": "Between the cars, the train's wheels grinding their slow rhythm - one hand steady, the other ready, risks tallied in every shadow past the windows. Only his back to see - and the silent promise that nobody rides alone. Out here, trust is measured by who stands with you when trouble finds its way aboard. On the frontier, the most valuable thing a man can offer is his word - and the courage to keep it.",
     "notes": "This portrait is a study in loyalty and watchfulness - channeling the narrative restraint of Remington and the textural depth of pictorialist photography. The composition - broad shoulders, confident stride, rifle held with casual readiness - invites the viewer to imagine the threats, the companions, and the codes that govern life on the edge.\n\nEvery detail - the worn denim, the purposeful gait, the blurred train - evokes both action and anticipation. - Got Your Back - is an essential addition for collectors seeking psychological nuance, compositional strength, and the enduring myth of Western camaraderie.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 120,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-NrDBPzM",
@@ -5030,7 +4858,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-vc6XQPf/1/LjqDBDHrz9DFPXRffF4cknPQrGkHjdq3NHPkRRLwB/S/_HF24846-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-vc6XQPf/A",
-
     "keywords": [
       "cowboy art",
       "cowboy portraits",
@@ -5048,19 +4875,18 @@ export const galleryData = [
       "western cowboy art",
       "cowboy artwork prints"
     ],
-
-    "story": "Where the trail gives him a view, the count gets taken — the same count as every day: water, light, miles, luck.\n\nTwo of the four are running low. They usually are, by this point.\n\nHe shifts the straps and walks on. Standing still never fixed a single one of them.",
+    "story": "Where the trail gives him a view, the count gets taken - the same count as every day: water, light, miles, luck.\n\nTwo of the four are running low. They usually are, by this point.\n\nHe shifts the straps and walks on. Standing still never fixed a single one of them.",
     "notes": "Collectors will appreciate the layered storytelling - the disciplined composition and painterly technique evoke both historical tradition and cinematic drama. The image stands as a tribute to the quiet resilience and measured courage that defined life on the American frontier.",
     "rating": 3,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 127,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-BJWt4zd",
     "title": "What the Grass Hides",
-    "description": "A Native American man kneels in tall grass with a flintlock rifle held low, reading the field the way he was taught — by what moves, and by what should not. Wayne Heim's painterly handling keeps the black and white portrait suspended in that reading: Native American fine art photography about vigilance and heritage, and the long second before a moment declares itself, offered as fine art wall art with the old West still breathing in it.\n\n© Wayne Heim",
+    "description": "A Native American man kneels in tall grass with a flintlock rifle held low, reading the field the way he was taught - by what moves, and by what should not. Wayne Heim's painterly handling keeps the black and white portrait suspended in that reading: Native American fine art photography about vigilance and heritage, and the long second before a moment declares itself, offered as fine art wall art with the old West still breathing in it.\n\n© Wayne Heim",
     "alt": "Native American man with long hair and a feather behind his ear, kneeling in tall grass in a fringed buckskin shirt, holding a flintlock rifle low across his body in a painterly black and white portrait.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-BJWt4zd/0/NJSmXVrmJtPJqH3xdwzJjCb6TJJ6h23nGVfV7PC9F/XL/_WHO0996-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-BJWt4zd/0/NJSmXVrmJtPJqH3xdwzJjCb6TJJ6h23nGVfV7PC9F/XL/_WHO0996-Edit-XL.jpg",
@@ -5069,27 +4895,21 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-BJWt4zd/0/LzS5M7pr8rd8PMSpmhGhm8wMbGzZMQ2g7N8phMJtT/S/_WHO0996-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-BJWt4zd/A",
-
     "keywords": [
       "Native American art prints; Native American fine art photography; Native American photography; Native American portraits; painterly Native American portraits; Native American heritage art; Native American tradition; spirit of the West; Native American wall art; Native American hunter portrait"
     ],
-
-    "story": "The grass tells him first.\nIt always does — a bend where no wind is.\n\nHe does not lift the rifle.\nNot yet.\n\nWhatever is coming can still choose to be nothing.",
-    "notes": "The composition works on a single strong diagonal: the rifle's barrel runs low across the frame and points the eye back into the sitter's face, so the weapon reads as punctuation rather than subject. Wayne Heim breaks the standing-portrait convention of the genre by dropping to grass level — the camera kneels with the sitter, and the tall grass closes over the lower frame until figure and field share one texture. Tonal control does the rest: the fringed buckskin holds the mid-tones while the face carries the frame's deepest contrast, a hierarchy that keeps the vigilance in the expression, not the equipment.",
+    "story": "The grass tells him first.\nIt always does - a bend where no wind is.\n\nHe does not lift the rifle.\nNot yet.\n\nWhatever is coming can still choose to be nothing.",
+    "notes": "The composition works on a single strong diagonal: the rifle's barrel runs low across the frame and points the eye back into the sitter's face, so the weapon reads as punctuation rather than subject. Wayne Heim breaks the standing-portrait convention of the genre by dropping to grass level - the camera kneels with the sitter, and the tall grass closes over the lower frame until figure and field share one texture. Tonal control does the rest: the fringed buckskin holds the mid-tones while the face carries the frame's deepest contrast, a hierarchy that keeps the vigilance in the expression, not the equipment.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "show",
     "sortOrder": 128,
-
     "themes": {
       "na-narrative-b-w-images": 8
     },
-
-    contentSource: "ai"
+    "contentSource": "ai"
   },
   {
     "id": "i-NNXnThw",
@@ -5217,7 +5037,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-hM67hBK/1/KGQsMG7JpHXj5cbBP96vZzSf9qfSTbqq9CZ5mwZmj/S/_O1H0318-Edit-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-hM67hBK/A",
-
     "keywords": [
       "cowboy art",
       "cowboy artwork",
@@ -5234,18 +5053,15 @@ export const galleryData = [
       "western photography fine art prints",
       "vintage western photography"
     ],
-
     "story": "The train car is warm, the light golden and slow, but his thoughts keep moving - farther down the line than the rails themselves. There's a story in every reflection: business unfinished, letters unread, a home left behind or still waiting somewhere ahead. Out here, time passes differently - a man can lose himself or find himself, mile by silent mile. In the end, the West isn't just a place. It's the distance between departure and arrival, measured by what we carry and what we leave behind.",
     "notes": " - Watching the Rails - is a meditation on movement, memory, and solitude - evoking the pictorialist approach and the psychological depth of classic Western portraiture. The interplay of shadow and soft window light creates a cinematic frame within the frame, inviting viewers to imagine the stories left unsaid.\n\nThis piece rewards close looking: the textures of fabric, the details of posture, the slight tension in a resting hand. It's an image for collectors who appreciate mood, nuance, and the quieter stories of the Old West - a reminder that every journey, however small, leaves a mark on the soul.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 132,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-FqBfMJG",
@@ -5259,7 +5075,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-FqBfMJG/0/Lg4hWR4dpD8hPXf8cwD27fRMJWgWcJ4n7zFVWTkXP/S/_HF21354-1220-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-FqBfMJG/A",
-
     "keywords": [
       "painterly Western photography",
       "fine art Western photography",
@@ -5277,14 +5092,13 @@ export const galleryData = [
       "western themed art",
       "authentic frontier art prints"
     ],
-
     "story": "Bringing it back with him every time.\nNot just the ache, not just the blood - something quieter that doesn't set down easily.\n\nHer hands know where to go. They've learned the map of him by heart, learned which silences mean pain and which mean fear pretending not to be.\n\nThe lamp burns low.\nFor now, this is enough.",
     "notes": "By focusing on what returns home unseen, the image invites prolonged viewing. It rewards collectors drawn to Western fine art that values intimacy, consequence, and the fragile acts of care that sustain life on the frontier.",
     "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 133,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-xMCZJNR",
@@ -5298,7 +5112,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Photoshoot-Old-Bedford/Wild-West-Black-and-White/i-xMCZJNR/0/KXkrnzXRgNQXZDVfmPVNvRj3D9K8wgTh4wNwBRSMr/S/_O1H0580-Edit-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-xMCZJNR/A",
-
     "keywords": [
       "American frontier",
       "cowboy artwork",
@@ -5316,18 +5129,15 @@ export const galleryData = [
       "lawman",
       "cinematic stills"
     ],
-
-    "story": "The morning waits on the far side of the glass — still, silent, and already deciding.\n\nBehind the window, everything feels quiet but charged - a lawman's patience tested not by action, but by the waiting that comes before it. He's learned that trouble rarely shows itself in a rush. It arrives in the margins, in the silence, long before the first sound.\n\nEvery time he looks, he's measuring which story is about to walk through that door - and which ones will never return.",
+    "story": "The morning waits on the far side of the glass - still, silent, and already deciding.\n\nBehind the window, everything feels quiet but charged - a lawman's patience tested not by action, but by the waiting that comes before it. He's learned that trouble rarely shows itself in a rush. It arrives in the margins, in the silence, long before the first sound.\n\nEvery time he looks, he's measuring which story is about to walk through that door - and which ones will never return.",
     "notes": "The structure of the image is defined by the interplay between interior shadow and exterior light, creating a natural divide that mirrors the subject's position. The window frame acts as both boundary and guide, directing attention while reinforcing a sense of separation between spaces. The restrained tonal range allows subtle shifts in light to carry the visual weight, recalling approaches seen in early photographic portraiture and Western illustration. The result is a work that emphasizes presence through stillness, where tension is held not in action but in observation.",
     "rating": 4,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 134,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-KHf6d46",
@@ -5379,7 +5189,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-tZhtz8w/0/NNRD2WqvtMNTk93qKvHkr8pPckH3shjdqSDvn2wVR/S/_HF26147-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-tZhtz8w/A",
-
     "keywords": [
       "american frontier",
       "the american west",
@@ -5397,14 +5206,13 @@ export const galleryData = [
       "western cowboys",
       "western fine art"
     ],
-
-    "story": "The cut, the drop, the unwilling glance down — steady where the ground falls away.\n\nThere's no hurry in this kind of country.\nEvery step asks a question. Every answer is measured.\n\nHe rides the cut the way some men ride their past -\naware of the drop, unwilling to look down.",
+    "story": "The cut, the drop, the unwilling glance down - steady where the ground falls away.\n\nThere's no hurry in this kind of country.\nEvery step asks a question. Every answer is measured.\n\nHe rides the cut the way some men ride their past -\naware of the drop, unwilling to look down.",
     "notes": "This image is anchored by deliberate pacing and compositional balance, using the terrain itself as a narrative force. The diagonal line of the cut guides the eye through the frame, reinforcing tension between forward motion and inherent risk.\n\nThe restrained contrast and textured tonal range reflect pictorialist influences, allowing the land and rider to merge into a single visual rhythm rather than competing for attention. Light is employed as a shaping element, not a spotlight, emphasizing form, weight, and gravity over detail.\n\nAs a collector's piece, this work embodies quiet resolve. It speaks to endurance, judgment, and the unspoken negotiations between rider, horse, and ground - making it a strong, grounded example of narrative-driven Western fine art photography.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 136,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-nKHmkvM",
@@ -5418,7 +5226,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-nKHmkvM/2/LzTmQCWTkzwwGMtf2rrSgSTPvtw693TQ23LLKnMfn/S/_O2H3057-Edit-Edit-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-nKHmkvM/A",
-
     "keywords": [
       "narrative Western art",
       "painterly cowboy photography",
@@ -5436,18 +5243,15 @@ export const galleryData = [
       "cowboy artwork",
       "cowboy art"
     ],
-
-    "story": "Authority, worn quiet — nothing raised, nothing forced.\nDoesn't need to.\n\nThe room already leans his way - wood walls listening, men watching, silence thick with judgment waiting to be shaped. Truth here isn't loud. It's measured. It's placed carefully between pauses.\n\nSomeone has to stand where the pressure gathers.\nSomeone has to speak when the outcome is already forming.",
+    "story": "Authority, worn quiet - nothing raised, nothing forced.\nDoesn't need to.\n\nThe room already leans his way - wood walls listening, men watching, silence thick with judgment waiting to be shaped. Truth here isn't loud. It's measured. It's placed carefully between pauses.\n\nSomeone has to stand where the pressure gathers.\nSomeone has to speak when the outcome is already forming.",
     "notes": "This image operates on tension rather than spectacle, drawing its power from the space between figures and the implied stakes of the moment. The composition places the viewer just outside the exchange, reinforcing the sense that judgment is forming before it is spoken.\n\nThe work echoes the narrative restraint found in classic Western illustration and painting, where artists like Frederic Remington occasionally stepped away from action to examine consequence, authority, and moral ambiguity. The painterly softness tempers the scene, allowing the psychological weight to surface without theatrical exaggeration.\n\nAs a collector's piece, *Public Defender* rewards prolonged viewing. Its meaning unfolds gradually - less about guilt or innocence, and more about the fragile balance between power, voice, and responsibility on the American frontier.",
     "rating": 3,
-
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
-
     "visibility": "show",
     "sortOrder": 137,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-9vczZrF",
@@ -5461,7 +5265,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-9vczZrF/0/MRx9tgqGNzf8h3rLgMmTGd7CkV2xRPnBbC9pP9fdz/S/_HF26628-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-9vczZrF/A",
-
     "keywords": [
       "cowboy art",
       "cowboy artwork",
@@ -5479,20 +5282,17 @@ export const galleryData = [
       "western cowboy art",
       "wild west painterly photography"
     ],
-
-    "story": "Dust, hoofbeats, and no looking back — only the ride. He isn't looking back; behind him is the law, bad blood, or a lifetime of half-kept promises. Horse and rider are a single intent: escape. The world blurs at the edges, the only clarity the sharp edge of urgency. Running toward freedom, or just away from what won't let him be — the ride doesn't say. Out here, every legend starts with a single desperate ride - and sometimes, it ends that way too.",
+    "story": "Dust, hoofbeats, and no looking back - only the ride. He isn't looking back; behind him is the law, bad blood, or a lifetime of half-kept promises. Horse and rider are a single intent: escape. The world blurs at the edges, the only clarity the sharp edge of urgency. Running toward freedom, or just away from what won't let him be - the ride doesn't say. Out here, every legend starts with a single desperate ride - and sometimes, it ends that way too.",
     "notes": " - Last Chance Ride - is a study in velocity and fate - melding the drama of Remington with the painterly softness of pictorialist photography. The composition's motion and tension invite the viewer to imagine the chase, the backstory, and the consequences trailing just behind.\n\nNote the interplay of shadow and movement, the expressive lines of both horse and rider, and the open field that frames the moment between pursuit and escape. For collectors, this image captures the psychological charge and cinematic scale that define the mythic West - timeless, unresolved, unforgettable.",
     "rating": 3,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 138,
-
     "themes": {
       "cowboys-with-horses": 9,
       "cowboys-horses-b-w": 9
     },
-
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-5GRFtKB",
@@ -5608,7 +5408,7 @@ export const galleryData = [
   {
     "id": "i-VNxbb8k",
     "title": "Above the Trail",
-    "description": "Two riflemen wait on horseback above a rocky trail, rifles leveled at something the viewer will never see arrive. Wayne Heim's painterly handling drains the scene to granite, pine, and held breath — black and white narrative Western fine art photography where the ambush is not the subject; the waiting is. A frontier story suspended one heartbeat before it starts, made as Western wall art for rooms that like their history unresolved.\n\n© Wayne Heim",
+    "description": "Two riflemen wait on horseback above a rocky trail, rifles leveled at something the viewer will never see arrive. Wayne Heim's painterly handling drains the scene to granite, pine, and held breath - black and white narrative Western fine art photography where the ambush is not the subject; the waiting is. A frontier story suspended one heartbeat before it starts, made as Western wall art for rooms that like their history unresolved.\n\n© Wayne Heim",
     "alt": "Two mounted riflemen on a rocky, pine-covered ridge aiming their rifles downslope, horses standing among the boulders, in a painterly black and white Western photograph.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-VNxbb8k/0/XL/_HF22225-1581-1587-1589-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-VNxbb8k/0/XL/_HF22225-1581-1587-1589-XL.jpg",
@@ -5617,27 +5417,23 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-VNxbb8k/0/S/_HF22225-1581-1587-1589-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-VNxbb8k/A",
-
     "keywords": [
       "black and white western photography; western fine art photography; narrative western art; western fine art; frontier life; western wall art; cowboy on horseback; ambush; riflemen; western photography prints; fine art cowboy photography; historic western imagery"
     ],
-
     "story": "The trail below has no idea.\n\nIt winds through the rocks the way it always has, trusting the morning.\n\nTwo rifles are already part of the landscape.\nThe horses know. Horses always know first.",
-    "notes": "The composition is built from below: out-of-focus granite fills the lower third and forces the eye up the slope to where the two riders sit against the sky, small in the frame and dominant anyway. Both rifles converge on a point outside the picture, so the frame's real subject is an absence — the strongest vector in the image points at something withheld. The tonal range stays high and chalky, a deliberate break from the deep-black Western convention; even the threat here happens in flat daylight, which makes the stillness of the horses read louder than the guns.",
+    "notes": "The composition is built from below: out-of-focus granite fills the lower third and forces the eye up the slope to where the two riders sit against the sky, small in the frame and dominant anyway. Both rifles converge on a point outside the picture, so the frame's real subject is an absence - the strongest vector in the image points at something withheld. The tonal range stays high and chalky, a deliberate break from the deep-black Western convention; even the threat here happens in flat daylight, which makes the stillness of the horses read louder than the guns.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 142,
-    contentSource: "ai"
+    "contentSource": "ai"
   },
   {
     "id": "i-7d3jWrb",
     "title": "Wintered",
-    "description": "A mountain man looks up from under a fur hat, beard gone gray in country that ages men early, a claw necklace riding on fringed buckskin. Wayne Heim's painterly black and white portraiture treats him the way the mountains did — without flattery and without mercy: black and white Western fine art photography about endurance as identity, a frontier portrait for collectors who measure a life in winters survived.\n\n© Wayne Heim",
+    "description": "A mountain man looks up from under a fur hat, beard gone gray in country that ages men early, a claw necklace riding on fringed buckskin. Wayne Heim's painterly black and white portraiture treats him the way the mountains did - without flattery and without mercy: black and white Western fine art photography about endurance as identity, a frontier portrait for collectors who measure a life in winters survived.\n\n© Wayne Heim",
     "alt": "Mountain man with a long gray beard wearing a fur hat and fringed buckskin coat with a claw necklace, holding a rifle across his body, in a painterly black and white portrait.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-7d3jWrb/1/K2FCqD3JxxHfnWtfnDb7dzzqvHCWkBqhWhqw222v9/XL/_HF24853-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-7d3jWrb/1/K2FCqD3JxxHfnWtfnDb7dzzqvHCWkBqhWhqw222v9/XL/_HF24853-Edit-XL.jpg",
@@ -5646,23 +5442,21 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-7d3jWrb/1/KxHFcWmFvcGCHMKVQFJpWxrcMDNGpkP4ShkcH9c4b/S/_HF24853-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-7d3jWrb/A",
-
     "keywords": [
       "black and white western photography; western fine art photography; mountain man portrait; western fine art; frontier life; western wall art; trapper; fur trade; western photography prints; fine art western portrait; historic western imagery"
     ],
-
-    "story": "He stopped counting winters by the cold.\n\nHe counts them by what the cold took —\nand by what it couldn't.",
-    "notes": "The portrait's authority comes from its verticals: hat, beard, and fringe all fall in one long column, and the rifle's stock cuts a single diagonal across the bottom corner to keep the column from becoming a statue. Wayne Heim breaks the weathered-frontiersman cliché by lighting the face from a high, soft source — the gaze lifts toward it, so the expression reads as assessment rather than pose. Fur, hair, and hide are separated by the narrowest of tonal steps, a restraint that makes the texture feel earned instead of applied.",
+    "story": "He stopped counting winters by the cold.\n\nHe counts them by what the cold took -\nand by what it couldn't.",
+    "notes": "The portrait's authority comes from its verticals: hat, beard, and fringe all fall in one long column, and the rifle's stock cuts a single diagonal across the bottom corner to keep the column from becoming a statue. Wayne Heim breaks the weathered-frontiersman cliché by lighting the face from a high, soft source - the gaze lifts toward it, so the expression reads as assessment rather than pose. Fur, hair, and hide are separated by the narrowest of tonal steps, a restraint that makes the texture feel earned instead of applied.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 143,
-    contentSource: "ai"
+    "contentSource": "ai"
   },
   {
     "id": "i-fhnpqP8",
     "title": "The Hole in His Hat",
-    "description": "An old frontiersman glances back over his shoulder, and the first thing you find is the hole punched through the crown of his hat. Wayne Heim's painterly handling keeps every year on the man's face — black and white Western fine art photography that understands a portrait can hang on a single damaged detail. A narrative Western portrait about the stories a man carries and the one he won't tell, made as fine art wall art with the mystery left in.\n\n© Wayne Heim",
+    "description": "An old frontiersman glances back over his shoulder, and the first thing you find is the hole punched through the crown of his hat. Wayne Heim's painterly handling keeps every year on the man's face - black and white Western fine art photography that understands a portrait can hang on a single damaged detail. A narrative Western portrait about the stories a man carries and the one he won't tell, made as fine art wall art with the mystery left in.\n\n© Wayne Heim",
     "alt": "Elderly frontiersman with long hair and a full beard, wearing a battered hat with a hole in its crown, glancing back over his shoulder, in a painterly black and white portrait.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-fhnpqP8/0/KFNFDWZJJPRKg3WCNK5WQLrgFcmGBBvNwjb228Rs5/XL/_HF29303-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-fhnpqP8/0/KFNFDWZJJPRKg3WCNK5WQLrgFcmGBBvNwjb228Rs5/XL/_HF29303-Edit-XL.jpg",
@@ -5671,27 +5465,23 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-fhnpqP8/0/LbQSqzqvCGBW7NLh8JG2qD5j6KmwD2mNkLMP67WW3/S/_HF29303-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-fhnpqP8/A",
-
     "keywords": [
       "black and white western photography; western fine art photography; frontiersman portrait; western fine art; frontier life; western wall art; old timer; western photography prints; fine art western portrait; historic western imagery; narrative western art"
     ],
-
     "story": "Ask him about the hole and he'll touch it like a word he can't say in company.\n\nIt wasn't the closest. That's the part nobody believes.\n\nThe closest never left a mark he can show.",
-    "notes": "One small defect does the compositional work of a whole scene: the hole in the hat's crown sits at the frame's highest contrast point and pulls the eye before the face does, reversing the usual portrait hierarchy — object first, man second, story third. The over-the-shoulder turn is shot at the exact midpoint of the gesture, neither arriving nor leaving, and the background dissolves into chalky texture so nothing competes with the beard's long tonal fall. It is a portrait built like a narrative: a single visible clue, and the rest withheld on purpose.",
+    "notes": "One small defect does the compositional work of a whole scene: the hole in the hat's crown sits at the frame's highest contrast point and pulls the eye before the face does, reversing the usual portrait hierarchy - object first, man second, story third. The over-the-shoulder turn is shot at the exact midpoint of the gesture, neither arriving nor leaving, and the background dissolves into chalky texture so nothing competes with the beard's long tonal fall. It is a portrait built like a narrative: a single visible clue, and the rest withheld on purpose.",
     "rating": 5,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "show",
     "sortOrder": 144,
-    contentSource: "ai"
+    "contentSource": "ai"
   },
   {
     "id": "i-99sTMBF",
     "title": "Covering the Crossing",
-    "description": "Two Native American men cross a reed-lined river in a birchbark canoe, one paddling in silence while the other holds a drawn bow across the water. Wayne Heim's painterly black and white handling turns the crossing into Native American fine art photography about teamwork and trust — the paddle and the bow working as one instrument — offered as fine art wall art with a story already in motion.\n\n© Wayne Heim",
+    "description": "Two Native American men cross a reed-lined river in a birchbark canoe, one paddling in silence while the other holds a drawn bow across the water. Wayne Heim's painterly black and white handling turns the crossing into Native American fine art photography about teamwork and trust - the paddle and the bow working as one instrument - offered as fine art wall art with a story already in motion.\n\n© Wayne Heim",
     "alt": "Two Native American men in a birchbark canoe on a reed-lined river, the man in front drawing a bow across the water while the man behind him paddles, both in fringed buckskin, in a painterly black and white photograph.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-99sTMBF/0/XL/_WHO6352-1722-1723-1726-2-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-99sTMBF/0/XL/_WHO6352-1722-1723-1726-2-XL.jpg",
@@ -5702,8 +5492,8 @@ export const galleryData = [
     "keywords": [
       "Native American art prints; Native American fine art photography; Native American photography; Native American portraits; painterly Native American portraits; Native American heritage art; Native American tradition; spirit of the West; Native American wall art; Native American canoe photograph"
     ],
-    "story": "The paddle makes no sound worth hearing.\n\nIt took them all morning to earn this quiet — the reeds, the current, the held breath of the man behind him.\n\nThe far bank doesn't know yet.",
-    "notes": "Depth is the subject here: the drawn bow and the sitter's forearm stack across the foreground while the second man's face emerges over his shoulder, so two portraits occupy one vertical axis without crowding. The canoe's curved bow rises into the lower frame and answers the bow's arc above it — the same gesture at two scales. Horizontal bands of reed and riffled water hold the tonal middle, and the painterly handling dissolves the far bank into haze, keeping every hard edge where the story lives: hands, string, and paddle.",
+    "story": "The paddle makes no sound worth hearing.\n\nIt took them all morning to earn this quiet - the reeds, the current, the held breath of the man behind him.\n\nThe far bank doesn't know yet.",
+    "notes": "Depth is the subject here: the drawn bow and the sitter's forearm stack across the foreground while the second man's face emerges over his shoulder, so two portraits occupy one vertical axis without crowding. The canoe's curved bow rises into the lower frame and answers the bow's arc above it - the same gesture at two scales. Horizontal bands of reed and riffled water hold the tonal middle, and the painterly handling dissolves the far bank into haze, keeping every hard edge where the story lives: hands, string, and paddle.",
     "rating": 4,
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
@@ -5718,7 +5508,7 @@ export const galleryData = [
   {
     "id": "i-8Gs57P9",
     "title": "Almost Home",
-    "description": "A rider pauses at the edge of a cottonwood grove, one hand shading his eyes, a tipi standing in the grass beside him and home suddenly close enough to doubt. Wayne Heim's painterly black and white handling lets the trees and tall grass swallow the horizon — narrative Western fine art photography about the last hundred yards of a long ride, and everything a man hopes is waiting at the end of it.\n\n© Wayne Heim",
+    "description": "A rider pauses at the edge of a cottonwood grove, one hand shading his eyes, a tipi standing in the grass beside him and home suddenly close enough to doubt. Wayne Heim's painterly black and white handling lets the trees and tall grass swallow the horizon - narrative Western fine art photography about the last hundred yards of a long ride, and everything a man hopes is waiting at the end of it.\n\n© Wayne Heim",
     "alt": "Cowboy on horseback at the edge of a cottonwood grove beside a tipi, shading his eyes with one hand as he looks into the distance, tall grass in the foreground, in a painterly black and white Western photograph.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-8Gs57P9/0/XL/_HF26927-1614-2-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-8Gs57P9/0/XL/_HF26927-1614-2-XL.jpg",
@@ -5730,7 +5520,7 @@ export const galleryData = [
       "black and white western photography; western fine art photography; narrative western art; western fine art; frontier life; western wall art; cowboy on horseback; tipi camp; western photography prints; fine art cowboy photography; historic western imagery"
     ],
     "story": "Three days of dust in his teeth, and the smoke from the cook fire is the first thing that smells like mercy.\n\nHe shades his eyes. If that's her by the tipi, the ride was worth it.\n\nIf it isn't, he'll know in another hundred yards.",
-    "notes": "The rider is placed high in the frame's center and nearly lost in it — cottonwood trunks bracket him like doorposts while the tall grass takes the entire foreground, so arrival feels earned by the landscape rather than granted. The raised hand is the picture's hinge: a small, bright gesture at the composition's center that converts a travel scene into a question. Tonal restraint keeps the tipi a pale ghost at the frame's edge, present but unconfirmed, which is exactly the emotional register the image is built on.",
+    "notes": "The rider is placed high in the frame's center and nearly lost in it - cottonwood trunks bracket him like doorposts while the tall grass takes the entire foreground, so arrival feels earned by the landscape rather than granted. The raised hand is the picture's hinge: a small, bright gesture at the composition's center that converts a travel scene into a question. Tonal restraint keeps the tipi a pale ghost at the frame's edge, present but unconfirmed, which is exactly the emotional register the image is built on.",
     "rating": 4,
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
@@ -5745,7 +5535,7 @@ export const galleryData = [
   {
     "id": "i-vmMfszQ",
     "title": "One More Cup",
-    "description": "A trail hand walks out of the morning haze with a tin cup in his hand and the whole day's work waiting behind him in the shape of a covered wagon. Wayne Heim's painterly black and white portraiture finds the epic in the interval — black and white Western fine art photography about the small negotiations that got the West crossed, made as fine art wall art for anyone who has ever bargained with a morning.\n\n© Wayne Heim",
+    "description": "A trail hand walks out of the morning haze with a tin cup in his hand and the whole day's work waiting behind him in the shape of a covered wagon. Wayne Heim's painterly black and white portraiture finds the epic in the interval - black and white Western fine art photography about the small negotiations that got the West crossed, made as fine art wall art for anyone who has ever bargained with a morning.\n\n© Wayne Heim",
     "alt": "Bearded trail hand in a wide-brimmed hat and neckerchief walking toward the viewer holding a tin cup, the curved bows of a covered wagon blurred behind him, in a painterly black and white portrait.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-vmMfszQ/0/XL/_HF22771-1628-2-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-vmMfszQ/0/XL/_HF22771-1628-2-XL.jpg",
@@ -5757,7 +5547,7 @@ export const galleryData = [
       "black and white western photography; western fine art photography; trail hand portrait; western fine art; frontier life; western wall art; covered wagon; chuck wagon; western photography prints; fine art western portrait; historic western imagery"
     ],
     "story": "One more cup. Then the harness, then the dust, then twenty miles of both.\n\nHe has made this bargain every morning since the river.\n\nThe coffee keeps winning.",
-    "notes": "The figure walks straight at the lens, an uncommon frontal approach in this genre, and the picture holds its nerve — focus softens everywhere except the face and the cup, so the whole narrative contracts to two points. Behind him the wagon's bows repeat as pale arcs, a rhythm of identical days rendered as background geometry. The low camera and rising ground haze put the viewer in the dust at boot level, making an ordinary walk to the cook fire carry the weight of the trail ahead.",
+    "notes": "The figure walks straight at the lens, an uncommon frontal approach in this genre, and the picture holds its nerve - focus softens everywhere except the face and the cup, so the whole narrative contracts to two points. Behind him the wagon's bows repeat as pale arcs, a rhythm of identical days rendered as background geometry. The low camera and rising ground haze put the viewer in the dust at boot level, making an ordinary walk to the cook fire carry the weight of the trail ahead.",
     "rating": 4,
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
@@ -5768,5 +5558,2168 @@ export const galleryData = [
     "first_seen": "2026-07-14",
     "autoGenerated": true,
     "autoTitle": false
+  },
+  {
+    "id": "i-kKcx52H",
+    "title": "",
+    "description": "",
+    "alt": "A black-and-white photograph of a woman in a checkered vest and long skirt sitting in tall grass, looking off to the side under a cloudy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/NJJDXFxkr4DzgbmCt4NkNCsMZT8CRXBbc6nC3PDch/XL/_HF20313-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/NJJDXFxkr4DzgbmCt4NkNCsMZT8CRXBbc6nC3PDch/XL/_HF20313-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/MqRnH643F9P92D45pCRT2bnPnVPWDj44WH7nQDj5q/L/_HF20313-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/L9pLCC3m6LDpmrcrxZkJgs37LQfFhLqfRFTntJQDs/M/_HF20313-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/MPJgFjsP8DfkqMRcch82QfKqxKZzCgcDh9LkhWq8r/S/_HF20313-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/MFh83gNFBrLQR8pLPXLBvSdMC78h7cQPQCKnMBgQh/X2/_HF20313-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/CPBNQ3HLVXCbVfjkkgL6Tf54n7wnwMfqV44zMmVWZ-1796237931-O/i-kKcx52H.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/A",
+    "keywords": [
+      "woman",
+      "vest",
+      "skirt",
+      "grass",
+      "sky",
+      "cloud",
+      "sitting",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 148,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-7Z2rczf",
+    "title": "",
+    "description": "",
+    "alt": "Two young women in long dresses sit on a wagon loaded with sacks in a black-and-white photograph, with trees behind them.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/Kfxdcxzz9p8zDcqSMsCW82gpbT6gB89Tj9hD7sBgR/XL/_HF27908-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/Kfxdcxzz9p8zDcqSMsCW82gpbT6gB89Tj9hD7sBgR/XL/_HF27908-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/KdKdmWQK2h7cwFrM4pD73KcPcnDC2mtBhgc3QXZgZ/L/_HF27908-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/Mj57bPmzrXCHTRC64PNwKKdtXzDMX39vQjNxzW2Qr/M/_HF27908-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/KkmX8dVVZr89xvG69vMjcmjkvLZRNx3sdJHx9f8N5/S/_HF27908-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/Ncw4Kc9PZKFbBQtpxhzHGrsxgntGFT4692jFjBzth/X2/_HF27908-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/CqHgwXDk5jcKxMrwqRWjzPrT2PFsQ8XPC7vTV4qKz-1796236243-O/i-7Z2rczf.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/A",
+    "keywords": [
+      "woman",
+      "girl",
+      "wagon",
+      "sitting",
+      "dress",
+      "sacks",
+      "tree",
+      "outdoor",
+      "portrait",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 149,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-vDwX3B8",
+    "title": "",
+    "description": "",
+    "alt": "A young cowboy on a galloping horse raises a pistol in the air while riding through a shallow river in a black-and-white photograph, followed by another cowboy on horseback.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/MLTBpQMzFPK8jKmtpNwsbVnkW4phdT4P2tHBqhgDX/XL/_WHO3758-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/MLTBpQMzFPK8jKmtpNwsbVnkW4phdT4P2tHBqhgDX/XL/_WHO3758-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/KtVLdS68kcnfnqf9cLxbrwhGNrqd9rXbDFDK9P732/L/_WHO3758-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/LpXtsgnVRMPh8LjRDq6fxtN7W8jZfsQsFDVpZBJq7/M/_WHO3758-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/M7HktsFzv4k6G8K3VtSCg4GZRj7FPKkCQNJhdRB2j/S/_WHO3758-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/MRZC6X7pD6XKLTZMBKd6HDk9gGvGhzsQNbQBjdT5W/X2/_WHO3758-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/DXnKmRkW2tXwgT5VVTd4d4LBhBjKX6SFqdrQgJF4c-1796236699-O/i-vDwX3B8.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/A",
+    "keywords": [
+      "cowboy",
+      "horse",
+      "riding",
+      "gallop",
+      "pistol",
+      "river",
+      "water",
+      "splashing",
+      "group",
+      "outdoor",
+      "landscape",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 150,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-4NBJjDX",
+    "title": "",
+    "description": "",
+    "alt": "Two cowboys on horseback gallop through a river in a black-and-white photograph, splashing water as they ride.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/Kpp5qKh6pw5XSZFjhzR7KWpDmD9ZLZXGXsKtRDnQM/XL/_HF27468-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/Kpp5qKh6pw5XSZFjhzR7KWpDmD9ZLZXGXsKtRDnQM/XL/_HF27468-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/L6WjKbLbfXgBhSwF6XzRCtMr8hgTSKHhzDQX7c4HX/L/_HF27468-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/KhNHgHWcw4ZXzsfXDTRLv8wz8PsHfnT5RndJpPZpv/M/_HF27468-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/L3pBnCh2w53ggqRfqMvB9g9vczbRj4NMqXnPQJNWN/S/_HF27468-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/MRJJrcVHczh6QvsQvdznc9B8XqR8fpS45mz4sTWDn/X2/_HF27468-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/mr9Wf3dD7Kh4tN2pj7wjzD8nV68SFTCc35hMnbF3-1796236326-O/i-4NBJjDX.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/A",
+    "keywords": [
+      "cowboy",
+      "horse",
+      "riding",
+      "gallop",
+      "river",
+      "water",
+      "splashing",
+      "outdoor",
+      "landscape",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 151,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-5csGp2n",
+    "title": "",
+    "description": "",
+    "alt": "A man in a bowler hat and a dark coat aims a long rifle directly toward the camera, holding it with both hands, in a black-and-white close portrait.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/NQBbvPwJfsjBsPcDFtQBnhmQtRTxL6LHTCWrk8j7f/XL/_HF26044-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/NQBbvPwJfsjBsPcDFtQBnhmQtRTxL6LHTCWrk8j7f/XL/_HF26044-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/KJNpCB8x3hRgKfqDKDmNzcSnV8DQtrdCNGrSdRCrP/L/_HF26044-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/KwBNmfLMZRN68NnNk5Jcp4ccdmcm2pwjsFp2xxJ7x/M/_HF26044-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/MchVF5nD48TFBmJsT939n9fdLBkv9SmbMDLsGkcK8/S/_HF26044-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/Lmq4Z9nFDQ8XSkgXXCPhzHfJPJHgVvZQz7GVxGVxh/X2/_HF26044-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/WRNqt4gZndtFbBVbfGgdSM9WmN3HQDx8LQ2Z6FBH-1796236232-O/i-5csGp2n.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/A",
+    "keywords": [
+      "man",
+      "bowler hat",
+      "rifle",
+      "aiming",
+      "coat",
+      "mustache",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 152,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-wG2H7zm",
+    "title": "",
+    "description": "",
+    "alt": "A man in a bowler hat lies prone behind a fallen log on a grassy hilltop aiming a long rifle in a black-and-white landscape under a stormy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/L58B6fVH9Cf2NZfLqVvj2rbVmLjMJMhmRNvGwd3hh/XL/_HF25771-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/L58B6fVH9Cf2NZfLqVvj2rbVmLjMJMhmRNvGwd3hh/XL/_HF25771-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/KRC8KwswLxnVvhD9p5sPtQkGk5x6nNHdjfKpHQ8Xv/L/_HF25771-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/MDSnBS5KhK3NtFmJ98nQvFhWhsDsJhjv2Bzkfbn8X/M/_HF25771-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/K7TFb62RH7f3JknmGqSjH6GspmLGLRVgTpzGFwdw5/S/_HF25771-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/MPsSTqJrhBwk9F9ZVdWSdSmFpcPKVx57mPhBWFpCG/X2/_HF25771-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/PjWH8BNzCX8RjtKMtQGC5hDpd74BskhBd2rBDbj4-1796236233-O/i-wG2H7zm.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/A",
+    "keywords": [
+      "man",
+      "bowler hat",
+      "rifle",
+      "aiming",
+      "prone",
+      "log",
+      "grass",
+      "hill",
+      "sky",
+      "cloud",
+      "outdoor",
+      "landscape",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 153,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-j3RgBNG",
+    "title": "8 Long Years",
+    "description": "An elderly bearded man in a cowboy hat leans back in a wooden folding chair outdoors, a metal canteen resting on his lap, his head tilted back with a contented squint, soft-focus trees and sky behind him and grass in the foreground. Photographed at Medora, North Dakota, this painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
+    "alt": "An elderly bearded man in a cowboy hat leans back in a wooden folding chair outdoors with a canteen resting on his lap, in a black-and-white painterly narrative Western photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/Kx5XB83wKZQWgGqf4L4GsXjxRnxDSjHQDMfKsD4KM/XL/_HF28700-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/Kx5XB83wKZQWgGqf4L4GsXjxRnxDSjHQDMfKsD4KM/XL/_HF28700-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/Mg9BWvJStSvr27knbMMVfhGFtvzdX3zGdBcKXnfZj/L/_HF28700-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/McNB9VhxPVGRTNp8nt6L98ZWRmmh22wQcz9JCxnWb/M/_HF28700-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/LZsQTCVGhMkNRkcMGZr47GK5skxrxZBdgsXW34P3L/S/_HF28700-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/LCqQvrk7bhstfQ5N43cbN4c3dzzTbPfjHt7PbXbZL/X2/_HF28700-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/QSmd3GcsLpFdTcQwBpGBB4W87Rb443LckdbrTLkG-1796236699-O/i-j3RgBNG.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/A",
+    "keywords": [
+      "man",
+      "elder",
+      "beard",
+      "cowboy hat",
+      "jug",
+      "sitting",
+      "chair",
+      "tree",
+      "grass",
+      "outdoor",
+      "portrait",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "Eight years of trial. Eight years of struggle.\n\nCountless miles slogged... always moving forward.\nDays and hours deposited like dust along these trails.\nWait... or was it nine? Or six? Gosh darn it,\nI get those two backwards sometimes.\nEither way... Grant me strength to weather another day.",
+    "notes": "The frame is a study in rest after a long road: an elderly man reclined well back in a folding chair, one arm draped over the armrest, his head tilted back with a contented squint, the canteen at rest on his lap and the miles behind him. The soft trees and sky hold him in a quiet pocket of light, and the second chair frame at the edge reminds the viewer that rest is shared, even when taken alone.\n\nWhat makes it land is how little is asked of him: no weapon raised, no trail to ride, only the arithmetic of the years - eight, or nine, or six - and the strength to weather another day. It is pictorialist in its softness and its restraint, and it borrows the tradition of the portrait of age - a single figure, a single light source, and a viewer left to wonder how many miles are left in him.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 154,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-9xnQbpJ",
+    "title": "",
+    "description": "",
+    "alt": "A mustached man in a wide-brimmed hat smokes a pipe in a black-and-white portrait, holding the pipe up near his face under a stormy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/MXZftQdp5GvP2j3wL4RLsTp5F5qHKwg5QP3XmFKPW/XL/_HF26605-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/MXZftQdp5GvP2j3wL4RLsTp5F5qHKwg5QP3XmFKPW/XL/_HF26605-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/KK2c9zgnPb2tVQmzmBNJmBFJ6xXXdGkTSzL4VhWgm/L/_HF26605-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/Mbz7RnHbwftmpPHXPVdHWh3FskzdLzt4pgdRSBStf/M/_HF26605-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/MvLVxmDT45Tf88TctbssNxbVnpvHvBLzddLjWBpQk/S/_HF26605-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/KcBmbhJQQ3BzRtS327VVdRKcsQNP76f2B3vZWtwwx/X2/_HF26605-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/96pJzmNdN4j2MwqqsCZrjsDmJQ477T9VFNJhfPzf-1796236721-O/i-9xnQbpJ.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/A",
+    "keywords": [
+      "man",
+      "mustache",
+      "cowboy hat",
+      "pipe",
+      "smoking",
+      "shirt",
+      "suspenders",
+      "gun belt",
+      "sky",
+      "cloud",
+      "outdoor",
+      "portrait",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 155,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-wvg9ZKg",
+    "title": "",
+    "description": "",
+    "alt": "A cowboy in a wide-brimmed hat rides a galloping horse through a grassy field in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/LXfmzx9ffzVrm2GbPfXXM8vXDsXqGBCHmfTc6pnd5/XL/_WHO2933-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/LXfmzx9ffzVrm2GbPfXXM8vXDsXqGBCHmfTc6pnd5/XL/_WHO2933-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/NWtQkN6hT3QFgC7LvKDjR8mBqP36ZPjgW8Krm5g2D/L/_WHO2933-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/NCSghWgz7QnXBpfQBxbfq2JJtX8X2372xFgz7m8Ft/M/_WHO2933-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/LbPCqF4zdB53Dqcrt2VKbm8Cd9LsVphkzrg4DHG4d/S/_WHO2933-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/NhXPkCvjqGndpRW2GMsF98VN76VvmZ6fcvSWx4GBn/X2/_WHO2933-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/6jtr42dPpRK6Pt5tb85fRb3SHHx5dRz4v4kkdRKM-1796236721-O/i-wvg9ZKg.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/A",
+    "keywords": [
+      "cowboy",
+      "cowboy hat",
+      "horse",
+      "riding",
+      "gallop",
+      "field",
+      "grass",
+      "tree",
+      "outdoor",
+      "landscape",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 156,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-KfBpfF6",
+    "title": "",
+    "description": "",
+    "alt": "A cowboy in a white shirt and dark vest rides a galloping brown horse across a grassy field, aiming a pistol forward under a cloudy sky, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/MJq3nbKPfcZf95RVPWzfDjNZggS35LxrD5MX6ZjtT/XL/_WHO3802-Edit-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/MJq3nbKPfcZf95RVPWzfDjNZggS35LxrD5MX6ZjtT/XL/_WHO3802-Edit-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/MMWjF6nPTPkNrNqzqGzT8gNnXXtH9ngNWThz25fp4/L/_WHO3802-Edit-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/K5TpccDdmChB5xQFqL9VsdpQNxgxg79hMhzdjPk2S/M/_WHO3802-Edit-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/LSdK6dCp4LtHHp8c3K3StGGgbNP5cGBKrfC6wzKDb/S/_WHO3802-Edit-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/Ldktn4bsFVJp6Z9M5NxkNfhpNTkKfvKDcdNT6739C/X2/_WHO3802-Edit-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/CwW9vwpX2rQscSpK4HtJTRQpDt55zhCJr92JMPkHr-1796236722-O/i-KfBpfF6.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/A",
+    "keywords": [
+      "cowboy",
+      "cowboy hat",
+      "horse",
+      "riding",
+      "gallop",
+      "pistol",
+      "aiming",
+      "vest",
+      "shirt",
+      "field",
+      "grass",
+      "tree",
+      "sky",
+      "cloud",
+      "outdoor",
+      "landscape",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 157,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-SbND2kk",
+    "title": "",
+    "description": "",
+    "alt": "A cowboy on a rearing white horse aims a pistol toward the camera in a sun-dappled forest in a black-and-white photograph, with a fallen log below.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/LNHsWLgDMRK78z7cGCLpCfVXzrnWTmdk7t47bk74f/XL/_WHO2327-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/LNHsWLgDMRK78z7cGCLpCfVXzrnWTmdk7t47bk74f/XL/_WHO2327-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/M93RzxLMgGbgFKJ5cQr53QMmxBF2jNQbPFgLzspHD/L/_WHO2327-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/MkXmDKT84NjZzzBQxtZBWRrHc5b73Bb9h7TZZg6z3/M/_WHO2327-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/NCnpQr9pdTZPGJ2Pw5CBvqDgg6Ptz2J6GbJxsmL2W/S/_WHO2327-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/MWBm38fNVJW4fd47tWRsVqfnNL6NjtHPrBZKtqqr4/X2/_WHO2327-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/DQ23XtjB7hChf32FvMhKvPqv5Tk8BKbwZj3bD48jc-1796236723-O/i-SbND2kk.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/A",
+    "keywords": [
+      "cowboy",
+      "cowboy hat",
+      "horse",
+      "riding",
+      "rearing",
+      "pistol",
+      "aiming",
+      "log",
+      "forest",
+      "tree",
+      "sunlight",
+      "outdoor",
+      "portrait",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 158,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-b94MfwV",
+    "title": "",
+    "description": "",
+    "alt": "Three cowboys on horseback ride through a shallow river in a wide landscape in a black-and-white photograph, with grassy banks, a rocky bluff, and a cloudy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/L7VbT538bt7xHs3h4jgKFFmXh5RjRCzqvqfqfFwnz/XL/_HF27227-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/L7VbT538bt7xHs3h4jgKFFmXh5RjRCzqvqfqfFwnz/XL/_HF27227-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/MPtv6ZcFbrz79Chn2vXxfJFjbwBQ89k24PDzgjB39/L/_HF27227-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/LCbmvzGnrXM3H8JcdhPFzcvsvkgs9bcgchq8SPWc2/M/_HF27227-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/NJ5CvkFcSndzqrwrd4bBgrM3jkHBcBcQXSQ6NFpHv/S/_HF27227-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/NDbkVJGsK8qfGn9TmHqfXkwQvPqkrgvgfpzb3Z65Q/X2/_HF27227-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/FJrZdPmVb6xQGZp4CzBqnjRK8gVJB5sQSTc96DxJR-1796236723-O/i-b94MfwV.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/A",
+    "keywords": [
+      "cowboy",
+      "cowboy hat",
+      "horse",
+      "riding",
+      "gallop",
+      "river",
+      "water",
+      "group",
+      "grass",
+      "hill",
+      "badlands",
+      "bluff",
+      "sky",
+      "cloud",
+      "tree",
+      "outdoor",
+      "landscape",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 159,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-Mw2qHrj",
+    "title": "",
+    "description": "",
+    "alt": "A bare-chested Native American man wearing beaded necklaces and fur over his shoulders, with a feather in his hair, looks off to the side with his mouth open in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/Lp87hhR8d95c23bzq2GKHrtjWTD3VTbWbfJVRb4Gd/XL/_WHO1882-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/Lp87hhR8d95c23bzq2GKHrtjWTD3VTbWbfJVRb4Gd/XL/_WHO1882-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/K7Dgb69SRStKPZcHtcfXF4zvWjjM8XkGZ8Z6gLgH8/L/_WHO1882-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/NC65Zt8WvJfBjKgxqwBsrLB4tsSf5vMwXj9569bHn/M/_WHO1882-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/NTJQtSH93HFLFDC3WDhSmN2TVkv29wZb7NFWdN7Cs/S/_WHO1882-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/L8M3Jh977khvzMgD7DvQ28PZMRSqkgqwBLgW5cfkT/X2/_WHO1882-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/bTf67nHZLZB9sF2vtzpWGqbqf9gtrHHv4QHQs4xN-1796236724-O/i-Mw2qHrj.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/A",
+    "keywords": [
+      "native american",
+      "man",
+      "elder",
+      "feather",
+      "beads",
+      "necklace",
+      "fur",
+      "bare chest",
+      "portrait",
+      "outdoor",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 160,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-SWgzjbr",
+    "title": "",
+    "description": "",
+    "alt": "An older Native American woman wrapped in a plaid blanket looks off to the side in a black-and-white portrait, against a blue sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/KkkQGmvPg4vbFRr85HSkg3ZLxMCHDv8C4W2bJbB6q/XL/_WHO1900-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/KkkQGmvPg4vbFRr85HSkg3ZLxMCHDv8C4W2bJbB6q/XL/_WHO1900-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/M98BqRV9nw4QwjWBWG96XC5BhLZxG4cMcwmKmFMM3/L/_WHO1900-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/Lt3GK5xxVDMZsHDJ5KqVwxCtxFbb3xvLwRxg8kSDX/M/_WHO1900-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/NTSLR9FLw6sqdxR43QCVf4t4X9XCd44BZHvmP52KG/S/_WHO1900-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/Lqb5LQhMjxb8hzZDv8qxDVmGGRzwbxbw5Jghq9K4Z/X2/_WHO1900-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/4DF3SSPTtT3S7JTzVdCJtJbXrkDB9tvnDzs2pMjq-1796236724-O/i-SWgzjbr.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/A",
+    "keywords": [
+      "native american",
+      "woman",
+      "elder",
+      "blanket",
+      "plaid",
+      "shirt",
+      "portrait",
+      "outdoor",
+      "sky",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 161,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-Wf6JT6Z",
+    "title": "",
+    "description": "Upscaled with Gigapixel v8.4.4. 3238x2391 =&gt; 12000x8861 (3.70599x) @ 300 ppi Model: RecoveryV2, detail: 0.54 Face recovery version: 2, strength: 1, creativity: 0 (Realistic), selectedFaces: 5",
+    "alt": "Men lean out of a stagecoach aiming pistols as a man in a bowler hat raises his hand toward them in a holdup scene, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/NDF4MgCM5VqXjs7f6grnM7MLzXcvKbRzRtxxKJfRM/XL/_WHO1774-Edit-2-Edit-Edit-2-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/NDF4MgCM5VqXjs7f6grnM7MLzXcvKbRzRtxxKJfRM/XL/_WHO1774-Edit-2-Edit-Edit-2-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/KDwTBgTWCZkfnbRvcg9XCCPVsSjhqT7WCfmvZ7BZt/L/_WHO1774-Edit-2-Edit-Edit-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/LwTZNbtbtmGJckqR2tVhmf5CKRfxMNLRDfXLBSZnG/M/_WHO1774-Edit-2-Edit-Edit-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/MQKXLWVGBWGFMtcjBs48ZGfprW624vL5hwXNpg7LH/S/_WHO1774-Edit-2-Edit-Edit-2-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/ML3FcNFw7jkpvzCp8sJ65NrjvKLGjd9SDqhsnSHWW/X2/_WHO1774-Edit-2-Edit-Edit-2-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/MdbXRcV5dqSxggcNgcFmbRZdQrfwBNtBtKsn9QLm-1796236724-O/i-Wf6JT6Z.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/A",
+    "keywords": [
+      "stagecoach",
+      "holdup",
+      "robbery",
+      "pistol",
+      "aiming",
+      "man",
+      "bowler hat",
+      "cowboy",
+      "group",
+      "horse",
+      "wagon",
+      "road",
+      "outdoor",
+      "landscape",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 162,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-b2ctkGC",
+    "title": "",
+    "description": "",
+    "alt": "A bearded man in a wide-brimmed hat sits holding a rifle while a younger man in a dark coat stands behind him gesturing, in a black-and-white photograph, against a rocky cliff.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/LCZ3NNGBg6DngMLwtpm6bxzQHj7dzkMtGg4rvqdQS/XL/_WHO0305-Edit-2-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/LCZ3NNGBg6DngMLwtpm6bxzQHj7dzkMtGg4rvqdQS/XL/_WHO0305-Edit-2-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/MhWXtfzPpZ3LNvSZcdnccPBGq86dg2bbB48XCjxGj/L/_WHO0305-Edit-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/Kz75bhKGzDRcFDH6tM3dsjQbtmfLPK38tcLsvKR28/M/_WHO0305-Edit-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/KKz4DFjrB7bnNqGhm8KqpbF6LGwbXMgt5GSr7FP6x/S/_WHO0305-Edit-2-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/Kpt8X9K4jjBpxVRLnt2s7xKhrpbXPJC2Wk2dzWxr8/X2/_WHO0305-Edit-2-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/FVS24rgkQCRmZXVCZBhcbKxMgCkZvt9WTqSXhmTQ8-1796236725-O/i-b2ctkGC.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/A",
+    "keywords": [
+      "man",
+      "beard",
+      "cowboy hat",
+      "rifle",
+      "sitting",
+      "coat",
+      "gesturing",
+      "group",
+      "cliff",
+      "rock",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 163,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-NK73FJ9",
+    "title": "",
+    "description": "Upscaled with Gigapixel v8.4.4. 3213x2192 =&gt; 12000x8187 (3.73483x) @ 300 ppi Model: RecoveryV2, detail: 0.76 Face recovery version: 2, strength: 1, creativity: 0 (Realistic), selectedFaces: 2",
+    "alt": "Two women face each other in a forest in a black-and-white photograph, a blonde woman in a plaid shirt with her arms outstretched and a woman in fur-trimmed Native American dress reaching toward her.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/MJw4T7bSM7LpmhHcZtBNQxhtkkXSxTcWnJj5RxRkb/XL/_WHO3286-Edit-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/MJw4T7bSM7LpmhHcZtBNQxhtkkXSxTcWnJj5RxRkb/XL/_WHO3286-Edit-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/MJnVXztgH7J5H7cjVp2st4crGB6sJrJ6LvF78sJ3T/L/_WHO3286-Edit-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/L8tjSJjZpXJLMxnzvFDFGJwxvDPCpcScRdzjRXhBz/M/_WHO3286-Edit-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/KTM8qtKjdkBkBgRs4Q6zbNGfjwhJB8xtNv85kMsGL/S/_WHO3286-Edit-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/KqsPMHb39ngN4d5n32hXcRcgTMbkFKNJxw2bpptks/X2/_WHO3286-Edit-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/DdxvLWD2X3GzVmJ3NjFrZ55tPTvWwDgkFH3ZvH6Wv-1796236725-O/i-NK73FJ9.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/A",
+    "keywords": [
+      "women",
+      "group",
+      "native american",
+      "blonde",
+      "plaid shirt",
+      "fur",
+      "dress",
+      "reaching",
+      "forest",
+      "tree",
+      "outdoor",
+      "portrait",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 164,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-Pz3rfmR",
+    "title": "",
+    "description": "",
+    "alt": "A smiling man in a wide-brimmed hat, glasses, and a fringed buckskin jacket stands with his hands on his hips in front of a large canvas tipi, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/Lf9RDv9dGDXZ72Rjhp6J6H7FXHM5nd6qkXzFjF3PP/XL/_HF29509-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/Lf9RDv9dGDXZ72Rjhp6J6H7FXHM5nd6qkXzFjF3PP/XL/_HF29509-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/NNXW4Tg6qbX9rHG928GL6NJHQJdQHgVPvp2pJmBB6/L/_HF29509-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/M32XBWs4jhCx6NnvqSWnJn5RRzDgnjZXkhhHLqDch/M/_HF29509-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/LZH5hwKzfQXhfbLhnGJLm8CtK6nFrTgPTWjRvZNp8/S/_HF29509-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/LvrV2kmSNTjqRjndLbcR27KxrHhbcZH8RJ3c9QV7W/X2/_HF29509-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/Dh5Kmg6qk9rJQv5PJMbvjzm2DWx9M4hDckrQ8T6HT-1796236725-O/i-Pz3rfmR.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/A",
+    "keywords": [
+      "man",
+      "cowboy hat",
+      "glasses",
+      "buckskin",
+      "fringe",
+      "jacket",
+      "neckerchief",
+      "smiling",
+      "tipi",
+      "standing",
+      "outdoor",
+      "portrait",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 165,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-BRh4835",
+    "title": "",
+    "description": "",
+    "alt": "A group of women and girls in long dresses stands beside a wagon in a black-and-white photograph, with trees behind them.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/NB469chLX3t94ZGDR89DtjVxQfMTsL5tBTbQVJVXJ/XL/_HF29626-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/NB469chLX3t94ZGDR89DtjVxQfMTsL5tBTbQVJVXJ/XL/_HF29626-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/NBTJTZH6TnX8QCXhBRvBgfnJjVhGjTWs3qXDXtKqd/L/_HF29626-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/LzM9WcKsxHcDbVW67M7mLzphMpFwC3qJ5bFHKwk7d/M/_HF29626-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/M8zzwLG3KGbxhpSSFvdZZcXc2nDnGr4hCTVjzNmkQ/S/_HF29626-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/K5bnDg2PPTTK6zG3RwW5HfVPqjqPbPFCMx668NVSQ/X2/_HF29626-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/Dd5LGP3FhW3SWmnx4gNF9PctFf8HmJP9vtdHxdh6D-1796236725-O/i-BRh4835.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/A",
+    "keywords": [
+      "women",
+      "girls",
+      "group",
+      "family",
+      "dress",
+      "apron",
+      "wagon",
+      "standing",
+      "tree",
+      "outdoor",
+      "portrait",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 166,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-R5K27Hv",
+    "title": "",
+    "description": "Upscaled with Gigapixel v1.3.6. 1209x907 =&gt; 9000x6752 (7.44417x) @ 300 ppi Model: NaturalUpscale, strength: 0.5",
+    "alt": "An extreme close-up of a human eye in a black-and-white photograph, its iris reflecting a tiny scene of a rider on horseback, with bloodshot veins and long dark eyelashes.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/MCjwMsSqS8ftzzxpzM5pK2s2PfqdNjS9NpsX5vnTT/XL/_HF25162-Edit-2-Edit-Edit-2-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/MCjwMsSqS8ftzzxpzM5pK2s2PfqdNjS9NpsX5vnTT/XL/_HF25162-Edit-2-Edit-Edit-2-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/LFKkh4gTtSsf5pVG5kmtS28kzW3wsvz27WGbtvdpW/L/_HF25162-Edit-2-Edit-Edit-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/ML2HhJpcWcDPWpjxkcvH39KzrKzNbghp2ZJ7zVrG8/M/_HF25162-Edit-2-Edit-Edit-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/LmnX2LwRkLGSkrkTfZ7XKq4zKGKtVT2W8pZfZm5jW/S/_HF25162-Edit-2-Edit-Edit-2-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/NJ6Q47msshMD4gdLLRsdKFgqkc3x75PnZn6RjWqq6/X2/_HF25162-Edit-2-Edit-Edit-2-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/CP24b66B6L9v2VPH7JxkrWH7KJsC7VBWqPpbSckMJ-1796236726-O/i-R5K27Hv.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/A",
+    "keywords": [
+      "eye",
+      "iris",
+      "close-up",
+      "reflection",
+      "rider",
+      "horse",
+      "cowboy",
+      "eyelashes",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 167,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-QzcBW9G",
+    "title": "",
+    "description": "",
+    "alt": "A young Native American woman with long dark hair, a feather in her hair, and large round earrings looks off to the side in a black-and-white close portrait against a cloudy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/NgBVXdBQTXvFdsbkxQTBhwPwWQMGgsdRFSKKHKkTJ/XL/_HF25152-Edit-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/NgBVXdBQTXvFdsbkxQTBhwPwWQMGgsdRFSKKHKkTJ/XL/_HF25152-Edit-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/NFvKstrSPdCRHb5vBB7GCs6rjjB4vNx5cdkWnpFm4/L/_HF25152-Edit-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/LnzrQX4Qk46n7V32DQ3DK3XMzWRH5TgfgK29q2P2R/M/_HF25152-Edit-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/K3bRzddrKVdVx5Xzzg2vX53SptK94ZjrDsPV3NKbM/S/_HF25152-Edit-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/K9Hr2JZHpgwPhWJfFp3vxLs5QGcbh4QTnw9mrngrD/X2/_HF25152-Edit-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/FMpHh92KPZnK3gbHgNBDSdjT7tpXqnKPDVW9H6RWG-1796236725-O/i-QzcBW9G.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/A",
+    "keywords": [
+      "native american",
+      "woman",
+      "long hair",
+      "feather",
+      "earrings",
+      "beads",
+      "necklace",
+      "portrait",
+      "outdoor",
+      "sky",
+      "cloud",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 168,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-dbK9xpf",
+    "title": "The Break of Dawn - The Final Chapter",
+    "description": "A woman in a white blouse and rust skirt kneels upright in the dry brush, aiming a pistol forward with both hands, her expression fierce - blood on her blouse and skirt, the wounded cowboy slumped against the bank beside her. The dusk light holds the two figures in a single defiant interval, the grass and the log framing a moment that has turned from tending to standing. Photographed at Medora, North Dakota, this painterly narrative Western photograph by Wayne Heim is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
+    "alt": "A woman in a white blouse and long rusty-red skirt kneels upright aiming a pistol forward with both hands, a wounded cowboy slumped against a rocky outcrop beside her, in a black-and-white painterly narrative Western photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/MR9SMngp3tWrHHFcMf3978ZRqxxzShHvjwp65mg3B/XL/_HF29786-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/MR9SMngp3tWrHHFcMf3978ZRqxxzShHvjwp65mg3B/XL/_HF29786-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/MHFJ8Q9DpjJMNvCvvSW6T2gt2JW4ggVDzxbqKcBK7/L/_HF29786-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/L7pct8ZT9SmCxnN2SZjwTMHHJ7D8N9cSfBg4DMmHN/M/_HF29786-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/MN5d3N53psdRCsnXRZskd2f2xmdzD3SWz5vLCvWHd/S/_HF29786-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/LbNSgGHGLkZtZmWQK7Qz77KVRtBRJbT2nrDBfC9fL/X2/_HF29786-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/DQWZLXdN575gH7Xn6JW2PhtCB6B8z3GG7gGJ6QKnS-1796236727-O/i-dbK9xpf.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/A",
+    "keywords": [
+      "woman",
+      "man",
+      "cowboy",
+      "cowboy hat",
+      "wounded",
+      "blood",
+      "pistol",
+      "aiming",
+      "blouse",
+      "skirt",
+      "kneeling",
+      "fierce",
+      "rock",
+      "log",
+      "dry brush",
+      "grass",
+      "dusk",
+      "outdoor",
+      "portrait",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "Hell hath no fury like a broken Dawn!",
+    "notes": "The composition is a study in reversal - where the earlier frame held her kneeling low in tending, this one lifts her upright, the pistol's line and her forward gaze cutting a hard diagonal across the dusk-blue field. It is the Remington storytelling tradition at its most direct: a single frame asked to carry an entire narrative, and every decision in it is deliberate. What makes it land is the seat it puts you in - the viewer is set just behind her shoulder, close enough to feel the resolve, and left standing in a moment that refuses to say what comes next.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 169,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-MQfFD3X",
+    "title": "",
+    "description": "",
+    "alt": "A mustached man in a wide-brimmed hat aims a long rifle directly toward the camera, a younger man behind him, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/KP8gRt2pwQR2NJ696NMDjxLwq8jpcG72vPxmP5v4t/XL/_WHO0531-Edit-2-Edit-2-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/KP8gRt2pwQR2NJ696NMDjxLwq8jpcG72vPxmP5v4t/XL/_WHO0531-Edit-2-Edit-2-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/NV5mWf6XqcFLLsGTcS5kLsfVCzB4CXqzW5vF75vpg/L/_WHO0531-Edit-2-Edit-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/NDFtkv2MF2j8mPjPzsFXfJ3dVG6B4ZSSR4SNXWtrs/M/_WHO0531-Edit-2-Edit-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/NHcxKDLb9d5mRzgsQc5tH5TtZdSHCS8gK8RcTBQMW/S/_WHO0531-Edit-2-Edit-2-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/KgwgjTSqZfxSfm7DKJggFsvt74m3xxdGg9fJFPM92/X2/_WHO0531-Edit-2-Edit-2-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/frVVk57FpTjp4R3tw2XSndjL8XHq8Mhx8PczmWwP-1796236730-O/i-MQfFD3X.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/A",
+    "keywords": [
+      "cowboy",
+      "cowboy hat",
+      "man",
+      "mustache",
+      "rifle",
+      "aiming",
+      "portrait",
+      "dark",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 170,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-QjxSGFd",
+    "title": "",
+    "description": "",
+    "alt": "Two young blonde girls peek out from under the canvas cover of a wagon, gripping its wooden side and looking at the camera, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/Kf3TVKwpWBJsGPWSj5km6L53GLtdTQM3cR5wm3vzK/XL/_WHO3677-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/Kf3TVKwpWBJsGPWSj5km6L53GLtdTQM3cR5wm3vzK/XL/_WHO3677-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/NJ3gqgxqpHBHcJ4dT7qrkBwhRKK4HrVmz58gcbpVh/L/_WHO3677-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/K5CTzdQZnbFFGWjxt39tccxF2NHFGMDqC7MLM9MX3/M/_WHO3677-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/Lgw633H526VtmBkZ6WRMcNBfR6Msc7RrxfrMLZvJz/S/_WHO3677-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/NQTXQxm5LbPcKXbxsRtW8rxPDkP722TmgXc3T9hdJ/X2/_WHO3677-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/CtvMw2xVZbQQmjZGNqXHW9X2G3W76GQ3f9CDs2thM-1796236731-O/i-QjxSGFd.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/A",
+    "keywords": [
+      "girl",
+      "girls",
+      "blonde",
+      "braids",
+      "peeking",
+      "covered wagon",
+      "canvas",
+      "looking",
+      "portrait",
+      "group",
+      "dark",
+      "outdoor",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 171,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-gVpntH9",
+    "title": "",
+    "description": "",
+    "alt": "A Native American man and a woman in a long white dress ride side by side on horseback through tall grass, holding hands, with a tipi behind them, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/NfqsdrB4HfZkbDnMNsCKJ2whqLhBwSGxNGm4mTTpH/XL/_WHO3448-Edit-Edit-2-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/NfqsdrB4HfZkbDnMNsCKJ2whqLhBwSGxNGm4mTTpH/XL/_WHO3448-Edit-Edit-2-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/K28S4zGNgCn525tdRMx2Vzsk4M39WBtDSGzZWD24x/L/_WHO3448-Edit-Edit-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/LJBkvRdRN9xq8kmvsz3qqZ4PcwR7NwWNdQTjpWWSM/M/_WHO3448-Edit-Edit-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/KTHxWpwT529LJssCqJN6D7Qhjf4WH8NR5jmv263pq/S/_WHO3448-Edit-Edit-2-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/Mv4ZVCgvWC5SCRKJxKB3gLFGPDwzrp2qFN6wgLnfr/X2/_WHO3448-Edit-Edit-2-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/FGpPj5qZR65MX749pZwNZGjT7HWzd9N5hzFnMMZTr-1796236731-O/i-gVpntH9.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/A",
+    "keywords": [
+      "native american",
+      "man",
+      "woman",
+      "couple",
+      "horse",
+      "riding",
+      "holding hands",
+      "dress",
+      "tipi",
+      "grass",
+      "tree",
+      "outdoor",
+      "landscape",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 172,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-4m4P5PB",
+    "title": "",
+    "description": "",
+    "alt": "A young woman in a white blouse and brown vest stands behind an elderly bearded man seated in a chair, playfully covering his eyes with her hands as he laughs, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/LrTnM4k3LXBfXmKVf8SrgNfxtcVK4MCMMGhsLL6Pd/XL/_HF28460-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/LrTnM4k3LXBfXmKVf8SrgNfxtcVK4MCMMGhsLL6Pd/XL/_HF28460-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/KsVmhpr8NLb9kxJcB8WTtdS3HZGDCJSNBqCjmMrvN/L/_HF28460-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/LNrP38Z4tS7MLNKdN2WpBbb3xJQ2W8VXcfzpHPLQt/M/_HF28460-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/NJ4JBC6fnpvmfLq9LXNFV5Rnc4dwSDSZWWsSp4fCf/S/_HF28460-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/M5PMWrH6F6wMMTrXTsV3cNWdgmxM72S9cVgmfjm5v/X2/_HF28460-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/85z82cs5BSzV6Ksfg8BMkQQwbtmDDJgKBcq3vJDN-1796236732-O/i-4m4P5PB.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/A",
+    "keywords": [
+      "woman",
+      "elder",
+      "beard",
+      "cowboy hat",
+      "blouse",
+      "vest",
+      "standing",
+      "sitting",
+      "chair",
+      "playful",
+      "covering",
+      "laughing",
+      "camp",
+      "outdoor",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 173,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-qpFsCT6",
+    "title": "",
+    "description": "",
+    "alt": "A blonde woman in a plaid blouse embraces two young girls with braided hair, holding them close, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/MBJ3SJ46SWw8LfW3hhtpmcmQ7sC9kLk8nNKzDDxhC/XL/_HF28242-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/MBJ3SJ46SWw8LfW3hhtpmcmQ7sC9kLk8nNKzDDxhC/XL/_HF28242-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/LPNt7RKKSQmnh4xfsDfd4MNpN9zhWC3MzPHPgTTxc/L/_HF28242-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/KdJthcTJRmnKjDGvvVBxXvD5rWQPtrBWnmCj7Vj2w/M/_HF28242-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/LHTJxrFpX8wPHJMSQD2GCjwc4DDMQB65H8BB7kGVP/S/_HF28242-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/KXqtCbK3Rgfcp47RJwJZqP3FnhwcjM5sfsqXTmQ2W/X2/_HF28242-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/FVJVdHC4CGcc6XPNTmzQXKL9KvBRqPvzKLMJx33xZ-1796236732-O/i-qpFsCT6.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/A",
+    "keywords": [
+      "woman",
+      "blonde",
+      "girl",
+      "girls",
+      "braids",
+      "plaid blouse",
+      "blouse",
+      "embracing",
+      "dress",
+      "portrait",
+      "group",
+      "outdoor",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 174,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-cGN4m2x",
+    "title": "",
+    "description": "",
+    "alt": "A cowboy in a black wide-brimmed hat, white shirt, and suspenders rides a galloping gray horse through a shallow river, splashing water, aiming a pistol at the camera, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/KQhtkzkwfGr4Sk8gw2thJZFsHv2W5C5gTX8g4jQT9/XL/_HF27205-Edit-2-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/KQhtkzkwfGr4Sk8gw2thJZFsHv2W5C5gTX8g4jQT9/XL/_HF27205-Edit-2-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/KWhPVRfr57CnxmKT3hXVwRBVVRD2Xp7nZrGRp7QSX/L/_HF27205-Edit-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/NXkp95tqSdbThZHSfZhcMRCWgjXfpJ37crTGV6kWC/M/_HF27205-Edit-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/NJZvkNW2PrMGWfswWKXbS8PLJkCMCVWPLF7fPCnrG/S/_HF27205-Edit-2-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/LzWv4PBTPhJbS6zCfgSDtd64JdXtHr8BLfX8zMcvx/X2/_HF27205-Edit-2-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/vzfDr4PkTNmTDb4r7T7JZKmfbpv2FLzBjtp3DR5c-1796236732-O/i-cGN4m2x.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/A",
+    "keywords": [
+      "cowboy",
+      "cowboy hat",
+      "shirt",
+      "suspenders",
+      "horse",
+      "gray horse",
+      "riding",
+      "gallop",
+      "river",
+      "water",
+      "splashing",
+      "pistol",
+      "aiming",
+      "outdoor",
+      "landscape",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 175,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-c8KvSxs",
+    "title": "",
+    "description": "",
+    "alt": "A cowboy in a black wide-brimmed hat, white shirt, and suspenders rides a galloping gray horse through a shallow river, splashing water, aiming a pistol at the camera, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/Kgpvxnm7n78Hn5ZJxMBr5SxHLbh3BBwQsLhDQWVSM/XL/_HF27209-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/Kgpvxnm7n78Hn5ZJxMBr5SxHLbh3BBwQsLhDQWVSM/XL/_HF27209-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/McVdwx7SgGWWPDGZ2C4nvCXt7chQb7KM2452mNHjB/L/_HF27209-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/K3W32LCzFLfrgJmJ3CxRb6k3q5QpWc8XWFz8tWW7J/M/_HF27209-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/KHqtZzPtW8TjVw5SfGgWzfKHMTJcRBMGLFVzkxVX3/S/_HF27209-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/KFMKT23VX3Zn36fjqV8vwTkbw5GfWTTDBDgLJCsVR/X2/_HF27209-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/D6b4fJrK8dJR3X8R4qkqbLsCtWmM4bdkKHmknPzdm-1796236732-O/i-c8KvSxs.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/A",
+    "keywords": [
+      "cowboy",
+      "cowboy hat",
+      "shirt",
+      "suspenders",
+      "horse",
+      "gray horse",
+      "riding",
+      "gallop",
+      "river",
+      "water",
+      "splashing",
+      "pistol",
+      "aiming",
+      "outdoor",
+      "landscape",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 176,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-nTkWVjB",
+    "title": "",
+    "description": "",
+    "alt": "A cowboy in a dark wide-brimmed hat rides a galloping white horse through water, splashing dramatically, holding the reins and looking at the camera, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/Kzz8R2hqt5kJT3n4g7GV9m8CCq3CsjPZgZH4vcncx/XL/_HF27197-Edit-2-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/Kzz8R2hqt5kJT3n4g7GV9m8CCq3CsjPZgZH4vcncx/XL/_HF27197-Edit-2-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/MQZZnfNVTgRJmvNCZHN748gbTMjtR7cHwLnM9tLzj/L/_HF27197-Edit-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/KkWGVkjptTqm5TCPr3nszTDBJTdxwpmJjf6KffQCN/M/_HF27197-Edit-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/Mgg2F9GLt5cHdCSBVbqFMzcnKwFMVnbRhSZShVHLN/S/_HF27197-Edit-2-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/KJ6fL3WXWbgJVM7GDL6bVN2Jf9XXpcKdpgn9JFbZt/X2/_HF27197-Edit-2-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/DG87bQmRrF49RhtmBv4ND2c9VdWjJCnxNmW3Ctp9G-1796236732-O/i-nTkWVjB.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/A",
+    "keywords": [
+      "cowboy",
+      "cowboy hat",
+      "shirt",
+      "suspenders",
+      "horse",
+      "white horse",
+      "riding",
+      "gallop",
+      "river",
+      "water",
+      "splashing",
+      "reins",
+      "outdoor",
+      "landscape",
+      "black and white",
+      "echoes of the west",
+      "medora",
+      "north dakota"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 177,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-htQtDrk",
+    "title": "",
+    "description": "",
+    "alt": "A long-haired man in a wide-brimmed hat and long duster coat fires a revolver to the side, muzzle flashing, a rifle in his other hand, while another man crouches in the dust behind him, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/Lb2pq3pWDRkGh4dVqLT9NvB7s2t34sb9VRMwBZv75/XL/_WHO6737-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/Lb2pq3pWDRkGh4dVqLT9NvB7s2t34sb9VRMwBZv75/XL/_WHO6737-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/Ngm3S5cJ85qjM6k3mJp7M6vGCN6LwBMGNb8B3Mt58/L/_WHO6737-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/MgZDVMWXvgJ88KWFkjHCqSQdhHZFRGS2MZh97kdnC/M/_WHO6737-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/K2DZ5ssF2dPtnHPWFzsdcL8FR55FFNcPS9RqqL5Mc/S/_WHO6737-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/MmqVTdRQRDvMDM8tF7TRLrgDfrfPQcVKhmBsZLgWK/X2/_WHO6737-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/DzB5ghcmV64rSZSQ6mJMcSqKMV7bnwHw6W6nKmpGd-1796237741-O/i-htQtDrk.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/A",
+    "keywords": [
+      "man",
+      "long hair",
+      "cowboy hat",
+      "duster",
+      "coat",
+      "neckerchief",
+      "revolver",
+      "pistol",
+      "firing",
+      "muzzle flash",
+      "rifle",
+      "street",
+      "dust",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/Pennsylvannia"
+    ],
+    "visibility": "normal",
+    "sortOrder": 178,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-nDVf27H",
+    "title": "",
+    "description": "",
+    "alt": "A woman wrapped in a light blanket stands by a log cabin wall at night as a man in a wide-brimmed hat, striped shirt, and chaps reaches toward her, pulling her arm, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/LZjsvfNjkPWG3JkjVKtKx5TZ4xVFSHSpC295zJxQF/XL/_HF21956-Edit-Edit-3-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/LZjsvfNjkPWG3JkjVKtKx5TZ4xVFSHSpC295zJxQF/XL/_HF21956-Edit-Edit-3-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/LwnJcJXZmwPRmgXh8kQcpgwpnJTrjp7QsFvZ6XL4b/L/_HF21956-Edit-Edit-3-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/NhT7vz22PV2qVptMfkgPntqTFV9qZXJZsvq8Z37Nb/M/_HF21956-Edit-Edit-3-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/KKx2H3qdNZz2LRF9z9hdGZG3T7DgRPLF4RnKgLRvj/S/_HF21956-Edit-Edit-3-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/NCbn4TxLD6x5M49BMbbFsxkrPKnh4Mjmbx3cJ6Wr6/X2/_HF21956-Edit-Edit-3-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/KJvmLgCpmnGPfrKLMDb7r9D5wS6MRwtg9XBzL3K7-1796237741-O/i-nDVf27H.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/A",
+    "keywords": [
+      "woman",
+      "man",
+      "couple",
+      "cowboy hat",
+      "vest",
+      "chaps",
+      "blanket",
+      "night",
+      "dark",
+      "reaching",
+      "log cabin",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/Pennsylvannia"
+    ],
+    "visibility": "normal",
+    "sortOrder": 179,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-nzJgHZH",
+    "title": "Making Peace",
+    "description": "A woman in a black wide-brimmed hat with a playing-card hatband, striped shirt, dark vest, and colorful paisley neckerchief looks down, turning a revolver barrel over in her hands against a muted green background. The portrait is quiet and close, the revolver held low and the woman's gaze dropped. This painterly narrative Western photograph, made at Old Bedford Village, Pennsylvania, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
+    "alt": "A woman in a black wide-brimmed hat with a playing-card hatband, striped shirt, dark vest, and colorful paisley neckerchief looks down, turning a revolver barrel over in her hands, in a black-and-white painterly narrative Western photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/MJWksLQ6KXcBndT7s9ccVKGtdK6ZnfPh6wjpsTWgX/XL/_WHO1449-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/MJWksLQ6KXcBndT7s9ccVKGtdK6ZnfPh6wjpsTWgX/XL/_WHO1449-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/LmZtGDLszNXvPRkFHnGVXgWnhWhJ7Bfpm4TQB2P9G/L/_WHO1449-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/MjD6Db2Pt8X7QF5JqGNGJV9C2dgtL39GMdqsqp5wW/M/_WHO1449-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/Kxz7zRwftJh8mQ3gJKkWfkKtsqM35ShnqZ8TMSxqJ/S/_WHO1449-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/Mt5jXGs4RSTQh9cP7rRwtWhkF4Xc4CRDDwgN9vmxS/X2/_WHO1449-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/Dbr3n53SMbRQMQngmLngWwg9StN8LLc5pnCHCczxW-1796237742-O/i-nzJgHZH.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/A",
+    "keywords": [
+      "woman",
+      "cowboy hat",
+      "playing card",
+      "hatband",
+      "neckerchief",
+      "paisley",
+      "vest",
+      "striped shirt",
+      "revolver",
+      "pistol",
+      "holding",
+      "looking down",
+      "grass",
+      "field",
+      "outdoor",
+      "portrait",
+      "black and white",
+      "obv wild west",
+      "old bedford village",
+      "pennsylvania"
+    ],
+    "story": "As God is my witness, one way or another, we shall have peace.",
+    "notes": "The playing-card hatband does the talking: a single card tucked into the hatband turns an otherwise plain portrait into a character study, and the painterly handling keeps the detail sharp without letting it become a joke. The composition is a study in downward motion - the woman's gaze dropped, the revolver held low in both hands, the muted greens of the background falling away into softness - and the portrait reads as a moment held, not a pose struck. What makes it land is the contradiction: the hatband's playfulness against the revolver's weight, a figure dressed for a game and holding a gun, and the viewer is left to decide which one she means.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/Pennsylvannia"
+    ],
+    "visibility": "normal",
+    "sortOrder": 180,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-HRVmWkS",
+    "title": "",
+    "description": "",
+    "alt": "An elderly bearded man in a bowler hat and a plaid jacket holds a small glass medicine bottle labeled Dr. Wishmore's H&P, A Positive Cure, up toward the camera against a cloudy sky, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/KKbcfNCxFMQVW5DKnt5cGXqBwfwPcTtr85SHqMqBh/XL/_HF20500-Edit-Edit-Edit-2-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/KKbcfNCxFMQVW5DKnt5cGXqBwfwPcTtr85SHqMqBh/XL/_HF20500-Edit-Edit-Edit-2-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/KvdmXKHcZmHGHTPtZs7Ffqrsz53bR5kScLKHpVnNg/L/_HF20500-Edit-Edit-Edit-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/NGd7dHDmj7sZvrfq4j5V5xZRcJm4MZ99D6FF4Rz2C/M/_HF20500-Edit-Edit-Edit-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/L3x3KG4XPvchQQQBwsKNb5sKTkrgBw737JGkGLjDP/S/_HF20500-Edit-Edit-Edit-2-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/ND6ZkXn5tVmgZLNT8TpMnxBBm3fLJVVcSPpz5wKVT/X2/_HF20500-Edit-Edit-Edit-2-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/CdQKv5NBtPws6FtxPHtZjh2dvCPFggZxk4jSGrDvb-1796237744-O/i-HRVmWkS.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/A",
+    "keywords": [
+      "man",
+      "elder",
+      "beard",
+      "bowler hat",
+      "plaid jacket",
+      "medicine bottle",
+      "holding",
+      "portrait",
+      "outdoor",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/Pennsylvannia"
+    ],
+    "visibility": "normal",
+    "sortOrder": 181,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-tN2bchq",
+    "title": "",
+    "description": "",
+    "alt": "A mustached man in a wide-brimmed hat, striped shirt, and tan vest raises a lasso high above his head, the rope looping in the air, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/MjK9Z63xJw4qzcRdggVRr6Lf26qc5tDXPHtqSfL9b/XL/_HF20207-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/MjK9Z63xJw4qzcRdggVRr6Lf26qc5tDXPHtqSfL9b/XL/_HF20207-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/KKPP6zSmc35bw8KQLWzKbrGQKkLCL6ZcgcxXHb533/L/_HF20207-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/NPhvdhKvrg8xM8VbxDkcVsQm9xvXJ6WhVrQdfstcX/M/_HF20207-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/MZsw93bHXwW7Qg2Bp9q8xrMfcPV2rsJ2gf6WwtrQS/S/_HF20207-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/NC9PpQfW9Nzs58Dr9r7tsFWWw8vKjvX3zqNGsMNFM/X2/_HF20207-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/CKssjnZgJcxjWccXvXhsdQtN2cxGD9V46gpHdRnDv-1796237745-O/i-tN2bchq.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/A",
+    "keywords": [
+      "man",
+      "cowboy",
+      "mustache",
+      "cowboy hat",
+      "vest",
+      "lasso",
+      "rope",
+      "raising",
+      "holster",
+      "field",
+      "dust",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/Pennsylvannia"
+    ],
+    "visibility": "normal",
+    "sortOrder": 182,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-StGvkhK",
+    "title": "",
+    "description": "",
+    "alt": "A man in a wide-brimmed gray hat and a woman in a plaid dress embrace and kiss outdoors, with trees behind them, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/LgkbPsbCPvVgjnz89rxdRmXrBwz6Qh7SJ3swWm7FL/XL/_HF20811-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/LgkbPsbCPvVgjnz89rxdRmXrBwz6Qh7SJ3swWm7FL/XL/_HF20811-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/M7KXCHCHqfSJ5sqx2TCLWNZfr7wH6vrs868SfztqL/L/_HF20811-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/MSmCmrXHD8RtPtrwbcvHkRttnX3SxCwn5bCwn6VBR/M/_HF20811-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/LPzr2TNb7zMq8ZsThPPKPbtn5BBqtkmWDHKLzBFGW/S/_HF20811-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/Kns3Ndgsg4FpJxZzJQrPNbjx6C7qzhTsX9h4c8BbX/X2/_HF20811-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/9gp2jN2z7Cx59ZrsZW5qfdBMSD5Jf6SBsMGcqjHs-1796237746-O/i-StGvkhK.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/A",
+    "keywords": [
+      "man",
+      "woman",
+      "couple",
+      "cowboy hat",
+      "plaid dress",
+      "embracing",
+      "kissing",
+      "kiss",
+      "tree",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/Pennsylvannia"
+    ],
+    "visibility": "normal",
+    "sortOrder": 183,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-p8t3Jrv",
+    "title": "",
+    "description": "",
+    "alt": "An older mustached man in a black wide-brimmed hat and red patterned vest with a star badge points directly at the camera, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/LkWpwhR3dF7NvCmVGHt3HFX9tfG8wP5XjZjcRGC52/XL/_WHO0676-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/LkWpwhR3dF7NvCmVGHt3HFX9tfG8wP5XjZjcRGC52/XL/_WHO0676-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/MBrV5CtSb69kPkpmd8LJT9TjnM2KZSqz6xjj5ZTC3/L/_WHO0676-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/Lg6JvfxJbhGtj26h2wT6KMvFw4FxGrxGnxWRKWGkP/M/_WHO0676-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/LP42R6zDMzZzX6bHfsKjNWNqkbWmc6nZ9PWdJ2PVS/S/_WHO0676-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/LQR6kxwJg9vsJmKMNDdkZVp6TCCFRtgRpNVKrqRM3/X2/_WHO0676-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/C652XKws53PJP23SD4SRtBkVx989XK9rJ266WbCZg-1796237746-O/i-p8t3Jrv.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/A",
+    "keywords": [
+      "man",
+      "elder",
+      "mustache",
+      "cowboy hat",
+      "vest",
+      "star badge",
+      "sheriff",
+      "marshal",
+      "lawman",
+      "pointing",
+      "portrait",
+      "outdoor",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/Pennsylvannia"
+    ],
+    "visibility": "normal",
+    "sortOrder": 184,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-7LQJtqD",
+    "title": "Hello Friend! Tell the Good Doctor What Ails You!",
+    "description": "A smiling long-haired bearded medicine-show man in a checkered shirt and gray vest tips his black top hat high to the viewer, a cane in his other hand, beside a wagon panel painted with botanical illustrations. Shot from a low angle, he looms over the viewer with the easy confidence of a man selling a cure for everything. This painterly narrative Western photograph, made at Old Bedford Village, Pennsylvania, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
+    "alt": "A smiling long-haired bearded man in a checkered shirt and gray vest holds his black top hat high in one hand and a cane in the other, standing by a wall with a botanical poster, in a black-and-white painterly narrative Western photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/KSbVnkDRTJTFB4DWxFzD9kLSXpt9DVJzFvX2Tc2Kk/XL/_HF20935-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/KSbVnkDRTJTFB4DWxFzD9kLSXpt9DVJzFvX2Tc2Kk/XL/_HF20935-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/L6QnrqPWj3J8PKG4KnM5ckFLTBHqxQJsqh5ZqC8NR/L/_HF20935-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/KPM4Q9QMJN2vjWwrGMCrZX7ftTRqXzH3MSbGQLwLq/M/_HF20935-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/LMzBCJBBxhst8p2NcqLVzpHt7FbPxwWgm5XTSSjJq/S/_HF20935-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/K5gtHkD3zr8489GNfQMCFXjsN58fkMtLt5qQGHwg3/X2/_HF20935-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/FXbLGcLmkKPmcHjPkbtZ2s4TMwTCZTPCWZ4459TB6-1796237747-O/i-7LQJtqD.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/A",
+    "keywords": [
+      "man",
+      "beard",
+      "long hair",
+      "top hat",
+      "neckerchief",
+      "vest",
+      "checkered shirt",
+      "cane",
+      "holding",
+      "smiling",
+      "medicine show",
+      "botanical poster",
+      "wagon",
+      "outdoor",
+      "portrait",
+      "black and white",
+      "obv wild west",
+      "old bedford village",
+      "pennsylvania"
+    ],
+    "story": "A rash? An itch? Headaches, backaches, footaches...\nOr an unmentionable feminine issue?\nPlace your faith in the good doctor.\nBecause faith... and the modest sum of $1..... I\nGUAR-AN-TEEEEEED Relief!",
+    "notes": "The low angle does the work: shot from below, the medicine-show man looms over the viewer, his raised top hat and cane framing a figure who addresses you directly. The botanical panel behind him anchors the composition - a painted catalogue of remedies that announces his trade before he says a word - while the painterly handling keeps the portrait warm and human rather than caricature. What makes it land is the directness: he is not caught in a moment, he is performing one, and the viewer is cast as the next customer in line.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/Pennsylvannia"
+    ],
+    "visibility": "normal",
+    "sortOrder": 185,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-zhz33Wx",
+    "title": "",
+    "description": "",
+    "alt": "Three men struggle in a confrontation, one man grabbing another by the shoulder as the second raises a hand and a third reaches in from the side, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/L4QSvQT3LHhphJZ9jKpbwZTZvfbkJ4BMNzCw38rwJ/XL/_HF22123-Edit-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/L4QSvQT3LHhphJZ9jKpbwZTZvfbkJ4BMNzCw38rwJ/XL/_HF22123-Edit-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/LdzSj9CTmH8WD7KXRFbLCRqDsq6Nj54M2FMdhFW99/L/_HF22123-Edit-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/LPJMWjhmpFmwXpJQngKnTS8kTvWZjJ7X4CQgJtnSK/M/_HF22123-Edit-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/Nb2C8cMrK99v83PqKLqkTTRfL7LgvzWzjSMsmGLLd/S/_HF22123-Edit-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/NJCscG73gx9fRPff64JTR3NgsqXcP3rbqpTz8HLGp/X2/_HF22123-Edit-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/FXNdLXsp2M7447BrNNst4wKVPKbLfrV3Kqdgk9dPM-1796237748-O/i-zhz33Wx.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/A",
+    "keywords": [
+      "man",
+      "men",
+      "beard",
+      "long hair",
+      "cowboy hat",
+      "vest",
+      "grabbing",
+      "struggle",
+      "confrontation",
+      "outdoor",
+      "portrait",
+      "group",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/Pennsylvannia"
+    ],
+    "visibility": "normal",
+    "sortOrder": 186,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-bmR6Cq9",
+    "title": "",
+    "description": "",
+    "alt": "A white-bearded man in a dark hat and a plaid shirt with red trim holds a revolver up near his chest against a dark background, in a black-and-white photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/KmWtgWqSmzQfJLVC8pVWVVRkCHmLNpvrfRkFXrmj3/XL/_HF22077-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/KmWtgWqSmzQfJLVC8pVWVVRkCHmLNpvrfRkFXrmj3/XL/_HF22077-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/Knnh3dNZrXTZSpB6qQ6gLfQsNm2BF93zFrn5zv2qJ/L/_HF22077-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/NDWCpCdZT9KhRZ3NM8Gm2V5F3Tps2xFDMhHWMcG8N/M/_HF22077-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/LfjhBqX4vnVwSgHPjpvp4Qzbhp896dSQQqzFCjm95/S/_HF22077-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/MqWrNtjRwJCrbtqSbZspJH5qKh2JJPT7TB2kGRCHZ/X2/_HF22077-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/FNfVFDxQmqtVFHzpkXwzh8TWfttg8JC6thMv69wQd-1796237748-O/i-bmR6Cq9.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/A",
+    "keywords": [
+      "man",
+      "elder",
+      "beard",
+      "white beard",
+      "cowboy hat",
+      "plaid shirt",
+      "revolver",
+      "pistol",
+      "holding",
+      "dark",
+      "portrait",
+      "outdoor",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/Pennsylvannia"
+    ],
+    "visibility": "normal",
+    "sortOrder": 187,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-zCk6kBX",
+    "title": "The Promised Land",
+    "description": "Two women in blue dresses and feathered hats stand with their backs to the viewer at the edge of a crowded yard, watching a commotion unfold on the porch and outside staircase of a two-story log house - a woman on the balcony pours water down on the people scattering below, laundry hanging on a line nearby. The wide frame holds the whole town in a single glance, the foreground figures drawing the viewer into the crowd's confusion. This painterly narrative Western photograph, made at Old Bedford Village, Pennsylvania, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
+    "alt": "Two women in blue dresses and feathered hats watch from behind as a lively crowd gathers on the porch and stairs of a two-story log house, a woman on the balcony pouring water down on the people below, in a black-and-white painterly narrative Western photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/LmjMGNZJTzmvP5wfSHXRz8QJbnQLv8TL4bGbLnb8b/XL/_HF21751-Edit-Edit-4-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/LmjMGNZJTzmvP5wfSHXRz8QJbnQLv8TL4bGbLnb8b/XL/_HF21751-Edit-Edit-4-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/MRGDgzVqzBGMLrb6CwQChTTDctd8JzKVdFvrgg265/L/_HF21751-Edit-Edit-4-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/K3pjnNkSXdfXtr2zV5mbprs7Fs6z2dXBZFFWtskGr/M/_HF21751-Edit-Edit-4-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/McW7Vvs5vhsFbCwJqTw6CQf7HNfKbMcswHh9fR5wC/S/_HF21751-Edit-Edit-4-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/Mqp5GfcBJndN2LB9vXgqkHxPG6JCnwcthX6zFc5hB/X2/_HF21751-Edit-Edit-4-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/CRBwNSZhxkrBX9g5M635XVnQnKKPSjTK9bDfBFvv7-1796237749-O/i-zCk6kBX.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/A",
+    "keywords": [
+      "woman",
+      "women",
+      "feathered hat",
+      "blue dress",
+      "dress",
+      "group",
+      "people",
+      "crowd",
+      "log house",
+      "log cabin",
+      "porch",
+      "stairs",
+      "balcony",
+      "laundry",
+      "watching",
+      "outdoor",
+      "landscape",
+      "black and white",
+      "obv wild west",
+      "old bedford village",
+      "pennsylvania"
+    ],
+    "story": "Promises and prayers. Two endless years, 800 miles and one telegram:\n\nDearest Milly stop\nSell everything and come West stop\nI have made a life for us stop\nWe can marry now stop\nYou will love it stop\nBring m\n\nSo you must step into and explore the story to fully get it. The real story is about the two ladies arriving at the edge of the frontier and finding this unexpected site. 2 years she has waited for word. Her imagination running wild. Then she gets the telegram. Each line of the telegram ends in \"stop\" (stop was used because a period cost more to send) But here it is actually a hidden warning. Then you get to the last line. Bring m. That is not a typo. It is how the telegram ends. She doesn't know if the operator forgot to add the stop, if something happened at the station? What does \"m\" mean? Well obviously, it must mean mother! But her mother, his mother. He must mean his mother. Lovely. 800 miles of dust and mother to start a new life. But wait, the first line says \"Sell everything\". Could the \"m\" mean \"money\"?? And last interesting piece is that these well dressed ladies have shown up on nothing more then a \"Tuesday\". Only person that seems to know they have arrived is the one putting out the dirty laundry.....",
+    "notes": "A wide, deep composition that works like a stage: the two foreground figures, seen from behind, set the viewer's vantage point, and the diagonal of the outside staircase carries the eye up to the balcony and back down through the scattering crowd. The painterly handling keeps every figure distinct while the whole yard reads as a single commotion - a crowd scene in the Remington storytelling tradition, where the action is spread across the frame rather than centered on a single hero. What makes it land is the restraint: the two women in blue never turn around, so the viewer is left standing with them at the edge of the yard, watching a moment whose meaning stays just out of reach.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/Pennsylvannia"
+    ],
+    "visibility": "normal",
+    "sortOrder": 188,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-J5t9JbH",
+    "title": "",
+    "description": "",
+    "alt": "A black-and-white photograph of a young cowboy in a white shirt, vest, and cap sitting on a rocky bank holding hands with a small girl in a long patterned dress and wide-brimmed straw hat standing below him in tall grass, under a cloudy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/MfxDnJ9vHw38XC5BmQ6SxdwwG3D4hqwnDbLkv7c5L/XL/_HF21261-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/MfxDnJ9vHw38XC5BmQ6SxdwwG3D4hqwnDbLkv7c5L/XL/_HF21261-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/LwvCMK56ShCz5wdbwdCmJ723w4hFvpBCJRnNsHwd9/L/_HF21261-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/LWqkTdQMThQDFBLHtBNkfnJ4xD9R86vgpJ8CDgr98/M/_HF21261-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/MKnwbVq34MVh9sZsMh3bkG26WgVF2j6gHzC5RMTdb/S/_HF21261-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/LHtVz5fkKqxpmMpwzRF8DqTvxBrDhZsNBbrMKFjkh/X2/_HF21261-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/CnPvsZ9RtCJshqx5QVR7WrNwDCMKR5hz4bgDQSXs8-1796237921-O/i-J5t9JbH.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/A",
+    "keywords": [
+      "cowboy",
+      "girl",
+      "dress",
+      "straw hat",
+      "vest",
+      "cap",
+      "grass",
+      "rock",
+      "sky",
+      "cloud",
+      "holding hands",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 189,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-XMNrMRs",
+    "title": "",
+    "description": "",
+    "alt": "A black-and-white photograph of a Native American warrior in a feather headdress and bone breastplate, holding a spear in one hand and a round shield in the other, beneath a dramatic cloudy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/NbSxcLGrzcwffT7Vc3dv9zPvjfznQQj2ZvvVt4JZ6/XL/_HF26346-Edit-Edit-2-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/NbSxcLGrzcwffT7Vc3dv9zPvjfznQQj2ZvvVt4JZ6/XL/_HF26346-Edit-Edit-2-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/LCNQhbDXs6SSsfW7WtHBX8mFMx4ssR7DfVCK753gF/L/_HF26346-Edit-Edit-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/LjrjshLchLbqKH36jRFTvRvnJdjWcnvfdQFQ57wMN/M/_HF26346-Edit-Edit-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/Mx4rcmRqX6WcXnkmRSQcWds9g3ndzh7gfshR8rtdT/S/_HF26346-Edit-Edit-2-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/NTj5Jcf8DTNw7knm8qLVv3XQxXFRJ4MJDh9R7XgSc/X2/_HF26346-Edit-Edit-2-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/9nQzncG3Zjk4GcpRNXrGjhNBbc7pmdCpCtkwWghK-1796237921-O/i-XMNrMRs.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/A",
+    "keywords": [
+      "native american",
+      "warrior",
+      "feather",
+      "headdress",
+      "breastplate",
+      "spear",
+      "shield",
+      "sky",
+      "cloud",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 190,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-fCtJFdX",
+    "title": "A Fly in the Ointment.",
+    "description": "A young woman with long dark hair presses her palm flat against a windowpane from inside, her face turned in profile as she gazes outside, a checkered scarf at her neck, the painted window frame holding her in soft light. Photographed at Fiddlers Green, South Dakota, this painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
+    "alt": "A young woman with long dark hair presses her palm against a windowpane from inside and gazes outside wistfully, her face turned in profile in soft window light, in a black-and-white painterly narrative Western photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/KQfXszZ2JbSCfxrxHLRxq7xC3bHjNpksBtG7fTrrs/XL/_HF28106-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/KQfXszZ2JbSCfxrxHLRxq7xC3bHjNpksBtG7fTrrs/XL/_HF28106-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/L9vmVKLrSq2FjKSmwGkCHhSJzWCbMg2kpVH6s53vk/L/_HF28106-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/KdVgvTmZFRCVBPkRNsttGJ9j9ggXLRxFpDWrXRDcb/M/_HF28106-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/LMfhWPTPkRFrv8dS3GB6xfBkBt5j9TBLgHK4VcfKh/S/_HF28106-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/MXztkrTcVCvh2cV99hC38CXfr3dXtX2CThPjZd2Ls/X2/_HF28106-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/CNVjxFGsWKCD49rDj5HVqJbxpcw6H7Fsj7DVmtGZV-1796237922-O/i-fCtJFdX.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/A",
+    "keywords": [
+      "woman",
+      "long hair",
+      "window",
+      "windowpane",
+      "palm",
+      "hand",
+      "glass",
+      "neckerchief",
+      "checkered scarf",
+      "gazing",
+      "profile",
+      "indoor",
+      "portrait",
+      "black and white",
+      "fiddlers green",
+      "south dakota"
+    ],
+    "story": "She's spotted it - the small thing about to unravel somebody's careful plan. The only question is whether she watches it happen... or becomes it.",
+    "notes": "The frame is a study in withheld information: a palm flat against the glass, a face turned in profile, and a gaze aimed somewhere the viewer cannot see. The window does the composing - its vertical mullion splits the frame, the soft light falls on one side of her face and leaves the other in shadow, and the checkered scarf is the one patterned note in an otherwise quiet field of warm tones.\n\nWhat makes it land is how little is given: no gesture beyond the hand, no expression beyond the waiting, and the whole image hangs on the moment before something happens. It is pictorialist in its softness and its restraint, and it borrows the tradition of the interior portrait - a single figure, a single light source, and a viewer left to wonder what she has seen.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 191,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-pPwW7Tm",
+    "title": "",
+    "description": "",
+    "alt": "A black-and-white photograph of a young girl with long hair, wearing a light blouse and a patterned neckerchief, turning to look back over her shoulder at the camera against a soft, muted painterly background.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/NW5h3bns2h4492T9vmZT276bjhzDfvXFFtHPZ4KhX/XL/_HF28320-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/NW5h3bns2h4492T9vmZT276bjhzDfvXFFtHPZ4KhX/XL/_HF28320-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/KxpbkVJR439qxdL6Q3btSTtwNW2wqwsT3D4sTX969/L/_HF28320-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/NKWXVHPqMprr2xdqKjGSNpF9X6qP2MhhJRfFt7L4b/M/_HF28320-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/MNZ8TpfqrTj8XZZLj5Gvs3FwZkHGwTBfv9SqFqqRJ/S/_HF28320-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/NXTZMVwwZh4tJ5wHpKTJ4qk5GXMktD9MKs7FTcZMN/X2/_HF28320-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/FSd3vSqq62jzjqhVTbpvqK6Cx66DVSDBjrBn2RBX7-1796237924-O/i-pPwW7Tm.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/A",
+    "keywords": [
+      "girl",
+      "long hair",
+      "neckerchief",
+      "blouse",
+      "looking back",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 192,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-KdgTXhF",
+    "title": "",
+    "description": "",
+    "alt": "A black-and-white photograph of a Native American man with long hair and feathers, wearing a fringed buckskin shirt, holding a long rifle raised high in one hand against a cloudy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MqtNdfvfcspDs8hqGgGR7WVLBDSckpMrnNRJZCqJG/XL/_WHO1384-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MqtNdfvfcspDs8hqGgGR7WVLBDSckpMrnNRJZCqJG/XL/_WHO1384-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MwBQMFRPJnRKHHGKxHhcKZBxBMRvw23HmLHP8VzBM/L/_WHO1384-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/KP5dXhkW7djVS4NGPK6Zw3CxmPXRGVxwDgBZVGgPR/M/_WHO1384-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/LnXjNWGbWqNGB2Bj7vh9wLtKfD5cSW7sCq3R3ZnzT/S/_WHO1384-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MrzDsS2Q8t32bQSzKFZZKJKW9ZPhbGt3D9KR7LHdX/X2/_WHO1384-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/kVmgkPfcBtV4qmxVnLDMbFMXkt5gJNRT2BsT2Rnn-1796237925-O/i-KdgTXhF.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/A",
+    "keywords": [
+      "native american",
+      "warrior",
+      "feather",
+      "rifle",
+      "buckskin",
+      "fringe",
+      "sky",
+      "cloud",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 193,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-kmQBbfs",
+    "title": "",
+    "description": "",
+    "alt": "A black-and-white photograph of two Native American men standing together under a cloudy sky, the younger in front holding a long rifle across his body while an elder stands behind him.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/NFcw7rgdVkzNwV2k4pFgCpcMRXHhLNDWg2K94rMTt/XL/_WHO1316-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/NFcw7rgdVkzNwV2k4pFgCpcMRXHhLNDWg2K94rMTt/XL/_WHO1316-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/MKngcvkvHWBBfrjk7hms4xCxs8fMn3GrRXMmV7mNL/L/_WHO1316-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/LjnX6G3Dr9G9b8tcPGQMQQpN6HTM6qKnQFF5JFWVf/M/_WHO1316-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/KxKb53L7VDGShFBnKFV532mcSrLcpVZhR8XhqLknL/S/_WHO1316-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/LmDJfmwqpL6QTjks32DcBsPnfqtFW7SwGc8nQ33rK/X2/_WHO1316-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/BFnVrDfGS744HP3nJZ9PBpzrDmhhWxw24V5kMLks-1796237925-O/i-kmQBbfs.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/A",
+    "keywords": [
+      "native american",
+      "warrior",
+      "rifle",
+      "buckskin",
+      "fringe",
+      "elder",
+      "sky",
+      "cloud",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 194,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-qK9fkwj",
+    "title": "",
+    "description": "Upscaled with Gigapixel v8.4.4. 4656x3339 =&gt; 12000x8606 (2.57732x) @ 300 ppi Model: RecoveryV2, detail: 0.1",
+    "alt": "A black-and-white photograph of a cowboy on horseback galloping through a rocky canyon with steep cliffs.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/MHRSdCzNw5hs7Qv8K6jgRt6Xvfbh8cRhDSLWbRXKt/XL/_WHO0776-Edit-Edit-2-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/MHRSdCzNw5hs7Qv8K6jgRt6Xvfbh8cRhDSLWbRXKt/XL/_WHO0776-Edit-Edit-2-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/Mp9b9wn9ZHGZw6dhZj3C8CCLn3DM5HsqkqFH2Wgbn/L/_WHO0776-Edit-Edit-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/NBGR7495v6Tgst37TFkqCXhWbVhRtK9G4CZFnVw2z/M/_WHO0776-Edit-Edit-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/MPGcW4qSbWj5QWfKG4BdqGpjdBfnr2gXFmSz92Bf6/S/_WHO0776-Edit-Edit-2-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/NNNn8cNCdhk3XXD4xcw3HZzkgbPrHcq47V4SZ4nxR/X2/_WHO0776-Edit-Edit-2-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/BgZ6k4VPwT7Dn8VCtF9xsbCpfDrRHJPFFg596hHS-1796237925-O/i-qK9fkwj.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/A",
+    "keywords": [
+      "cowboy",
+      "horse",
+      "canyon",
+      "rock",
+      "cliff",
+      "riding",
+      "gallop",
+      "outdoor",
+      "landscape",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 195,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-6hk4gXz",
+    "title": "",
+    "description": "",
+    "alt": "A black-and-white photograph of a pioneer woman in a striped apron and long dress holding a lantern beside a covered wagon, looking off to the side under a dramatic cloudy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/K3pz9KXSQZsBZxgbLRTJGNRV32mwNxDJGmpz5Xhnx/XL/_HF22385-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/K3pz9KXSQZsBZxgbLRTJGNRV32mwNxDJGmpz5Xhnx/XL/_HF22385-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/LJ6tvjJH9BFzgf2qJk8z94bHQTwgQT8vBXD2Xmc7r/L/_HF22385-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/KwNQWQ35448bcc8WM2zm5cQfZF2TN35tf2n8rfmDR/M/_HF22385-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/KPQ86NB7L8FF4czKkQcNLXqmw9MN6W533RjsvF74p/S/_HF22385-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/M3Bj33Mwt5NCMMCz8Bx7sJGqrPrk4qgD8rbs5hWD7/X2/_HF22385-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/FfxSfXVdQdSnqNCCQZHR3KFscxKS8wjvGPjVq2wrq-1796237926-O/i-6hk4gXz.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/A",
+    "keywords": [
+      "woman",
+      "pioneer",
+      "apron",
+      "lantern",
+      "pole",
+      "dress",
+      "wagon",
+      "sky",
+      "cloud",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 196,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-gn2RzqJ",
+    "title": "",
+    "description": "",
+    "alt": "A black-and-white photograph of a young woman with braids, wearing a wide-brimmed straw hat, a striped blouse, and a neckerchief, leaning against a large tree trunk in warm sunlight.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/K42fD6ZQNjkj559B3LrBK3SD5Q7QnNjDCWs5jR8qx/XL/_HF21485-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/K42fD6ZQNjkj559B3LrBK3SD5Q7QnNjDCWs5jR8qx/XL/_HF21485-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/KXqGRqBW2JpnFRnHJ675XJ8MdFXX2nR9m45MLgr3C/L/_HF21485-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/KkCFsdNrv4sd8gDhLDTRmnvQgbdFCN2bKNJrXZ2sK/M/_HF21485-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/LHgdzcmSsTBBGgm2rQwjmw3gM9dH9Zbh8xbfn48vQ/S/_HF21485-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/MmF9hd7Bk8XL4JWgdT5rg2mF6g28Vbz98z3hMtR7H/X2/_HF21485-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/H84snjngtFngMqKDHntZN3S39CWLsgLbQLJRQPmz-1796237927-O/i-gn2RzqJ.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/A",
+    "keywords": [
+      "woman",
+      "long hair",
+      "braid",
+      "straw hat",
+      "neckerchief",
+      "blouse",
+      "skirt",
+      "tree",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 197,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-8DsWgJq",
+    "title": "",
+    "description": "Upscaled with Gigapixel v8.4.4. 8736x11648 =&gt; 9000x12000 (1.03022x) @ 300 ppi Model: RecoveryV2, detail: 0.16 Face recovery version: 2, strength: 0.88, creativity: 0 (Realistic), selectedFaces: 2",
+    "alt": "A black-and-white photograph of two Native American men, an elder wrapped in a striped blanket seated on the ground holding a rifle, with a younger man standing behind him under a dramatic cloudy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NhMVLMdfz3qCSRCRHwQbjpTGprs4RnBDxwKPRvCSr/XL/_HF26564-Edit-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NhMVLMdfz3qCSRCRHwQbjpTGprs4RnBDxwKPRvCSr/XL/_HF26564-Edit-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NXfd9Rw94PWHPzrB6HPwBLhngLxrNHsb782p8HvfW/L/_HF26564-Edit-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/Mt3NhCgm5K62DjDPhSN2S6Tf9nhJWCDRnSJxthc65/M/_HF26564-Edit-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NHKnn4S3w7GzsMSvJMrN4FRrSNgJtsX67XQ8kJ9ZL/S/_HF26564-Edit-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/MgSJpPTp6CG7mfnmSb9ZmzLrVGnJb6zj4Vzkn2kjm/X2/_HF26564-Edit-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/C23MLDTXcnhBmnwxgFpCbz8CTCJ24NqpbtGfKzpBs-1796237926-O/i-8DsWgJq.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/A",
+    "keywords": [
+      "native american",
+      "warrior",
+      "elder",
+      "rifle",
+      "blanket",
+      "sky",
+      "cloud",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 198,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-5QrNNHt",
+    "title": "",
+    "description": "",
+    "alt": "A black-and-white photograph of a young Native American girl with long braided hair, wearing a mustard-colored dress and a purple neckerchief, sitting with her knees drawn up and looking directly at the camera.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/MDvBft3pSjMJ79mGsw28Xbg7zngzHJj4ZMVJFCXSB/XL/_HF24988-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/MDvBft3pSjMJ79mGsw28Xbg7zngzHJj4ZMVJFCXSB/XL/_HF24988-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/MvQ3mWXR3Ggnsb8GbkFpJQ4QKzjkzLr7bQT3m4TZP/L/_HF24988-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/KSp3S7tqHZpk5zGZ4t32nbkrTTWLG8PbwLzFnQPrF/M/_HF24988-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/NDQjH24p97J727c4rsjxK2GvX8q9n6N6rSdfpFmF2/S/_HF24988-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/NZtk82ngTx9gQQctQ3qpdTjLk5PzBmkGBq73JgN6N/X2/_HF24988-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/rkR8TkjdFRvCxXPvbrHLhscrqWtQnSZ2FSKFJkCK-1796237928-O/i-5QrNNHt.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/A",
+    "keywords": [
+      "native american",
+      "girl",
+      "braid",
+      "dress",
+      "neckerchief",
+      "outdoor",
+      "portrait",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 199,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-LtrNcdT",
+    "title": "Nowhere Left to Turn",
+    "description": "One man, three times, against an enormous sky: solid at the center with his right arm raised and his hat held to his chest, and fainter versions of himself fading off to either side, each caught in the same gesture. Made at Fiddlers Green, South Dakota, this painterly narrative Western photograph is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
+    "alt": "The same mustached cowboy appears three times against a cloudy sky in this black-and-white painterly narrative Western photograph — the solid central figure raises his right arm high with an open palm and holds his hat against his chest, flanked by two fainter, ghosted copies of himself in the same pose; a triple exposure built on a single gesture.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/MK3bbsWRDkXbMvkfnN5MxcG8XwJHfLcFqjCqvmzk7/XL/_HF24420-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/MK3bbsWRDkXbMvkfnN5MxcG8XwJHfLcFqjCqvmzk7/XL/_HF24420-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/LLGspcmR8gX8fL7gBCdDkshn5RQ4Jz32Gt64Mcqz8/L/_HF24420-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/MGBq44bjHVQrznFL9r24tQfBwVT9fFfpk48zcN2hP/M/_HF24420-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/NGf8DtMLn74ZjJZzVGGg666VwhN8vcn7LsLxgjVQM/S/_HF24420-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/MJXk653frTX6rK3m3JxTsSk4wNK3f4LvrfRbfXBJp/X2/_HF24420-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/pQLqZcnfg3nrPNHXst546kxSktGnZJJ3hpXVSWQc-1796237928-O/i-LtrNcdT.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/A",
+    "keywords": [
+      "cowboy",
+      "hat",
+      "vest",
+      "mustache",
+      "cheering",
+      "group",
+      "sky",
+      "cloud",
+      "outdoor",
+      "portrait",
+      "man",
+      "triple exposure",
+      "multiple exposure",
+      "three",
+      "raised hand",
+      "clouds",
+      "neckerchief",
+      "fiddlers green",
+      "south dakota",
+      "black and white"
+    ],
+    "story": "No food. No water. No law.\nNo money. No doctors. No answers.\n\nEndless miles met by struggle and confrontation.\n\nDaily, we seek answers.\nWhere? What? How? And when?\n\nBut questions come with answers only when answers are ready... and sometimes, when you ask, the answer is no.\n\nFaith and hope — the wheels that carry us from one question to the next answer on the journey.",
+    "notes": "Heim builds the picture out of a single figure repeated — a multiple exposure that behaves like a classical triptych: the solid man at center, his own witnesses fading at the edges. The raised hand and the hat held to the chest are the whole vocabulary; everything else is sky, and the scale of that sky against the figure is the picture's real subject.\nIt is a non-traditional choice for Western art, which rarely lets one man argue with himself in an empty frame. What a collector gets to say about it is simple: not three cowboys — one, at three weights of certainty.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 200,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-jhHLhDj",
+    "title": "",
+    "description": "",
+    "alt": "A black-and-white photograph of two cowboys on horseback galloping through tall prairie grass, one aiming a revolver forward, with rocky badlands hills behind them.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/MtTQG4gKSMn8MtPWCCxB4M9ZrrPz9FFnbGJpGBt7r/XL/_WHO2969-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/MtTQG4gKSMn8MtPWCCxB4M9ZrrPz9FFnbGJpGBt7r/XL/_WHO2969-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/Kjc7WQpBbMMhHG8HXTrTbQWfdRrJK3CDFzW97pq6H/L/_WHO2969-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/LSCLZ5Fb6BJ4jV7ggpGBqvGzrbkzmW4k5tQ69DbCr/M/_WHO2969-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/KGScctCvjBH5DbB777ZrTvHT8Gh3Hwh2WCrTKq8Bd/S/_WHO2969-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/NjkrBb28S3ZqfGQ9rcFgBBRFRTbcfmjNtdrFgr5wr/X2/_WHO2969-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/DnVBj54mfdvxxxFFkGSCZcbWcmjQhcjWhTwTjgcc4-1796237930-O/i-jhHLhDj.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/A",
+    "keywords": [
+      "cowboy",
+      "horse",
+      "riding",
+      "gallop",
+      "revolver",
+      "aiming",
+      "prairie",
+      "grass",
+      "sky",
+      "cloud",
+      "outdoor",
+      "landscape",
+      "black and white"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 201,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
   }
 ];

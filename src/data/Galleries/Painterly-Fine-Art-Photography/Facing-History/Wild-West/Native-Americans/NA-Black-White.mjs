@@ -32,7 +32,7 @@ export const galleryData = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Z54nXZm/0/MknHDnrrJ4sKmLFz9C6Fn9XT3B7rkP74w3h29w3L2/L/_WHO3500-Edit-Edit-L.jpg",
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Z54nXZm/0/LHxNG85LnPZQtzc9RsLwRJTB25ZMVmH5bQQf4Cmb4/M/_WHO3500-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Z54nXZm/0/MLHJKb5FqzgpJbjVvdWTcgckJZ24DnctwJ8n3cXfd/S/_WHO3500-Edit-Edit-S.jpg",
-    "srcOriginal": "",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Z54nXZm/4/C9NrvW2VHNjJPNgxwzD67wZJ8q6nFbKx8rWKzWqgV-1796233059-O/i-Z54nXZm.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Z54nXZm/A",
 
     "keywords": [
@@ -57,7 +57,8 @@ export const galleryData = [
 
     "visibility": "show",
     "sortOrder": 0,
-    contentSource: "human"
+    contentSource: "human",
+    srcX2: "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Z54nXZm/4/Kp2XG8Vkh6KTH2c6h5msq3PfhJTTQ6p4tCngNGZcN/X2/_WHO3500-Edit-Edit-2-X2.jpg"
   },
   {
     "id": "i-67Qt8WM",

@@ -6686,6 +6686,19 @@ export const galleryDataMap   = {
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
       ]
+    },
+    {
+      "id": "i-gcx5g9X",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-gcx5g9X/1/LBkFtn6St57qXwVnxB9VDZQ4LWqXFjpZW54STqdJw/S/_WHO7967-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-gcx5g9X/1/K976RScn8jDKPWLGS8FMgNhBfqvmtVZBgxHNqMJ5Q/M/_WHO7967-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-gcx5g9X/1/MX2fK2ScbSq8x8Fv34H9Zvz3L9H6HSnsQMtzJ9z7D/L/_WHO7967-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-gcx5g9X/1/KTRVrNdMtrGJvBRhkgMRwVKJW6zxT8XHFCdvwqtGV/XL/_WHO7967-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-gcx5g9X/1/LBkFtn6St57qXwVnxB9VDZQ4LWqXFjpZW54STqdJw/S/_WHO7967-Edit-S.jpg",
+      "rating": 5,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
     }
   ],
   "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White": [
@@ -56653,6 +56666,19 @@ export const allImages        = [
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-g2x5F67/0/MmMMDfCGhXzcgtG9pbGqQC3g7j8MRkMsSdSSqxZwQ/S/_WHO6352-1722-1723-1725-S.jpg",
     "rating": 4,
     "visibility": "hidden",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-gcx5g9X",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-gcx5g9X/1/LBkFtn6St57qXwVnxB9VDZQ4LWqXFjpZW54STqdJw/S/_WHO7967-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-gcx5g9X/1/K976RScn8jDKPWLGS8FMgNhBfqvmtVZBgxHNqMJ5Q/M/_WHO7967-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-gcx5g9X/1/MX2fK2ScbSq8x8Fv34H9Zvz3L9H6HSnsQMtzJ9z7D/L/_WHO7967-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-gcx5g9X/1/KTRVrNdMtrGJvBRhkgMRwVKJW6zxT8XHFCdvwqtGV/XL/_WHO7967-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-gcx5g9X/1/LBkFtn6St57qXwVnxB9VDZQ4LWqXFjpZW54STqdJw/S/_WHO7967-Edit-S.jpg",
+    "rating": 5,
+    "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
     ]

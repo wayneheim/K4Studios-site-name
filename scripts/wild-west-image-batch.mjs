@@ -11,7 +11,7 @@ import { wildWestPlan, BATCH_PROFILE } from "./lib/wild-west-image-plan.mjs";
 import { namedImagePlan } from "./lib/named-image-plan.mjs";
 import { imageStorageGuard } from './lib/image-storage-guard.mjs';
 import { currentImageReady } from '../cloudflare-worker/src/images/acquisition.js';
-import { LEGACY_IMAGE_PROFILE } from '../cloudflare-worker/src/images/profiles.js';
+import { LEGACY_IMAGE_PROFILE, imageAssetLocation } from '../cloudflare-worker/src/images/profiles.js';
 import { acquireCloudLocalPublisher } from './lib/image-cloud-local-publisher.mjs';
 
 const root = fileURLToPath(new URL("../", import.meta.url));
@@ -264,7 +264,7 @@ async function upgradeLarge(item, row) {
   const bytes = await sharp(input).webp({quality:75,effort:4}).toBuffer();
   const meta = await sharp(bytes).metadata();
   if (meta.format !== 'webp' || meta.width !== old.width || meta.height !== old.height) throw new Error('Output validation failed');
-  const asset = {...old,key:`webp/${item.id}/${row.checksum}/${BATCH_PROFILE}/l.webp`,sha256:sha(bytes),bytes:bytes.length,inputBytes:input.length,quality:75,contentType:'image/webp'};
+  const asset = {...old,...imageAssetLocation(item.id,row.checksum,BATCH_PROFILE,'l',previous.source.urls?.l || item.sources.l),sha256:sha(bytes),bytes:bytes.length,inputBytes:input.length,quality:75,contentType:'image/webp'};
   const output = path.join(dir,'outputs',`${item.id}-${row.checksum}-r${row.serial}-l.webp`);
   fs.writeFileSync(output,bytes);
   db.prepare('INSERT OR REPLACE INTO migration_conversions VALUES(?,?,?,?,?,?)').run(
@@ -408,7 +408,7 @@ async function prepare(item, plan) {
         )
           throw new Error("Output validation failed");
         asset = {
-          key: `${quality ? "webp" : "display"}/${item.id}/${checksum}/${BATCH_PROFILE}/${slot}.${extension}`,
+          ...imageAssetLocation(item.id,checksum,BATCH_PROFILE,slot,source.Url),
           sha256: sha(bytes),
           width: source.Width,
           height: source.Height,

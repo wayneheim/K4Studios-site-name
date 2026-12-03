@@ -39,6 +39,12 @@ const mergedData = targetData.map(item => {
     changed = true;
   }
   
+  // Capture X2 independently; never replace the existing display source.
+  if (!merged.srcX2 && scrape.srcX2) {
+    merged.srcX2 = scrape.srcX2;
+    changed = true;
+  }
+
   // Update srcL if missing or empty
   if ((!merged.srcL || merged.srcL === '') && scrape.srcL) {
     merged.srcL = scrape.srcL;

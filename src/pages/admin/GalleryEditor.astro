@@ -6,6 +6,12 @@ import GalleryEditorPro from "@/components/GalleryEditorPro.jsx";
 
 <BaseLayout title="Gallery Editor Pro">
   <div class="pt-6">
-    <GalleryEditorPro client:load />
+    <GalleryEditorPro client:only="react" />
   </div>
 </BaseLayout>
+
+<style>
+  :global(.page-container:has(#gallery-editor-pro)) {
+    max-width: 1920px;
+  }
+</style>

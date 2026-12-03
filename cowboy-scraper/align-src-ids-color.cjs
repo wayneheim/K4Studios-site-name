@@ -14,7 +14,7 @@ const end = fileRaw.lastIndexOf(']');
 const jsonStr = fileRaw.substring(start + 'export const galleryData = '.length, end + 1);
 const galleryData = JSON.parse(jsonStr);
 
-const fieldsToAlign = ["src", "srcXL", "srcL", "srcM", "srcS", "srcOriginal"];
+const fieldsToAlign = ["src", "srcXL", "srcX2", "srcL", "srcM", "srcS", "srcOriginal"];
 
 let updated = 0;
 for (const rec of galleryData) {

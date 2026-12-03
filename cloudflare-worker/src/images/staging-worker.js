@@ -1,6 +1,6 @@
 import proxy from "../../k4-image-proxy.js";
 import { pendingImageJobKey, imageJobKey } from './job-store.js';
-import { IMAGE_PROFILE, LEGACY_IMAGE_PROFILE, webpSlot } from './profiles.js';
+import { IMAGE_PROFILE, LEGACY_IMAGE_PROFILE, parseImageAssetKey } from './profiles.js';
 import { currentImageReady } from './acquisition.js';
 export default {
   async fetch(request, env, ctx) {
@@ -15,17 +15,8 @@ export default {
     const url = new URL(request.url);
     if (url.pathname.startsWith("/objects/")) {
       const key = decodeURIComponent(url.pathname.slice("/objects/".length));
-      const asset = key.match(
-        /^(webp|display)\/(i-[A-Za-z0-9]+)\/([a-f0-9]{32})\/(webp-s60-m50-v1|webp-s60-m50-l75-v2)\/(s|m|l|xl|x2)\.(webp|jpg)$/,
-      );
-      const validAsset =
-        asset &&
-        ((asset[1] === "webp" &&
-          webpSlot(asset[5], asset[4]) &&
-          asset[6] === "webp") ||
-          (asset[1] === "display" &&
-            !webpSlot(asset[5], asset[4]) &&
-            asset[6] === "jpg"));
+      const asset = parseImageAssetKey(key);
+      const validAsset = Boolean(asset);
       const metadata =
         /^registry\/i-[A-Za-z0-9]+\.json$/.test(key) ||
         /^manager\/(catalog|status|review|eligible|executor)\.json$/.test(key) ||
@@ -39,7 +30,7 @@ export default {
           headers: {
             "Content-Type": metadata
               ? "application/json"
-              : asset[6] === "webp"
+              : asset.format === "webp"
                 ? "image/webp"
                 : "image/jpeg",
             "Cache-Control": "no-store",
@@ -64,7 +55,7 @@ export default {
           httpMetadata: {
             contentType: metadata
               ? "application/json"
-                : asset[6] === "webp"
+                : asset.format === "webp"
                 ? "image/webp"
                 : "image/jpeg",
           },
@@ -74,11 +65,11 @@ export default {
       if (request.method === 'DELETE') {
         // Only retire the former L JPEG, after a current, verified L WebP is
         // active. No metadata, XL/X2, or current-generation asset deletion.
-        if (!asset || asset[1] !== 'display' || asset[4] !== LEGACY_IMAGE_PROFILE || asset[5] !== 'l' || asset[6] !== 'jpg')
+        if (!asset || asset.named || asset.kind !== 'display' || asset.profile !== LEGACY_IMAGE_PROFILE || asset.slot !== 'l' || asset.format !== 'jpg')
           return new Response('Deletion outside retired L scope', {status:403});
-        const pointer = await env.IMAGE_REGISTRY.get(`registry/${asset[2]}.json`);
+        const pointer = await env.IMAGE_REGISTRY.get(`registry/${asset.id}.json`);
         const state = pointer ? await pointer.json() : null;
-        if (!currentImageReady(state) || state.source.checksum !== asset[3] || state.active.profile !== IMAGE_PROFILE)
+        if (!currentImageReady(state) || state.source.checksum !== asset.checksum || state.active.profile !== IMAGE_PROFILE)
           return new Response('Replacement not active', {status:409});
         const replacement = await env.IMAGE_REGISTRY.get(state.active.assets.l.key);
         if (!replacement) return new Response('Replacement missing', {status:409});

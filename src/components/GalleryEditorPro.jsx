@@ -1,7 +1,12 @@
+import { buildGalleryEditPatch, applyGalleryEditPatch } from "../utils/galleryEditPatch.mjs";
+import { GALLERY_URL_FIELDS, missingGalleryUrlFields, fillMissingGalleryUrls } from "../utils/galleryMissingUrls.mjs";
 // src/components/GalleryEditorPro.jsx
-import { Fragment, useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { capturePendingEdits, readEditorSession, reconcilePendingEdits, restorePendingEdits, writeEditorSession } from "../utils/galleryEditorSession.mjs";
 import PricingEditorModal from "./PricingEditorModal.jsx";
 import ArtistProofControls from './ArtistProofControls.jsx';
+import { useNavigationSave } from '../utils/useNavigationSave.js';
+import { acknowledgePricingDraft, buildGalleryPricingRequests, reconcilePricingDrafts, saveGalleryPricingDraft } from '../utils/galleryPricingDraft.mjs';
 import { PAPER_EDITION_LIMITS, getEditionSummary, getSizeEditionLimit, validateEditionCounts } from '../data/editionPolicy.js';
 import EngrainedStatusPanel from "./EngrainedStatusPanel.jsx";
 import SectionKeywordSuggestions from "./SectionKeywordSuggestions.jsx";
@@ -59,6 +64,7 @@ function buildMjs(galleryData, exportName = "galleryData") {
       if (it.url != null) pushStr("url", it.url);
       if (it.src != null) pushStr("src", it.src);
       if (it.srcXL != null) pushStr("srcXL", it.srcXL);
+      if (it.srcX2 != null) pushStr("srcX2", it.srcX2);
       if (it.srcL != null) pushStr("srcL", it.srcL);
       if (it.srcM != null) pushStr("srcM", it.srcM);
       if (it.srcS != null) pushStr("srcS", it.srcS);
@@ -125,6 +131,16 @@ function toAbsoluteProxyImageUrl(src, size = "xl") {
 }
 
 function isRealItem(d) { return d && d.id !== "i-k4studios"; }
+
+function filterEditorRecords(data, filter) {
+  if (!filter.trim()) return data;
+  const q = filter.toLowerCase();
+  return data.filter((d) =>
+    [d.id, d.title, d.alt, d.description, d.story, d.collectorNotes ?? d.notes, (d.tags || d.keywords || []).join(", ")]
+      .filter(Boolean)
+      .some((v) => String(v).toLowerCase().includes(q))
+  );
+}
 
 /* --- Quick Refresh helpers (simple) --- */
 const RESUME_KEY = "k4-editor:resume";
@@ -283,6 +299,11 @@ function getStoredSeriesTiers(image, excludedSizes = image?._excludeSizes || {})
 
 /* ---------- Per-Size Edition Tracker (P/S/I boxes for each size) ---------- */
 function PerSizeEditionTracker({ 
+  pricingDraft,
+  onPricingProofChange,
+  onPricingProofSaved,
+  navigationSaves,
+  galleryPath,
   imageId,
   onProofSaved,
   seriesKey,
@@ -306,10 +327,10 @@ function PerSizeEditionTracker({
   const isLimited = limit !== null;
 
   return (
-    <div className="mt-2 flex items-stretch gap-3">
+    <div className="mt-2 flex flex-wrap items-stretch gap-3">
       {/* Summary box (only for limited series) */}
       {isLimited && (
-        <div className="flex flex-col justify-center p-2 rounded-lg border-2 border-amber-300 bg-amber-50">
+        <div className="w-full flex flex-wrap items-center gap-2 p-2 rounded-lg border-2 border-amber-300 bg-amber-50">
           <div className="text-xs text-amber-700 font-medium text-center">Editions defined by size</div>
           <div className="flex items-center justify-center gap-1 text-xs">
             <span className="text-stone-600" title={getEditionSummary(seriesKey, sizes.filter(size => !(excludeSizes || []).includes(size))).tooltip}>{getEditionSummary(seriesKey, sizes.filter(size => !(excludeSizes || []).includes(size))).shorthand}</span>
@@ -334,7 +355,7 @@ function PerSizeEditionTracker({
         return (
           <div 
             key={size} 
-            className={`flex flex-col items-center p-2 rounded-lg border-2 transition-all ${
+            className={`flex flex-col items-center p-2 rounded-lg border-2 transition-all ${isLimited ? "min-w-0 flex-1 basis-44" : ""} ${
               isAvailable 
                 ? "border-green-400 bg-green-50" 
                 : "border-gray-300 bg-gray-100"
@@ -406,7 +427,7 @@ function PerSizeEditionTracker({
                 </div>
               </div>
             )}
-            {isLimited && isAvailable && <ArtistProofControls imageId={imageId} seriesKey={seriesKey} size={size} value={editionState?.artistProofsBySize?.[size]} disabled={disabled} onSaved={onProofSaved} />}
+            {isLimited && isAvailable && <ArtistProofControls navigationSaves={navigationSaves} galleryPath={galleryPath} imageId={imageId} seriesKey={seriesKey} size={size} value={editionState?.artistProofsBySize?.[size]} queuedProof={pricingDraft?.proofs?.[`${seriesKey}:${size}`]?.value} onQueuedChange={onPricingProofChange} onQueuedSaved={onPricingProofSaved} disabled={disabled} onSaved={onProofSaved} />}
           </div>
         );
       })}
@@ -415,36 +436,47 @@ function PerSizeEditionTracker({
 }
 
 /* ---------- Series & Status Panel ---------- */
-export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpenPricing, galleryPath, onBeforeSave }) {
+export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpenPricing, galleryPath, onBeforeSave, navigationSaves, pricingDraft = {}, onPricingChange, onPricingProofChange, onPricingProofSaved, onSavePricing, seriesAssignmentDirty }) {
   const [editionStates, setEditionStates] = useState({});
   // Per-size pending changes: { "chronicle": { "16x20": 5 } }
-  const [pendingSoldBySize, setPendingSoldBySize] = useState({});
-  const [pendingPrintedBySize, setPendingPrintedBySize] = useState({});
-  const [excludeSizes, setExcludeSizes] = useState({}); // Excluded sizes per series
-  const [pendingExcludeSizes, setPendingExcludeSizes] = useState(false); // Track if size changes need saving
+  const [pendingSoldBySize, setPendingSoldBySize] = useState(pricingDraft.soldBySize || {});
+  const [pendingPrintedBySize, setPendingPrintedBySize] = useState(pricingDraft.printedBySize || {});
+  const [excludeSizes, setExcludeSizes] = useState(pricingDraft.excludeSizes || current?._excludeSizes || {}); // Excluded sizes per series
+  const [pendingExcludeSizes, setPendingExcludeSizes] = useState(Object.hasOwn(pricingDraft, 'excludeSizes')); // Track if size changes need saving
   const [pendingSeriesChange, setPendingSeriesChange] = useState(false); // Track if series changes need saving
-  const [yearCreated, setYearCreated] = useState(""); // Year the artwork was created
-  const [pendingYearCreated, setPendingYearCreated] = useState(false); // Track if yearCreated needs saving
+  const [yearCreated, setYearCreated] = useState(pricingDraft.yearCreated ?? current?._registryYearCreated ?? ""); // Year the artwork was created
+  const [pendingYearCreated, setPendingYearCreated] = useState(Object.hasOwn(pricingDraft, 'yearCreated')); // Track if yearCreated needs saving
   const [loading, setLoading] = useState(false);
+  const pendingYearRef = useRef(false);
+  pendingYearRef.current = pendingYearCreated;
+  const panelRecordRef = useRef("");
+  panelRecordRef.current = `${galleryPath}:${current?.id}`;
+  const hasPendingSeriesData = onPricingChange ? seriesAssignmentDirty || Object.keys(pricingDraft).some(field => field !== 'proofs') : pendingSeriesChange || pendingExcludeSizes || pendingYearCreated ||
+    Object.values(pendingSoldBySize).some(sizes => Object.keys(sizes).length > 0) ||
+    Object.values(pendingPrintedBySize).some(sizes => Object.keys(sizes).length > 0);
+  useNavigationSave(navigationSaves, { imageId: current?.id, galleryPath, kind: 'series', priority: 0 }, hasPendingSeriesData || loading, saveSeriesAndSizes);
 
   // Initialize excludeSizes from hydrated data when current image changes
   useEffect(() => {
     if (!current?.id) return;
-    setExcludeSizes(current._excludeSizes || {});
-    setPendingExcludeSizes(false);
+    setExcludeSizes(pricingDraft.excludeSizes || current._excludeSizes || {});
+    setPendingExcludeSizes(Object.hasOwn(pricingDraft, 'excludeSizes'));
     setPendingSeriesChange(false);
   }, [current?.id, current?._excludeSizes]);
 
   // Fetch edition states from separate database when current image changes
   useEffect(() => {
     if (!current?.id) return;
+    setPendingYearCreated(Object.hasOwn(pricingDraft, 'yearCreated'));
+    pendingYearRef.current = Object.hasOwn(pricingDraft, 'yearCreated');
     fetchEditionState(current.id);
-    setPendingSoldBySize({}); // Clear pending when switching images
-    setPendingPrintedBySize({}); // Clear pending printed when switching images
+    setPendingSoldBySize(pricingDraft.soldBySize || {});
+    setPendingPrintedBySize(pricingDraft.printedBySize || {});
   }, [current?.id]);
 
   // Fetch edition data from seriesRegistry (consolidated database)
   async function fetchEditionState(imageId) {
+    const requestRecord = `${galleryPath}:${imageId}`;
     try {
       // Add cache-buster to prevent stale data
       const cacheBuster = Date.now();
@@ -454,6 +486,7 @@ export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpe
       });
       if (res.ok) {
         const data = await res.json();
+        if (panelRecordRef.current !== requestRecord) return;
         // Convert editionData from registry format to component format
         // editionData: { chronicle: { soldBySize: {...}, printedBySize: {...} }, legend: {...} }
         const editionData = data.series?.editionData || {};
@@ -470,12 +503,9 @@ export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpe
         }
         setEditionStates(states);
         // Load yearCreated from series data
-        if (data.series?.yearCreated) {
-          setYearCreated(data.series.yearCreated);
-        } else {
-          setYearCreated("");
+        if (!pendingYearRef.current) {
+          setYearCreated(data.series?.yearCreated || "");
         }
-        setPendingYearCreated(false);
       }
     } catch (err) {
       console.error("[SeriesStatusPanel] Error fetching edition state:", err);
@@ -484,18 +514,16 @@ export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpe
 
   // Update pending sold for a specific size
   function updatePendingSold(seriesKey, size, newCount) {
-    setPendingSoldBySize(prev => ({
-      ...prev,
-      [seriesKey]: { ...(prev[seriesKey] || {}), [size]: newCount }
-    }));
+    const next = { ...pendingSoldBySize, [seriesKey]: { ...pendingSoldBySize[seriesKey], [size]: newCount } };
+    setPendingSoldBySize(next);
+    onPricingChange?.({ soldBySize: next });
   }
 
   // Update pending printed for a specific size
   function updatePendingPrinted(seriesKey, size, newCount) {
-    setPendingPrintedBySize(prev => ({
-      ...prev,
-      [seriesKey]: { ...(prev[seriesKey] || {}), [size]: newCount }
-    }));
+    const next = { ...pendingPrintedBySize, [seriesKey]: { ...pendingPrintedBySize[seriesKey], [size]: newCount } };
+    setPendingPrintedBySize(next);
+    onPricingChange?.({ printedBySize: next });
   }
 
   const effectiveSeries = getSeriesWithEnabledSizes(getEffectiveSeries(current), excludeSizes);
@@ -556,7 +584,9 @@ export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpe
         if (['chronicle', 'legend'].includes(seriesKey) && sizes.every(size => (excludeSizes[seriesKey] || []).includes(size))) {
           // Reopen its declared or reserved sizes, preserving historical limits.
           const previousSizes = editionStates[seriesKey]?.declaredSizes || Object.keys(editionStates[seriesKey]?.artistProofsBySize || {});
-          setExcludeSizes(prev => ({ ...prev, [seriesKey]: previousSizes.length ? sizes.filter(size => !previousSizes.includes(size)) : [] }));
+          const next = { ...excludeSizes, [seriesKey]: previousSizes.length ? sizes.filter(size => !previousSizes.includes(size)) : [] };
+          setExcludeSizes(next);
+          onPricingChange?.({ excludeSizes: next });
           setPendingExcludeSizes(true);
         }
         // Edition data is now stored in seriesRegistry and auto-created when P/S values are set
@@ -579,6 +609,7 @@ export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpe
       : [...currentExclusions, size];
     const nextExclusions = { ...excludeSizes, [seriesKey]: newExclusions };
     setExcludeSizes(nextExclusions);
+    onPricingChange?.({ excludeSizes: nextExclusions });
     if (['chronicle', 'legend'].includes(seriesKey)) {
       const currentSeries = getConfiguredSeries(current).filter(s => s !== 'sketch');
       const nextSeries = getSeriesWithEnabledSizes(currentSeries, nextExclusions);
@@ -592,7 +623,22 @@ export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpe
 
   // Save excludeSizes, series selections, AND P/S edition counts
   async function saveSeriesAndSizes() {
-    if (!current?.id || !galleryPath) return;
+    if (!current?.id || !galleryPath || !backupMade || loading) return false;
+    if (onSavePricing) {
+      setLoading(true);
+      try {
+        const saved = await onSavePricing(current.id);
+        if (!saved) return false;
+        setPendingSoldBySize({});
+        setPendingPrintedBySize({});
+        setPendingExcludeSizes(false);
+        setPendingYearCreated(false);
+        setPendingSeriesChange(false);
+        pendingYearRef.current = false;
+        await fetchEditionState(current.id);
+        return true;
+      } finally { setLoading(false); }
+    }
     
     // Signal parent to preserve position before HMR-triggering write
     onBeforeSave?.();
@@ -672,7 +718,7 @@ export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpe
           galleryPath: galleryPath,
           tiers: storedTiers,
           excludeSizes: excludeSizes,
-          yearCreated: yearCreated || undefined,
+          yearCreated: pendingYearCreated ? yearCreated : undefined,
           title: current.title || "",
           src: current.srcXL || current.src || ""
         })
@@ -691,12 +737,14 @@ export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpe
       
       // Force refresh edition states from server to ensure UI is in sync
       await fetchEditionState(current.id);
-      
+      return true;
     } catch (err) {
       console.error("[SeriesStatusPanel] Error saving series and sizes:", err);
       alert(err.message);
+      return false;
+    } finally {
+      setLoading(false);
     }
-    setLoading(false);
   }
 
   // Change status
@@ -737,7 +785,7 @@ export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpe
 
   return (
     <div className="mt-4 p-4 border-2 border-amber-200 rounded-lg bg-amber-50">
-      <h4 className="text-sm font-bold text-amber-800 mb-3 flex items-center gap-2">
+      <h4 className="text-sm font-bold text-amber-800 mb-3 flex flex-wrap items-center gap-2">
         📊 Series & Status
         {needsResave && (
           <span className="text-xs bg-blue-100 text-blue-700 px-2 py-0.5 rounded" title="This image exists in series DB from another gallery. Save to add this gallery to the map.">
@@ -811,6 +859,11 @@ export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpe
                 {/* Row 2: Size boxes with P/S/I (for limited series) or just size checkboxes (for unlimited) */}
                 {isActive && seriesSizes.length > 0 && (
                   <PerSizeEditionTracker
+                    pricingDraft={pricingDraft}
+                    onPricingProofChange={onPricingProofChange}
+                    onPricingProofSaved={onPricingProofSaved}
+                    navigationSaves={navigationSaves}
+                    galleryPath={galleryPath}
                     imageId={current.id}
                     onProofSaved={() => fetchEditionState(current.id)}
                     seriesKey={key}
@@ -833,9 +886,7 @@ export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpe
           })}
           
           {/* Save button for all series data (shown when any changes pending) */}
-          {(pendingSeriesChange || pendingExcludeSizes || pendingYearCreated ||
-            Object.keys(pendingSoldBySize).some(k => Object.keys(pendingSoldBySize[k] || {}).length > 0) ||
-            Object.keys(pendingPrintedBySize).some(k => Object.keys(pendingPrintedBySize[k] || {}).length > 0)) && (
+          {hasPendingSeriesData && (
             <button
               onClick={saveSeriesAndSizes}
               disabled={loading}
@@ -857,6 +908,8 @@ export function SeriesStatusPanel({ current, backupMade, onUpdate, onSave, onOpe
             const val = e.target.value.replace(/[^0-9]/g, "").slice(0, 4);
             setYearCreated(val);
             setPendingYearCreated(true);
+            pendingYearRef.current = true;
+            onPricingChange?.({ yearCreated: val });
           }}
           disabled={!backupMade || isRetired || loading}
           placeholder="e.g. 2024"
@@ -1064,6 +1117,8 @@ export default function GalleryEditorPro() {
     return resumeState?.selectedPath || sessionStorage.getItem("lastDatasetPath") || "";
   });
   const [data, setData] = useState([]);
+  const [pricingDrafts, setPricingDrafts] = useState({});
+  const pricingDraftsRef = useRef({});
   const [backupData, setBackupData] = useState(null);
   const [idx, setIdx] = useState(() => resumeState?.idx ?? 0);
   const [filter, setFilter] = useState(() => resumeState?.filter ?? "");
@@ -1087,6 +1142,16 @@ export default function GalleryEditorPro() {
   const turboTextareaRef = useRef(null); // Ref for turbo mode textarea
   const turboBaselineRef = useRef({ recordKey: "", text: "" });
   const dirtyFieldsByImageRef = useRef(new Map());
+  const savedRecordsRef = useRef(new Map());
+  const sessionBaselinesRef = useRef(new Map());
+  const navigationSavesRef = useRef(new Map());
+  const navigatingRef = useRef(false);
+  const batchSavingRef = useRef(false);
+  const [loadedPath, setLoadedPath] = useState("");
+  const [sourceFetch, setSourceFetch] = useState(null);
+  const [sourceFetchMessage, setSourceFetchMessage] = useState(null);
+  const liveEditorRef = useRef(null);
+  liveEditorRef.current = { selectedPath, data };
 
   // Pricing Modal state
   const [pricingModalOpen, setPricingModalOpen] = useState(false);
@@ -1138,7 +1203,7 @@ export default function GalleryEditorPro() {
   useEffect(() => {
     if (resumeApplied || !options.length) return;
     const resume = readResumeState();
-    if (resume && options.some((o) => o.path === resume.selectedPath)) {
+    if (!getDeepLinkParams().file && resume && options.some((o) => o.path === resume.selectedPath)) {
       setSelectedPath(resume.selectedPath);
     }
     setResumeApplied(true);
@@ -1165,10 +1230,10 @@ export default function GalleryEditorPro() {
       const isResumingSamePath = resume && resume.selectedPath === selectedPath && 
         (bulkActive || (Date.now() - resume.ts) < 300000);
       
-      // Now clear stale draft (but not resume key yet - we'll clear it after using)
-      try {
-        localStorage.removeItem(keyLS("draft"));
-      } catch {}
+      // A dataset session survives remounts and reloads without a time limit.
+      // Do not clear pending edits while loading fresh source/registry data.
+      setLoadedPath("");
+      const datasetSession = readEditorSession(sessionStorage, selectedPath);
       
       const allArr = await loadGalleryDataFresh(selectedPath, modules[selectedPath], "GalleryEditorPro");
       const arr = allArr.filter(isRealItem);
@@ -1178,12 +1243,14 @@ export default function GalleryEditorPro() {
       // Also flag images that exist in registry but not for THIS gallery (need resave to build map)
       // NOTE: noSketch is still stored in .mjs files - don't overwrite it from registry
       let hydratedArr = arr;
+      let pricingRegistry = null;
       const needsResaveIds = new Set();
       
       try {
         const regRes = await fetch("/.netlify/functions/seriesRegistry");
         if (regRes.ok) {
           const registry = await regRes.json();
+          pricingRegistry = registry;
           hydratedArr = arr.map(img => {
             // Registry v2.0 uses composite keys: "imageId:galleryPath"
             // First try exact match with current gallery
@@ -1221,6 +1288,7 @@ export default function GalleryEditorPro() {
                 _hasSeriesOverride: true,
                 _seriesId: seriesId, // Track for display
                 _excludeSizes: excludeSizes, // Hydrate excludeSizes from registry
+                _registryYearCreated: series.yearCreated || "",
                 _needsResave: foundInOtherGallery
               };
             }
@@ -1239,14 +1307,42 @@ export default function GalleryEditorPro() {
       // Sort by sortOrder to match website display order
       hydratedArr = hydratedArr.sort((a, b) => (a.sortOrder || 0) - (b.sortOrder || 0));
 
-      setData(hydratedArr);
-      setBackupData(allArr);
+      if (cancelled) return;
+      sessionBaselinesRef.current = new Map(hydratedArr.map(item => [item.id, item]));
+      const pendingSessionEdits = reconcilePendingEdits(hydratedArr, datasetSession?.pendingEdits);
+      const restoredPricingDrafts = reconcilePricingDrafts(datasetSession?.pricingDrafts, hydratedArr, pricingRegistry);
+      pricingDraftsRef.current = restoredPricingDrafts;
+      setPricingDrafts(restoredPricingDrafts);
+      const sessionData = restorePendingEdits(hydratedArr, pendingSessionEdits);
+      setData(sessionData);
+      setBackupData(datasetSession?.backupData || allArr);
+      savedRecordsRef.current = new Map(allArr.map(item => [item.id, item]));
       dirtyFieldsByImageRef.current.clear();
+      setDirtyImageIds(new Set());
       
       // Check if there's a jump-back position waiting (from bulk save)
       const jumpBackIdx = getJumpBackTo();
       
-      if (jumpBackIdx !== null) {
+      if (datasetSession) {
+        const visible = filterEditorRecords(sessionData, datasetSession.filter ?? "");
+        const currentIndex = visible.findIndex(item => item.id === datasetSession.currentId);
+        setIdx(currentIndex >= 0 ? currentIndex : Math.max(0, Math.min(datasetSession.idx ?? 0, visible.length - 1)));
+        setFilter(datasetSession.filter ?? "");
+        // Only an actual backup holds the lock open for the entire session.
+        // Skip For Now still prompts again after a reload.
+        setBackupMade(datasetSession.realBackupMade === true);
+        setRealBackupMade(datasetSession.realBackupMade === true);
+        setTurboMode(datasetSession.turboMode ?? false);
+        turboBaselineRef.current = datasetSession.turboBaseline || { recordKey: "", text: "" };
+        setTurboText(datasetSession.turboText ?? "");
+        setTurboApplied(datasetSession.turboApplied ?? false);
+        const pending = pendingSessionEdits;
+        dirtyFieldsByImageRef.current = new Map(pending.map(edit => [edit.id, new Set(edit.dirtyFields)]));
+        setDirtyImageIds(new Set(pending.map(edit => edit.id)));
+        setDirty(pending.length > 0);
+        setLastAction(pending.length ? "Restored pending session edits" : null);
+        setShowRefreshGuard(false);
+      } else if (jumpBackIdx !== null) {
         // Jump back to saved position after bulk save
         setIdx(Math.min(jumpBackIdx, arr.length - 1));
         // DON'T clear immediately - wait 5 seconds for all HMRs to settle
@@ -1295,6 +1391,7 @@ export default function GalleryEditorPro() {
           try { sessionStorage.removeItem(RESUME_KEY); } catch {}
         }
       }
+      setLoadedPath(selectedPath);
     }
     load();
     return () => { cancelled = true; };
@@ -1322,10 +1419,10 @@ export default function GalleryEditorPro() {
 
   // Autosave draft
   useEffect(() => {
-    if (!selectedPath || !data) return;
+    if (!selectedPath || loadedPath !== selectedPath || !data) return;
     try { localStorage.setItem(keyLS("draft"), JSON.stringify(data)); } catch {}
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data]);
+  }, [data, selectedPath, loadedPath]);
 
   // Persist selected dataset to sessionStorage for cross-app continuity
   useEffect(() => {
@@ -1334,16 +1431,7 @@ export default function GalleryEditorPro() {
     }
   }, [selectedPath]);
 
-  const filtered = useMemo(() => {
-    const base = data;
-    if (!filter.trim()) return base;
-    const q = filter.toLowerCase();
-    return base.filter((d) =>
-      [d.id, d.title, d.alt, d.description, d.story, d.collectorNotes ?? d.notes, (d.tags || d.keywords || []).join(", ")]
-        .filter(Boolean)
-        .some((v) => String(v).toLowerCase().includes(q))
-    );
-  }, [data, filter]);
+  const filtered = useMemo(() => filterEditorRecords(data, filter), [data, filter]);
 
   useEffect(() => {
     if (!filtered.length) return;
@@ -1355,6 +1443,19 @@ export default function GalleryEditorPro() {
   }, [filter]);
 
   const current = filtered[idx] || null;
+  const pendingImageIds = useMemo(() => new Set([...dirtyImageIds, ...Object.keys(pricingDrafts)]), [dirtyImageIds, pricingDrafts]);
+
+  // Persist on every committed edit/navigation, before browser/HMR events can
+  // remount the editor. Never save the previous dataset under a newly selected path.
+  useLayoutEffect(() => {
+    if (!selectedPath || loadedPath !== selectedPath) return;
+    writeEditorSession(sessionStorage, selectedPath, {
+      idx, currentId: current?.id, filter, realBackupMade, backupData, turboMode, turboText, turboApplied,
+      pricingDrafts,
+      turboBaseline: turboBaselineRef.current,
+      pendingEdits: capturePendingEdits(data, sessionBaselinesRef.current, dirtyImageIds, dirtyFieldsByImageRef.current),
+    });
+  }, [selectedPath, loadedPath, data, idx, filter, realBackupMade, backupData, turboMode, turboText, turboApplied, dirtyImageIds, dirty, pricingDrafts]);
   const currentClassificationKey = current?.id
     ? contentClassificationKey(current.id, selectedPath)
     : "";
@@ -1418,7 +1519,7 @@ export default function GalleryEditorPro() {
   }
 
   async function ensureBackup() {
-    if (!backupData) return;
+    if (!backupData || loadedPath !== selectedPath) return;
     const ts = new Date().toISOString().replace(/[:.]/g, "-");
     // Extract gallery name from path (e.g., "Color" from ".../Western-Cowboy-Portraits/Color.mjs")
     const pathParts = selectedPath.split("/").filter(Boolean);
@@ -1434,6 +1535,9 @@ export default function GalleryEditorPro() {
       alert(`Backup could not be saved.\n\n${error.message}`);
       return;
     }
+    writeEditorSession(sessionStorage, selectedPath, {
+      ...readEditorSession(sessionStorage, selectedPath), realBackupMade: true, backupData,
+    });
     setBackupMade(true);
     setRealBackupMade(true);
     setLastAction(`Backup created in local-backups/gallery-editor — ${new Date().toLocaleTimeString()}`);
@@ -1456,6 +1560,13 @@ export default function GalleryEditorPro() {
     
     if (!isEngrainedField && (!backupMade || !current)) return;
     if (!current) return;
+
+    // A registry save has already persisted these values; updating its display
+    // must not invent a pending gallery-file edit.
+    if (field === "_excludeSizes") {
+      setData(items => items.map(item => item.id === current.id ? { ...item, _excludeSizes: value } : item));
+      return;
+    }
     
     // Handle batch link update from EngrainedStatusPanel
     if (field === "_linkBatch" && typeof value === "object") {
@@ -1507,6 +1618,48 @@ export default function GalleryEditorPro() {
     }
   }
 
+  async function fetchMissingImageUrls() {
+    if (!backupMade || !current || !selectedPath || sourceFetch) return;
+    const imageId = current.id;
+    const requestPath = selectedPath;
+    const fields = missingGalleryUrlFields(current);
+    if (!fields.length) return;
+    setSourceFetch({ imageId, path: requestPath });
+    setSourceFetchMessage(null);
+    try {
+      const params = new URLSearchParams({
+        action: "fetchImageUrls", datasetPath: requestPath.replace(/^\//, ""),
+        id: imageId, fields: fields.join(","),
+      });
+      const response = await fetch(`/.netlify/functions/updateGalleryItem?${params}`);
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.error || "The missing image URLs could not be fetched.");
+      if (result.imageId !== imageId) throw new Error("SmugMug returned a different image. No fields changed.");
+      const live = liveEditorRef.current;
+      if (live.selectedPath !== requestPath) return;
+      const target = live.data.find(item => item.id === imageId);
+      if (!target) return;
+      const { filled } = fillMissingGalleryUrls(target, result.values);
+      if (filled.length) {
+        setData(items => items.map(item => item.id === imageId ? fillMissingGalleryUrls(item, result.values).record : item));
+        const dirtyFields = dirtyFieldsByImageRef.current.get(imageId) || new Set();
+        filled.forEach(field => dirtyFields.add(field));
+        dirtyFieldsByImageRef.current.set(imageId, dirtyFields);
+        setDirtyImageIds(previous => new Set([...previous, imageId]));
+        setDirty(true);
+      }
+      const labels = new Map(GALLERY_URL_FIELDS);
+      const unavailable = (result.unavailable || []).map(field => labels.get(field) || field);
+      const message = `${filled.length} missing URL${filled.length === 1 ? "" : "s"} filled.${filled.length ? " Save to keep these changes." : " Existing values are unchanged."}${unavailable.length ? ` Not available from SmugMug: ${unavailable.join(", ")}.` : ""}`;
+      setSourceFetchMessage({ imageId, path: requestPath, message });
+      setLastAction(message);
+    } catch (error) {
+      setSourceFetchMessage({ imageId, path: requestPath, message: error.message, error: true });
+    } finally {
+      setSourceFetch(null);
+    }
+  }
+
   function revertCurrentToBackup() {
     if (!backupData || !current) return;
     const orig = backupData.find((d) => d.id === current.id);
@@ -1517,12 +1670,12 @@ export default function GalleryEditorPro() {
       const copy = [...arr];
       const {
         id, title, alt, description, story, collectorNotes, notes, tags, keywords,
-        url, src, srcXL, srcL, srcM, srcS, srcOriginal, section, rating, galleries, visibility, sortOrder, buyLink, contentSource
+        url, src, srcXL, srcX2, srcL, srcM, srcS, srcOriginal, section, rating, galleries, visibility, sortOrder, buyLink, contentSource
       } = orig;
       copy[i] = {
         id, title, alt, description, story,
         collectorNotes: collectorNotes ?? notes,
-        tags, keywords, url, src, srcXL, srcL, srcM, srcS, srcOriginal, section, rating, galleries, visibility, sortOrder, buyLink, contentSource
+        tags, keywords, url, src, srcXL, srcX2, srcL, srcM, srcS, srcOriginal, section, rating, galleries, visibility, sortOrder, buyLink, contentSource
       };
       return copy;
     });
@@ -1546,12 +1699,12 @@ export default function GalleryEditorPro() {
       backupData.filter(isRealItem).map((orig) => {
         const {
           id, title, alt, description, story, collectorNotes, notes, tags, keywords,
-          url, src, srcXL, srcL, srcM, srcS, srcOriginal, section, rating, galleries, visibility, sortOrder, buyLink, contentSource
+          url, src, srcXL, srcX2, srcL, srcM, srcS, srcOriginal, section, rating, galleries, visibility, sortOrder, buyLink, contentSource
         } = orig;
         return {
           id, title, alt, description, story,
           collectorNotes: collectorNotes ?? notes,
-          tags, keywords, url, src, srcXL, srcL, srcM, srcS, srcOriginal, section, rating, galleries, visibility, sortOrder, buyLink, contentSource
+          tags, keywords, url, src, srcXL, srcX2, srcL, srcM, srcS, srcOriginal, section, rating, galleries, visibility, sortOrder, buyLink, contentSource
         };
       })
     );
@@ -1594,6 +1747,9 @@ export default function GalleryEditorPro() {
         alert(`Backup could not be saved.\n\n${error.message}`);
         return;
       }
+      writeEditorSession(sessionStorage, selectedPath, {
+        ...readEditorSession(sessionStorage, selectedPath), realBackupMade: true, backupData,
+      });
       setBackupMade(true);
       setRealBackupMade(true);
       setLastAction(`Backup created for Turbo Mode in local-backups/gallery-editor — ${new Date().toLocaleTimeString()}`);
@@ -1674,6 +1830,7 @@ export default function GalleryEditorPro() {
         body: JSON.stringify(payload),
       });
       if (!res.ok) throw new Error(await res.text());
+      savedRecordsRef.current.set(updatedItem.id, applyGalleryEditPatch(savedRecordsRef.current.get(updatedItem.id), payload.patch));
       
       // Register series (same logic as saveImageById)
       const storedTiers = getStoredSeriesTiers(updatedItem);
@@ -1698,7 +1855,7 @@ export default function GalleryEditorPro() {
       const imageUrl = updatedItem.srcXL || updatedItem.src;
       if (imageUrl) {
         try {
-          await fetch("/.netlify/functions/visualIndex", {
+          void fetch("/.netlify/functions/visualIndex", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
@@ -1707,7 +1864,7 @@ export default function GalleryEditorPro() {
               galleryPath: selectedPath,
               imageUrl: toAbsoluteProxyImageUrl(imageUrl, "xl")
             }),
-          });
+          }).catch(viErr => console.warn("[EditorPro Turbo] Visual indexing failed:", viErr));
         } catch (viErr) {
           console.warn("[EditorPro Turbo] Visual indexing failed:", viErr);
         }
@@ -1779,16 +1936,131 @@ export default function GalleryEditorPro() {
   async function move(delta) {
     const len = filtered.length;
     if (!len) return;
-    
-    // Auto-save current image if enabled and it has unsaved changes
-    if (autoSaveOnNav && current?.id && dirtyImageIds.has(current.id)) {
-      await saveImageById(current.id);
+    return navigateTo(Math.max(0, Math.min(idx + delta, len - 1)));
+  }
+
+  async function navigateTo(nextIndex) {
+    if (nextIndex === idx || navigatingRef.current || loadedPath !== selectedPath) return false;
+    navigatingRef.current = true;
+    try {
+      if (autoSaveOnNav && current?.id) {
+        const pricingHandled = Boolean(pricingDraftsRef.current[current.id]);
+        if (pricingHandled && !await savePricingById(current.id)) return false;
+        // Capture callbacks before any save refreshes child panel state.
+        const pending = [...navigationSavesRef.current.values()]
+          .filter(save => save.imageId === current.id && save.galleryPath === selectedPath)
+          .filter(save => !pricingHandled || save.kind === 'engrained')
+          .sort((a, b) => a.priority - b.priority);
+        for (const save of pending) {
+          if (await save.save() !== true) {
+            setLastAction("Auto-save did not finish. Review the current image before navigating.");
+            return false;
+          }
+        }
+        if (dirtyImageIds.has(current.id)) {
+          const fields = dirtyFieldsByImageRef.current.get(current.id) || new Set();
+          const seriesNeedsSave = fields.has('availableSeries') || fields.has('noSketch') || current._needsResave;
+          const saved = await saveImageById(current.id, {
+            skipSeriesRegistration: pricingHandled || !seriesNeedsSave || pending.some(save => save.kind === 'series') || selectedPath.includes('Engrained-Series'),
+            requireSeriesRegistration: true,
+          });
+          if (!saved) {
+            setLastAction("Auto-save failed. Your edits are still on this image; retry before navigating.");
+            return false;
+          }
+        }
+      }
+      setIdx(nextIndex);
+      return true;
+    } finally {
+      navigatingRef.current = false;
     }
-    
-    let n = idx + delta;
-    if (n < 0) n = 0;
-    if (n > len - 1) n = len - 1;
-    setIdx(n);
+  }
+
+  function replacePricingDrafts(next) {
+    pricingDraftsRef.current = next;
+    setPricingDrafts(next);
+    const session = readEditorSession(sessionStorage, selectedPath);
+    if (session) writeEditorSession(sessionStorage, selectedPath, { ...session, pricingDrafts: next });
+  }
+
+  function queuePricingChange(imageId, patch) {
+    replacePricingDrafts({ ...pricingDraftsRef.current, [imageId]: { ...pricingDraftsRef.current[imageId], ...patch } });
+  }
+
+  function queuePricingProof(imageId, proof) {
+    const previous = pricingDraftsRef.current[imageId]?.proofs || {};
+    queuePricingChange(imageId, { proofs: { ...previous, [`${proof.seriesKey}:${proof.size}`]: proof } });
+  }
+
+  function acknowledgePricingProof(imageId, proof) {
+    const previous = pricingDraftsRef.current[imageId];
+    if (!previous) return;
+    const key = `${proof.seriesKey}:${proof.size}`;
+    if (JSON.stringify(previous.proofs?.[key]?.value) !== JSON.stringify(proof.value)) return;
+    const next = { ...previous, proofs: { ...previous.proofs } };
+    delete next.proofs[key];
+    if (!Object.keys(next.proofs).length) delete next.proofs;
+    const drafts = { ...pricingDraftsRef.current };
+    if (Object.keys(next).length) drafts[imageId] = next;
+    else delete drafts[imageId];
+    replacePricingDrafts(drafts);
+  }
+
+  async function savePricingById(imageId) {
+    if (!backupMade || loadedPath !== selectedPath) return false;
+    const image = liveEditorRef.current.data.find(item => item.id === imageId);
+    if (!image) return false;
+    const queued = pricingDraftsRef.current[imageId] || {};
+    const fields = dirtyFieldsByImageRef.current.get(imageId) || new Set();
+    const draft = { ...queued };
+    if (fields.has('availableSeries') || fields.has('noSketch')) draft.excludeSizes ||= image._excludeSizes || {};
+    if (!Object.keys(draft).length) return true;
+    try {
+      const { registered } = await saveGalleryPricingDraft({ image, galleryPath: selectedPath, draft, tiers: getStoredSeriesTiers(image, draft.excludeSizes || image._excludeSizes) });
+      const next = acknowledgePricingDraft(pricingDraftsRef.current[imageId], queued);
+      const drafts = { ...pricingDraftsRef.current };
+      if (Object.keys(next).length) drafts[imageId] = next;
+      else delete drafts[imageId];
+      replacePricingDrafts(drafts);
+      const baseline = { ...sessionBaselinesRef.current.get(imageId) };
+      if (registered) baseline.availableSeries = image.availableSeries;
+      sessionBaselinesRef.current.set(imageId, baseline);
+      setData(items => items.map(item => item.id === imageId ? {
+        ...item,
+        ...(Object.hasOwn(draft, 'yearCreated') ? { _registryYearCreated: draft.yearCreated } : {}),
+        ...(Object.hasOwn(draft, 'excludeSizes') ? { _excludeSizes: draft.excludeSizes } : {}),
+      } : item));
+      return true;
+    } catch (error) {
+      setLastAction(`Pricing changes remain queued: ${error.message}`);
+      return false;
+    }
+  }
+
+  function clearSavedImageChanges(imageId, patch, savedItem, seriesSaved) {
+    const baseline = applyGalleryEditPatch(sessionBaselinesRef.current.get(imageId), patch);
+    if (seriesSaved) baseline.availableSeries = savedItem.availableSeries;
+    sessionBaselinesRef.current.set(imageId, baseline);
+    const live = liveEditorRef.current;
+    const pending = live.selectedPath === selectedPath
+      ? reconcilePendingEdits([baseline], capturePendingEdits(live.data, sessionBaselinesRef.current, new Set([imageId]), dirtyFieldsByImageRef.current))
+      : [];
+    if (pending.length) dirtyFieldsByImageRef.current.set(imageId, new Set(pending[0].dirtyFields));
+    else dirtyFieldsByImageRef.current.delete(imageId);
+    // Persist the acknowledgement before any subsequent await/HMR can restore
+    // this completed save as a pending draft.
+    const session = readEditorSession(sessionStorage, selectedPath);
+    if (session) writeEditorSession(sessionStorage, selectedPath, {
+      ...session, pendingEdits: [...(session.pendingEdits || []).filter(edit => edit.id !== imageId), ...pending],
+    });
+    setDirtyImageIds(previous => {
+      const next = new Set(previous);
+      if (pending.length) next.add(imageId);
+      else next.delete(imageId);
+      return next;
+    });
+    setDirty(dirtyFieldsByImageRef.current.size > 0);
   }
 
   // Save a specific image by ID to the server
@@ -1800,31 +2072,7 @@ export default function GalleryEditorPro() {
     const payload = {
       datasetPath: selectedPath.replace(/^\//, ""),
       id: imageData.id,
-      patch: {
-        title: imageData.title ?? "",
-        alt: imageData.alt ?? "",
-        description: imageData.description ?? "",
-        story: imageData.story ?? "",
-        notes: imageData.collectorNotes ?? imageData.notes ?? "",
-        keywords: Array.isArray(imageData.tags)
-          ? imageData.tags
-          : Array.isArray(imageData.keywords)
-          ? imageData.keywords
-          : String(imageData.tags || imageData.keywords || "")
-              .split(",")
-              .map((s) => s.trim())
-              .filter(Boolean),
-        rating: typeof imageData.rating === "number" ? imageData.rating : undefined,
-        contentSource: imageData.contentSource ?? undefined,
-        srcXL: imageData.srcXL ?? "",
-        srcL: imageData.srcL ?? "",
-        srcM: imageData.srcM ?? "",
-        srcS: imageData.srcS ?? "",
-        srcOriginal: imageData.srcOriginal ?? "",
-        // NOTE: availableSeries is NOT sent to updateGalleryItem - it's stored only in seriesRegistry.json
-        noSketch: imageData.noSketch === true ? true : null,
-        status: imageData.status && imageData.status !== "active" ? imageData.status : null,
-      },
+      patch: buildGalleryEditPatch(imageData, savedRecordsRef.current.get(imageData.id), dirtyFieldsByImageRef.current.get(imageData.id) || []),
     };
 
     try {
@@ -1834,6 +2082,7 @@ export default function GalleryEditorPro() {
         body: JSON.stringify(payload),
       });
       if (!res.ok) throw new Error(await res.text());
+      savedRecordsRef.current.set(imageData.id, applyGalleryEditPatch(savedRecordsRef.current.get(imageData.id), payload.patch));
       
       // Register series (all tiers including sketch, skip if batch already handled it)
       if (!options.skipSeriesRegistration) {
@@ -1841,7 +2090,7 @@ export default function GalleryEditorPro() {
         const storedTiers = getStoredSeriesTiers(imageData);
         // Always call register to update tiers (including removing limited tiers)
         try {
-          await fetch("/.netlify/functions/seriesRegistry", {
+          const registration = await fetch("/.netlify/functions/seriesRegistry", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
@@ -1853,15 +2102,17 @@ export default function GalleryEditorPro() {
               src: imageData.srcXL || imageData.src || ""
             }),
           });
+          if (!registration.ok) throw new Error(await registration.text());
         } catch (regErr) {
           console.warn("[EditorPro] Series registration failed:", regErr);
+          if (options.requireSeriesRegistration) throw regErr;
         }
         
         // Generate visual fingerprint for similarity detection (if image has a src)
         const imageUrl = imageData.srcXL || imageData.src;
         if (imageUrl) {
           try {
-            await fetch("/.netlify/functions/visualIndex", {
+            void fetch("/.netlify/functions/visualIndex", {
               method: "POST",
               headers: { "Content-Type": "application/json" },
               body: JSON.stringify({
@@ -1870,20 +2121,14 @@ export default function GalleryEditorPro() {
                 galleryPath: selectedPath,
                 imageUrl: toAbsoluteProxyImageUrl(imageUrl, "xl")
               }),
-            });
+            }).catch(viErr => console.warn("[EditorPro] Visual indexing failed:", viErr));
           } catch (viErr) {
             console.warn("[EditorPro] Visual indexing failed:", viErr);
           }
         }
       }
       
-      // Remove from dirty set
-      setDirtyImageIds(prev => {
-        const next = new Set(prev);
-        next.delete(imageId);
-        return next;
-      });
-      dirtyFieldsByImageRef.current.delete(imageId);
+      clearSavedImageChanges(imageId, payload.patch, imageData, !options.skipSeriesRegistration);
       return true;
     } catch (err) {
       console.error(`Failed to save image ${imageId}:`, err);
@@ -1893,99 +2138,58 @@ export default function GalleryEditorPro() {
 
   // Save ALL dirty images to the server
   async function saveAllDirtyToServer() {
-    if (!backupMade || !selectedPath || dirtyImageIds.size === 0) return;
-    
-    // Capture current position BEFORE any saves
-    const savedIdx = idx;
-    
-    // Set jump-back position NOW (before any HMR can happen)
-    setJumpBackTo(savedIdx);
-    
-    // Set bulk save mode - prevents resume state from being cleared during HMR
-    setBulkSaveActive(true);
-    writeResumeState({ selectedPath, idx: savedIdx, filter, backupMade, realBackupMade, turboMode });
-    
-    const ids = Array.from(dirtyImageIds);
-    
-    // CRITICAL: Capture all series data UPFRONT before any .mjs saves trigger HMR
-    // Once HMR fires, data[] will be refreshed from disk and availableSeries will be lost
-    const seriesBatch = [];
-    for (const id of ids) {
-      const img = data.find(d => d.id === id);
-      if (img) {
-        // Build tiers: foundation/chronicle/legend from availableSeries, plus sketch if not disabled
-        const storedTiers = getStoredSeriesTiers(img);
-        // Always include in batch - server will handle updates including tier removals
-        seriesBatch.push({
-          imageId: img.id,
-          galleryPath: selectedPath,
-          tiers: storedTiers,
-          title: img.title || "",
-          src: img.srcXL || img.src || ""
-        });
+    if (!backupMade || loadedPath !== selectedPath || !pendingImageIds.size || batchSavingRef.current) return;
+    batchSavingRef.current = true;
+    const requestPath = selectedPath;
+    try {
+      // The complete queue travels in one request. Browser reloads cannot stop
+      // the server between individual records.
+      const snapshots = [...pendingImageIds].map(id => {
+        const image = data.find(item => item.id === id);
+        if (!image) throw new Error(`Queued image ${id} is missing from this dataset.`);
+        const pricing = JSON.parse(JSON.stringify(pricingDraftsRef.current[id] || {}));
+        const fields = dirtyFieldsByImageRef.current.get(id) || new Set();
+        const draft = { ...pricing };
+        if (fields.has('availableSeries') || fields.has('noSketch') || image._needsResave) draft.excludeSizes ||= image._excludeSizes || {};
+        const registryRequests = buildGalleryPricingRequests({ image, galleryPath: requestPath, draft, tiers: getStoredSeriesTiers(image, draft.excludeSizes || image._excludeSizes) });
+        const patch = dirtyImageIds.has(id) ? buildGalleryEditPatch(image, savedRecordsRef.current.get(id), fields) : {};
+        return { id, image, pricing, registryRequests, patch };
+      });
+      writeResumeState({ selectedPath, idx, filter, backupMade, realBackupMade, turboMode });
+      setLastAction(`Saving ${snapshots.length} queued images…`);
+      const response = await fetch('/.netlify/functions/updateGalleryItem', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action: 'saveEditorBatch', datasetPath: requestPath, edits: snapshots.map(({ id, patch, registryRequests }) => ({ id, patch, registryRequests })) }),
+      });
+      const responseText = await response.text();
+      let result;
+      try { result = JSON.parse(responseText); }
+      catch { throw new Error(`Save service returned HTTP ${response.status}: ${responseText.split(/\r?\n/, 1)[0] || 'Empty response'}`); }
+      if (!response.ok || !result.verified || result.savedIds?.length !== snapshots.length || snapshots.some(item => !result.savedIds.includes(item.id))) {
+        throw new Error(result.error || 'The complete batch could not be verified.');
       }
-    }
-    
-    // Do the batch series registration FIRST (one atomic write)
-    if (seriesBatch.length > 0) {
-      try {
-        await fetch("/.netlify/functions/seriesRegistry", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ action: "batchRegister", batch: seriesBatch, galleryPath: selectedPath }),
-        });
-        console.log(`[EditorPro] Batch registered ${seriesBatch.length} images to seriesRegistry`);
-      } catch (err) {
-        console.warn("[EditorPro] Batch series registration failed:", err);
+      if (liveEditorRef.current.selectedPath !== requestPath) return;
+      const drafts = { ...pricingDraftsRef.current };
+      for (const item of snapshots) {
+        const remaining = acknowledgePricingDraft(drafts[item.id], item.pricing);
+        if (Object.keys(remaining).length) drafts[item.id] = remaining;
+        else delete drafts[item.id];
+        savedRecordsRef.current.set(item.id, applyGalleryEditPatch(savedRecordsRef.current.get(item.id), item.patch));
+        clearSavedImageChanges(item.id, item.patch, item.image, item.registryRequests.some(request => request.action === 'register'));
       }
-      
-      // Batch generate visual fingerprints (in background, don't block save)
-      (async () => {
-        for (const item of seriesBatch) {
-          if (item.src) {
-            try {
-              await fetch("/.netlify/functions/visualIndex", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({
-                  action: "index",
-                  imageId: item.imageId,
-                  galleryPath: item.galleryPath,
-                  imageUrl: toAbsoluteProxyImageUrl(item.src, "xl")
-                }),
-              });
-            } catch (viErr) {
-              console.warn(`[EditorPro] Visual indexing failed for ${item.imageId}:`, viErr);
-            }
-          }
-        }
-        console.log(`[EditorPro] Visual indexed ${seriesBatch.length} images`);
-      })();
-    }
-    
-    let saved = 0;
-    let failed = 0;
-    
-    for (const id of ids) {
-      // Keep jump-back and resume state fresh before each save
-      setJumpBackTo(savedIdx);
-      writeResumeState({ selectedPath, idx: savedIdx, filter, backupMade, realBackupMade, turboMode });
-      const ok = await saveImageById(id, { skipSeriesRegistration: true }); // Skip individual registration
-      if (ok) saved++;
-      else failed++;
-    }
-    
-    // Clear bulk save mode but KEEP jump-back key for final HMR
-    setBulkSaveActive(false);
-    try { sessionStorage.removeItem(RESUME_KEY); } catch {}
-    // Re-set jump-back one more time for the final HMR
-    setJumpBackTo(savedIdx);
-    
-    if (failed > 0) {
-      setLastAction(`Saved ${saved}/${ids.length} images (${failed} failed) — ${new Date().toLocaleTimeString()}`);
-    } else {
-      setLastAction(`Saved ALL ${saved} pending images to server — ${new Date().toLocaleTimeString()}`);
-      setDirty(false);
+      replacePricingDrafts(drafts);
+      setData(items => items.filter(item => !snapshots.some(saved => saved.id === item.id && saved.patch.status === 'removed')).map(item => {
+        const saved = snapshots.find(snapshot => snapshot.id === item.id);
+        return saved ? { ...item,
+          ...(Object.hasOwn(saved.pricing, 'yearCreated') ? { _registryYearCreated: saved.pricing.yearCreated } : {}),
+          ...(Object.hasOwn(saved.pricing, 'excludeSizes') ? { _excludeSizes: saved.pricing.excludeSizes } : {}),
+        } : item;
+      }));
+      setLastAction(`Saved and verified all ${snapshots.length} queued images.`);
+    } catch (error) {
+      setLastAction(`Save All did not finish. Queue retained: ${error.message}`);
+    } finally {
+      batchSavingRef.current = false;
     }
   }
 
@@ -2007,37 +2211,11 @@ export default function GalleryEditorPro() {
 
   async function saveCurrentOnly() {
     if (!backupMade || !selectedPath || !backupData || !current) return;
+    if (!await savePricingById(current.id)) return;
     const payload = {
       datasetPath: selectedPath.replace(/^\//, ""),
       id: current.id,
-      patch: {
-        title: current.title ?? "",
-        alt: current.alt ?? "",
-        description: current.description ?? "",
-        story: current.story ?? "",
-        notes: current.collectorNotes ?? current.notes ?? "",
-        keywords: Array.isArray(current.tags)
-          ? current.tags
-          : Array.isArray(current.keywords)
-          ? current.keywords
-          : String(current.tags || current.keywords || "")
-              .split(",")
-              .map((s) => s.trim())
-              .filter(Boolean),
-        rating: typeof current.rating === "number" ? current.rating : undefined,
-        contentSource: current.contentSource ?? undefined,
-        srcXL: current.srcXL ?? "",
-        srcL: current.srcL ?? "",
-        srcM: current.srcM ?? "",
-        srcS: current.srcS ?? "",
-        srcOriginal: current.srcOriginal ?? "",
-        // Series & Status fields (use null to remove, undefined gets stripped by JSON)
-        availableSeries: Array.isArray(current.availableSeries) && current.availableSeries.length > 0 ? current.availableSeries : null,
-        noSketch: current.noSketch === true ? true : null,
-        status: current.status && current.status !== "active" ? current.status : null,
-        // NOTE: Edition sold counts are NEVER stored in .mjs files
-        // They are stored in editionState.json via the editionState Netlify function
-      },
+      patch: buildGalleryEditPatch(current, savedRecordsRef.current.get(current.id), dirtyFieldsByImageRef.current.get(current.id) || []),
     };
 
     // Save resume state before API call (in case HMR triggers)
@@ -2050,6 +2228,7 @@ export default function GalleryEditorPro() {
         body: JSON.stringify(payload),
       });
       if (!res.ok) throw new Error(await res.text());
+      savedRecordsRef.current.set(current.id, applyGalleryEditPatch(savedRecordsRef.current.get(current.id), payload.patch));
       
       // Register series (all tiers including sketch)
       // Build tiers: foundation/chronicle/legend from availableSeries, plus sketch if not disabled
@@ -2077,7 +2256,7 @@ export default function GalleryEditorPro() {
       const imageUrl = current.srcXL || current.src;
       if (imageUrl) {
         try {
-          await fetch("/.netlify/functions/visualIndex", {
+          void fetch("/.netlify/functions/visualIndex", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
@@ -2086,21 +2265,14 @@ export default function GalleryEditorPro() {
               galleryPath: selectedPath,
               imageUrl: toAbsoluteProxyImageUrl(imageUrl, "xl")
             }),
-          });
+          }).catch(viErr => console.warn("[EditorPro] Visual indexing failed:", viErr));
         } catch (viErr) {
           console.warn("[EditorPro] Visual indexing failed:", viErr);
         }
       }
       
       setLastAction(`Patched CURRENT (${current.id}) in-place — ${new Date().toLocaleTimeString()}`);
-      setDirty(false);
-      // Remove from dirty set
-      setDirtyImageIds(prev => {
-        const next = new Set(prev);
-        next.delete(current.id);
-        return next;
-      });
-      dirtyFieldsByImageRef.current.delete(current.id);
+      clearSavedImageChanges(current.id, payload.patch, current, storedTiers.length > 0);
     } catch (err) {
       alert("Save failed. Falling back to file download.\n\n" + err.message);
       const filename = selectedPath.split("/").pop() || "gallery.mjs";
@@ -2593,10 +2765,10 @@ export default function GalleryEditorPro() {
   const pos = total ? idx + 1 : 0;
 
   // one flag for button locking
-  const itemLocked = !backupMade || !current;
+  const itemLocked = !backupMade || !current || loadedPath !== selectedPath;
 
   return (
-    <div className="relative p-6 max-w-6xl mx-auto text-sm">
+    <div id="gallery-editor-pro" className="relative w-full p-4 lg:p-6 mx-auto text-sm">
       {/* MAIN UI (gets dimmed/disabled when guard is active) */}
       <div className={showRefreshGuard ? "pointer-events-none select-none opacity-40" : ""} aria-hidden={showRefreshGuard ? "true" : undefined}>
         <h1 className="text-2xl font-semibold mb-3">Gallery Editor Pro</h1>
@@ -2604,7 +2776,7 @@ export default function GalleryEditorPro() {
         {/* Row 1: dataset select + status */}
         <div className="flex flex-wrap items-center gap-3 mb-2">
           <select
-            className="border rounded-md px-2 py-1 min-w-[22rem] font-medium transition-colors"
+            className="border rounded-md px-2 py-1 min-w-0 max-w-full w-full sm:w-auto sm:min-w-[22rem] font-medium transition-colors"
             value={selectedPath}
             onChange={(e) => setSelectedPath(e.target.value)}
             style={galleryOptionStyle(selectedPath)}
@@ -2646,15 +2818,16 @@ export default function GalleryEditorPro() {
         <div className="flex flex-wrap items-center gap-2 mb-3">
           {!backupMade ? (
             <>
-              <button onClick={ensureBackup} className={`${btnBase} ${btnGray} ${btnHover}`} title="Download a safety backup of the current dataset">
-                1) Make Data Backup
+              <button onClick={ensureBackup} aria-label="Make Data Backup" className={`${btnBase} ${btnGray} ${btnHover}`} title="Download a safety backup of the current dataset">
+                Backup
               </button>
               <button
                 onClick={skipBackupConfirm}
+                aria-label="Skip For Now"
                 className={`${btnBase} border-red-300 text-red-700 bg-white ${btnHover}`}
                 title="Temporarily unlock editing without a backup (not recommended)"
               >
-                Skip For Now (temporary)
+                Skip Backup
               </button>
             </>
           ) : null}
@@ -2670,7 +2843,7 @@ export default function GalleryEditorPro() {
             onMouseEnter={(e) => (e.currentTarget.style.background = '#b4acd4ff')}
             onMouseLeave={(e) => (e.currentTarget.style.background = '#e4dae9ff')}
           >
-            Open Reorder
+            Reorder
           </a>
 
           <a
@@ -2682,7 +2855,7 @@ export default function GalleryEditorPro() {
             onMouseEnter={(e) => (e.currentTarget.style.background = '#acd4b4ff')}
             onMouseLeave={(e) => (e.currentTarget.style.background = '#d4e4faff')}
           >
-            Open Data Swapper
+            Data Swapper
           </a>
 
           <a
@@ -2695,7 +2868,7 @@ export default function GalleryEditorPro() {
             onMouseEnter={(e) => (e.currentTarget.style.background = '#b996b6ff')}
             onMouseLeave={(e) => (e.currentTarget.style.background = '#ebc3e2ff')}
           >
-            Import Images…
+            Import
           </a>
 
           <a
@@ -2707,11 +2880,12 @@ export default function GalleryEditorPro() {
             onMouseEnter={(e) => (e.currentTarget.style.background = '#fbcfe8ff')}
             onMouseLeave={(e) => (e.currentTarget.style.background = '#fce7f3ff')}
           >
-            🎨 Series Matcher
+            🎨 Series
           </a>
 
           <button
             onClick={enterTurboMode}
+            aria-label="Turbo Mode"
             disabled={!backupMade}
             className={`${btnBase} ${btnHover} ${!backupMade ? "opacity-50 cursor-not-allowed" : ""}`}
             style={{ background: '#fef3c7', borderColor: '#f59e0b', color: '#92400e' }}
@@ -2719,7 +2893,7 @@ export default function GalleryEditorPro() {
             onMouseLeave={(e) => (e.currentTarget.style.background = '#fef3c7')}
             title={realBackupMade ? "Enter Turbo Mode for fast AI-assisted data entry" : "Click to create backup and enter Turbo Mode"}
           >
-            ⚡ Turbo Mode
+            ⚡ Turbo
           </button>
 
           <button
@@ -2731,8 +2905,18 @@ export default function GalleryEditorPro() {
             onMouseLeave={(e) => (e.currentTarget.style.background = '#dbeafe')}
             title="Purge Cloudflare cache for this gallery's images and re-fetch from SmugMug"
           >
-            {cachePurgeLoading ? '⏳ Purging...' : '🔄 Refresh Image Cache'}
+            {cachePurgeLoading ? '⏳ Purging...' : '🔄 Refresh Cache'}
           </button>
+          <a
+            href={`/admin/CreateExpedition?source=${datasetParam}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`${btnBase} ${btnHover}`}
+            style={{ background: '#dcf2df', borderColor: '#53835d', color: '#21472b' }}
+            title="Convert a saved Photo-Shoots scrape into an Expedition listing"
+          >
+            Create Expedition
+          </a>
         </div>
 
         {/* Row 3: search + nav */}
@@ -2759,7 +2943,7 @@ export default function GalleryEditorPro() {
               if (e.key === "Enter") {
                 const num = parseInt(e.target.value, 10);
                 if (num >= 1 && num <= total) {
-                  setIdx(num - 1);
+                  void navigateTo(num - 1);
                   e.target.value = "";
                   e.target.blur();
                 }
@@ -2771,7 +2955,7 @@ export default function GalleryEditorPro() {
 
         {/* editor + actions */}
         <div className="mb-3 flex flex-wrap items-center gap-2">
-          {dirty && <span className="text-red-600 font-medium">Unsaved changes</span>}
+          {(dirty || Object.keys(pricingDrafts).length > 0) && <span className="text-red-600 font-medium">Unsaved changes</span>}
 
           {/* Show/Hide */}
           <button
@@ -2806,15 +2990,15 @@ export default function GalleryEditorPro() {
           {/* Save ALL pending changes to server */}
           <button 
             onClick={saveAllDirtyToServer} 
-            disabled={dirtyImageIds.size === 0}
-            className={`${btnBase} ${dirtyImageIds.size > 0 ? "bg-green-600 text-white border-green-700 hover:bg-green-700" : "bg-gray-100 text-gray-400 cursor-not-allowed"} ${btnHover}`}
-            title={dirtyImageIds.size > 0 ? `Save ${dirtyImageIds.size} pending image(s) to server` : "No pending changes"}
+            disabled={pendingImageIds.size === 0}
+            className={`${btnBase} ${pendingImageIds.size > 0 ? "bg-green-600 text-white border-green-700 hover:bg-green-700" : "bg-gray-100 text-gray-400 cursor-not-allowed"} ${btnHover}`}
+            title={pendingImageIds.size > 0 ? `Save ${pendingImageIds.size} pending image(s) to server` : "No pending changes"}
           >
-            Save All Changes ({dirtyImageIds.size})
+            Save All Changes ({pendingImageIds.size})
           </button>
 
           {/* Auto-save toggle */}
-          <label className="flex items-center gap-1.5 text-xs cursor-pointer select-none" title="Automatically save current image when navigating to next/prev">
+          <label className="flex items-center gap-1.5 text-xs cursor-pointer select-none" title="Save changed image fields, Series & Status, and Artist’s Proof data before Prev, Next, or Jump">
             <input
               type="checkbox"
               checked={autoSaveOnNav}
@@ -2848,7 +3032,7 @@ export default function GalleryEditorPro() {
         {/* editing locked notice */}
         {!backupMade && (
           <div className="mb-3 p-3 border rounded-md bg-yellow-50">
-            Editing is locked until you click <strong>“Make Data Backup”</strong> or <strong>“Skip For Now”</strong> (not recommended). You’ll be asked again next time.
+            Editing is locked until you click <strong>“Backup”</strong> or <strong>“Skip Backup”</strong> (not recommended). You’ll be asked again next time.
           </div>
         )}
 
@@ -2856,7 +3040,7 @@ export default function GalleryEditorPro() {
         {current ? (
           <div className={`grid grid-cols-1 md:grid-cols-2 gap-4 ${!backupMade ? "pointer-events-none opacity-60" : ""}`}>
             {/* Left */}
-            <div className="space-y-3">
+            <div className="min-w-0 space-y-3">
               <div className="mb-1 text-xs uppercase tracking-wide opacity-70">
                 Chapter {idx + 1} of {data.length}
               </div>
@@ -2965,39 +3149,39 @@ export default function GalleryEditorPro() {
                 />
               </div>
 
-              <div>
-                <label className="block text-xs opacity-70 mb-1">Src</label>
-                <input value={current.src || ""} onChange={(e) => updateField("src", e.target.value)} className="w-full border rounded-md px-2 py-1" />
-              </div>
-
-              <div>
-                <label className="block text-xs opacity-70 mb-1">Src XL</label>
-                <input value={current.srcXL || ""} onChange={(e) => updateField("srcXL", e.target.value)} className="w-full border rounded-md px-2 py-1" />
-              </div>
-
-              <div>
-                <label className="block text-xs opacity-70 mb-1">Src L</label>
-                <input value={current.srcL || ""} onChange={(e) => updateField("srcL", e.target.value)} className="w-full border rounded-md px-2 py-1" />
-              </div>
-
-              <div>
-                <label className="block text-xs opacity-70 mb-1">Src M</label>
-                <input value={current.srcM || ""} onChange={(e) => updateField("srcM", e.target.value)} className="w-full border rounded-md px-2 py-1" />
-              </div>
-
-              <div>
-                <label className="block text-xs opacity-70 mb-1">Src S</label>
-                <input value={current.srcS || ""} onChange={(e) => updateField("srcS", e.target.value)} className="w-full border rounded-md px-2 py-1" />
-              </div>
-
-              <div>
-                <label className="block text-xs opacity-70 mb-1">Src Original</label>
-                <input value={current.srcOriginal || ""} onChange={(e) => updateField("srcOriginal", e.target.value)} className="w-full border rounded-md px-2 py-1" />
-              </div>
+              {GALLERY_URL_FIELDS.map(([field, label]) => (
+                <div key={field}>
+                  <label htmlFor={`editor-${field}`} className="block text-xs opacity-70 mb-1">{label}</label>
+                  <div className="flex gap-2">
+                    <input
+                      id={`editor-${field}`}
+                      value={current[field] || ""}
+                      onChange={(event) => updateField(field, event.target.value)}
+                      className="min-w-0 flex-1 border rounded-md px-2 py-1"
+                    />
+                    {!String(current[field] || "").trim() && (
+                      <button
+                        type="button"
+                        onClick={fetchMissingImageUrls}
+                        disabled={!backupMade || !!sourceFetch}
+                        title={backupMade ? "Fetch all missing image URLs for this image" : "Make a backup before editing"}
+                        className="rounded-md border px-3 py-1 disabled:opacity-50"
+                      >
+                        {sourceFetch?.imageId === current.id && sourceFetch.path === selectedPath ? "Fetching…" : "Fetch"}
+                      </button>
+                    )}
+                  </div>
+                </div>
+              ))}
+              {sourceFetchMessage?.imageId === current.id && sourceFetchMessage.path === selectedPath && (
+                <p role={sourceFetchMessage.error ? "alert" : "status"} className={`text-sm ${sourceFetchMessage.error ? "text-red-700" : "text-stone-600"}`}>
+                  {sourceFetchMessage.message}
+                </p>
+              )}
             </div>
 
             {/* Right */}
-            <div className="space-y-3">
+            <div className="min-w-0 space-y-3">
               <div>
                 <label className="block text-xs opacity-70 mb-1">The Story — For people’s imagination</label>
                 <textarea value={current.story || ""} onChange={(e) => updateField("story", e.target.value)} className="w-full h-32 border rounded-md px-2 py-1" />
@@ -3016,6 +3200,7 @@ export default function GalleryEditorPro() {
               {/* Series & Status Panel - use EngrainedStatusPanel for Engrained database */}
               {selectedPath.includes("Engrained-Series") ? (
                 <EngrainedStatusPanel
+                  navigationSaves={navigationSavesRef}
                   current={current}
                   backupMade={backupMade}
                   onUpdate={(field, value) => updateField(field, value)}
@@ -3028,6 +3213,14 @@ export default function GalleryEditorPro() {
                 />
               ) : (
                 <SeriesStatusPanel
+                  key={`${selectedPath}:${current.id}`}
+                  pricingDraft={pricingDrafts[current.id] || {}}
+                  onPricingChange={patch => queuePricingChange(current.id, patch)}
+                  onPricingProofChange={proof => queuePricingProof(current.id, proof)}
+                  onPricingProofSaved={proof => acknowledgePricingProof(current.id, proof)}
+                  onSavePricing={savePricingById}
+                  seriesAssignmentDirty={dirtyFieldsByImageRef.current.get(current.id)?.has('availableSeries') || dirtyFieldsByImageRef.current.get(current.id)?.has('noSketch')}
+                  navigationSaves={navigationSavesRef}
                   current={current}
                   backupMade={backupMade}
                   onUpdate={(field, value) => updateField(field, value)}

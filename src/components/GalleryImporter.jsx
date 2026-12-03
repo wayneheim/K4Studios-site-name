@@ -15,6 +15,15 @@ function getParam(name) {
   try { return new URL(window.location.href).searchParams.get(name) || ""; }
   catch { return ""; }
 }
+async function readLiveDataset(datasetPath) {
+  const response=await fetch(`/.netlify/functions/importGalleryItems?path=${encodeURIComponent(cleanPath(datasetPath))}`);
+  const text=await response.text();
+  let result;
+  try {result=JSON.parse(text);}catch {throw new Error('The import service returned an invalid response. Please try again.');}
+  if(!response.ok)throw new Error(result.error || 'Could not load the dataset.');
+  if(!Array.isArray(result.galleryData))throw new Error('Could not read the dataset records.');
+  return result.galleryData;
+}
 function cleanPath(p) {
   if (!p) return "";
   const s = p.startsWith("/") ? p.slice(1) : p;
@@ -87,6 +96,10 @@ export default function GalleryImporter({ showTitle = true }) {
   const [filter, setFilter] = useState("");
   const [showTitles, setShowTitles] = useState(false);
   const [thumb, setThumb] = useState(180);
+  const [importing, setImporting] = useState(false);
+  const [sourceLoading, setSourceLoading] = useState(false);
+  const [destLoading, setDestLoading] = useState(false);
+  const [loadErrors, setLoadErrors] = useState({});
 
   /* selection */
   const [selected, setSelected] = useState(() => new Set());
@@ -129,10 +142,14 @@ export default function GalleryImporter({ showTitle = true }) {
     let stop = false;
     async function load() {
       if (!destPath) return;
-      const mod = await modules[destPath]?.();
-      if (stop) return;
-      const arr = Array.isArray(mod) ? mod : [];
-      setDestFull(arr);
+      setDestLoading(true);
+      setLoadErrors(errors=>({...errors,destination:null}));
+      try {
+        const arr=await readLiveDataset(destPath);
+        if(!stop)setDestFull(arr);
+      } catch(error) {
+        if(!stop){setDestFull([]);setLoadErrors(errors=>({...errors,destination:error.message}));}
+      } finally {if(!stop)setDestLoading(false);}
     }
     load();
     return () => { stop = true; };
@@ -143,13 +160,15 @@ export default function GalleryImporter({ showTitle = true }) {
     let stop = false;
     async function load() {
       if (!sourcePath) return;
-      const mod = await modules[sourcePath]?.();
-      if (stop) return;
-
-      // filter the module result directly
-      const arr = Array.isArray(mod) ? mod.filter(isReal) : [];
-      setSourceItems(arr);
       setSelected(new Set()); // reset selection when switching source
+      setSourceLoading(true);
+      setLoadErrors(errors=>({...errors,source:null}));
+      try {
+        const arr=await readLiveDataset(sourcePath);
+        if(!stop)setSourceItems(arr.filter(isReal));
+      } catch(error) {
+        if(!stop){setSourceItems([]);setLoadErrors(errors=>({...errors,source:error.message}));}
+      } finally {if(!stop)setSourceLoading(false);}
     }
     load();
     return () => { stop = true; };
@@ -173,7 +192,7 @@ export default function GalleryImporter({ showTitle = true }) {
   }, [sourceItems, filter]);
 
   function toggle(id, disabled) {
-    if (disabled) return;
+    if (disabled || importing || sourceLoading || destLoading) return;
     setSelected(prev => {
       const next = new Set(prev);
       if (next.has(id)) next.delete(id); else next.add(id);
@@ -188,6 +207,7 @@ export default function GalleryImporter({ showTitle = true }) {
   function deselectAll() { setSelected(new Set()); }
 
   async function importSelected() {
+    if(importing || sourceLoading || destLoading || Object.values(loadErrors).some(Boolean))return;
     // prevent self-import confusion
     if (cleanPath(sourcePath) === cleanPath(destPath)) {
       alert("Source and destination are the same gallery. Choose a different source.");
@@ -223,34 +243,34 @@ export default function GalleryImporter({ showTitle = true }) {
 
   // Separated import execution so modal can call it after review
   async function executeImport(toAppend, dupCount) {
-    // Build final full array: keep ghosts + current visibles, then append new
-    const ghosts   = destFull.filter(isGhost);
-    const visibles = destFull.filter(isReal);
-    const finalVis = visibles.concat(toAppend);
-    const finalFull = ghosts.concat(finalVis);
-
+    if(importing)return;
     const totalChosen = toAppend.length + dupCount;
-
+    setImporting(true);
     try {
-      const res = await fetch("/.netlify/functions/updateGalleryOrder", {
+      const res = await fetch("/.netlify/functions/importGalleryItems", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          datasetPath: cleanPath(destPath), // e.g. src/data/.../Color.mjs or src/pages/Other/...
-          fullArray: finalFull,             // server normalizes & resequences sortOrder
+          toDatasetPath: cleanPath(destPath),
+          fromDatasetPath: cleanPath(sourcePath),
+          selectedItems: toAppend,
         }),
       });
-      if (!res.ok) throw new Error(await res.text());
-
-      setDestFull(finalFull);
+      const text = await res.text();
+      let result;
+      try {result=JSON.parse(text);}catch {throw new Error("The import service returned an invalid response. Please try again.");}
+      if (!res.ok) throw new Error(result.error || "Import failed.");
+      if(!Array.isArray(result.galleryData))throw new Error("The import service did not return the saved gallery. Reload before retrying.");
+      setDestFull(result.galleryData);
       setSelected(new Set());
       setPendingImport(null);
       setReviewQueue([]);
       setShowReviewModal(false);
-      alert(`${toAppend.length} of ${totalChosen} images imported — ${dupCount} already in this gallery.`);
+      const graduation = result.graduation ? "\nFirst-graduation dates saved; existing dates kept." : "";
+      alert(`${result.imported} of ${totalChosen} images imported — ${totalChosen-result.imported} already in this gallery.${graduation}`);
     } catch (err) {
       alert("Import failed.\n\n" + (err?.message || err));
-    }
+    } finally {setImporting(false);}
   }
 
   // --- Review Modal Handlers ---
@@ -328,18 +348,21 @@ export default function GalleryImporter({ showTitle = true }) {
             <div className="flex flex-col gap-2">
               <button
                 onClick={handleAutoGenerateAll}
+                disabled={importing}
                 className="w-full px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 font-medium"
               >
                 ✨ Auto-Generate Metadata for All
               </button>
               <button
                 onClick={handleSkipReview}
+                disabled={importing}
                 className="w-full px-4 py-2 bg-gray-100 text-gray-700 rounded hover:bg-gray-200"
               >
                 Skip — Import As-Is
               </button>
               <button
                 onClick={handleCancelReview}
+                disabled={importing}
                 className="w-full px-4 py-2 text-gray-500 hover:text-gray-700"
               >
                 Cancel
@@ -350,6 +373,7 @@ export default function GalleryImporter({ showTitle = true }) {
       )}
 
       {showTitle && <h1 className="text-2xl font-semibold mb-3">Image-Gallery Importer</h1>}
+      {Object.values(loadErrors).filter(Boolean).map((message,index)=><p key={index} role="alert" className="mb-3 text-red-700">{message}</p>)}
 
       {/* selectors with clear labels */}
       <div className="flex flex-wrap items-end gap-4 mb-3">
@@ -368,6 +392,7 @@ export default function GalleryImporter({ showTitle = true }) {
           <label htmlFor="import-from" className="text-xs opacity-70 mb-1">Import from:</label>
           <select
             id="import-from"
+            disabled={importing}
             className="border rounded-md px-2 py-1"
             value={sourcePath}
             onChange={(e) => setSourcePath(e.target.value)}
@@ -403,15 +428,15 @@ export default function GalleryImporter({ showTitle = true }) {
 
       {/* actions */}
       <div className="mb-3 flex flex-wrap items-center gap-2">
-        <button onClick={selectAllNew} className={`${btn} bg-white ${hover}`}>Select All (new only)</button>
-        <button onClick={deselectAll} className={`${btn} bg-white ${hover}`}>Deselect All</button>
+        <button onClick={selectAllNew} disabled={importing || sourceLoading || destLoading} className={`${btn} bg-white ${hover}`}>Select All (new only)</button>
+        <button onClick={deselectAll} disabled={importing} className={`${btn} bg-white ${hover}`}>Deselect All</button>
         <button
           onClick={importSelected}
-          disabled={!importableSelected}
+          disabled={!importableSelected || importing || sourceLoading || destLoading || Object.values(loadErrors).some(Boolean)}
           className={`${btn} ${importableSelected ? "bg-orange-100 border-orange-300 text-orange-900" : "bg-gray-100 border-gray-300 text-gray-400 cursor-not-allowed"} ${hover}`}
           title={importableSelected ? "Import selected images" : "Select at least one new image"}
         >
-          Import Selected
+          {importing ? "Importing…" : "Import Selected"}
         </button>
 
         {/* legend + counters */}

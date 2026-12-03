@@ -30,7 +30,7 @@ const masterData = extractGalleryData(masterRaw);
 const copyData = extractGalleryData(copyRaw);
 
 const copyMap = Object.fromEntries(copyData.map(img => [img.id, img]));
-const fields = ['srcXL', 'srcL', 'srcM', 'srcS', 'srcOriginal', 'src'];
+const fields = ['srcXL', 'srcX2', 'srcL', 'srcM', 'srcS', 'srcOriginal', 'src'];
 
 let updated = 0;
 let skipped = 0;

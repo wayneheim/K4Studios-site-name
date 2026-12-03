@@ -305,7 +305,7 @@ async function handlerImplementation(event, context) {
   const {
     NOTIFY_EMAIL,
     NOTIFY_EMAIL_PASS,
-    NOTIFY_TO,
+    LIKE_NOTIFY_TO = 'likes.k4studios@gmail.com',
     NOTIFY_FROM = 'K4 Like Notification',
   } = process.env;
 
@@ -373,7 +373,7 @@ async function handlerImplementation(event, context) {
 
     await transporter.sendMail({
       from: `"${NOTIFY_FROM}" <${NOTIFY_EMAIL}>`,
-      to: NOTIFY_TO || NOTIFY_EMAIL,
+      to: LIKE_NOTIFY_TO,
   subject: `❤️ K4 Image Liked${locationSummary ? ` – ${locationSummary}` : ''} – "${title}"`,
   text: `${locationSummary ? `Someone from ${locationSummary} just liked an image on K4 Studios.` : 'Someone just liked an image on K4 Studios.'}
 

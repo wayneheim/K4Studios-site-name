@@ -14,15 +14,30 @@ if (isProduction) await generateExpeditionSnapshots();
 const excludePatterns = isProduction ? ['src/pages/admin/**/*'] : [];
 const SMUGMUG_ASSET_ORIGIN = ['https://photos', 'smugmug', 'com'].join('.');
 const buildConcurrency = Number.parseInt(process.env.ASTRO_BUILD_CONCURRENCY || '', 10);
+// Git-ignored build snapshots still get watched by Vite. On Windows, watching
+// hundreds of thousands of temporary files can starve module loading for minutes.
+const devWatchIgnored = [
+  'tmp',
+  'tmp_old_build',
+  'local-backups',
+  'bks',
+  'Public - Copy',
+  '_archive',
+  '.cache',
+  'artifacts',
+  'dist',
+  '.wrangler',
+].map(directory => `${path.resolve(directory).replaceAll('\\', '/')}/**`);
 
 const smugMugAssetUrlPattern =
-  /https:\/\/photos\.smugmug\.com\/[^"'`\\\s),}]+\/(i-[A-Za-z0-9]+)\/[^"'`\\\s),}]+\/(S|M|L|XL|O|Ti)\/[^"'`\\\s),}]+/g;
+  /https:\/\/photos\.smugmug\.com\/[^"'`\\\s),}]+\/(i-[A-Za-z0-9]+)\/[^"'`\\\s),}]+\/(S|M|L|XL|X2|O|Ti)\/[^"'`\\\s),}]+/g;
 
 const sizeMap = {
   S: 's',
   M: 'm',
   L: 'l',
   XL: 'xl',
+  X2: 'l', // Captured X2 URLs are never published as X2 display sources.
   O: 'src',
   Ti: 's',
 };
@@ -39,7 +54,7 @@ function sanitizeSmugMugAssetUrls() {
       if (!code.includes(SMUGMUG_ASSET_ORIGIN)) return null;
 
       const sanitized = code.replace(smugMugAssetUrlPattern, (_url, imageId, size) => {
-        if (expeditionImageIds.has(imageId)) return _url;
+        if (expeditionImageIds.has(imageId) && size !== "X2") return _url;
         return `/img/${imageId}/${sizeMap[size] || 'm'}.jpg`;
       });
 
@@ -98,6 +113,9 @@ export default defineConfig({
     },
     server: {
       host: true,
+      watch: {
+        ignored: devWatchIgnored,
+      },
       // Keep Astro on the default dev port so Netlify Dev can proxy correctly.
       // (netlify.toml [dev].targetPort = 4321)
       port: 4321,

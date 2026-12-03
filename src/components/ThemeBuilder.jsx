@@ -90,6 +90,7 @@ function normalizeGalleryItem(raw) {
   if (raw.alt != null) out.alt = raw.alt;
   if (raw.src != null || raw.url != null) out.src = raw.src || raw.url;
   if (raw.srcXL != null) out.srcXL = raw.srcXL;
+  if (raw.srcX2 != null) out.srcX2 = raw.srcX2;
   if (raw.srcL != null) out.srcL = raw.srcL;
   if (raw.srcM != null) out.srcM = raw.srcM;
   if (raw.srcS != null) out.srcS = raw.srcS;

@@ -6,6 +6,12 @@
   #intro-section .gallery-landing-subtitle { text-align: center; }
 }
 
+@media (min-width: 768px) {
+  #gallery-content:has(#chapter-section.section-visible:not([data-tight-header])) + .gallery-footer-spacer {
+    height: 2.5rem;
+  }
+}
+
 .section-hidden {
   display: none !important;
   opacity: 0;

@@ -675,14 +675,6 @@ body.zoom-open #chapter-section.section-visible {
   z-index: 999999 !important;
 }
 
-/* Lift chapter column up on desktop – tied to w-full md:pl-8 */
-@media (min-width: 768px) {
-  .w-full.md\:pl-8 {
-    margin-top: -5rem;
-  }
-}
-
-
 /* Reusable card style with inner rule and subtle paper texture */
 .k4-card {
   position: relative;

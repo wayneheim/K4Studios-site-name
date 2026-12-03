@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { resolveR2Delivery } from "../src/images/r2-delivery.js";
+import {imageAssetLocation} from '../src/images/profiles.js';
 const checksum = "a".repeat(32),
   profile = "webp-s60-m50-v1",
   id = "i-test";
@@ -142,4 +143,17 @@ test('L promotion replaces a warm JPEG with WebP while legacy L.jpg falls back a
   assert.equal((await f.resolve('m','webp')).response.status,200);
   f.state.source.checksum='d'.repeat(32);
   assert.equal((await f.resolve('l','webp')).response.status,404,'freshness overrides warm WebP bytes');
+});
+
+test('named R2 assets serve clean bytes while JPG fallback retains the original same-size source URL',async()=>{
+  const f=setup();
+  const source=`https://photos.smugmug.com/Example/${id}/2/token/S/_HF26695-Edit-S.jpg`;
+  const location=imageAssetLocation(id,checksum,profile,'s',source);
+  f.state.source.urls.s=source;
+  f.state.active.assets.s={...f.state.active.assets.s,...location};
+  f.map.set(location.key,Buffer.from('named-source-WebP'));
+  const webp=await f.resolve('s','webp');
+  assert.equal(webp.response.status,200);assert.equal(await webp.response.text(),'named-source-WebP');
+  const jpeg=await f.resolve('s','jpg');
+  assert.equal(jpeg.response,null);assert.deepEqual(jpeg.sourceUrls,[source]);
 });
