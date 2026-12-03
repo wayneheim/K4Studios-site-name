@@ -1,0 +1,83 @@
+{
+  "publishedAt": "2026-12-03T19:19:19.187Z",
+  "revision": "240800547526209fe37e",
+  "previousRevision": "df70ea025e2092f62ea5",
+  "assetOrigin": "https://6b0f966f2599b6beef83eb08--k4studios.netlify.app",
+  "workerDeployed": false,
+  "schedulesChanged": false,
+  "netlifyDeploy": "6b11bc0b2fd9daf45ca1af88",
+  "siteCommit": "b2b8ca1c594408606b58e2aee7af74db2afc7dd1",
+  "cause": "Published Expedition HTML referenced relative hashed CSS/JS from a previous Netlify deployment. A later site build removed those assets from the current site URL.",
+  "repair": "Pin saved HTML and refresh templates to the immutable deployment that contains their assets. Future template compilation requires an immutable deployment origin; publication verifies referenced assets exist.",
+  "assetLifecycle": "The referenced Netlify deployment must remain retained while published templates use its assets.",
+  "savedHtmlPages": 22,
+  "referencedAssetsChecked": 14,
+  "localBuild": false,
+  "localhost": {
+    "4321": 200,
+    "8888": 200
+  },
+  "verified": {
+    "galleries": [
+      "echoes-of-the-west-2026",
+      "fiddlers-green-2026",
+      "obv-wild-west-2026"
+    ],
+    "gridLayout": true,
+    "realThumbnails": true,
+    "realLightboxPhotographs": true,
+    "orderingOpens": true,
+    "releasedLinks": true,
+    "pagination": true,
+    "index": true,
+    "missingAssetResponses": 0,
+    "browserErrors": 0
+  },
+  "cacheRepair": {
+    "url": "https://www.k4studios.com/expedition-graduations/obv-wild-west-2026.json",
+    "cause": "Cloudflare cached an earlier 404; the physical JSON file was present in the December 3 deployment.",
+    "purgedBy": "Wayne",
+    "credentials": "Existing Wrangler OAuth only; no production API token read"
+  },
+  "stagingHost": {
+    "rootAndEssay301Verified": true,
+    "expeditionEdgeBypassFound": true,
+    "sourceFix": "Netlify declaration header condition excludes k4studios.netlify.app from existing Edge Functions, allowing the CDN host redirect to run.",
+    "sourceFixRequiresNextNetlifyDeploy": true
+  },
+  "serving": {
+    "expeditionDelivery": "Saved HTML in R2 delivered by the existing Netlify Edge Function; no SSR render introduced.",
+    "expeditionCache": "Existing public, max-age=0, s-maxage=60, must-revalidate; unchanged.",
+    "freshness": "Existing automatic SmugMug refresh and browser revision checks preserved. New photographs do not require a site publish.",
+    "remainingSSR": [
+      {
+        "lane": "Admin (single standing live-data exception)",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cache": "Data Swapper origin sample: no-cache; certificates retain their existing source policy (no explicit source override).",
+        "measuredDailyBudget": null,
+        "budgetNote": "No complete-day measurement available. Manual Wayne-only lane; no new automatic calls. Origin Data Swapper check returned 200; production Cloudflare access policy returned 403."
+      },
+      {
+        "lane": "Transaction",
+        "routes": [
+          "/api/cart/quote"
+        ],
+        "cache": "Source: no-store; deployed route currently returns 410 with public,max-age=3600,must-revalidate.",
+        "expectedInvocationsPerDay": 0,
+        "reason": "No current client references; production checkout uses the commerce Worker."
+      }
+    ],
+    "addedRecurringInvocationsPerDay": {
+      "NetlifyServerless": 0,
+      "NetlifyEdge": 0,
+      "Cloudflare": 0
+    },
+    "existingMeters": "Existing Netlify Edge page-delivery requests and the existing Cloudflare refresh schedule remain separate and unchanged.",
+    "schedulesChanged": false
+  }
+}

@@ -1,4 +1,5 @@
 import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {parse,serializeOuter} from 'parse5';
+import { pinExpeditionAssets } from './lib/expedition-template-assets.mjs';
 const stage=process.argv[2]||'tmp/function-static-release/publish',snapshots=JSON.parse(fs.readFileSync('src/data/Other/Expeditions/gallerySnapshots.generated.json'));
 const sources=JSON.parse(fs.readFileSync('tmp/function-budget-remainder/expedition-sources.json'));
 function document(html){const root=parse(html,{sourceCodeLocationInfo:true}),nodes=[];function walk(n){n.attributes=Object.fromEntries((n.attrs||[]).map(a=>[a.name,a.value]));nodes.push(n);for(const child of n.childNodes||[])walk(child);}walk(root);return nodes;}
@@ -26,5 +27,8 @@ for(const source of sources){const gallery=snapshots.galleries[source.slug],page
 }
 const indexHTML=fs.readFileSync(path.join(stage,'dist/Other/Expeditions/index.html'),'utf8'),cards=document(indexHTML).filter(n=>has(n,'shoot-card'));
 const output={version:1,galleries,index:{html:replaceRanges(indexHTML,cards.map((card,index)=>[card,'{{INDEX_'+index+'}}'])),cards:cards.map(card=>outer(indexHTML,card))}};
-fs.writeFileSync('tmp/function-budget-remainder/expedition-templates.json',JSON.stringify(output));
-console.log(JSON.stringify({galleries:Object.keys(galleries).length,pages:Object.values(galleries).reduce((n,g)=>n+Object.keys(g.pages).length,0),bytes:Buffer.byteLength(JSON.stringify(output))}));
+const assetOrigin=process.env.DEPLOY_URL||process.argv.find(argument=>argument.startsWith('--asset-origin='))?.slice('--asset-origin='.length);
+assert.ok(assetOrigin,'Saved Expedition templates require DEPLOY_URL or --asset-origin=<immutable Netlify deployment URL>.');
+const compiled=pinExpeditionAssets(output,assetOrigin);
+fs.writeFileSync('tmp/function-budget-remainder/expedition-templates.json',JSON.stringify(compiled));
+console.log(JSON.stringify({galleries:Object.keys(galleries).length,pages:Object.values(galleries).reduce((n,g)=>n+Object.keys(g.pages).length,0),bytes:Buffer.byteLength(JSON.stringify(compiled)),assetOrigin}));

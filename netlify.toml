@@ -856,22 +856,27 @@ force = true
 [[edge_functions]]
   function = "smart-404-edge"
   path = "/Galleries/*"
+  header = { host = '^(?!k4studios\.netlify\.app(?::[0-9]+)?$).+' }
 
 [[edge_functions]]
   function = "smart-404-edge"
   path = "/galleries/*"
+  header = { host = '^(?!k4studios\.netlify\.app(?::[0-9]+)?$).+' }
 
 [[edge_functions]]
   function = "smart-404-edge"
   path = "/Other/*"
+  header = { host = '^(?!k4studios\.netlify\.app(?::[0-9]+)?$).+' }
 
 [[edge_functions]]
   function = "smart-404-edge"
   path = "/Photography-Galleries/*"
+  header = { host = '^(?!k4studios\.netlify\.app(?::[0-9]+)?$).+' }
 
 [[edge_functions]]
   function = "smart-404-edge"
   path = "/internal/merchant-sketch*"
+  header = { host = '^(?!k4studios\.netlify\.app(?::[0-9]+)?$).+' }
 
 # TEMPORARILY DISABLED - testing SSR breakage
 # [[edge_functions]]

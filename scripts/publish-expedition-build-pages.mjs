@@ -29,9 +29,16 @@ if(!process.argv.includes('--publish')){
   objects.push({key:'Other/Expeditions/index.html',body:renderIndex(templates.index,galleries,revision),type:'text/html; charset=utf-8'});
   for(const object of objects.filter(object=>object.type.startsWith('text/html'))){
     assert.ok(object.body.includes('/images/26water.png'),'Watermark missing from '+object.key);
+    assert.ok(!/(?<![\w:/.\-])\/_astro\//.test(object.body),'Compile templates with an immutable asset origin before publishing: '+object.key);
     for(const match of object.body.matchAll(/(?:src|href|component-url)="(\/_astro\/[^"?]+)(?:\?[^" ]*)?"/g))assert.ok(fs.existsSync(path.join(root,'dist',match[1])),'Missing built asset: '+match[1]);
     const file=path.join(folder,'pages',object.key);fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,object.body);
   }
+  const assets=new Set(objects.flatMap(object=>[...object.body.matchAll(/(?:src|href|component-url|renderer-url)="(https:\/\/[^" ]+\/_astro\/[^" ]+)"/g)].map(match=>match[1])));
+  await Promise.all([...assets].map(async url=>{
+    const response=await fetch(url,{method:'HEAD',signal:AbortSignal.timeout(20000)});
+    assert.equal(response.status,200,'Published template asset is missing: '+url);
+    assert.match(response.headers.get('content-type')||'',/css|javascript/,'Template asset has an unexpected response: '+url);
+  }));
   const next={revision,contentHash,pages:Object.fromEntries(galleries.map(g=>[g.slug,Math.max(1,Math.ceil(g.images.length/24))])),galleries:Object.fromEntries(galleries.map(g=>[g.slug,revision])),publishedAt:new Date().toISOString()};
   fs.writeFileSync(preparedFile,JSON.stringify({before,next,objects,templates}));
   console.log(JSON.stringify({prepared:true,revision,previousRevision:before.revision,galleries:galleries.length,htmlPages:objects.filter(o=>o.type.startsWith('text/html')).length,photoFilesDownloaded:0}));
