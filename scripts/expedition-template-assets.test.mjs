@@ -28,7 +28,7 @@ test('only immutable deployment origins are accepted', () => {
   }
 });
 
-test('CDN host redirects run before the existing cached Edge Functions without a Host-header predicate', () => {
+test('the existing cached Edge Functions retain the CDN host redirects without a Host-header predicate', () => {
   const config = toml.parse(fs.readFileSync('netlify.toml', 'utf8'));
   const routes = config.edge_functions.filter(route => route.function === 'smart-404-edge');
   assert.equal(routes.length, 5);

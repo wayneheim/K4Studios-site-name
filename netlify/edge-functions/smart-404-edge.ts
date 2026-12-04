@@ -211,6 +211,16 @@ function pickCanonicalGalleryPath(requestedPath: string, candidates: string[]): 
 
 async function smart404Edge(request: Request, context: { next: () => Promise<Response> }) {
   const url = new URL(request.url);
+  // A matching Edge Function can shadow the CDN's host redirect. Enforce the
+  // same canonical host here without excluding production from this handler.
+  if (url.hostname === 'k4studios.netlify.app') {
+    url.protocol = 'https:';
+    url.host = 'www.k4studios.com';
+    return new Response(null, {status:301, headers:{
+      Location:url.href,
+      'Cache-Control':'public, max-age=86400',
+    }});
+  }
   const pathname = normalizePath(url.pathname);
   // Netlify Dev must preview the current Astro source and its local assets.
   // Published snapshots reference immutable production bundles, whose CORS
@@ -350,9 +360,8 @@ async function smart404Edge(request: Request, context: { next: () => Promise<Res
   }
 }
 
-// Cached Edge Functions execute after CDN redirects, so the staging host can
-// redirect without invoking this handler. Preserve query-specific gallery and
-// pagination responses; retain every response's existing Cache-Control policy.
+// Preserve query-specific gallery and pagination responses while retaining
+// every response's Cache-Control policy.
 export default async function(request: Request, context: { next: () => Promise<Response> }) {
   const result = await smart404Edge(request, context);
   if (!(result instanceof Response)) return result;
