@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-03",
+  "site": "https://www.k4studios.com",
+  "commit": "46e73ee9fe22df5a90cd2b72279a8f88b48ebc49",
+  "deployId": "6b12371654b5eecacc54e4ee",
+  "localBuild": false,
+  "servingInventory": {
+    "public": {
+      "newSSRRoutes": [],
+      "netlifyServerlessInvocationsPerDayAdded": 0,
+      "expeditions": {
+        "delivery": "Saved HTML in R2 delivered by the existing Netlify Edge Function; this is not static CDN HTML.",
+        "cacheControl": "public, max-age=0, s-maxage=60, must-revalidate",
+        "queryCacheVariation": "All query parameters",
+        "expectedNetlifyEdgeInvocationsPerDay": "Traffic and cache-miss dependent; not measured in this release.",
+        "cloudflareRefresh": "Existing five-minute cron: 12 executions/hour * 24 hours = 288 Cloudflare Worker executions/day before retries. No schedule or registration change.",
+        "freshness": "New SmugMug images continue to appear through the existing refresh publisher without a site build; active polling and delivery caches still apply.",
+        "immutableAssetsOrigin": "https://6b122e6af77c67d95da74245--k4studios.netlify.app",
+        "savedHTMLRevision": "82f0a56f9e623fd2a584"
+      },
+      "newStory": {
+        "route": "/Other/Show/Narrative-Western-Art-V1",
+        "delivery": "Physical build-generated HTML served by the CDN",
+        "netlifyFunctionInvocationsPerDay": 0
+      },
+      "stagingRedirect": {
+        "routes": "Existing smart-404-edge paths on k4studios.netlify.app, plus the existing whole-host CDN rules",
+        "response": "301 to www.k4studios.com, preserving path and query",
+        "cacheControl": "public, max-age=86400",
+        "newFunction": false,
+        "expectedNetlifyServerlessInvocationsPerDay": 0,
+        "expectedNetlifyEdgeInvocationsPerDay": "Traffic/cache-miss dependent on paths already matched by the existing function; not measured."
+      }
+    },
+    "remainingSSR": [
+      {
+        "lane": "Admin: existing standing budgeted exception",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cachePolicy": "SSR, cache: no-cache (Data Swapper and certificate responses observed on the prior deployment). Existing admin live-data exception unchanged.",
+        "measuredDailyInvocations": null,
+        "measurementNote": "No current daily usage measurement was available. These routes retain their existing Wayne-only usage; no new admin route was added.",
+        "expectedDailyInvocations": "Existing Wayne-only use; no new admin endpoint or activity schedule. A measured daily count was unavailable."
+      },
+      {
+        "lane": "Existing retired cart validation endpoint",
+        "routes": [
+          "/api/cart/quote"
+        ],
+        "cachePolicy": "SSR source: no-store; public request is retired by existing /api/* CDN 410 rule.",
+        "expectedInvocationsPerDay": 0,
+        "observedPublicCachePolicy": "Existing CDN 410 response: public, max-age=3600, must-revalidate; no SSR invocation."
+      }
+    ],
+    "platformDeltas": {
+      "netlifyServerless": 0,
+      "netlifyEdge": "Existing function retained; cache-enabled delivery permits cache hits to avoid executions.",
+      "cloudflareWorkers": 0
+    },
+    "otherPublicPages": "Existing physical build-generated HTML/data and CDN 404 behavior retained.",
+    "reference": "https://docs.netlify.com/build/edge-functions/optional-configuration/"
+  },
+  "tests": {
+    "targetedDeletionImportAndTemplateTests": 38,
+    "followUpRoutingAndTemplateTests": 6,
+    "failures": 0
+  },
+  "publishedAt": "2026-12-04T03:52:04.553Z",
+  "state": "ready",
+  "productionVerification": {
+    "checkedAt": "2026-12-04T03:53:47.478Z",
+    "passed": true,
+    "revision": "82f0a56f9e623fd2a584",
+    "rows": [
+      {
+        "slug": "echoes-of-the-west-2026",
+        "revision": "82f0a56f9e623fd2a584",
+        "realThumbnail": true,
+        "realLightbox": true,
+        "orderOpens": true,
+        "styles": {
+          "font": "Glegoo, serif",
+          "fontLoaded": true,
+          "border": "4px",
+          "color": "rgb(164, 74, 63)",
+          "radius": "8px",
+          "page": "rgb(164, 74, 63)",
+          "cards": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "released": 23
+        },
+        "label": {
+          "text": "Pre-release Image",
+          "weight": "700",
+          "size": "24px",
+          "spacing": "36px",
+          "oneLine": true,
+          "alignment": "center",
+          "like": "center"
+        }
+      },
+      {
+        "slug": "fiddlers-green-2026",
+        "revision": "82f0a56f9e623fd2a584",
+        "realThumbnail": true,
+        "realLightbox": true,
+        "orderOpens": true,
+        "styles": {
+          "font": "Glegoo, serif",
+          "fontLoaded": true,
+          "border": "4px",
+          "color": "rgb(164, 74, 63)",
+          "radius": "8px",
+          "page": "rgb(164, 74, 63)",
+          "cards": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "released": 17
+        },
+        "label": {
+          "text": "Pre-release Image",
+          "weight": "700",
+          "size": "24px",
+          "spacing": "36px",
+          "oneLine": true,
+          "alignment": "center",
+          "like": "center"
+        }
+      },
+      {
+        "slug": "obv-wild-west-2026",
+        "revision": "82f0a56f9e623fd2a584",
+        "realThumbnail": true,
+        "realLightbox": true,
+        "orderOpens": true,
+        "styles": {
+          "font": "Glegoo, serif",
+          "fontLoaded": true,
+          "border": "4px",
+          "color": "rgb(164, 74, 63)",
+          "radius": "8px",
+          "page": "rgb(164, 74, 63)",
+          "cards": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "released": 12
+        },
+        "label": {
+          "text": "Pre-release Image",
+          "weight": "700",
+          "size": "24px",
+          "spacing": "36px",
+          "oneLine": true,
+          "alignment": "center",
+          "like": "center"
+        }
+      }
+    ],
+    "clickedNavigation": [
+      {
+        "slug": "echoes-of-the-west-2026",
+        "numberPage": 2,
+        "nextPage": 3,
+        "previousPage": 2,
+        "distinctImages": true
+      },
+      {
+        "slug": "fiddlers-green-2026",
+        "numberPage": 2,
+        "nextPage": 3,
+        "previousPage": 2,
+        "distinctImages": true
+      },
+      {
+        "slug": "obv-wild-west-2026",
+        "numberPage": 2,
+        "nextPage": 3,
+        "previousPage": 2,
+        "distinctImages": true
+      }
+    ],
+    "pagination": [
+      {
+        "path": "/Other/Expeditions/obv-wild-west-2026?page=2",
+        "current": "2",
+        "firstId": "G97JJGZ"
+      },
+      {
+        "path": "/Other/Expeditions/obv-wild-west-2026?page=1",
+        "current": "1",
+        "firstId": "MTnkbbW"
+      },
+      {
+        "path": "/Other/Expeditions/obv-wild-west-2026/pages/5",
+        "current": "5",
+        "firstId": "6wdPMth"
+      }
+    ],
+    "index": true,
+    "browserErrors": [],
+    "missingAssets": []
+  },
+  "routingVerification": {
+    "checkedAt": "2026-12-04T03:53:40.921Z",
+    "passed": true,
+    "rows": [
+      {
+        "host": "https://k4studios.netlify.app",
+        "path": "/",
+        "status": 301,
+        "location": "https://www.k4studios.com/",
+        "cache": "public,max-age=3600,must-revalidate"
+      },
+      {
+        "host": "https://www.k4studios.com",
+        "path": "/",
+        "status": 200,
+        "location": null,
+        "cache": "public,max-age=3600,must-revalidate"
+      },
+      {
+        "host": "https://k4studios.netlify.app",
+        "path": "/Other/Expeditions/fiddlers-green-2026?page=2",
+        "status": 301,
+        "location": "https://www.k4studios.com/Other/Expeditions/fiddlers-green-2026?page=2",
+        "cache": "public,max-age=86400"
+      },
+      {
+        "host": "https://www.k4studios.com",
+        "path": "/Other/Expeditions/fiddlers-green-2026?page=2",
+        "status": 200,
+        "location": null,
+        "cache": "public,max-age=0,s-maxage=60,must-revalidate"
+      },
+      {
+        "host": "https://k4studios.netlify.app",
+        "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "status": 301,
+        "location": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "cache": "public,max-age=86400"
+      },
+      {
+        "host": "https://www.k4studios.com",
+        "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "status": 200,
+        "location": null,
+        "cache": "public,max-age=3600,must-revalidate"
+      },
+      {
+        "path": "/Other/Show/Narrative-Western-Art-V1",
+        "status": 200,
+        "location": null
+      },
+      {
+        "path": "/Other/Stories/Narrative-Western-Art-V1",
+        "status": 301,
+        "location": "/Other/Show/Narrative-Western-Art-V1"
+      },
+      {
+        "localhost": 4321,
+        "status": 200
+      },
+      {
+        "localhost": 8888,
+        "status": 200
+      }
+    ]
+  }
+}
