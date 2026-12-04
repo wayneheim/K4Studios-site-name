@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef, useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { SquareChevronLeft, SquareChevronRight, ShoppingCart, Notebook, MonitorPlay, Volume2, VolumeX, Mail, House } from "lucide-react";
+import { resolvePictureShowMode } from "../utils/pictureShowMode.js";
 import "./ScrollFlipZoomStyles.css";
 import "../styles/global.css";
 import EngrainedOrderModal from "./EngrainedOrderModal.jsx";
@@ -140,7 +141,10 @@ const usesEngrainedOrderModal = (image, basePath = "") => {
   return canonicalBasePath === ENGRAINED_BASE_PATH;
 };
 
-export default function PictureShowBase({ rawData = [], basePath = "", titleBase = "", globalAudioSrc = "", globalAudioMode = "score", presentationMode = false, showFooter = null, introMeta = {}, outroMeta = {} }) {
+export default function PictureShowBase({ rawData = [], basePath = "", titleBase = "", globalAudioSrc = "", globalAudioMode = "score", presentationMode: legacyPresentationMode = false, showMode, showFooter = null, introMeta = {}, outroMeta = {} }) {
+  const resolvedShowMode = resolvePictureShowMode({ showMode, presentationMode: legacyPresentationMode });
+  const presentationMode = resolvedShowMode !== 'standard';
+  const isCommercialNarration = resolvedShowMode === 'commercial-narration';
   // Detect if this is a story (has audio or intro metadata) vs gallery (neither)
   const isStory = useMemo(() => {
     return Boolean(globalAudioSrc) || Object.keys(introMeta).length > 0 || Object.keys(outroMeta).length > 0;
@@ -927,7 +931,7 @@ const isSpeechActive = () => {
   const notesPanelH = false;
   const progressNavH = false;
   const storyTextH = presentationMode;
-  const footerH = showFooter === true ? false : presentationMode;
+  const footerH = isCommercialNarration || showFooter === true ? false : presentationMode;
   const introTitleClassName = presentationMode ? "font-semibold mb-2 text-5xl sm:text-6xl" : "font-semibold mb-1 text-3xl";
   const introLabelClassName = presentationMode ? "text-3xl sm:text-4xl block text-[#85644b]" : "text-xl block  text-[#85644b]";
   const introStoryClassName = presentationMode ? "italic text-lg sm:text-2xl leading-relaxed text-gray-700 mb-5" : "italic text-sm leading-relaxed text-gray-700 mb-4";
@@ -937,15 +941,15 @@ const isSpeechActive = () => {
   return (
     <>
     <div
-  className="picture-show-content min-h-screen bg-white text-black font-serif px-4 sm:px-4 md:px-8 lg:px-12 pt-1 sm:pt-2 md:pt-8 pb-8 overflow-visible"
-  style={{ fontFamily: "Glegoo, serif", boxSizing: 'border-box' }}
+  className={`picture-show-content min-h-screen bg-white text-black font-serif px-4 sm:px-4 md:px-8 lg:px-12 pt-1 sm:pt-2 md:pt-8 pb-8 overflow-visible ${isCommercialNarration ? 'flex flex-col' : ''}`}
+  style={{ fontFamily: "Glegoo, serif", boxSizing: 'border-box', ...(isCommercialNarration ? {minHeight:'100svh'} : {}) }}
 >
         <link
           href="https://fonts.googleapis.com/css2?family=Glegoo:ital,wght@0,400;0,700;1,400&display=swap"
           rel="stylesheet"
         />
 
-  <div className="relative max-w-6xl mx-auto flex flex-col items-center overflow-visible">
+  <div className={`relative max-w-6xl mx-auto flex flex-col items-center overflow-visible ${isCommercialNarration ? 'w-full' : ''}`}>
           <AnimatePresence mode="wait">
             {isEndOfStory ? (
               // ===================== CLOSING PAGE =====================
@@ -1295,7 +1299,7 @@ const isSpeechActive = () => {
                           })()}
                         </h1>
                         {currentImage?.story && (
-                          <p className={introStoryClassName}>
+                          <p className={`${introStoryClassName} ${isCommercialNarration ? 'whitespace-pre-line' : ''}`}>
                             {currentImage.story}
                           </p>
                         )}
@@ -1741,18 +1745,18 @@ const isSpeechActive = () => {
         {/* Footer */}
         {!footerH && (
         <footer
-          className="bg-[#fff] font-serif text-center pb-16 w-full mt-12"
+          className={`bg-[#fff] font-serif text-center pb-16 w-full ${isCommercialNarration ? 'mt-auto pt-12' : 'mt-12'}`}
           style={{ fontFamily: "'Glegoo', serif" }}
           aria-label="Site footer"
         >
           <div className="mx-auto max-w-xl px-4 pt-8 pb-4 footer-fade" aria-label="Footer controls and info">
             {/* 🔗 Share Drawer */}
-            <div className="pb-4">
+            {!isCommercialNarration && <div className="pb-4">
               <ShareDrawer
                 imageUrl={filteredData?.[0] ? getSemanticImageUrl(filteredData[0], { galleryPath: filteredData[0].galleryPath || filteredData[0].galleryUrl }, 'l') : undefined}
                 pageTitle="Story Complete - Wayne Heim"
               />
-            </div>
+            </div>}
 
             {/* 🌐 Social Icons */}
             <div className="flex justify-center gap-5 mb-3">

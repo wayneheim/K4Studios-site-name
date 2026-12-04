@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
+import { resolvePictureShowMode } from "../utils/pictureShowMode.js";
 
 // Global audio ref for single-track playback
 let globalAudioRef = null;
@@ -325,6 +326,7 @@ const structuredDataJSON = getStructuredData({
     globalAudioSrc={storyMeta.globalAudioSrc || ""}
     globalAudioMode={storyMeta.globalAudioMode || "score"}
     presentationMode={storyMeta.presentationMode === true}
+    showMode={storyMeta.showMode}
     introMeta={storyMeta.introMeta || {}}
     outroMeta={storyMeta.outroMeta || {}}
   />
@@ -1136,19 +1138,28 @@ export default function PictureShowStoryBuilder() {
               background: "#faf8f4",
             }}
           >
-            <h4 style={{ fontWeight: 700, marginBottom: 6 }}>Presentation Mode</h4>
-            <label style={{ display: "block", marginBottom: 6 }}>
-              <input
-                type="checkbox"
-                checked={showMeta.presentationMode === true}
-                onChange={(e) =>
-                  setShowMeta((m) => ({ ...m, presentationMode: e.target.checked }))
-                }
-              />{" "}
-              Use streamlined booth walkthrough mode for this show
+            <label htmlFor="picture-show-mode" style={{ display: "block", fontWeight: 700, marginBottom: 6 }}>
+              Presentation mode
             </label>
-            <div style={{ fontSize: 12, opacity: 0.7 }}>
-              Hides the extra story controls and shows a scrollable preview strip at the bottom of each page.
+            <select
+              id="picture-show-mode"
+              value={resolvePictureShowMode(showMeta)}
+              onChange={(e) => {
+                const showMode = e.target.value;
+                setShowMeta((m) => ({ ...m, showMode, presentationMode: showMode !== 'standard' }));
+              }}
+              style={{ width: "100%", padding: "8px 10px", border: "1px solid #d2c4b5", borderRadius: 6 }}
+            >
+              <option value="standard">Standard story</option>
+              <option value="booth">Booth walkthrough</option>
+              <option value="commercial-narration">Commercial narration</option>
+            </select>
+            <div style={{ fontSize: 14, opacity: 0.8, marginTop: 6 }}>
+              {resolvePictureShowMode(showMeta) === 'standard'
+                ? 'Full story controls and the site footer.'
+                : resolvePictureShowMode(showMeta) === 'commercial-narration'
+                  ? 'Streamlined narration with a preview strip and branded footer. The share button is hidden.'
+                  : 'Streamlined booth walkthrough with a preview strip and no footer.'}
             </div>
           </div>
 

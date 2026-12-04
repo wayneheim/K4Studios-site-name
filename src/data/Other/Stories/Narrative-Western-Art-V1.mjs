@@ -2,17 +2,18 @@
 export const storyMeta = {
   "showTitle": "Narrative Western Art - V1",
   "prologueTitle": "Prologue:",
-  "openingParagraph": "Stories and art that ask more than just admiration. These are moments caught mid-telling — a sales pitch half-delivered, a telegram that stops mid-word, a choice not yet made. Nothing here is finished. That's your job.",
+  "openingParagraph": "Stories and art that ask more than just admiration. \n\nThis is Narrative Western Art, Volume 1 \nThe book, come alive. Every picture in these pages began as a moment caught mid-telling.\n\nA sales pitch half-delivered, a telegram that stops mid-word, a choice not yet made. In print they wait for you on the page. \n\nHere, they speak. Nothing in the book, or here, is finished. That's your job.",
   "description": "The book, alive: all 24 stories from Narrative Western Art - Volume 1 by Wayne Heim as a narrated picture show — painterly Western photographs, each an interrupted moment the viewer finishes.",
   "keywords": "Narrative Western Art, Wayne Heim, K4 Studios, painterly photography, Western art, One-Image Movie, Western stories, American West, frontier, cowboys",
   "alt": "Narrative Western Art - Volume 1 by Wayne Heim: a narrated picture show of the book's 24 painterly Western photographs and their stories",
-  "closingText": "Every photograph carries a fragment of the past — thank you for walking through this story. Continue exploring the gallery below.",
+  "closingText": "That's the show — the stories of Narrative Western Art, Volume 1, the book come alive. The book holds them in print; here, they speak. And none of them has to end here. Clicking each image will take you to the full chapter view where you can explore, read, and find out more about each image and/or how to purchase prints. Thank you for stepping inside.",
   "presentationMode": true,
+  "showMode": "commercial-narration",
   "showWatermark": false,
   "watermarkText": "© Wayne Heim",
   "copyrightName": "Wayne Heim",
   "copyrightYear": "2026",
-  "savedAt": "2026-12-04T02:53:40.062Z",
+  "savedAt": "2026-12-04T04:36:15.174Z",
   "introMeta": {
     "introText": "K4 Studios presents the Fine Art Photography of Wayne Heim.",
     "showTitle": "Narrative Western Art - V1",
@@ -45,7 +46,7 @@ export const storyData = [
     "src3": "/images/K4-Stories-logo3b.gif",
     "visibility": "ghost",
     "sortOrder": -1,
-    "story": "Stories and art that ask more than just admiration. These are moments caught mid-telling — a sales pitch half-delivered, a telegram that stops mid-word, a choice not yet made. Nothing here is finished. That's your job.",
+    "story": "Stories and art that ask more than just admiration. \n\nThis is Narrative Western Art, Volume 1 \nThe book, come alive. Every picture in these pages began as a moment caught mid-telling.\n\nA sales pitch half-delivered, a telegram that stops mid-word, a choice not yet made. In print they wait for you on the page. \n\nHere, they speak. Nothing in the book, or here, is finished. That's your job.",
     "galleries": [
       "System / Ghost Intro"
     ],
@@ -1118,7 +1119,7 @@ export const storyData = [
     "sortOrder": 22,
     "first_seen": "2026-12-01",
     "contentSource": "human",
-    "audioSrc": "https://media.k4studios.com/StoryShows/Narrative-Western-Art-V1/dawn-narration-grandma-rachel.mp3",
+    "audioSrc": "https://media.k4studios.com/StoryShows/Narrative-Western-Art-V1/dawn-narration-grandma-rachel-v2.mp3",
     "audioLocal": "",
     "audioFile": {}
   },

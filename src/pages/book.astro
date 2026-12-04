@@ -1,114 +1,170 @@
 ---
 export const prerender = true;
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import LandingHeader from "@/components/Landing-Header.jsx";
-import SiteFooter from "@/components/Footer.astro";
-import CornerstoneCollectionNav from "@/components/blog/CornerstoneCollectionNav.astro";
 import "@/styles/global.css";
 
+const pageTitle = "Narrative Western Art — The Book, Come Alive | K4 Studios";
+const pageDescription = "The companion Picture Show to Wayne Heim's Narrative Western Art, Volume 1 — the book's stories, narrated. Scan, watch, step inside.";
+const coverAlt = "Narrative Western Art, Volume 1 by Wayne Heim — the printed book";
+const blurbUrl = "https://www.blurb.com/b/13114693-narrative-western-art-volume-1";
+const showUrl = "/Other/Show/Narrative-Western-Art-V1";
 const meta = {
-  seoTitle: "STORY — The Story Continues | Wayne Heim",
-  seoDescription: "Step back inside the moments, explore the artwork, and discover more of the journey with Wayne Heim and K4 Studios.",
+  seoTitle: pageTitle,
+  preserveTitleExact: true,
+  preserveTitleDashes: true,
+  seoDescription: pageDescription,
+  completeDescription: pageDescription,
+  ogDescription: pageDescription,
+  twitterTitle: pageTitle,
+  twitterDescription: pageDescription,
   canonicalUrl: "https://www.k4studios.com/book",
-  robots: "noindex, follow",
+  ogImage: "/images/narrative-western-art-volume-1-book.webp",
+  ogImageAlt: coverAlt,
+  ogImageWidth: 632,
+  ogImageHeight: 535,
+  robots: "index, follow",
 };
 ---
 
-<BaseLayout title={meta.seoTitle} meta={meta} disableAutoBreadcrumbs={true}>
-  <main class="book-page">
-    <div class="drawer-mode">
-      <LandingHeader client:load breadcrumb="STORY" />
-    </div>
-    <section class="book-context" aria-labelledby="book-title">
-      <h1 id="book-title">STORY</h1>
-      <div class="book-rule" aria-hidden="true"></div>
-      <p class="book-themes">Weight · Cost · Sacrifice · Endurance</p>
-      <p class="book-people">The cook · The rider · The mother · The one who stood watch</p>
-      <p class="book-witness">Seen · Heard · Felt · Carried</p>
-      <p class="book-dedication">the names no one wrote down</p>
-    </section>
+<BaseLayout title={pageTitle} meta={meta} disableAutoBreadcrumbs={true}>
+  <main class="book-page" aria-labelledby="book-title">
+    <a class="book-cover-link" href={blurbUrl}>
+      <img
+        class="book-cover"
+        src="/images/narrative-western-art-volume-1-book.webp"
+        alt={coverAlt}
+        width="632"
+        height="535"
+        loading="eager"
+        decoding="async"
+        fetchpriority="high"
+      />
+    </a>
 
-    <div class="book-collections">
-      <CornerstoneCollectionNav focusKey="western-narrative-color" />
-    </div>
+    <h1 id="book-title">The Book, Come Alive</h1>
+    <p class="book-copy">Stories and art that ask more than just admiration. You're holding Narrative Western Art, Volume 1 — in print, its stories wait on the page. The Picture Show lets them speak: the book's pictures, narrated one at a time, in book order. Nothing in the book, or here, is finished. That's your job.</p>
 
-    <SiteFooter title="STORY | The Story Continues" />
+    <a class="book-watch" href={showUrl}>Watch the Picture Show</a>
+
+    <p class="book-purchase">
+      <span>Don't have the book yet?</span>
+      <a href={blurbUrl}>View the book on Blurb</a>
+    </p>
   </main>
 </BaseLayout>
 
 <style>
   .book-page {
+    box-sizing: border-box;
+    display: flex;
     min-height: 100svh;
-    padding-bottom: 1rem;
+    flex-direction: column;
+    align-items: center;
+    padding: clamp(1.25rem, 4vh, 2.75rem) 1.25rem 2rem;
     background: #fff;
-    color: #602e13;
+    color: #342b25;
     font-family: "Glegoo", Georgia, serif;
     text-align: center;
   }
 
-  .book-context {
-    max-width: 46rem;
-    margin: 0 auto;
-    padding: clamp(3.5rem, 9vh, 6rem) 1.25rem 0;
+  .book-cover-link {
+    display: block;
+    width: min(18.5rem, 78vw);
+    max-width: 100%;
+    margin-bottom: 1.6rem;
+    cursor: pointer;
+    transition: transform 180ms ease, opacity 180ms ease;
   }
 
-  .book-page :global(.landing-header .rhs:has(.nav-bar.open)) {
-    z-index: 20;
+  .book-cover {
+    display: block;
+    width: 100%;
+    height: auto;
   }
 
   h1 {
-    margin: 0;
-    font-size: clamp(4rem, 12vw, 6.25rem);
+    margin: 0 0 1rem;
+    color: #602e13;
+    font-size: clamp(1.6rem, 5.5vw, 2.35rem);
     font-weight: 700;
-    line-height: 1.1;
-    letter-spacing: 0.025em;
+    line-height: 1.35;
+    text-wrap: balance;
   }
 
-  .book-rule {
-    width: 12rem;
-    max-width: 48%;
-    height: 1px;
-    margin: 1.6rem auto 1.75rem;
-    background: #c9bca8;
+  .book-copy {
+    max-width: 38rem;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.85;
+    text-wrap: pretty;
   }
 
-  .book-themes,
-  .book-people,
-  .book-witness {
-    margin: 0.9rem 0;
-    color: #82634b;
-    text-transform: uppercase;
-    line-height: 1.9;
+  .book-watch {
+    box-sizing: border-box;
+    display: inline-flex;
+    min-height: 3.5rem;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    margin-top: 1.75rem;
+    padding: 0.9rem 1.6rem;
+    border: 1px solid #8a3d2b;
+    border-radius: 0.5rem;
+    background: #8a3d2b;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration: none;
+    transition: background-color 180ms ease;
   }
 
-  .book-themes,
-  .book-witness {
+  .book-purchase {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem 0.6rem;
+    width: min(100%, 34rem);
+    margin: 1.75rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px solid #dfd5cb;
+    color: #746556;
     font-size: 0.875rem;
-    letter-spacing: 0.2em;
+    line-height: 1.75;
   }
 
-  .book-people {
-    font-size: 0.875rem;
-    letter-spacing: 0.035em;
+  .book-purchase a {
+    color: #773a26;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
 
-  .book-dedication {
-    margin: 1.1rem 0 0;
-    font-size: 0.9375rem;
-    line-height: 1.8;
-    color: #7c6d5c;
+  a:focus-visible {
+    outline: 3px solid #a44a3f;
+    outline-offset: 5px;
   }
 
-  .book-collections {
-    width: calc(100% - 2.5rem);
-    max-width: 1200px;
-    margin: 3.5rem auto 2rem;
+  @media (hover: hover) {
+    .book-cover-link:hover {
+      opacity: 0.94;
+      transform: translateY(-2px);
+    }
+
+    .book-watch:hover {
+      background: #6e2e20;
+    }
+
+    .book-purchase a:hover {
+      color: #a44a3f;
+    }
   }
 
-  @media (max-width: 540px) {
-    .book-themes,
-    .book-witness { letter-spacing: 0.1em; }
-    .book-people { max-width: 20rem; margin-inline: auto; }
-    .book-collections { width: calc(100% - 1.5rem); margin-top: 2.5rem; }
+  @media (max-width: 420px) {
+    .book-watch { width: 100%; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .book-cover-link,
+    .book-watch { transition: none; }
   }
 </style>
