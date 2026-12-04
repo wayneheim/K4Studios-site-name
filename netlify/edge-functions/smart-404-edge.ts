@@ -212,6 +212,10 @@ function pickCanonicalGalleryPath(requestedPath: string, candidates: string[]): 
 export default async function smart404Edge(request: Request, context: { next: () => Promise<Response> }) {
   const url = new URL(request.url);
   const pathname = normalizePath(url.pathname);
+  // Netlify Dev must preview the current Astro source and its local assets.
+  // Published snapshots reference immutable production bundles, whose CORS
+  // policy and contents are not suitable for localhost development.
+  const useLiveExpeditionSnapshots = !['localhost', '127.0.0.1', '[::1]'].includes(url.hostname);
   if (pathname.startsWith('/internal/merchant-sketch')) {
     return new Response('Gone', {status:410, headers:{'X-Robots-Tag':'noindex'}});
   }
@@ -234,14 +238,14 @@ export default async function smart404Edge(request: Request, context: { next: ()
     return Response.redirect(target, 301);
   }
 
-  if (pathname === '/Other/Expeditions/revision.json' || pathname === '/Other/Expeditions/status.json') {
+  if (useLiveExpeditionSnapshots && (pathname === '/Other/Expeditions/revision.json' || pathname === '/Other/Expeditions/status.json')) {
     const response=await expeditionSnapshotResponse(pathname.split('/').at(-1)!);
     return response||new Response('Temporarily unavailable',{status:503,headers:{'Cache-Control':'no-store'}});
   }
   const livePath = pathname.match(/^\/Other\/Expeditions(?:\/([^/]+)(?:\/pages\/(\d+))?)?$/);
   // New conversions remain on saved build HTML until refresh integration is
   // separately approved. Show their cards on the saved index as well.
-  if (livePath && !['echoes-api-test'].includes(livePath[1])
+  if (useLiveExpeditionSnapshots && livePath && !['echoes-api-test'].includes(livePath[1])
     && !(livePath[1] ? buildOnlyExpeditions.has(livePath[1]) : buildOnlyExpeditions.size>0)) {
     const revision = await getExpeditionRevision();
     if (revision) {

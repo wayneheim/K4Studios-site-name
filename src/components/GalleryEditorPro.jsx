@@ -2366,7 +2366,8 @@ export default function GalleryEditorPro() {
     const ok = confirm(
       "WARNING: You are about to remove image data for this image from this database.\n\n" +
       "Continue?\n\nYes = Remove from THIS gallery file only (non-destructive elsewhere).\nNo  = Cancel.\n\n" +
-      "Note: this data may also exist in other galleries."
+      "Note: this data may also exist in other galleries.\n\n" +
+      "For Expedition images, deleting the last named-gallery copy returns the image to pre-release. Archived images stay released."
     );
     if (!ok) return;
 
@@ -2383,6 +2384,7 @@ export default function GalleryEditorPro() {
         body: JSON.stringify({
           datasetPath: selectedPath.replace(/^\//, ""),
           fullArray: finalFull,
+          deletedIds: [current.id],
         }),
       });
       if (!res.ok) throw new Error(await res.text());

@@ -149,4 +149,105 @@ async function commitGalleryImport({root=process.cwd(), source, destination, bef
   } finally {await release();}
 }
 
-module.exports={commitGalleryImport,graduationDate,parseTracking,trackingPath,ImportWriteError};
+// Only an explicit Delete can undo graduation. Reorder, Move and Archive never
+// enter this transaction. The original scrape is retained, so no photo is copied.
+async function commitGalleryDeletion({root=process.cwd(), destination, before, contents,
+  deletedIds, additionalFiles=[], io=fs}) {
+  const {parseGalleryData}=require('./photo-shoot-26-api.cjs');
+  root=path.resolve(root);destination=path.resolve(destination);
+  const realRoot=await io.realpath(root);
+  if(!inside(realRoot,await io.realpath(destination)))throw new ImportWriteError('Delete dataset must stay inside the project.',400);
+  const ids=new Set(deletedIds);
+  if(!ids.size || [...ids].some(id=>!/^i-[A-Za-z0-9]+$/.test(id)||id.toLowerCase()==='i-k4studios'))
+    throw new ImportWriteError('Delete needs valid image IDs.',400);
+  const previousIds=new Set(parseGalleryData(before).map(item=>item.id));
+  const nextIds=new Set(parseGalleryData(contents).map(item=>item.id));
+  if([...ids].some(id=>!previousIds.has(id)||nextIds.has(id))
+    || [...previousIds].some(id=>!nextIds.has(id)&&!ids.has(id)))
+    throw new ImportWriteError('The deleted image IDs do not match the gallery change. Reload and retry.',409);
+  const matches=text=>[...ids].some(id=>text.toLowerCase().includes(id.toLowerCase()));
+  async function files(directory,suffix) {
+    let entries;try{entries=await io.readdir(directory,{withFileTypes:true});}
+    catch(error){if(error.code==='ENOENT')return [];throw error;}
+    const result=[];
+    for(const entry of entries){
+      const filename=path.join(directory,entry.name);
+      if(entry.isDirectory())result.push(...await files(filename,suffix));
+      else if(entry.isFile()&&entry.name.endsWith(suffix))result.push(filename);
+      else if(entry.isSymbolicLink())throw new ImportWriteError('Cannot verify release tracking through a linked dataset.',409);
+    }
+    return result;
+  }
+  const relative=posix(path.relative(root,destination)).toLowerCase();
+  const named=relative.startsWith('src/data/galleries/')
+    || relative==='src/data/other/k4-select-series/engrained/engrained-series.mjs';
+  const tracking=[];
+  if(named)for(const filename of await files(path.join(root,'src/data/Other/Photo-Shoots'),'.graduated.json')){
+    const text=await io.readFile(filename,'utf8');if(!matches(text))continue;
+    const data=parseTracking(text);
+    if(Object.keys(data).some(id=>[...ids].some(deleted=>deleted.toLowerCase()===id.toLowerCase())))
+      tracking.push({filename,before:text,data});
+  }
+  const changes=[{filename:destination,before,contents},...additionalFiles.map(item=>({...item,filename:path.resolve(item.filename),before:item.before??null}))];
+  for(const item of changes)if(!inside(root,item.filename))throw new ImportWriteError('Delete outputs must stay inside the project.',400);
+  const release=await lockFiles([...changes.map(item=>item.filename+'.import.lock'),...tracking.map(item=>item.filename+'.lock')],io);
+  const read=async filename=>{try{return await io.readFile(filename,'utf8');}catch(error){if(error.code==='ENOENT')return null;throw error;}};
+  try {
+    for(const item of [...changes,...tracking])if(await read(item.filename)!==item.before)
+      throw new ImportWriteError('Gallery or release history changed while deleting. Reload and retry.',409);
+    const retained=new Set();
+    if(tracking.length){
+      // Check live dataset contents, not a potentially stale generated ID map.
+      const candidates=await files(path.join(root,'src/data/Galleries'),'.mjs');
+      candidates.push(...await files(path.join(root,'src/data/Other/K4-Select-Series/Engrained'),'.mjs'));
+      const archive=path.join(root,'src/data/Other/Archive/Archive.mjs');
+      if(await read(archive)!==null)candidates.push(archive);
+      for(const filename of candidates){
+        const text=filename===destination?contents:await io.readFile(filename,'utf8');
+        if(!matches(text))continue;
+        for(const item of parseGalleryData(text)){
+          if(filename===archive&&(item.visibility==='hidden'||item.visibility==='ghost'))continue;
+          if([...ids].some(id=>id.toLowerCase()===item.id.toLowerCase()))retained.add(item.id.toLowerCase());
+        }
+      }
+    }
+    const returned=new Set();
+    for(const item of tracking){
+      const data={...item.data};
+      const source=item.filename.replace(/\.graduated\.json$/,'.mjs');
+      let sourceIds;
+      for(const id of Object.keys(data))if(ids.has(id)||[...ids].some(deleted=>deleted.toLowerCase()===id.toLowerCase())){
+        if(retained.has(id.toLowerCase()))continue;
+        if(!sourceIds){
+          const sourceText=await read(source);
+          if(sourceText===null)throw new ImportWriteError('The original Expedition dataset is missing. Delete was not saved.',409);
+          sourceIds=new Set(parseGalleryData(sourceText).map(image=>image.id.toLowerCase()));
+        }
+        if(!sourceIds.has(id.toLowerCase()))throw new ImportWriteError('The original Expedition no longer contains this image. Delete was not saved.',409);
+        delete data[id];returned.add(id);
+      }
+      if(JSON.stringify(data)!==JSON.stringify(item.data))changes.push({...item,contents:JSON.stringify(data,null,2)+'\n'});
+    }
+    const saved=[];
+    try {
+      for(const item of changes){
+        if(item.before===item.contents)continue;
+        // Detect edits made while the catalogue was being checked.
+        if(await read(item.filename)!==item.before)throw new ImportWriteError('A delete output changed while saving.',409);
+        await replaceFile(item.filename,item.contents,io);saved.push(item);
+      }
+      for(const item of saved)if(await read(item.filename)!==item.contents)throw new Error('Delete read-back failed.');
+    }catch(error){
+      let failed=false;
+      for(const item of saved.reverse())try{
+        if(await read(item.filename)!==item.contents)throw new Error('Concurrent edit');
+        if(item.before===null)await io.unlink(item.filename);else await replaceFile(item.filename,item.before,io);
+      }catch{failed=true;}
+      if(failed)throw new ImportWriteError('Delete could not restore every file. Check the gallery and release history before retrying.');
+      throw new ImportWriteError('Delete could not save release history. Gallery changes were restored; retry.',error.status||500);
+    }
+    return {returnedToExpedition:[...returned],keptReleased:[...ids].filter(id=>retained.has(id.toLowerCase()))};
+  }finally{await release();}
+}
+
+module.exports={commitGalleryImport,commitGalleryDeletion,graduationDate,parseTracking,trackingPath,ImportWriteError};

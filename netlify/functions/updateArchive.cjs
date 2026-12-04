@@ -303,6 +303,11 @@ exports.handler = async (event) => {
       if (!Array.isArray(hiddenImages)) {
         return { statusCode: 400, body: "Missing hiddenImages array for syncFromGallery" };
       }
+      if (body.preserveIds !== undefined && (!Array.isArray(body.preserveIds)
+        || body.preserveIds.some(id => typeof id !== "string" || !/^i-[A-Za-z0-9]+$/.test(id)))) {
+        return { statusCode: 400, body: "Invalid preserveIds for Archive sync" };
+      }
+      const preserveIds = new Set(body.preserveIds || []);
       
       console.log(`[updateArchive] syncFromGallery: ${sourceGalleryPath}, ${hiddenImages.length} hidden images`);
       
@@ -322,6 +327,9 @@ exports.handler = async (event) => {
       for (let i = 0; i < archiveData.length; i++) {
         const entry = archiveData[i];
         if (entry.visibility === "ghost") continue;
+        // Explicitly deleting a named-gallery copy must not unarchive its
+        // already archived original or reset its Expedition release status.
+        if (preserveIds.has(entry.id)) continue;
         
         if (entry.archivedFrom === sourceGalleryPath && entry.visibility !== "hidden") {
           archiveData[i] = { ...entry, visibility: "hidden" };

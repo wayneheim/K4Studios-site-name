@@ -164,7 +164,7 @@ const handler = async (event) => {
     if (body.action === 'saveEditorBatch' && !stageOnly) {
       const { saveGalleryEditorBatch } = require('../lib/gallery-editor-batch.cjs');
       return await saveGalleryEditorBatch(body, {
-        fs: io, resolveDatasetAbsolute, createGalleryItemHandler,
+        fs: io, resolveDatasetAbsolute, createGalleryItemHandler, root: process.cwd(),
         createRegistryHandler: require('./seriesRegistry.cjs').createRegistryHandler,
       });
     }
@@ -225,10 +225,18 @@ const handler = async (event) => {
 
     // Check if this is a delete operation (status === "removed")
     if (patch.status === "removed") {
+      arrNode.elements.splice(targetIndex, 1);
+      const output = recast.print(ast, { quote: "double" }).code;
+      if (stageOnly) await io.writeFile(absPath, output, "utf8");
+      else {
+        const { commitGalleryDeletion } = require('../lib/gallery-graduation.cjs');
+        await commitGalleryDeletion({ root: process.cwd(), destination: absPath,
+          before: code, contents: output, deletedIds: [id], io });
+      }
       if (!stageOnly) {
-      // Remove from series registry first
+      // Remove ancillary occurrences after the gallery/release transaction succeeds.
       try {
-        const seriesRegistry = require("./seriesRegistry");
+        const seriesRegistry = require("./seriesRegistry.cjs");
         const mockEvent = {
           httpMethod: "POST",
           body: JSON.stringify({
@@ -251,13 +259,6 @@ const handler = async (event) => {
         console.warn("[updateGalleryItem] Failed to remove from visual index:", vizErr.message);
       }
       }
-      
-      // Remove the entire entry from the array
-      arrNode.elements.splice(targetIndex, 1);
-      
-      // Write back
-      const output = recast.print(ast, { quote: "double" }).code;
-      await io.writeFile(absPath, output, "utf8");
       
       return {
         statusCode: 200,
@@ -422,7 +423,7 @@ const handler = async (event) => {
     };
   } catch (err) {
     console.error(err);
-    return { statusCode: 500, body: String((err && err.stack) || err) };
+    return { statusCode: err?.status || 500, body: String((err && err.stack) || err) };
   }
 };
 

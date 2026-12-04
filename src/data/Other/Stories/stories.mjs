@@ -8,6 +8,7 @@ import { storyMeta as loreAndLegacyShowMeta, storyData as loreAndLegacyShowData 
 import { storyMeta as loreAndLegacyChapter1Meta, storyData as loreAndLegacyChapter1Data } from "./Lore-and-Legacy-Chapter-1.mjs";
 import { storyMeta as loreAndLegacyChapter2Meta, storyData as loreAndLegacyChapter2Data } from "./Lore-and-Legacy-Chapter-2.mjs";
 import { storyMeta as loreAndLegacyChapter3Meta, storyData as loreAndLegacyChapter3Data } from "./Lore-and-Legacy-Chapter-3.mjs";
+import { storyMeta as narrativeWesternArtV1Meta, storyData as narrativeWesternArtV1Data } from "./Narrative-Western-Art-V1.mjs";
 
 // Helper function to get the first non-ghost slide's thumbnail image
 function getFirstSlideThumbnail(storyData) {
@@ -20,6 +21,15 @@ function getFirstSlideThumbnail(storyData) {
 }
 
 export const stories = [
+  {
+    slug: "Narrative-Western-Art-V1",
+    title: narrativeWesternArtV1Meta.showTitle,
+    date: narrativeWesternArtV1Meta.savedAt ? new Date(narrativeWesternArtV1Meta.savedAt).toISOString().split('T')[0] : "2026-12-04",
+    excerpt: narrativeWesternArtV1Meta.description,
+    cover: getFirstSlideThumbnail(narrativeWesternArtV1Data),
+    keywords: narrativeWesternArtV1Meta.keywords,
+    alt: narrativeWesternArtV1Meta.alt
+  },
   {
     slug: "Lore-and-Legacy-Show",
     title: loreAndLegacyShowMeta.showTitle,

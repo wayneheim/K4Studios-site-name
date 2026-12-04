@@ -482,7 +482,7 @@ export default function GalleryOrderer({ datasetPath = "" }) {
   // Hidden images get a copy in Archive (visibility: "show")
   // Shown images get hidden in Archive ONLY if they were archived from THIS gallery
   // Single API call + single file write to prevent HMR from killing us mid-operation
-  async function syncArchive(fullArray, galleryPath) {
+  async function syncArchive(fullArray, galleryPath, preserveIds = []) {
     const hiddenImages = fullArray.filter(it => it.visibility === "hidden");
     
     try {
@@ -494,7 +494,8 @@ export default function GalleryOrderer({ datasetPath = "" }) {
           action: "syncFromGallery",
           imageId: "sync", // Required by validation
           sourceGalleryPath: galleryPath,
-          hiddenImages: hiddenImages
+          hiddenImages: hiddenImages,
+          preserveIds,
         })
       });
       const result = await res.json();
@@ -511,11 +512,23 @@ export default function GalleryOrderer({ datasetPath = "" }) {
 
     const datasetPathClean = selectedPath.replace(/^\//, ""); // strip leading slash
     const fullArray = JSON.parse(JSON.stringify(buildFinalArray()));
+    const deletedAtSave = [...deletedIds];
 
     try {
-      // Clean up series registry for any deleted items
-      if (deletedIds.length > 0) {
-        for (const imageId of deletedIds) {
+      const res = await fetch("/.netlify/functions/updateGalleryOrder", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          datasetPath: datasetPathClean,
+          fullArray,
+          deletedIds: deletedAtSave,
+        }),
+      });
+      if (!res.ok) throw new Error(await res.text());
+
+      // Clear series occurrences only after the gallery/release transaction succeeds.
+      if (deletedAtSave.length > 0) {
+        for (const imageId of deletedAtSave) {
           try {
             await fetch("/.netlify/functions/seriesRegistry", {
               method: "POST",
@@ -531,23 +544,13 @@ export default function GalleryOrderer({ datasetPath = "" }) {
             console.warn(`[GalleryOrderer] Failed to remove ${imageId} from series registry:`, err.message);
           }
         }
-        setDeletedIds([]); // Clear after processing
+        setDeletedIds(current => current.filter(id => !deletedAtSave.includes(id)));
       }
-
-      const res = await fetch("/.netlify/functions/updateGalleryOrder", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          datasetPath: datasetPathClean, // e.g. src/data/.../Color.mjs OR src/pages/Other/...
-          fullArray,                     // includes order + visibility + everything normalized on server
-        }),
-      });
-      if (!res.ok) throw new Error(await res.text());
       
       // Sync visibility changes with Archive gallery
       // Hidden images get copied to Archive, shown images get removed
       note("Syncing with Archive...");
-      await syncArchive(fullArray, datasetPathClean);
+      await syncArchive(fullArray, datasetPathClean, deletedAtSave);
       
       note("Saved order/visibility in-place");
       setDirty(false);
@@ -560,7 +563,7 @@ export default function GalleryOrderer({ datasetPath = "" }) {
       const text = buildMjsJson(fullArray, "galleryData");
       downloadText(text, filename);
       note(`Downloaded → ${filename}`);
-      setDirty(false);
+      setDirty(deletedAtSave.length > 0);
       return false;
     }
   }
@@ -610,7 +613,7 @@ export default function GalleryOrderer({ datasetPath = "" }) {
       ? 'Are you sure you want to delete this image? This action cannot be undone.'
       : `Are you sure you want to delete these ${count} images? This action cannot be undone.`;
 
-    if (!window.confirm(message)) return;
+    if (!window.confirm(message + '\n\nFor Expedition images, deleting the last named-gallery copy returns the image to pre-release when saved. Archived images stay released.')) return;
 
     removeItems(idsToRemove);
     note(count === 1 ? 'Deleted image' : `Deleted ${count} selected images`);

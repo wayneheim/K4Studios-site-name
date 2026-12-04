@@ -1,4 +1,5 @@
 const { serializeWithStoredFields } = require("../lib/gallery-preserved-fields.cjs");
+const { commitGalleryDeletion } = require("../lib/gallery-graduation.cjs");
 // netlify/functions/updateGalleryOrder.js
 const fs = require("fs/promises");
 const path = require("path");
@@ -190,12 +191,15 @@ function finalizeGalleryArray(working, orderIds) {
   return ghosts.concat(visibles);
 }
 
-async function writeGalleryArray(absPath, working, orderIds, transferredRecords = []) {
+async function writeGalleryArray(absPath, working, orderIds, transferredRecords = [], deletedIds = []) {
+  const before = await fs.readFile(absPath, "utf8");
   const existingArr = await readGalleryArray(absPath);
   const merged = mergePreservedFields(working, existingArr);
   const finalArr = finalizeGalleryArray(merged, orderIds);
   const outText = buildMjsJson(finalArr, "galleryData", transferredRecords.concat(existingArr));
-  await fs.writeFile(absPath, outText, "utf8");
+  if (deletedIds.length) await commitGalleryDeletion({ root: process.cwd(), destination: absPath,
+    before, contents: outText, deletedIds, io: fs });
+  else await fs.writeFile(absPath, outText, "utf8");
   return finalArr;
 }
 
@@ -315,7 +319,8 @@ exports.handler = async (event) => {
       working = sourceArray.slice();
     }
 
-    const finalArr = await writeGalleryArray(absPath, working, orderIds);
+    if (body.deletedIds !== undefined && !Array.isArray(body.deletedIds)) return { statusCode: 400, body: "Invalid deletedIds" };
+    const finalArr = await writeGalleryArray(absPath, working, orderIds, [], body.deletedIds || []);
 
     return {
       statusCode: 200,
@@ -324,7 +329,7 @@ exports.handler = async (event) => {
     };
   } catch (err) {
     console.error(err);
-    return { statusCode: 500, body: err?.message || "Server error" };
+    return { statusCode: err?.status || 500, body: err?.message || "Server error" };
   }
 };
 

@@ -4,7 +4,7 @@ const post = body => ({ httpMethod: 'POST', body: JSON.stringify(body) });
 const reply = (statusCode, body) => ({ statusCode, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
 
 async function saveGalleryEditorBatch({ datasetPath, edits }, dependencies) {
-  const { fs, resolveDatasetAbsolute, createGalleryItemHandler, createRegistryHandler } = dependencies;
+  const { fs, resolveDatasetAbsolute, createGalleryItemHandler, createRegistryHandler, root=process.cwd() } = dependencies;
   if (!Array.isArray(edits) || !edits.length || edits.some(edit => !edit || typeof edit.id !== 'string' || !edit.patch || Array.isArray(edit.patch) || typeof edit.patch !== 'object')) {
     return reply(400, { error: 'A batch needs image IDs and field patches.' });
   }
@@ -12,7 +12,7 @@ async function saveGalleryEditorBatch({ datasetPath, edits }, dependencies) {
   let galleryPath;
   try { galleryPath = resolveDatasetAbsolute(datasetPath); }
   catch (error) { return reply(400, { error: error.message }); }
-  const registryPath = path.join(process.cwd(), 'src/data/seriesRegistry.json');
+  const registryPath = path.join(root, 'src/data/seriesRegistry.json');
   const read = async filename => {
     try { return await fs.readFile(filename, 'utf8'); }
     catch (error) { if (error.code === 'ENOENT') return undefined; throw error; }
@@ -103,8 +103,20 @@ async function saveGalleryEditorBatch({ datasetPath, edits }, dependencies) {
   // Refuse to overwrite a concurrent edit made while the batch was prepared.
   for (const [filename, before] of original) if (await read(filename) !== before) return reply(409, { error: 'Source data changed while saving. Your queue is retained; retry.' });
   // Both complete outputs are ready before the first watched file changes.
-  for (const filename of [registryPath, galleryPath]) {
-    if (staged.get(filename) !== original.get(filename)) await fs.writeFile(filename, staged.get(filename), 'utf8');
+  const deletedIds = edits.filter(edit => edit.patch.status === 'removed').map(edit => edit.id);
+  if (deletedIds.length) {
+    const { commitGalleryDeletion } = require('./gallery-graduation.cjs');
+    try {
+      await commitGalleryDeletion({ root, destination: galleryPath,
+        before: original.get(galleryPath), contents: staged.get(galleryPath), deletedIds, io: fs,
+        additionalFiles: staged.get(registryPath) !== original.get(registryPath)
+          ? [{ filename: registryPath, before: original.get(registryPath), contents: staged.get(registryPath) }] : [],
+      });
+    } catch (error) { return reply(error.status || 500, { error: error.message }); }
+  } else {
+    for (const filename of [registryPath, galleryPath]) {
+      if (staged.get(filename) !== original.get(filename)) await fs.writeFile(filename, staged.get(filename), 'utf8');
+    }
   }
   for (const [filename, expected] of staged) if (await read(filename) !== expected) return reply(500, { error: 'Batch read-back failed. Keep the queue and retry.' });
   return reply(200, { ok: true, verified: true, savedIds: edits.map(edit => edit.id) });
