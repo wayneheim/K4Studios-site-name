@@ -23,6 +23,7 @@ test('commercial narration zooms to 140%, eases to a held stop, resets per image
     const frameBefore=await image.evaluate(node=>({width:node.parentElement.offsetWidth,height:node.parentElement.offsetHeight}));
     await page.locator('button[title="Play audio"]').click();
     await page.waitForFunction(()=>document.querySelector('[data-narration-zoom]')?.getAnimations().length===1);
+    assert.ok(Math.abs(await image.evaluate(node=>node.getAnimations()[0].playbackRate)-1/6)<0.001);
     const peak=await image.evaluate(node=>{
       const animation=node.getAnimations()[0];
       animation.currentTime=8150;
@@ -38,7 +39,7 @@ test('commercial narration zooms to 140%, eases to a held stop, resets per image
     await page.locator('button[title="Stop audio"]').click();
     await page.waitForTimeout(200);
     const braking=await image.evaluate(node=>({rate:node.getAnimations()[0].playbackRate,state:node.getAnimations()[0].playState}));
-    assert.ok(braking.rate>0&&braking.rate<1);assert.equal(braking.state,'running');
+    assert.ok(braking.rate>0&&braking.rate<1/6);assert.equal(braking.state,'running');
     await page.waitForTimeout(800);
     const stopped=await image.evaluate(node=>({time:node.getAnimations()[0].currentTime,state:node.getAnimations()[0].playState,scale:new DOMMatrix(getComputedStyle(node).transform).a}));
     assert.equal(stopped.state,'paused');
@@ -57,5 +58,47 @@ test('commercial narration zooms to 140%, eases to a held stop, resets per image
     assert.equal(await previous.evaluate(node=>node.getAnimations().length),0);
     assert.equal(await image.evaluate(node=>node.getAnimations().length),0);
     assert.deepEqual(errors,[]);
+  }finally{await browser.close();}
+});
+
+test('the image stage and thumbnail rail stay in place while the next image loads', {timeout:90000}, async()=>{
+  const browser=await chromium.launch({headless:true});
+  try{
+    const page=await browser.newPage({viewport:{width:1400,height:1000}});
+    let delayed=false;
+    await page.route('**/img/**',async route=>{
+      const path=new URL(route.request().url()).pathname;
+      if(path.includes('/i-MTnkbbW/')&&!/\/s(?:\/|\.)/.test(path)&&route.request().resourceType()==='image'){
+        delayed=true;
+        await new Promise(resolve=>setTimeout(resolve,1800));
+      }
+      await route.continue();
+    });
+    await page.goto(origin+'/Other/Show/Narrative-Western-Art-V1');
+    await page.getByRole('button',{name:'Begin Story',exact:true}).click();
+    await page.getByTitle(storyData.find(row=>row.id==='i-NKdPDCg').title,{exact:true}).click();
+    await page.locator('[data-narration-zoom]').evaluate(image=>image.decode());
+    await page.evaluate(()=>document.fonts.ready);
+    await page.waitForTimeout(1200);
+    const titleGap=()=>page.evaluate(()=>document.querySelector('.picture-show-content h1').getBoundingClientRect().top-document.querySelector('[data-narration-zoom]').getBoundingClientRect().bottom);
+    assert.ok(await titleGap()<=24,'Too much blank space between the image and title');
+    const rail=await page.locator('.presentation-rail-scroll').elementHandle();
+    const measure=()=>page.evaluate(()=>({
+      stageHeight:document.querySelector('[data-narration-stage]')?.getBoundingClientRect().height,
+      railTop:document.querySelector('.presentation-rail-scroll').getBoundingClientRect().top+scrollY,
+    }));
+    const before=await measure();
+    await page.getByTitle(storyData.find(row=>row.id==='i-MTnkbbW').title,{exact:true}).click();
+    for(let sample=0;sample<20;sample++){
+      await page.waitForTimeout(100);
+      const current=await measure();
+      assert.ok(Math.abs(current.stageHeight-before.stageHeight)<1,'The image stage collapsed during loading');
+      assert.ok(Math.abs(current.railTop-before.railTop)<2,'The thumbnail rail moved during loading');
+      assert.ok(await rail.evaluate(node=>node===document.querySelector('.presentation-rail-scroll')),'The rail was remounted');
+    }
+    await page.locator('[data-narration-zoom]').evaluate(image=>image.decode());
+    await page.waitForTimeout(1200);
+    assert.ok(await titleGap()<=24,'The next image left excess space above the title');
+    assert.ok(delayed,'Expected to exercise an image that was still loading');
   }finally{await browser.close();}
 });

@@ -6,6 +6,7 @@ export function bindNarrationZoom(image, audio) {
   let animation = null;
   let brakingFrame = null;
   let source = '';
+  const playbackRate = () => (audio.playbackRate || 1) / 6;
 
   const cancelBraking = () => {
     if (brakingFrame !== null) view.cancelAnimationFrame(brakingFrame);
@@ -21,7 +22,7 @@ export function bindNarrationZoom(image, audio) {
     }
     const nextSource = audio.currentSrc || audio.src;
     if (animation && source === nextSource && audio.currentTime > 0) {
-      animation.playbackRate = audio.playbackRate || 1;
+      animation.playbackRate = playbackRate();
       animation.play();
       return;
     }
@@ -36,7 +37,7 @@ export function bindNarrationZoom(image, audio) {
       {transform: 'scale(1.4)', offset: 8150 / duration, easing: 'ease-in-out'},
       {transform: 'scale(1)', offset: 1},
     ], {duration, fill: 'forwards'});
-    animation.playbackRate = audio.playbackRate || 1;
+    animation.playbackRate = playbackRate();
   };
 
   const easeToStop = () => {
@@ -51,7 +52,7 @@ export function bindNarrationZoom(image, audio) {
       if (progress < 1) brakingFrame = view.requestAnimationFrame(decelerate);
       else {
         active.pause();
-        active.playbackRate = audio.playbackRate || 1;
+        active.playbackRate = playbackRate();
         brakingFrame = null;
       }
     };

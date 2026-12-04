@@ -1335,7 +1335,11 @@ const isSpeechActive = () => {
                   </div>
                 ) : (
                   /* IMAGE - border removed, kept simple to avoid narrow image spacing issues */
-                  <div className={`w-full px-5 sm:px-6 md:px-8 flex items-start justify-center ${presentationMode ? 'pt-2 sm:pt-3 md:pt-6' : 'pt-2 sm:pt-4 md:pt-8'}`} style={{ boxSizing: 'border-box' }}>
+                  <div
+                    className={`w-full px-5 sm:px-6 md:px-8 flex ${isCommercialNarration ? 'items-end' : 'items-start'} justify-center ${presentationMode ? 'pt-2 sm:pt-3 md:pt-6' : 'pt-2 sm:pt-4 md:pt-8'}`}
+                    data-narration-stage={isCommercialNarration ? 'true' : undefined}
+                    style={{ boxSizing: 'border-box', height: isCommercialNarration ? 'calc(70svh + 1.5rem)' : undefined }}
+                  >
                     <div
                       className={`relative ${isCommercialNarration ? 'overflow-hidden rounded-lg shadow-md' : ''}`}
                       style={{ lineHeight: 0, cursor: presentationMode && currentIndex === lastPresentationSlideIndex ? 'pointer' : 'default' }}
@@ -1363,7 +1367,7 @@ const isSpeechActive = () => {
                           WebkitTouchCallout: 'none',
                           display: 'block',
                           willChange: isCommercialNarration ? 'transform' : undefined,
-                          maxHeight: '70vh',
+                          maxHeight: isCommercialNarration ? '70svh' : '70vh',
                           maxWidth: '100%',
                           width: 'auto',
                           height: 'auto'
@@ -1587,7 +1591,7 @@ const isSpeechActive = () => {
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -20 }}
                     transition={{ duration: 0.8, delay: 0.28, ease: [0.22, 1, 0.36, 1] }}
-                    className={`text-center max-w-3xl px-5 sm:px-6 md:px-8 ${presentationMode ? 'mt-5 sm:mt-6' : 'mt-10'}`}
+                    className={`text-center max-w-3xl px-5 sm:px-6 md:px-8 ${isCommercialNarration ? 'mt-2 sm:mt-3' : presentationMode ? 'mt-5 sm:mt-6' : 'mt-10'}`}
                   >
                     <h1
                       className={slideTitleClassName}
