@@ -1,7 +1,8 @@
-import { useState, useEffect, useRef, useMemo } from "react";
+import { useState, useEffect, useRef, useMemo, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { SquareChevronLeft, SquareChevronRight, ShoppingCart, Notebook, MonitorPlay, Volume2, VolumeX, Mail, House } from "lucide-react";
 import { resolvePictureShowMode } from "../utils/pictureShowMode.js";
+import { bindNarrationZoom } from "../utils/narrationZoom.js";
 import "./ScrollFlipZoomStyles.css";
 import "../styles/global.css";
 import EngrainedOrderModal from "./EngrainedOrderModal.jsx";
@@ -188,6 +189,14 @@ export default function PictureShowBase({ rawData = [], basePath = "", titleBase
 
 
   const audioRef = useRef(null);
+  const narrationZoomCleanupRef = useRef(null);
+  const narrationImageRef = useCallback((image) => {
+    narrationZoomCleanupRef.current?.();
+    narrationZoomCleanupRef.current = null;
+    if (image && isCommercialNarration && !showSlideshow) {
+      narrationZoomCleanupRef.current = bindNarrationZoom(image, audioRef.current);
+    }
+  }, [isCommercialNarration, showSlideshow]);
   const ambientAudioRef = useRef(null);
   const currentIndexRef = useRef(0);
   const presentationRailScrollerRef = useRef(null);
@@ -632,6 +641,8 @@ useEffect(() => {
     () => usesEngrainedOrderModal(currentImage, basePath),
     [currentImage, basePath]
   );
+
+  useEffect(() => () => narrationZoomCleanupRef.current?.(), []);
 
   // Orchestrate the 3-stage hover for the opening card only
   useEffect(() => {
@@ -1326,7 +1337,7 @@ const isSpeechActive = () => {
                   /* IMAGE - border removed, kept simple to avoid narrow image spacing issues */
                   <div className={`w-full px-5 sm:px-6 md:px-8 flex items-start justify-center ${presentationMode ? 'pt-2 sm:pt-3 md:pt-6' : 'pt-2 sm:pt-4 md:pt-8'}`} style={{ boxSizing: 'border-box' }}>
                     <div
-                      className="relative"
+                      className={`relative ${isCommercialNarration ? 'overflow-hidden rounded-lg shadow-md' : ''}`}
                       style={{ lineHeight: 0, cursor: presentationMode && currentIndex === lastPresentationSlideIndex ? 'pointer' : 'default' }}
                       onClick={presentationMode && currentIndex === lastPresentationSlideIndex ? () => {
                         stopSpeech();
@@ -1339,15 +1350,19 @@ const isSpeechActive = () => {
                       } : undefined}
                     >
                       <img
+                        key={isCommercialNarration ? currentImage?.id : undefined}
+                        ref={narrationImageRef}
+                        data-narration-zoom={isCommercialNarration ? 'true' : undefined}
                         src={getBestImageSrc(currentImage, basePath)}
                         alt={currentImage?.alt || currentImage?.title}
-                        className="rounded-lg shadow-md"
+                        className={isCommercialNarration ? '' : 'rounded-lg shadow-md'}
                         onContextMenu={(e) => e.preventDefault()}
                         style={{
                           WebkitUserDrag: 'none',
                           userSelect: 'none',
                           WebkitTouchCallout: 'none',
                           display: 'block',
+                          willChange: isCommercialNarration ? 'transform' : undefined,
                           maxHeight: '70vh',
                           maxWidth: '100%',
                           width: 'auto',
