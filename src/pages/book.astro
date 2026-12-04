@@ -1,6 +1,8 @@
 ---
 export const prerender = true;
 import BaseLayout from "@/layouts/BaseLayout.astro";
+import LandingHeader from "@/components/Landing-Header.jsx";
+import SiteFooter from "@/components/Footer.astro";
 import "@/styles/global.css";
 
 const pageTitle = "Narrative Western Art — The Book, Come Alive | K4 Studios";
@@ -28,6 +30,11 @@ const meta = {
 
 <BaseLayout title={pageTitle} meta={meta} disableAutoBreadcrumbs={true}>
   <main class="book-page" aria-labelledby="book-title">
+    <div class="book-banner drawer-mode">
+      <LandingHeader client:load breadcrumb="Narrative Western Art &rsaquo; The Book" />
+    </div>
+
+    <div class="book-content">
     <a class="book-cover-link" href={blurbUrl}>
       <img
         class="book-cover"
@@ -50,6 +57,11 @@ const meta = {
       <span>Don't have the book yet?</span>
       <a href={blurbUrl}>View the book on Blurb</a>
     </p>
+    </div>
+
+    <div class="book-footer">
+      <SiteFooter title={pageTitle} currentImageUrl="/images/narrative-western-art-volume-1-book.webp" />
+    </div>
   </main>
 </BaseLayout>
 
@@ -60,16 +72,36 @@ const meta = {
     min-height: 100svh;
     flex-direction: column;
     align-items: center;
-    padding: clamp(1.25rem, 4vh, 2.75rem) 1.25rem 2rem;
     background: #fff;
     color: #342b25;
     font-family: "Glegoo", Georgia, serif;
     text-align: center;
   }
 
+  .book-banner {
+    box-sizing: border-box;
+    width: min(1200px, calc(100% - 2.5rem));
+    padding-top: 1.25rem;
+  }
+
+  .book-content {
+    box-sizing: border-box;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    padding: clamp(1rem, 3vh, 2rem) 1.25rem 0.5rem;
+  }
+
+  .book-footer {
+    width: 100%;
+    margin-top: auto;
+    padding-top: 0.5rem;
+  }
+
   .book-cover-link {
     display: block;
-    width: min(18.5rem, 78vw);
+    width: min(24rem, 100%);
     max-width: 100%;
     margin-bottom: 1.6rem;
     cursor: pointer;
