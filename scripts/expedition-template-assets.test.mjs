@@ -28,16 +28,15 @@ test('only immutable deployment origins are accepted', () => {
   }
 });
 
-test('staging requests bypass Edge Functions so the host redirect handles every page', () => {
+test('CDN host redirects run before the existing cached Edge Functions without a Host-header predicate', () => {
   const config = toml.parse(fs.readFileSync('netlify.toml', 'utf8'));
   const routes = config.edge_functions.filter(route => route.function === 'smart-404-edge');
   assert.equal(routes.length, 5);
   for (const route of routes) {
-    const matches = new RegExp(route.header.host);
-    for (const staging of ['k4studios.netlify.app', 'k4studios.netlify.app:443']) assert.equal(matches.test(staging), false);
-    for (const host of ['www.k4studios.com', 'k4studios.com', 'localhost:8888',
-      '127.0.0.1:8888', 'deploy-preview-12--k4studios.netlify.app', new URL(origin).host]) {
-      assert.equal(matches.test(host), true, host);
-    }
+    assert.equal(route.cache, 'manual');
+    assert.equal(route.header, undefined);
   }
+  const redirects=fs.readFileSync('public/_redirects','utf8').split(/\r?\n/).filter(line=>line&&!line.startsWith('#'));
+  assert.equal(redirects[0],'https://k4studios.netlify.app/*  https://www.k4studios.com/:splat  301!');
+  assert.equal(redirects[1],'http://k4studios.netlify.app/*  https://www.k4studios.com/:splat  301!');
 });

@@ -209,7 +209,7 @@ function pickCanonicalGalleryPath(requestedPath: string, candidates: string[]): 
   return painterlyPreferred || candidates[0];
 }
 
-export default async function smart404Edge(request: Request, context: { next: () => Promise<Response> }) {
+async function smart404Edge(request: Request, context: { next: () => Promise<Response> }) {
   const url = new URL(request.url);
   const pathname = normalizePath(url.pathname);
   // Netlify Dev must preview the current Astro source and its local assets.
@@ -348,4 +348,16 @@ export default async function smart404Edge(request: Request, context: { next: ()
     const response = await context.next();
     return shouldNoindexThemeFilteredView ? addThemeFilteredGalleryNoindex(response) : response;
   }
+}
+
+// Cached Edge Functions execute after CDN redirects, so the staging host can
+// redirect without invoking this handler. Preserve query-specific gallery and
+// pagination responses; retain every response's existing Cache-Control policy.
+export default async function(request: Request, context: { next: () => Promise<Response> }) {
+  const result = await smart404Edge(request, context);
+  if (!(result instanceof Response)) return result;
+  const response = new Response(result.body, result);
+  const vary = response.headers.get('Netlify-Vary');
+  response.headers.set('Netlify-Vary', vary ? vary + ', query' : 'query');
+  return response;
 }

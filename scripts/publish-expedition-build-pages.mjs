@@ -53,5 +53,6 @@ if(!process.argv.includes('--publish')){
   await put('revision.json',JSON.stringify(prepared.next),'application/json');
   assert.equal((await read('revision.json')).revision,prepared.next.revision);
   const receipt={publishedAt:new Date().toISOString(),previousRevision:prepared.before.revision,revision:prepared.next.revision,htmlPages:prepared.objects.filter(o=>o.type.startsWith('text/html')).length,existingGalleries:Object.keys(prepared.next.pages),workerDeployed:false,schedulesChanged:false,newRefreshRegistrations:0};
-  fs.writeFileSync('docs/expedition-page-release-2026-12-01.json',JSON.stringify(receipt,null,2)+'\n');console.log(JSON.stringify(receipt));
+  const receiptPath=process.argv.find(argument=>argument.startsWith('--receipt='))?.slice('--receipt='.length)||path.join(folder,'receipt.json');
+  fs.writeFileSync(receiptPath,JSON.stringify(receipt,null,2)+'\n');console.log(JSON.stringify(receipt));
 }
