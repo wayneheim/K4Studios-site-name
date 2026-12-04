@@ -1,0 +1,437 @@
+{
+  "task": "Book QR landing page and commercial narration mode",
+  "commit": "e2dcb83c0424a420ac74b05c6ac84df1188a4ee2",
+  "deployId": "6b124d0b80c6468013711579",
+  "localBuild": false,
+  "bookURL": "https://www.k4studios.com/book",
+  "showURL": "https://www.k4studios.com/Other/Show/Narrative-Western-Art-V1",
+  "packagedShow": {
+    "savedAt": "2026-12-04T04:36:15.174Z",
+    "showMode": "commercial-narration",
+    "approvedSlideDataPreserved": true,
+    "storyDataHash": "35ded4a51deadae1b56fedeb24e27189e81ffd0695ca1be64b07b1970e77ff81",
+    "prologueBreaksPreserved": true
+  },
+  "cover": {
+    "source": "public/images/imgo.jpg",
+    "delivered": "public/images/narrative-western-art-volume-1-book.webp",
+    "sourceBytes": 35993,
+    "deliveredBytes": 24554,
+    "width": 632,
+    "height": 535
+  },
+  "localVerification": {
+    "checkedAt": "2026-12-04T04:47:38.121Z",
+    "origin": "http://localhost:8888",
+    "passed": true,
+    "rows": [
+      {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "scrollWidth": 320,
+        "width": 320,
+        "cover": 632,
+        "coverDisplayWidth": 280,
+        "tapHeight": 56,
+        "coverCursor": "pointer",
+        "footerGap": 8,
+        "metadataExact": true,
+        "copyExact": true
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "width": 390,
+        "cover": 632,
+        "coverDisplayWidth": 350,
+        "tapHeight": 56,
+        "coverCursor": "pointer",
+        "footerGap": 8,
+        "metadataExact": true,
+        "copyExact": true
+      },
+      {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "scrollWidth": 768,
+        "width": 768,
+        "cover": 632,
+        "coverDisplayWidth": 384,
+        "tapHeight": 56,
+        "coverCursor": "pointer",
+        "footerGap": 8,
+        "metadataExact": true,
+        "copyExact": true
+      },
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "scrollWidth": 1440,
+        "width": 1440,
+        "cover": 632,
+        "coverDisplayWidth": 384,
+        "tapHeight": 56,
+        "coverCursor": "pointer",
+        "footerGap": 8,
+        "metadataExact": true,
+        "copyExact": true
+      }
+    ],
+    "modeResults": [
+      {
+        "mode": "commercial-narration",
+        "footer": true,
+        "share": false,
+        "prologueBreaksPreserved": true,
+        "placement": {
+          "footerBottom": 999.796875,
+          "rootBottom": 1031.796875,
+          "rootHeight": 1019.796875,
+          "viewport": 1000
+        },
+        "audio": [
+          {
+            "src": "https://media.k4studios.com/StoryShows/Narrative-Western-Art-V1/cover-narration-jane2-b-slow2.mp3",
+            "paused": false,
+            "currentTime": 0.110795,
+            "readyState": 4
+          },
+          {
+            "src": "",
+            "paused": true,
+            "currentTime": 0,
+            "readyState": 0
+          }
+        ]
+      },
+      {
+        "mode": "standard",
+        "footer": true,
+        "share": true
+      },
+      {
+        "mode": "legacy-booth",
+        "footer": false,
+        "share": false
+      }
+    ],
+    "browserErrors": []
+  },
+  "builderVerification": {
+    "passed": true,
+    "rows": [
+      {
+        "mode": "commercial-narration",
+        "persisted": true
+      },
+      {
+        "mode": "booth",
+        "persisted": true
+      },
+      {
+        "mode": "standard",
+        "persisted": true
+      }
+    ],
+    "legacyBoothRecognized": true,
+    "serverWrites": false
+  },
+  "blurbVerification": [
+    {
+      "selector": ".book-cover-link",
+      "url": "https://www.blurb.com/b/13114693-narrative-western-art-volume-1",
+      "status": 200,
+      "title": "Narrative Western Art — Volume 1 by Wayne Heim (K4 Studios) | Blurb Books"
+    },
+    {
+      "selector": ".book-purchase a",
+      "url": "https://www.blurb.com/b/13114693-narrative-western-art-volume-1",
+      "status": 200,
+      "title": "Narrative Western Art — Volume 1 by Wayne Heim (K4 Studios) | Blurb Books"
+    }
+  ],
+  "unitTests": {
+    "passed": 2,
+    "failed": 0
+  },
+  "servingInventory": {
+    "book": "Physical HTML generated at build time and served by the CDN; zero Netlify function invocations for /book.",
+    "show": "Build-generated HTML behind the existing cached Netlify Edge handler for /Other/*; no new server rendering or function route.",
+    "remainingSSR": [
+      {
+        "lane": "Admin: existing standing budgeted exception",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cachePolicy": "SSR, cache: no-cache (Data Swapper and certificate responses observed on the prior deployment). Existing admin live-data exception unchanged.",
+        "measuredDailyInvocations": null,
+        "measurementNote": "No current daily usage measurement was available. These routes retain their existing Wayne-only usage; no new admin route was added.",
+        "expectedDailyInvocations": "Existing Wayne-only use; no new admin endpoint or activity schedule. A measured daily count was unavailable."
+      },
+      {
+        "lane": "Existing retired cart validation endpoint",
+        "routes": [
+          "/api/cart/quote"
+        ],
+        "cachePolicy": "SSR source: no-store; public request is retired by existing /api/* CDN 410 rule.",
+        "expectedInvocationsPerDay": 0,
+        "observedPublicCachePolicy": "Existing CDN 410 response: public, max-age=3600, must-revalidate; no SSR invocation."
+      }
+    ],
+    "platformDeltas": {
+      "netlifyServerless": 0,
+      "netlifyEdge": "No new handler, matched path, schedule or cache policy. Existing cache-miss traffic remains unmeasured.",
+      "cloudflareWorkers": 0
+    },
+    "schedulesChanged": false,
+    "expeditionDelivery": "Existing saved R2 HTML and pinned deployment assets retained; automatic SmugMug refresh unchanged."
+  },
+  "packetDate": "2026-12-03",
+  "approvedLayout": {
+    "banner": "Standard K4 LandingHeader",
+    "footer": "Standard K4 SiteFooter",
+    "coverMaxWidth": 384,
+    "titleSpacing": "Commercial image stage aligned at the bottom with a tighter title margin",
+    "imageTransitions": "Image area remains reserved and thumbnail rail remains mounted during loading"
+  },
+  "motion": {
+    "mode": "commercial-narration",
+    "maximumScale": 1.4,
+    "speedRelativeToInitial": 0.16666666666666666,
+    "zoomInNominalSeconds": 48.9,
+    "stopDecelerationMilliseconds": 800,
+    "stoppedImageHoldsPosition": true,
+    "resetsForNextImage": true,
+    "reducedMotionSupported": true,
+    "browserOnly": true,
+    "newServerCalls": false
+  },
+  "narrationMotionTests": {
+    "passed": 2,
+    "failed": 0,
+    "coverage": [
+      "140% peak and return",
+      "one-sixth original speed",
+      "eased stop and held position",
+      "new-image cleanup",
+      "reduced-motion preference",
+      "delayed image load without stage collapse or rail remount",
+      "approved tighter title gap"
+    ],
+    "productionPassed": true
+  },
+  "r2Coverage": {
+    "images": 27,
+    "ready": 14,
+    "remaining": [
+      {
+        "id": "i-dBjHWS2",
+        "title": "Narrative Western Art"
+      },
+      {
+        "id": "i-LJqNMfd",
+        "title": "Evening Conversation"
+      },
+      {
+        "id": "i-MTnkbbW",
+        "title": "H & P"
+      },
+      {
+        "id": "i-DctTrNG",
+        "title": "Where's the Buffalo?"
+      },
+      {
+        "id": "i-phL7LGd",
+        "title": "Speak Wyeth. Carry a Big Gun."
+      },
+      {
+        "id": "i-XQXSZzW",
+        "title": "Whiskey, luck and bad decisions"
+      },
+      {
+        "id": "i-M3fXnkq",
+        "title": "Willing Another Tomorrow"
+      },
+      {
+        "id": "i-LqQvxKs",
+        "title": "Chicken Pot Pie"
+      },
+      {
+        "id": "i-JVgpDGC",
+        "title": "Devil's in the Details"
+      },
+      {
+        "id": "i-XLhgVgj",
+        "title": "The Break of Dawn - The Final Chapter"
+      },
+      {
+        "id": "i-VzCVb9V",
+        "title": "Plain Choices"
+      },
+      {
+        "id": "i-qVp6kFw",
+        "title": "Nowhere Left to Turn"
+      },
+      {
+        "id": "i-Vgq438x",
+        "title": "The Promised Land"
+      }
+    ],
+    "sampleReadyImage": {
+      "id": "i-NKdPDCg",
+      "httpStatus": 200,
+      "imageSourceHeader": "r2"
+    },
+    "sampleJPEGFallbacks": [
+      {
+        "id": "i-dBjHWS2",
+        "httpStatus": 200
+      },
+      {
+        "id": "i-LJqNMfd",
+        "httpStatus": 200
+      }
+    ],
+    "r2MigrationPerformed": false
+  },
+  "publishedAt": "2026-12-04T05:28:03.192Z",
+  "verifiedAt": "2026-12-04T05:29:49.031Z",
+  "state": "ready",
+  "productionVerification": {
+    "checkedAt": "2026-12-04T05:28:49.793Z",
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "rows": [
+      {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "scrollWidth": 320,
+        "width": 320,
+        "cover": 632,
+        "coverDisplayWidth": 280,
+        "tapHeight": 56,
+        "coverCursor": "pointer",
+        "footerGap": 8,
+        "metadataExact": true,
+        "copyExact": true
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "width": 390,
+        "cover": 632,
+        "coverDisplayWidth": 350,
+        "tapHeight": 56,
+        "coverCursor": "pointer",
+        "footerGap": 8,
+        "metadataExact": true,
+        "copyExact": true
+      },
+      {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "scrollWidth": 768,
+        "width": 768,
+        "cover": 632,
+        "coverDisplayWidth": 384,
+        "tapHeight": 56,
+        "coverCursor": "pointer",
+        "footerGap": 8,
+        "metadataExact": true,
+        "copyExact": true
+      },
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "scrollWidth": 1440,
+        "width": 1440,
+        "cover": 632,
+        "coverDisplayWidth": 384,
+        "tapHeight": 56,
+        "coverCursor": "pointer",
+        "footerGap": 8,
+        "metadataExact": true,
+        "copyExact": true
+      }
+    ],
+    "modeResults": [
+      {
+        "mode": "commercial-narration",
+        "footer": true,
+        "share": false,
+        "prologueBreaksPreserved": true,
+        "placement": {
+          "footerBottom": 999.796875,
+          "rootBottom": 1031.796875,
+          "rootHeight": 1019.796875,
+          "viewport": 1000
+        },
+        "audio": [
+          {
+            "src": "https://media.k4studios.com/StoryShows/Narrative-Western-Art-V1/cover-narration-jane2-b-slow2.mp3",
+            "paused": false,
+            "currentTime": 0.118845,
+            "readyState": 4
+          },
+          {
+            "src": "",
+            "paused": true,
+            "currentTime": 0,
+            "readyState": 0
+          }
+        ]
+      }
+    ],
+    "browserErrors": []
+  },
+  "productionBlurbVerification": [
+    {
+      "selector": ".book-cover-link",
+      "url": "https://www.blurb.com/b/13114693-narrative-western-art-volume-1",
+      "status": 200,
+      "title": "Narrative Western Art — Volume 1 by Wayne Heim (K4 Studios) | Blurb Books"
+    },
+    {
+      "selector": ".book-purchase a",
+      "url": "https://www.blurb.com/b/13114693-narrative-western-art-volume-1",
+      "status": 200,
+      "title": "Narrative Western Art — Volume 1 by Wayne Heim (K4 Studios) | Blurb Books"
+    }
+  ],
+  "expeditionPostDeploySmoke": {
+    "passed": true,
+    "revision": "82f0a56f9e623fd2a584",
+    "realPhotoLoaded": true
+  },
+  "localServers": [
+    {
+      "port": 4321,
+      "status": 200
+    },
+    {
+      "port": 8888,
+      "status": 200
+    }
+  ]
+}
