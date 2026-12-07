@@ -30,7 +30,7 @@ export async function deliverEmailPayload(env, payload) {
       "x-k4-signature": signature,
     },
     body,
-    redirect: 'error',
+    redirect: 'manual',
     signal: AbortSignal.timeout(15000),
   });
   if (!response.ok) throw new Error(`Order email service returned ${response.status}.`);

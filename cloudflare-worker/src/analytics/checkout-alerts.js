@@ -42,7 +42,7 @@ export async function sendCheckoutErrorAlert(env, value, { now = Date.now() } = 
         method: 'POST', headers: {
           authorization: `Bearer ${env.STATS_ORDERS_TOKEN}`, 'content-type': 'application/json',
         },
-        body: JSON.stringify(alert), redirect: 'error', signal: AbortSignal.timeout(20000),
+        body: JSON.stringify(alert), redirect: 'manual', signal: AbortSignal.timeout(20000),
       }));
       httpStatus = response.status;
       const result = await response.json().catch(() => ({}));

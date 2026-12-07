@@ -7,6 +7,8 @@ import { sendCheckoutErrorAlert, notifyLoggedCheckoutError } from '../src/analyt
 import { checkoutErrorAlert, CHECKOUT_ERROR_STAGES } from '../../src/lib/commerce/checkoutErrorAlert.js';
 import worker from '../src/analytics/worker.js';
 import { handleCheckoutErrorAlert } from '../../cloudflare-commerce/src/checkoutErrorAlerts.js';
+import {Miniflare} from 'miniflare';
+import {build} from 'esbuild';
 
 function fixture() {
   const db = new DatabaseSync(':memory:');
@@ -172,7 +174,7 @@ test('the courier signs only the sanitized alert for the configured email servic
       const { headers, body } = options;
       const signature = crypto.createHmac('sha256', 'local-email-test-secret').update(headers['x-k4-timestamp'] + '.' + body).digest('hex');
       assert.equal(headers['x-k4-signature'], signature);
-      assert.equal(options.redirect, 'error');
+      assert.equal(options.redirect, 'manual');
       assert.equal(body.includes('private@example.test'), false);
       assert.equal(body.includes('arbitrary-recipient'), false);
       return Response.json({ success: true });
@@ -188,4 +190,29 @@ test('the courier signs only the sanitized alert for the configured email servic
     assert.equal((await handleCheckoutErrorAlert(wrong, env)).status, 401);
     assert.equal(calls, 1);
   } finally { globalThis.fetch = originalFetch; }
+});
+
+test('the real Cloudflare runtime delivers through a service binding with the deployed compatibility date', async () => {
+  const bundled = await build({stdin: {contents: `import {sendCheckoutErrorAlert} from './cloudflare-worker/src/analytics/checkout-alerts.js';
+    export default {async fetch(request,env){return Response.json(await sendCheckoutErrorAlert(env,{eventId:'1',stage:'config',occurredAt:'2026-12-07T14:25:12Z',imageIds:['i-xr5chJG']}));}};`,
+    resolveDir: process.cwd(), loader: 'js'}, bundle: true, platform: 'browser', format: 'esm', write: false});
+  let sent = 0;
+  const mf = new Miniflare({modules: true, compatibilityDate: '2024-01-01', script: bundled.outputFiles[0].text,
+    d1Databases: ['DB'], bindings: {CHECKOUT_ALERTS_ENABLED: 'true', STATS_ORDERS_TOKEN: 'local-runtime-test'},
+    serviceBindings: {K4_COMMERCE: async request => {
+      assert.equal(request.headers.get('authorization'), 'Bearer local-runtime-test');
+      assert.equal((await request.json()).stage, 'config');
+      sent++; return Response.json({sent: true});
+    }},
+  });
+  try {
+    const db = await mf.getD1Database('DB');
+    const migration = fs.readFileSync(new URL('../migrations/2026-12-07-add-checkout-error-alerts.sql', import.meta.url), 'utf8').replace(/^--.*$/gm, '');
+    for (const statement of migration.split(';').filter(s => s.trim())) await db.prepare(statement).run();
+    const result = await (await mf.dispatchFetch('https://local.test')).json();
+    assert.equal(result.status, 'sent');
+    assert.equal(sent, 1);
+    const row = await db.prepare('SELECT status FROM checkout_alert_attempts').first();
+    assert.equal(row.status, 'sent');
+  } finally {await mf.dispose();}
 });
