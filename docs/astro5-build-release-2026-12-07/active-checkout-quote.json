@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-07T23:03:35.849Z",
+  "passed": true,
+  "activeEndpoint": "Existing Cloudflare commerce /quote",
+  "items": [
+    {
+      "id": "i-C5ZGjMH-foundation-11x14-lustre",
+      "productKey": "foundation-11x14-lustre",
+      "price": 150
+    },
+    {
+      "id": "i-xpv7z8j-legend-30x40-cotton-rag",
+      "productKey": "legend-30x40-cotton-rag",
+      "price": 3800
+    },
+    {
+      "id": "i-xqbdC8P-engrained",
+      "productKey": "engrained-i-xqbdC8P",
+      "price": 1600
+    }
+  ],
+  "merchandiseCents": 555000,
+  "shippingCents": 17500,
+  "taxCents": 38644,
+  "totalCents": 611144,
+  "cloudflareTransactionWorkerInvocations": 1,
+  "ordersCreated": 0,
+  "paymentsAttempted": 0,
+  "emailsSent": 0,
+  "netlifyQuoteNote": "The unused /api/cart/quote path returns 404 on both old and new Netlify deployments. The actual checkout component calls the existing Cloudflare /quote endpoint."
+}

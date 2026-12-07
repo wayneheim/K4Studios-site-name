@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-07T23:09:50.143Z",
+  "origin": "https://www.k4studios.com",
+  "feedOffers": 8108,
+  "allOtherFeedFieldsPreserved": true,
+  "checks": [
+    {
+      "name": "13 hosted offers: direct 200, canonical, initial SKU and price",
+      "passed": true
+    },
+    {
+      "id": "i-22hf958-foundation-11x14-lustre",
+      "productKey": "foundation-11x14-lustre",
+      "imageId": "i-22hf958",
+      "price": 150,
+      "realPhotoLoaded": true,
+      "cartMatched": true
+    },
+    {
+      "id": "i-3R8rc7C-legend-30x40-cotton-rag",
+      "productKey": "legend-30x40-cotton-rag",
+      "imageId": "i-3R8rc7C",
+      "price": 3800,
+      "realPhotoLoaded": true,
+      "cartMatched": true
+    },
+    {
+      "id": "i-4cdDwZt-engrained",
+      "productKey": "engrained-i-4cdDwZt",
+      "imageId": "i-4cdDwZt",
+      "price": 1100,
+      "realPhotoLoaded": true,
+      "cartMatched": true
+    },
+    {
+      "name": "Existing Expedition live photo delivery",
+      "merchantIncluded": false,
+      "realPhotoLoaded": true
+    }
+  ],
+  "passed": true
+}

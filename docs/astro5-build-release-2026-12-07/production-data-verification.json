@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-07T23:12:55.696Z",
+  "passed": true,
+  "productionDeploy": "6b173a05735914380a820954",
+  "autoPublishingRestored": true,
+  "publicData": [
+    {
+      "file": "google-merchant-feed.xml",
+      "sha256": "e4b09d73d560045264b418ecca75c4cbe1a172d65a1a6d452f32c07d14253b21",
+      "unchanged": true
+    },
+    {
+      "file": "pricingConfig.json",
+      "sha256": "9b50dec95af72ff119d708284a6343a7ad435fad1eab27594e7702caed7eeae5",
+      "unchanged": true
+    },
+    {
+      "file": "data/seriesRegistry.json",
+      "sha256": "ccdd2363023dc98250b38bd0f5dff852ccb0d44ec1e47e2591b8aa24277cf5ca",
+      "unchanged": true
+    },
+    {
+      "file": "data/engrainedData.json",
+      "sha256": "0418bbf7674b34cb5a24848e73dc2c87bc6aee068caa74184fb1755de73095f2",
+      "unchanged": true
+    },
+    {
+      "file": "merchant-canonical-paths.json",
+      "sha256": "bb10461f07dc13ba0a0c6732ffce692ed3a3dbf5b4015e00eb385044bf9ff11b",
+      "unchanged": true
+    }
+  ],
+  "landingDirect200": true,
+  "noPreviewNoindexHeader": true
+}

@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-07T22:18:31.128Z",
+  "checkout": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\astro5-build-release",
+  "baselineDeploy": "6b1706ed2d053fe0de51f383",
+  "baselineUrl": "https://6b1706ed2d053fe0de51f383--k4studios.netlify.app",
+  "baselineFiles": 5250,
+  "baselineHtml": 4614,
+  "localArtifactMatches": [
+    {
+      "source": "tmp/merchant-coordinated/release/dist",
+      "checked": 4614,
+      "missing": 0,
+      "different": 0
+    }
+  ],
+  "dependencyHardlinks": 59646
+}

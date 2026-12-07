@@ -1,0 +1,207 @@
+{
+  "buildId": "6b173a05735914380a820952",
+  "deployId": "6b173a05735914380a820954",
+  "sourceCommit": "5d4a3d240c3747aa53d789a76a4dcca724a0c3ee",
+  "steps": [
+    {
+      "ts": 1796684352412,
+      "message": "[pipeline] RESOURCES {\"cpuLimit\":3,\"memoryLimitMiB\":7965,\"availableMiB\":7180,\"heapMiB\":4882,\"generatorJobs\":3,\"htmlWorkers\":3,\"astroConcurrency\":3,\"uvThreads\":4,\"heapExplicit\":false}"
+    },
+    {
+      "ts": 1796684352413,
+      "message": "[pipeline] START gen:master-data"
+    },
+    {
+      "ts": 1796684352651,
+      "message": "[pipeline] PASS gen:master-data 0.24s"
+    },
+    {
+      "ts": 1796684352651,
+      "message": "[pipeline] START gen:chapter-doorway-links"
+    },
+    {
+      "ts": 1796684352652,
+      "message": "[pipeline] START gen:prefetch-map"
+    },
+    {
+      "ts": 1796684352739,
+      "message": "[pipeline] PASS gen:prefetch-map 0.09s"
+    },
+    {
+      "ts": 1796684352819,
+      "message": "[pipeline] PASS gen:chapter-doorway-links 0.17s"
+    },
+    {
+      "ts": 1796684352819,
+      "message": "[pipeline] START gen:image-filename-slugs"
+    },
+    {
+      "ts": 1796684353040,
+      "message": "[pipeline] PASS gen:image-filename-slugs 0.22s"
+    },
+    {
+      "ts": 1796684353041,
+      "message": "[pipeline] START gen:image-id-map"
+    },
+    {
+      "ts": 1796684353042,
+      "message": "[pipeline] START gen:merchant-products"
+    },
+    {
+      "ts": 1796684353046,
+      "message": "[pipeline] START gen:story-slider"
+    },
+    {
+      "ts": 1796684353109,
+      "message": "[pipeline] PASS gen:story-slider 0.07s"
+    },
+    {
+      "ts": 1796684353109,
+      "message": "[pipeline] START gen:commerce-collector-notes"
+    },
+    {
+      "ts": 1796684353163,
+      "message": "[pipeline] PASS gen:image-id-map 0.12s"
+    },
+    {
+      "ts": 1796684353165,
+      "message": "[pipeline] START gen:image-manifest"
+    },
+    {
+      "ts": 1796684353370,
+      "message": "[pipeline] PASS gen:commerce-collector-notes 0.26s"
+    },
+    {
+      "ts": 1796684353370,
+      "message": "[pipeline] START copy:pricing"
+    },
+    {
+      "ts": 1796684353985,
+      "message": "[pipeline] PASS copy:pricing 0.61s"
+    },
+    {
+      "ts": 1796684353988,
+      "message": "[pipeline] START copy:series-data"
+    },
+    {
+      "ts": 1796684353992,
+      "message": "[pipeline] PASS gen:image-manifest 0.82s"
+    },
+    {
+      "ts": 1796684353992,
+      "message": "[pipeline] START gen:carousel-pools"
+    },
+    {
+      "ts": 1796684354135,
+      "message": "[pipeline] PASS copy:series-data 0.15s"
+    },
+    {
+      "ts": 1796684354135,
+      "message": "[pipeline] START gen:commerce-fulfillment-links"
+    },
+    {
+      "ts": 1796684354247,
+      "message": "[pipeline] PASS gen:commerce-fulfillment-links 0.11s"
+    },
+    {
+      "ts": 1796684354248,
+      "message": "[pipeline] START gen:engrained-data"
+    },
+    {
+      "ts": 1796684354303,
+      "message": "[pipeline] PASS gen:engrained-data 0.06s"
+    },
+    {
+      "ts": 1796684354308,
+      "message": "[pipeline] START gen:artwork-search"
+    },
+    {
+      "ts": 1796684354359,
+      "message": "[pipeline] PASS gen:carousel-pools 0.37s"
+    },
+    {
+      "ts": 1796684354659,
+      "message": "[pipeline] PASS gen:merchant-products 1.62s"
+    },
+    {
+      "ts": 1796684354660,
+      "message": "[pipeline] START gen:image-sitemaps"
+    },
+    {
+      "ts": 1796684355269,
+      "message": "[pipeline] PASS gen:image-sitemaps 0.61s"
+    },
+    {
+      "ts": 1796684356218,
+      "message": "[pipeline] PASS gen:artwork-search 1.91s"
+    },
+    {
+      "ts": 1796684356219,
+      "message": "[pipeline] START gen:sitemap"
+    },
+    {
+      "ts": 1796684360174,
+      "message": "[pipeline] PASS gen:sitemap 3.95s"
+    },
+    {
+      "ts": 1796684360174,
+      "message": "[pipeline] START gen:sitemap:matches"
+    },
+    {
+      "ts": 1796684360343,
+      "message": "[pipeline] PASS gen:sitemap:matches 0.17s"
+    },
+    {
+      "ts": 1796684360343,
+      "message": "[pipeline] START build:astro:fast"
+    },
+    {
+      "ts": 1796684489059,
+      "message": "[pipeline] PASS build:astro:fast 128.72s"
+    },
+    {
+      "ts": 1796684489060,
+      "message": "[pipeline] START copy:redirects"
+    },
+    {
+      "ts": 1796684489452,
+      "message": "[pipeline] PASS copy:redirects 0.39s"
+    },
+    {
+      "ts": 1796684489452,
+      "message": "[pipeline] START sanitize:public-output"
+    },
+    {
+      "ts": 1796684493420,
+      "message": "[pipeline] PASS sanitize:public-output 3.97s"
+    },
+    {
+      "ts": 1796684493420,
+      "message": "[pipeline] START audit:canonical-host"
+    },
+    {
+      "ts": 1796684495750,
+      "message": "[pipeline] PASS audit:canonical-host 2.33s"
+    },
+    {
+      "ts": 1796684495751,
+      "message": "[pipeline] START audit:public-smugmug-links"
+    },
+    {
+      "ts": 1796684499829,
+      "message": "[pipeline] PASS audit:public-smugmug-links 4.08s"
+    },
+    {
+      "ts": 1796684499830,
+      "message": "[pipeline] START guard:deploy:ssr"
+    },
+    {
+      "ts": 1796684507067,
+      "message": "[pipeline] PASS guard:deploy:ssr 7.24s"
+    },
+    {
+      "ts": 1796684507081,
+      "message": "[pipeline] COMPLETE 154.67s; all 24 stages and pricing guard passed."
+    }
+  ]
+}

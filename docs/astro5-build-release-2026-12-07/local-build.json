@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-12-07T22:21:08.046Z",
+  "code": 0,
+  "seconds": 135.3142309,
+  "checkout": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\astro5-build-release",
+  "frozenApi": false,
+  "command": "npm run build"
+}

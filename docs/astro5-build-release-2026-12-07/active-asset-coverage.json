@@ -1,0 +1,7 @@
+{
+  "checkedAt": "2026-12-07T23:06:36.127Z",
+  "html": 4614,
+  "activeAssetGraph": 314,
+  "missing": [],
+  "method": "Every script/style/island asset in current production HTML, plus transitively referenced same-directory JS/CSS assets, compared to new deploy manifest."
+}

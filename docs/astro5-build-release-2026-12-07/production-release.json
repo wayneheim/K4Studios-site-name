@@ -1,0 +1,198 @@
+{
+  "publishedAt": "2026-12-07T23:07:25.151Z",
+  "sourceCommit": "5d4a3d240c3747aa53d789a76a4dcca724a0c3ee",
+  "productionDeploy": "6b173a05735914380a820954",
+  "previousProductionDeploy": "6b1706ed2d053fe0de51f383",
+  "url": "https://www.k4studios.com",
+  "netlifyBuildId": "6b173a05735914380a820952",
+  "pipeline": "[pipeline] COMPLETE 154.67s; all 24 stages and pricing guard passed.",
+  "passedStages": 24,
+  "autoPublishingRestored": true,
+  "astro": "5.12.9",
+  "netlifyAdapter": "6.5.6",
+  "functionRuntime": "nodejs24.x",
+  "astro7Deployed": false,
+  "verifiedAt": "2026-12-07T23:12:55.696Z",
+  "passed": true,
+  "netlifyPipeline": {
+    "command": "npm run build && node scripts/purge-cloudflare.js",
+    "packageBuild": "node scripts/build-pipeline.mjs",
+    "completeStages": 24,
+    "seconds": 154.67,
+    "originalSanitizerUsed": false,
+    "resourceDetection": "Netlify quota: 3 CPUs, about 8 GiB memory; generator/HTML workers=3. Workstation defaults remain adaptive."
+  },
+  "commercialIntegrity": {
+    "feedByteIdentical": true,
+    "publishedOffers": 8108,
+    "eligibleVariants": 9153,
+    "artworkGroups": 3485,
+    "feedSha256": "e4b09d73d560045264b418ecca75c4cbe1a172d65a1a6d452f32c07d14253b21",
+    "commercialHtmlSha256": "179d549d0585a6adf689b786b8fea5292423bbedd736d8f2d4b5bf5f08c15dc6",
+    "scope": "All actual rendered ProductGroups, variant data, canonical URLs and serialized purchasing selections fingerprinted in the Netlify build and compared exactly to current production HTML. A hosted HTTP comparison of all 3,485 canonical groups also passed. Prices, availability, IDs, feed links, commercial policies and public catalog data remain unchanged."
+  },
+  "validation": {
+    "focusedRegressionTests": 9,
+    "productionBrowser": {
+      "checkedAt": "2026-12-07T23:09:50.143Z",
+      "origin": "https://www.k4studios.com",
+      "feedOffers": 8108,
+      "allOtherFeedFieldsPreserved": true,
+      "checks": [
+        {
+          "name": "13 hosted offers: direct 200, canonical, initial SKU and price",
+          "passed": true
+        },
+        {
+          "id": "i-22hf958-foundation-11x14-lustre",
+          "productKey": "foundation-11x14-lustre",
+          "imageId": "i-22hf958",
+          "price": 150,
+          "realPhotoLoaded": true,
+          "cartMatched": true
+        },
+        {
+          "id": "i-3R8rc7C-legend-30x40-cotton-rag",
+          "productKey": "legend-30x40-cotton-rag",
+          "imageId": "i-3R8rc7C",
+          "price": 3800,
+          "realPhotoLoaded": true,
+          "cartMatched": true
+        },
+        {
+          "id": "i-4cdDwZt-engrained",
+          "productKey": "engrained-i-4cdDwZt",
+          "imageId": "i-4cdDwZt",
+          "price": 1100,
+          "realPhotoLoaded": true,
+          "cartMatched": true
+        },
+        {
+          "name": "Existing Expedition live photo delivery",
+          "merchantIncluded": false,
+          "realPhotoLoaded": true
+        }
+      ],
+      "passed": true
+    },
+    "redirects": {
+      "printPatterns": 97,
+      "legacySketchGalleryGroups": 51,
+      "passed": true,
+      "permanent301": true,
+      "attributionPreserved": true
+    },
+    "staticAssets": {
+      "checked": 98,
+      "missing": 0,
+      "unexpectedDifferences": 0,
+      "svgLineEndingsOnly": [
+        "/icons/hand.svg"
+      ]
+    },
+    "activeCachedPageAssets": {
+      "checked": 314,
+      "missing": 0
+    },
+    "quote": {
+      "checkedAt": "2026-12-07T23:03:35.849Z",
+      "passed": true,
+      "activeEndpoint": "Existing Cloudflare commerce /quote",
+      "items": [
+        {
+          "id": "i-C5ZGjMH-foundation-11x14-lustre",
+          "productKey": "foundation-11x14-lustre",
+          "price": 150
+        },
+        {
+          "id": "i-xpv7z8j-legend-30x40-cotton-rag",
+          "productKey": "legend-30x40-cotton-rag",
+          "price": 3800
+        },
+        {
+          "id": "i-xqbdC8P-engrained",
+          "productKey": "engrained-i-xqbdC8P",
+          "price": 1600
+        }
+      ],
+      "merchandiseCents": 555000,
+      "shippingCents": 17500,
+      "taxCents": 38644,
+      "totalCents": 611144,
+      "cloudflareTransactionWorkerInvocations": 1,
+      "ordersCreated": 0,
+      "paymentsAttempted": 0,
+      "emailsSent": 0,
+      "netlifyQuoteNote": "The unused /api/cart/quote path returns 404 on both old and new Netlify deployments. The actual checkout component calls the existing Cloudflare /quote endpoint."
+    },
+    "productionNoPreviewNoindex": true
+  },
+  "buildPortabilityCorrections": [
+    "Load existing CommonJS Expedition helpers through native Node createRequire so Netlify Linux config evaluation works.",
+    "Publish the existing non-secret cart endpoint consistently in build contexts.",
+    "Keep Node 24.11.0 for builds and explicitly pin existing production function runtime to nodejs24.x. The account uses normal default environment scopes; no plan upgrade was made.",
+    "Keep PDF literal-byte normalization deterministic across Node runtimes, preserving the measured existing production text."
+  ],
+  "assetCasingAudit": "The 13 uppercase Public/ files already have byte-identical lowercase-directory copies. No asset moves or removals were committed.",
+  "sourcePolicy": "Only the reviewed Astro 5 build work and required build portability/verification corrections were pushed. Unrelated image-worker, editorial and generated working changes were excluded. Pricing publication remains Save -> build -> deploy.",
+  "servingInventory": {
+    "publicPages": "Physical HTML/static data; zero rendering-function invocations. No new SSR or public loader routes.",
+    "functions": {
+      "before": 29,
+      "after": 29,
+      "added": [],
+      "removed": [],
+      "runtimeBefore": "nodejs24.x",
+      "runtimeAfter": "nodejs24.x"
+    },
+    "schedules": {
+      "netlifyBefore": [],
+      "netlifyAfter": [],
+      "newCloudflareSchedules": 0
+    },
+    "adminLane": {
+      "configuredSSRPaths": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "cachePolicy": "No cache headers changed. These Astro admin route sources add no explicit cache directive; existing framework/platform and administrative API policies continue.",
+      "measuredAdminMarkersLast24Hours": 0,
+      "measurementScope": "Existing Netlify function logs only. Administrative markers aggregated as one lane; raw logs, request identifiers and customer data are never persisted. Marker counts are measured observations, not a hard budget or a completeness claim for uninstrumented history. No functions invoked for this read.",
+      "expectedInvocationsPerDay": "Wayne-only demand; no new automatic calls. Observed administrative markers=0 in the measured 24-hour window; uninstrumented history is not assigned a false zero."
+    },
+    "legacyNetlifyQuote": {
+      "configuredPath": "/api/cart/quote",
+      "handlerCachePolicy": "no-store",
+      "observedPublicBehavior": "404 on both baseline and new deployment; unchanged and unused by the active checkout."
+    },
+    "activeCheckout": {
+      "platform": "Cloudflare existing commerce worker",
+      "path": "/quote",
+      "cachePolicy": "Existing non-cacheable transaction response; unchanged.",
+      "expectedInvocationsPerDay": "q quote POSTs + p uncached CORS preflights per day; no additional calls introduced.",
+      "verificationInvocations": 1
+    },
+    "newRuntimeServices": 0,
+    "additionalOngoingRuntimeCosts": 0
+  },
+  "rollback": {
+    "tag": "astro5-before-build-optimization-2026-12-07",
+    "sourceBefore": "8097e8797844e899817c4a7fb2017d42d67e2a6c",
+    "netlifyDeploy": "6b1706ed2d053fe0de51f383",
+    "procedure": "Republish the previous Netlify deployment to revert only this build release while keeping the shared Merchant architecture and unchanged feed. Source performance commits are separately reversible; retain the resource helper until its consumers are reverted. Keep the native CommonJS/Node compatibility fixes for future cloud builds. The Node runtime pin matches the prior deployment and can remain.",
+    "merchantArchitectureReverted": false
+  },
+  "astro7": {
+    "status": "Archived and on hold",
+    "tag": "archive/astro7-prepared-on-hold-2026-12-07",
+    "deployed": false
+  },
+  "notes": [
+    "The first draft surfaced an existing CommonJS config-loader problem. It was corrected before publication.",
+    "Bulk hosted checks encountered temporary transport errors; failed requests were retried over IPv4 at a bounded rate. All 3,485 groups ultimately matched. No production traffic protections were changed.",
+    "A clean rebuild plus explicit existing Node 24 runtime pin preserved all 29 function runtimes.",
+    "The temporary publication hold was removed after the verified release went live."
+  ]
+}

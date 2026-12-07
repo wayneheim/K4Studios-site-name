@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-12-07T23:00:58.175Z",
+  "key": "AWS_LAMBDA_JS_RUNTIME",
+  "value": "nodejs24.x",
+  "context": "production",
+  "scopes": [
+    "builds",
+    "functions",
+    "post_processing",
+    "runtime"
+  ],
+  "previous": null,
+  "purpose": "Preserve existing production Node 24 functions across cloud builds.",
+  "accountPlanUnchanged": true,
+  "noNewFunctions": true
+}

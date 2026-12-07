@@ -1,0 +1,900 @@
+{
+  "checkedAt": "2026-12-07T23:10:17.184Z",
+  "origin": "https://www.k4studios.com",
+  "passed": true,
+  "allPrintRulesChecked": 97,
+  "sketchGalleryGroups": 51,
+  "attributionPreserved": true,
+  "singlePermanentHop": true,
+  "results": [
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/i-xhX479V/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/i-xhX479V?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-xqbdC8P/print/engrained-i-xqbdC8P",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/i-xhX479V?utm_source=build-release&gclid=preservation-test&print=engrained-i-xqbdC8P",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/i-834cDZ8/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/i-834cDZ8?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-xpv7z8j/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-xpv7z8j?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-swWgKsW/print/engrained-i-swWgKsW",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-LCspRF4?utm_source=build-release&gclid=preservation-test&print=engrained-i-swWgKsW",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-Shpfdbm/print/engrained-i-Shpfdbm",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-ncFcHDM?utm_source=build-release&gclid=preservation-test&print=engrained-i-Shpfdbm",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-B8sDF3M/print/engrained-i-B8sDF3M",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-c5K798H?utm_source=build-release&gclid=preservation-test&print=engrained-i-B8sDF3M",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-rxQn29x/print/engrained-i-rxQn29x",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-7Mzzbvp?utm_source=build-release&gclid=preservation-test&print=engrained-i-rxQn29x",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-VrbD648/print/engrained-i-VrbD648",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-bfKMXS9?utm_source=build-release&gclid=preservation-test&print=engrained-i-VrbD648",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-8pfC4qn/print/engrained-i-8pfC4qn",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-7VWX9vk?utm_source=build-release&gclid=preservation-test&print=engrained-i-8pfC4qn",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-thTwwHZ/print/engrained-i-thTwwHZ",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-44jcjTQ?utm_source=build-release&gclid=preservation-test&print=engrained-i-thTwwHZ",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-gM5crmq/print/engrained-i-gM5crmq",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-kQfftQ2?utm_source=build-release&gclid=preservation-test&print=engrained-i-gM5crmq",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-PnGsDQp/print/engrained-i-PnGsDQp",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-B7ZSdfs?utm_source=build-release&gclid=preservation-test&print=engrained-i-PnGsDQp",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-hCk9fs9/print/engrained-i-hCk9fs9",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-bq4FKvX?utm_source=build-release&gclid=preservation-test&print=engrained-i-hCk9fs9",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-8hMzqz2/print/engrained-i-8hMzqz2",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-fM9qmKW?utm_source=build-release&gclid=preservation-test&print=engrained-i-8hMzqz2",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-svbQj25/print/engrained-i-svbQj25",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-G7csptc?utm_source=build-release&gclid=preservation-test&print=engrained-i-svbQj25",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-jL4Gk5N/print/engrained-i-jL4Gk5N",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-RsLmsLZ?utm_source=build-release&gclid=preservation-test&print=engrained-i-jL4Gk5N",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-bVSh9xt/print/engrained-i-bVSh9xt",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-Wx5scCf?utm_source=build-release&gclid=preservation-test&print=engrained-i-bVSh9xt",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-4pQCmVZ/print/engrained-i-4pQCmVZ",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-jcLJT4J?utm_source=build-release&gclid=preservation-test&print=engrained-i-4pQCmVZ",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-G8gfsL5/print/engrained-i-G8gfsL5",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-rfFBRQM?utm_source=build-release&gclid=preservation-test&print=engrained-i-G8gfsL5",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-J6Gdmr4/print/engrained-i-J6Gdmr4",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-LL2Gp5r?utm_source=build-release&gclid=preservation-test&print=engrained-i-J6Gdmr4",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-LdQzCRt/print/engrained-i-LdQzCRt",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-trZrk2w?utm_source=build-release&gclid=preservation-test&print=engrained-i-LdQzCRt",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-4QZ7HPR/print/engrained-i-4QZ7HPR",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-HBRmWg4?utm_source=build-release&gclid=preservation-test&print=engrained-i-4QZ7HPR",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-wX39m6G/print/engrained-i-wX39m6G",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-MHGPvcs?utm_source=build-release&gclid=preservation-test&print=engrained-i-wX39m6G",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-wV53528/print/engrained-i-wV53528",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-hMXZ8Xh?utm_source=build-release&gclid=preservation-test&print=engrained-i-wV53528",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-x6rrj3V/print/engrained-i-x6rrj3V",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-Vr8vzjt?utm_source=build-release&gclid=preservation-test&print=engrained-i-x6rrj3V",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-vhmHCCM/print/engrained-i-vhmHCCM",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-6Ffpw9t?utm_source=build-release&gclid=preservation-test&print=engrained-i-vhmHCCM",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-PkspRGs/print/engrained-i-PkspRGs",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-fCG2nm8?utm_source=build-release&gclid=preservation-test&print=engrained-i-PkspRGs",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-5VmRqpZ/print/engrained-i-5VmRqpZ",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-Nn7scqm?utm_source=build-release&gclid=preservation-test&print=engrained-i-5VmRqpZ",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-mrHbrNb/print/engrained-i-mrHbrNb",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-5FX3W9r?utm_source=build-release&gclid=preservation-test&print=engrained-i-mrHbrNb",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-ZNTzTJ7/print/engrained-i-ZNTzTJ7",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-mLPgSpC?utm_source=build-release&gclid=preservation-test&print=engrained-i-ZNTzTJ7",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-JfqzrnN/print/engrained-i-JfqzrnN",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-pNSX6cp?utm_source=build-release&gclid=preservation-test&print=engrained-i-JfqzrnN",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-gFTwXkq/print/engrained-i-gFTwXkq",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-TLDkd5q?utm_source=build-release&gclid=preservation-test&print=engrained-i-gFTwXkq",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-zdvVgqx/print/engrained-i-zdvVgqx",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-qVZ9m7j?utm_source=build-release&gclid=preservation-test&print=engrained-i-zdvVgqx",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-hntD8Vp/print/engrained-i-hntD8Vp",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-JKnW497?utm_source=build-release&gclid=preservation-test&print=engrained-i-hntD8Vp",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-nmDtVXP/print/engrained-i-nmDtVXP",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-T7TFJX2?utm_source=build-release&gclid=preservation-test&print=engrained-i-nmDtVXP",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-Lk9XZKB/print/engrained-i-Lk9XZKB",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-8Ddjt5W?utm_source=build-release&gclid=preservation-test&print=engrained-i-Lk9XZKB",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/i-mqQxwNn/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/i-mqQxwNn?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-6xn5rMd/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-6xn5rMd?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-ZWDpsxz/print/engrained-i-ZWDpsxz",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-w3JBvXs?utm_source=build-release&gclid=preservation-test&print=engrained-i-ZWDpsxz",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-2GsTkqf/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-2GsTkqf?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/i-gQmqxZJ/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/i-gQmqxZJ?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/i-Z54nXZm/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/i-Z54nXZm?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-8zkKqtg/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-8zkKqtg?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-MhMbDtL/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-MhMbDtL?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-4p3fBxJ/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-4p3fBxJ?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-p8JdtJM/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-p8JdtJM?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/i-rBtrrtx/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/i-rBtrrtx?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-t6xx8Cq/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-t6xx8Cq?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-8QXD4Cq/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-8QXD4Cq?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-HZVV8J2/print/engrained-i-HZVV8J2",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-4cLQTsM?utm_source=build-release&gclid=preservation-test&print=engrained-i-HZVV8J2",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-7FwpMPD/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-7FwpMPD?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery/i-wqJHvpV/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery/i-wqJHvpV?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/i-GBTSWkW/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/i-GBTSWkW?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/i-fgkX7Jn/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/i-fgkX7Jn?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-G6gftd8/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-G6gftd8?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-b4wG4vh/print/engrained-i-b4wG4vh",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-jWDDpC4?utm_source=build-release&gclid=preservation-test&print=engrained-i-b4wG4vh",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-4cdDwZt/print/engrained-i-4cdDwZt",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9?utm_source=build-release&gclid=preservation-test&print=engrained-i-4cdDwZt",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-VGxwS5N/print/engrained-i-VGxwS5N",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-b6dRFxv?utm_source=build-release&gclid=preservation-test&print=engrained-i-VGxwS5N",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains/i-5DbNvHj/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains/i-5DbNvHj?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/i-Pgks2np/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/i-Pgks2np?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color/i-VzhZFL7/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color/i-VzhZFL7?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/i-FrDFN7V/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/i-FrDFN7V?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars/i-QgkMVvX/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars/i-QgkMVvX?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-M2fMMNQ/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-M2fMMNQ?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Canada-Western/i-VJfbx5Z/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Canada-Western/i-VJfbx5Z?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/The-Faroe-Islands/i-9nbhQs2/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/The-Faroe-Islands/i-9nbhQs2?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland/i-j4PxV9D/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland/i-j4PxV9D?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland/i-QfHn5BW/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland/i-QfHn5BW?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/i-gr3rsVB/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/i-gr3rsVB?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/i-6Vj6H86/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/i-6Vj6H86?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery/i-8tvnHvW/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery/i-8tvnHvW?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-P2MJv28/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-P2MJv28?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains/i-sTCJ5dz/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains/i-sTCJ5dz?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-XhWrKdZ/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-XhWrKdZ?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Sunsets/i-XmVfrdk/print/chronicle-11x17-cotton-rag",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Sunsets/i-XmVfrdk?utm_source=build-release&gclid=preservation-test&print=chronicle-11x17-cotton-rag",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color/i-ZxWZpmH/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color/i-ZxWZpmH?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White/i-ZgXTnCV/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White/i-ZgXTnCV?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Portraits/Color/i-nxz6Zxg/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits/Color/i-nxz6Zxg?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Portraits/Black-White/i-RNzNnCf/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits/Black-White/i-RNzNnCf?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-8JSFvtM/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-8JSFvtM?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Transportation/Boats/i-vbVkS8z/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Boats/i-vbVkS8z?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Transportation/Cars/i-c8SFXzH/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Cars/i-c8SFXzH?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Transportation/Military/i-nFzhgqf/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Military/i-nFzhgqf?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Transportation/Planes/i-pwMVKTQ/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Planes/i-pwMVKTQ?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Transportation/Trains/i-tqSQMQK/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Trains/i-tqSQMQK?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Architecture/Gallery/i-kdkL5WG/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Architecture/Gallery/i-kdkL5WG?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-Hphs4MG/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-Hphs4MG?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Miscellaneous/Pets/i-s3nMQsB/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous/Pets/i-s3nMQsB?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Galleries/Fine-Art-Photography/Miscellaneous/Wildlife/i-Vq3RmbR/print/sketch-5x7-pearl",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous/Wildlife/i-Vq3RmbR?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-BmwzGg4/print/engrained-i-BmwzGg4",
+      "target": "https://www.k4studios.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-BmwzGg4?utm_source=build-release&gclid=preservation-test&print=engrained-i-BmwzGg4",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-hVBkc7Q/print/engrained-i-hVBkc7Q",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-6PzCQW9?utm_source=build-release&gclid=preservation-test&print=engrained-i-hVBkc7Q",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-Prk5NPT/print/engrained-i-Prk5NPT",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-Q2NXpjG?utm_source=build-release&gclid=preservation-test&print=engrained-i-Prk5NPT",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-C58KMqF/print/engrained-i-C58KMqF",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-6VQKFs5?utm_source=build-release&gclid=preservation-test&print=engrained-i-C58KMqF",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-NQ5tCTb/print/engrained-i-NQ5tCTb",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-N226DMX?utm_source=build-release&gclid=preservation-test&print=engrained-i-NQ5tCTb",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-xF7p92v/print/engrained-i-xF7p92v",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-JqwF5sW?utm_source=build-release&gclid=preservation-test&print=engrained-i-xF7p92v",
+      "status": 301
+    },
+    {
+      "kind": "print-pattern",
+      "old": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-6rWZnHP/print/engrained-i-6rWZnHP",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-73H3wLV?utm_source=build-release&gclid=preservation-test&print=engrained-i-6rWZnHP",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Architecture/Gallery/i-2NT6fPf-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Architecture/Gallery/i-2NT6fPf?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Canada-Western/i-2KLWL8W-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Canada-Western/i-2KLWL8W?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland/i-3fR8r7r-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland/i-3fR8r7r?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland/i-4DspwhB-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland/i-4DspwhB?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/The-Faroe-Islands/i-23tZWBK-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/The-Faroe-Islands/i-23tZWBK?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/i-2N4ghBL-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/i-2N4ghBL?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/i-2MmTpqQ-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/i-2MmTpqQ?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery/i-8tvnHvW-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery/i-8tvnHvW?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-2Jr5X8d-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-2Jr5X8d?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White/i-32QwpNJ-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White/i-32QwpNJ?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color/i-4S3C7Hx-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color/i-4S3C7Hx?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains/i-2DcTtvw-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains/i-2DcTtvw?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Sunsets/i-2hVf7F4-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Sunsets/i-2hVf7F4?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-2fQqHxW-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-2fQqHxW?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Miscellaneous/Pets/i-5JVMpJZ-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous/Pets/i-5JVMpJZ?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-28k5KDN-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-28k5KDN?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Miscellaneous/Wildlife/i-GDgGnbJ-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous/Wildlife/i-GDgGnbJ?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Portraits/Black-White/i-4k3RNmc-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits/Black-White/i-4k3RNmc?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Portraits/Color/i-3pJD592-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits/Color/i-3pJD592?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-2KDvpNm-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-2KDvpNm?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Transportation/Boats/i-DJqFfsq-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Boats/i-DJqFfsq?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Transportation/Cars/i-336zMPt-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Cars/i-336zMPt?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Transportation/Military/i-6gP4DrL-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Military/i-6gP4DrL?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Transportation/Planes/i-28wLMv4-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Planes/i-28wLMv4?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Fine-Art-Photography/Transportation/Trains/i-3GkJNWF-sketch",
+      "target": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Trains/i-3GkJNWF?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/i-2rXwHbt-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/i-2rXwHbt?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/i-2pHXbPq-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/i-2pHXbPq?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-5WZKmbB-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-5WZKmbB?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-5CcF5N4-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-5CcF5N4?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-2MP7Gvv-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-2MP7Gvv?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/i-65Xkcpk-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/i-65Xkcpk?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-2BM6trD-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-2BM6trD?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-2smx37v-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-2smx37v?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-2Pwm8vt-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-2Pwm8vt?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-28HMKqF-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-28HMKqF?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-2t65dGM-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-2t65dGM?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/i-67Qt8WM-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/i-67Qt8WM?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/i-7CjNq8p-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/i-7CjNq8p?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/i-2VTWJ3R-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/i-2VTWJ3R?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2Cj8j9W-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2Cj8j9W?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery/i-2M68L7c-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery/i-2M68L7c?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/i-5wFxqjj-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/i-5wFxqjj?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/i-5ZsWtSx-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/i-5ZsWtSx?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-2hZwZ6C-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-2hZwZ6C?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains/i-5DbNvHj-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains/i-5DbNvHj?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/i-3tdkVSh-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/i-3tdkVSh?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-3sSNgVH-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-3sSNgVH?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars/i-2S2ZbzK-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars/i-2S2ZbzK?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/i-4NQdjBP-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/i-4NQdjBP?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    },
+    {
+      "kind": "legacy-sketch-gallery",
+      "old": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color/i-38H7pXm-sketch",
+      "target": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color/i-38H7pXm?utm_source=build-release&gclid=preservation-test&print=sketch-5x7-pearl",
+      "status": 301
+    }
+  ],
+  "failures": []
+}

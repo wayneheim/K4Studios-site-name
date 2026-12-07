@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-12-07T22:28:03.586Z",
+  "changesNeeded": false,
+  "reason": "All 13 uppercase-directory files already have byte-identical copies under lowercase public. No asset moves or removals are necessary.",
+  "cases": [
+    {
+      "path": "Public/icons/hand.svg",
+      "lowerDirectoryCopy": "public/icons/hand.svg",
+      "sameBlob": true
+    },
+    {
+      "path": "Public/images/K4Logo-emboss.jpg",
+      "lowerDirectoryCopy": "public/images/K4Logo-emboss.jpg",
+      "sameBlob": true
+    },
+    {
+      "path": "Public/images/K4Logo-web-b.jpg",
+      "lowerDirectoryCopy": "public/images/K4Logo-web-b.jpg",
+      "sameBlob": true
+    },
+    {
+      "path": "Public/images/K4Logo-web-c.png",
+      "lowerDirectoryCopy": "public/images/K4Logo-web-c.png",
+      "sameBlob": true
+    },
+    {
+      "path": "Public/images/K4Logo-web.jpg",
+      "lowerDirectoryCopy": "public/images/K4Logo-web.jpg",
+      "sameBlob": true
+    },
+    {
+      "path": "Public/images/K4Logo-web.png",
+      "lowerDirectoryCopy": "public/images/K4Logo-web.png",
+      "sameBlob": true
+    },
+    {
+      "path": "Public/images/WH.png",
+      "lowerDirectoryCopy": "public/images/WH.png",
+      "sameBlob": true
+    },
+    {
+      "path": "Public/images/materials/Maple-w.jpg",
+      "lowerDirectoryCopy": "public/images/materials/Maple-w.jpg",
+      "sameBlob": true
+    },
+    {
+      "path": "Public/images/materials/White-w.jpg",
+      "lowerDirectoryCopy": "public/images/materials/White-w.jpg",
+      "sameBlob": true
+    },
+    {
+      "path": "Public/images/tombstones/Heim-Photography-s2.jpg",
+      "lowerDirectoryCopy": "public/images/tombstones/Heim-Photography-s2.jpg",
+      "sameBlob": true
+    },
+    {
+      "path": "Public/images/tombstones/cowboy-bw-ts.jpg",
+      "lowerDirectoryCopy": "public/images/tombstones/cowboy-bw-ts.jpg",
+      "sameBlob": true
+    },
+    {
+      "path": "Public/images/tombstones/cowboy-c-ts.jpg",
+      "lowerDirectoryCopy": "public/images/tombstones/cowboy-c-ts.jpg",
+      "sameBlob": true
+    },
+    {
+      "path": "Public/images/tombstones/engrained-ts.jpg",
+      "lowerDirectoryCopy": "public/images/tombstones/engrained-ts.jpg",
+      "sameBlob": true
+    }
+  ]
+}

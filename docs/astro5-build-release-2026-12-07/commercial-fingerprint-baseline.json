@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-12-07T22:50:18.799Z",
+  "passed": true,
+  "results": [
+    {
+      "directory": "tmp/merchant-coordinated/release/dist",
+      "groups": 3485,
+      "commercialHtmlSha256": "179d549d0585a6adf689b786b8fea5292423bbedd736d8f2d4b5bf5f08c15dc6"
+    },
+    {
+      "directory": "tmp/astro5-build-release/dist",
+      "groups": 3485,
+      "commercialHtmlSha256": "179d549d0585a6adf689b786b8fea5292423bbedd736d8f2d4b5bf5f08c15dc6"
+    }
+  ]
+}

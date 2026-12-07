@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-12-07T23:16:35.506Z",
+  "unrelatedWorkingFilesChecked": 155,
+  "unrelatedFileBytesUnchanged": true,
+  "releaseOwnedFilesSynced": [
+    "netlify.toml",
+    "scripts/generate-expedition-snapshots.mjs",
+    "scripts/validate-full-merchant.mjs",
+    "scripts/lib/merchant-output-fingerprint.mjs",
+    "src/pages/Other/Narrative-Vacuum-F.astro"
+  ]
+}

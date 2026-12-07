@@ -1,0 +1,16 @@
+{
+  "label": "astro5-release",
+  "passed": true,
+  "htmlRoutes": 4614,
+  "commercialSchemas": 4063,
+  "feedFieldsIdentical": true,
+  "sitemapContentIdentical": true,
+  "sourceDateComparisonSkipped": true,
+  "randomImageMetadataFields": 90,
+  "htmlBytes": {
+    "before": 419091096,
+    "after": 415191424
+  },
+  "failures": [],
+  "scope": "Every physical HTML route, title, canonical, meta tag, commercial Product/Offer graph, all feed fields, sitemap URL/content and public pricing/registry/routing. Existing randomized hero-image metadata is reported separately. Sitemap indexes use generated child-file write times; actual URL-entry dates compare exactly unless sourceDateComparisonSkipped explicitly reports the cross-framework markup-edit exception."
+}

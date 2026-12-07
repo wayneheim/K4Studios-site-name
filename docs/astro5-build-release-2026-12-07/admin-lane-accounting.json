@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-07T22:52:08.150Z",
+  "window": {
+    "from": "2026-12-06T22:52:04.727Z",
+    "to": "2026-12-07T22:52:04.727Z"
+  },
+  "adminLaneObservedInvocations": 0,
+  "budgetMarkers": 16,
+  "providerReportLines": 17,
+  "functionsChecked": 29,
+  "managementLogPages": 30,
+  "issues": [],
+  "scope": "Existing Netlify function logs only. Administrative markers aggregated as one lane; raw logs, request identifiers and customer data are never persisted. Marker counts are measured observations, not a hard budget or a completeness claim for uninstrumented history. No functions invoked for this read."
+}
