@@ -2955,6 +2955,7 @@ export default function ChapterGalleryBase({
             onClose={() => setShowPricingModal(false)}
             image={galleryData[currentIndex]}
             trackEvent={track}
+            initialProductKey={selectedMerchantProductKey}
           />
         </Suspense>
       )}
@@ -2967,6 +2968,7 @@ export default function ChapterGalleryBase({
             onClose={() => setShowSeriesOrderModal(false)}
             image={galleryData[currentIndex]}
             trackEvent={track}
+            initialProductKey={selectedMerchantProductKey}
           />
         </Suspense>
       )}

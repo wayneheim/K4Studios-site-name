@@ -78,7 +78,7 @@ async function fetchPaperAlternative(image) {
  * other physical print. Each record supplies its own size, price, edition
  * limit, and inventory; no generic Engrained price is substituted here.
  */
-export default function EngrainedOrderModal({ isOpen, onClose, image, trackEvent }) {
+export default function EngrainedOrderModal({ isOpen, onClose, image, trackEvent, initialProductKey = null }) {
   const [paperAlternative, setPaperAlternative] = useState(null);
   const [paperAlternativeLoading, setPaperAlternativeLoading] = useState(false);
   const [artistProof, setArtistProof] = useState(null);
@@ -126,6 +126,7 @@ export default function EngrainedOrderModal({ isOpen, onClose, image, trackEvent
       onClose={onClose}
       image={image}
       trackEvent={trackEvent}
+      initialProductKey={initialProductKey}
       displaySeries={[]}
       engrainedLink={engrainedLink}
       engrainedPrimary

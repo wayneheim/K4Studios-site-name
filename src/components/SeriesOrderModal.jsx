@@ -190,7 +190,7 @@ function normalizeBuyLink(buyLink) {
   }
 }
 
-export default function SeriesOrderModal({ isOpen, onClose, image, trackEvent }) {
+export default function SeriesOrderModal({ isOpen, onClose, image, trackEvent, initialProductKey = null }) {
   const [editionStates, setEditionStates] = useState({});
   const [pricingData, setPricingData] = useState(null);
   const [descriptions, setDescriptions] = useState(null);
@@ -272,6 +272,7 @@ export default function SeriesOrderModal({ isOpen, onClose, image, trackEvent })
         onClose={onClose}
         image={image}
         trackEvent={trackEvent}
+        initialProductKey={initialProductKey}
         loading={loading}
         displaySeries={displaySeries}
         excludeSizes={excludeSizes}
