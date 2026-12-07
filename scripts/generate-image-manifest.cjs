@@ -197,6 +197,8 @@ async function loadGalleryData(filePath) {
   const mod = await import(`${fileUrl}?t=${Date.now()}`);
 
   if (Array.isArray(mod.galleryData)) return mod.galleryData;
+  // Picture Shows use storyData and must retain working proxy fallbacks.
+  if (Array.isArray(mod.storyData)) return mod.storyData;
   if (Array.isArray(mod.default)) return mod.default;
   return [];
 }
