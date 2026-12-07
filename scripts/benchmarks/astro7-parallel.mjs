@@ -5,10 +5,16 @@ const nodeExecutable=process.argv.find(value=>value.startsWith('--node='))?.slic
 const pageConcurrency=Number(process.argv.find(value=>value.startsWith('--concurrency='))?.slice(14)||1);
 const heapMiB=Number(process.argv.find(value=>value.startsWith('--heap='))?.slice(7)||8192);
 const customLabel=process.argv.find(value=>value.startsWith('--label='))?.slice(8);
+assert.ok(counts.every(value=>Number.isInteger(value)&&value>=0&&value<=32),'Workers must be integers from 0 to 32');
+assert.ok(Number.isInteger(pageConcurrency)&&pageConcurrency>=1&&pageConcurrency<=64,'Concurrency must be 1 to 64');
+assert.ok(Number.isInteger(heapMiB)&&heapMiB>=1024,'Heap must be at least 1024 MiB');
+if(customLabel){assert.match(customLabel,/^[a-z0-9-]+$/);assert.equal(counts.length,1,'Custom labels require one worker count');}
 const preload=path.join(root,'scripts/benchmarks/resource-preload.cjs').replaceAll('\\','/');
 const rows=[];
 for(const workers of counts) {
- const label=customLabel||(workers?'workers-'+workers:'serial'),dir=path.join(directory,label);fs.mkdirSync(dir,{recursive:true});
+ const label=customLabel||(workers?'workers-'+workers:'serial'),dir=path.join(directory,label);
+ assert.ok(!fs.existsSync(path.join(dir,'result.json')),'Existing evidence: choose a fresh --label before running again');
+ fs.mkdirSync(dir,{recursive:true});
  const monitorFile=path.join(dir,'process-tree.json'),stopFile=path.join(dir,'monitor.stop');
  if(fs.existsSync(stopFile))fs.unlinkSync(stopFile);
  const monitor=spawn('python',[path.join(root,'scripts/benchmarks/windows-process-monitor.py'),String(process.pid),monitorFile,stopFile],{windowsHide:true,stdio:'ignore'});
