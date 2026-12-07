@@ -1,4 +1,5 @@
 ---
+import {canonicalArtworkLink} from '../utils/merchantCanonical.server.js';
 import { getSemanticImageUrl } from '@/utils/imageProxy.js';
 
 interface Props {
@@ -189,7 +190,7 @@ const middleIndex = Math.floor(visibleImages.length / 2);
       const direction = offset === 0 ? "center" : offset < 0 ? "left" : "right";
       return (
         <a
-          href={`/${img.galleryPath}/${img.id}`}
+          href={canonicalArtworkLink(`/${img.galleryPath}/${img.id}`)}
           class={`gallery-thumb anim-${direction}`}
           title={img.title ?? img.alt ?? "Gallery image"}
           style={`animation-delay: ${delay}ms`}

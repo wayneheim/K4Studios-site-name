@@ -11,6 +11,7 @@ import { createFileTimestampReader } from './lib/sitemap-file-timestamps.mjs';
 import { applyPublishedLastmodFloor } from './lib/sitemap-lastmod-floors.mjs';
 import { expeditionSitemapRoutes } from './lib/expedition-sitemap-routes.mjs';
 import {getSharedMerchantCatalog,sharedMerchantEnabled,excludedMerchantPath} from '../src/data/commerce/sharedCatalog.server.js';
+import {canonicalArtworkSitemapLink} from '../src/utils/merchantCanonical.server.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -625,6 +626,17 @@ export const sitemap: SitemapEntry[] = ${JSON.stringify(dedupedEntries, null, 2)
 
   const sitemapIndexPath = path.join(publicDir, 'sitemap-index.xml');
   await writeFile(sitemapIndexPath, sitemapIndexXml, 'utf8');
+  // Include previously published supplemental image sitemaps copied from
+  // public/. Their <loc> policy must already be correct before Astro copies
+  // the files; image:loc delivery URLs and Expedition/archive entries stay intact.
+  if(sharedMerchantEnabled())for(const filename of (await readdir(publicDir)).filter(name=>/sitemap.*\.xml$/.test(name))) {
+    const file=path.join(publicDir,filename),original=await readFile(file,'utf8');
+    const normalized=original.replace(/<loc>([^<]+)<\/loc>/g,(match,value)=>{
+      const url=value.replaceAll('&amp;','&'),target=canonicalArtworkSitemapLink(url);
+      return target===url?match:'<loc>'+target.replaceAll('&','&amp;')+'</loc>';
+    });
+    if(normalized!==original)await writeFile(file,normalized,'utf8');
+  }
   console.log(`Wrote master sitemap index (${childSitemaps.length} sitemaps) to ${path.relative(path.resolve(__dirname, '..'), sitemapIndexPath)}`);
   {
     const target = options['lastmod-report'] ? path.resolve(options['lastmod-report']) : path.join(OUTPUT_ROOT, '.netlify', 'sitemap-attribution.json');

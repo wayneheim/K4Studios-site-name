@@ -1,5 +1,6 @@
 ---
 import GalleryLandingIdent from './GalleryLandingIdent.astro';
+import {canonicalArtworkLink,canonicalSchemaValue} from '../utils/merchantCanonical.server.js';
 
 interface Props {
   images: {
@@ -128,7 +129,7 @@ if (landingSchema) {
   });
 }
 const landingJSON = landingSchema
-  ? JSON.stringify({ '@context': 'https://schema.org', '@graph': landingGraph }).replace(/</g, '\\u003c')
+  ? JSON.stringify(canonicalSchemaValue({ '@context': 'https://schema.org', '@graph': landingGraph })).replace(/</g, '\\u003c')
   : null;
 
 const middleIndex = Math.floor(visibleImages.length / 2);
@@ -155,7 +156,7 @@ const heroImageId = candidatePool[0]?.id || null;
       const direction = offset === 0 ? "center" : offset < 0 ? "left" : "right";
       return (
         <a
-          href={joinPath(resolvedBaseUrl, img.id)}
+          href={canonicalArtworkLink(joinPath(resolvedBaseUrl, img.id))}
           class={`gallery-thumb anim-${direction}`}
           title={img.title ?? img.alt ?? "Gallery image"}
           style={`animation-delay: ${delay}ms`}

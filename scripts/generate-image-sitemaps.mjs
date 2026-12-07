@@ -7,6 +7,7 @@ import { writeFile, mkdir, readFile, stat } from 'node:fs/promises';
 import { execSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {canonicalArtworkSitemapLink} from '../src/utils/merchantCanonical.server.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -538,7 +539,7 @@ function generateUrlEntry(image, urlBase, lastmod = null) {
     return null;
   }
 
-  const pageUrl = `${SITE_URL}${urlBase}/${image.id}`;
+  const pageUrl = canonicalArtworkSitemapLink(`${SITE_URL}${urlBase}/${image.id}`);
   // Use proxy URLs capped at L - never expose XL or raw SmugMug URLs to bots.
   // Google now documents image:loc as the only active image-specific tag here;
   // titles/captions/licenses belong on the HTML page and structured data.

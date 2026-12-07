@@ -2,6 +2,7 @@
 import { normalizeImageSrc, extractImageId } from "@/utils/imageProxy.js";
 import { buildSearchImageGallery } from '@/utils/searchImageGallery.js';
 import { linkKeywordBodyHtml } from "@/components/utils/linkKeywordBodyHtml.ts";
+import {canonicalSchemaJSON} from '../utils/merchantCanonical.server.js';
 
 export const prerender = true;
 
@@ -71,8 +72,8 @@ const repairGodafossSpelling = (value = '') =>
 
 const normalizeK4Host = (value) => {
   if (!value || typeof value !== 'string') return value;
-  return repairGodafossSpelling(value)
-    .replace(/https?:\/\/(?:www\.)?k4studios\.com/gi, 'https://www.k4studios.com');
+  return canonicalSchemaJSON(repairGodafossSpelling(value)
+    .replace(/https?:\/\/(?:www\.)?k4studios\.com/gi, 'https://www.k4studios.com'));
 };
 
 const ensureAbsoluteUrl = (value) => {
