@@ -67,8 +67,8 @@ export function getOfferedSeries(image, seriesRecord = null, { merchantSketch = 
   return limited.length > 0 ? limited : series.filter(tier => !isLimited(tier));
 }
 
-export function resolveImageSeries({ image, galleryPath, registry, merchantSketch = false }) {
-  const seriesId = findSeriesId(image?.id, galleryPath, registry);
+export function resolveImageSeries({ image, galleryPath, registry, merchantSketch = false, lookup = null }) {
+  const seriesId = lookup ? lookup(image?.id, galleryPath) : findSeriesId(image?.id, galleryPath, registry);
   const seriesRecord = seriesId ? registry?.series?.[seriesId] || null : null;
 
   return {

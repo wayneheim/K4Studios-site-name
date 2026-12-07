@@ -1,8 +1,7 @@
 ---
-import registry from '@/data/contentClassificationRegistry.json';
-import { isOimImage } from '@/utils/contentReview.mjs';
+import { isPublishedOimImage } from '@/data/publishedClassification.mjs';
 const { imageId, footer = false } = Astro.props;
-const marked = isOimImage(imageId, null, registry);
+const marked = isPublishedOimImage(imageId, null);
 ---
 {marked && (
   <span class={footer ? 'card-cta grid-oim-footer' : undefined}>

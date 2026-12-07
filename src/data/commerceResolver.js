@@ -3,6 +3,8 @@ import seriesRegistry from "./seriesRegistry.json";
 import { galleryData as engrainedGalleryData } from "./Other/K4-Select-Series/Engrained/Engrained-Series.mjs";
 import { SERIES_DEFINITIONS } from "./seriesDefinitions.js";
 import { resolveImageSeries } from "./seriesAvailability.js";
+import { createSeriesIdLookup } from '../utils/publishedRegistryIndex.mjs';
+const publishedSeriesLookup = createSeriesIdLookup(seriesRegistry);
 import { getEditionSummary, getSizeCount, getSizeEditionLimit } from './editionPolicy.js';
 
 const STANDARD_SERIES = ["sketch", "foundation", "chronicle", "legend"];
@@ -89,6 +91,7 @@ function resolveStandardCommerce({ image, galleryPath, pageUrl, merchantSketch }
     image,
     galleryPath,
     registry: seriesRegistry,
+    lookup: publishedSeriesLookup,
     merchantSketch,
   });
   const oneImageMovie = Boolean(series?.oneImageMovie || image?.oneImageMovie);

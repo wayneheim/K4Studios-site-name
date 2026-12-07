@@ -5,8 +5,7 @@ import { getSemanticImageUrl } from "@/utils/imageProxy.js";
 import { warmImage } from "../utils/warmImage";
 import { trackEvent, emitActionPixel } from "../utils/analytics";
 import ChapterOimBadge from './ChapterOimBadge.jsx';
-import contentClassificationRegistry from '../data/contentClassificationRegistry.json';
-import { isOimImage } from '../utils/contentReview.mjs';
+import { isPublishedOimImage } from '../data/publishedClassification.mjs';
 import { mergeThemeImages } from '../utils/themeImages.mjs';
 import { loadAdditionalThemeGalleries } from '../data/themes/themeGalleryLoaders.js';
 
@@ -602,7 +601,7 @@ export default function RebuiltScrollGrid({
             const rowIndex = Math.floor(globalIndex / colCount);
             const rowAnchor = globalIndex % colCount === 0;
             const gridSrc = getPreferredSrc(entry, colCount);
-            const markedOim = isOimImage(entry?.id, entry.themeGalleryPath || galleryKey, contentClassificationRegistry);
+            const markedOim = isPublishedOimImage(entry?.id, entry.themeGalleryPath || galleryKey);
             
             // Check if this is a new card that needs animation
             const isNewCard = entry?.id && !animatedIds.current.has(entry.id);

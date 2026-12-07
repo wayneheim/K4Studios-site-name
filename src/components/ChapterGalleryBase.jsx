@@ -65,8 +65,7 @@ import { extractImageId, getSemanticImageUrl } from "../utils/imageProxy.js";
 import { sanitizeRepeatedSeoCopy } from "../utils/repetitiveSeoCopy";
 import { shouldUseNativeCollectionCart, shouldUseNativeMerchantCart } from "../config/commerce.js";
 import ImagePricingSummary from "./ImagePricingSummary.jsx";
-import contentClassificationRegistry from '../data/contentClassificationRegistry.json';
-import { isOimImage } from '../utils/contentReview.mjs';
+import { isPublishedOimImage } from '../data/publishedClassification.mjs';
 
 const ZoomOverlay = lazy(() => import("./ZoomOverlay.jsx"));
 const RebuiltScrollGrid = lazy(() => import("./RebuiltScrollGrid"));
@@ -757,7 +756,7 @@ export default function ChapterGalleryBase({
   // Sister link logic - use state to avoid SSR/client mismatch
   const currentImageId = galleryData[currentIndex]?.id;
   const currentImageData = galleryData[currentIndex] || null;
-  const currentIsOim = isOimImage(currentImageData?.id, basePath, contentClassificationRegistry);
+  const currentIsOim = isPublishedOimImage(currentImageData?.id, basePath);
   const currentSeries = getEffectiveSeries(currentImageData, seriesRegistry, { merchantSketch: isMerchantSketchVariant });
   const currentExcludeSizes = seriesRegistry
     ? getExcludeSizesFromRegistry(currentImageData?.id, seriesRegistry)

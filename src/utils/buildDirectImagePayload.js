@@ -1,7 +1,9 @@
 import { getImageDimensions } from "@/utils/getImageDimensions.js";
 import { getSemanticImageUrl } from "@/utils/imageProxy.js";
 import seriesRegistry from "../data/seriesRegistry.json";
-import { findSeriesId, getConfiguredSeries } from "../data/seriesAvailability.js";
+import { getConfiguredSeries } from "../data/seriesAvailability.js";
+import { createSeriesIdLookup } from './publishedRegistryIndex.mjs';
+const findPublishedSeriesId = createSeriesIdLookup(seriesRegistry);
 
 function isNavigableImage(img) {
   const visibility = String(img?.visibility || "").toLowerCase().trim();
@@ -34,7 +36,7 @@ function toDirectImage(entry, galleryPath) {
     ...safeEntry
   } = entry;
 
-  const seriesRecord = seriesRegistry.series?.[findSeriesId(entry.id, galleryPath, seriesRegistry)];
+  const seriesRecord = seriesRegistry.series?.[findPublishedSeriesId(entry.id, galleryPath)];
   return {
     ...safeEntry,
     // Embed assignments for correct icons/prices before the client fetches the registry.

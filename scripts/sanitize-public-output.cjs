@@ -47,15 +47,17 @@ function sanitizeFile(filePath) {
   if (!shouldScan(filePath)) return 0;
 
   const original = fs.readFileSync(filePath, 'utf8');
-  let sanitized = original;
-
-  for (const [pattern, replacement] of REPLACEMENTS) {
-    sanitized = sanitized.replace(pattern, replacement);
-  }
+  const sanitized = sanitizePublicText(original);
 
   if (sanitized === original) return 0;
-  fs.writeFileSync(filePath, sanitized);
+  if (!process.argv.includes('--dry-run')) fs.writeFileSync(filePath, sanitized);
   return 1;
+}
+
+function sanitizePublicText(original) {
+  let result = original;
+  for (const [pattern, replacement] of REPLACEMENTS) result = result.replace(pattern, replacement);
+  return result;
 }
 
 function walk(dir) {
@@ -104,8 +106,13 @@ function findCandidatesWithRipgrep(targetDirs) {
     .map((filePath) => path.resolve(ROOT, filePath));
 }
 
+module.exports = { sanitizePublicText, shouldScan };
+if (require.main === module) {
+const started = performance.now();
 let changedFiles = 0;
+const candidateScanStarted = performance.now();
 const candidates = process.argv.includes('--walk') ? null : findCandidatesWithRipgrep(TARGET_DIRS);
+const candidateScanMilliseconds = performance.now() - candidateScanStarted;
 
 if (candidates) {
   for (const filePath of candidates) {
@@ -120,4 +127,8 @@ if (candidates) {
   }
 }
 
-console.log(`[sanitize-public-output] Rewrote ${changedFiles} public output files`);
+console.log(`[sanitize-public-output] ${process.argv.includes('--dry-run') ? 'Would rewrite' : 'Rewrote'} ${changedFiles} public output files`);
+if (process.argv.includes('--profile')) console.log(JSON.stringify({ sanitizer: 'legacy', candidateScanMilliseconds,
+  transformAndWriteMilliseconds: performance.now() - started - candidateScanMilliseconds,
+  totalMilliseconds: performance.now() - started, changedFiles, dryRun: process.argv.includes('--dry-run') }));
+}

@@ -8,6 +8,8 @@ import {
   buildEngrainedCartProduct,
 } from "./catalog.js";
 import { resolveImageSeries } from "../seriesAvailability.js";
+import { createSeriesIdLookup } from '../../utils/publishedRegistryIndex.mjs';
+const publishedSeriesLookup = createSeriesIdLookup(seriesRegistry);
 import { galleryData as engrainedGalleryData } from "../Other/K4-Select-Series/Engrained/Engrained-Series.mjs";
 
 export const MERCHANT_SITE_URL = "https://www.k4studios.com";
@@ -84,6 +86,7 @@ export function getMerchantOffersForImage({ image, galleryPath = "", pageUrl = "
     image,
     galleryPath,
     registry: seriesRegistry,
+    lookup: publishedSeriesLookup,
   });
   const excludeSizes = seriesRecord?.excludeSizes || image?._excludeSizes || {};
   const lane = tiers.some((key) => LIMITED_SERIES.has(key)) ? "limited" : "open";

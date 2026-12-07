@@ -1,7 +1,11 @@
 import ChapterGalleryBase from "./ChapterGalleryBase.jsx";
 import { getDirectChapterConfig } from "@/data/chapterDirectConfigs.js";
 
-const galleryLoaders = import.meta.glob("../data/**/*.mjs");
+const galleryLoaders = import.meta.glob([
+  '../data/Galleries/**/*.mjs',
+  '../data/Other/Archive/Archive.mjs',
+  '../data/Other/K4-Select-Series/Engrained/Engrained-Series.mjs',
+]);
 
 export default function ChapterGalleryDirect({
   directImagePayload,

@@ -1,10 +1,9 @@
 ---
-import registry from '@/data/contentClassificationRegistry.json';
-import { isOimImage } from '@/utils/contentReview.mjs';
+import { isPublishedOimImage } from '@/data/publishedClassification.mjs';
 import { oimFootnote } from '@/data/oimCopy.js';
 
 const { images = [] } = Astro.props;
-const hasMarkedImages = images.some(image => isOimImage(image?.id, null, registry));
+const hasMarkedImages = images.some(image => isPublishedOimImage(image?.id, null));
 ---
 {hasMarkedImages && (
   <aside class="grid-oim-footnote" aria-labelledby="grid-oim-footnote-heading">
