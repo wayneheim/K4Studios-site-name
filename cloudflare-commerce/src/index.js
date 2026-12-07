@@ -13,6 +13,7 @@ import {
   savePaymentAndQueueEmail,
 } from "./database.js";
 import { flushEmailOutbox } from "./emailOutbox.js";
+import { handleCheckoutErrorAlert } from './checkoutErrorAlerts.js';
 import { emailOrderTracking, getOrderProcessingSummary, listTrackedOrders, markOrderProcessed } from "./orderProcessing.js";
 import { listPromotions, savePromotion, resolvePromotion, reservePromotionUse, commitPromotionUse, releasePromotionUse } from "./promotionStore.js";
 import {
@@ -352,6 +353,9 @@ async function handleWebhook(request, env, ctx) {
 async function route(request, env, ctx) {
   const url = new URL(request.url);
   const mode = commerceMode(env);
+  if (url.pathname === '/admin/checkout-error-alert' && request.method === 'POST') {
+    return handleCheckoutErrorAlert(request, env);
+  }
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders(request, env) });
   if (request.method === "GET" && url.pathname === "/health") {
     return json(request, env, {

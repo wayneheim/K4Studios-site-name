@@ -25,7 +25,7 @@ routes = [
 # 4. Zone: k4studios.com
 
 [vars]
-# Environment variables (if needed)
+CHECKOUT_ALERTS_ENABLED = "true"
 
 [[services]]
 binding = "K4_COMMERCE"

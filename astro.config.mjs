@@ -6,9 +6,15 @@ import path from 'path';
 import { generateCollectionStaticViews } from './scripts/generate-collection-static-views.mjs';
 import { generateExpeditionSnapshots } from './scripts/generate-expedition-snapshots.mjs';
 import fs from 'node:fs';
+import { loadEnv } from 'vite';
 
 // Exclude admin pages from production build
 const isProduction = process.env.NODE_ENV === 'production' || process.argv.includes('build');
+// Refuse a production bundle whose cart cannot reach the checkout service.
+// Vite includes .env.local and process overrides, including Netlify's build env.
+if (isProduction && !loadEnv('production', process.cwd(), 'PUBLIC_K4_COMMERCE_API_BASE').PUBLIC_K4_COMMERCE_API_BASE?.trim()) {
+  throw new Error('PUBLIC_K4_COMMERCE_API_BASE is required for a production build. Checkout would be disconnected.');
+}
 if (isProduction) await generateCollectionStaticViews();
 if (isProduction) await generateExpeditionSnapshots();
 const excludePatterns = isProduction ? ['src/pages/admin/**/*'] : [];

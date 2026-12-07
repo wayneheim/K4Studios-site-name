@@ -886,6 +886,10 @@ force = true
 [build]
   command = "npm run build && node scripts/purge-cloudflare.js"
 
+# Public service address, compiled into the cart; contains no credentials.
+[context.production.environment]
+  PUBLIC_K4_COMMERCE_API_BASE = "https://k4-commerce-live.wayneheim.workers.dev"
+
 # Local/utility build context for prebuilt deploy workflows.
 # Does NOT affect production builds unless you explicitly run with this context.
 [context.branch-deploy]

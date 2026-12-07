@@ -92,6 +92,26 @@ the normal collector, without error text or payment/customer details. This part
 requires the site's Netlify deployment. The analytics Worker can be deployed
 separately; a Checkout issues panel appears only when such events exist.
 
+Checkout error email alerts (approved 2026-12-07) run after the raw error is
+stored, using the existing Stats-to-Commerce binding and signed `order-email`
+service. Apply `2026-12-07-add-checkout-error-alerts.sql` before enabling
+`CHECKOUT_ALERTS_ENABLED`. The atomic D1 ledger permits at most ten email
+attempts per Eastern calendar day, including tests and failed sends. The same
+stage is suppressed for one hour across all visitors. There is no polling,
+new schedule, or automatic retry; a subsequent eligible error may trigger
+another attempt. Original error logging remains independent of delivery.
+
+Alerts contain fixed stage labels, timestamp, `/cart`, image IDs, and a Stats
+link, without buyer information or provider error text. Cancellations do not
+send email. The merchant recipient stays under `ORDER_EMAIL_TO` control.
+Authenticated Stats endpoints are `GET /__k4stats/checkout-alerts` (status and
+recent attempts) and `POST /__k4stats/checkout-alerts/test` (one clearly labeled
+test email; consumes the same daily budget without inventing a raw error).
+Ordinary public browsing adds zero Netlify invocations. Each permitted delivery
+attempt adds one Netlify email invocation, capped at 310 in a 31-day month.
+The service binding uses the deployed Standard Workers usage model, so it adds
+CPU/database work without adding a separately billed Worker request.
+
 Apply `2026-11-20-add-analytics-v3-image-shopping.sql` for image shopping markers.
 They appear outside the image link, to the left of its thumbnail, using the same
 stage colors and popup as geography. Explicit image add-to-cart events can be

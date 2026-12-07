@@ -5,6 +5,7 @@ import test from "node:test";
 import vm from "node:vm";
 import { transformSync } from "esbuild";
 import functionBudget from "../../netlify/lib/function-budget.cjs";
+import * as checkoutAlerts from '../../src/lib/commerce/checkoutErrorAlert.js';
 
 // Netlify compiles this function's ES imports despite its legacy .cjs suffix.
 const source = readFileSync(new URL("../../netlify/functions/order-email.cjs", import.meta.url), "utf8");
@@ -21,6 +22,7 @@ async function renderEmail(items, notificationType = "merchant_order_paid", deta
     exports: module.exports,
     require(name) {
       if (name === "../lib/function-budget.cjs") return functionBudget;
+      if (name === '../../src/lib/commerce/checkoutErrorAlert.js') return checkoutAlerts;
       if (name === "node:crypto") return crypto;
       if (name === "nodemailer") return {
         createTransport: () => ({ sendMail: async (message) => { sent.push(message); } }),
@@ -35,6 +37,7 @@ async function renderEmail(items, notificationType = "merchant_order_paid", deta
     } },
     Buffer,
     URL,
+    Intl,
   });
   const body = JSON.stringify({
     mode: "live",
@@ -78,6 +81,32 @@ test("merchant order email includes a distinct SmugMug buy link for every Expedi
     assert.ok(email.text.includes(`Order on SmugMug: ${gallery}/${imageId}/buy`));
   }
   assert.equal(email.text.includes(artworkUrl), false);
+});
+
+test('checkout alerts go only to the merchant and never include supplied customer or provider data', async () => {
+  const email = await renderEmail([], 'merchant_checkout_error', {
+    eventId: '777304', stage: 'config', occurredAt: '2026-12-07T14:25:12Z',
+    imageIds: ['i-xr5chJG', 'i-xr5chJG', 'bad\nBCC: other@example.test'],
+    buyerEmail: 'private-buyer@example.test', message: 'Sensitive provider response',
+    page: '/cart?email=private-buyer@example.test',
+  });
+  assert.equal(email.to, 'merchant@example.test');
+  assert.match(email.subject, /ACTION REQUIRED.*Loading checkout configuration/);
+  assert.match(email.text, /9:25:12 AM EST/);
+  assert.match(email.text, /Images: i-xr5chJG\n/);
+  assert.match(email.text, /10 per Eastern calendar day/);
+  assert.equal(email.text.includes('private-buyer'), false);
+  assert.equal(email.text.includes('Sensitive provider'), false);
+  assert.equal(email.text.includes('BCC'), false);
+  assert.equal(email.text.includes('K4-TEST'), false);
+});
+
+test('test checkout alerts are unmistakable and do not claim a customer failed checkout', async () => {
+  const email = await renderEmail([], 'merchant_checkout_error', {
+    eventId: 'test:00000000-0000-4000-8000-000000000001', stage: 'config', occurredAt: '2026-12-07T14:25:12Z',
+  });
+  assert.match(email.subject, /^\[TEST\]/);
+  assert.match(email.text, /No customer checkout error was created/);
 });
 
 test("merchant order email converts saved /A fulfillment links to /buy", async () => {

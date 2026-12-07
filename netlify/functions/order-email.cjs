@@ -1,6 +1,7 @@
 import functionBudget from "../lib/function-budget.cjs";
 import crypto from "node:crypto";
 import nodemailer from "nodemailer";
+import { checkoutErrorAlert, CHECKOUT_ERROR_STAGES } from "../../src/lib/commerce/checkoutErrorAlert.js";
 
 function response(statusCode, body) {
   return { statusCode, headers: { "content-type": "application/json", "cache-control": "no-store" }, body: JSON.stringify(body) };
@@ -295,7 +296,11 @@ async function handlerImplementation(event) {
   } catch {
     return response(400, { error: "Invalid JSON." });
   }
-  if (!["sandbox", "live"].includes(order?.mode) || !order?.orderNumber || !order?.paypalCaptureId) {
+  const checkoutAlert = order?.notificationType === 'merchant_checkout_error' ? checkoutErrorAlert(order) : null;
+  if (order?.notificationType === 'merchant_checkout_error' && !checkoutAlert) {
+    return response(400, { error: 'Invalid checkout alert.' });
+  }
+  if (!checkoutAlert && (!["sandbox", "live"].includes(order?.mode) || !order?.orderNumber || !order?.paypalCaptureId)) {
     return response(400, { error: "Invalid order payload." });
   }
 
@@ -318,6 +323,24 @@ async function handlerImplementation(event) {
     service: "gmail",
     auth: { user: NOTIFY_EMAIL, pass: NOTIFY_EMAIL_PASS },
   });
+  if (checkoutAlert) {
+    const stage = CHECKOUT_ERROR_STAGES[checkoutAlert.stage];
+    const time = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York',
+      dateStyle: 'full', timeStyle: 'long' }).format(new Date(checkoutAlert.occurredAt));
+    await transporter.sendMail({
+      from: `"K4 Studios Checkout Alert" <${NOTIFY_EMAIL}>`,
+      to: clean(ORDER_EMAIL_TO || 'wayneheim@aol.com', 200),
+      subject: `${checkoutAlert.test ? '[TEST] ' : '[ACTION REQUIRED] '}K4 checkout error - ${stage}`,
+      text: `${checkoutAlert.test ? 'TEST: Checkout error alerts are connected. No customer checkout error was created.\n\n' : 'A checkout error was recorded on K4 Studios.\n\n'}`
+        + `Stage: ${stage}\nTime: ${time}\nPage: https://www.k4studios.com/cart\n`
+        + `Images: ${checkoutAlert.imageIds.join(', ') || 'Not recorded'}\nEvent: ${checkoutAlert.eventId}\n\n`
+        + 'Review: https://edge.k4studios.com/__k4stats-v3\n\n'
+        + 'This is an error notification, not a payment or order receipt.\n'
+        + 'Repeated errors at the same stage are suppressed for one hour. '
+        + 'Email attempts, including tests and retries, are capped at 10 per Eastern calendar day.',
+    });
+    return response(200, { success: true, notificationType: 'merchant_checkout_error' });
+  }
   const customerConfirmation = order.notificationType === "customer_confirmation";
   const customerProcessed = order.notificationType === "customer_processed";
   const customerShipped = order.notificationType === "customer_shipped";

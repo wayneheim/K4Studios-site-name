@@ -12,6 +12,7 @@
 import { hashIP } from '../shared/index.js';
 import { DATACENTER_PREFIXES } from '../shared/constants.js';
 import { calculateRiskScore } from './classifier.js';
+import { notifyLoggedCheckoutError } from './checkout-alerts.js';
 import { getVerifiedBotName } from '../shared/utils.js';
 
 function detectOGPlatform(request) {
@@ -424,11 +425,13 @@ async function logRawEvent(env, eventType, targetId, request, extras = {}) {
         const values = baseValues.concat(optional.map(o => o.value));
         const placeholders = columns.map(() => '?').join(', ');
 
-        await env.DB.prepare(
+        const rawResult = await env.DB.prepare(
           `INSERT INTO raw_events (${columns.join(', ')}) VALUES (${placeholders})`
         )
           .bind(...values)
           .run();
+
+        await notifyLoggedCheckoutError(env, eventType, targetId, extras, rawResult, eventTimestamp);
 
         await upsertCanonicalEvent(env, buildCanonicalEventRecord({
           eventType,

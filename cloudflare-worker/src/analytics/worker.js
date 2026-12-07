@@ -16,6 +16,7 @@ import {
 import { shouldPersistAnalyticsEvent } from "../shared/analytics-write-gate.js";
 import { handleOrderTrackerRequest } from "./orders/route.js";
 import { handleImageManagerRequest } from "./images/route.js";
+import { notifyLoggedCheckoutError, handleCheckoutAlertsAdmin } from "./checkout-alerts.js";
 
 var __defProp = Object.defineProperty;
 var __name = (target, value) => __defProp(target, "name", { value, configurable: true });
@@ -9161,9 +9162,10 @@ async function logRawEvent(env, eventType, targetId, request, extras = {}) {
         const columns = baseColumns.concat(optional.map((o) => o.name));
         const values = baseValues.concat(optional.map((o) => o.value));
         const placeholders = columns.map(() => "?").join(", ");
-        await env.DB.prepare(
+        const rawResult = await env.DB.prepare(
           `INSERT INTO raw_events (${columns.join(", ")}) VALUES (${placeholders})`
         ).bind(...values).run();
+        await notifyLoggedCheckoutError(env, eventType, targetId, extras, rawResult, eventTimestamp);
         await upsertCanonicalEvent(env, buildCanonicalEventRecord({
           eventType,
           targetId,
@@ -10723,6 +10725,9 @@ var worker_default = {
     }
     if (url.pathname.startsWith("/__k4stats/images/")) {
       return handleImageManagerRequest(request, env);
+    }
+    if (url.pathname === "/__k4stats/checkout-alerts" || url.pathname.startsWith("/__k4stats/checkout-alerts/")) {
+      return handleCheckoutAlertsAdmin(request, env);
     }
     if (url.pathname === "/__k4stats/orders" || url.pathname.startsWith("/__k4stats/orders/")) {
       return handleOrderTrackerRequest(request, env);
