@@ -1,0 +1,201 @@
+{
+  "checkedAt": "2026-12-07T21:37:31.346Z",
+  "hostedFunctionInvocations": 0,
+  "outboundRequests": 0,
+  "imageDelivery": "Offline placeholders for interaction tests; real-photo validation is reported separately.",
+  "checks": [
+    {
+      "name": "Existing production artifact reproduces missing modal selection",
+      "passed": true
+    },
+    {
+      "name": "foundation: sketch-5x7-pearl",
+      "passed": true
+    },
+    {
+      "name": "foundation: foundation-8x10-pearl",
+      "passed": true
+    },
+    {
+      "name": "foundation: foundation-11x14-lustre",
+      "passed": true
+    },
+    {
+      "name": "chronicle: chronicle-11x17-cotton-rag",
+      "passed": true
+    },
+    {
+      "name": "chronicle: chronicle-16x20-cotton-rag",
+      "passed": true
+    },
+    {
+      "name": "legend: chronicle-11x17-cotton-rag",
+      "passed": true
+    },
+    {
+      "name": "legend: chronicle-16x20-cotton-rag",
+      "passed": true
+    },
+    {
+      "name": "legend: chronicle-20x24-cotton-rag",
+      "passed": true
+    },
+    {
+      "name": "legend: legend-30x40-cotton-rag",
+      "passed": true
+    },
+    {
+      "name": "legend: legend-40x60-cotton-rag",
+      "passed": true
+    },
+    {
+      "name": "engrained: chronicle-11x17-cotton-rag",
+      "passed": true
+    },
+    {
+      "name": "engrained: chronicle-16x20-cotton-rag",
+      "passed": true
+    },
+    {
+      "name": "engrained: engrained-i-4cdDwZt",
+      "passed": true
+    },
+    {
+      "name": "Ordinary entry has no selected offer or new purchasing UI",
+      "passed": true
+    },
+    {
+      "name": "Compatibility redirect preserves attribution and selects the same product",
+      "passed": true
+    },
+    {
+      "name": "Linked Engrained redirect selects its wood product on the shared family canonical",
+      "passed": true
+    },
+    {
+      "name": "Mobile selection, sharing and back/forward preserve product context",
+      "passed": true
+    },
+    {
+      "name": "Chapter navigation clears selection while retaining campaign parameters",
+      "passed": true
+    },
+    {
+      "name": "Existing Expedition pricing changes reach its exact cart product without entering Merchant",
+      "passed": true
+    },
+    {
+      "name": "Existing Expedition Graduation UI removes the old purchase entry",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "analyticsChecks": [
+    {
+      "productKey": "sketch-5x7-pearl",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    },
+    {
+      "productKey": "foundation-8x10-pearl",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    },
+    {
+      "productKey": "foundation-11x14-lustre",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    },
+    {
+      "productKey": "chronicle-11x17-cotton-rag",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    },
+    {
+      "productKey": "chronicle-16x20-cotton-rag",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    },
+    {
+      "productKey": "chronicle-11x17-cotton-rag",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    },
+    {
+      "productKey": "chronicle-16x20-cotton-rag",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    },
+    {
+      "productKey": "chronicle-20x24-cotton-rag",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    },
+    {
+      "productKey": "legend-30x40-cotton-rag",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    },
+    {
+      "productKey": "legend-40x60-cotton-rag",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    },
+    {
+      "productKey": "chronicle-11x17-cotton-rag",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    },
+    {
+      "productKey": "chronicle-16x20-cotton-rag",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    },
+    {
+      "productKey": "engrained-i-4cdDwZt",
+      "chapterEvents": 1,
+      "cartAddEvents": 1,
+      "utmSource": "google"
+    }
+  ],
+  "lastAnalytics": [
+    {
+      "event": "chapter_view",
+      "page_path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9",
+      "utm_source": "google"
+    },
+    {
+      "event": "qualified_chapter_view",
+      "page_path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9",
+      "utm_source": "google"
+    },
+    {
+      "event": "order_clicked",
+      "page_path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9",
+      "utm_source": "google"
+    },
+    {
+      "event": "native_cart_add",
+      "page_path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9",
+      "utm_source": "google"
+    }
+  ],
+  "expedition": {
+    "productKey": "expedition-echoes-of-the-west-2026-foundation-11x14-pearl",
+    "changedPrice": 76,
+    "merchantIncluded": false
+  }
+}

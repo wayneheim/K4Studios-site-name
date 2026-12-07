@@ -1,0 +1,26 @@
+{
+  "results": {
+    "shared-baseline-1": {
+      "files": 5166,
+      "bytes": 484203671,
+      "html": 4614,
+      "htmlBytes": 419087130,
+      "variants": 0
+    },
+    "optimized-final-1": {
+      "files": 5166,
+      "bytes": 480308937,
+      "html": 4614,
+      "htmlBytes": 415192396,
+      "variants": 0
+    },
+    "legacy-matched-1": {
+      "files": 14319,
+      "bytes": 1069944630,
+      "html": 13767,
+      "htmlBytes": 1003824158,
+      "variants": 9153
+    }
+  },
+  "legacyCurrentDataFeedMatchesArchivedFields": true
+}

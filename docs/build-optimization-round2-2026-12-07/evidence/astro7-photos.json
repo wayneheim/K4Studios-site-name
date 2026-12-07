@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-07T21:38:59.005Z",
+  "hostedFunctionInvocations": 0,
+  "method": "Download existing public SmugMug derivatives; load those exact photograph bytes in the local browser. Expedition photographs also load directly from their real public SmugMug URLs. Other images use placeholders. This does not validate unpublished Cloudflare image-proxy changes.",
+  "checks": [
+    {
+      "lane": "named artwork",
+      "imageId": "i-22hf958",
+      "source": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/0/M5gnhCFHrRNzTKkK4CtWfRsDdRKPzzZZMpnMHn9sV/M/_O1H1251-Edit-M.jpg",
+      "sourceStatus": 200,
+      "downloadedBytes": 83381,
+      "dimensions": [
+        {
+          "width": 600,
+          "height": 450
+        }
+      ],
+      "screenshot": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\astro7-results\\photos\\i-22hf958.png"
+    },
+    {
+      "lane": "Linked Engrained family artwork",
+      "imageId": "i-8JHmjF9",
+      "source": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains/i-8JHmjF9/0/Mgk7S8CNmPKtrwSddq3nWMgf6ftZjNrTCTgqLsNcT/L/Painterly-Photography_WHZ7828-2-L.jpg",
+      "sourceStatus": 200,
+      "downloadedBytes": 126705,
+      "dimensions": [
+        {
+          "width": 422,
+          "height": 599
+        }
+      ],
+      "screenshot": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\astro7-results\\photos\\i-8JHmjF9.png"
+    },
+    {
+      "lane": "Expedition storefront only",
+      "imageId": "i-fBk56hh",
+      "source": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fBk56hh/1/L4QN8cTh5vvdL7FwF76JPQBCGDgKp3JTbqPzZJHGT/M/_HF21792-Edit-M.jpg",
+      "sourceStatus": 200,
+      "downloadedBytes": 48225,
+      "dimensions": [
+        {
+          "width": 319,
+          "height": 450
+        }
+      ],
+      "screenshot": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\astro7-results\\photos\\i-fBk56hh.png",
+      "merchantIncluded": false
+    }
+  ],
+  "passed": true
+}

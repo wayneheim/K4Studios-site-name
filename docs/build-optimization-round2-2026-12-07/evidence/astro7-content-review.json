@@ -1,0 +1,382 @@
+{
+  "checkedAt": "2026-12-07T21:45:15.784Z",
+  "allDifferencesReviewed": true,
+  "byteIdentical": false,
+  "reviews": [
+    {
+      "label": "content-vs-astro5",
+      "strictlyIdentical": false,
+      "counts": {
+        "text": 2,
+        "links": 24,
+        "headings": 0
+      },
+      "text": [
+        {
+          "file": "Galleries\\index.html",
+          "reviewed": true,
+          "requiresCorrectionBeforeUpgrade": false,
+          "reason": "Existing Math.random carousel selection/caption variation."
+        },
+        {
+          "file": "Other\\Narrative-Vacuum-F\\index.html",
+          "reviewed": true,
+          "requiresCorrectionBeforeUpgrade": true,
+          "reason": "Node 24 windows-1252 TextDecoder returns U+0092/U+0097; Node 22 returns U+2019/U+2014. Existing PDF normalization only maps control codes. Unicode punctuation also bypasses its byline-removal regex. Normalize both decoder outputs before any upgrade; no source correction is deployed."
+        }
+      ],
+      "links": [
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Architecture\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 4,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 2,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Landscapes\\By-Location\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 12,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Landscapes\\By-Location\\International\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 7,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Landscapes\\By-Theme\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 1,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Landscapes\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 6,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Portraits\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 10,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Portraits\\Portraits\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 4,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 16,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Civil-War-Portraits\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 6,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 8,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Western-Cowboy-Portraits\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 2,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Wild-West\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 10,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Wild-West\\Western-Narratives\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 6,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\WWII\\Portraits\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 2,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\WWII\\War\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 4,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 4,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Landscapes\\By-Location\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 4,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Landscapes\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 5,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Historical-Western-Art\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 6,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 6,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Narrative-Western-Art\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 12,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "News-Awards\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 4,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Other\\Historical-Reenactment-Photography\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 4,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        }
+      ],
+      "allDifferencesReviewed": true
+    },
+    {
+      "label": "content-workers24",
+      "strictlyIdentical": false,
+      "counts": {
+        "text": 1,
+        "links": 22,
+        "headings": 0
+      },
+      "text": [
+        {
+          "file": "Galleries\\index.html",
+          "reviewed": true,
+          "requiresCorrectionBeforeUpgrade": false,
+          "reason": "Existing Math.random carousel selection/caption variation."
+        }
+      ],
+      "links": [
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Architecture\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 6,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 2,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Landscapes\\By-Location\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 18,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Landscapes\\By-Location\\International\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 9,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Landscapes\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 5,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Portraits\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 10,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Fine-Art-Photography\\Portraits\\Portraits\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 4,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 18,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Civil-War-Portraits\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 6,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 10,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Western-Cowboy-Portraits\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 2,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Wild-West\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 14,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Wild-West\\Western-Narratives\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 6,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\WWII\\Portraits\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 2,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\WWII\\War\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 2,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Landscapes\\By-Location\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 4,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Galleries\\Painterly-Fine-Art-Photography\\Landscapes\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 2,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Historical-Western-Art\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 5,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 6,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Narrative-Western-Art\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 12,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "News-Awards\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 4,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        },
+        {
+          "file": "Other\\Historical-Reenactment-Photography\\index.html",
+          "reviewed": true,
+          "changedArtworkDestinations": 4,
+          "allTargetsPhysicalHtml": true,
+          "reason": "Existing randomized inline artwork recommendations/carousels vary; all changed destinations must be artwork URLs with physical HTML in both artifacts."
+        }
+      ],
+      "allDifferencesReviewed": true
+    }
+  ],
+  "sourceEvidence": [
+    "src/components/utils/autoLinkKeywordsInTextHome.ts",
+    "src/components/utils/autoLinkKeywordsInTextM.ts",
+    "src/data/Galleries/carousel.ts",
+    "src/components/GalleryPreviewStrip.astro"
+  ],
+  "limitation": "This review does not claim identical output. Commercial schema, canonical URLs, metadata, feeds, pricing and sitemap dates have separate exact semantic comparisons. Framework upgrade remains withheld because of unresolved native failures, one PDF decoder correction and pending hosted integration validation."
+}

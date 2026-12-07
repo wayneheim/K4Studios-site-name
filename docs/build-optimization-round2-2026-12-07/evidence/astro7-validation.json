@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2026-12-07T21:40:01.034Z",
+  "passed": false,
+  "checks": [
+    {
+      "name": "workers-4",
+      "status": 0,
+      "seconds": 7.3411592
+    },
+    {
+      "name": "workers-8",
+      "status": 0,
+      "seconds": 6.9963957
+    },
+    {
+      "name": "workers-24",
+      "status": 0,
+      "seconds": 6.4501550000000005
+    },
+    {
+      "name": "workers-4-repeat",
+      "status": 0,
+      "seconds": 6.780514899999998
+    },
+    {
+      "name": "workers-24-heap24gb",
+      "status": 0,
+      "seconds": 6.365837200000001
+    },
+    {
+      "name": "serial-concurrency-8",
+      "status": 0,
+      "seconds": 6.813973100000003
+    },
+    {
+      "name": "Astro 5 adaptive",
+      "status": 0,
+      "seconds": 7.336584900000002
+    },
+    {
+      "name": "Body content Astro 5 to 7",
+      "status": 0,
+      "seconds": 22.0997016
+    },
+    {
+      "name": "Body content serial to 24 workers",
+      "status": 0,
+      "seconds": 27.31265509999999
+    }
+  ],
+  "content": [
+    {
+      "htmlRoutes": 4614,
+      "passed": false,
+      "counts": {
+        "text": 2,
+        "links": 24,
+        "headings": 0
+      },
+      "scope": "Parsed body and noscript-fallback text with whitespace normalized, anchor destinations including query strings, and heading sequence across every physical HTML page. Script/style/template/head nodes excluded. Only the explicitly randomized gallery-preview-strip component is excluded; commercial metadata/JSON-LD are checked separately."
+    },
+    {
+      "htmlRoutes": 4614,
+      "passed": false,
+      "counts": {
+        "text": 1,
+        "links": 22,
+        "headings": 0
+      },
+      "scope": "Parsed body and noscript-fallback text with whitespace normalized, anchor destinations including query strings, and heading sequence across every physical HTML page. Script/style/template/head nodes excluded. Only the explicitly randomized gallery-preview-strip component is excluded; commercial metadata/JSON-LD are checked separately."
+    }
+  ],
+  "commercialAndRoutingPassed": true,
+  "allDifferencesReviewed": true,
+  "readyForProductionUpgrade": false
+}

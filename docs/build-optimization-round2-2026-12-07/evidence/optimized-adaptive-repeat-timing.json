@@ -1,0 +1,281 @@
+{
+  "label": "optimized-adaptive-repeat",
+  "code": 0,
+  "seconds": 139.48264619999998,
+  "sourceRevision": "8097e8797844e899817c4a7fb2017d42d67e2a6c",
+  "command": "npm run build",
+  "canonicalPipelineHash": "df19aba29c9489bab6f1830a8c1eae318008d306e7f6545494e61fd6ad62e4c8",
+  "overlay": [
+    "scripts/lib/sitemap-file-timestamps.mjs",
+    "scripts/lib/sitemap-file-timestamps.test.mjs",
+    "scripts/audit-canonical-host.mjs",
+    "scripts/lib/canonical-host-audit.mjs",
+    "scripts/finalize-shared-merchant.mjs",
+    "src/utils/merchantCanonical.server.js",
+    "scripts/generate-image-sitemaps.mjs",
+    "src/layouts/BaseLayout.astro",
+    "src/components/GalleryPreviewStrip.astro",
+    "src/components/BlogGalleryPreviewStrip.astro",
+    "scripts/build-pipeline.mjs",
+    "scripts/lib/build-plan.mjs",
+    "scripts/build-local-complete.mjs",
+    "scripts/generate-expedition-snapshots.mjs",
+    "scripts/lib/map-limited.mjs",
+    "package.json",
+    "scripts/lib/normalize-merchant-html.mjs",
+    "scripts/lib/normalize-merchant-files.mjs",
+    "scripts/generate-sitemap-data.mjs",
+    "scripts/sanitize-public-output-fast.mjs",
+    "scripts/lib/merchant-feed-integrity.mjs",
+    "scripts/validate-full-merchant.mjs",
+    "scripts/lib/build-resources.mjs",
+    "scripts/build-astro-fast.mjs",
+    "astro.config.mjs"
+  ],
+  "architecture": "shared",
+  "astroConcurrency": "16",
+  "jobs": "4",
+  "htmlWorkers": "4",
+  "events": [
+    {
+      "seconds": 0.9335126999999993,
+      "line": "> k4-studios@1.0.0 build"
+    },
+    {
+      "seconds": 1.0207464999999993,
+      "line": "[pipeline] RESOURCES {\"cpuLimit\":32,\"memoryLimitMiB\":97987,\"availableMiB\":49854,\"heapMiB\":8192,\"generatorJobs\":4,\"htmlWorkers\":4,\"astroConcurrency\":8,\"uvThreads\":16,\"heapExplicit\":false}"
+    },
+    {
+      "seconds": 1.0209105,
+      "line": "[pipeline] START gen:master-data"
+    },
+    {
+      "seconds": 4.338098399999999,
+      "line": "[pipeline] PASS gen:master-data 3.32s"
+    },
+    {
+      "seconds": 4.339657600000001,
+      "line": "[pipeline] START gen:chapter-doorway-links"
+    },
+    {
+      "seconds": 4.347587,
+      "line": "[pipeline] START gen:prefetch-map"
+    },
+    {
+      "seconds": 4.459629499999999,
+      "line": "[pipeline] PASS gen:prefetch-map 0.11s"
+    },
+    {
+      "seconds": 4.7083371000000005,
+      "line": "[pipeline] PASS gen:chapter-doorway-links 0.37s"
+    },
+    {
+      "seconds": 4.710261399999999,
+      "line": "[pipeline] START gen:image-filename-slugs"
+    },
+    {
+      "seconds": 8.347469899999998,
+      "line": "[pipeline] PASS gen:image-filename-slugs 3.64s"
+    },
+    {
+      "seconds": 8.3502756,
+      "line": "[pipeline] START gen:image-id-map"
+    },
+    {
+      "seconds": 8.3554111,
+      "line": "[pipeline] START gen:merchant-products"
+    },
+    {
+      "seconds": 8.365490199999998,
+      "line": "[pipeline] START gen:story-slider"
+    },
+    {
+      "seconds": 8.370056900000002,
+      "line": "[pipeline] START gen:commerce-collector-notes"
+    },
+    {
+      "seconds": 8.454545799999998,
+      "line": "[pipeline] PASS gen:story-slider 0.09s"
+    },
+    {
+      "seconds": 8.456845800000002,
+      "line": "[pipeline] START copy:pricing"
+    },
+    {
+      "seconds": 8.5172047,
+      "line": "[pipeline] PASS gen:image-id-map 0.17s"
+    },
+    {
+      "seconds": 8.5196402,
+      "line": "[pipeline] START gen:image-manifest"
+    },
+    {
+      "seconds": 8.612506500000002,
+      "line": "[pipeline] PASS gen:commerce-collector-notes 0.24s"
+    },
+    {
+      "seconds": 8.6150555,
+      "line": "[pipeline] START copy:series-data"
+    },
+    {
+      "seconds": 8.791328400000001,
+      "line": "[pipeline] PASS copy:series-data 0.18s"
+    },
+    {
+      "seconds": 8.793850599999999,
+      "line": "[pipeline] START gen:engrained-data"
+    },
+    {
+      "seconds": 8.8987944,
+      "line": "[pipeline] PASS gen:engrained-data 0.11s"
+    },
+    {
+      "seconds": 8.9026416,
+      "line": "[pipeline] START gen:artwork-search"
+    },
+    {
+      "seconds": 9.014820799999999,
+      "line": "[pipeline] PASS gen:image-manifest 0.50s"
+    },
+    {
+      "seconds": 9.0175313,
+      "line": "[pipeline] START gen:carousel-pools"
+    },
+    {
+      "seconds": 9.335431699999999,
+      "line": "[pipeline] PASS gen:merchant-products 0.98s"
+    },
+    {
+      "seconds": 9.338529799999998,
+      "line": "[pipeline] START gen:image-sitemaps"
+    },
+    {
+      "seconds": 9.3682133,
+      "line": "[pipeline] PASS gen:carousel-pools 0.35s"
+    },
+    {
+      "seconds": 9.370915299999998,
+      "line": "[pipeline] START gen:commerce-fulfillment-links"
+    },
+    {
+      "seconds": 9.484379299999999,
+      "line": "[pipeline] PASS gen:commerce-fulfillment-links 0.11s"
+    },
+    {
+      "seconds": 10.1351006,
+      "line": "[pipeline] PASS gen:artwork-search 1.23s"
+    },
+    {
+      "seconds": 10.371457,
+      "line": "[pipeline] PASS copy:pricing 1.91s"
+    },
+    {
+      "seconds": 13.327319399999999,
+      "line": "[pipeline] PASS gen:image-sitemaps 3.99s"
+    },
+    {
+      "seconds": 13.329990899999999,
+      "line": "[pipeline] START gen:sitemap"
+    },
+    {
+      "seconds": 20.971688199999996,
+      "line": "[pipeline] PASS gen:sitemap 7.64s"
+    },
+    {
+      "seconds": 20.973890500000003,
+      "line": "[pipeline] START gen:sitemap:matches"
+    },
+    {
+      "seconds": 21.1306925,
+      "line": "[pipeline] PASS gen:sitemap:matches 0.16s"
+    },
+    {
+      "seconds": 21.1394795,
+      "line": "[pipeline] START build:astro:fast"
+    },
+    {
+      "seconds": 26.254902199999997,
+      "line": "12:50:00 [build] ✓ Completed in 204ms."
+    },
+    {
+      "seconds": 26.257659999999998,
+      "line": "12:50:00 [build] Building server entrypoints..."
+    },
+    {
+      "seconds": 42.0844971,
+      "line": "12:50:00 [build] ✓ Completed in 15.83s."
+    },
+    {
+      "seconds": 102.70149070000001,
+      "line": "12:50:00 [build] Server built in 76.65s"
+    },
+    {
+      "seconds": 102.70154950000001,
+      "line": "12:50:00 [build] Complete!"
+    },
+    {
+      "seconds": 113.24509300000001,
+      "line": "[merchant-links] {\"enabled\":true,\"htmlFiles\":4614,\"parsed\":1539,\"rewritten\":1539,\"links\":5388,\"workers\":4,\"sitemaps\":{\"changedEntries\":0}}"
+    },
+    {
+      "seconds": 113.3003278,
+      "line": "[pipeline] PASS build:astro:fast 92.16s"
+    },
+    {
+      "seconds": 113.30288840000001,
+      "line": "[pipeline] START copy:redirects"
+    },
+    {
+      "seconds": 115.1722148,
+      "line": "[pipeline] PASS copy:redirects 1.87s"
+    },
+    {
+      "seconds": 115.1748846,
+      "line": "[pipeline] START sanitize:public-output"
+    },
+    {
+      "seconds": 120.87481939999999,
+      "line": "{\"sanitizer\":\"bounded-async-opt-in\",\"directory\":\"C:\\\\Users\\\\Wayne\\\\Documents\\\\GitHub\\\\K4-Studios\\\\tmp\\\\build-round2\\\\source\\\\dist\",\"concurrency\":16,\"dryRun\":false,\"files\":4979,\"bytes\":455699389,\"changedFiles\":4254,\"enumerationMilliseconds\":363.1794,\"totalMilliseconds\":5624.9710000000005,\"cpuMilliseconds\":5517}"
+    },
+    {
+      "seconds": 120.8998705,
+      "line": "[pipeline] PASS sanitize:public-output 5.72s"
+    },
+    {
+      "seconds": 120.9032558,
+      "line": "[pipeline] START audit:canonical-host"
+    },
+    {
+      "seconds": 127.9189463,
+      "line": "Canonical host audit passed: rendered public output uses https://www.k4studios.com."
+    },
+    {
+      "seconds": 127.9381401,
+      "line": "[pipeline] PASS audit:canonical-host 7.03s"
+    },
+    {
+      "seconds": 127.94061270000002,
+      "line": "[pipeline] START audit:public-smugmug-links"
+    },
+    {
+      "seconds": 133.3811189,
+      "line": "Public checkout-link audit passed across 4905 rendered HTML, JavaScript, and XML files."
+    },
+    {
+      "seconds": 133.4045855,
+      "line": "[pipeline] PASS audit:public-smugmug-links 5.46s"
+    },
+    {
+      "seconds": 133.4072561,
+      "line": "[pipeline] START guard:deploy:ssr"
+    },
+    {
+      "seconds": 139.4314728,
+      "line": "[pipeline] PASS guard:deploy:ssr 6.02s"
+    },
+    {
+      "seconds": 139.4464264,
+      "line": "[pipeline] COMPLETE 138.43s; all 24 stages and pricing guard passed."
+    }
+  ]
+}

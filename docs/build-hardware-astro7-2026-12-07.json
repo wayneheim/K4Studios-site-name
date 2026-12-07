@@ -1,0 +1,1730 @@
+{
+  "checkedAt": "2026-12-07T21:47:07.721Z",
+  "production": {
+    "astro": "5.12.9",
+    "netlify": "6.5.6",
+    "reactIntegration": "4.3.0",
+    "changed": false
+  },
+  "experiment": {
+    "branch": "review/astro7-parallel-2026-12-07",
+    "astro": "7.4.0",
+    "netlify": "8.2.14",
+    "reactIntegration": "7.1.9"
+  },
+  "hardware": {
+    "cpu": "Intel Core i9-14900KS",
+    "physicalCores": 24,
+    "logicalProcessors": 32,
+    "installedRamGB": 96
+  },
+  "method": "Serial complete builds; same frozen API responses, clock, seed, product data, generator jobs=4, auxiliary HTML workers=4, UV=16. Actual Astro rendering workers vary independently. The original serial run includes first-build compilation effects; a warmed nonthreaded concurrency=8 control is separate. No cold OS cache flush. Each successful run executes all 24 pipeline stages and full catalog/static/SSR guards.",
+  "memoryScope": "250ms process-tree working-set/private-commit samples; working sets can count shared pages more than once. Astro RSS is one OS process, including its rendering threads. An 8GB heap flag applies per isolate, not to the combined worker process. Thread cpuUsage/resourceUsage are never summed.",
+  "rows": [
+    {
+      "label": "serial",
+      "workers": 0,
+      "perWorkerConcurrency": 1,
+      "heapMiB": 8192,
+      "status": 0,
+      "completeSeconds": 177.3383892,
+      "renderingSeconds": 67,
+      "astroProcessSeconds": 133.1271641,
+      "astroCpuSeconds": 124.89,
+      "astroAverageCores": 0.9381255947598152,
+      "astroPeakSampledCores": 6.23832062172334,
+      "astroPeakRssGiB": 2.309856414794922,
+      "processTreePeakRssGiB": 2.4298858642578125,
+      "processTreePeakPrivateGiB": 2.6645240783691406,
+      "astroMainHeapPeakMiB": 1034.7416152954102,
+      "nodeVersion": "v22.23.5",
+      "renderedWorkerResponses": 0,
+      "unserializableDynamicFallbacks": 0,
+      "workerDistribution": [],
+      "catalogCacheBuilds": [
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 126.34190000000001,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 121.48019999999997,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 169.08000000000175,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 111.43569999999994,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        }
+      ],
+      "preservation": null,
+      "error": null,
+      "wrapperExitCode": 0,
+      "nativeExitHex": null
+    },
+    {
+      "label": "serial-concurrency-8",
+      "workers": 0,
+      "perWorkerConcurrency": 8,
+      "heapMiB": 8192,
+      "status": 0,
+      "completeSeconds": 160.3723064,
+      "renderingSeconds": 79,
+      "astroProcessSeconds": 115.0492704,
+      "astroCpuSeconds": 123.079,
+      "astroAverageCores": 1.0697938333036139,
+      "astroPeakSampledCores": 5.325214824007101,
+      "astroPeakRssGiB": 2.2161026000976562,
+      "processTreePeakRssGiB": 2.3926162719726562,
+      "processTreePeakPrivateGiB": 2.611827850341797,
+      "astroMainHeapPeakMiB": 1048.910758972168,
+      "nodeVersion": "v22.23.5",
+      "renderedWorkerResponses": 0,
+      "unserializableDynamicFallbacks": 0,
+      "workerDistribution": [],
+      "catalogCacheBuilds": [
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 118.67510000000001,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 119.6224000000002,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 146.0153999999966,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 121.44200000000001,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        }
+      ],
+      "preservation": {
+        "label": "serial-concurrency-8",
+        "passed": true,
+        "htmlRoutes": 4614,
+        "commercialSchemas": 4063,
+        "feedFieldsIdentical": true,
+        "sitemapContentIdentical": true,
+        "sourceDateComparisonSkipped": false,
+        "randomImageMetadataFields": 89,
+        "htmlBytes": {
+          "before": 419707147,
+          "after": 419712561
+        },
+        "failures": [],
+        "scope": "Every physical HTML route, title, canonical, meta tag, commercial Product/Offer graph, all feed fields, sitemap URL/content and public pricing/registry/routing. Existing randomized hero-image metadata is reported separately. Sitemap indexes use generated child-file write times; actual URL-entry dates compare exactly unless sourceDateComparisonSkipped explicitly reports the cross-framework markup-edit exception."
+      },
+      "error": null,
+      "wrapperExitCode": 0,
+      "nativeExitHex": null
+    },
+    {
+      "label": "workers-4",
+      "workers": 4,
+      "perWorkerConcurrency": 1,
+      "heapMiB": 8192,
+      "status": 0,
+      "completeSeconds": 101.2977439,
+      "renderingSeconds": 21.85,
+      "astroProcessSeconds": 58.2955767,
+      "astroCpuSeconds": 133.453,
+      "astroAverageCores": 2.289247444737947,
+      "astroPeakSampledCores": 6.341374326058228,
+      "astroPeakRssGiB": 3.676403045654297,
+      "processTreePeakRssGiB": 3.849590301513672,
+      "processTreePeakPrivateGiB": 4.073585510253906,
+      "astroMainHeapPeakMiB": 837.8006286621094,
+      "nodeVersion": "v22.23.5",
+      "renderedWorkerResponses": 4618,
+      "unserializableDynamicFallbacks": 0,
+      "workerDistribution": [
+        {
+          "threadId": 1,
+          "rendered": 1148,
+          "discovered": 4623,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 2,
+          "rendered": 1214,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 3,
+          "rendered": 1251,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 4,
+          "rendered": 1005,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        }
+      ],
+      "catalogCacheBuilds": [
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 134.3728,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 107.19720000000007,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 133.46570000000065,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 2
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 146.4719000000041,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 1
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 145.59790000000066,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 3
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 128.6229999999996,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 4
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 110.80689999999993,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        }
+      ],
+      "preservation": {
+        "label": "workers-4",
+        "passed": true,
+        "htmlRoutes": 4614,
+        "commercialSchemas": 4063,
+        "feedFieldsIdentical": true,
+        "sitemapContentIdentical": true,
+        "sourceDateComparisonSkipped": false,
+        "randomImageMetadataFields": 87,
+        "htmlBytes": {
+          "before": 419707147,
+          "after": 419695181
+        },
+        "failures": [],
+        "scope": "Every physical HTML route, title, canonical, meta tag, commercial Product/Offer graph, all feed fields, sitemap URL/content and public pricing/registry/routing. Existing randomized hero-image metadata is reported separately. Sitemap indexes use generated child-file write times; actual URL-entry dates compare exactly unless sourceDateComparisonSkipped explicitly reports the cross-framework markup-edit exception."
+      },
+      "error": null,
+      "wrapperExitCode": 0,
+      "nativeExitHex": null
+    },
+    {
+      "label": "workers-4-repeat",
+      "workers": 4,
+      "perWorkerConcurrency": 1,
+      "heapMiB": 8192,
+      "status": 0,
+      "completeSeconds": 106.76940850000001,
+      "renderingSeconds": 20.84,
+      "astroProcessSeconds": 61.971683600000006,
+      "astroCpuSeconds": 130.64,
+      "astroAverageCores": 2.1080595589951017,
+      "astroPeakSampledCores": 6.293402949247439,
+      "astroPeakRssGiB": 3.1556129455566406,
+      "processTreePeakRssGiB": 3.32177734375,
+      "processTreePeakPrivateGiB": 3.5913963317871094,
+      "astroMainHeapPeakMiB": 840.5700225830078,
+      "nodeVersion": "v22.23.5",
+      "renderedWorkerResponses": 4618,
+      "unserializableDynamicFallbacks": 0,
+      "workerDistribution": [
+        {
+          "threadId": 1,
+          "rendered": 1069,
+          "discovered": 4623,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 2,
+          "rendered": 1255,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 3,
+          "rendered": 1063,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 4,
+          "rendered": 1231,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        }
+      ],
+      "catalogCacheBuilds": [
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 121.20060000000001,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 112.73909999999978,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 99.1877999999997,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 1
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 119.41950000000361,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 2
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 124.0818999999974,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 3
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 123.51410000000033,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 4
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 110.05919999999998,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        }
+      ],
+      "preservation": {
+        "label": "workers-4-repeat",
+        "passed": true,
+        "htmlRoutes": 4614,
+        "commercialSchemas": 4063,
+        "feedFieldsIdentical": true,
+        "sitemapContentIdentical": true,
+        "sourceDateComparisonSkipped": false,
+        "randomImageMetadataFields": 87,
+        "htmlBytes": {
+          "before": 419707147,
+          "after": 419691887
+        },
+        "failures": [],
+        "scope": "Every physical HTML route, title, canonical, meta tag, commercial Product/Offer graph, all feed fields, sitemap URL/content and public pricing/registry/routing. Existing randomized hero-image metadata is reported separately. Sitemap indexes use generated child-file write times; actual URL-entry dates compare exactly unless sourceDateComparisonSkipped explicitly reports the cross-framework markup-edit exception."
+      },
+      "error": null,
+      "wrapperExitCode": 0,
+      "nativeExitHex": null
+    },
+    {
+      "label": "workers-8",
+      "workers": 8,
+      "perWorkerConcurrency": 1,
+      "heapMiB": 8192,
+      "status": 0,
+      "completeSeconds": 103.27211949999999,
+      "renderingSeconds": 18.66,
+      "astroProcessSeconds": 59.1287082,
+      "astroCpuSeconds": 194.453,
+      "astroAverageCores": 3.288639409172819,
+      "astroPeakSampledCores": 12.213505540555458,
+      "astroPeakRssGiB": 4.491382598876953,
+      "processTreePeakRssGiB": 4.591217041015625,
+      "processTreePeakPrivateGiB": 4.895973205566406,
+      "astroMainHeapPeakMiB": 830.9112777709961,
+      "nodeVersion": "v22.23.5",
+      "renderedWorkerResponses": 4618,
+      "unserializableDynamicFallbacks": 0,
+      "workerDistribution": [
+        {
+          "threadId": 1,
+          "rendered": 615,
+          "discovered": 4623,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 2,
+          "rendered": 469,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 3,
+          "rendered": 579,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 4,
+          "rendered": 556,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 5,
+          "rendered": 603,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 6,
+          "rendered": 644,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 7,
+          "rendered": 574,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 8,
+          "rendered": 578,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        }
+      ],
+      "catalogCacheBuilds": [
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 124.71029999999996,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 106.67900000000009,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 306.49320000000444,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 2
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 309.1906999999992,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 8
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 345.44260000000213,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 6
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 320.3535999999949,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 3
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 318.0767000000051,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 4
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 299.07740000000194,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 1
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 330.8544000000038,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 5
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 351.1872000000003,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 7
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 120.50630000000001,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        }
+      ],
+      "preservation": {
+        "label": "workers-8",
+        "passed": true,
+        "htmlRoutes": 4614,
+        "commercialSchemas": 4063,
+        "feedFieldsIdentical": true,
+        "sitemapContentIdentical": true,
+        "sourceDateComparisonSkipped": false,
+        "randomImageMetadataFields": 86,
+        "htmlBytes": {
+          "before": 419707147,
+          "after": 419663280
+        },
+        "failures": [],
+        "scope": "Every physical HTML route, title, canonical, meta tag, commercial Product/Offer graph, all feed fields, sitemap URL/content and public pricing/registry/routing. Existing randomized hero-image metadata is reported separately. Sitemap indexes use generated child-file write times; actual URL-entry dates compare exactly unless sourceDateComparisonSkipped explicitly reports the cross-framework markup-edit exception."
+      },
+      "error": null,
+      "wrapperExitCode": 0,
+      "nativeExitHex": null
+    },
+    {
+      "label": "workers-16",
+      "workers": 16,
+      "perWorkerConcurrency": 1,
+      "heapMiB": 8192,
+      "status": 1,
+      "completeSeconds": 46.45558719999998,
+      "renderingSeconds": null,
+      "astroProcessSeconds": 36.0349827,
+      "astroCpuSeconds": 77.218,
+      "astroAverageCores": 2.1428621360209505,
+      "astroPeakSampledCores": 20.208054897358952,
+      "astroPeakRssGiB": 4.050640106201172,
+      "processTreePeakRssGiB": 4.249137878417969,
+      "processTreePeakPrivateGiB": 4.541416168212891,
+      "astroMainHeapPeakMiB": 788.3720932006836,
+      "nodeVersion": "v22.23.5",
+      "renderedWorkerResponses": 82,
+      "unserializableDynamicFallbacks": 0,
+      "workerDistribution": [
+        {
+          "threadId": 1,
+          "rendered": 14,
+          "discovered": 4623,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 2,
+          "rendered": 1,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 3,
+          "rendered": 5,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 4,
+          "rendered": 5,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 5,
+          "rendered": 5,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 6,
+          "rendered": 4,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 7,
+          "rendered": 2,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 8,
+          "rendered": 5,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 9,
+          "rendered": 10,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 10,
+          "rendered": 4,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 11,
+          "rendered": 4,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 12,
+          "rendered": 3,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 13,
+          "rendered": 6,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 14,
+          "rendered": 3,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 15,
+          "rendered": 5,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 16,
+          "rendered": 6,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        }
+      ],
+      "catalogCacheBuilds": [
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 123.19219999999999,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 111.16760000000022,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        }
+      ],
+      "preservation": null,
+      "error": "TypeError: this._stateAttributeName is not a function",
+      "wrapperExitCode": 1,
+      "nativeExitHex": null
+    },
+    {
+      "label": "workers-16-retry",
+      "workers": 16,
+      "perWorkerConcurrency": 1,
+      "heapMiB": 8192,
+      "status": 1,
+      "completeSeconds": 48.2764003,
+      "renderingSeconds": null,
+      "astroAverageCores": null,
+      "astroPeakSampledCores": null,
+      "astroPeakRssGiB": null,
+      "processTreePeakRssGiB": 4.382976531982422,
+      "processTreePeakPrivateGiB": 4.666706085205078,
+      "astroMainHeapPeakMiB": null,
+      "renderedWorkerResponses": 0,
+      "unserializableDynamicFallbacks": 0,
+      "workerDistribution": [],
+      "catalogCacheBuilds": [
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 138.96110000000002,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 105.66460000000006,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 292.0735000000059,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 4
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 273.0584000000017,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 1
+        }
+      ],
+      "preservation": null,
+      "wrapperExitCode": -1073741819,
+      "nativeExitHex": "0xc0000005"
+    },
+    {
+      "label": "workers-24",
+      "workers": 24,
+      "perWorkerConcurrency": 1,
+      "heapMiB": 8192,
+      "status": 0,
+      "completeSeconds": 98.85908900000001,
+      "renderingSeconds": 14.53,
+      "astroProcessSeconds": 55.6386025,
+      "astroCpuSeconds": 291.547,
+      "astroAverageCores": 5.240012992777812,
+      "astroPeakSampledCores": 27.34809428686175,
+      "astroPeakRssGiB": 8.921287536621094,
+      "processTreePeakRssGiB": 9.05337905883789,
+      "processTreePeakPrivateGiB": 9.42803955078125,
+      "astroMainHeapPeakMiB": 838.2775650024414,
+      "nodeVersion": "v22.23.5",
+      "renderedWorkerResponses": 4618,
+      "unserializableDynamicFallbacks": 0,
+      "workerDistribution": [
+        {
+          "threadId": 1,
+          "rendered": 245,
+          "discovered": 4623,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 2,
+          "rendered": 214,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 3,
+          "rendered": 246,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 4,
+          "rendered": 179,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 5,
+          "rendered": 185,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 6,
+          "rendered": 268,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 7,
+          "rendered": 243,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 8,
+          "rendered": 200,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 9,
+          "rendered": 173,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 10,
+          "rendered": 201,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 11,
+          "rendered": 208,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 12,
+          "rendered": 216,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 13,
+          "rendered": 191,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 14,
+          "rendered": 124,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 15,
+          "rendered": 145,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 16,
+          "rendered": 189,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 17,
+          "rendered": 199,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 18,
+          "rendered": 203,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 19,
+          "rendered": 181,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 20,
+          "rendered": 157,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 21,
+          "rendered": 135,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 22,
+          "rendered": 156,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 23,
+          "rendered": 195,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 24,
+          "rendered": 165,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        }
+      ],
+      "catalogCacheBuilds": [
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 116.8553,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 105.9659999999999,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 257.33750000000146,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 1
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 383.4450999999972,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 6
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 384.8136000000013,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 4
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 410.29669999999896,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 3
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 411.2896000000037,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 7
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 348.04409999999916,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 17
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 450.3559000000023,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 18
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 340.15009999999893,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 16
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 401.22810000000027,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 13
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 409.05479999999807,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 12
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 430.94980000000214,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 23
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 384.2537999999986,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 22
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 392.05889999999636,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 10
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 402.70500000000175,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 20
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 407.10310000000027,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 2
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 610.6648999999961,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 24
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 372.8966999999975,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 19
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 373.98539999999775,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 11
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 448.3845000000001,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 5
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 466.58870000000024,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 8
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 409.6342999999979,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 15
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 399.4334000000017,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 14
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 412.6753000000026,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 21
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 401.6973999999973,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 9
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 112.45259999999996,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        }
+      ],
+      "preservation": {
+        "label": "workers-24",
+        "passed": true,
+        "htmlRoutes": 4614,
+        "commercialSchemas": 4063,
+        "feedFieldsIdentical": true,
+        "sitemapContentIdentical": true,
+        "sourceDateComparisonSkipped": false,
+        "randomImageMetadataFields": 91,
+        "htmlBytes": {
+          "before": 419707147,
+          "after": 419698683
+        },
+        "failures": [],
+        "scope": "Every physical HTML route, title, canonical, meta tag, commercial Product/Offer graph, all feed fields, sitemap URL/content and public pricing/registry/routing. Existing randomized hero-image metadata is reported separately. Sitemap indexes use generated child-file write times; actual URL-entry dates compare exactly unless sourceDateComparisonSkipped explicitly reports the cross-framework markup-edit exception."
+      },
+      "error": null,
+      "wrapperExitCode": 0,
+      "nativeExitHex": null
+    },
+    {
+      "label": "workers-24-heap24gb",
+      "workers": 24,
+      "perWorkerConcurrency": 1,
+      "heapMiB": 24576,
+      "status": 0,
+      "completeSeconds": 116.2490188,
+      "renderingSeconds": 15.58,
+      "astroProcessSeconds": 72.7627767,
+      "astroCpuSeconds": 297.39,
+      "astroAverageCores": 4.087117252632279,
+      "astroPeakSampledCores": 26.323013235472878,
+      "astroPeakRssGiB": 8.545055389404297,
+      "processTreePeakRssGiB": 8.720531463623047,
+      "processTreePeakPrivateGiB": 9.107879638671875,
+      "astroMainHeapPeakMiB": 706.4113464355469,
+      "nodeVersion": "v22.23.5",
+      "renderedWorkerResponses": 4618,
+      "unserializableDynamicFallbacks": 0,
+      "workerDistribution": [
+        {
+          "threadId": 1,
+          "rendered": 198,
+          "discovered": 4623,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 2,
+          "rendered": 218,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 3,
+          "rendered": 246,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 4,
+          "rendered": 246,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 5,
+          "rendered": 215,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 6,
+          "rendered": 210,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 7,
+          "rendered": 248,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 8,
+          "rendered": 120,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 9,
+          "rendered": 192,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 10,
+          "rendered": 213,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 11,
+          "rendered": 223,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 12,
+          "rendered": 182,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 13,
+          "rendered": 162,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 14,
+          "rendered": 177,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 15,
+          "rendered": 201,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 16,
+          "rendered": 196,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 17,
+          "rendered": 187,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 18,
+          "rendered": 171,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 19,
+          "rendered": 200,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 20,
+          "rendered": 178,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 21,
+          "rendered": 132,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 22,
+          "rendered": 146,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 23,
+          "rendered": 176,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        },
+        {
+          "threadId": 24,
+          "rendered": 181,
+          "discovered": 0,
+          "unserializableDynamicPaths": 0
+        }
+      ],
+      "catalogCacheBuilds": [
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 117.37280000000001,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 111.45289999999977,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 290.54440000000614,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 11
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 394.55479999999807,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 10
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 426.2811999999976,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 4
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 360.54159999999683,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 13
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 384.89070000000356,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 9
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 373.63589999999385,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 16
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 376.1362000000008,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 17
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 391.4815000000017,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 23
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 398.82450000000244,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 15
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 473.9933999999994,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 18
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 397.02389999999286,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 2
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 350.40380000000005,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 22
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 442.40699999999924,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 1
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 404.918399999995,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 5
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 367.47609999999986,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 19
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 435.35080000000016,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 7
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 388.9968000000008,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 20
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 450.5113999999958,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 6
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 347.86640000000625,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 24
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 425.35809999999765,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 3
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 380.8928999999989,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 14
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 400.2186999999976,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 8
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 354.691899999998,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 21
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 380.38560000000143,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 12
+        },
+        {
+          "catalogBuilds": 1,
+          "catalogHits": 0,
+          "catalogBuildMs": 116.92610000000002,
+          "groups": 3485,
+          "offers": 9153,
+          "threadId": 0
+        }
+      ],
+      "preservation": {
+        "label": "workers-24-heap24gb",
+        "passed": true,
+        "htmlRoutes": 4614,
+        "commercialSchemas": 4063,
+        "feedFieldsIdentical": true,
+        "sitemapContentIdentical": true,
+        "sourceDateComparisonSkipped": false,
+        "randomImageMetadataFields": 90,
+        "htmlBytes": {
+          "before": 419707147,
+          "after": 419671033
+        },
+        "failures": [],
+        "scope": "Every physical HTML route, title, canonical, meta tag, commercial Product/Offer graph, all feed fields, sitemap URL/content and public pricing/registry/routing. Existing randomized hero-image metadata is reported separately. Sitemap indexes use generated child-file write times; actual URL-entry dates compare exactly unless sourceDateComparisonSkipped explicitly reports the cross-framework markup-edit exception."
+      },
+      "error": null,
+      "wrapperExitCode": 0,
+      "nativeExitHex": null
+    }
+  ],
+  "recommendation": {
+    "productionUpgrade": false,
+    "provisionalWorkerCount": 4,
+    "reason": "Four workers passed twice, with nearly the same complete-build time as 8 and 24 workers and much less memory/CPU overhead. Do not interpret a 2-second single-sample difference as a proven 24-worker win.",
+    "blockers": [
+      "Two failed 16-worker attempts: a parse5 method error and native 0xc0000005 termination. Native failures also occurred with Astro 5/Node 24 and auxiliary workers; cause is unestablished, not attributed solely to Astro 7.",
+      "Correct Node-dependent Windows-1252 PDF text normalization on /Other/Narrative-Vacuum-F.",
+      "Resolve the long-term Tailwind integration approach and run separately authorized hosted adapter/transaction checks before a future upgrade."
+    ],
+    "memory": "No additional RAM recommended. 24 rendering workers peaked near 9 GiB RSS. Increasing the per-isolate heap cap from 8 to 24 GiB changed rendering from 14.53s to 15.58s, with no observed gain. Single-run full-build times also include compilation/I/O variability; this is not proof that the larger heap itself caused a slowdown."
+  },
+  "compatibility": {
+    "dependencies": {
+      "astro": "7.4.0",
+      "netlify": "8.2.14",
+      "reactIntegration": "7.1.9",
+      "oxcTransformReact": "0.156.0",
+      "node": "22.23.5",
+      "reactNodeEngine": ">=22.23.4"
+    },
+    "changes": [
+      "Adapter 6 -> 8 and React integration 4 -> 7 are required for supported Astro 7 peers.",
+      "Removed unused Cloudflare adapter and old Astro Tailwind integration from the experiment only. A local MIT-derived Tailwind 3 bridge preserves existing PostCSS/base styles; Tailwind 4 was not introduced.",
+      "Aligned cookie/devalue resolution to avoid incompatible externalized packages.",
+      "Fixed existing invalid markup in three blogs, an Engrained landing page and the Roaring-20s landing page.",
+      "Adapted the SSR budget guard to Astro 7 public resolved-route inventory; same five paths, no wildcard, physical 404.",
+      "Feature defaults off in the experimental checkout unless K4_ASTRO_RENDER_WORKERS explicitly opts in. Production package and lock are unchanged."
+    ],
+    "moduleCaches": "Separate cache in every rendering worker. The 3,485-group / 9,153-offer catalog is rebuilt once per worker rather than shared. Cache construction timings and actual thread response counts are recorded per run.",
+    "serialization": "Successful runs observed zero unserializable dynamic-path fallbacks. Current chapter path props work across threads; main-thread caches/Map objects are not shared with them.",
+    "hosting": "Local adapter compilation, generated function artifact and explicit route guard validated. No Astro 7 Netlify preview or production deployment; hosted runtime compatibility is not claimed.",
+    "sourceDatePolicy": "Actual URL-entry sitemap dates compare exactly between all Astro 7 worker runs. The cross-Astro-5 comparison omits source dates only for branch markup edits. Index file-write dates are normalized separately."
+  },
+  "validation": {
+    "checkedAt": "2026-12-07T21:40:01.034Z",
+    "passed": false,
+    "checks": [
+      {
+        "name": "workers-4",
+        "status": 0,
+        "seconds": 7.3411592
+      },
+      {
+        "name": "workers-8",
+        "status": 0,
+        "seconds": 6.9963957
+      },
+      {
+        "name": "workers-24",
+        "status": 0,
+        "seconds": 6.4501550000000005
+      },
+      {
+        "name": "workers-4-repeat",
+        "status": 0,
+        "seconds": 6.780514899999998
+      },
+      {
+        "name": "workers-24-heap24gb",
+        "status": 0,
+        "seconds": 6.365837200000001
+      },
+      {
+        "name": "serial-concurrency-8",
+        "status": 0,
+        "seconds": 6.813973100000003
+      },
+      {
+        "name": "Astro 5 adaptive",
+        "status": 0,
+        "seconds": 7.336584900000002
+      },
+      {
+        "name": "Body content Astro 5 to 7",
+        "status": 0,
+        "seconds": 22.0997016
+      },
+      {
+        "name": "Body content serial to 24 workers",
+        "status": 0,
+        "seconds": 27.31265509999999
+      }
+    ],
+    "content": [
+      {
+        "htmlRoutes": 4614,
+        "passed": false,
+        "counts": {
+          "text": 2,
+          "links": 24,
+          "headings": 0
+        },
+        "scope": "Parsed body and noscript-fallback text with whitespace normalized, anchor destinations including query strings, and heading sequence across every physical HTML page. Script/style/template/head nodes excluded. Only the explicitly randomized gallery-preview-strip component is excluded; commercial metadata/JSON-LD are checked separately."
+      },
+      {
+        "htmlRoutes": 4614,
+        "passed": false,
+        "counts": {
+          "text": 1,
+          "links": 22,
+          "headings": 0
+        },
+        "scope": "Parsed body and noscript-fallback text with whitespace normalized, anchor destinations including query strings, and heading sequence across every physical HTML page. Script/style/template/head nodes excluded. Only the explicitly randomized gallery-preview-strip component is excluded; commercial metadata/JSON-LD are checked separately."
+      }
+    ],
+    "commercialAndRoutingPassed": true,
+    "allDifferencesReviewed": true,
+    "readyForProductionUpgrade": false,
+    "browserPassed": true,
+    "browserChecks": 21,
+    "realPhotographsPassed": true,
+    "fullCatalog": {
+      "publishedFeedOffers": 8108,
+      "eligibleValidated": 9153,
+      "canonicalGroups": 3485,
+      "physicalHtmlPages": 4614,
+      "expeditionOffers": 0,
+      "archiveOffers": 0
+    },
+    "strictOutputParity": "Commercial/routing comparisons passed. Body output is not strictly identical: existing random carousel/inline artwork recommendations vary, and one PDF-derived essay changes because Node decoder behavior differs. All differences were reviewed; the PDF normalization still requires correction."
+  },
+  "references": [
+    "https://docs.astro.build/en/reference/experimental-flags/parallel-prerender/",
+    "https://docs.astro.build/en/guides/upgrade-to/v7/"
+  ],
+  "servingInventory": {
+    "publicBrowsing": "Physical HTML/static data files; no new function invocations.",
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "cachePolicy": "Existing live admin behavior unchanged.",
+      "expectedInvocationsPerDay": "Wayne-only usage; a separate measured admin-only count cannot be inferred from aggregated SSR metrics. No new budget claimed."
+    },
+    "cartQuote": {
+      "route": "/api/cart/quote",
+      "cachePolicy": "no-store",
+      "expectedInvocationsPerDay": "One per quote request; daily quote traffic not measured in this audit."
+    },
+    "newFunctions": 0,
+    "newSchedules": 0,
+    "additionalRuntimeCost": 0
+  }
+}

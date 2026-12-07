@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "label": "git-original",
+      "seconds": 27.390379099999997,
+      "status": 0,
+      "stdout": "Scanning pages directory: C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\build-round2\\source\\src\\pages\nFound 264 static page entries\nLoading dynamic routes from MasterGalleryData (siteNav-keyed)...\nGenerated 4082 dynamic route entries from MasterGalleryData\nGenerated 54 dynamic /all collection route entries\nGenerated 0 active doorway route entries\nGenerated 36 commercial intent doorway route entries\nGenerated 8 video detail route entries\nWrote 3830 entries to src\\data\\sitemap.ts\n  - 264 static pages\n  - 4082 dynamic gallery pages\n  - 54 dynamic collection pages\n  - 0 active doorway pages\n  - 36 commercial intent doorway pages\n  - 8 video detail pages\n  - 3 Expedition detail pages\nWrote static sitemap XML to public\\sitemap.xml\nWrote static blog sitemap XML (40 entries) to public\\blog-sitemap.xml\nWrote master sitemap index (4 sitemaps) to public\\sitemap-index.xml\n",
+      "stderr": ""
+    },
+    {
+      "label": "git-batched",
+      "seconds": 6.550021100000002,
+      "status": 0,
+      "stdout": "Scanning pages directory: C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\build-round2\\source\\src\\pages\nFound 264 static page entries\nLoading dynamic routes from MasterGalleryData (siteNav-keyed)...\nGenerated 4082 dynamic route entries from MasterGalleryData\nGenerated 54 dynamic /all collection route entries\nGenerated 0 active doorway route entries\nGenerated 36 commercial intent doorway route entries\nGenerated 8 video detail route entries\nWrote 3830 entries to src\\data\\sitemap.ts\n  - 264 static pages\n  - 4082 dynamic gallery pages\n  - 54 dynamic collection pages\n  - 0 active doorway pages\n  - 36 commercial intent doorway pages\n  - 8 video detail pages\n  - 3 Expedition detail pages\nWrote static sitemap XML to public\\sitemap.xml\nWrote static blog sitemap XML (40 entries) to public\\blog-sitemap.xml\nWrote master sitemap index (4 sitemaps) to public\\sitemap-index.xml\n",
+      "stderr": ""
+    },
+    {
+      "label": "audit-original",
+      "seconds": 1.9212307000000002,
+      "status": 0,
+      "stdout": "Canonical host audit passed: rendered public output uses https://www.k4studios.com.\n",
+      "stderr": ""
+    },
+    {
+      "label": "audit-optimized",
+      "seconds": 1.294074400000005,
+      "status": 0,
+      "stdout": "Canonical host audit passed: rendered public output uses https://www.k4studios.com.\n",
+      "stderr": ""
+    },
+    {
+      "label": "finalizer-original",
+      "seconds": 13.340305099999998,
+      "status": 0,
+      "stdout": "[merchant-links] {\"enabled\":true,\"htmlFiles\":4614,\"rewritten\":0,\"links\":0,\"sitemaps\":{\"changedEntries\":0}}\n",
+      "stderr": ""
+    },
+    {
+      "label": "finalizer-selective",
+      "seconds": 13.680091100000006,
+      "status": 0,
+      "stdout": "[merchant-links] {\"enabled\":true,\"htmlFiles\":4614,\"parsed\":4613,\"rewritten\":0,\"links\":0,\"sitemaps\":{\"changedEntries\":0}}\n",
+      "stderr": ""
+    }
+  ],
+  "timestampAttributionExactlyEqual": true,
+  "sourceRevision": "8097e8797844e899817c4a7fb2017d42d67e2a6c",
+  "limitations": "Warm stage-only comparisons, one sample per version; full-build repetitions are recorded separately."
+}

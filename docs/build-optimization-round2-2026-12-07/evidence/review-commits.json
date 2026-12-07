@@ -1,0 +1,95 @@
+{
+  "base": "8097e8797844e899817c4a7fb2017d42d67e2a6c",
+  "branch": "review/build-round2-2026-12-07",
+  "head": "e1fbe64d4fbe79dd46293a8f17f73f8be3931659",
+  "groups": [
+    {
+      "name": "resources",
+      "title": "Detect build resources from local and CI limits",
+      "files": [
+        "scripts/lib/build-resources.mjs",
+        "scripts/lib/build-resources.test.mjs"
+      ],
+      "commit": "a95aa4f0e5028e13d0234d0dc4c44edcc8000cb3"
+    },
+    {
+      "name": "timestamps",
+      "title": "Batch sitemap Git history with merge-safe timestamp fallbacks",
+      "files": [
+        "scripts/lib/sitemap-file-timestamps.mjs",
+        "scripts/lib/sitemap-file-timestamps.test.mjs"
+      ],
+      "commit": "d788edc04b9b9e49f38fdd3813dfca289abec593"
+    },
+    {
+      "name": "canonicalAudit",
+      "title": "Bound canonical-host audit reads and record I/O timings",
+      "files": [
+        "scripts/audit-canonical-host.mjs",
+        "scripts/lib/canonical-host-audit.mjs",
+        "scripts/lib/canonical-host-audit.test.mjs"
+      ],
+      "commit": "fd8811943a3cffefb0c4c74a536737c853c7ea05"
+    },
+    {
+      "name": "normalization",
+      "title": "Normalize Merchant metadata upstream and bound remaining HTML work",
+      "requires": [
+        "resources"
+      ],
+      "files": [
+        "src/utils/merchantCanonical.server.js",
+        "src/layouts/BaseLayout.astro",
+        "src/components/GalleryPreviewStrip.astro",
+        "src/components/BlogGalleryPreviewStrip.astro",
+        "scripts/generate-image-sitemaps.mjs",
+        "scripts/generate-sitemap-data.mjs",
+        "scripts/finalize-shared-merchant.mjs",
+        "scripts/lib/normalize-merchant-html.mjs",
+        "scripts/lib/normalize-merchant-files.mjs",
+        "scripts/lib/normalize-merchant-html.test.mjs"
+      ],
+      "commit": "ba9f307f7cddf97b8a7a6f552869fb9cde434867"
+    },
+    {
+      "name": "pipeline",
+      "title": "Use the complete dependency-aware pipeline for every build entry point",
+      "requires": [
+        "resources"
+      ],
+      "files": [
+        "scripts/build-pipeline.mjs",
+        "scripts/lib/build-plan.mjs",
+        "scripts/lib/build-plan.test.mjs",
+        "scripts/build-local-complete.mjs",
+        "scripts/build-astro-fast.mjs",
+        "scripts/sanitize-public-output-fast.mjs",
+        "astro.config.mjs",
+        "netlify.toml",
+        "package.json"
+      ],
+      "commit": "01a1d87b840b03bb4d813e98748e64ec0bf91c39"
+    },
+    {
+      "name": "expeditionRefresh",
+      "title": "Bound parallel album refresh during builds without changing live delivery",
+      "files": [
+        "scripts/generate-expedition-snapshots.mjs",
+        "scripts/lib/map-limited.mjs",
+        "scripts/lib/map-limited.test.mjs"
+      ],
+      "commit": "44b1bd7dfe4b0254e07678f205fbda4b32ffc0a0"
+    },
+    {
+      "name": "catalogGuard",
+      "title": "Validate routine Merchant changes against current authoritative products",
+      "files": [
+        "scripts/validate-full-merchant.mjs",
+        "scripts/lib/merchant-feed-integrity.mjs",
+        "scripts/lib/merchant-feed-integrity.test.mjs"
+      ],
+      "commit": "e1fbe64d4fbe79dd46293a8f17f73f8be3931659"
+    }
+  ],
+  "rollback": "Revert a feature commit independently while retaining the small resource-detection foundation until all of its consumers have been reverted. The original Merchant architecture and modal-fix commits are not rewritten. Main, the normal Git index and unrelated working files are untouched. No push or deployment."
+}

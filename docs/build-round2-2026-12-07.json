@@ -1,0 +1,336 @@
+{
+  "checkedAt": "2026-12-07T21:47:07.837Z",
+  "status": "Local review branches only; not pushed or deployed.",
+  "sourceRevision": "8097e8797844e899817c4a7fb2017d42d67e2a6c",
+  "reviewCommits": {
+    "base": "8097e8797844e899817c4a7fb2017d42d67e2a6c",
+    "branch": "review/build-round2-2026-12-07",
+    "head": "e1fbe64d4fbe79dd46293a8f17f73f8be3931659",
+    "groups": [
+      {
+        "name": "resources",
+        "title": "Detect build resources from local and CI limits",
+        "files": [
+          "scripts/lib/build-resources.mjs",
+          "scripts/lib/build-resources.test.mjs"
+        ],
+        "commit": "a95aa4f0e5028e13d0234d0dc4c44edcc8000cb3"
+      },
+      {
+        "name": "timestamps",
+        "title": "Batch sitemap Git history with merge-safe timestamp fallbacks",
+        "files": [
+          "scripts/lib/sitemap-file-timestamps.mjs",
+          "scripts/lib/sitemap-file-timestamps.test.mjs"
+        ],
+        "commit": "d788edc04b9b9e49f38fdd3813dfca289abec593"
+      },
+      {
+        "name": "canonicalAudit",
+        "title": "Bound canonical-host audit reads and record I/O timings",
+        "files": [
+          "scripts/audit-canonical-host.mjs",
+          "scripts/lib/canonical-host-audit.mjs",
+          "scripts/lib/canonical-host-audit.test.mjs"
+        ],
+        "commit": "fd8811943a3cffefb0c4c74a536737c853c7ea05"
+      },
+      {
+        "name": "normalization",
+        "title": "Normalize Merchant metadata upstream and bound remaining HTML work",
+        "requires": [
+          "resources"
+        ],
+        "files": [
+          "src/utils/merchantCanonical.server.js",
+          "src/layouts/BaseLayout.astro",
+          "src/components/GalleryPreviewStrip.astro",
+          "src/components/BlogGalleryPreviewStrip.astro",
+          "scripts/generate-image-sitemaps.mjs",
+          "scripts/generate-sitemap-data.mjs",
+          "scripts/finalize-shared-merchant.mjs",
+          "scripts/lib/normalize-merchant-html.mjs",
+          "scripts/lib/normalize-merchant-files.mjs",
+          "scripts/lib/normalize-merchant-html.test.mjs"
+        ],
+        "commit": "ba9f307f7cddf97b8a7a6f552869fb9cde434867"
+      },
+      {
+        "name": "pipeline",
+        "title": "Use the complete dependency-aware pipeline for every build entry point",
+        "requires": [
+          "resources"
+        ],
+        "files": [
+          "scripts/build-pipeline.mjs",
+          "scripts/lib/build-plan.mjs",
+          "scripts/lib/build-plan.test.mjs",
+          "scripts/build-local-complete.mjs",
+          "scripts/build-astro-fast.mjs",
+          "scripts/sanitize-public-output-fast.mjs",
+          "astro.config.mjs",
+          "netlify.toml",
+          "package.json"
+        ],
+        "commit": "01a1d87b840b03bb4d813e98748e64ec0bf91c39"
+      },
+      {
+        "name": "expeditionRefresh",
+        "title": "Bound parallel album refresh during builds without changing live delivery",
+        "files": [
+          "scripts/generate-expedition-snapshots.mjs",
+          "scripts/lib/map-limited.mjs",
+          "scripts/lib/map-limited.test.mjs"
+        ],
+        "commit": "44b1bd7dfe4b0254e07678f205fbda4b32ffc0a0"
+      },
+      {
+        "name": "catalogGuard",
+        "title": "Validate routine Merchant changes against current authoritative products",
+        "files": [
+          "scripts/validate-full-merchant.mjs",
+          "scripts/lib/merchant-feed-integrity.mjs",
+          "scripts/lib/merchant-feed-integrity.test.mjs"
+        ],
+        "commit": "e1fbe64d4fbe79dd46293a8f17f73f8be3931659"
+      }
+    ],
+    "rollback": "Revert a feature commit independently while retaining the small resource-detection foundation until all of its consumers have been reverted. The original Merchant architecture and modal-fix commits are not rewritten. Main, the normal Git index and unrelated working files are untouched. No push or deployment."
+  },
+  "controlledBuilds": {
+    "sharedArchitectureOriginalPipeline": 255.710452,
+    "optimizedRuns": [
+      126.58030450000001,
+      127.04005940000002
+    ],
+    "optimizedMean": 126.81018195000001,
+    "improvementPercent": 50.408682571176236,
+    "legacyArchitectureMatchedPipeline": 218.26745689999998,
+    "sharedArchitectureSavingsSeconds": 91.45727494999997,
+    "finalAdaptiveInstrumentedRun": 139.48264619999998,
+    "failedAdaptiveAttempt": {
+      "exitHex": "0xc0000005",
+      "node": "24.11.0",
+      "retained": "tmp/build-round2/optimized-adaptive-final"
+    },
+    "caveats": [
+      "Frozen source, API responses, clock and keyword seed. Serial runs; no competing heavy jobs and no cold filesystem-cache flush.",
+      "Original pipeline and matched legacy architecture have one complete sample each; optimized complete pipeline has two regular repeats. Final adaptive/profile run is separate and took 139.48 seconds; do not replace it with the faster older settings when reporting current timing.",
+      "Elapsed times vary with compilation, I/O and instrumentation. Isolated native failures are retained, not averaged into successful build timings."
+    ]
+  },
+  "improvements": {
+    "timestampStage": {
+      "before": 27.3903791,
+      "after": 6.5500211,
+      "equivalence": "All repository timestamp/source attribution equal. Tests cover renames, merges, reverted side branches, dirty/staged/new/ignored files, Unicode and pathspec names."
+    },
+    "canonicalAudit": {
+      "warmBefore": 1.9212307,
+      "warmAfter": 1.294,
+      "regression": "Intermittent wait/I/O reproduced: original 51.518s wall with 2.297s CPU, immediate rerun 1.724s. No antivirus or CPU-cause claim. Per-file read/scan profiling retained; checks were not relaxed."
+    },
+    "upstream": "Canonical Merchant links and JSON-LD normalized at generators/layout/components. Supplemental sitemap fallback corrections reduced to zero. Remaining ~1,539 HTML files still receive the exact parse5 fallback through a four-thread local build pool.",
+    "commands": "npm run build is the complete dependency-aware pipeline; build:fast and build:local:fast alias it. All original 24 stages, pricing copies, metadata, sitemaps, sanitizer, audits and full Merchant/SSR/static guards remain. Netlify existing npm run build entry point gets this implementation when the review is merged; no cloud deployment was performed.",
+    "parallelism": "Generator dependency graph bounds jobs and waits for producers. Sitemap resolver waits all generators; carousel audit waits manifest and ID map. Full-output audits stay serial because overlapping reads measured slower. Build-only Expedition refresh uses two galleries in flight and serial pages per album, preserving stable output order.",
+    "network": "Frozen API plus synthetic 150ms response latency: 3.4407s -> 2.0534s; snapshot output exact. This is a controlled latency simulation, not live-service speed.",
+    "adaptive": {
+      "cpuLimit": 32,
+      "memoryLimitMiB": 97987,
+      "availableMiB": 49854,
+      "heapMiB": 8192,
+      "generatorJobs": 4,
+      "htmlWorkers": 4,
+      "astroConcurrency": 8,
+      "uvThreads": 16,
+      "heapExplicit": false
+    }
+  },
+  "currentAstroProfile": {
+    "version": "5.12.9",
+    "node": "v24.11.0",
+    "seconds": 79.87885460000001,
+    "cpuSeconds": 102.094,
+    "averageCores": 1.2781104650441493,
+    "peakRssMiB": 3179.90625,
+    "peakMainHeapUsedMiB": 2517.3698959350586
+  },
+  "validation": {
+    "unitTestsPassed": 9,
+    "completeStagesPassed": 24,
+    "pricingGuard": true,
+    "semanticOutput": {
+      "label": "optimized-adaptive-repeat",
+      "passed": true,
+      "htmlRoutes": 4614,
+      "commercialSchemas": 4063,
+      "feedFieldsIdentical": true,
+      "sitemapContentIdentical": true,
+      "sourceDateComparisonSkipped": false,
+      "randomImageMetadataFields": 87,
+      "htmlBytes": {
+        "before": 419087130,
+        "after": 415182499
+      },
+      "failures": [],
+      "scope": "Every physical HTML route, title, canonical, meta tag, commercial Product/Offer graph, all feed fields, sitemap URL/content and public pricing/registry/routing. Existing randomized hero-image metadata is reported separately. Sitemap indexes use generated child-file write times; actual URL-entry dates compare exactly unless sourceDateComparisonSkipped explicitly reports the cross-framework markup-edit exception."
+    },
+    "browser": true,
+    "legacyCurrentDataFeedMatchesArchive": true
+  },
+  "remainingBottlenecks": [
+    {
+      "id": "build:astro:fast",
+      "seconds": 92.1607742
+    },
+    {
+      "id": "gen:sitemap",
+      "seconds": 7.641665599999999
+    },
+    {
+      "id": "audit:canonical-host",
+      "seconds": 7.034849900000001
+    },
+    {
+      "id": "guard:deploy:ssr",
+      "seconds": 6.024212100000004
+    },
+    {
+      "id": "sanitize:public-output",
+      "seconds": 5.724955300000001
+    },
+    {
+      "id": "audit:public-smugmug-links",
+      "seconds": 5.463936399999992
+    },
+    {
+      "id": "gen:image-sitemaps",
+      "seconds": 3.9888045
+    },
+    {
+      "id": "gen:image-filename-slugs",
+      "seconds": 3.6371764000000004
+    },
+    {
+      "id": "gen:master-data",
+      "seconds": 3.3170877
+    },
+    {
+      "id": "copy:pricing",
+      "seconds": 1.9146276000000007
+    },
+    {
+      "id": "copy:redirects",
+      "seconds": 1.8692909999999974
+    },
+    {
+      "id": "gen:artwork-search",
+      "seconds": 1.2324787000000006
+    },
+    {
+      "id": "gen:merchant-products",
+      "seconds": 0.9799847000000009
+    },
+    {
+      "id": "gen:image-manifest",
+      "seconds": 0.49513370000000034
+    },
+    {
+      "id": "gen:chapter-doorway-links",
+      "seconds": 0.3686475
+    },
+    {
+      "id": "gen:carousel-pools",
+      "seconds": 0.3506320000000005
+    },
+    {
+      "id": "gen:commerce-collector-notes",
+      "seconds": 0.24242619999999987
+    },
+    {
+      "id": "copy:series-data",
+      "seconds": 0.1761194000000005
+    },
+    {
+      "id": "gen:image-id-map",
+      "seconds": 0.16689300000000004
+    },
+    {
+      "id": "gen:sitemap:matches",
+      "seconds": 0.1567511000000013
+    },
+    {
+      "id": "gen:commerce-fulfillment-links",
+      "seconds": 0.11344989999999962
+    },
+    {
+      "id": "gen:prefetch-map",
+      "seconds": 0.11219609999999966
+    },
+    {
+      "id": "gen:engrained-data",
+      "seconds": 0.10500259999999981
+    },
+    {
+      "id": "gen:story-slider",
+      "seconds": 0.08907390000000032
+    }
+  ],
+  "artifacts": {
+    "results": {
+      "shared-baseline-1": {
+        "files": 5166,
+        "bytes": 484203671,
+        "html": 4614,
+        "htmlBytes": 419087130,
+        "variants": 0
+      },
+      "optimized-final-1": {
+        "files": 5166,
+        "bytes": 480308937,
+        "html": 4614,
+        "htmlBytes": 415192396,
+        "variants": 0
+      },
+      "legacy-matched-1": {
+        "files": 14319,
+        "bytes": 1069944630,
+        "html": 13767,
+        "htmlBytes": 1003824158,
+        "variants": 9153
+      }
+    },
+    "legacyCurrentDataFeedMatchesArchivedFields": true
+  },
+  "production": {
+    "checkedAt": "2026-12-07T21:42:10.291Z",
+    "productionDeploy": "6b1706ed2d053fe0de51f383",
+    "productionFeedSha256": "e4b09d73d560045264b418ecca75c4cbe1a172d65a1a6d452f32c07d14253b21",
+    "localWorkingFeedUnchanged": true,
+    "productionBuildCommand": "npm run build",
+    "noPushOrDeploymentDuringRound2": true,
+    "passed": true
+  },
+  "servingInventory": {
+    "publicBrowsing": "Physical HTML/static data files; no new function invocations.",
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "cachePolicy": "Existing live admin behavior unchanged.",
+      "expectedInvocationsPerDay": "Wayne-only usage; a separate measured admin-only count cannot be inferred from aggregated SSR metrics. No new budget claimed."
+    },
+    "cartQuote": {
+      "route": "/api/cart/quote",
+      "cachePolicy": "no-store",
+      "expectedInvocationsPerDay": "One per quote request; daily quote traffic not measured in this audit."
+    },
+    "newFunctions": 0,
+    "newSchedules": 0,
+    "additionalRuntimeCost": 0
+  },
+  "rollback": "Separate local feature commits; retain the resource helper until both pipeline and HTML worker consumers are reverted. Merchant architecture and ordering defect fixes remain in the parent history and are independently recoverable. No feed fields, production pricing or generated production assets were committed."
+}

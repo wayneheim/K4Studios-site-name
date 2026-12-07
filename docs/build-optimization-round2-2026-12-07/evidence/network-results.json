@@ -1,0 +1,16 @@
+{
+  "results": [
+    {
+      "optimized": false,
+      "seconds": 3.4406682,
+      "stdout": "[expeditions-static] 3 galleries; 478 photographs; 21 static gallery pages\n"
+    },
+    {
+      "optimized": true,
+      "seconds": 2.0533933,
+      "stdout": "[expeditions-static] 3 galleries; 478 photographs; 21 static gallery pages\n"
+    }
+  ],
+  "snapshotsIdentical": true,
+  "limitation": "Frozen responses with a synthetic 150ms delay per request. Demonstrates bounded overlap; not a measurement of current live SmugMug latency. No production refresh policy or runtime fetches changed."
+}

@@ -1,0 +1,98 @@
+{
+  "results": [
+    {
+      "suite": "generators",
+      "count": 4,
+      "repetition": 1,
+      "status": 0,
+      "seconds": 19.8152161,
+      "startedAtMs": 1796675788682,
+      "endedAtMs": 1796675808497
+    },
+    {
+      "suite": "generators",
+      "count": 8,
+      "repetition": 1,
+      "status": 0,
+      "seconds": 19.0358393,
+      "startedAtMs": 1796675818443,
+      "endedAtMs": 1796675837479
+    },
+    {
+      "suite": "generators",
+      "count": 12,
+      "repetition": 1,
+      "status": 0,
+      "seconds": 18.5595096,
+      "startedAtMs": 1796675841725,
+      "endedAtMs": 1796675860285
+    },
+    {
+      "suite": "generators",
+      "count": 16,
+      "repetition": 1,
+      "status": 0,
+      "seconds": 18.382743499999997,
+      "startedAtMs": 1796675869825,
+      "endedAtMs": 1796675888208
+    },
+    {
+      "suite": "generators",
+      "count": 24,
+      "repetition": 1,
+      "status": 0,
+      "seconds": 18.642146299999993,
+      "startedAtMs": 1796675897904,
+      "endedAtMs": 1796675916546
+    },
+    {
+      "suite": "generators",
+      "count": 24,
+      "repetition": 2,
+      "status": 0,
+      "seconds": 18.54043120000002,
+      "startedAtMs": 1796675925606,
+      "endedAtMs": 1796675944147
+    },
+    {
+      "suite": "generators",
+      "count": 16,
+      "repetition": 2,
+      "status": 0,
+      "seconds": 18.911702499999986,
+      "startedAtMs": 1796675953870,
+      "endedAtMs": 1796675972781
+    },
+    {
+      "suite": "generators",
+      "count": 12,
+      "repetition": 2,
+      "status": 0,
+      "seconds": 18.3869963,
+      "startedAtMs": 1796675982491,
+      "endedAtMs": 1796676000878
+    },
+    {
+      "suite": "generators",
+      "count": 8,
+      "repetition": 2,
+      "status": 0,
+      "seconds": 18.364104699999995,
+      "startedAtMs": 1796676011311,
+      "endedAtMs": 1796676029675
+    },
+    {
+      "suite": "generators",
+      "count": 4,
+      "repetition": 2,
+      "status": 0,
+      "seconds": 18.354781800000026,
+      "startedAtMs": 1796676033865,
+      "endedAtMs": 1796676052219
+    }
+  ],
+  "suite": "generators",
+  "sourceRevision": "8097e8797844e899817c4a7fb2017d42d67e2a6c",
+  "repetitions": 2,
+  "productionUnchanged": true
+}

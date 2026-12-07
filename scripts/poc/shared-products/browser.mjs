@@ -90,10 +90,14 @@ async function session({ baseline = false, mobile = false, redirects = false, gr
 async function open(page, url) {
   const response = await page.goto(origin + url, { waitUntil: 'domcontentloaded' });
   assert.equal(response.status(), 200);
-  await page.waitForFunction(() => !document.querySelector('astro-island[ssr]'), { timeout: 20000 });
+  // Off-screen client:visible islands intentionally remain server-rendered.
+  // Wait for eager hydration; individual interactions scroll/hydrate lazy UI.
+  try {await page.waitForFunction(() => !document.querySelector('astro-island[ssr]:not([client="visible"])'), null, { timeout: 20000 });}
+  catch(error){console.error('Pending hydration:',JSON.stringify(await page.locator('astro-island[ssr]').evaluateAll(nodes=>nodes.map(node=>({component:node.getAttribute('component-url'),client:node.getAttribute('client')})))));throw error;}
   return response;
 }
 async function check(name, task) {
+  if(process.env.K4_BROWSER_FILTER&&!name.includes(process.env.K4_BROWSER_FILTER))return;
   await task(); result.checks.push({ name, passed: true }); console.log('PASS ' + name);
 }
 try {
@@ -212,6 +216,8 @@ try {
     await test.page.waitForFunction(() => document.querySelector('[data-k4-selected-print] [data-k4-selected-price]')?.textContent === '$25.00');
     await test.page.goForward();
     await test.page.waitForFunction(() => document.querySelector('[data-k4-selected-print] [data-k4-selected-price]')?.textContent === '$75.00');
+    await test.page.locator('[data-share-btn]').scrollIntoViewIfNeeded();
+    await test.page.waitForFunction(()=>!document.querySelector('astro-island[component-url*="ShareDrawer"][ssr]'));
     await test.page.locator('[data-share-btn]').click();
     await test.page.getByTitle('Copy link', { exact: true }).click();
     assert.equal(new URL(await test.page.evaluate(() => window.__copiedUrl)).searchParams.get('print'), offers[1].productKey);
@@ -265,7 +271,7 @@ try {
   result.passed = true;
 } catch (error) { result.failure = String(error.stack || error); process.exitCode = 1; console.error(result.failure); }
 finally {
-  fs.writeFileSync(path.join(root, fullRelease?'docs/merchant-full-release-browser-2026-12-07.json':'docs/shared-product-group-proof-browser-2026-12-07.json'), JSON.stringify(result, null, 2) + '\n');
+  fs.writeFileSync(path.join(root, process.env.K4_BROWSER_REPORT || (fullRelease?'docs/merchant-full-release-browser-2026-12-07.json':'docs/shared-product-group-proof-browser-2026-12-07.json')), JSON.stringify(result, null, 2) + '\n');
   await browser.close();
   server.closeAllConnections();
   await new Promise(resolve => server.close(resolve));

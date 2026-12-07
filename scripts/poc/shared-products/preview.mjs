@@ -4,7 +4,7 @@ import path from 'node:path';
 import http from 'node:http';
 import { output } from './models.mjs';
 import { legacyPrintRedirect } from '../../../src/lib/commerce/sharedProductGroup.mjs';
-const directory = path.join(output, 'dist');
+const directory = process.env.K4_BROWSER_ARTIFACT ? path.resolve(process.env.K4_BROWSER_ARTIFACT) : path.join(output, 'dist');
 if (!fs.existsSync(directory)) throw Error('Run node scripts/poc/shared-products/build.mjs first.');
 const rules = new Map(fs.readFileSync(path.join(output, 'redirects-proposal.txt'), 'utf8').trim().split('\n').map(line => {
   const [from, to] = line.split(' '); return [from, new URL(to, 'http://localhost').pathname];
