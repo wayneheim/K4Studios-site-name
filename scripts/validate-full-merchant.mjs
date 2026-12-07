@@ -8,6 +8,7 @@ import {getSharedMerchantCatalog,excludedMerchantPath} from '../src/data/commerc
 import {resolvePrintSelection,selectedCartItem} from '../src/lib/commerce/sharedProductGroup.mjs';
 import {legacyMerchantTarget} from '../src/lib/commerce/merchantRedirects.mjs';
 import {buildCartItem} from '../src/data/commerce/catalog.js';
+import {assertMerchantFeedIntegrity} from './lib/merchant-feed-integrity.mjs';
 const parser=new XMLParser({ignoreAttributes:false,parseTagValue:false});
 const attributes=text=>Object.fromEntries(parseFragment('<i '+text+'></i>').childNodes[0].attrs.map(attr=>[attr.name,attr.value]));
 function revive(value) {
@@ -41,9 +42,7 @@ export function validateFullMerchant({root=process.cwd(),baselineFile=path.join(
   assert.equal(release.mode,'shared');assert.equal(routing.enabled,true);
   const feed=parser.parse(fs.readFileSync(path.join(directory,'google-merchant-feed.xml'),'utf8'));
   const items=[feed.rss.channel.item].flat(),original=[parser.parse(fs.readFileSync(baselineFile,'utf8')).rss.channel.item].flat();
-  assert.equal(items.length,original.length,'No feed offer additions or deletions');
-  const baseline=new Map(original.map(item=>[item['g:id'],item]));
-  assert.equal(new Set(items.map(item=>item['g:id'])).size,items.length);
+  const feedIntegrity=assertMerchantFeedIntegrity(items,original,catalog.byOfferId,{migration:process.env.K4_MERCHANT_MIGRATION_CHECK==='1'});
   const compiled=new Map();let totalBytes=0;
   for(const group of catalog.groups.values()) {
     const canonical=new URL(group.canonicalUrl);assert.ok(!excludedMerchantPath(canonical.pathname));
@@ -85,7 +84,6 @@ export function validateFullMerchant({root=process.cwd(),baselineFile=path.join(
   }
   for(const item of items) {
     const row=catalog.byOfferId.get(item['g:id']);assert.ok(row,'Feed contains an ineligible offer');
-    assert.deepEqual({...item,'g:link':baseline.get(item['g:id'])?.['g:link']},baseline.get(item['g:id']),'Only the link may change');
     assert.equal(item['g:link'],row.offer.url);assert.equal(item['g:price'],row.offer.price.toFixed(2)+' '+row.offer.currency);
     assert.equal(item['g:availability'],row.offer.availability);assert.equal(item['g:item_group_id'],row.offer.groupId);
     assert.ok(!excludedMerchantPath(new URL(item['g:link']).pathname));
@@ -116,7 +114,7 @@ export function validateFullMerchant({root=process.cwd(),baselineFile=path.join(
   }
   const report={checkedAt:new Date().toISOString(),passed:true,mode:'shared',publishedFeedOffers:items.length,
     eligibleValidated,inStock,outOfStock,canonicalGroups:compiled.size,canonicalHtmlBytes:totalBytes,
-    feedIdsAndAllOtherFieldsPreserved:true,expeditionOffers:0,archiveOffers:0,
+    ...feedIntegrity,expeditionOffers:0,archiveOffers:0,
     printRedirectsValidated:catalog.legacyPaths.size,redirectRules:rules.length,legacySketchRedirectsValidated:legacy.length,
     sitemapsValidated:sitemaps.length,seconds:(performance.now()-started)/1000,
     coverage:'Every eligible variant checked against actual initial HTML, serialized hydration selection, structured data, URL resolution and actual cart builder. Browser hydration/analytics have separate representative checks.'};
