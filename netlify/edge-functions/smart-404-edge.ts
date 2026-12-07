@@ -1,6 +1,8 @@
 type ImageIdMap = Record<string, string[] | string>;
 import collectionViews from './_shared/collectionStaticViews.generated.js';
 import expeditionPages from './_shared/expeditionStaticPages.generated.js';
+import merchantRouting from './_shared/merchantRouting.generated.js';
+import {legacyMerchantTarget} from '../../src/lib/commerce/merchantRedirects.mjs';
 import expeditionRegistry from '../../src/data/Other/Expeditions/registry.json' with {type:'json'};
 const buildOnlyExpeditions=new Set(expeditionRegistry.filter(expedition=>expedition.refreshIntegration==='pending').map(expedition=>expedition.slug));
 
@@ -239,11 +241,20 @@ async function smart404Edge(request: Request, context: { next: () => Promise<Res
   }
 
   // The Merchant replacement is serving. Retire all legacy Sketch renderers.
+  if(merchantRouting.mode==='shared'&&/\/i-[A-Za-z0-9]+\/print\/[^/]+$/i.test(pathname)) {
+    if(!['GET','HEAD'].includes(request.method))return new Response('Method Not Allowed',{status:405,headers:{Allow:'GET, HEAD'}});
+    const target=legacyMerchantTarget(request.url,merchantRouting);
+    if(target)return new Response(null,{status:301,headers:{Location:target,'Cache-Control':'public, max-age=86400'}});
+  }
   if (/\/i-[A-Za-z0-9]+-sketch$/i.test(pathname)) {
     if (!['GET', 'HEAD'].includes(request.method)) {
       return new Response('Method Not Allowed', {status:405, headers:{Allow:'GET, HEAD'}});
     }
     const target = new URL(request.url);
+    if(merchantRouting.enabled) {
+      const destination=legacyMerchantTarget(request.url,merchantRouting);
+      return new Response(null,{status:301,headers:{Location:destination,'Cache-Control':'public, max-age=86400'}});
+    }
     target.pathname = pathname.replace(/-sketch$/i, '');
     return Response.redirect(target, 301);
   }

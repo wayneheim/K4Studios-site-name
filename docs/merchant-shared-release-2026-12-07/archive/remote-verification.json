@@ -1,0 +1,9 @@
+{
+  "origin": "https://github.com/wayneheim/K4Studios-site-name.git",
+  "netlifyProductionRepository": "https://github.com/wayneheim/K4Studios-site-name",
+  "sameRepository": true,
+  "remoteMain": "d799286f3ece256dc9d3cc2888e3b9282faae02a",
+  "localOriginMain": "d799286f3ece256dc9d3cc2888e3b9282faae02a",
+  "recoveryCommit": "0234f7fe0065676b99fe51382017c1f1adca719f",
+  "recoveryCommitAlreadyReachableOnTrackedRemote": true
+}

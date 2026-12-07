@@ -10,6 +10,7 @@ import { createPageSpecificSourceResolver, isExcludedSitemapSource } from './lib
 import { createFileTimestampReader } from './lib/sitemap-file-timestamps.mjs';
 import { applyPublishedLastmodFloor } from './lib/sitemap-lastmod-floors.mjs';
 import { expeditionSitemapRoutes } from './lib/expedition-sitemap-routes.mjs';
+import {getSharedMerchantCatalog,sharedMerchantEnabled,excludedMerchantPath} from '../src/data/commerce/sharedCatalog.server.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -483,7 +484,15 @@ async function main() {
   
   // Combine and deduplicate
   const allEntries = [...commercialDoorwayEntries, ...staticEntries, ...dynamicEntries, ...dynamicAllEntries, ...doorwayEntries, ...videoEntries, ...expeditionEntries];
-  const dedupedEntries = Array.from(new Map(allEntries.map((entry) => [entry.loc, entry])).values());
+  const merchantCatalog=sharedMerchantEnabled()?getSharedMerchantCatalog():null;
+  const canonicalEntries=allEntries.filter(entry=>{
+    if(!merchantCatalog)return true;
+    const url=new URL(entry.loc),match=url.pathname.match(/\/(i-[A-Za-z0-9]+)$/);
+    if(!match||excludedMerchantPath(url.pathname))return true;
+    const group=merchantCatalog.byImageId.get(match[1]);
+    return !group||entry.loc===group.canonicalUrl;
+  });
+  const dedupedEntries = Array.from(new Map(canonicalEntries.map((entry) => [entry.loc, entry])).values());
   
   // Sort for stable output (by URL)
   dedupedEntries.sort((a, b) => a.loc.localeCompare(b.loc));

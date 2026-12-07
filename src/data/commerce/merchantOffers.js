@@ -1,5 +1,6 @@
 import pricingConfig from "../pricingConfig.json" with { type: "json" };
 import seriesRegistry from "../seriesRegistry.json" with { type: "json" };
+import editionState from '../editionState.json' with { type: 'json' };
 import {
   CHRONICLE_PRINT_PRODUCTS,
   FOUNDATION_PRINT_PRODUCTS,
@@ -148,11 +149,13 @@ export function getEngrainedMerchantOffersForImage({ image, pageUrl = "" }) {
   });
   if (!product?.checkoutEnabled) return [];
 
-  const inventory = image.inventory;
+  const inventory = image.inventory || editionState[`${image.id}:engrained`];
   let availability = "in_stock";
   if (inventory && typeof inventory === "object") {
-    const inStock = Number(inventory.inStock) || Math.max(0, Number(inventory.printed || 0) - Number(inventory.sold || 0));
-    if (inStock <= 0) availability = "out_of_stock";
+    // Numbered editions can be produced to order. Printed shelf stock controls
+    // quick shipping; checkout eligibility uses edition slots not yet sold.
+    const remaining = Math.max(0, product.editionLimit - Number(inventory.sold || 0));
+    if (remaining <= 0) availability = "out_of_stock";
   }
 
   const chapterUrl = normalizePageUrl(pageUrl);

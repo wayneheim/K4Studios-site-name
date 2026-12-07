@@ -1,3 +1,7 @@
+import SharedPrintSelection, { useSharedPrintSelection } from './commerce/SharedPrintSelection.jsx';
+import { chapterNavigationUrl } from '../lib/commerce/sharedProductGroup.mjs';
+const SharedCollectionOrderModal = lazy(() => import('./commerce/CollectionOrderModal.jsx'));
+
 function getSisterGalleryPath(path) {
   const normalizedPath = (path || '').replace(/\/+$/, '');
   const specialCaseSwaps = [];
@@ -425,6 +429,7 @@ export default function ChapterGalleryBase({
   initialImageId,
   merchantSketchVariant = false,
   initialMerchantProductKey = null,
+  productGroup = null,
 }) {
   const sectionUrl = findSectionUrl(basePath);
   const isImageDetailRender = Boolean(
@@ -591,7 +596,7 @@ export default function ChapterGalleryBase({
     // Otherwise, strip theme param for SEO
     if (url.searchParams.has("theme")) {
       url.searchParams.delete("theme");
-      window.history.replaceState({}, "", url.pathname + url.hash);
+      window.history.replaceState({}, "", url.pathname + url.search + url.hash);
     }
   }, [themeSlug]);
 
@@ -778,6 +783,8 @@ export default function ChapterGalleryBase({
     // Initial render: only use sitemapMatches (deterministic, same on server & client)
     return sitemapMatches.find(m => m.a.includes(currentImageId)) || null;
   });
+  const sharedPrintSelection = useSharedPrintSelection(productGroup, currentImageId);
+
 
   // Update sisterMatch on client when currentImageId changes (includes window.location fallback)
   useEffect(() => {
@@ -1121,8 +1128,13 @@ export default function ChapterGalleryBase({
     const newUrl = preserveSelectedProduct
       ? `${basePath}/${imageId}/print/${encodeURIComponent(selectedMerchantProductKey)}`
       : `${basePath}/${imageId}${preserveMerchantVariant ? '-sketch' : ''}`;
-    if (window.location.pathname !== newUrl) window.history.pushState(null, "", newUrl);
-  }, [currentIndex, hasEnteredChapters, basePath, galleryData, viewMode, initialMerchantImageId, selectedMerchantProductKey]);
+    if (productGroup) {
+      const target = chapterNavigationUrl(window.location.href, galleryData[currentIndex]?.canonicalArtworkPath || `${basePath}/${imageId}`,
+        imageId.toLowerCase() === String(productGroup.imageId).toLowerCase());
+      if (window.location.pathname + window.location.search + window.location.hash !== target)
+        window.history.pushState(null, "", target);
+    } else if (window.location.pathname !== newUrl) window.history.pushState(null, "", newUrl);
+  }, [currentIndex, hasEnteredChapters, basePath, galleryData, viewMode, initialMerchantImageId, selectedMerchantProductKey, productGroup]);
 
   // Always emit chapter_view when the active image changes.
   // This is the most reliable signal for next/prev and internal navigation.
@@ -1487,7 +1499,14 @@ export default function ChapterGalleryBase({
       className="min-h- bg-white text-black font-serif px-5 py-2 md:pt-0 md:pb-8 overflow-x-hidden"
       style={{ fontFamily: "Glegoo, serif", maxWidth: '100%', width: '100%', boxSizing: 'border-box', paddingTop: isZoomed ? 0 : undefined }}
       onMouseMove={() => setShowArrows(true)}
+      onClickCapture={event => {
+        if (!productGroup || !event.target.closest?.('[data-cart-btn]')) return;
+        if (['unavailable', 'sold-out', 'released', 'pending'].includes(sharedPrintSelection.status)) {
+          event.preventDefault(); event.stopPropagation();
+        }
+      }}
     >
+      {productGroup && <SharedPrintSelection selection={sharedPrintSelection} />}
       {/* 
         NOTE: SEO meta tags (<meta>, <link>, <script type="application/ld+json">) 
         are handled by BaseLayout.astro in <head>. DO NOT render them here in React -
@@ -2572,6 +2591,7 @@ export default function ChapterGalleryBase({
                             collectionOverview={!isImageDetailRender && !hasEnteredChapters && !isMerchantSketchVariant}
                             pricing={summaryPricing}
                             onOrder={() => {
+                              if (productGroup && !['ordinary', 'selected'].includes(sharedPrintSelection.status)) return;
                               setShowNotes(false);
                               if (isEngrainedSeries) setShowPricingModal(true);
                               else setShowSeriesOrderModal(true);
@@ -2946,7 +2966,15 @@ export default function ChapterGalleryBase({
       {/* Swipe hint */}
       {viewMode === "flip" && <SwipeHint galleryKey={galleryKey || "k4-gallery"} />}
 
-      {showPricingModal && (
+      {productGroup && sharedPrintSelection.status === 'selected' && (showPricingModal || showSeriesOrderModal) && (
+        <Suspense fallback={null}>
+          <SharedCollectionOrderModal isOpen={true}
+            onClose={() => { setShowPricingModal(false); setShowSeriesOrderModal(false); }}
+            image={galleryData[currentIndex]} trackEvent={track}
+            sharedProductKey={sharedPrintSelection.requestedKey} selectionOffers={productGroup.offers} />
+        </Suspense>
+      )}
+      {showPricingModal && !(productGroup && sharedPrintSelection.status !== 'ordinary') && (
         <Suspense fallback={null}>
           <EngrainedOrderModal
             isOpen={showPricingModal}
@@ -2959,7 +2987,7 @@ export default function ChapterGalleryBase({
       )}
 
       {/* Series Order Modal (for non-Engrained images) */}
-      {showSeriesOrderModal && (
+      {showSeriesOrderModal && !(productGroup && sharedPrintSelection.status !== 'ordinary') && (
         <Suspense fallback={null}>
           <SeriesOrderModal
             isOpen={showSeriesOrderModal}
@@ -3032,3 +3060,4 @@ Limited to numbered editions of 5 (+1 Artist Proof), Engrained pieces arrive rea
     </div>
   );
 }
+

@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-07T18:54:03.816Z",
+  "passed": true,
+  "mode": "shared",
+  "publishedFeedOffers": 8108,
+  "eligibleValidated": 9153,
+  "inStock": 9153,
+  "outOfStock": 0,
+  "canonicalGroups": 3485,
+  "canonicalHtmlBytes": 270429775,
+  "feedIdsAndAllOtherFieldsPreserved": true,
+  "expeditionOffers": 0,
+  "archiveOffers": 0,
+  "printRedirectsValidated": 9153,
+  "redirectRules": 97,
+  "legacySketchRedirectsValidated": 3088,
+  "sitemapsValidated": 24,
+  "seconds": 5.537631899999999,
+  "coverage": "Every eligible variant checked against actual initial HTML, serialized hydration selection, structured data, URL resolution and actual cart builder. Browser hydration/analytics have separate representative checks."
+}

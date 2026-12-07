@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-07T18:50:15.555Z",
+  "passed": true,
+  "htmlRouteInventoryUnchanged": 13767,
+  "productPagesCompared": 13149,
+  "commercialProductSchemasCompared": 13169,
+  "canonicalAndTitleChanges": 0,
+  "allMetaTagsRetained": true,
+  "failures": [],
+  "expectedRandomizedHeroImageMetaFields": 91,
+  "nondeterminism": {
+    "source": "Existing GalleryPreviewStrip.clientShuffle runs during Astro rendering; gallery hero and featured-art components also choose images. Their image-gallery graphs, hero metadata and some non-commercial island props intentionally vary across ordinary builds.",
+    "strictWholeOutputComparison": "docs/build-controlled-output-comparison-2026-12-07.json",
+    "limitation": "Exact byte-identical metadata cannot be promised for the existing randomized previews. Product/Offer data, canonical tags, titles, route inventory and sitemap content are compared separately and are not normalized away."
+  },
+  "productionDeployed": false
+}

@@ -1,0 +1,139 @@
+{
+  "preparedAt": "2026-12-07T19:19:29.690Z",
+  "status": "Validated; production publication follows source archival",
+  "siteId": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+  "knownGood": {
+    "tag": "merchant-known-good-2026-12-07",
+    "branch": "recovery/merchant-static-print-2026-12-07",
+    "commit": "0234f7fe0065676b99fe51382017c1f1adca719f",
+    "deploy": "6b16df2fbebaa8b4fbe9e906",
+    "archive": "archive/google-merchant-feed.production.xml"
+  },
+  "validation": {
+    "checkedAt": "2026-12-07T18:54:03.816Z",
+    "passed": true,
+    "mode": "shared",
+    "publishedFeedOffers": 8108,
+    "eligibleValidated": 9153,
+    "inStock": 9153,
+    "outOfStock": 0,
+    "canonicalGroups": 3485,
+    "canonicalHtmlBytes": 270429775,
+    "feedIdsAndAllOtherFieldsPreserved": true,
+    "expeditionOffers": 0,
+    "archiveOffers": 0,
+    "printRedirectsValidated": 9153,
+    "redirectRules": 97,
+    "legacySketchRedirectsValidated": 3088,
+    "sitemapsValidated": 24,
+    "seconds": 5.537631899999999,
+    "coverage": "Every eligible variant checked against actual initial HTML, serialized hydration selection, structured data, URL resolution and actual cart builder. Browser hydration/analytics have separate representative checks."
+  },
+  "hostedValidation": {
+    "checkedAt": "2026-12-07T19:14:59.797Z",
+    "origin": "https://6b1703cda443535259bfe374--k4studios.netlify.app",
+    "feedOffers": 8108,
+    "allOtherFeedFieldsPreserved": true,
+    "checks": [
+      {
+        "name": "13 hosted offers: direct 200, canonical, initial SKU and price",
+        "passed": true
+      },
+      {
+        "id": "i-22hf958-foundation-11x14-lustre",
+        "productKey": "foundation-11x14-lustre",
+        "imageId": "i-22hf958",
+        "price": 150,
+        "realPhotoLoaded": true,
+        "cartMatched": true
+      },
+      {
+        "id": "i-3R8rc7C-legend-30x40-cotton-rag",
+        "productKey": "legend-30x40-cotton-rag",
+        "imageId": "i-3R8rc7C",
+        "price": 3800,
+        "realPhotoLoaded": true,
+        "cartMatched": true
+      },
+      {
+        "id": "i-4cdDwZt-engrained",
+        "productKey": "engrained-i-4cdDwZt",
+        "imageId": "i-4cdDwZt",
+        "price": 1100,
+        "realPhotoLoaded": true,
+        "cartMatched": true
+      },
+      {
+        "name": "Existing Expedition live photo delivery",
+        "merchantIncluded": false,
+        "realPhotoLoaded": true
+      }
+    ],
+    "passed": true
+  },
+  "rollbackValidation": {
+    "offers": 8108,
+    "passed": true,
+    "currentDataRegenerated": true,
+    "physicalVariants": 9153
+  },
+  "feedPolicy": "8108 published IDs and every feed field except landing link preserved. 1045 additional eligible variants validated but not newly published. Expeditions and archives excluded.",
+  "canonicalPolicy": "One clean chapter canonical per artwork family. All query selections canonicalize to that chapter. All variant Product/Offer information present in initial HTML. Feed links directly select the advertised variant. Canonical sitemap and internal artwork references use the clean chapter.",
+  "redirects": "9153 historical print paths covered by 52 gallery patterns and 45 linked-family exceptions; existing edge handler preserves arbitrary attribution. 3088 legacy sketch paths go directly to chapter query URLs. Permanent 301, no intermediate print page. No new edge route.",
+  "deployment": [
+    "Publish reviewed source commits with [skip netlify] to prevent automatic competing builds.",
+    "Publish the already validated isolated release artifact with explicit Netlify --cwd, --no-build and --prod. Website, feed, redirects, edge bundle and sitemaps activate as one deployment.",
+    "Verify production feed, redirects, initial HTML, browser selection/cart, and real photographs. Record the actual production deployment ID."
+  ],
+  "rollback": {
+    "readyArtifact": "tmp/merchant-coordinated/rollback",
+    "preserves": "Independent build optimizations and modal selection fix, plus nonredirecting query compatibility for browsers with cached permanent redirects.",
+    "freshData": "Use current release source and authoritative product data, not stale archive XML. In an isolated checkout set K4_MERCHANT_ARCHITECTURE=legacy, K4_MERCHANT_RECOVERY=1 and K4_MERCHANT_QUERY_COMPAT=1. Run gen:master-data, node scripts/prepare-merchant-release.mjs, then node scripts/build-local-fast.mjs. Current-data recovery regenerates old feed links/prices/availability and physical variant HTML together; validates legacy architecture. Explicit environment override is required because production netlify.toml defaults to shared.",
+    "publish": "From repository root run node node_modules/netlify-cli/bin/run.js deploy --cwd <absolute-recovery-checkout> --no-build --dir=<absolute-recovery-checkout>/dist --site=0849dde2-1b6e-4016-b0f4-1d609f1b8283 --prod. Never deploy another checkout without --cwd. Preserve the complete corresponding edge/functions artifact.",
+    "source": "Revert the architecture commit separately; A and B remain. Restore legacy mode, regenerate route maps and current feed with the same recovery flags. Keep query compatibility during cached-301 transition.",
+    "limitations": "Cached 301 responses cannot be recalled immediately. Restored Merchant approval requires Google recrawling and reevaluation. Republishing the old Netlify deployment is an emergency snapshot fallback, not a current-data rollback."
+  },
+  "monitoring": {
+    "owner": "Wayne",
+    "checks": [
+      "Merchant Center feed processing completion and affected IDs",
+      "Per-offer last crawl, approval/disapproval, landing URL, price and availability",
+      "Account-level diagnostics and issue trends"
+    ],
+    "decision": "Investigate a small number of failures as transient crawl issues or individual data discrepancies first. Roll back for confirmed architecture-wide rejection or material purchasing failure, not automatically for a handful of products.",
+    "timing": "Prior feed migration recovered within 48 hours; this is historical context, not a guaranteed review window.",
+    "stats": "Stats inspection notices are supporting evidence of visits, not proof of Merchant acceptance."
+  },
+  "buildPerformance": {
+    "controlled": "docs/build-controlled-benchmark-2026-12-07.json",
+    "preservation": "docs/build-controlled-preservation-2026-12-07.json",
+    "finding": "Complete build averages approximately 382.5s baseline versus 265.1s optimized (31% faster), retaining all generators/guards. Randomized existing hero/preview images prevent byte-identical whole output; commercial schemas, routes, canonicals, titles and sitemap membership preserved.",
+    "hardware": "i9-14900KS: 24 cores/32 threads, 96GB RAM, NVMe; single-thread transforms and file/Git operations dominate. 12GB heap, UV16, Astro8 measured 261.5s; small improvement within noise. No hardware/BIOS changes. Batched sitemap Git lookup remains measured proof, not adopted."
+  },
+  "servingInventory": {
+    "publicChapters": "Physical HTML and data files from CDN, zero new rendering-function invocations.",
+    "merchantRedirects": "Existing Netlify edge route patterns unchanged. 301 cache max-age=86400; no new Cloudflare Worker or new Netlify function. Existing edge daily volume not measured.",
+    "ssr": [
+      {
+        "lane": "Transactional cart quote",
+        "routes": [
+          "/api/cart/quote"
+        ],
+        "cache": "no-store",
+        "invocations": "One per quote request; daily traffic not measured."
+      },
+      {
+        "lane": "Existing live admin lane",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cache": "Existing live data and write policies retained; no new cache policy.",
+        "invocations": "Wayne-only; measured daily budget unavailable. No added routes or work."
+      }
+    ],
+    "other": "Existing transactional/API functions and Expedition live freshness/photo delivery preserved. No new schedule, SSR route, function-first loader or public short-TTL data."
+  }
+}

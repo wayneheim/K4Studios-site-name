@@ -256,6 +256,15 @@ export async function generateMerchantCandidate(options) {
 }
 
 async function main() {
+  if(process.env.K4_MERCHANT_RECOVERY === '1') {
+    const {prepareMerchantReleaseInputs}=await import('./lib/merchant-release-inputs.mjs');
+    prepareMerchantReleaseInputs({mode:'legacy',refreshCommercialData:true});return;
+  }
+  const {sharedMerchantEnabled} = await import('../src/data/commerce/sharedCatalog.server.js');
+  if(sharedMerchantEnabled()) {
+    const {prepareMerchantReleaseInputs}=await import('./lib/merchant-release-inputs.mjs');
+    prepareMerchantReleaseInputs({refreshCommercialData:process.env.K4_MERCHANT_MIGRATION_CHECK!=='1'});return;
+  }
   const options = parseArgs(process.argv.slice(2));
   const result = await generateMerchantCandidate(options);
   console.log(`[gen:merchant-products] ${options.publish ? "PUBLIC WRITE EXPLICITLY REQUESTED" : "Candidate only; public feed unchanged"}`);

@@ -28,6 +28,7 @@ const {
   preloadImage,
   disableAutoBreadcrumbs = false,
   enableKeywordLinking = false,
+  sharedPrintSelection = false,
 } = Astro.props;
 
 // ✅ Safe URL parsing (works server-side)
@@ -605,6 +606,15 @@ const jsonLdScripts = [
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    {sharedPrintSelection && <>
+      <style is:global>
+        [data-k4-print-pending] { display: none; }
+        html[data-k4-print-requested] [data-k4-print-pending] { display: block; }
+      </style>
+      <script is:inline>
+        if (new URLSearchParams(location.search).has('print')) document.documentElement.dataset.k4PrintRequested = 'true';
+      </script>
+    </>}
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{finalTitle}</title>

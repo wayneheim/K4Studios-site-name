@@ -1,0 +1,39 @@
+---
+import { getProofCases } from '../../models.mjs';
+import GalleryShellCore from '@/components/GalleryShellCore.astro';
+import ChapterGalleryDirect from '@/components/ChapterGalleryDirect.jsx';
+import ChapterGalleryBase from '@/components/ChapterGalleryBase.jsx';
+import { buildDirectImagePayload } from '@/utils/buildDirectImagePayload.js';
+import { getK4MerchantReturnPolicy, getSketchOfferShippingDetails } from '@/data/commerceResolver.js';
+export function getStaticPaths() {
+  return getProofCases().then(cases => [
+    ...cases.filter(proof => !proof.expeditionSlug).map(proof => ({ params: { chapter: proof.route.slice(1) }, props: { proof } })),
+    ...cases.filter(proof => ['foundation', 'engrained'].includes(proof.lane)).map(proof => {
+      const selected = proof.group.offers.at(-1);
+      const source = proof.legacy || proof;
+      const legacyOffer = { ...selected, link: 'https://www.k4studios.com' + source.route + '/print/' + selected.productKey };
+      return { params: { chapter: source.route.slice(1) + '/print/' + legacyOffer.productKey }, props: { proof: { ...proof, ...source, legacyOffer } } };
+    }),
+  ]);
+}
+const { proof } = Astro.props;
+const group = proof.legacyOffer ? null : structuredClone(proof.group);
+if (group?.schema) for (const product of group.schema.hasVariant) {
+  product.offers.hasMerchantReturnPolicy = getK4MerchantReturnPolicy();
+  if (group.offers.find(offer => offer.id === product.sku)?.seriesKey === 'sketch') product.offers.shippingDetails = getSketchOfferShippingDetails();
+}
+const directImagePayload = proof.expeditionSlug ? null : buildDirectImagePayload({ allImages: proof.galleryData, initialImageId: proof.image.id, galleryPath: proof.galleryPath });
+// The initial JSON-LD is emitted once by the shell. Hydration needs the public
+// selection data, not a second copy of the complete schema graph.
+const selectionGroup = group ? { ...group } : null;
+if (selectionGroup) delete selectionGroup.schema;
+---
+<GalleryShellCore allImages={proof.galleryData} galleryPath={proof.galleryPath} initialImageId={proof.image.id}
+  landingData={{}} entranceData={{ title: proof.image.title }} baseFallbackDescription={proof.image.description || proof.image.title}
+  productGroup={group} merchantVariantOffer={proof.legacyOffer || null}>
+  {proof.expeditionSlug
+    ? <ChapterGalleryBase slot="chapter-viewer" client:load rawData={proof.galleryData} initialImageId={proof.image.id}
+        basePath={proof.galleryPath} titleBase={proof.image.title} sectionKey="Expedition" productGroup={selectionGroup} />
+    : <ChapterGalleryDirect slot="chapter-viewer" client:load initialImageId={proof.image.id} galleryPath={proof.galleryPath}
+        directImagePayload={directImagePayload} productGroup={selectionGroup} initialMerchantProductKey={proof.legacyOffer?.productKey || null} />}
+</GalleryShellCore>

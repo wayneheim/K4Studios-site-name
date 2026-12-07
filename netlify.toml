@@ -888,7 +888,13 @@ force = true
 
 # Public service address, compiled into the cart; contains no credentials.
 [context.production.environment]
+  K4_MERCHANT_ARCHITECTURE = "shared"
   PUBLIC_K4_COMMERCE_API_BASE = "https://k4-commerce-live.wayneheim.workers.dev"
+
+[[headers]]
+  for = "/merchant-canonical-paths.json"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, must-revalidate"
 
 # Local/utility build context for prebuilt deploy workflows.
 # Does NOT affect production builds unless you explicitly run with this context.

@@ -18,6 +18,8 @@ import ImageId from "./ImageId.jsx";
 import DisplayPreviewButton from '../DisplayPreviewButton.jsx';
 import { OimBadge } from '../ChapterOimBadge.jsx';
 import { getEditionSummary, getSizeCount, buildArtistProofProduct } from '../../data/editionPolicy.js';
+import SharedSelectedPrintPurchase from './SharedSelectedPrintPurchase.jsx';
+
 
 const SERIES_COLORS = {
   sketch: { surface: "#e7eee8", border: "#b9c9bc", accent: "#59695d" },
@@ -108,6 +110,8 @@ export default function CollectionOrderModal({
   trackEvent,
   loading = false,
   displaySeries = [],
+  selectionOffers = null,
+  sharedProductKey = null,
   excludeSizes = {},
   editionStates = {},
   cardCopy = {},
@@ -125,6 +129,7 @@ export default function CollectionOrderModal({
   const [productQuantities, setProductQuantities] = useState({});
   const [recentlySaved, setRecentlySaved] = useState(null);
   const addedTimerRef = useRef(null);
+  const [selectionError, setSelectionError] = useState('');
 
   useEffect(() => {
     if (!isOpen) return;
@@ -140,6 +145,7 @@ export default function CollectionOrderModal({
     setExpandedSeries(null);
     setProductQuantities(storedQuantities);
     setRecentlySaved(null);
+    setSelectionError('');
   }, [isOpen, image?.id]);
 
   useEffect(() => () => {
@@ -157,10 +163,15 @@ export default function CollectionOrderModal({
 
   if (!isOpen || !image) return null;
 
-  const saveProduct = (product) => {
+  const saveProduct = async (product) => {
+    const allowed = selectionOffers?.find(offer => offer.productKey === product.productKey);
+    if (selectionOffers && (!allowed || allowed.availability !== 'in_stock')) return;
+    if (allowed && (productQuantities[product.productKey] || 1) > allowed.maxQuantity) {
+      setSelectionError('Quantity exceeds current print availability.'); return;
+    }
     const hasSelectedQuantity = Object.prototype.hasOwnProperty.call(productQuantities, product.productKey);
     const selectedQuantity = hasSelectedQuantity ? productQuantities[product.productKey] : 1;
-    const cartItem = buildCartItem(product, image, Math.max(1, selectedQuantity));
+    const cartItem = buildCartItem(product, allowed?.cartImage || image, Math.max(1, selectedQuantity));
     const existingItem = cart.items.find((item) => item.lineId === cartItem.lineId);
     const nextCart = existingItem
       ? updateCartQuantity(cart, cartItem.lineId, selectedQuantity)
@@ -200,6 +211,9 @@ export default function CollectionOrderModal({
     }
   };
   const removeItem = (lineId) => setCart(removeCartItem(cart, lineId));
+  const saveSelected = offer => {
+    if (offer.availability === 'in_stock') return saveProduct(offer.product);
+  };
 
   const modal = (
     <div
@@ -240,6 +254,17 @@ export default function CollectionOrderModal({
 
         {view === "products" ? (
           <div className="p-4 sm:p-5">
+            {selectionError && <p role="alert">{selectionError}</p>}
+            {selectionOffers && sharedProductKey && <SharedSelectedPrintPurchase
+              offer={selectionOffers.find(offer => offer.productKey === sharedProductKey)}
+              productQuantities={productQuantities} setProductQuantity={setProductQuantity}
+              onAdd={saveProduct} errorMessage={selectionError} />}
+            {selectionOffers && <div data-k4-shared-print-options>
+              {selectionOffers.filter(offer => offer.productKey !== sharedProductKey).map(offer => <div key={offer.productKey} className="border rounded p-3 my-2">
+                <span>{offer.seriesLabel} · {offer.size} · {offer.finish} · {formatCurrency(offer.price, offer.currency)}</span>
+                <button type="button" disabled={offer.availability !== 'in_stock'} onClick={() => saveSelected(offer)} className="ml-3 border rounded px-3 py-1">Add to cart</button>
+              </div>)}
+            </div>}
             <div className="grid gap-4 border-b border-stone-200 pb-5 sm:grid-cols-[150px_1fr] sm:items-center">
               <img src={imageSrc} alt={image.title || "K4 Studios fine art photograph"} className="mx-auto max-h-[150px] w-full max-w-[220px] bg-stone-100 object-contain shadow-md" />
               <div>

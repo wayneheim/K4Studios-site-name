@@ -36,5 +36,9 @@ if (result.error) {
   process.exit(1);
 }
 
-if (result.status === 0) await limitSSRRoutes();
+if (result.status === 0) {
+  await limitSSRRoutes();
+  const {finalizeSharedMerchant}=await import('./finalize-shared-merchant.mjs');
+  await finalizeSharedMerchant();
+}
 process.exit(result.status ?? 1);

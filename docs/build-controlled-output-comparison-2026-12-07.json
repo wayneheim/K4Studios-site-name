@@ -1,0 +1,81 @@
+{
+  "checkedAt": "2026-12-07T18:36:31.215Z",
+  "htmlCompared": 13767,
+  "otherPublicFilesCompared": 228,
+  "issues": {
+    "schema": {
+      "count": 9258,
+      "examples": [
+        "Blog\\10-oclock-staging\\index.html",
+        "Blog\\armature-beneath-the-legend\\index.html",
+        "Blog\\dust-or-desperation\\index.html",
+        "Blog\\eye-of-the-hunt\\index.html",
+        "Blog\\hearing-the-art\\index.html",
+        "Blog\\high-ground-justice\\index.html",
+        "Blog\\index.html",
+        "Blog\\inevitable\\index.html",
+        "Blog\\off-the-paper\\index.html",
+        "Blog\\one-way-out\\index.html",
+        "Blog\\paying-forward-through-story\\index.html",
+        "Blog\\signs\\index.html"
+      ]
+    },
+    "props": {
+      "count": 56,
+      "examples": [
+        "Blog\\10-oclock-staging\\index.html",
+        "Blog\\armature-beneath-the-legend\\index.html",
+        "Blog\\dust-or-desperation\\index.html",
+        "Blog\\eye-of-the-hunt\\index.html",
+        "Blog\\hearing-the-art\\index.html",
+        "Blog\\high-ground-justice\\index.html",
+        "Blog\\index.html",
+        "Blog\\inevitable\\index.html",
+        "Blog\\off-the-paper\\index.html",
+        "Blog\\one-way-out\\index.html",
+        "Blog\\paying-forward-through-story\\index.html",
+        "Blog\\signs\\index.html"
+      ]
+    },
+    "meta": {
+      "count": 29,
+      "examples": [
+        "Engrained\\index.html",
+        "Galleries\\Fine-Art-Photography\\Architecture\\index.html",
+        "Galleries\\Fine-Art-Photography\\Landscapes\\By-Location\\International\\index.html",
+        "Galleries\\Fine-Art-Photography\\Landscapes\\By-Location\\index.html",
+        "Galleries\\Fine-Art-Photography\\Landscapes\\By-Theme\\index.html",
+        "Galleries\\Fine-Art-Photography\\Landscapes\\index.html",
+        "Galleries\\Fine-Art-Photography\\Miscellaneous\\index.html",
+        "Galleries\\Fine-Art-Photography\\Portraits\\index.html",
+        "Galleries\\Fine-Art-Photography\\Transportation\\index.html",
+        "Galleries\\Fine-Art-Photography\\index.html",
+        "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Civil-War-Portraits\\index.html",
+        "Galleries\\Painterly-Fine-Art-Photography\\Facing-History\\Roaring-20s-Portraits\\index.html"
+      ]
+    },
+    "textHash": {
+      "count": 1,
+      "examples": [
+        "Galleries\\index.html"
+      ]
+    },
+    "nonHtmlBytes": {
+      "count": 2,
+      "examples": [
+        "image-sitemap-index.xml",
+        "image-sitemap-wild-west.xml"
+      ]
+    },
+    "sitemapIndexWriteTimes": {
+      "count": 1,
+      "expected": true
+    }
+  },
+  "assetGraphChanges": {
+    "removed": 81,
+    "added": 75
+  },
+  "passed": false,
+  "scope": "Independent A only: identical route inventory, HTML metadata, canonicals, structured data, serialized hydration props, visible text, and non-bundle public files."
+}

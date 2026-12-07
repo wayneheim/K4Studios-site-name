@@ -1,0 +1,9 @@
+---
+// Existing Expedition gallery regression only. No new Merchant route/schema.
+import ExpeditionGalleryPage from '@/components/ExpeditionGalleryPage.astro';
+import registry from '@/data/Other/Expeditions/registry.json';
+export function getStaticPaths() {
+  return [{ params: { slug: registry[0].slug }, props: { expedition: registry[0] } }];
+}
+---
+<ExpeditionGalleryPage expedition={Astro.props.expedition} />

@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { XMLParser } from 'fast-xml-parser';
+import {validateFullMerchant} from './validate-full-merchant.mjs';
 
 export function assertMerchantBridgeArtifact(workspaceRoot = process.cwd()) {
   const manifestPath = path.join(workspaceRoot, 'src/data/commerce/legacySketchPaths.generated.json');
@@ -20,7 +21,10 @@ export function assertMerchantBridgeArtifact(workspaceRoot = process.cwd()) {
   console.log(`[deploy:merchant-guard] PASS: ${manifest.paths.length} retired Sketch URLs target static artwork HTML`);
   const candidate = path.join(workspaceRoot, 'docs/merchant-feed-flip-2026-11-30/candidate/google-merchant-feed.xml');
   let variants = 0;
-  if (fs.existsSync(candidate)) {
+  const releasePath=path.join(output,'merchant-release.json');
+  const shared=fs.existsSync(releasePath)&&JSON.parse(fs.readFileSync(releasePath,'utf8')).mode==='shared';
+  if(shared) {variants=validateFullMerchant({root:workspaceRoot}).eligibleValidated;}
+  if (!shared && fs.existsSync(candidate)) {
     const parsed = new XMLParser({ parseTagValue:false }).parse(fs.readFileSync(candidate,'utf8'));
     const items = parsed.rss.channel.item;
     const missingVariants = items.filter(item => {

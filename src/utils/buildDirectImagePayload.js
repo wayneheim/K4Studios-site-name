@@ -1,3 +1,4 @@
+import {getSharedSelectionForChapter} from '../data/commerce/sharedCatalog.server.js';
 import { getImageDimensions } from "@/utils/getImageDimensions.js";
 import { getSemanticImageUrl } from "@/utils/imageProxy.js";
 import seriesRegistry from "../data/seriesRegistry.json";
@@ -39,6 +40,7 @@ function toDirectImage(entry, galleryPath) {
   const seriesRecord = seriesRegistry.series?.[findPublishedSeriesId(entry.id, galleryPath)];
   return {
     ...safeEntry,
+    ...(getSharedSelectionForChapter(entry.id,galleryPath) ? {canonicalArtworkPath:new URL(getSharedSelectionForChapter(entry.id,galleryPath).canonicalUrl).pathname} : {}),
     // Embed assignments for correct icons/prices before the client fetches the registry.
     availableSeries: getConfiguredSeries(entry, seriesRecord),
     _excludeSizes: seriesRecord?.excludeSizes || {},
@@ -61,6 +63,7 @@ export function buildDirectImagePayload({ allImages, initialImageId, galleryPath
 
   return {
     currentImage: toDirectImage(currentImage, galleryPath),
+    ...(getSharedSelectionForChapter(currentImage.id,galleryPath) ? {productGroup:getSharedSelectionForChapter(currentImage.id,galleryPath)} : {}),
     prevImage: toDirectImage(prevImage, galleryPath),
     nextImage: toDirectImage(nextImage, galleryPath),
     index: currentIndex,

@@ -22,6 +22,7 @@ import ChapterGalleryDirect from "@/components/ChapterGalleryDirect.jsx";
 import { buildDirectImagePayload } from "@/utils/buildDirectImagePayload.js";
 import { sanitizeRepeatedSeoCopy } from "@/utils/repetitiveSeoCopy";
 import { withSelectedMerchantOffer } from "@/utils/merchantVariantSchema.js";
+import {getSharedGroupForChapter,sharedMerchantEnabled} from '@/data/commerce/sharedCatalog.server.js';
 
 interface Props {
   allImages: any[];
@@ -33,6 +34,7 @@ interface Props {
   initialImageId?: string;
   merchantSketch?: boolean;
   merchantVariantOffer?: any;
+  productGroup?: any;
 }
 
 const {
@@ -45,6 +47,7 @@ const {
   initialImageId,
   merchantSketch = false,
   merchantVariantOffer = null,
+  productGroup: explicitProductGroup = null,
 } = Astro.props;
 
 /** ----------------------------------------------------------------
@@ -113,6 +116,7 @@ const navigableImages = sortByGalleryOrder(allImages.filter(isNavigableImage));
 const currentImage = isGhost
   ? null
   : navigableImages.find((img) => img.id === initialImageId);
+const productGroup = explicitProductGroup || (currentImage && !merchantVariantOffer ? getSharedGroupForChapter(currentImage.id,galleryPath) : null);
 
 const previewImages = navigableImages.slice(0, 8);
 const previewPath = galleryPath;
@@ -156,9 +160,9 @@ const canonicalPath = merchantVariantOffer
 const baseGalleryUrl = `${siteBase}${previewPath.replace(/\/$/, "")}`;
 const hasActiveThemeFilter = Astro.url.searchParams.has("theme");
 const hasActiveQueryFilter = Astro.url.searchParams.has("theme") || Astro.url.searchParams.has("view");
-const canonicalUrl = hasActiveQueryFilter
+const canonicalUrl = productGroup?.canonicalUrl || (hasActiveQueryFilter
   ? baseGalleryUrl
-  : `${siteBase}${canonicalPath.replace(/\/$/, "")}`;
+  : `${siteBase}${canonicalPath.replace(/\/$/, "")}`);
 const galleryAbsUrl = `${siteBase}${previewPath}`;
 const isGalleryLanding = !isImagePage
   && (pathOnly.replace(/\/$/, '') === previewPath.replace(/\/$/, '')
@@ -274,9 +278,17 @@ function splitImageSchema(json: string | undefined) {
   }
 }
 
-const imageStructuredDataEntries = currentImage
+let imageStructuredDataEntries = currentImage
   ? splitImageSchema(imageStructuredData).filter(entry => !merchantSketch || entry.label !== "artwork-license")
   : [];
+if (productGroup) {
+  imageStructuredDataEntries = imageStructuredDataEntries.filter(entry => !['sketch-product', 'artwork-product'].includes(entry.label));
+  if (productGroup.schema) {
+    const schema=sharedMerchantEnabled()||explicitProductGroup ? productGroup.schema
+      : {'@context':'https://schema.org','@graph':productGroup.schema.hasVariant};
+    imageStructuredDataEntries.push({ label: 'product-group', json: JSON.stringify(schema).replace(/</g, '\\u003c') });
+  }
+}
 
 const sketchTier = imageCommerce?.mode === "standard"
   ? imageCommerce.tiers?.find((tier: any) => tier?.key === "sketch")
@@ -403,6 +415,7 @@ const meta = {
 ---
 
 <BaseLayout
+  sharedPrintSelection={Boolean(productGroup)}
   title={pageTitle}
   meta={meta}
   structuredDataJSON={currentImage ? undefined : landingCollection ? JSON.stringify(landingCollection).replace(/</g, '\\u003c') : imageStructuredData}

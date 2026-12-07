@@ -5,8 +5,10 @@ import ChapterGalleryDirect from '@/components/ChapterGalleryDirect.jsx';
 import { buildDirectImagePayload } from '@/utils/buildDirectImagePayload.js';
 import { getDirectChapterConfig } from '@/data/chapterDirectConfigs.js';
 import { listMerchantLandingVariants } from '@/data/commerce/merchantInventory.js';
+import {sharedMerchantEnabled} from '@/data/commerce/sharedCatalog.server.js';
 
 export function getStaticPaths() {
+  if(sharedMerchantEnabled())return [];
   return listMerchantLandingVariants().map(entry => ({
     params: { gallery: entry.galleryPath.slice(1), imageId: entry.image.id, variant: entry.productKey },
     props: { entry },
@@ -16,6 +18,8 @@ export function getStaticPaths() {
 const { entry } = Astro.props;
 const config = getDirectChapterConfig(entry.galleryPath);
 if (!config) throw Error('Merchant variant has no chapter viewer configuration');
+const directImagePayload=buildDirectImagePayload({allImages:entry.allImages,initialImageId:entry.image.id,galleryPath:entry.galleryPath});
+if(directImagePayload)delete directImagePayload.productGroup;
 ---
 <GalleryShellCore
   allImages={entry.allImages}
@@ -32,6 +36,7 @@ if (!config) throw Error('Merchant variant has no chapter viewer configuration')
     initialImageId={entry.image.id}
     galleryPath={entry.galleryPath}
     initialMerchantProductKey={entry.productKey}
-    directImagePayload={buildDirectImagePayload({ allImages: entry.allImages, initialImageId: entry.image.id, galleryPath: entry.galleryPath })}
+    productGroup={null}
+    directImagePayload={directImagePayload}
   />
 </GalleryShellCore>

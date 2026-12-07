@@ -1,0 +1,763 @@
+{
+  "completedAt": "2026-12-07T18:45:28.681Z",
+  "fixedTime": "2026-12-07T17:50:00.000Z",
+  "sourceRevision": "d799286f3ece256dc9d3cc2888e3b9282faae02a",
+  "ordering": "ABBA; four complete builds; network capture not timed as a build",
+  "results": [
+    {
+      "label": "capture",
+      "optimized": false,
+      "record": true,
+      "uv": "32",
+      "concurrency": "16",
+      "heap": "24576",
+      "code": 0,
+      "seconds": 7.820603299999999,
+      "events": []
+    },
+    {
+      "label": "baseline-1",
+      "optimized": false,
+      "record": false,
+      "uv": "32",
+      "concurrency": "16",
+      "heap": "24576",
+      "code": 0,
+      "seconds": 379.7678477,
+      "events": [
+        {
+          "seconds": 0.9077079000000012,
+          "line": "> k4-studios@1.0.0 gen:master-data"
+        },
+        {
+          "seconds": 4.9149712,
+          "line": "> k4-studios@1.0.0 gen:chapter-doorway-links"
+        },
+        {
+          "seconds": 6.144641300000003,
+          "line": "> k4-studios@1.0.0 gen:image-filename-slugs"
+        },
+        {
+          "seconds": 9.9468568,
+          "line": "> k4-studios@1.0.0 gen:prefetch-map"
+        },
+        {
+          "seconds": 11.0096838,
+          "line": "> k4-studios@1.0.0 gen:image-id-map"
+        },
+        {
+          "seconds": 12.080390700000004,
+          "line": "> k4-studios@1.0.0 gen:image-sitemaps"
+        },
+        {
+          "seconds": 16.3410542,
+          "line": "> k4-studios@1.0.0 gen:merchant-products"
+        },
+        {
+          "seconds": 18.6035964,
+          "line": "> k4-studios@1.0.0 gen:sitemap"
+        },
+        {
+          "seconds": 46.2569227,
+          "line": "> k4-studios@1.0.0 gen:sitemap:matches"
+        },
+        {
+          "seconds": 47.3376963,
+          "line": "> k4-studios@1.0.0 gen:story-slider"
+        },
+        {
+          "seconds": 48.343307100000004,
+          "line": "> k4-studios@1.0.0 gen:image-manifest"
+        },
+        {
+          "seconds": 50.33115519999999,
+          "line": "> k4-studios@1.0.0 gen:carousel-pools"
+        },
+        {
+          "seconds": 51.565024699999995,
+          "line": "> k4-studios@1.0.0 gen:commerce-fulfillment-links"
+        },
+        {
+          "seconds": 52.597274000000006,
+          "line": "> k4-studios@1.0.0 gen:commerce-collector-notes"
+        },
+        {
+          "seconds": 53.7535145,
+          "line": "> k4-studios@1.0.0 copy:pricing"
+        },
+        {
+          "seconds": 56.3946304,
+          "line": "> k4-studios@1.0.0 copy:series-data"
+        },
+        {
+          "seconds": 57.504529999999995,
+          "line": "> k4-studios@1.0.0 gen:engrained-data"
+        },
+        {
+          "seconds": 58.536342000000005,
+          "line": "> k4-studios@1.0.0 gen:artwork-search"
+        },
+        {
+          "seconds": 60.5788486,
+          "line": "> k4-studios@1.0.0 build:astro:fast"
+        },
+        {
+          "seconds": 66.1558388,
+          "line": "12:50:00 [build] ✓ Completed in 695ms."
+        },
+        {
+          "seconds": 86.5692129,
+          "line": "12:50:00 [build] ✓ Completed in 14.21s."
+        },
+        {
+          "seconds": 237.1182021,
+          "line": "12:50:00 [build] Server built in 171.66s"
+        },
+        {
+          "seconds": 237.11826140000002,
+          "line": "12:50:00 [build] Complete!"
+        },
+        {
+          "seconds": 240.0763184,
+          "line": "> k4-studios@1.0.0 sanitize:public-output"
+        },
+        {
+          "seconds": 362.2439377,
+          "line": "[sanitize-public-output] Rewrote 4305 public output files"
+        },
+        {
+          "seconds": 363.1826338,
+          "line": "> k4-studios@1.0.0 audit:canonical-host"
+        },
+        {
+          "seconds": 368.2604014,
+          "line": "Canonical host audit passed: rendered public output uses https://www.k4studios.com."
+        },
+        {
+          "seconds": 369.2007454,
+          "line": "> k4-studios@1.0.0 audit:public-smugmug-links"
+        },
+        {
+          "seconds": 377.1618444,
+          "line": "Public checkout-link audit passed across 14064 rendered HTML, JavaScript, and XML files."
+        },
+        {
+          "seconds": 378.1005775,
+          "line": "> k4-studios@1.0.0 guard:deploy:ssr"
+        }
+      ]
+    },
+    {
+      "label": "optimized-1",
+      "optimized": true,
+      "record": false,
+      "uv": "32",
+      "concurrency": "16",
+      "heap": "24576",
+      "code": 0,
+      "seconds": 264.30792980000007,
+      "events": [
+        {
+          "seconds": 0.9377673000000069,
+          "line": "> k4-studios@1.0.0 gen:master-data"
+        },
+        {
+          "seconds": 4.991829800000007,
+          "line": "> k4-studios@1.0.0 gen:chapter-doorway-links"
+        },
+        {
+          "seconds": 6.269894800000009,
+          "line": "> k4-studios@1.0.0 gen:image-filename-slugs"
+        },
+        {
+          "seconds": 10.815035000000032,
+          "line": "> k4-studios@1.0.0 gen:prefetch-map"
+        },
+        {
+          "seconds": 11.882676299999991,
+          "line": "> k4-studios@1.0.0 gen:image-id-map"
+        },
+        {
+          "seconds": 12.98512109999999,
+          "line": "> k4-studios@1.0.0 gen:image-sitemaps"
+        },
+        {
+          "seconds": 17.431530800000008,
+          "line": "> k4-studios@1.0.0 gen:merchant-products"
+        },
+        {
+          "seconds": 19.018683699999993,
+          "line": "> k4-studios@1.0.0 gen:sitemap"
+        },
+        {
+          "seconds": 47.73988420000003,
+          "line": "> k4-studios@1.0.0 gen:sitemap:matches"
+        },
+        {
+          "seconds": 48.824552800000006,
+          "line": "> k4-studios@1.0.0 gen:story-slider"
+        },
+        {
+          "seconds": 49.82275829999999,
+          "line": "> k4-studios@1.0.0 gen:image-manifest"
+        },
+        {
+          "seconds": 51.18586800000001,
+          "line": "> k4-studios@1.0.0 gen:carousel-pools"
+        },
+        {
+          "seconds": 52.414874699999984,
+          "line": "> k4-studios@1.0.0 gen:commerce-fulfillment-links"
+        },
+        {
+          "seconds": 53.45933929999999,
+          "line": "> k4-studios@1.0.0 gen:commerce-collector-notes"
+        },
+        {
+          "seconds": 54.59558410000004,
+          "line": "> k4-studios@1.0.0 copy:pricing"
+        },
+        {
+          "seconds": 57.20739530000003,
+          "line": "> k4-studios@1.0.0 copy:series-data"
+        },
+        {
+          "seconds": 58.30302710000001,
+          "line": "> k4-studios@1.0.0 gen:engrained-data"
+        },
+        {
+          "seconds": 59.320204200000035,
+          "line": "> k4-studios@1.0.0 gen:artwork-search"
+        },
+        {
+          "seconds": 61.35060070000001,
+          "line": "> k4-studios@1.0.0 build:astro:fast"
+        },
+        {
+          "seconds": 66.27778140000004,
+          "line": "12:50:00 [build] ✓ Completed in 222ms."
+        },
+        {
+          "seconds": 81.30959159999999,
+          "line": "12:50:00 [build] ✓ Completed in 15.03s."
+        },
+        {
+          "seconds": 200.80249419999996,
+          "line": "12:50:00 [build] Server built in 134.75s"
+        },
+        {
+          "seconds": 200.80257429999997,
+          "line": "12:50:00 [build] Complete!"
+        },
+        {
+          "seconds": 245.1052487,
+          "line": "{\"sanitizer\":\"bounded-async-opt-in\",\"directory\":\"C:\\\\Users\\\\Wayne\\\\Documents\\\\GitHub\\\\K4-Studios\\\\tmp\\\\merchant-controlled\\\\source\\\\dist\",\"concurrency\":16,\"dryRun\":false,\"files\":14129,\"bytes\":1045128080,\"changedFiles\":4301,\"enumerationMilliseconds\":1656.7005,\"totalMilliseconds\":42298.301799999994,\"cpuMilliseconds\":13735}"
+        },
+        {
+          "seconds": 246.02710459999997,
+          "line": "> k4-studios@1.0.0 audit:canonical-host"
+        },
+        {
+          "seconds": 251.15939529999997,
+          "line": "Canonical host audit passed: rendered public output uses https://www.k4studios.com."
+        },
+        {
+          "seconds": 252.08143830000003,
+          "line": "> k4-studios@1.0.0 audit:public-smugmug-links"
+        },
+        {
+          "seconds": 261.71809920000004,
+          "line": "Public checkout-link audit passed across 14058 rendered HTML, JavaScript, and XML files."
+        },
+        {
+          "seconds": 262.65560120000004,
+          "line": "> k4-studios@1.0.0 guard:deploy:ssr"
+        }
+      ]
+    },
+    {
+      "label": "optimized-2",
+      "optimized": true,
+      "record": false,
+      "uv": "32",
+      "concurrency": "16",
+      "heap": "24576",
+      "code": 0,
+      "seconds": 265.9889989,
+      "events": [
+        {
+          "seconds": 0.9108364999999757,
+          "line": "> k4-studios@1.0.0 gen:master-data"
+        },
+        {
+          "seconds": 5.023511799999978,
+          "line": "> k4-studios@1.0.0 gen:chapter-doorway-links"
+        },
+        {
+          "seconds": 6.260674200000008,
+          "line": "> k4-studios@1.0.0 gen:image-filename-slugs"
+        },
+        {
+          "seconds": 10.936974999999977,
+          "line": "> k4-studios@1.0.0 gen:prefetch-map"
+        },
+        {
+          "seconds": 11.978596100000082,
+          "line": "> k4-studios@1.0.0 gen:image-id-map"
+        },
+        {
+          "seconds": 13.071622199999984,
+          "line": "> k4-studios@1.0.0 gen:image-sitemaps"
+        },
+        {
+          "seconds": 17.607019300000044,
+          "line": "> k4-studios@1.0.0 gen:merchant-products"
+        },
+        {
+          "seconds": 19.223998000000023,
+          "line": "> k4-studios@1.0.0 gen:sitemap"
+        },
+        {
+          "seconds": 48.25779599999997,
+          "line": "> k4-studios@1.0.0 gen:sitemap:matches"
+        },
+        {
+          "seconds": 49.34475179999997,
+          "line": "> k4-studios@1.0.0 gen:story-slider"
+        },
+        {
+          "seconds": 50.366941100000055,
+          "line": "> k4-studios@1.0.0 gen:image-manifest"
+        },
+        {
+          "seconds": 51.713276900000054,
+          "line": "> k4-studios@1.0.0 gen:carousel-pools"
+        },
+        {
+          "seconds": 52.93844140000001,
+          "line": "> k4-studios@1.0.0 gen:commerce-fulfillment-links"
+        },
+        {
+          "seconds": 53.97506449999998,
+          "line": "> k4-studios@1.0.0 gen:commerce-collector-notes"
+        },
+        {
+          "seconds": 55.13130819999997,
+          "line": "> k4-studios@1.0.0 copy:pricing"
+        },
+        {
+          "seconds": 57.75731209999998,
+          "line": "> k4-studios@1.0.0 copy:series-data"
+        },
+        {
+          "seconds": 58.836908799999975,
+          "line": "> k4-studios@1.0.0 gen:engrained-data"
+        },
+        {
+          "seconds": 59.855086899999996,
+          "line": "> k4-studios@1.0.0 gen:artwork-search"
+        },
+        {
+          "seconds": 61.87545909999998,
+          "line": "> k4-studios@1.0.0 build:astro:fast"
+        },
+        {
+          "seconds": 66.9612781,
+          "line": "12:50:00 [build] ✓ Completed in 223ms."
+        },
+        {
+          "seconds": 81.07826190000004,
+          "line": "12:50:00 [build] ✓ Completed in 14.11s."
+        },
+        {
+          "seconds": 197.4855688,
+          "line": "12:50:00 [build] Server built in 130.75s"
+        },
+        {
+          "seconds": 197.4856335,
+          "line": "12:50:00 [build] Complete!"
+        },
+        {
+          "seconds": 248.030875,
+          "line": "{\"sanitizer\":\"bounded-async-opt-in\",\"directory\":\"C:\\\\Users\\\\Wayne\\\\Documents\\\\GitHub\\\\K4-Studios\\\\tmp\\\\merchant-controlled\\\\source\\\\dist\",\"concurrency\":16,\"dryRun\":false,\"files\":14129,\"bytes\":1045086009,\"changedFiles\":4301,\"enumerationMilliseconds\":1493.9436,\"totalMilliseconds\":48485.9593,\"cpuMilliseconds\":13437}"
+        },
+        {
+          "seconds": 248.936941,
+          "line": "> k4-studios@1.0.0 audit:canonical-host"
+        },
+        {
+          "seconds": 254.20825420000008,
+          "line": "Canonical host audit passed: rendered public output uses https://www.k4studios.com."
+        },
+        {
+          "seconds": 255.126713,
+          "line": "> k4-studios@1.0.0 audit:public-smugmug-links"
+        },
+        {
+          "seconds": 263.3808097,
+          "line": "Public checkout-link audit passed across 14058 rendered HTML, JavaScript, and XML files."
+        },
+        {
+          "seconds": 264.3043487,
+          "line": "> k4-studios@1.0.0 guard:deploy:ssr"
+        }
+      ]
+    },
+    {
+      "label": "baseline-2-retry",
+      "optimized": false,
+      "record": false,
+      "uv": "32",
+      "concurrency": "16",
+      "heap": "24576",
+      "code": 0,
+      "seconds": 385.2505455,
+      "events": [
+        {
+          "seconds": 0.9175674999999992,
+          "line": "> k4-studios@1.0.0 gen:master-data"
+        },
+        {
+          "seconds": 4.975023499999999,
+          "line": "> k4-studios@1.0.0 gen:chapter-doorway-links"
+        },
+        {
+          "seconds": 6.240944799999999,
+          "line": "> k4-studios@1.0.0 gen:image-filename-slugs"
+        },
+        {
+          "seconds": 10.8761262,
+          "line": "> k4-studios@1.0.0 gen:prefetch-map"
+        },
+        {
+          "seconds": 11.913334,
+          "line": "> k4-studios@1.0.0 gen:image-id-map"
+        },
+        {
+          "seconds": 12.992919,
+          "line": "> k4-studios@1.0.0 gen:image-sitemaps"
+        },
+        {
+          "seconds": 17.589215299999996,
+          "line": "> k4-studios@1.0.0 gen:merchant-products"
+        },
+        {
+          "seconds": 19.761679400000002,
+          "line": "> k4-studios@1.0.0 gen:sitemap"
+        },
+        {
+          "seconds": 49.5509206,
+          "line": "> k4-studios@1.0.0 gen:sitemap:matches"
+        },
+        {
+          "seconds": 50.6405217,
+          "line": "> k4-studios@1.0.0 gen:story-slider"
+        },
+        {
+          "seconds": 51.6579572,
+          "line": "> k4-studios@1.0.0 gen:image-manifest"
+        },
+        {
+          "seconds": 53.632693999999994,
+          "line": "> k4-studios@1.0.0 gen:carousel-pools"
+        },
+        {
+          "seconds": 54.856200199999996,
+          "line": "> k4-studios@1.0.0 gen:commerce-fulfillment-links"
+        },
+        {
+          "seconds": 55.889901099999996,
+          "line": "> k4-studios@1.0.0 gen:commerce-collector-notes"
+        },
+        {
+          "seconds": 57.05896440000001,
+          "line": "> k4-studios@1.0.0 copy:pricing"
+        },
+        {
+          "seconds": 59.674812100000004,
+          "line": "> k4-studios@1.0.0 copy:series-data"
+        },
+        {
+          "seconds": 60.762283999999994,
+          "line": "> k4-studios@1.0.0 gen:engrained-data"
+        },
+        {
+          "seconds": 61.786076200000004,
+          "line": "> k4-studios@1.0.0 gen:artwork-search"
+        },
+        {
+          "seconds": 63.7910378,
+          "line": "> k4-studios@1.0.0 build:astro:fast"
+        },
+        {
+          "seconds": 68.7657853,
+          "line": "12:50:00 [build] ✓ Completed in 236ms."
+        },
+        {
+          "seconds": 83.1449692,
+          "line": "12:50:00 [build] ✓ Completed in 14.38s."
+        },
+        {
+          "seconds": 233.01437570000002,
+          "line": "12:50:00 [build] Server built in 164.48s"
+        },
+        {
+          "seconds": 233.0144339,
+          "line": "12:50:00 [build] Complete!"
+        },
+        {
+          "seconds": 235.86006279999998,
+          "line": "> k4-studios@1.0.0 sanitize:public-output"
+        },
+        {
+          "seconds": 367.54047529999997,
+          "line": "[sanitize-public-output] Rewrote 4305 public output files"
+        },
+        {
+          "seconds": 368.5529797,
+          "line": "> k4-studios@1.0.0 audit:canonical-host"
+        },
+        {
+          "seconds": 373.5308282,
+          "line": "Canonical host audit passed: rendered public output uses https://www.k4studios.com."
+        },
+        {
+          "seconds": 374.4535616,
+          "line": "> k4-studios@1.0.0 audit:public-smugmug-links"
+        },
+        {
+          "seconds": 382.6402139,
+          "line": "Public checkout-link audit passed across 14064 rendered HTML, JavaScript, and XML files."
+        },
+        {
+          "seconds": 383.56387040000004,
+          "line": "> k4-studios@1.0.0 guard:deploy:ssr"
+        }
+      ]
+    },
+    {
+      "label": "optimized-hardware-8",
+      "optimized": true,
+      "record": false,
+      "uv": "16",
+      "concurrency": "8",
+      "heap": "12288",
+      "code": 0,
+      "seconds": 261.4785376,
+      "events": [
+        {
+          "seconds": 0.9869723999999988,
+          "line": "> k4-studios@1.0.0 gen:master-data"
+        },
+        {
+          "seconds": 5.358180399999999,
+          "line": "> k4-studios@1.0.0 gen:chapter-doorway-links"
+        },
+        {
+          "seconds": 6.6315756,
+          "line": "> k4-studios@1.0.0 gen:image-filename-slugs"
+        },
+        {
+          "seconds": 11.257459599999999,
+          "line": "> k4-studios@1.0.0 gen:prefetch-map"
+        },
+        {
+          "seconds": 12.313932499999998,
+          "line": "> k4-studios@1.0.0 gen:image-id-map"
+        },
+        {
+          "seconds": 13.429884299999998,
+          "line": "> k4-studios@1.0.0 gen:image-sitemaps"
+        },
+        {
+          "seconds": 17.9990046,
+          "line": "> k4-studios@1.0.0 gen:merchant-products"
+        },
+        {
+          "seconds": 19.660469199999998,
+          "line": "> k4-studios@1.0.0 gen:sitemap"
+        },
+        {
+          "seconds": 49.349743000000004,
+          "line": "> k4-studios@1.0.0 gen:sitemap:matches"
+        },
+        {
+          "seconds": 50.4347798,
+          "line": "> k4-studios@1.0.0 gen:story-slider"
+        },
+        {
+          "seconds": 51.4581504,
+          "line": "> k4-studios@1.0.0 gen:image-manifest"
+        },
+        {
+          "seconds": 52.819598299999996,
+          "line": "> k4-studios@1.0.0 gen:carousel-pools"
+        },
+        {
+          "seconds": 54.0511774,
+          "line": "> k4-studios@1.0.0 gen:commerce-fulfillment-links"
+        },
+        {
+          "seconds": 55.08585550000001,
+          "line": "> k4-studios@1.0.0 gen:commerce-collector-notes"
+        },
+        {
+          "seconds": 56.23810950000001,
+          "line": "> k4-studios@1.0.0 copy:pricing"
+        },
+        {
+          "seconds": 60.3399139,
+          "line": "> k4-studios@1.0.0 copy:series-data"
+        },
+        {
+          "seconds": 61.432713799999995,
+          "line": "> k4-studios@1.0.0 gen:engrained-data"
+        },
+        {
+          "seconds": 62.44936230000001,
+          "line": "> k4-studios@1.0.0 gen:artwork-search"
+        },
+        {
+          "seconds": 64.4852325,
+          "line": "> k4-studios@1.0.0 build:astro:fast"
+        },
+        {
+          "seconds": 69.4938303,
+          "line": "12:50:00 [build] ✓ Completed in 232ms."
+        },
+        {
+          "seconds": 83.9289327,
+          "line": "12:50:00 [build] ✓ Completed in 14.43s."
+        },
+        {
+          "seconds": 202.6780514,
+          "line": "12:50:00 [build] Server built in 133.42s"
+        },
+        {
+          "seconds": 202.6781265,
+          "line": "12:50:00 [build] Complete!"
+        },
+        {
+          "seconds": 243.8826695,
+          "line": "{\"sanitizer\":\"bounded-async-opt-in\",\"directory\":\"C:\\\\Users\\\\Wayne\\\\Documents\\\\GitHub\\\\K4-Studios\\\\tmp\\\\merchant-controlled\\\\source\\\\dist\",\"concurrency\":16,\"dryRun\":false,\"files\":14129,\"bytes\":1045094129,\"changedFiles\":4301,\"enumerationMilliseconds\":1727.2865,\"totalMilliseconds\":39118.9636,\"cpuMilliseconds\":14094}"
+        },
+        {
+          "seconds": 244.8172788,
+          "line": "> k4-studios@1.0.0 audit:canonical-host"
+        },
+        {
+          "seconds": 250.02976919999998,
+          "line": "Canonical host audit passed: rendered public output uses https://www.k4studios.com."
+        },
+        {
+          "seconds": 250.9658418,
+          "line": "> k4-studios@1.0.0 audit:public-smugmug-links"
+        },
+        {
+          "seconds": 258.8910601,
+          "line": "Public checkout-link audit passed across 14058 rendered HTML, JavaScript, and XML files."
+        },
+        {
+          "seconds": 259.8178843,
+          "line": "> k4-studios@1.0.0 guard:deploy:ssr"
+        }
+      ]
+    }
+  ],
+  "productionFeedUnchanged": true,
+  "failedAttempts": [
+    {
+      "label": "baseline-2",
+      "optimized": false,
+      "record": false,
+      "uv": "32",
+      "concurrency": "16",
+      "heap": "24576",
+      "code": 3221225477,
+      "seconds": 80.07159510000004,
+      "events": [
+        {
+          "seconds": 0.9193805000000866,
+          "line": "> k4-studios@1.0.0 gen:master-data"
+        },
+        {
+          "seconds": 5.006392800000031,
+          "line": "> k4-studios@1.0.0 gen:chapter-doorway-links"
+        },
+        {
+          "seconds": 6.285307200000039,
+          "line": "> k4-studios@1.0.0 gen:image-filename-slugs"
+        },
+        {
+          "seconds": 10.79357110000006,
+          "line": "> k4-studios@1.0.0 gen:prefetch-map"
+        },
+        {
+          "seconds": 11.83007050000003,
+          "line": "> k4-studios@1.0.0 gen:image-id-map"
+        },
+        {
+          "seconds": 12.932115600000019,
+          "line": "> k4-studios@1.0.0 gen:image-sitemaps"
+        },
+        {
+          "seconds": 17.540794400000014,
+          "line": "> k4-studios@1.0.0 gen:merchant-products"
+        },
+        {
+          "seconds": 19.73719960000005,
+          "line": "> k4-studios@1.0.0 gen:sitemap"
+        },
+        {
+          "seconds": 49.08889240000001,
+          "line": "> k4-studios@1.0.0 gen:sitemap:matches"
+        },
+        {
+          "seconds": 50.15820500000007,
+          "line": "> k4-studios@1.0.0 gen:story-slider"
+        },
+        {
+          "seconds": 51.1810808,
+          "line": "> k4-studios@1.0.0 gen:image-manifest"
+        },
+        {
+          "seconds": 53.15393910000007,
+          "line": "> k4-studios@1.0.0 gen:carousel-pools"
+        },
+        {
+          "seconds": 54.38306729999999,
+          "line": "> k4-studios@1.0.0 gen:commerce-fulfillment-links"
+        },
+        {
+          "seconds": 55.436040000000034,
+          "line": "> k4-studios@1.0.0 gen:commerce-collector-notes"
+        },
+        {
+          "seconds": 56.588463100000055,
+          "line": "> k4-studios@1.0.0 copy:pricing"
+        },
+        {
+          "seconds": 59.21069099999999,
+          "line": "> k4-studios@1.0.0 copy:series-data"
+        },
+        {
+          "seconds": 60.30052880000009,
+          "line": "> k4-studios@1.0.0 gen:engrained-data"
+        },
+        {
+          "seconds": 61.33993560000008,
+          "line": "> k4-studios@1.0.0 gen:artwork-search"
+        },
+        {
+          "seconds": 63.37104610000004,
+          "line": "> k4-studios@1.0.0 build:astro:fast"
+        },
+        {
+          "seconds": 68.29630300000007,
+          "line": "12:50:00 [build] ✓ Completed in 248ms."
+        }
+      ]
+    }
+  ],
+  "limitations": "OS filesystem cache is not flushed; this is a warm/developer build benchmark. No BIOS, power-plan, antivirus or permanent affinity changes. Remote refresh is replayed only in this ignored benchmark snapshot; normal production freshness is unchanged."
+}

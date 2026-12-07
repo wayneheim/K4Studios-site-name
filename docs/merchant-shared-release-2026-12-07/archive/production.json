@@ -1,0 +1,17 @@
+{
+  "archivedAt": "2026-12-07T17:50:15.672Z",
+  "url": "https://www.k4studios.com/google-merchant-feed.xml",
+  "status": 200,
+  "sha256": "5f9676dc89811deaec3dd62ef5a7fdc1ed33f66a9b565894511e1798d8511292",
+  "bytes": 10930882,
+  "localFeedMatches": true,
+  "production": {
+    "id": "6b16df2fbebaa8b4fbe9e906",
+    "state": "ready",
+    "commit_ref": "0234f7fe0065676b99fe51382017c1f1adca719f",
+    "branch": "main",
+    "published_at": "2026-12-07T16:41:30.446Z",
+    "created_at": "2026-12-07T16:30:39.129Z",
+    "deploy_ssl_url": "https://main--k4studios.netlify.app"
+  }
+}

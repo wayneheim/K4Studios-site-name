@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-07T17:37:12.075Z",
+  "seconds": 0.227781,
+  "gitProcesses": 2,
+  "expectedCleanSources": 461,
+  "foundSources": 461,
+  "commits": 1670,
+  "bytesRead": 814503,
+  "skippedDirty": [],
+  "differences": [],
+  "adoptedInPipeline": false,
+  "publicationChanged": false,
+  "limitations": "Validates this repository snapshot against its existing per-file timestamp report. Merge-history simplification, renames, unusual filenames, dirty/untracked timestamps and lastmod floors need isolated fixtures before replacing the current reader."
+}

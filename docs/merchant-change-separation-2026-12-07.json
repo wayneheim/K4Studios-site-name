@@ -1,0 +1,103 @@
+{
+  "checkedAt": "2026-12-07T18:57:43.885Z",
+  "base": "d799286f3ece256dc9d3cc2888e3b9282faae02a",
+  "sourceFilesReviewed": 47,
+  "filesByCategory": {
+    "A": [
+      "scripts/build-local-fast.mjs",
+      "scripts/sanitize-public-output.cjs",
+      "src/components/RebuiltScrollGrid.jsx",
+      "src/components/gallery/GridOimFootnote.astro",
+      "src/components/gallery/GridOimSeal.astro",
+      "src/data/seriesAvailability.js",
+      "scripts/build-local-complete.mjs",
+      "scripts/sanitize-public-output-fast.mjs",
+      "scripts/published-registry-index.test.mjs",
+      "scripts/benchmark-sitemap-git.mjs",
+      "src/utils/publishedRegistryIndex.mjs",
+      "src/data/publishedClassification.mjs",
+      "src/data/commerceResolver.js",
+      "src/utils/buildDirectImagePayload.js",
+      "src/components/ChapterGalleryBase.jsx",
+      "src/components/ChapterGalleryDirect.jsx",
+      "src/data/commerce/merchantOffers.js"
+    ],
+    "B": [
+      "src/components/SeriesOrderModal.jsx",
+      "src/components/EngrainedOrderModal.jsx",
+      "src/components/commerce/MerchantSelectedPrint.jsx",
+      "src/components/commerce/CollectionOrderModal.jsx",
+      "src/components/ChapterGalleryBase.jsx"
+    ],
+    "C": [
+      "src/data/commerceResolver.js",
+      "src/utils/buildDirectImagePayload.js",
+      "src/components/ChapterGalleryBase.jsx",
+      "src/components/ChapterGalleryDirect.jsx",
+      "src/data/commerce/merchantOffers.js",
+      "src/components/commerce/CollectionOrderModal.jsx",
+      "src/components/GalleryShellCore.astro",
+      "src/layouts/BaseLayout.astro",
+      "src/components/commerce/SharedPrintSelection.jsx",
+      "src/components/commerce/SharedSelectedPrintPurchase.jsx",
+      "src/lib/commerce/sharedProductGroup.mjs",
+      "src/lib/commerce/merchantRedirects.mjs",
+      "src/data/commerce/sharedCatalog.server.js",
+      "src/data/commerce/merchantPolicies.mjs",
+      "src/data/commerce/merchantArchitecture.json",
+      "src/data/commerce/merchantInventory.js",
+      "src/pages/[...gallery]/[imageId]/print/[variant].astro",
+      "netlify/edge-functions/smart-404-edge.ts",
+      "netlify/edge-functions/_shared/merchantRouting.generated.js",
+      "netlify.toml",
+      "scripts/build-astro-fast.mjs",
+      "scripts/generate-merchant-products.mjs",
+      "scripts/generate-sitemap-data.mjs",
+      "scripts/assert-merchant-bridge-artifact.mjs",
+      "scripts/lib/merchant-release-inputs.mjs",
+      "scripts/finalize-shared-merchant.mjs",
+      "scripts/validate-full-merchant.mjs",
+      "scripts/shared-product-group.test.mjs",
+      "scripts/audit-merchant-shared-rendering.mjs",
+      "docs/merchant-shared-rendering-baseline-2026-12-07.json",
+      "scripts/prepare-merchant-release.mjs",
+      "scripts/full-merchant-catalog.test.mjs"
+    ]
+  },
+  "applicationOrders": [
+    {
+      "order": "ABC",
+      "cleanMerge": true,
+      "independentReverts": true
+    },
+    {
+      "order": "ACB",
+      "cleanMerge": true,
+      "independentReverts": true
+    },
+    {
+      "order": "BAC",
+      "cleanMerge": true,
+      "independentReverts": true
+    },
+    {
+      "order": "BCA",
+      "cleanMerge": true,
+      "independentReverts": true
+    },
+    {
+      "order": "CAB",
+      "cleanMerge": true,
+      "independentReverts": true
+    },
+    {
+      "order": "CBA",
+      "cleanMerge": true,
+      "independentReverts": true
+    }
+  ],
+  "allSourceBytesMatch": true,
+  "workingIndexUntouched": true,
+  "sourceSha256": "910cc620d0a7cb6ca8651b95eb8b890601dd565a73ce4670c8de7404cd169fd2",
+  "caveat": "Source separation is verified by actual three-way merges and independent reversions. Serving rollback after a permanent redirect still requires the documented query-compatibility bridge."
+}

@@ -22,7 +22,8 @@ export function listCanonicalMerchantArtwork() {
   const records = new Map();
 
   for (const [galleryPath, images] of Object.entries(galleryDataMap || {})) {
-    if (!Array.isArray(images) || ARCHIVE_PATH.test(galleryPath)) continue;
+    if (!Array.isArray(images) || !galleryPath.startsWith('/Galleries/') || ARCHIVE_PATH.test(galleryPath)
+        || /\/(?:Archive|Archives|Archived|Expeditions)(?:\/|$)/i.test(galleryPath)) continue;
     for (const image of images) {
       if (!visible(image)) continue;
       const current = records.get(image.id);

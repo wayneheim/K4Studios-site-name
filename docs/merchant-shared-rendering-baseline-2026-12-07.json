@@ -1,0 +1,542 @@
+{
+  "checkedAt": "2026-12-07T16:29:28.749Z",
+  "scope": "Offline existing-artifact comparisons; no proposed serving implementation.",
+  "productionBaseline": "Wayne confirms the current /print/ feed has been processed successfully by Google and is working in production.",
+  "feed": {
+    "path": "public/google-merchant-feed.xml",
+    "sha256": "5f9676dc89811deaec3dd62ef5a7fdc1ed33f66a9b565894511e1798d8511292",
+    "items": 8108
+  },
+  "currentLocalCatalogOffers": 9153,
+  "candidateDirectory": null,
+  "candidateEquivalenceStatus": "NOT_RUN_NO_RENDERER_IMPLEMENTED",
+  "lanes": {
+    "foundation": 4125,
+    "sketch": 2625,
+    "chronicle": 1252,
+    "legend": 59,
+    "engrained": 47
+  },
+  "missingVariantFiles": 0,
+  "missingArtworkFiles": 0,
+  "variantBytes": 547156597,
+  "uniqueArtworkBytes": 218464990,
+  "distinctArtworkPages": 3173,
+  "schemaPriceMatchesFeed": 8108,
+  "schemaAvailabilityMatchesFeed": 8108,
+  "schemaIdentityMatchesFeed": 8108,
+  "hydrationProductKeyMatches": 8108,
+  "samples": [
+    {
+      "lane": "foundation",
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-11x14-lustre",
+      "artworkPath": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958",
+      "price": "150.00 USD",
+      "sku": "i-22hf958-foundation-11x14-lustre",
+      "sameViewerComponent": true,
+      "sameDirectImagePayload": false,
+      "variantProductKey": "foundation-11x14-lustre",
+      "artworkProductKey": null,
+      "variantSchemaLabels": [
+        "search-images",
+        "artwork-license",
+        "artwork-product",
+        null,
+        null
+      ],
+      "artworkSchemaLabels": [
+        "artwork-license",
+        "sketch-product",
+        null,
+        null
+      ],
+      "variantOfferType": "Offer",
+      "artworkOfferType": "AggregateOffer",
+      "initialVariant": {
+        "visibleTextHash": "2192853abebff2a965b0a64f227d719ed40264ebdcf22f7794e7e36d47b94571",
+        "dollarAmounts": [
+          "$25",
+          "$75",
+          "$150"
+        ],
+        "islandComponents": [
+          "/_astro/ChapterGalleryDirect.D2ayZCzZ.js",
+          "/_astro/ShareDrawer.DFQMktZ5.js"
+        ],
+        "scriptAndStyleAssets": [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.ClGFurI8.js",
+          "/_astro/BaseLayout.astro_astro_type_script_index_2_lang.C4GmAhTe.js",
+          "/_astro/GalleryPreviewStrip.astro_astro_type_script_index_1_lang.CXhfXtU_.js",
+          "/_astro/Getting-Past.CeQ0H86y.css",
+          "/_astro/_id_.BrBimvMF.css",
+          "/_astro/_id_.D48y2Xrh.css",
+          "/_astro/_id_.D4Aaeo7a.css",
+          "/_astro/_id_.DUMQWpYl.css",
+          "/_astro/_id_.DovVRDBp.css",
+          "/_astro/_id_.DuCv362_.css",
+          "/_astro/index.DdbqCy8R.css",
+          "https://fonts.googleapis.com/css2?family=Glegoo&display=swap"
+        ],
+        "visibleHeadingTags": [
+          "h1",
+          "h2",
+          "h3",
+          "h3",
+          "h4",
+          "h4"
+        ],
+        "limitation": "HTML attribute/class heuristic only; stylesheet-computed visibility and hydration require browser checks."
+      },
+      "initialArtwork": {
+        "visibleTextHash": "eb7bac561a4ec9c58d4dcd7040f00f4223b72376cd38814febccc9eb3a72a159",
+        "dollarAmounts": [
+          "$25",
+          "$75",
+          "$150"
+        ],
+        "islandComponents": [
+          "/_astro/ChapterGalleryDirect.D2ayZCzZ.js",
+          "/_astro/ShareDrawer.DFQMktZ5.js"
+        ],
+        "scriptAndStyleAssets": [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.ClGFurI8.js",
+          "/_astro/BaseLayout.astro_astro_type_script_index_2_lang.C4GmAhTe.js",
+          "/_astro/Getting-Past.CeQ0H86y.css",
+          "/_astro/_id_.BrBimvMF.css",
+          "/_astro/_id_.D48y2Xrh.css",
+          "/_astro/_id_.D4Aaeo7a.css",
+          "/_astro/_id_.DUMQWpYl.css",
+          "/_astro/_id_.DovVRDBp.css",
+          "/_astro/_id_.DuCv362_.css",
+          "/_astro/index.DdbqCy8R.css",
+          "https://fonts.googleapis.com/css2?family=Glegoo&display=swap"
+        ],
+        "visibleHeadingTags": [
+          "h1",
+          "h2",
+          "h2",
+          "h3",
+          "h3",
+          "h3",
+          "h4",
+          "h4"
+        ],
+        "limitation": "HTML attribute/class heuristic only; stylesheet-computed visibility and hydration require browser checks."
+      },
+      "differencesRequired": [
+        "canonical/social/WebPage identities",
+        "ImageObject/VisualArtwork offer and identity",
+        "selected Product/Offer schema including SKU/group/size/material/availability/returns/shipping",
+        "Astro serialized initialMerchantProductKey; matching SSR and hydration state",
+        "any actual viewer, visible price, navigation, or share-content differences observed in browser checks"
+      ]
+    },
+    {
+      "lane": "sketch",
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/sketch-5x7-pearl",
+      "artworkPath": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958",
+      "price": "25.00 USD",
+      "sku": "i-22hf958-sketch",
+      "sameViewerComponent": true,
+      "sameDirectImagePayload": false,
+      "variantProductKey": "sketch-5x7-pearl",
+      "artworkProductKey": null,
+      "variantSchemaLabels": [
+        "search-images",
+        "artwork-license",
+        "sketch-product",
+        null,
+        null
+      ],
+      "artworkSchemaLabels": [
+        "artwork-license",
+        "sketch-product",
+        null,
+        null
+      ],
+      "variantOfferType": "Offer",
+      "artworkOfferType": "AggregateOffer",
+      "initialVariant": {
+        "visibleTextHash": "2192853abebff2a965b0a64f227d719ed40264ebdcf22f7794e7e36d47b94571",
+        "dollarAmounts": [
+          "$25",
+          "$75",
+          "$150"
+        ],
+        "islandComponents": [
+          "/_astro/ChapterGalleryDirect.D2ayZCzZ.js",
+          "/_astro/ShareDrawer.DFQMktZ5.js"
+        ],
+        "scriptAndStyleAssets": [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.ClGFurI8.js",
+          "/_astro/BaseLayout.astro_astro_type_script_index_2_lang.C4GmAhTe.js",
+          "/_astro/GalleryPreviewStrip.astro_astro_type_script_index_1_lang.CXhfXtU_.js",
+          "/_astro/Getting-Past.CeQ0H86y.css",
+          "/_astro/_id_.BrBimvMF.css",
+          "/_astro/_id_.D48y2Xrh.css",
+          "/_astro/_id_.D4Aaeo7a.css",
+          "/_astro/_id_.DUMQWpYl.css",
+          "/_astro/_id_.DovVRDBp.css",
+          "/_astro/_id_.DuCv362_.css",
+          "/_astro/index.DdbqCy8R.css",
+          "https://fonts.googleapis.com/css2?family=Glegoo&display=swap"
+        ],
+        "visibleHeadingTags": [
+          "h1",
+          "h2",
+          "h3",
+          "h3",
+          "h4",
+          "h4"
+        ],
+        "limitation": "HTML attribute/class heuristic only; stylesheet-computed visibility and hydration require browser checks."
+      },
+      "initialArtwork": {
+        "visibleTextHash": "eb7bac561a4ec9c58d4dcd7040f00f4223b72376cd38814febccc9eb3a72a159",
+        "dollarAmounts": [
+          "$25",
+          "$75",
+          "$150"
+        ],
+        "islandComponents": [
+          "/_astro/ChapterGalleryDirect.D2ayZCzZ.js",
+          "/_astro/ShareDrawer.DFQMktZ5.js"
+        ],
+        "scriptAndStyleAssets": [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.ClGFurI8.js",
+          "/_astro/BaseLayout.astro_astro_type_script_index_2_lang.C4GmAhTe.js",
+          "/_astro/Getting-Past.CeQ0H86y.css",
+          "/_astro/_id_.BrBimvMF.css",
+          "/_astro/_id_.D48y2Xrh.css",
+          "/_astro/_id_.D4Aaeo7a.css",
+          "/_astro/_id_.DUMQWpYl.css",
+          "/_astro/_id_.DovVRDBp.css",
+          "/_astro/_id_.DuCv362_.css",
+          "/_astro/index.DdbqCy8R.css",
+          "https://fonts.googleapis.com/css2?family=Glegoo&display=swap"
+        ],
+        "visibleHeadingTags": [
+          "h1",
+          "h2",
+          "h2",
+          "h3",
+          "h3",
+          "h3",
+          "h4",
+          "h4"
+        ],
+        "limitation": "HTML attribute/class heuristic only; stylesheet-computed visibility and hydration require browser checks."
+      },
+      "differencesRequired": [
+        "canonical/social/WebPage identities",
+        "ImageObject/VisualArtwork offer and identity",
+        "selected Product/Offer schema including SKU/group/size/material/availability/returns/shipping",
+        "Astro serialized initialMerchantProductKey; matching SSR and hydration state",
+        "any actual viewer, visible price, navigation, or share-content differences observed in browser checks"
+      ]
+    },
+    {
+      "lane": "chronicle",
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7/print/chronicle-11x17-cotton-rag",
+      "artworkPath": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7",
+      "price": "500.00 USD",
+      "sku": "i-2D49wp7-chronicle-11x17-cotton-rag",
+      "sameViewerComponent": true,
+      "sameDirectImagePayload": false,
+      "variantProductKey": "chronicle-11x17-cotton-rag",
+      "artworkProductKey": null,
+      "variantSchemaLabels": [
+        "search-images",
+        "artwork-license",
+        "artwork-product",
+        null,
+        null
+      ],
+      "artworkSchemaLabels": [
+        "artwork-license",
+        "artwork-product",
+        null,
+        null
+      ],
+      "variantOfferType": "Offer",
+      "artworkOfferType": "AggregateOffer",
+      "initialVariant": {
+        "visibleTextHash": "74feed4546e630d59540e61abfac2fabc6c5976362b01a3107dbe47723dad659",
+        "dollarAmounts": [
+          "$500",
+          "$1,100"
+        ],
+        "islandComponents": [
+          "/_astro/ChapterGalleryDirect.D2ayZCzZ.js",
+          "/_astro/ShareDrawer.DFQMktZ5.js"
+        ],
+        "scriptAndStyleAssets": [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.ClGFurI8.js",
+          "/_astro/BaseLayout.astro_astro_type_script_index_2_lang.C4GmAhTe.js",
+          "/_astro/GalleryPreviewStrip.astro_astro_type_script_index_1_lang.CXhfXtU_.js",
+          "/_astro/Getting-Past.CeQ0H86y.css",
+          "/_astro/_id_.BrBimvMF.css",
+          "/_astro/_id_.D48y2Xrh.css",
+          "/_astro/_id_.D4Aaeo7a.css",
+          "/_astro/_id_.DUMQWpYl.css",
+          "/_astro/_id_.DovVRDBp.css",
+          "/_astro/_id_.DuCv362_.css",
+          "/_astro/index.DdbqCy8R.css",
+          "https://fonts.googleapis.com/css2?family=Glegoo&display=swap"
+        ],
+        "visibleHeadingTags": [
+          "h1",
+          "h2",
+          "h3",
+          "h3",
+          "h4"
+        ],
+        "limitation": "HTML attribute/class heuristic only; stylesheet-computed visibility and hydration require browser checks."
+      },
+      "initialArtwork": {
+        "visibleTextHash": "9260660631325e9a0112ee55bb9042e322a4abeaf268cc8288d9c74ebc47b420",
+        "dollarAmounts": [
+          "$500",
+          "$1,100"
+        ],
+        "islandComponents": [
+          "/_astro/ChapterGalleryDirect.D2ayZCzZ.js",
+          "/_astro/ShareDrawer.DFQMktZ5.js"
+        ],
+        "scriptAndStyleAssets": [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.ClGFurI8.js",
+          "/_astro/BaseLayout.astro_astro_type_script_index_2_lang.C4GmAhTe.js",
+          "/_astro/Getting-Past.CeQ0H86y.css",
+          "/_astro/_id_.BrBimvMF.css",
+          "/_astro/_id_.D48y2Xrh.css",
+          "/_astro/_id_.D4Aaeo7a.css",
+          "/_astro/_id_.DUMQWpYl.css",
+          "/_astro/_id_.DovVRDBp.css",
+          "/_astro/_id_.DuCv362_.css",
+          "/_astro/index.DdbqCy8R.css",
+          "https://fonts.googleapis.com/css2?family=Glegoo&display=swap"
+        ],
+        "visibleHeadingTags": [
+          "h1",
+          "h2",
+          "h2",
+          "h3",
+          "h3",
+          "h3",
+          "h4"
+        ],
+        "limitation": "HTML attribute/class heuristic only; stylesheet-computed visibility and hydration require browser checks."
+      },
+      "differencesRequired": [
+        "canonical/social/WebPage identities",
+        "ImageObject/VisualArtwork offer and identity",
+        "selected Product/Offer schema including SKU/group/size/material/availability/returns/shipping",
+        "Astro serialized initialMerchantProductKey; matching SSR and hydration state",
+        "any actual viewer, visible price, navigation, or share-content differences observed in browser checks"
+      ]
+    },
+    {
+      "lane": "legend",
+      "route": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/legend-30x40-cotton-rag",
+      "artworkPath": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C",
+      "price": "3800.00 USD",
+      "sku": "i-3R8rc7C-legend-30x40-cotton-rag",
+      "sameViewerComponent": true,
+      "sameDirectImagePayload": false,
+      "variantProductKey": "legend-30x40-cotton-rag",
+      "artworkProductKey": null,
+      "variantSchemaLabels": [
+        "search-images",
+        "artwork-license",
+        "artwork-product",
+        null,
+        null
+      ],
+      "artworkSchemaLabels": [
+        "artwork-license",
+        "artwork-product",
+        null,
+        null
+      ],
+      "variantOfferType": "Offer",
+      "artworkOfferType": "AggregateOffer",
+      "initialVariant": {
+        "visibleTextHash": "4bed9d6fc2c5739e4be39744f4dd378ffd3acd2768ad695429df75ff8b150a1b",
+        "dollarAmounts": [
+          "$500",
+          "$1,100",
+          "$1,500",
+          "$3,800",
+          "$5,000"
+        ],
+        "islandComponents": [
+          "/_astro/ChapterGalleryDirect.D2ayZCzZ.js",
+          "/_astro/ShareDrawer.DFQMktZ5.js"
+        ],
+        "scriptAndStyleAssets": [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.ClGFurI8.js",
+          "/_astro/BaseLayout.astro_astro_type_script_index_2_lang.C4GmAhTe.js",
+          "/_astro/GalleryPreviewStrip.astro_astro_type_script_index_1_lang.CXhfXtU_.js",
+          "/_astro/Getting-Past.CeQ0H86y.css",
+          "/_astro/_id_.BrBimvMF.css",
+          "/_astro/_id_.D48y2Xrh.css",
+          "/_astro/_id_.D4Aaeo7a.css",
+          "/_astro/_id_.DUMQWpYl.css",
+          "/_astro/_id_.DovVRDBp.css",
+          "/_astro/_id_.DuCv362_.css",
+          "/_astro/index.DdbqCy8R.css",
+          "https://fonts.googleapis.com/css2?family=Glegoo&display=swap"
+        ],
+        "visibleHeadingTags": [
+          "h1",
+          "h2",
+          "h3",
+          "h3",
+          "h4",
+          "h4"
+        ],
+        "limitation": "HTML attribute/class heuristic only; stylesheet-computed visibility and hydration require browser checks."
+      },
+      "initialArtwork": {
+        "visibleTextHash": "be2f8b07f5bd3822fb72c74a898854b8a4480beb7e5fb4c251ea490dc82e4345",
+        "dollarAmounts": [
+          "$500",
+          "$1,100",
+          "$1,500",
+          "$3,800",
+          "$5,000"
+        ],
+        "islandComponents": [
+          "/_astro/ChapterGalleryDirect.D2ayZCzZ.js",
+          "/_astro/ShareDrawer.DFQMktZ5.js"
+        ],
+        "scriptAndStyleAssets": [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.ClGFurI8.js",
+          "/_astro/BaseLayout.astro_astro_type_script_index_2_lang.C4GmAhTe.js",
+          "/_astro/Getting-Past.CeQ0H86y.css",
+          "/_astro/_id_.BrBimvMF.css",
+          "/_astro/_id_.D48y2Xrh.css",
+          "/_astro/_id_.D4Aaeo7a.css",
+          "/_astro/_id_.DUMQWpYl.css",
+          "/_astro/_id_.DovVRDBp.css",
+          "/_astro/_id_.DuCv362_.css",
+          "/_astro/index.DdbqCy8R.css",
+          "https://fonts.googleapis.com/css2?family=Glegoo&display=swap"
+        ],
+        "visibleHeadingTags": [
+          "h1",
+          "h2",
+          "h2",
+          "h3",
+          "h3",
+          "h3",
+          "h4",
+          "h4"
+        ],
+        "limitation": "HTML attribute/class heuristic only; stylesheet-computed visibility and hydration require browser checks."
+      },
+      "differencesRequired": [
+        "canonical/social/WebPage identities",
+        "ImageObject/VisualArtwork offer and identity",
+        "selected Product/Offer schema including SKU/group/size/material/availability/returns/shipping",
+        "Astro serialized initialMerchantProductKey; matching SSR and hydration state",
+        "any actual viewer, visible price, navigation, or share-content differences observed in browser checks"
+      ]
+    },
+    {
+      "lane": "engrained",
+      "route": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-4cdDwZt/print/engrained-i-4cdDwZt",
+      "artworkPath": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-4cdDwZt",
+      "price": "1100.00 USD",
+      "sku": "i-4cdDwZt-engrained",
+      "sameViewerComponent": true,
+      "sameDirectImagePayload": true,
+      "variantProductKey": "engrained-i-4cdDwZt",
+      "artworkProductKey": null,
+      "variantSchemaLabels": [
+        "search-images",
+        "artwork-license",
+        "artwork-product",
+        null,
+        null
+      ],
+      "artworkSchemaLabels": [
+        "artwork-license",
+        null,
+        null
+      ],
+      "variantOfferType": "Offer",
+      "artworkOfferType": "AggregateOffer",
+      "initialVariant": {
+        "visibleTextHash": "4aa0abf18de6dcecf60d0cd60f6fc60eb6d1ef2baaa76457e2d97a25cbc6642f",
+        "dollarAmounts": [],
+        "islandComponents": [
+          "/_astro/ChapterGalleryDirect.D2ayZCzZ.js",
+          "/_astro/ShareDrawer.DFQMktZ5.js"
+        ],
+        "scriptAndStyleAssets": [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.ClGFurI8.js",
+          "/_astro/BaseLayout.astro_astro_type_script_index_2_lang.C4GmAhTe.js",
+          "/_astro/GalleryPreviewStrip.astro_astro_type_script_index_1_lang.CXhfXtU_.js",
+          "/_astro/Getting-Past.CeQ0H86y.css",
+          "/_astro/_id_.BrBimvMF.css",
+          "/_astro/_id_.D48y2Xrh.css",
+          "/_astro/_id_.D4Aaeo7a.css",
+          "/_astro/_id_.DUMQWpYl.css",
+          "/_astro/_id_.DovVRDBp.css",
+          "/_astro/_id_.DuCv362_.css",
+          "/_astro/index.DdbqCy8R.css",
+          "https://fonts.googleapis.com/css2?family=Glegoo&display=swap"
+        ],
+        "visibleHeadingTags": [
+          "h1",
+          "h2",
+          "h2",
+          "h3"
+        ],
+        "limitation": "HTML attribute/class heuristic only; stylesheet-computed visibility and hydration require browser checks."
+      },
+      "initialArtwork": {
+        "visibleTextHash": "e269ca6dec4655f82849cefe991ecb6bb0b0448d02ae255508106581c9d6f7de",
+        "dollarAmounts": [],
+        "islandComponents": [
+          "/_astro/ChapterGalleryDirect.D2ayZCzZ.js",
+          "/_astro/ShareDrawer.DFQMktZ5.js"
+        ],
+        "scriptAndStyleAssets": [
+          "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.ClGFurI8.js",
+          "/_astro/BaseLayout.astro_astro_type_script_index_2_lang.C4GmAhTe.js",
+          "/_astro/Getting-Past.CeQ0H86y.css",
+          "/_astro/_id_.BrBimvMF.css",
+          "/_astro/_id_.D48y2Xrh.css",
+          "/_astro/_id_.D4Aaeo7a.css",
+          "/_astro/_id_.DUMQWpYl.css",
+          "/_astro/_id_.DovVRDBp.css",
+          "/_astro/_id_.DuCv362_.css",
+          "/_astro/index.DdbqCy8R.css",
+          "https://fonts.googleapis.com/css2?family=Glegoo&display=swap"
+        ],
+        "visibleHeadingTags": [
+          "h1",
+          "h2",
+          "h2",
+          "h3"
+        ],
+        "limitation": "HTML attribute/class heuristic only; stylesheet-computed visibility and hydration require browser checks."
+      },
+      "differencesRequired": [
+        "canonical/social/WebPage identities",
+        "ImageObject/VisualArtwork offer and identity",
+        "selected Product/Offer schema including SKU/group/size/material/availability/returns/shipping",
+        "Astro serialized initialMerchantProductKey; matching SSR and hydration state",
+        "any actual viewer, visible price, navigation, or share-content differences observed in browser checks"
+      ]
+    }
+  ],
+  "candidateCompared": 0,
+  "candidateDifferences": 0,
+  "failures": {},
+  "catalogAndArtifactCaveat": "Local output and current source catalog may contain unpublished edits. Differences from the published feed do not establish a production defect. The processed production implementation remains the baseline.",
+  "browserAndHttpCoverage": "Not supplied by this offline comparator: hydration errors, computed visibility, cart behavior, analytics counts, HTTP status/headers, real latency/cache invalidation, and UA parity still require staged browser/runtime tests.",
+  "seconds": 8.9713295
+}

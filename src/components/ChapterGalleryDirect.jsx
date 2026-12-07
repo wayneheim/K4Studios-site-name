@@ -13,6 +13,7 @@ export default function ChapterGalleryDirect({
   galleryPath,
   merchantSketchVariant = false,
   initialMerchantProductKey = null,
+  productGroup = directImagePayload?.productGroup || null,
 }) {
   const directConfig = getDirectChapterConfig(galleryPath);
 
@@ -26,7 +27,14 @@ export default function ChapterGalleryDirect({
       throw new Error(`Missing gallery module loader for ${directConfig.galleryModulePath}`);
     }
 
-    return loader().then((mod) => mod.galleryData || []);
+    return loader().then(async (mod) => {
+      const images=mod.galleryData || [];
+      if(!productGroup)return images;
+      const response=await fetch('/merchant-canonical-paths.json');
+      if(!response.ok)throw Error('Canonical artwork navigation data unavailable');
+      const routes=await response.json();
+      return images.map(image=>({...image,canonicalArtworkPath:routes.canonicalById[image.id] || `${galleryPath}/${image.id}`}));
+    });
   };
 
   return (
@@ -40,6 +48,7 @@ export default function ChapterGalleryDirect({
       initialImageId={initialImageId}
       merchantSketchVariant={merchantSketchVariant}
       initialMerchantProductKey={initialMerchantProductKey}
+      productGroup={productGroup}
     />
   );
 }

@@ -1,0 +1,16 @@
+---
+import { getProofCases } from '../../models.mjs';
+const cases = await getProofCases();
+---
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8" /><meta name="robots" content="noindex" /><title>Local shared chapter proof</title>
+<style>body{font:17px/1.55 system-ui;max-width:1000px;margin:40px auto;padding:0 24px;color:#322920;background:#faf8f3}article{border-top:1px solid #ccc;padding:18px 0}a{color:#85462e}small{display:block}li{margin:7px 0}</style></head>
+<body><h1>Local shared chapter proof</h1><p>Local prototype only. The production feed and production variant pages have not been replaced.</p>
+{cases.filter(proof => !proof.expeditionSlug).map(proof => <article><h2>{proof.lane}: {proof.image.title}</h2>
+  <small>{proof.fixture || 'Current authoritative offers'}</small><ul>
+    <li><a href={proof.route}>Ordinary entry — no print selected</a></li>
+    {proof.group.offers.map(offer => <li><a href={proof.route + '?print=' + encodeURIComponent(offer.productKey) + '&utm_source=local-proof'}>{offer.seriesLabel} · {offer.size} · {offer.finish} · ${offer.price} · {offer.availability}</a></li>)}
+    <li><a href={proof.route + '?print=retired-product&utm_source=local-proof'}>Retired/unknown print selection</a></li>
+  </ul></article>)}
+<article><h2>Expedition regression</h2><p>Existing storefront only; no Expedition Merchant offers.</p>
+<a href={cases.find(proof => proof.lane === 'expedition').galleryPath}>Open the unchanged Expedition gallery and cart</a></article>
+</body></html>
