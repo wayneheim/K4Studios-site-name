@@ -1,13 +1,17 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {createRequire} from 'node:module';
 import {build} from 'esbuild';
 import dotenv from 'dotenv';
-import converter from '../netlify/lib/expedition-converter.cjs';
-import scrapeParser from '../netlify/lib/photo-shoot-26-api.cjs';
 import {mapLimited} from './lib/map-limited.mjs';
 
 export async function generateExpeditionSnapshots(root=process.cwd()) {
+  // Astro's config module runner must leave these CommonJS helpers to Node.
+  // Resolving from the explicit checkout also works when Vite bundles config.
+  const require=createRequire(path.join(root,'package.json'));
+  const converter=require('./netlify/lib/expedition-converter.cjs');
+  const scrapeParser=require('./netlify/lib/photo-shoot-26-api.cjs');
   const localFile=path.join(root,'.env.local');
   const key=process.env.SMUGMUG_API_KEY || (fs.existsSync(localFile)?dotenv.parse(fs.readFileSync(localFile)).SMUGMUG_API_KEY:'');
   if(!key)throw Error('A SmugMug build key is required to refresh static Expedition galleries.');

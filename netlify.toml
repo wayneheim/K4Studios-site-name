@@ -886,6 +886,11 @@ force = true
 [build]
   command = "npm run build && node scripts/purge-cloudflare.js"
 
+# Non-secret cart endpoint is required when validating the same build in previews.
+[build.environment]
+  K4_MERCHANT_ARCHITECTURE = "shared"
+  PUBLIC_K4_COMMERCE_API_BASE = "https://k4-commerce-live.wayneheim.workers.dev"
+
 # Public service address, compiled into the cart; contains no credentials.
 [context.production.environment]
   K4_MERCHANT_ARCHITECTURE = "shared"
