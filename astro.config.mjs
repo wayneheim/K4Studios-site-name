@@ -7,6 +7,7 @@ import { generateCollectionStaticViews } from './scripts/generate-collection-sta
 import { generateExpeditionSnapshots } from './scripts/generate-expedition-snapshots.mjs';
 import fs from 'node:fs';
 import { loadEnv } from 'vite';
+import {detectBuildResources} from './scripts/lib/build-resources.mjs';
 
 // Exclude admin pages from production build
 const isProduction = process.env.NODE_ENV === 'production' || process.argv.includes('build');
@@ -19,7 +20,7 @@ if (isProduction) await generateCollectionStaticViews();
 if (isProduction) await generateExpeditionSnapshots();
 const excludePatterns = isProduction ? ['src/pages/admin/**/*'] : [];
 const SMUGMUG_ASSET_ORIGIN = ['https://photos', 'smugmug', 'com'].join('.');
-const buildConcurrency = Number.parseInt(process.env.ASTRO_BUILD_CONCURRENCY || '', 10);
+const buildConcurrency = detectBuildResources().astroConcurrency;
 // Git-ignored build snapshots still get watched by Vite. On Windows, watching
 // hundreds of thousands of temporary files can starve module loading for minutes.
 const devWatchIgnored = [

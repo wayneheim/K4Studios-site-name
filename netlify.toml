@@ -899,4 +899,4 @@ force = true
 # Local/utility build context for prebuilt deploy workflows.
 # Does NOT affect production builds unless you explicitly run with this context.
 [context.branch-deploy]
-  command = "npm run build:fast"
+  command = "npm run build"

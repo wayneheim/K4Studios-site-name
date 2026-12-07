@@ -1,5 +1,5 @@
-// Opt-in local benchmark implementation. The production build still uses the
-// original sanitizer. Both share the exact transformation and exclusion rules.
+// Canonical complete-build sanitizer. The reference implementation retains
+// the shared transformation and exclusion rules for comparison and rollback.
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { createRequire } from 'node:module';
