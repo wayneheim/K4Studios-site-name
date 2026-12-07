@@ -5,6 +5,7 @@ import {build} from 'esbuild';
 import dotenv from 'dotenv';
 import converter from '../netlify/lib/expedition-converter.cjs';
 import scrapeParser from '../netlify/lib/photo-shoot-26-api.cjs';
+import {mapLimited} from './lib/map-limited.mjs';
 
 export async function generateExpeditionSnapshots(root=process.cwd()) {
   const localFile=path.join(root,'.env.local');
@@ -19,24 +20,22 @@ export async function generateExpeditionSnapshots(root=process.cwd()) {
   try {
     process.env.SMUGMUG_API_KEY=key;
     console.warn=()=>{}; // Upstream URLs may contain an API key; keep them out of logs.
-    for(const expedition of expeditions){
+    const results=await mapLimited(expeditions,2,async expedition=>{
       if(expedition.refreshIntegration==='pending'){
         // Interim, explicitly selected by Wayne: converted galleries use their
         // saved master until refresh registration receives separate approval.
         const records=scrapeParser.parseGalleryData(fs.readFileSync(path.join(root,expedition.sourceDataset),'utf8'))
           .filter(image=>image.id.toLowerCase()!=='i-k4studios');
-        galleries[expedition.slug]=converter.sourceSnapshot(records,expedition,saved.galleries[expedition.slug]?.images||[]);
-        pages[expedition.slug]=Math.max(1,Math.ceil(records.length/24));
-        continue;
+        return {slug:expedition.slug,gallery:converter.sourceSnapshot(records,expedition,saved.galleries[expedition.slug]?.images||[]),pageCount:Math.max(1,Math.ceil(records.length/24))};
       }
       const options={nickname:'wayne-heim',galleryPath:new URL(expedition.galleryUrl).pathname,pageSize:100,includePrices:false};
       const first=await getPublicSmugMugGalleryPage({...options,page:1});
       const images=[...first.images];
       for(let page=2;page<=first.pageCount;page++) images.push(...(await getPublicSmugMugGalleryPage({...options,page})).images);
       if(images.length!==first.total || new Set(images.map(image=>image.key)).size!==images.length)throw Error('Gallery snapshot is incomplete.');
-      galleries[expedition.slug]={name:first.name,webUrl:first.webUrl,total:first.total,images,prices:[]};
-      pages[expedition.slug]=Math.max(1,Math.ceil(images.length/24));
-    }
+      return {slug:expedition.slug,gallery:{name:first.name,webUrl:first.webUrl,total:first.total,images,prices:[]},pageCount:Math.max(1,Math.ceil(images.length/24))};
+    });
+    for(const result of results){galleries[result.slug]=result.gallery;pages[result.slug]=result.pageCount;}
   }catch{throw Error('Static Expedition refresh failed; no partial snapshot was written.');}
   finally{console.warn=previousWarn;if(previousKey===undefined)delete process.env.SMUGMUG_API_KEY;else process.env.SMUGMUG_API_KEY=previousKey;}
   const output={generatedAt:new Date().toISOString(),galleries};
