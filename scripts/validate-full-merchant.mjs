@@ -9,6 +9,7 @@ import {resolvePrintSelection,selectedCartItem} from '../src/lib/commerce/shared
 import {legacyMerchantTarget} from '../src/lib/commerce/merchantRedirects.mjs';
 import {buildCartItem} from '../src/data/commerce/catalog.js';
 import {assertMerchantFeedIntegrity} from './lib/merchant-feed-integrity.mjs';
+import {fingerprintMerchantChapters} from './lib/merchant-output-fingerprint.mjs';
 const parser=new XMLParser({ignoreAttributes:false,parseTagValue:false});
 const attributes=text=>Object.fromEntries(parseFragment('<i '+text+'></i>').childNodes[0].attrs.map(attr=>[attr.name,attr.value]));
 function revive(value) {
@@ -114,6 +115,7 @@ export function validateFullMerchant({root=process.cwd(),baselineFile=path.join(
   }
   const report={checkedAt:new Date().toISOString(),passed:true,mode:'shared',publishedFeedOffers:items.length,
     eligibleValidated,inStock,outOfStock,canonicalGroups:compiled.size,canonicalHtmlBytes:totalBytes,
+    commercialHtmlSha256:fingerprintMerchantChapters(compiled),
     ...feedIntegrity,expeditionOffers:0,archiveOffers:0,
     printRedirectsValidated:catalog.legacyPaths.size,redirectRules:rules.length,legacySketchRedirectsValidated:legacy.length,
     sitemapsValidated:sitemaps.length,seconds:(performance.now()-started)/1000,

@@ -888,6 +888,7 @@ force = true
 
 # Non-secret cart endpoint is required when validating the same build in previews.
 [build.environment]
+  NODE_VERSION = "24.11.0"
   K4_MERCHANT_ARCHITECTURE = "shared"
   PUBLIC_K4_COMMERCE_API_BASE = "https://k4-commerce-live.wayneheim.workers.dev"
 
