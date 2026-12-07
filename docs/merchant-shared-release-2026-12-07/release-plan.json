@@ -1,6 +1,6 @@
 {
   "preparedAt": "2026-12-07T19:19:29.690Z",
-  "status": "Validated; production publication follows source archival",
+  "status": "Published and production verified",
   "siteId": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
   "knownGood": {
     "tag": "merchant-known-good-2026-12-07",
@@ -135,5 +135,11 @@
       }
     ],
     "other": "Existing transactional/API functions and Expedition live freshness/photo delivery preserved. No new schedule, SSR route, function-first loader or public short-TTL data."
+  },
+  "production": {
+    "deploy": "6b1706ed2d053fe0de51f383",
+    "publishedAt": "2026-12-07T19:21:04.623Z",
+    "sourceCommit": "ea08c65fd100eb35136b0d1b57fe0daf4b2a735e",
+    "evidence": "production-release.json"
   }
 }
