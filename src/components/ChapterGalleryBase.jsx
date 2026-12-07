@@ -1,4 +1,3 @@
-
 function getSisterGalleryPath(path) {
   const normalizedPath = (path || '').replace(/\/+$/, '');
   const specialCaseSwaps = [];
@@ -2954,6 +2953,7 @@ export default function ChapterGalleryBase({
             onClose={() => setShowPricingModal(false)}
             image={galleryData[currentIndex]}
             trackEvent={track}
+            initialProductKey={selectedMerchantProductKey}
           />
         </Suspense>
       )}
@@ -2966,6 +2966,7 @@ export default function ChapterGalleryBase({
             onClose={() => setShowSeriesOrderModal(false)}
             image={galleryData[currentIndex]}
             trackEvent={track}
+            initialProductKey={selectedMerchantProductKey}
           />
         </Suspense>
       )}
@@ -3031,4 +3032,3 @@ Limited to numbered editions of 5 (+1 Artist Proof), Engrained pieces arrive rea
     </div>
   );
 }
-

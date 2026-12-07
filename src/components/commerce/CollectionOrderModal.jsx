@@ -1,3 +1,4 @@
+import MerchantSelectedPrint from './MerchantSelectedPrint.jsx';
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { ChevronDown, ChevronUp, CircleX, Info, Minus, Plus, ShoppingBag, Trash2 } from "lucide-react";
@@ -116,6 +117,7 @@ export default function CollectionOrderModal({
   engrainedPrimary = false,
   paperAlternative = null,
   paperAlternativeLoading = false,
+  initialProductKey = null,
 }) {
   const [cart, setCart] = useState(() => loadCart());
   const [view, setView] = useState("products");
@@ -251,6 +253,11 @@ export default function CollectionOrderModal({
                 <p className="mt-2 text-sm leading-relaxed text-stone-600">Choose the scale and edition structure that best fits the work and the room where it will live.</p>
               </div>
             </div>
+
+            {!loading && initialProductKey && <MerchantSelectedPrint
+              initialProductKey={initialProductKey} displaySeries={displaySeries} excludeSizes={excludeSizes}
+              editionStates={editionStates} engrainedProduct={engrainedProduct} productQuantities={productQuantities}
+              setProductQuantity={setProductQuantity} onAdd={saveProduct} />}
 
             {loading ? (
               <p className="py-12 text-center text-sm text-stone-500">Loading current print options…</p>
