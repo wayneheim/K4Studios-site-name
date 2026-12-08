@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-12-08T17:07:55.714Z",
+  "origin": "https://www.k4studios.com",
+  "passed": true,
+  "validated": 12,
+  "failures": [],
+  "policy": "Direct current canonical targets, including canonical shared-image and Engrained family aliases; matching query selection and attribution; explicit 410 for removed artworks."
+}

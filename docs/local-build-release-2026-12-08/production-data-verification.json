@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-08T17:09:33.763Z",
+  "passed": true,
+  "productionDeploy": "6b183890ac81cdaba11c443a",
+  "autoPublishingEnabled": true,
+  "hostedBuildsTriggered": 0,
+  "results": [
+    {
+      "path": "google-merchant-feed.xml",
+      "sha256": "0b26b90987bf86df7f96fbd4d884f33f37ae1caff61531e9d8e5209cfd3c8cd1",
+      "matchesLocalBuild": true,
+      "cache": "DYNAMIC",
+      "age": "0"
+    },
+    {
+      "path": "pricingConfig.json",
+      "sha256": "9b50dec95af72ff119d708284a6343a7ad435fad1eab27594e7702caed7eeae5",
+      "matchesLocalBuild": true,
+      "cache": "MISS",
+      "age": null
+    },
+    {
+      "path": "data/seriesRegistry.json",
+      "sha256": "d34706a8bc101c3bfa9faf1b4c96553c004e928e4ecbb3672fb87882ee403935",
+      "matchesLocalBuild": true,
+      "cache": "BYPASS",
+      "age": null
+    },
+    {
+      "path": "data/engrainedData.json",
+      "sha256": "0418bbf7674b34cb5a24848e73dc2c87bc6aee068caa74184fb1755de73095f2",
+      "matchesLocalBuild": true,
+      "cache": "BYPASS",
+      "age": null
+    },
+    {
+      "path": "merchant-canonical-paths.json",
+      "sha256": "6886de91bea4c21da5e77c9d54b2ddbe5da4380488ced1be08e806cd911dae87",
+      "matchesLocalBuild": true,
+      "cache": "MISS",
+      "age": null
+    },
+    {
+      "path": "imageIdMap.json",
+      "sha256": "4259a0fdbf35e8db6538e0176d81e3d98a07124a5a2e0df4c717c8ef192fc3a1",
+      "matchesLocalBuild": true,
+      "cache": "MISS",
+      "age": null
+    },
+    {
+      "path": "image-delivery-catalog.json",
+      "sha256": "87916f1b6b2d0e0aab895248f017c4719704cefaea1db15a6829f652f23e6580",
+      "matchesLocalBuild": true,
+      "cache": "MISS",
+      "age": null
+    },
+    {
+      "path": "carouselPools.json",
+      "sha256": "1c9c8411251fbcbba1b2d9ba92a245fe79dbb396a1b92f49d2b4e5de2b49c4a0",
+      "matchesLocalBuild": true,
+      "cache": "MISS",
+      "age": null
+    }
+  ]
+}

@@ -43,5 +43,33 @@
       "expectedDailyInvocations": "0 from active checkout; checkout uses existing Cloudflare commerce Worker"
     },
     "expeditions": "Existing Cloudflare/R2 refresh and existing edge delivery preserved; no new refresh dependencies or schedules."
-  }
+  },
+  "status": "Published and verified on production",
+  "production": {
+    "checkedAt": "2026-12-08T17:07:13.879Z",
+    "id": "6b183890ac81cdaba11c443a",
+    "publishedAt": "2026-12-08T17:07:13.040Z",
+    "url": "https://www.k4studios.com",
+    "previousDeployment": "6b173a05735914380a820954",
+    "autoPublishingRestored": true,
+    "remoteBuild": false,
+    "sourceCommit": "6b77f8f2e55b3addf4480c7f6743e5d6aaff15f5"
+  },
+  "manualUploadSeconds": 50.6073545,
+  "initialManualUploadSeconds": 169.45549540000002,
+  "uploadedPhysicalFilesVerified": 5382,
+  "functionsVerified": 29,
+  "functionsRuntime": "nodejs24.x",
+  "cachePublication": {
+    "issue": "The first live check detected older Cloudflare copies of merchant-canonical-paths.json, imageIdMap.json and carouselPools.json.",
+    "resolution": "Purged 14 specific public release-data URLs through the existing release cache connection; all eight checked production files now match the local artifact byte-for-byte.",
+    "futureCommand": "npm run deploy:prebuilt now clears the public release-data cache after successful upload.",
+    "cachePoliciesChanged": false,
+    "newInvocationsOrSchedules": false
+  },
+  "rollback": {
+    "deployment": "6b173a05735914380a820954",
+    "procedure": "Restore the previous complete Netlify deployment, including its website/functions/feed, then run node scripts/purge-carousel-pool-cache.mjs --release-data and verify public data. The previous deployment contains the pre-reorganization catalog snapshot."
+  },
+  "exclusions": "Cloudflare worker source was pushed as part of the requested repository backup but no Cloudflare Worker was deployed. Later concurrent ExpeditionGalleryPage.astro edits and checkout-alert verification notes were left untouched."
 }

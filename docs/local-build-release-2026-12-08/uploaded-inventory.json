@@ -1,0 +1,134 @@
+{
+  "checkedAt": "2026-12-08T17:06:29.571Z",
+  "passed": true,
+  "deployId": "6b183890ac81cdaba11c443a",
+  "origin": "https://6b183890ac81cdaba11c443a--k4studios.netlify.app",
+  "filesVerified": 5382,
+  "bytesVerified": 504461554,
+  "configurationFiles": [
+    "/.assetsignore deployment control file",
+    "/_headers deployment control file",
+    "/_redirects deployment control file"
+  ],
+  "functions": [
+    {
+      "name": "checkShowExists",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "contentClassificationRegistry",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "copyrightPackage",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "copyrightRegistry",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "createExpedition",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "deleteShowData",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "editionState",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "engrainedData",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "image-like",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "importGalleryItems",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "order-email",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "pdf-download",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "photoShootScraper",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "photoShootScraperApi",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "pricingConfig",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "purgeGalleryCache",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "saveGalleryBackup",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "saveShowData",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "seriesRegistry",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "share-notify",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "smart-404-lookup",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "smart-404",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "updateArchive",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "updateGalleryItem",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "updateGalleryOrder",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "updateThemes",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "uploadToR2",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "visualIndex",
+      "runtime": "nodejs24.x"
+    },
+    {
+      "name": "ssr",
+      "runtime": "nodejs24.x"
+    }
+  ],
+  "schedules": [],
+  "previousStillPublished": true,
+  "remoteBuild": null
+}
