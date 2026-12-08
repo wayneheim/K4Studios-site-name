@@ -23,4 +23,6 @@ test('refresh changes image identity, chapter link and image metadata together w
  const result=refreshPromotionalSource(source,original,replacement);
  assert.ok(!result.includes('i-old'));assert.ok(result.includes('/Galleries/Test/i-new'));assert.ok(result.includes('/img/i-new/l.jpg'));
  assert.ok(result.includes("alt:'i-new alt'"));assert.ok(result.includes('alt="i-new alt"'));assert.ok(result.includes('<p>Preserve authored prose.</p>'));
+ const json=JSON.parse(refreshPromotionalSource('{"hero":{"id":"i-old","src":"/img/i-old/l.jpg","alt":"Old description","title":"Old title"}}',original,replacement));
+ assert.equal(json.hero.alt,'i-new alt');assert.equal(json.hero.title,'i-new title');
 });

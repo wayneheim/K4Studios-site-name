@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-12-08T17:02:53.317Z",
+  "origin": "https://6b1836988fb4a086ae44cd13--k4studios.netlify.app",
+  "passed": true,
+  "validated": 267,
+  "failures": [],
+  "policy": "Direct current canonical targets, including canonical shared-image and Engrained family aliases; matching query selection and attribution; explicit 410 for removed artworks."
+}

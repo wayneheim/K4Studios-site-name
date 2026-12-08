@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-12-08T17:01:09.078Z",
+  "origin": "https://6b1836988fb4a086ae44cd13--k4studios.netlify.app",
+  "passed": true,
+  "results": [
+    {
+      "series": "foundation",
+      "offerId": "i-22hf958-foundation-11x14-lustre",
+      "productKey": "foundation-11x14-lustre",
+      "imageId": "i-22hf958",
+      "price": 150,
+      "realPhotoLoaded": true,
+      "cartMatched": true,
+      "attributionPreserved": true
+    },
+    {
+      "series": "chronicle",
+      "offerId": "i-2D49wp7-chronicle-11x17-cotton-rag",
+      "productKey": "chronicle-11x17-cotton-rag",
+      "imageId": "i-2D49wp7",
+      "price": 500,
+      "realPhotoLoaded": true,
+      "cartMatched": true,
+      "attributionPreserved": true
+    },
+    {
+      "series": "legend",
+      "offerId": "i-3R8rc7C-legend-30x40-cotton-rag",
+      "productKey": "legend-30x40-cotton-rag",
+      "imageId": "i-3R8rc7C",
+      "price": 3800,
+      "realPhotoLoaded": true,
+      "cartMatched": true,
+      "attributionPreserved": true
+    },
+    {
+      "series": "engrained",
+      "offerId": "i-4cdDwZt-engrained",
+      "productKey": "engrained-i-4cdDwZt",
+      "imageId": "i-4cdDwZt",
+      "price": 1100,
+      "realPhotoLoaded": true,
+      "cartMatched": true,
+      "attributionPreserved": true
+    },
+    {
+      "route": "/One-Image-Movie",
+      "realPhotoLoaded": true
+    },
+    {
+      "route": "/authentic-cowboy-life",
+      "realPhotoLoaded": true
+    },
+    {
+      "route": "/Western-Fine-Art",
+      "realPhotoLoaded": true
+    },
+    {
+      "route": "/Other/Expeditions/echoes-of-the-west-2026",
+      "realPhotoLoaded": true
+    }
+  ]
+}

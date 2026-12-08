@@ -14,8 +14,8 @@ export function refreshPromotionalSource(source,original,replacement){
  const quote=(value,q)=>String(value||'').replaceAll('\\','\\\\').replaceAll(q,'\\'+q).replaceAll('\n','\\n').replaceAll('\r','');
  // Keep an image object's own descriptive fields synchronized with its new ID.
  source=source.replace(new RegExp('\\{[^{}]{0,2500}'+id+'[^{}]{0,2500}\\}','g'),block=>{
-  if(!new RegExp('(?:id|src|href)\\s*:\\s*[^,;]*'+id).test(block))return block;
-  for(const key of ['alt','title'])block=block.replace(new RegExp('(\\b'+key+'\\s*:\\s*)(["\'])(?:\\\\.|(?!\\2)[^\\\\])*?\\2','g'),(_,prefix,q)=>prefix+q+quote(newImage[key]||newImage.title,q)+q);
+  if(!new RegExp('(?:id|src|href)["\']?\\s*:\\s*[^,;]*'+id).test(block))return block;
+  for(const key of ['alt','title'])block=block.replace(new RegExp('(\\b'+key+'["\']?\\s*:\\s*)(["\'])(?:\\\\.|(?!\\2)[^\\\\])*?\\2','g'),(_,prefix,q)=>prefix+q+quote(newImage[key]||newImage.title,q)+q);
   return block;
  });
  source=source.replace(/<img\b[^>]*>/gs,tag=>{

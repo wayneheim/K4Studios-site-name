@@ -3,9 +3,9 @@
   "gitBuildPolicy": "All pushes in this release use [skip ci] and [skip netlify]. No tags pushed. No hosted build.",
   "completeBuild": "npm run build: all original 24 stages plus pre-render route history and promotional refresh; final guard also validates rendered promotional eligibility.",
   "benchmark": {
-    "localSeconds": 130.4816744,
-    "pipelineSeconds": 129.3512551,
-    "note": "Rendered promotional audit also ran separately after the timed build and passed; it has now been incorporated into the normal final guard."
+    "localSeconds": 134.0101373,
+    "pipelineSeconds": 132.9537399,
+    "note": "All 26 complete-pipeline stages passed, including the permanent rendered promotional audit inside the final guard."
   },
   "rollbackDeploy": "6b173a05735914380a820954",
   "merchant": {
@@ -35,7 +35,7 @@
         "/admin/print/certificate/:certificateid"
       ],
       "cache": "Existing source/platform defaults unchanged; live admin APIs retained.",
-      "dailyBudget": "Existing Wayne-only lane. Last measured 24-hour window recorded Dec 7: zero administrative markers; not a claim for uninstrumented history."
+      "dailyBudget": "0 administrative markers observed across 29 existing functions in the 24-hour window ending 2026-12-08T16:56:48.959Z; SSR log pagination was capped, so this is an observation rather than a complete invocation count or a configured limit."
     },
     "legacyQuote": {
       "route": "/api/cart/quote",

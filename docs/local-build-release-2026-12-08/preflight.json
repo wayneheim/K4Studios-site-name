@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-08T16:50:30.107Z",
+  "checkedAt": "2026-12-08T17:03:22.853Z",
   "passed": true,
-  "pipelineSeconds": 129.3512551,
+  "pipelineSeconds": 132.9537399,
   "completedStages": 26,
   "htmlPages": 4627,
   "totalFiles": 5179,
-  "totalBytes": 487339900,
+  "totalBytes": 487349276,
   "requiredOutputs": [
     "google-merchant-feed.xml",
     "product-sitemap.xml",
@@ -996,7 +996,7 @@
     ]
   },
   "merchant": {
-    "checkedAt": "2026-12-08T16:50:07.574Z",
+    "checkedAt": "2026-12-08T17:02:17.945Z",
     "passed": true,
     "mode": "shared",
     "publishedFeedOffers": 8104,
@@ -1016,11 +1016,11 @@
     "redirectRules": 179,
     "legacySketchRedirectsValidated": 3088,
     "sitemapsValidated": 24,
-    "seconds": 7.2163773,
+    "seconds": 7.2752793,
     "coverage": "Every eligible variant checked against actual initial HTML, serialized hydration selection, structured data, URL resolution and actual cart builder. Browser hydration/analytics have separate representative checks."
   },
   "ssr": {
-    "generatedAt": "2026-12-08T16:49:31.358Z",
+    "generatedAt": "2026-12-08T17:01:41.542Z",
     "paths": [
       "/admin/GalleryDataSwapper",
       "/admin/gallerydataswapper",

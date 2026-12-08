@@ -5,7 +5,7 @@ import {isPromotionalImage} from '../src/utils/promotionalImages.mjs';
 import {choosePromotionalReplacement,refreshPromotionalSource} from './lib/promotional-refresh.mjs';
 const {galleryDataMap}=await import(pathToFileURL(path.resolve('src/data/galleryMaps/MasterGalleryData.mjs')));
 const records=[];
-for(const galleryPath of Object.keys(galleryDataMap).filter(p=>p.startsWith('/Galleries/'))){
+for(const galleryPath of Object.keys(galleryDataMap).filter(p=>p.startsWith('/Galleries/')||p.startsWith('/Other/K4-Select-Series/'))){
  const file=path.join('src/data',galleryPath+'.mjs');
  if(!fs.existsSync(file))continue;
  const module=await import(pathToFileURL(path.resolve(file)));

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T16:50:07.574Z",
+  "checkedAt": "2026-12-08T17:02:17.945Z",
   "passed": true,
   "mode": "shared",
   "publishedFeedOffers": 8104,
@@ -19,6 +19,6 @@
   "redirectRules": 179,
   "legacySketchRedirectsValidated": 3088,
   "sitemapsValidated": 24,
-  "seconds": 7.2163773,
+  "seconds": 7.2752793,
   "coverage": "Every eligible variant checked against actual initial HTML, serialized hydration selection, structured data, URL resolution and actual cart builder. Browser hydration/analytics have separate representative checks."
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T16:50:49.513Z",
+  "checkedAt": "2026-12-08T17:03:41.557Z",
   "directory": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\dist",
   "sources": [
     {
@@ -19,7 +19,7 @@
       "assets": 404
     }
   ],
-  "addedCount": 205,
+  "addedCount": 206,
   "added": [
     {
       "path": "/_astro/artworksearch.d_9n58hy.js",
@@ -62,29 +62,14 @@
       "bytes": 1408
     },
     {
-      "path": "/_astro/chapter-cowboybw.d46xnyyw.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1412
-    },
-    {
       "path": "/_astro/chapter-civilwarcolor.bn72t8wf.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 1394
     },
     {
-      "path": "/_astro/chapter-cowboycolor.cpoumc5e.js",
+      "path": "/_astro/chapter-cowboybw.d46xnyyw.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1398
-    },
-    {
-      "path": "/_astro/chapter-landscapes-location-international-newfoundland-traditional.zvqp9ysv.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1431
-    },
-    {
-      "path": "/_astro/chapter-landscapes-location-international-iceland-traditional.cgzl1lva.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1406
+      "bytes": 1412
     },
     {
       "path": "/_astro/chapter-landscapes-location-international-canada-western-traditional.clfhdo5x.js",
@@ -92,34 +77,39 @@
       "bytes": 1441
     },
     {
+      "path": "/_astro/chapter-landscapes-location-international-newfoundland-traditional.zvqp9ysv.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1431
+    },
+    {
+      "path": "/_astro/chapter-cowboycolor.cpoumc5e.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1398
+    },
+    {
+      "path": "/_astro/chapter-landscapes-location-international-iceland-traditional.cgzl1lva.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1406
+    },
+    {
       "path": "/_astro/chapter-engrained-series.d1kqxrti.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 1369
     },
     {
-      "path": "/_astro/chapter-landscapes-location-midwest.cptyxtad.js",
+      "path": "/_astro/chapter-landscapes-location-south.cooqgwuw.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1388
+      "bytes": 1380
     },
     {
-      "path": "/_astro/chapter-landscapes-location-northeast-traditional.rr7gy8lv.js",
+      "path": "/_astro/chapter-landscapes-location-midwest-traditional.uhnbzchp.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1387
+      "bytes": 1358
     },
     {
       "path": "/_astro/chapter-landscapes-location-south-traditional.jckunxe-.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 1360
-    },
-    {
-      "path": "/_astro/chapter-landscapes-location-international-the-faroe-islands-traditional.og_yhytb.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1456
-    },
-    {
-      "path": "/_astro/chapter-landscapes-location-south.cooqgwuw.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1380
     },
     {
       "path": "/_astro/chapter-landscapes-location-international.btel4xtx.js",
@@ -132,14 +122,19 @@
       "bytes": 1396
     },
     {
-      "path": "/_astro/chapter-landscapes-location-midwest-traditional.uhnbzchp.js",
+      "path": "/_astro/chapter-landscapes-location-international-the-faroe-islands-traditional.og_yhytb.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1358
+      "bytes": 1456
     },
     {
-      "path": "/_astro/chapter-landscapes-theme-sunsets-traditional.bteb_qfx.js",
+      "path": "/_astro/chapter-landscapes-location-northeast-traditional.rr7gy8lv.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1359
+      "bytes": 1387
+    },
+    {
+      "path": "/_astro/chapter-landscapes-location-midwest.cptyxtad.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1388
     },
     {
       "path": "/_astro/chapter-landscapes-theme-black-white-traditional.c6g76jwn.js",
@@ -147,9 +142,9 @@
       "bytes": 1391
     },
     {
-      "path": "/_astro/chapter-landscapes-location-west-traditional.cacehj6l.js",
+      "path": "/_astro/chapter-landscapes-theme-color-traditional.cny5c5n9.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1355
+      "bytes": 1359
     },
     {
       "path": "/_astro/chapter-landscapes-location-west.cuvzxuch.js",
@@ -157,19 +152,9 @@
       "bytes": 1376
     },
     {
-      "path": "/_astro/chapter-landscapes-theme-mountains.njt_vvj3.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1397
-    },
-    {
       "path": "/_astro/chapter-landscapes-theme-mountains-traditional.cnrhqvfw.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 1369
-    },
-    {
-      "path": "/_astro/chapter-landscapes-theme-color-traditional.cny5c5n9.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1359
     },
     {
       "path": "/_astro/chapter-landscapes-theme-sunsets.ixeauwif.js",
@@ -177,14 +162,39 @@
       "bytes": 1387
     },
     {
-      "path": "/_astro/chapter-misc-wildlife-traditional.dhyovq9t.js",
+      "path": "/_astro/chapter-landscapes-theme-mountains.njt_vvj3.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1353
+      "bytes": 1397
     },
     {
-      "path": "/_astro/chapter-nativeamericansbw.cbe0ppkm.js",
+      "path": "/_astro/chapter-landscapes-theme-sunsets-traditional.bteb_qfx.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1439
+      "bytes": 1359
+    },
+    {
+      "path": "/_astro/chapter-landscapes-location-west-traditional.cacehj6l.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1355
+    },
+    {
+      "path": "/_astro/chapter-miscportraits.gz_6qfzy.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1381
+    },
+    {
+      "path": "/_astro/chapter-nativeamericanscolor.cl6n_q1e.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1425
+    },
+    {
+      "path": "/_astro/chapter-misc-pets-traditional.dyoflkct.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1333
+    },
+    {
+      "path": "/_astro/chapter-landscapes-theme-water.bumxhylt.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1377
     },
     {
       "path": "/_astro/chapter-misc-reenactments-traditional.bzqypijz.js",
@@ -197,34 +207,19 @@
       "bytes": 1349
     },
     {
-      "path": "/_astro/chapter-nativeamericanscolor.cl6n_q1e.js",
+      "path": "/_astro/chapter-misc-wildlife-traditional.dhyovq9t.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1425
+      "bytes": 1353
     },
     {
-      "path": "/_astro/chapter-miscportraits.gz_6qfzy.js",
+      "path": "/_astro/chapter-nativeamericansbw.cbe0ppkm.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1381
+      "bytes": 1439
     },
     {
-      "path": "/_astro/chapter-landscapes-theme-water.bumxhylt.js",
+      "path": "/_astro/chapter-portraits-reenactors-traditional.cn-ynort.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1377
-    },
-    {
-      "path": "/_astro/chapter-misc-pets-traditional.dyoflkct.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1333
-    },
-    {
-      "path": "/_astro/chapter-transportation-boats-traditional.ccpbpes4.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1344
-    },
-    {
-      "path": "/_astro/chapter-roaring20sbw.cjwh5pxp.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1455
+      "bytes": 1359
     },
     {
       "path": "/_astro/chapter-transportation-cars.zetoikmv.js",
@@ -237,9 +232,9 @@
       "bytes": 1432
     },
     {
-      "path": "/_astro/chapter-portraits-black-white-traditional.cra5ww8v.js",
+      "path": "/_astro/chapter-transportation-cars-traditional.cy25io_0.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1364
+      "bytes": 1339
     },
     {
       "path": "/_astro/chapter-portraits-color-traditional.cvj_v12j.js",
@@ -247,39 +242,19 @@
       "bytes": 1334
     },
     {
-      "path": "/_astro/chapter-portraits-reenactors-traditional.cn-ynort.js",
+      "path": "/_astro/chapter-portraits-black-white-traditional.cra5ww8v.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1359
+      "bytes": 1364
     },
     {
-      "path": "/_astro/chapter-transportation-cars-traditional.cy25io_0.js",
+      "path": "/_astro/chapter-roaring20sbw.cjwh5pxp.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1339
+      "bytes": 1455
     },
     {
-      "path": "/_astro/chapter-transportation-trains-black-white-traditional.0e6u3l7u.js",
+      "path": "/_astro/chapter-transportation-boats-traditional.ccpbpes4.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1367
-    },
-    {
-      "path": "/_astro/chapter-transportation-trains-traditional.dzjojvwm.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1349
-    },
-    {
-      "path": "/_astro/chapter-transportation-planes-traditional.cswys1er.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1349
-    },
-    {
-      "path": "/_astro/chapter-transportation-trains-black-white.dsvcje9b.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1423
-    },
-    {
-      "path": "/_astro/chapter-wwiimachinesbw.bnnqsiy5.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1429
+      "bytes": 1344
     },
     {
       "path": "/_astro/chapter-transportation-trains-color.dev7afcx.js",
@@ -287,9 +262,19 @@
       "bytes": 1391
     },
     {
+      "path": "/_astro/chapter-transportation-trains-black-white-traditional.0e6u3l7u.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1367
+    },
+    {
       "path": "/_astro/chapter-wwiimachinescolor.3uyhufqc.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 1397
+    },
+    {
+      "path": "/_astro/chapter-transportation-trains-traditional.dzjojvwm.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1349
     },
     {
       "path": "/_astro/chapter-transportation-military-traditional.dkpyitic.js",
@@ -297,14 +282,19 @@
       "bytes": 1359
     },
     {
-      "path": "/_astro/chapter-wwiiwarbw.iqdxnljd.js",
+      "path": "/_astro/chapter-transportation-trains-black-white.dsvcje9b.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 1418
+      "bytes": 1423
     },
     {
-      "path": "/_astro/chaptergallerydirect.duk4tw0k.js",
+      "path": "/_astro/chapter-transportation-planes-traditional.cswys1er.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 26833
+      "bytes": 1349
+    },
+    {
+      "path": "/_astro/chapter-wwiimachinesbw.bnnqsiy5.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1429
     },
     {
       "path": "/_astro/chapter-wwiiportraitscolor.bzmduwsu.js",
@@ -312,9 +302,24 @@
       "bytes": 1401
     },
     {
+      "path": "/_astro/chapter-wwiiportraitsbw.cnuihu_s.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1423
+    },
+    {
+      "path": "/_astro/chaptergallerydirect.duk4tw0k.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 26833
+    },
+    {
       "path": "/_astro/chapter-westernnarrativesbw.dllf_uea.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 1432
+    },
+    {
+      "path": "/_astro/chapter-wwiiwarbw.iqdxnljd.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1418
     },
     {
       "path": "/_astro/chapter-westernnarrativescolor.sr_hwctd.js",
@@ -327,11 +332,6 @@
       "bytes": 1377
     },
     {
-      "path": "/_astro/chapter-wwiiportraitsbw.cnuihu_s.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1423
-    },
-    {
       "path": "/_astro/chaptergallerybase.chhbuguc.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 1087743
@@ -342,19 +342,24 @@
       "bytes": 26935
     },
     {
-      "path": "/_astro/color.8gfpn8m7.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 638027
-    },
-    {
       "path": "/_astro/color.cha0h825.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 1391655
     },
     {
+      "path": "/_astro/color.8gfpn8m7.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 638027
+    },
+    {
       "path": "/_astro/engrainedordermodal.beqvnkm7.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 2970
+    },
+    {
+      "path": "/_astro/echoes-of-the-west-2026-e.bnonwbkf.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 458571
     },
     {
       "path": "/_astro/gallery-landingheader.cf_cleaq.js",
@@ -387,14 +392,14 @@
       "bytes": 38649
     },
     {
-      "path": "/_astro/gallerydataswapper.cfwdgcis.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 40039
-    },
-    {
       "path": "/_astro/galleryeditorpro.dfxo_xil.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 144858
+    },
+    {
+      "path": "/_astro/gallerydataswapper.cfwdgcis.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 40039
     },
     {
       "path": "/_astro/homecarousel.ojpqe-da.js",
@@ -402,24 +407,24 @@
       "bytes": 4275
     },
     {
-      "path": "/_astro/gallerypreviewstrip.astro_astro_type_script_index_1_lang.bdvobhk0.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 2463
-    },
-    {
       "path": "/_astro/hybridbookcarousel.ea9qc3pk.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 14492
     },
     {
-      "path": "/_astro/imagebar2home.bcvni-sh.js",
+      "path": "/_astro/gallerypreviewstrip.astro_astro_type_script_index_1_lang.bdvobhk0.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 12420
+      "bytes": 2463
     },
     {
       "path": "/_astro/imagebar2.bcj59k6q.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 2101
+    },
+    {
+      "path": "/_astro/imagebar2home.bcvni-sh.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 12420
     },
     {
       "path": "/_astro/imagebar2.v2v9upw_.js",
@@ -432,11 +437,6 @@
       "bytes": 98677
     },
     {
-      "path": "/_astro/landingrightimages.cer0ppwh.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 282
-    },
-    {
       "path": "/_astro/landingrightimages.b_mzgdfd.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 282
@@ -447,9 +447,9 @@
       "bytes": 1506
     },
     {
-      "path": "/_astro/landing-header.dnk2joj1.js",
+      "path": "/_astro/landingrightimages.cer0ppwh.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 465
+      "bytes": 282
     },
     {
       "path": "/_astro/landing-headerhome.0au8znco.js",
@@ -457,14 +457,19 @@
       "bytes": 7631
     },
     {
-      "path": "/_astro/landing-header.qj-amqx6.js",
+      "path": "/_astro/landingrightimages.t7ejwtba.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 5194
+    },
+    {
+      "path": "/_astro/landing-header.dnk2joj1.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 465
     },
     {
-      "path": "/_astro/landingrightimages.t7ejwtba.js",
+      "path": "/_astro/landing-header.qj-amqx6.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 5194
+      "bytes": 465
     },
     {
       "path": "/_astro/mobilestoryimages-size.bgizskj6.js",
@@ -477,9 +482,9 @@
       "bytes": 2725
     },
     {
-      "path": "/_astro/mobilestoryimages.bud_jdqi.js",
+      "path": "/_astro/mobilestoryimages.y0fltncq.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 247
+      "bytes": 2883
     },
     {
       "path": "/_astro/mobilestoryimages.b8taz3ii.js",
@@ -487,14 +492,14 @@
       "bytes": 247
     },
     {
+      "path": "/_astro/mobilestoryimages.bud_jdqi.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 247
+    },
+    {
       "path": "/_astro/na-black-white.b0ccwjbh.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 16835
-    },
-    {
-      "path": "/_astro/mobilestoryimages.y0fltncq.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 2883
     },
     {
       "path": "/_astro/na-color.d9d1c-ae.js",
@@ -517,6 +522,11 @@
       "bytes": 49439
     },
     {
+      "path": "/_astro/pictureshowstorybuilder.dam5vzen.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 61085
+    },
+    {
       "path": "/_astro/rebuiltscrollgrid.dwxww3li.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 16153
@@ -525,11 +535,6 @@
       "path": "/_astro/printselectiongrid.b-cfygyo.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 29898
-    },
-    {
-      "path": "/_astro/pictureshowstorybuilder.dam5vzen.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 61085
     },
     {
       "path": "/_astro/seriesinfopopup.ck75lrcu.js",
@@ -542,9 +547,9 @@
       "bytes": 22484
     },
     {
-      "path": "/_astro/tombstonenav.cnbi_0hz.js",
+      "path": "/_astro/tombstonenav.2hu34ty4.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 386
+      "bytes": 4157
     },
     {
       "path": "/_astro/themebuilder._oantukw.js",
@@ -552,9 +557,9 @@
       "bytes": 40874
     },
     {
-      "path": "/_astro/tombstonenav.2hu34ty4.js",
+      "path": "/_astro/tombstonenav.cnbi_0hz.js",
       "deployId": "6b173a05735914380a820954",
-      "bytes": 4157
+      "bytes": 386
     },
     {
       "path": "/_astro/videobakereditor.bbdvnvzw.js",
@@ -592,14 +597,14 @@
       "bytes": 745
     },
     {
-      "path": "/_astro/imagedelivery.dwaxdpdh.js",
-      "deployId": "6b173a05735914380a820954",
-      "bytes": 1174893
-    },
-    {
       "path": "/_astro/imageproxy.c3omjs0g.js",
       "deployId": "6b173a05735914380a820954",
       "bytes": 518697
+    },
+    {
+      "path": "/_astro/imagedelivery.dwaxdpdh.js",
+      "deployId": "6b173a05735914380a820954",
+      "bytes": 1174893
     },
     {
       "path": "/_astro/index.csrmpnco.css",
@@ -637,14 +642,19 @@
       "bytes": 12680
     },
     {
+      "path": "/_astro/seriesregistrypublic.cs_ruaab.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 560
+    },
+    {
       "path": "/_astro/seriesordermodal.cd411s-g.js",
       "deployId": "6b1706ed2d053fe0de51f383",
       "bytes": 22431
     },
     {
-      "path": "/_astro/seriesregistrypublic.cs_ruaab.js",
+      "path": "/_astro/seriesdefinitions.drcsiyal.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 560
+      "bytes": 5726
     },
     {
       "path": "/_astro/seriesinfopopup.qj-mzj-y.js",
@@ -652,19 +662,14 @@
       "bytes": 4051
     },
     {
-      "path": "/_astro/rebuiltscrollgrid.dpfhfibf.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 15859
-    },
-    {
       "path": "/_astro/seriesavailability.dutoieng.js",
       "deployId": "6b1706ed2d053fe0de51f383",
       "bytes": 6127
     },
     {
-      "path": "/_astro/seriesdefinitions.drcsiyal.js",
+      "path": "/_astro/rebuiltscrollgrid.dpfhfibf.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 5726
+      "bytes": 15859
     },
     {
       "path": "/_astro/pictureshowbase.ck0g6twq.js",
@@ -682,6 +687,11 @@
       "bytes": 99886
     },
     {
+      "path": "/_astro/mastergallerydata.cu9zrpde.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 2818604
+    },
+    {
       "path": "/_astro/painterlymasterdata.xmacyjsc.js",
       "deployId": "6b1706ed2d053fe0de51f383",
       "bytes": 190950
@@ -690,11 +700,6 @@
       "path": "/_astro/merchantoffers.test.cannt92c.js",
       "deployId": "6b1706ed2d053fe0de51f383",
       "bytes": 2610732
-    },
-    {
-      "path": "/_astro/mastergallerydata.cu9zrpde.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 2818604
     },
     {
       "path": "/_astro/galleryinfo.ltnwzutd.js",
@@ -712,14 +717,14 @@
       "bytes": 144858
     },
     {
-      "path": "/_astro/editionpolicy.bcthah4p.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 2837
-    },
-    {
       "path": "/_astro/engrainedordermodal.bnrtge-h.js",
       "deployId": "6b1706ed2d053fe0de51f383",
       "bytes": 2930
+    },
+    {
+      "path": "/_astro/editionpolicy.bcthah4p.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 2837
     },
     {
       "path": "/_astro/contentreview.d44hfoqx.js",
@@ -757,19 +762,9 @@
       "bytes": 272357
     },
     {
-      "path": "/_astro/chapter-wwiimachinescolor.b6vdxvkx.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1397
-    },
-    {
       "path": "/_astro/chapter-wwiiportraitscolor.dp1ubg8u.js",
       "deployId": "6b1706ed2d053fe0de51f383",
       "bytes": 1401
-    },
-    {
-      "path": "/_astro/chapter-wwiiwarcolor.becrxgmf.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1377
     },
     {
       "path": "/_astro/chapter-wwiiwarbw.dye8fupo.js",
@@ -777,14 +772,19 @@
       "bytes": 1418
     },
     {
+      "path": "/_astro/chapter-wwiiwarcolor.becrxgmf.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1377
+    },
+    {
       "path": "/_astro/chapter-wwiiportraitsbw.b0pv86na.js",
       "deployId": "6b1706ed2d053fe0de51f383",
       "bytes": 1423
     },
     {
-      "path": "/_astro/chapter-wwiimachinesbw.dvayaxfd.js",
+      "path": "/_astro/chapter-wwiimachinescolor.b6vdxvkx.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1429
+      "bytes": 1397
     },
     {
       "path": "/_astro/chapter-westernnarrativescolor.iutbe1yi.js",
@@ -792,24 +792,19 @@
       "bytes": 1418
     },
     {
-      "path": "/_astro/chapter-transportation-military-traditional.bpc2otm9.js",
+      "path": "/_astro/chapter-wwiimachinesbw.dvayaxfd.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1359
+      "bytes": 1429
+    },
+    {
+      "path": "/_astro/chapter-transportation-trains-black-white.5ofeavy3.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1423
     },
     {
       "path": "/_astro/chapter-westernnarrativesbw.recyuq03.js",
       "deployId": "6b1706ed2d053fe0de51f383",
       "bytes": 1432
-    },
-    {
-      "path": "/_astro/chapter-transportation-planes-traditional.te7vwhxg.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1349
-    },
-    {
-      "path": "/_astro/chapter-transportation-trains-color.bifsca4y.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1391
     },
     {
       "path": "/_astro/chapter-transportation-trains-black-white-traditional.b8oaljno.js",
@@ -822,9 +817,19 @@
       "bytes": 1349
     },
     {
-      "path": "/_astro/chapter-transportation-trains-black-white.5ofeavy3.js",
+      "path": "/_astro/chapter-transportation-military-traditional.bpc2otm9.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1423
+      "bytes": 1359
+    },
+    {
+      "path": "/_astro/chapter-transportation-planes-traditional.te7vwhxg.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1349
+    },
+    {
+      "path": "/_astro/chapter-transportation-trains-color.bifsca4y.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1391
     },
     {
       "path": "/_astro/chapter-transportation-cars.drfjx200.js",
@@ -832,29 +837,9 @@
       "bytes": 1349
     },
     {
-      "path": "/_astro/chapter-portraits-reenactors-traditional.cd5xcav2.js",
+      "path": "/_astro/chapter-portraits-color-traditional.bqradxrs.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1359
-    },
-    {
-      "path": "/_astro/chapter-roaring20sbw.dlzdjpnt.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1455
-    },
-    {
-      "path": "/_astro/chapter-portraits-black-white-traditional.chnoj0cw.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1364
-    },
-    {
-      "path": "/_astro/chapter-roaring20scolor.dysm6u4p.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1432
-    },
-    {
-      "path": "/_astro/chapter-transportation-boats-traditional.cymrjbqn.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1344
+      "bytes": 1334
     },
     {
       "path": "/_astro/chapter-nativeamericanscolor.cmkzksoa.js",
@@ -862,49 +847,34 @@
       "bytes": 1425
     },
     {
+      "path": "/_astro/chapter-portraits-reenactors-traditional.cd5xcav2.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1359
+    },
+    {
+      "path": "/_astro/chapter-portraits-black-white-traditional.chnoj0cw.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1364
+    },
+    {
       "path": "/_astro/chapter-transportation-cars-traditional.cnar3wv4.js",
       "deployId": "6b1706ed2d053fe0de51f383",
       "bytes": 1339
     },
     {
-      "path": "/_astro/chapter-portraits-color-traditional.bqradxrs.js",
+      "path": "/_astro/chapter-roaring20scolor.dysm6u4p.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1334
+      "bytes": 1432
     },
     {
-      "path": "/_astro/chapter-misc-wildlife-traditional.cr8hgwjk.js",
+      "path": "/_astro/chapter-roaring20sbw.dlzdjpnt.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1353
+      "bytes": 1455
     },
     {
-      "path": "/_astro/chapter-landscapes-theme-water.bzjjlqib.js",
+      "path": "/_astro/chapter-transportation-boats-traditional.cymrjbqn.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1377
-    },
-    {
-      "path": "/_astro/chapter-miscportraits.cx3itpj7.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1381
-    },
-    {
-      "path": "/_astro/chapter-misc-reenactments-traditional.bo1wjols.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1373
-    },
-    {
-      "path": "/_astro/chapter-misc-pets-traditional.ynjmkfsy.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1333
-    },
-    {
-      "path": "/_astro/chapter-landscapes-theme-sunsets.dnjtl6hr.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1387
-    },
-    {
-      "path": "/_astro/chapter-nativeamericansbw.ywavmxwp.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1439
+      "bytes": 1344
     },
     {
       "path": "/_astro/chapter-landscapes-theme-water-traditional.dbdl12f0.js",
@@ -912,14 +882,39 @@
       "bytes": 1349
     },
     {
-      "path": "/_astro/chapter-landscapes-location-west.dyeryftq.js",
+      "path": "/_astro/chapter-misc-pets-traditional.ynjmkfsy.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1376
+      "bytes": 1333
     },
     {
-      "path": "/_astro/chapter-landscapes-theme-black-white-traditional.qf7ttudl.js",
+      "path": "/_astro/chapter-misc-wildlife-traditional.cr8hgwjk.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1391
+      "bytes": 1353
+    },
+    {
+      "path": "/_astro/chapter-nativeamericansbw.ywavmxwp.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1439
+    },
+    {
+      "path": "/_astro/chapter-misc-reenactments-traditional.bo1wjols.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1373
+    },
+    {
+      "path": "/_astro/chapter-landscapes-theme-sunsets.dnjtl6hr.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1387
+    },
+    {
+      "path": "/_astro/chapter-miscportraits.cx3itpj7.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1381
+    },
+    {
+      "path": "/_astro/chapter-landscapes-theme-water.bzjjlqib.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1377
     },
     {
       "path": "/_astro/chapter-landscapes-theme-mountains-traditional.cyzadxxn.js",
@@ -932,9 +927,9 @@
       "bytes": 1397
     },
     {
-      "path": "/_astro/chapter-landscapes-theme-color-traditional.d9ey_6gz.js",
+      "path": "/_astro/chapter-landscapes-theme-black-white-traditional.qf7ttudl.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1359
+      "bytes": 1391
     },
     {
       "path": "/_astro/chapter-landscapes-location-west-traditional.cuccpr26.js",
@@ -942,7 +937,17 @@
       "bytes": 1355
     },
     {
+      "path": "/_astro/chapter-landscapes-location-west.dyeryftq.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1376
+    },
+    {
       "path": "/_astro/chapter-landscapes-theme-sunsets-traditional.b_ku0a2g.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1359
+    },
+    {
+      "path": "/_astro/chapter-landscapes-theme-color-traditional.d9ey_6gz.js",
       "deployId": "6b1706ed2d053fe0de51f383",
       "bytes": 1359
     },
@@ -952,14 +957,14 @@
       "bytes": 1380
     },
     {
+      "path": "/_astro/chapter-landscapes-location-northeast-traditional.bs_ydod8.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1387
+    },
+    {
       "path": "/_astro/chapter-landscapes-location-international.c4sy_1dh.js",
       "deployId": "6b1706ed2d053fe0de51f383",
       "bytes": 1412
-    },
-    {
-      "path": "/_astro/chapter-landscapes-location-midwest-traditional.dacvb1a7.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1358
     },
     {
       "path": "/_astro/chapter-landscapes-location-south-traditional.cbigbn9l.js",
@@ -967,14 +972,9 @@
       "bytes": 1360
     },
     {
-      "path": "/_astro/chapter-landscapes-location-northeast-traditional.bs_ydod8.js",
+      "path": "/_astro/chapter-landscapes-location-international-newfoundland-traditional.bw-hqmyo.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1387
-    },
-    {
-      "path": "/_astro/chapter-landscapes-location-northeast.bek9tf_r.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1396
+      "bytes": 1431
     },
     {
       "path": "/_astro/chapter-landscapes-location-international-the-faroe-islands-traditional.bq443xya.js",
@@ -982,9 +982,9 @@
       "bytes": 1456
     },
     {
-      "path": "/_astro/chapter-landscapes-location-international-newfoundland-traditional.bw-hqmyo.js",
+      "path": "/_astro/chapter-landscapes-location-midwest-traditional.dacvb1a7.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1431
+      "bytes": 1358
     },
     {
       "path": "/_astro/chapter-landscapes-location-midwest.djiynber.js",
@@ -992,29 +992,9 @@
       "bytes": 1388
     },
     {
-      "path": "/_astro/chapter-civilwarcolor.bcisht71.js",
+      "path": "/_astro/chapter-landscapes-location-northeast.bek9tf_r.js",
       "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1394
-    },
-    {
-      "path": "/_astro/chapter-landscapes-location-international-iceland-traditional.cxns_97m.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1406
-    },
-    {
-      "path": "/_astro/chapter-civilwarbw.dpofbjdx.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1408
-    },
-    {
-      "path": "/_astro/chapter-landscapes-location-international-canada-western-traditional.ryjcbcbp.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1441
-    },
-    {
-      "path": "/_astro/chapter-cowboycolor.bnh_dhta.js",
-      "deployId": "6b1706ed2d053fe0de51f383",
-      "bytes": 1398
+      "bytes": 1396
     },
     {
       "path": "/_astro/chapter-engrained-series.zekrgerw.js",
@@ -1027,9 +1007,34 @@
       "bytes": 1412
     },
     {
+      "path": "/_astro/chapter-cowboycolor.bnh_dhta.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1398
+    },
+    {
+      "path": "/_astro/chapter-landscapes-location-international-canada-western-traditional.ryjcbcbp.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1441
+    },
+    {
+      "path": "/_astro/chapter-civilwarcolor.bcisht71.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1394
+    },
+    {
+      "path": "/_astro/chapter-civilwarbw.dpofbjdx.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1408
+    },
+    {
       "path": "/_astro/chapter-archive.d-nkhysh.js",
       "deployId": "6b1706ed2d053fe0de51f383",
       "bytes": 1271
+    },
+    {
+      "path": "/_astro/chapter-landscapes-location-international-iceland-traditional.cxns_97m.js",
+      "deployId": "6b1706ed2d053fe0de51f383",
+      "bytes": 1406
     },
     {
       "path": "/_astro/catalog.ntmgv2n7.js",

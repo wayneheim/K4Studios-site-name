@@ -1,10 +1,10 @@
 {
-  "startedAt": "2026-12-08T16:47:58.427Z",
+  "startedAt": "2026-12-08T17:00:07.628Z",
   "jobs": 4,
   "resources": {
     "cpuLimit": 32,
     "memoryLimitMiB": 97987,
-    "availableMiB": 51114,
+    "availableMiB": 51634,
     "heapMiB": 8192,
     "generatorJobs": 4,
     "htmlWorkers": 4,
@@ -18,8 +18,8 @@
       "id": "gen:master-data",
       "dependencies": [],
       "command": "node src/scripts/generateMasterGalleryData.cjs",
-      "startedSeconds": 0.002179099999999998,
-      "seconds": 1.1672320999999999,
+      "startedSeconds": 0.0027164999999999997,
+      "seconds": 1.1249141999999999,
       "exitCode": 0
     },
     {
@@ -28,8 +28,8 @@
         "gen:master-data"
       ],
       "command": "node scripts/generate-chapter-doorway-assignments.mjs",
-      "startedSeconds": 1.1723895,
-      "seconds": 0.2434797000000001,
+      "startedSeconds": 1.1302861,
+      "seconds": 0.2412549999999999,
       "exitCode": 0
     },
     {
@@ -38,8 +38,8 @@
         "gen:master-data"
       ],
       "command": "node scripts/generate-gallery-prefetch-map.cjs",
-      "startedSeconds": 1.1819891,
-      "seconds": 0.09952110000000015,
+      "startedSeconds": 1.1392829999999998,
+      "seconds": 0.10164100000000008,
       "exitCode": 0
     },
     {
@@ -48,8 +48,8 @@
         "gen:master-data"
       ],
       "command": "node scripts/generate-artwork-routes.mjs",
-      "startedSeconds": 1.1873428000000001,
-      "seconds": 0.16498979999999983,
+      "startedSeconds": 1.1442587000000002,
+      "seconds": 0.16609489999999982,
       "exitCode": 0
     },
     {
@@ -58,8 +58,8 @@
         "gen:artwork-routes"
       ],
       "command": "node scripts/refresh-promotional-images.mjs",
-      "startedSeconds": 1.354884,
-      "seconds": 0.3054424000000001,
+      "startedSeconds": 1.3126788999999999,
+      "seconds": 0.31558040000000004,
       "exitCode": 0
     },
     {
@@ -68,8 +68,8 @@
         "gen:chapter-doorway-links"
       ],
       "command": "node scripts/generate-image-filename-slugs.cjs",
-      "startedSeconds": 1.4185406,
-      "seconds": 0.2644475,
+      "startedSeconds": 1.3741651,
+      "seconds": 0.2686378,
       "exitCode": 0
     },
     {
@@ -78,8 +78,8 @@
         "gen:image-filename-slugs"
       ],
       "command": "node scripts/generate-image-id-map.cjs",
-      "startedSeconds": 1.6855454,
-      "seconds": 0.1697237,
+      "startedSeconds": 1.6452435,
+      "seconds": 0.15917489999999998,
       "exitCode": 0
     },
     {
@@ -90,8 +90,8 @@
         "gen:artwork-routes"
       ],
       "command": "node scripts/generate-merchant-products.mjs",
-      "startedSeconds": 1.6906879000000001,
-      "seconds": 0.9014888000000001,
+      "startedSeconds": 1.6502003,
+      "seconds": 0.9230183999999999,
       "exitCode": 0
     },
     {
@@ -100,8 +100,8 @@
         "gen:image-filename-slugs"
       ],
       "command": "node scripts/generate-story-slider-data.cjs",
-      "startedSeconds": 1.6960036,
-      "seconds": 0.08564239999999995,
+      "startedSeconds": 1.6564714999999999,
+      "seconds": 0.08650150000000008,
       "exitCode": 0
     },
     {
@@ -110,8 +110,8 @@
         "gen:image-filename-slugs"
       ],
       "command": "node scripts/generate-commerce-collector-notes.mjs",
-      "startedSeconds": 1.7013604,
-      "seconds": 0.2546676,
+      "startedSeconds": 1.6620435,
+      "seconds": 0.2474257,
       "exitCode": 0
     },
     {
@@ -120,8 +120,8 @@
         "gen:image-filename-slugs"
       ],
       "command": "npx cpx \"src/data/pricingConfig.json\" public/",
-      "startedSeconds": 1.7845579,
-      "seconds": 1.8655115,
+      "startedSeconds": 1.7458597,
+      "seconds": 1.9843195999999999,
       "exitCode": 0
     },
     {
@@ -131,8 +131,8 @@
         "gen:image-id-map"
       ],
       "command": "node scripts/generate-image-manifest.cjs",
-      "startedSeconds": 1.8579994000000002,
-      "seconds": 0.4529954,
+      "startedSeconds": 1.8072475,
+      "seconds": 0.4864133999999999,
       "exitCode": 0
     },
     {
@@ -141,8 +141,8 @@
         "gen:image-filename-slugs"
       ],
       "command": "node scripts/generate-public-series-registry.mjs",
-      "startedSeconds": 1.9587862,
-      "seconds": 0.17620230000000014,
+      "startedSeconds": 1.9121659,
+      "seconds": 0.18307659999999987,
       "exitCode": 0
     },
     {
@@ -151,8 +151,8 @@
         "gen:image-filename-slugs"
       ],
       "command": "node scripts/generate-engrained-data.mjs",
-      "startedSeconds": 2.1379395999999997,
-      "seconds": 0.08209310000000004,
+      "startedSeconds": 2.0983188,
+      "seconds": 0.09232400000000007,
       "exitCode": 0
     },
     {
@@ -163,8 +163,8 @@
         "gen:chapter-doorway-links"
       ],
       "command": "node scripts/generate-artwork-search-index.mjs",
-      "startedSeconds": 2.2230157,
-      "seconds": 1.0201601999999999,
+      "startedSeconds": 2.1935236,
+      "seconds": 1.0825156000000002,
       "exitCode": 0
     },
     {
@@ -174,8 +174,8 @@
         "gen:image-manifest"
       ],
       "command": "node scripts/generate-carousel-pools.cjs && node scripts/audit-carousel-pools.mjs",
-      "startedSeconds": 2.3139675,
-      "seconds": 0.2917672000000002,
+      "startedSeconds": 2.2966309999999996,
+      "seconds": 0.30461280000000035,
       "exitCode": 0
     },
     {
@@ -185,8 +185,8 @@
         "gen:merchant-products"
       ],
       "command": "node scripts/generate-image-sitemaps.mjs",
-      "startedSeconds": 2.5952265,
-      "seconds": 3.8232233,
+      "startedSeconds": 2.5766097,
+      "seconds": 4.071166300000001,
       "exitCode": 0
     },
     {
@@ -195,8 +195,8 @@
         "gen:image-manifest"
       ],
       "command": "node scripts/generate-commerce-fulfillment-links.mjs",
-      "startedSeconds": 2.6085901,
-      "seconds": 0.10274879999999985,
+      "startedSeconds": 2.6046183999999997,
+      "seconds": 0.1112537000000002,
       "exitCode": 0
     },
     {
@@ -222,8 +222,8 @@
         "gen:artwork-search"
       ],
       "command": "node scripts/generate-sitemap-data.mjs",
-      "startedSeconds": 6.4213999,
-      "seconds": 3.066596699999999,
+      "startedSeconds": 6.650455900000001,
+      "seconds": 3.1254429999999993,
       "exitCode": 0
     },
     {
@@ -232,8 +232,8 @@
         "gen:sitemap"
       ],
       "command": "node scripts/generate-sitemap-matches.mjs",
-      "startedSeconds": 9.4910399,
-      "seconds": 0.14398649999999907,
+      "startedSeconds": 9.7793366,
+      "seconds": 0.14329600000000028,
       "exitCode": 0
     },
     {
@@ -261,8 +261,8 @@
         "gen:artwork-search"
       ],
       "command": "node scripts/build-astro-fast.mjs",
-      "startedSeconds": 9.638063399999998,
-      "seconds": 92.810466,
+      "startedSeconds": 9.9255385,
+      "seconds": 93.30768549999999,
       "exitCode": 0
     },
     {
@@ -271,8 +271,8 @@
         "build:astro:fast"
       ],
       "command": "npx cpx \"_redirects\" dist/",
-      "startedSeconds": 102.4521492,
-      "seconds": 1.767174199999994,
+      "startedSeconds": 103.2371607,
+      "seconds": 1.7854314999999914,
       "exitCode": 0
     },
     {
@@ -281,8 +281,8 @@
         "copy:redirects"
       ],
       "command": "node scripts/sanitize-public-output-fast.mjs --concurrency=16",
-      "startedSeconds": 104.2222941,
-      "seconds": 5.520724799999996,
+      "startedSeconds": 105.02507000000001,
+      "seconds": 6.23010059999999,
       "exitCode": 0
     },
     {
@@ -291,8 +291,8 @@
         "sanitize:public-output"
       ],
       "command": "node scripts/audit-canonical-host.mjs",
-      "startedSeconds": 109.74688099999999,
-      "seconds": 6.1861301000000095,
+      "startedSeconds": 111.2586201,
+      "seconds": 5.805309600000008,
       "exitCode": 0
     },
     {
@@ -301,8 +301,8 @@
         "audit:canonical-host"
       ],
       "command": "node scripts/audit-public-smugmug-links.mjs",
-      "startedSeconds": 115.9363611,
-      "seconds": 5.580364300000001,
+      "startedSeconds": 117.06716920000001,
+      "seconds": 5.567098400000003,
       "exitCode": 0
     },
     {
@@ -312,16 +312,16 @@
         "audit:public-smugmug-links"
       ],
       "command": "node scripts/assert-ssr-deploy-artifact.mjs",
-      "startedSeconds": 121.51999799999999,
-      "seconds": 7.820133600000001,
+      "startedSeconds": 122.637877,
+      "seconds": 10.304978599999988,
       "exitCode": 0
     }
   ],
   "status": "passed",
   "productionDeployed": false,
-  "completedAt": "2026-12-08T16:50:07.772Z",
+  "completedAt": "2026-12-08T17:02:20.576Z",
   "completedStages": 26,
   "expectedStages": 26,
   "feedSha256": "0b26b90987bf86df7f96fbd4d884f33f37ae1caff61531e9d8e5209cfd3c8cd1",
-  "seconds": 129.3512551
+  "seconds": 132.9537399
 }
