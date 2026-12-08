@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-07",
+  "status": "LOCAL PROOF VALIDATED; NOT PUBLISHED; GOOGLE INGESTION NOT YET TESTED",
+  "conclusion": "The shared physical static chapter/ProductGroup architecture is viable in this representative local proof. Separate variant HTML files and runtime HTML transforms are unnecessary for the tested products. Preserve the processed /print/ production baseline until an explicitly authorized pilot is observed in Merchant Center.",
+  "scope": {
+    "expeditionsInMerchantFeed": false,
+    "expeditionsInMigrationSample": false,
+    "expeditionWork": "Existing storefront/cart, live-price handling and Graduation regression only. Public SmugMug delivery and the existing no-publish freshness architecture are retained.",
+    "productionFeedPath": "https://www.k4studios.com/google-merchant-feed.xml",
+    "productionFeedUnchanged": true,
+    "productionVariantPagesRetained": true,
+    "newProductionRenderingFunctions": 0,
+    "newWorkers": 0,
+    "newSchedules": 0,
+    "cachePoliciesChanged": false,
+    "deployments": 0
+  },
+  "implementation": {
+    "source": "src/lib/commerce/sharedProductGroup.mjs",
+    "fixtures": "scripts/poc/shared-products",
+    "output": "tmp/shared-products/dist",
+    "authority": [
+      "Existing merchantInventory / merchantOffers helpers and catalog products",
+      "pricingConfig, seriesRegistry, editionPolicy, editionState and existing Engrained records"
+    ],
+    "graph": "One complete ProductGroup/hasVariant graph in the initial physical HTML. Stable Merchant SKUs and item_group_id values. Schema is not duplicated in hydration props; only the public selection model is passed to the client.",
+    "selection": "The print parameter is validated in a layout effect before selected purchasing information is displayed. Initial HTML shows a pending indicator for selected URLs; no incorrect selected price or fallback product is displayed. No-JavaScript visitors have the complete initial structured data, but selected purchasing remains dependent on existing client hydration.",
+    "cart": "Selected product key, series, size, finish, current published price and quantity flow into the existing ordering modal and buildCartItem. Linked Engrained products preserve their wood image/cart identity while using the linked family canonical.",
+    "unavailable": "Unknown, duplicated, retired, released and sold-out selections never silently switch to a different product. Sold-out/retired scenarios are explicit local future-state fixtures, not changes to live stock.",
+    "ordinary": "Without print selection the selected-summary and new selected-product controls are absent; existing ordering flow remains in place.",
+    "urls": "Retain campaign query parameters and fragments. Sharing and history retain the selected product; next/previous artwork clears the print selection while retaining campaign parameters.",
+    "analytics": "13 product landings each generated one chapter_view and one native_cart_add in intercepted local sinks, with utm_source=google. gclid remains in the address; existing event payloads do not include gclid and were not expanded.",
+    "publicDataOnly": "Explicit allowlist excludes fulfillment URLs and private catalog state."
+  },
+  "independentlyCorrectedDefect": {
+    "existing": "Current selectedMerchantProductKey preserves the /print/ URL but was not passed into the normal ordering modal. The untouched pre-fix build reproduced the missing modal selection.",
+    "fix": "Thread initialProductKey through ChapterGalleryBase -> SeriesOrderModal/EngrainedOrderModal -> CollectionOrderModal; show the matching selected product and provide an exact add-selected-print action.",
+    "tested": "Paper and original Engrained /print/ controls without ProductGroup/query routing both added the expected product and price.",
+    "published": false
+  },
+  "authorityAndFreshness": {
+    "pricing": "Keep EditorPro Save -> build -> deploy. Price-snapshot revisions propagate through shared feed links, Product/Offer markup and cart products; inconsistent offer/catalog prices stop model creation. No automatic live price publishing added.",
+    "limitedEditions": "Use the same series exclusion and size-pool data as the existing catalog. Remaining numbered slots bound the local model quantity. Existing authoritative checkout remains responsible for final price and availability.",
+    "engrained": "Availability follows unsold edition slots, consistent with existing checkout, rather than printed shelf stock. Printed stock is shipping readiness. A printed=1/sold=1 edition of five still has four made-to-order slots.",
+    "graduation": "Expeditions have no Merchant offers. Existing Graduation UI removes the old purchase entry; the shared test model also removes old options, and cart availability preflight uses the existing physical Graduation data.",
+    "staticStaleness": "A published HTML/feed snapshot does not become live inventory. Named-artwork price or availability updates need the existing build/deploy workflow and CDN refresh/expiry; carts must continue authoritative checkout verification. Exact hosted cache propagation has not been measured for this unlaunched architecture.",
+    "expeditionFreshness": "Unchanged existing public Expedition refresh design; the local copied snapshot is only a reproducible test fixture, not a replacement requiring production site publication."
+  },
+  "canonical": {
+    "current": "All 8,108 examined current /print/ responses self-canonicalize; five live lanes independently verified. Regular parents separately self-canonicalize.",
+    "proposed": "A single clean parent artwork URL is canonical for the whole ProductGroup. Every variant Offer has a distinct ?print= selection URL, while every selection receives the same physical initial HTML.",
+    "linkedEngrained": "Preserve existing shared item_group_id and route Merchant wood selection to the linked paper artwork canonical; retain the original wood cart item/image ID. Existing organic Engrained pages remain during the pilot.",
+    "requirementVersusPreference": "Google supports complete initial variant data on one page plus distinct URLs that preselect the variant. Separate physical files or selected-only initial HTML are not requirements. Local equivalence is not a guarantee of Merchant approval."
+  },
+  "measurements": {
+    "localBuild": {
+      "createdAt": "2026-12-07T17:35:48.442Z",
+      "output": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\shared-products",
+      "pages": 10,
+      "canonicalChapterPages": 6,
+      "independentLegacyControlPages": 2,
+      "expeditionRegressionGalleryPages": 1,
+      "candidateOffers": 13,
+      "expeditionFeedOffers": 0,
+      "build": {
+        "label": "astro-build",
+        "seconds": 11.6044688
+      },
+      "sanitize": {
+        "label": "sanitize",
+        "seconds": 5.518567999999999
+      },
+      "fastSanitize": {
+        "label": "sanitize-fast",
+        "seconds": 1.6710727999999981
+      },
+      "sanitizerEquivalentFiles": 118,
+      "protectedProductionInputsUnchanged": true,
+      "deployed": false,
+      "newRuntimeFunctions": 0,
+      "caveat": "Representative isolated static build, not a full-site before/after benchmark. Existing production variant files remain in dist."
+    },
+    "currentSampleParentAndVariantHtmlBytes": 1183449,
+    "sharedSampleChapterHtmlBytes": 301533,
+    "perChapter": [
+      {
+        "lane": "foundation",
+        "variants": 3,
+        "previousParentBytes": 68268,
+        "sharedBytes": 71999,
+        "gzipBytes": 16544,
+        "gzipDelta": -550,
+        "inlineGraphBytes": 6400
+      },
+      {
+        "lane": "chronicle",
+        "variants": 2,
+        "previousParentBytes": 68329,
+        "sharedBytes": 70134,
+        "gzipBytes": 17142,
+        "gzipDelta": -546,
+        "inlineGraphBytes": 4782
+      },
+      {
+        "lane": "legend",
+        "variants": 5,
+        "previousParentBytes": 71977,
+        "sharedBytes": 83797,
+        "gzipBytes": 17307,
+        "gzipDelta": -69,
+        "inlineGraphBytes": 9406
+      },
+      {
+        "lane": "engrained",
+        "variants": 3,
+        "previousParentBytes": 70194,
+        "sharedBytes": 75603,
+        "gzipBytes": 17411,
+        "gzipDelta": -215,
+        "inlineGraphBytes": 6474
+      }
+    ],
+    "chapterRenderTimes": "Representative chapter log entries: 23-53 ms in the isolated build. Concurrent per-route timings are not additive wall time.",
+    "caveat": "The isolated build has different bundle references and fixture metadata. Compressed-size changes are not attributed solely to ProductGroup. Full-site removal of variant generation has not been benchmarked or enabled.",
+    "fullSiteIndependentOptimizations": "docs/build-performance-optimized-2026-12-07.json"
+  },
+  "validation": {
+    "sharedModelAndRegistryTests": "11/11 passed",
+    "existingEditionAndMerchantTests": "19/19 passed",
+    "browserChecks": 25,
+    "browserPassed": true,
+    "photoChecks": 3,
+    "photoChecksPassed": true,
+    "pairedSanitizers": "118 representative files byte-identical using the same transforms/exclusions.",
+    "feedComparison": {
+      "offers": 8108,
+      "changedLinks": 13,
+      "unchangedOtherFields": true,
+      "preservedNamespace": true,
+      "expeditionOffers": 0
+    },
+    "fullCanonicalBuild": "Passed every generator, canonical-host audit, public checkout-link audit and SSR/static guards. 9,153 current local candidate variant files retained; feed still contains 8,108 processed-baseline offers.",
+    "existingSuiteFailures": [
+      {
+        "suite": "npm.cmd run test:commerce",
+        "result": "49/50 pass",
+        "reason": "Existing promotion integration fixture buys i-V6hWQms from fiddlers-green-2026; it graduated on 2026-12-02 and is correctly rejected as released. The test and checkout source are unchanged."
+      },
+      {
+        "suite": "src/utils/contentReview.test.mjs",
+        "result": "7/10 pass in earlier audit run",
+        "reason": "Three existing VM endpoint fixtures do not mock the endpoint function-budget dependency. Source test and endpoint are unchanged."
+      }
+    ],
+    "notVerified": [
+      "Actual Google Merchant fetch, item approval or Search rich-result eligibility",
+      "A live redirect through the combined Cloudflare/Netlify gateway",
+      "Live cache expiry/invalidation and full-catalog query-model performance",
+      "Payment capture; all browser analytics/transaction sinks were intercepted"
+    ]
+  },
+  "migrationPilot": {
+    "proposalOnly": true,
+    "approvedForPublication": false,
+    "offerCount": 13,
+    "artworkFamilies": 4,
+    "totalFeedOffers": 8108,
+    "remainingOffersUnchanged": 8095,
+    "offerIdsAndTargets": [
+      {
+        "id": "i-22hf958-foundation-11x14-lustre",
+        "groupId": "i-22hf958",
+        "before": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-11x14-lustre",
+        "after": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958?print=foundation-11x14-lustre"
+      },
+      {
+        "id": "i-22hf958-foundation-8x10-pearl",
+        "groupId": "i-22hf958",
+        "before": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-8x10-pearl",
+        "after": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958?print=foundation-8x10-pearl"
+      },
+      {
+        "id": "i-22hf958-sketch",
+        "groupId": "i-22hf958",
+        "before": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/sketch-5x7-pearl",
+        "after": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958?print=sketch-5x7-pearl"
+      },
+      {
+        "id": "i-2D49wp7-chronicle-11x17-cotton-rag",
+        "groupId": "i-2D49wp7",
+        "before": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7/print/chronicle-11x17-cotton-rag",
+        "after": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7?print=chronicle-11x17-cotton-rag"
+      },
+      {
+        "id": "i-2D49wp7-chronicle-16x20-cotton-rag",
+        "groupId": "i-2D49wp7",
+        "before": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7/print/chronicle-16x20-cotton-rag",
+        "after": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7?print=chronicle-16x20-cotton-rag"
+      },
+      {
+        "id": "i-3R8rc7C-chronicle-11x17-cotton-rag",
+        "groupId": "i-3R8rc7C",
+        "before": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/chronicle-11x17-cotton-rag",
+        "after": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C?print=chronicle-11x17-cotton-rag"
+      },
+      {
+        "id": "i-3R8rc7C-chronicle-16x20-cotton-rag",
+        "groupId": "i-3R8rc7C",
+        "before": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/chronicle-16x20-cotton-rag",
+        "after": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C?print=chronicle-16x20-cotton-rag"
+      },
+      {
+        "id": "i-3R8rc7C-chronicle-20x24-cotton-rag",
+        "groupId": "i-3R8rc7C",
+        "before": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/chronicle-20x24-cotton-rag",
+        "after": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C?print=chronicle-20x24-cotton-rag"
+      },
+      {
+        "id": "i-3R8rc7C-legend-30x40-cotton-rag",
+        "groupId": "i-3R8rc7C",
+        "before": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/legend-30x40-cotton-rag",
+        "after": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C?print=legend-30x40-cotton-rag"
+      },
+      {
+        "id": "i-3R8rc7C-legend-40x60-cotton-rag",
+        "groupId": "i-3R8rc7C",
+        "before": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/legend-40x60-cotton-rag",
+        "after": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C?print=legend-40x60-cotton-rag"
+      },
+      {
+        "id": "i-4cdDwZt-engrained",
+        "groupId": "i-8JHmjF9",
+        "before": "https://www.k4studios.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-4cdDwZt/print/engrained-i-4cdDwZt",
+        "after": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9?print=engrained-i-4cdDwZt"
+      },
+      {
+        "id": "i-8JHmjF9-chronicle-11x17-cotton-rag",
+        "groupId": "i-8JHmjF9",
+        "before": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9/print/chronicle-11x17-cotton-rag",
+        "after": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9?print=chronicle-11x17-cotton-rag"
+      },
+      {
+        "id": "i-8JHmjF9-chronicle-16x20-cotton-rag",
+        "groupId": "i-8JHmjF9",
+        "before": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9/print/chronicle-16x20-cotton-rag",
+        "after": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9?print=chronicle-16x20-cotton-rag"
+      }
+    ],
+    "feedFile": "tmp/shared-products/pilot-google-merchant-feed.xml",
+    "sourceFeedFields": "Only 13 g:link values change. IDs, grouping, prices, availability and all other feed fields and XML namespace are preserved by automated comparison. No second overlapping feed or new IDs.",
+    "steps": [
+      "Obtain explicit publication authorization for the four query-capable static chapters and the 13 existing-ID feed link changes.",
+      "Publish only the four shared static chapter models; retain all existing static /print/ pages and remaining working offers. Verify hosted query, schema, photos, cart, human/crawler parity and URL attribution before publishing the feed change.",
+      "Publish the reviewed link-only pilot through the current feed endpoint. Record the exact submitted snapshot and Merchant fetch timestamp.",
+      "Wait for actual refreshed Google ingestion and item-level approval/diagnostics for all 13 IDs, with price and availability matching the selected landing UI. Verify real clicks and cart items. Elapsed time or a local test is not approval.",
+      "Expand only after successful Google results are recorded. Existing offers continue on /print/ until their groups are approved.",
+      "Enable optional compatibility redirects only for approved groups after a hosted preview verifies routing and campaign query preservation. Remove old physical variants only after the broader migration is proven."
+    ],
+    "redirects": {
+      "file": "tmp/shared-products/redirects-proposal.txt",
+      "status": "Local proposal only; no production rules changed",
+      "mechanism": "Explicit same-site 302! rules target canonical chapter ?print=productKey. Force is needed to override retained physical files; reverse by removing the pilot rules. No catch-all Worker or function.",
+      "localValidation": "Browser verified paper and linked-Engrained redirects preserve attribution and add the exact selected cart product.",
+      "hostingCaveat": "Netlify documents query passthrough and force semantics; the actual gateway/rule order has not been tested in a hosted preview. Existing files remain a working fallback. Keep invalid/unknown paths on existing 404 handling.",
+      "reference": "https://docs.netlify.com/manage/routing/redirects/redirect-options/"
+    },
+    "rollback": "Restore the saved original feed link values under the same product IDs; remove pilot redirects; keep/reinstate the known-good static chapter and /print/ artifact at the same catalog revision. Do not roll back to stale prices or inventory."
+  },
+  "architectureComparison": [
+    {
+      "approach": "Current Astro render per variant",
+      "build": "Repeated component rendering; ~67 seconds of current route wall span for 9,153 files.",
+      "deploymentSize": "Retains duplicate HTML.",
+      "runtime": "Physical HTML; no new rendering compute.",
+      "maintenance": "Established implementation.",
+      "caching": "Existing CDN policy.",
+      "merchantRisk": "Known-working production baseline."
+    },
+    {
+      "approach": "Cloudflare runtime shared rendering",
+      "build": "Removes duplicate render/write work; renderer/data assets still built.",
+      "deploymentSize": "Removes variant files, may require canonical asset mirror.",
+      "runtime": "New Worker request/CPU and cache invalidation dependency.",
+      "maintenance": "Highest complexity: versioning, hydration transforms, selective routing and failure behavior.",
+      "caching": "Version-aware edge cache and measured invalidation required; no policies changed.",
+      "merchantRisk": "Unvalidated runtime failure and parity risk; no implementation authorized."
+    },
+    {
+      "approach": "Render once; transform static variants at build",
+      "build": "Avoids repeated Astro rendering; transform/write/sanitize work remains. Speed not benchmarked.",
+      "deploymentSize": "Still 9,153 HTML files with similar duplicated bytes.",
+      "runtime": "Physical CDN files; no new compute.",
+      "maintenance": "Moderate: stable transform boundaries, schema/island consistency and automated equivalence.",
+      "caching": "Existing static delivery can remain.",
+      "merchantRisk": "Can preserve exact URLs/selected HTML; output validation needed. Reasonable fallback if query pilot fails."
+    },
+    {
+      "approach": "Preferred shared static chapter/ProductGroup plus query selection",
+      "build": "One graph and physical chapter per artwork; no variant files after approved migration.",
+      "deploymentSize": "Smallest representative output; modest per-parent raw growth.",
+      "runtime": "Existing browser hydration; zero new Netlify or Cloudflare rendering invocations.",
+      "maintenance": "Shared authoritative model and existing cart; correct selection/canonical/history required.",
+      "caching": "All selection queries use identical static bytes; verify CDN cache keys and freshness before rollout.",
+      "merchantRisk": "Documented single-page model with local proof; actual ingestion/approval still required."
+    }
+  ],
+  "commands": {
+    "build": "node scripts/poc/shared-products/build.mjs",
+    "compare": "node scripts/poc/shared-products/compare.mjs",
+    "browser": "node scripts/poc/shared-products/browser.mjs",
+    "photos": "node scripts/poc/shared-products/photos.mjs",
+    "preview": "node scripts/poc/shared-products/preview.mjs",
+    "completeLocalBuild": "npm.cmd run build:local:fast"
+  },
+  "references": [
+    "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+    "https://support.google.com/merchants/answer/4752265?hl=en",
+    "https://docs.netlify.com/manage/routing/redirects/redirect-options/"
+  ],
+  "evidenceFiles": [
+    "docs/shared-product-group-proof-build-2026-12-07.json",
+    "docs/shared-product-group-proof-browser-2026-12-07.json",
+    "docs/shared-product-group-proof-comparison-2026-12-07.json",
+    "docs/shared-product-group-proof-photos-2026-12-07.json",
+    "docs/build-performance-optimized-2026-12-07.json",
+    "docs/build-git-batch-proof-2026-12-07.json"
+  ],
+  "servingInventory": {
+    "changes": "None.",
+    "publicPages": "Existing physical static HTML; no new Netlify render calls or Cloudflare renderer.",
+    "existingNetlifySsr": {
+      "changes": "None; no deploy, new functions, schedules, or cache-policy changes.",
+      "publicHtml": "Physical build-time files; zero Netlify function invocations for serving these files.",
+      "ssrPaths": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid",
+        "/api/cart/quote"
+      ],
+      "cartQuote": {
+        "route": "/api/cart/quote",
+        "cache": "no-store; TTL 0",
+        "invocations": "One Netlify invocation per request; daily request count not measured in this audit."
+      },
+      "adminLane": {
+        "tools": [
+          "GalleryDataSwapper",
+          "print certificate"
+        ],
+        "cache": "No explicit route-level cache policy in these source files; prior hosted Data Swapper verification recorded no-cache. Current hosted policy was not remeasured.",
+        "dailyBudget": "Standing approved admin exception. No complete measured daily total available from this profiling run; do not extrapolate partial historical samples."
+      },
+      "cloudflare": "No worker deployment, schedule, or invocation budget change."
+    },
+    "adminDailyBudget": "Standing approved admin lane retained. No complete measured daily invocation total was obtained in this investigation; no extrapolation from short samples.",
+    "cloudflareDailyBudget": "No new production invocations from an alternate renderer; illustrative future workload above is not actual measured usage."
+  }
+}

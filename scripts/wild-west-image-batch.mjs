@@ -13,6 +13,7 @@ import { imageStorageGuard } from './lib/image-storage-guard.mjs';
 import { currentImageReady } from '../cloudflare-worker/src/images/acquisition.js';
 import { LEGACY_IMAGE_PROFILE, imageAssetLocation } from '../cloudflare-worker/src/images/profiles.js';
 import { acquireCloudLocalPublisher } from './lib/image-cloud-local-publisher.mjs';
+import { confirmedNominalDisplaySize } from '../cloudflare-worker/src/images/display-dimensions.js';
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const dir = path.join(root, "tmp/image-migration");
@@ -186,6 +187,7 @@ async function metadata(id) {
   return { image, details };
 }
 export async function displaySources(item, image, details) {
+  if (!details.ImageSizeXLarge) details.ImageSizeXLarge = (await api(image.Uri + '!sizexlarge')).body.Response.ImageSizeXLarge;
   if (!details.ImageSizeX2Large) details.ImageSizeX2Large = (await api(image.Uri + '!sizex2large')).body.Response.ImageSizeX2Large;
   return Object.fromEntries(slots.map(slot => {
     const designator = mappedDesignator(item,slot);
@@ -196,7 +198,7 @@ export async function displaySources(item, image, details) {
     return [slot, source];
   }));
 }
-async function jpeg(url, width, height, id) {
+async function jpeg(url, width, height, id, confirmation=null) {
   let target = new URL(url);
   for (let n = 0; n < 5; n++) {
     if (
@@ -232,9 +234,13 @@ async function jpeg(url, width, height, id) {
     if (bytes.length > 20 * 1024 * 1024 || bytes[0] !== 255 || bytes[1] !== 216)
       throw new Error("Source JPEG validation failed");
     const m = await sharp(bytes).metadata();
-    if (m.format !== "jpeg" || m.width !== width || m.height !== height) {
+    const confirmed = confirmation && confirmedNominalDisplaySize(confirmation.sourceSnapshot,
+      {Url:url,Width:width,Height:height,Watermarked:confirmation.watermarked},m,confirmation.sourceSha256,sha(bytes));
+    if (m.format !== "jpeg" || ((m.width !== width || m.height !== height) && !confirmed)) {
       const error = new Error("Source JPEG validation failed");
       error.dimensionMismatch = m.format === "jpeg";
+      error.sourceSnapshot = {Url:url,Width:width,Height:height};
+      error.sourceSha256 = sha(bytes);
       throw error;
     }
     return bytes;
@@ -384,14 +390,18 @@ async function prepare(item, plan) {
             const field = designator === 'X2' ? 'ImageSizeX2Large' : sizeNames[designator];
             source = (await api(image.Uri + '!' + field.slice('Image'.length).toLowerCase())).body.Response[field];
             if (!source?.Url) throw new Error('Missing mapped display size');
-            if (source.Watermarked === true) throw new Error('Source derivative is watermarked');
+            if (source.Watermarked !== false) throw new Error('Clean source derivative not confirmed');
             urls[slot] = source.Url;
             input = await jpeg(
               source.Url,
               source.Width,
               source.Height,
               item.id,
+              {...error,watermarked:source.Watermarked},
             );
+            const actual = await sharp(input).metadata();
+            if(actual.width!==source.Width || actual.height!==source.Height)
+              source={...source,apiNominalDimensions:{width:source.Width,height:source.Height},Width:actual.width,Height:actual.height};
           }
           downloaded.set(source.Url, input);
         }
@@ -414,6 +424,7 @@ async function prepare(item, plan) {
           height: source.Height,
           bytes: bytes.length,
           inputBytes: input.length,
+          ...(source.apiNominalDimensions?{apiNominalDimensions:source.apiNominalDimensions}:{}),
           ...(quality ? { quality } : {}),
           contentType: quality ? "image/webp" : "image/jpeg",
           watermarked: source.Watermarked === true,
@@ -599,11 +610,16 @@ async function main() {
   }
 }
 export async function runGalleryImageJob(gallery, kind = "scan", imageId = null, options = {}) {
-  const plan = await namedImagePlan(root);
+  const plan = await namedImagePlan(root,{includePictureShows:gallery==='Other/Show/Narrative-Western-Art-V1'});
   if (!['scan', 'batch', 'acquire'].includes(kind)) throw new Error('Unknown image job');
   if (!plan.galleries.some((g) => g.id === gallery))
     throw new Error("Gallery is outside the approved scope");
   if (kind === 'acquire' && !plan.images.some(i => i.id === imageId && i.galleries.includes(gallery))) throw new Error('Image is outside the approved scope');
+  const concurrency=options.concurrency??1;
+  if(!Number.isInteger(concurrency)||concurrency<1||concurrency>4)throw Error('Invalid batch concurrency');
+  if(options.imageIds&&!Array.isArray(options.imageIds))throw Error('Invalid image selection');
+  const selected=options.imageIds?new Set(options.imageIds):null;
+  if(selected&&[...selected].some(id=>!plan.images.some(i=>i.id===id&&i.galleries.includes(gallery))))throw Error('Image is outside the approved scope');
   await assertLocalPublisherAllowed(options.localManual===true);
   const galleryLockPath = path.join(dir, "batch.lock");
   let galleryLock;
@@ -613,9 +629,9 @@ export async function runGalleryImageJob(gallery, kind = "scan", imageId = null,
   try {
     initialize(plan);
     storageGuard = imageStorageGuard((await cf.json('r2/metrics')).result);
-    for (const item of plan.images.filter((i) =>
-      i.galleries.includes(gallery) && (kind !== 'acquire' || i.id === imageId),
-    )) {
+    let halted=false;
+    const workItems=plan.images.filter(i=>i.galleries.includes(gallery)&&(kind!=='acquire'||i.id===imageId)&&(!selected||selected.has(i.id)));
+    const processItem=async item=>{
       await cloudLocalSession?.assert();
       let row = db
         .prepare("SELECT * FROM migration_images WHERE image_id=?")
@@ -628,7 +644,7 @@ export async function runGalleryImageJob(gallery, kind = "scan", imageId = null,
         }else if(row.state==='ready'){db.prepare("UPDATE migration_images SET state='queued' WHERE image_id=?").run(item.id);row={...row,state:'queued'};}
       }
       if (kind === "scan") {
-        if (row.state !== "ready") continue;
+        if (row.state !== "ready") return;
         result.checked++;
         const image = (
           await api("/api/v2/image/" + item.id.slice(2), true, {
@@ -637,10 +653,10 @@ export async function runGalleryImageJob(gallery, kind = "scan", imageId = null,
         ).body.Response.Image;
         if (!/^[a-f0-9]{32}$/.test(image.ArchivedMD5 || "")) {
           result.failed++;
-          continue;
+          return;
         }
         if (image.ArchivedMD5 === row.checksum && image.Serial === row.serial)
-          continue;
+          return;
         result.changed++;
         const latest = await metadata(item.id);
         const latestSources = await displaySources(item, latest.image, latest.details);
@@ -660,9 +676,9 @@ export async function runGalleryImageJob(gallery, kind = "scan", imageId = null,
           "UPDATE migration_images SET state='queued' WHERE image_id=?",
         ).run(item.id);
       } else if (row.state === "ready") {
-        if (kind !== 'acquire' && JSON.parse(row.assets || '{}').l?.quality === 75) continue;
+        if (kind !== 'acquire' && JSON.parse(row.assets || '{}').l?.quality === 75) return;
         const pointer = await store.get('registry/' + item.id + '.json');
-        if (pointer && currentImageReady(JSON.parse(pointer.toString()))) continue;
+        if (pointer && currentImageReady(JSON.parse(pointer.toString()))) return;
         // A missing/invalid remote registry must not be hidden by an old local
         // ready checkpoint. Verified local files can repopulate the generation.
         db.prepare("UPDATE migration_images SET state='queued' WHERE image_id=?").run(item.id);
@@ -674,10 +690,13 @@ export async function runGalleryImageJob(gallery, kind = "scan", imageId = null,
         result.failed++;
         if (result.errors.length < 20) result.errors.push({ imageId: item.id, reason: prepared.last_error });
       } else if (kind !== 'scan') result.changed++;
-      if (db.prepare('SELECT last_error FROM migration_images WHERE image_id=?').get(item.id)?.last_error === 'Free storage guard reached') break;
-    }
+      if (db.prepare('SELECT last_error FROM migration_images WHERE image_id=?').get(item.id)?.last_error === 'Free storage guard reached') halted=true;
+    };
+    let next=0;
+    const worker=async()=>{while(!halted&&next<workItems.length)await processItem(workItems[next++]);};
+    await Promise.all(Array.from({length:concurrency},worker));
     progress(plan);
-    const syncedIds=plan.images.filter(image=>image.galleries.includes(gallery)&&(kind!=='acquire'||image.id===imageId)).map(image=>image.id);
+    const syncedIds=workItems.map(image=>image.id);
     const syncFailures=Object.fromEntries(db.prepare("SELECT image_id,last_error FROM migration_images WHERE state='failed'").all().filter(row=>syncedIds.includes(row.image_id)).map(row=>[row.image_id,row.last_error]));
     await cloudLocalSession?.sync(syncedIds,syncFailures);
     return result;

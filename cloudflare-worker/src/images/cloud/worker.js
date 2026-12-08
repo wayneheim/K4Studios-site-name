@@ -3,20 +3,24 @@ import {prepareCloudImage} from './generation.js';import {isNamedGallery,current
 import {createOwnerApi} from './smugmug.js';
 import {refreshStorage} from './storage.js';
 const POLICY='manager/cloud/policy.json',STATE='manager/cloud/state.json';
+const CATALOG_LOADER_REVISION='live-leaf-v2';
 const response=(body,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}});
 const safeError=error=>/^(Source derivative is watermarked|Watermark status unavailable|Source changed during preparation|Source JPEG validation failed|Output validation failed|R2 verification failed|Free storage guard reached|Account storage verification unavailable|Owner connection unavailable|Registry changed during preparation|SmugMug HTTP \d+|Display JPEG HTTP \d+|Provider transformation allowance reached|WebP conversion unavailable)$/.test(error.message)?error.message:'Cloud preparation failed; retry available';
 async function catalogFor(env){
  const bucket=env.IMAGE_REGISTRY,{value:cached}=await read(bucket,'manager/cloud/catalog.json');
- if(cached&&Date.now()-Date.parse(cached.fetchedAt)<300000)return cached;
+ if(cached?.loaderRevision===CATALOG_LOADER_REVISION&&Date.now()-Date.parse(cached.fetchedAt)<300000)return cached;
  try{
   const url=new URL(env.CATALOG_URL);if(url.protocol!=='https:'||!['image-r2-test-20261130--k4studios.netlify.app','www.k4studios.com'].includes(url.hostname)||url.pathname!=='/image-delivery-catalog.json')throw Error('Invalid catalog origin');
-  const fetched=await fetch(url,{signal:AbortSignal.timeout(15000),redirect:'error'});if(!fetched.ok)throw Error('Catalog unavailable');const data=await fetched.json();
+  url.searchParams.set('catalog',CATALOG_LOADER_REVISION);
+  // Workers without fetch_redirect_error reject redirect:'error' before making
+  // a request. Manual mode also forbids following redirects to other origins.
+  const fetched=await fetch(url,{signal:AbortSignal.timeout(15000),redirect:'manual'});if(!fetched.ok){await fetched.body?.cancel();throw Error('Catalog HTTP '+fetched.status);}const data=await fetched.json();
   if(data.version!==1||!Array.isArray(data.galleries)||!data.images||!data.sizes||data.galleries.some(gallery=>!isNamedGallery(gallery)))throw Error('Invalid named catalog');
   const entries=Object.entries(data.images);if(entries.length>20000||entries.some(([id,members])=>!/^i-[A-Za-z0-9]+$/.test(id)||!Array.isArray(members)||!members.length||members.some(index=>!Number.isInteger(index)||!data.galleries[index])||!data.sizes[id]))throw Error('Invalid named catalog');
-  const value={...data,fetchedAt:new Date().toISOString()};await bucket.put('manager/cloud/catalog.json',JSON.stringify(value));
+  const value={...data,loaderRevision:CATALOG_LOADER_REVISION,fetchedAt:new Date().toISOString()};await bucket.put('manager/cloud/catalog.json',JSON.stringify(value));
   await bucket.put('manager/eligible.json',JSON.stringify({version:1,galleries:data.galleries,images:data.images}),{httpMetadata:{contentType:'application/json'}});
   return value;
- }catch{if(cached)return cached;throw Error('Named gallery catalog unavailable');}
+ }catch(error){if(cached){await bucket.put('manager/cloud/catalog.json',JSON.stringify({...cached,lastRefreshAttempt:new Date().toISOString(),lastRefreshError:String(error.name+': '+error.message).slice(0,180)}));return cached;}throw Error('Named gallery catalog unavailable');}
 }
 async function saveState(env,id,result){
  await update(env.IMAGE_REGISTRY,STATE,old=>{

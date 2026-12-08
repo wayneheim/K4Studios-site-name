@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-04",
+  "site": "https://www.k4studios.com",
+  "deployId": "6b12679727b8ed931d1cff0a",
+  "publishedAt": "2026-12-04T07:12:35.814Z",
+  "previousProduction": "6b124d0b80c6468013711579",
+  "productionReady": true,
+  "authorization": "Wayne: fix. check. then publish to live site",
+  "scope": {
+    "collectionItemList": "Shared limited, edition-ordered catalogs feed both cards and schema; exact displayed title, URL, and description excerpt; emitted count equals card count",
+    "pendingCopyPacketPublished": true,
+    "painterlyCorrections": [
+      {
+        "id": "i-Nn7scqm",
+        "alt": "A woman in a long brown dress raises a stick in defiance across a split-rail fence at a man with raised hands, a second armed man at her side and a log cabin behind — painterly photography with tonal depth and narrative tension."
+      },
+      {
+        "id": "i-pNSX6cp",
+        "alt": "Lawman standing beside a railcar inside a train station, hat brim lowered as warm light falls across his coat and revolver — an example of painterly photography."
+      }
+    ],
+    "masterRecordsChanged": false,
+    "optionalImageRosterEnrichment": "Deferred by Wayne",
+    "baseLayoutImageRosters": "Implementation unchanged"
+  },
+  "verification": {
+    "livePages": [
+      {
+        "route": "/Western-Wall-Art",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "declared": 75,
+        "emitted": 75,
+        "displayedCards": 75,
+        "urlAndOrderMatch": "100%",
+        "descriptions": 75,
+        "otherSchemaUnchanged": true,
+        "altsAndVisibleContentUnchanged": true
+      },
+      {
+        "route": "/Modern-Western-Interior-Design-Art",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "declared": 68,
+        "emitted": 68,
+        "displayedCards": 68,
+        "urlAndOrderMatch": "100%",
+        "descriptions": 68,
+        "otherSchemaUnchanged": true,
+        "altsAndVisibleContentUnchanged": true
+      },
+      {
+        "route": "/Contemporary-Western-Art",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "declared": 114,
+        "emitted": 114,
+        "displayedCards": 114,
+        "urlAndOrderMatch": "100%",
+        "descriptions": 114,
+        "otherSchemaUnchanged": true,
+        "altsAndVisibleContentUnchanged": true
+      },
+      {
+        "route": "/cinematic-western-art",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "declared": 30,
+        "emitted": 30,
+        "displayedCards": 30,
+        "urlAndOrderMatch": "100%",
+        "descriptions": 30,
+        "otherSchemaUnchanged": true,
+        "altsAndVisibleContentUnchanged": true
+      },
+      {
+        "route": "/Western-Fine-Art",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "declared": 90,
+        "emitted": 90,
+        "displayedCards": 90,
+        "urlAndOrderMatch": "100%",
+        "descriptions": 90,
+        "otherSchemaUnchanged": true,
+        "altsAndVisibleContentUnchanged": true
+      },
+      {
+        "route": "/Narrative-Western-Art",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "jsonLdBlocks": 6,
+        "control": true
+      },
+      {
+        "route": "/One-Image-Movie",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "jsonLdBlocks": 3,
+        "control": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "jsonLdBlocks": 2,
+        "control": true
+      },
+      {
+        "route": "/",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "jsonLdBlocks": 6,
+        "control": true
+      },
+      {
+        "route": "/admin/GalleryDataSwapper",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "no-cache",
+        "jsonLdBlocks": 0,
+        "control": true
+      },
+      {
+        "route": "/Pictorialist-Photography",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "jsonLdBlocks": 6,
+        "control": true
+      },
+      {
+        "route": "/Blog/what-is-painterly-photography",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "jsonLdBlocks": 4,
+        "control": true
+      }
+    ],
+    "templateFamilyPages": 48,
+    "templateFamilyPassed": true,
+    "previewDesktopAndMobile": true,
+    "livePhotographs": [
+      {
+        "id": "i-Nn7scqm",
+        "src": "https://www.k4studios.com/img/i-Nn7scqm/do-you-hear-me-now-western-cowboy-art.jpg",
+        "width": 800,
+        "height": 575
+      },
+      {
+        "id": "i-pNSX6cp",
+        "src": "https://www.k4studios.com/img/i-pNSX6cp/l.jpg",
+        "width": 565,
+        "height": 768
+      }
+    ],
+    "allJsonLdParsed": true,
+    "normalizationNotes": [
+      "Cloudflare email-protection spans decoded for visible-copy comparison.",
+      "Existing development JPEG versus production R2 WebP selection normalized; all actual alt strings compared exactly."
+    ],
+    "ssrSmoke": {
+      "route": "/admin/GalleryDataSwapper",
+      "origin": "https://6b12679727b8ed931d1cff0a--k4studios.netlify.app",
+      "status": 200,
+      "cacheControl": "no-cache",
+      "liveDomainNote": "Cloudflare returns 403 to the automation client on this admin URL; the current production Netlify SSR handler returns 200."
+    }
+  },
+  "servingInventory": {
+    "changedPublicPages": {
+      "delivery": "Physical build-generated HTML files served by the CDN",
+      "netlifyServerlessInvocationsPerDay": 0,
+      "cachePolicy": "Existing observed HTTP Cache-Control: public,max-age=3600,must-revalidate; unchanged by this release"
+    },
+    "remainingSSR": [
+      {
+        "lane": "Admin ? standing live-data exception",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cachePolicy": "SSR, cache: no-cache; Data Swapper observed on the production deployment. Certificates retain their existing adapter policy.",
+        "expectedInvocationsPerDay": "Wayne-only on-demand use; no scheduled work added",
+        "measuredDailyBudget": null,
+        "measurementNote": "A current daily count was not available; no daily budget is inferred from the smoke checks."
+      },
+      {
+        "lane": "Retired cart endpoint",
+        "routes": [
+          "/api/cart/quote"
+        ],
+        "cachePolicy": "SSR source: no-store; existing public CDN /api/* retirement rule returns 410",
+        "expectedInvocationsPerDay": 0
+      }
+    ],
+    "newSSRRoutes": [],
+    "netlifyServerlessInvocationsPerDayAdded": 0,
+    "cloudflareWorkerInvocationsPerDayAdded": 0,
+    "edgeRoutingAndCacheRulesChanged": false,
+    "schedulesChanged": false,
+    "expeditionDelivery": "Existing R2/Edge live refresh path retained; no new site-publish freshness requirement introduced"
+  },
+  "receipts": {
+    "previewDeployId": "6b126493abc742f70c245834",
+    "remoteBuildTriggered": false
+  },
+  "sourceChangesCommitted": false
+}

@@ -89,7 +89,7 @@ function GalleryImageFrame({
   currentId,
   children,
 }) {
-  const className = "flex flex-col md:flex-row gap-6 md:gap-6 items-center justify-center md:min-h-[75vh]";
+  const className = "flex flex-col md:flex-row gap-6 md:gap-6 items-center md:items-start justify-center md:min-h-[75vh]";
 
   if (plain) {
     return (

@@ -34,7 +34,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Z54nXZm/0/MLHJKb5FqzgpJbjVvdWTcgckJZ24DnctwJ8n3cXfd/S/_WHO3500-Edit-Edit-S.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Z54nXZm/4/C9NrvW2VHNjJPNgxwzD67wZJ8q6nFbKx8rWKzWqgV-1796233059-O/i-Z54nXZm.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Z54nXZm/A",
-
     "keywords": [
       "Native American art prints",
       "Native American fine art photography",
@@ -46,19 +45,16 @@ export const galleryData = [
       "Native American tradition",
       "spirit of the West"
     ],
-
-    "story": "The land moves first. Not fast — just enough to be felt. No following it with the eyes. It passes through, the way it always has. Some things aren't watched for change. They're watched to make sure they're still there.",
+    "story": "The land moves first. Not fast - just enough to be felt. No following it with the eyes. It passes through, the way it always has. Some things aren't watched for change. They're watched to make sure they're still there.",
     "notes": "This work draws from the pictorialist tradition, favoring atmosphere and tonal restraint over explicit narrative. The composition allows the subject to exist within the land rather than against it, echoing early ethnographic portraiture while rejecting its distance. The softened edges, subdued contrast, and deliberate stillness invite prolonged viewing, positioning the figure not as a momentary subject, but as a presence shaped by continuity and lived history.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "show",
     "sortOrder": 0,
-    contentSource: "human",
-    srcX2: "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Z54nXZm/4/Kp2XG8Vkh6KTH2c6h5msq3PfhJTTQ6p4tCngNGZcN/X2/_WHO3500-Edit-Edit-2-X2.jpg"
+    "contentSource": "human",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Z54nXZm/4/Kp2XG8Vkh6KTH2c6h5msq3PfhJTTQ6p4tCngNGZcN/X2/_WHO3500-Edit-Edit-2-X2.jpg"
   },
   {
     "id": "i-67Qt8WM",
@@ -72,7 +68,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-67Qt8WM/1/M2hPXR8Vrcz45gQtKT69wNR2bjBdHbXpTKqq8tmZ5/S/_WHO0574-904-905-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Native-Americans/n-3qSRW8/i-67Qt8WM/A",
-
     "keywords": [
       "Native American art prints",
       "Native American fine art photography",
@@ -85,14 +80,13 @@ export const galleryData = [
       "spirit of the West",
       "Native American wall art"
     ],
-
     "story": "Close enough to touch, kept near for reasons that have nothing to do with protection. The wind moves past. Time does too. What is carried stays. Nothing needs saying. What matters is already held.",
     "notes": "This work reflects a lineage of restraint found in classic American figurative painting, where meaning is carried through posture, gesture, and silence rather than overt narrative. The softened tonal palette and controlled light recall pictorialist traditions while maintaining a contemporary psychological depth. It is an image that rewards prolonged viewing, offering collectors a piece rooted in cultural continuity, inner resolve, and timeless presence.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 1,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-nZbDC9C",
@@ -106,7 +100,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-nZbDC9C/3/NKfD2D6xFMwkHP6QTHzNNCwNN5kFwzdB9p5tkhsLT/S/_HF20466-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Native-Americans/n-3qSRW8/i-nZbDC9C/A",
-
     "keywords": [
       "Native American art prints",
       "Native American fine art photography",
@@ -119,14 +112,13 @@ export const galleryData = [
       "Native American tradition",
       "Native American wall art"
     ],
-
-    "story": "A past not left behind — standing side by side, close enough to feel yet just beyond reach. Standing true. That which was given — legacy not to be carried lightly. Each settling into the hands, the shoulders, every breath — not as burden, but as presence. Some things are not simply remembered. They are held.",
+    "story": "A past not left behind - standing side by side, close enough to feel yet just beyond reach. Standing true. That which was given - legacy not to be carried lightly. Each settling into the hands, the shoulders, every breath - not as burden, but as presence. Some things are not simply remembered. They are held.",
     "notes": "Time settles into this image through posture and gaze rather than action. The seated position lowers the energy of the frame, creating a sense of grounded presence that contrasts with the upward direction of the figure's attention. The softened tonal field removes distraction, allowing the viewer to engage with the quiet weight of experience. This is a work that invites slow looking, where meaning emerges through stillness rather than narrative progression.",
-    "rating": 1,
+    "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 2,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-zDcr5T3",
@@ -140,7 +132,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-zDcr5T3/0/K2c9cpst3Hd8sbMnNKrKW4zpHRpgmZf7QHzpLP32D/S/_HF24217-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Native-Americans/n-3qSRW8/i-zDcr5T3/A",
-
     "keywords": [
       "Native American fine art photography",
       "Native American photography",
@@ -156,14 +147,13 @@ export const galleryData = [
       "Western Native American gallery",
       "heritage and tradition in art"
     ],
-
     "story": "Nothing presses forward. The rifle rests where it belongs. Breath finds its own pace. Strength doesn't announce itself. It settles.",
     "notes": "This image aligns with pictorial traditions that privilege composure over action and authority over gesture. The relaxed stance and lowered tension place the viewer in a moment where readiness exists without urgency.\n\nSoft tonal compression and muted detail prevent heroic emphasis, allowing presence to remain grounded and credible. The work rewards prolonged viewing, where meaning accumulates through posture, stillness, and the quiet confidence of a figure fully at rest within himself.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 3,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-xfVhZw7",
@@ -177,7 +167,6 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-xfVhZw7/0/MRnGzC2SBJNK2g4x9sJHXRqdWQdRLdWR7tRt4z8mS/S/_WHO6048-923-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-xfVhZw7/A",
-
     "keywords": [
       "Native American fine art photography",
       "Native American portraits",
@@ -190,19 +179,18 @@ export const galleryData = [
       "Western Native American gallery",
       "fine art Western photography"
     ],
-
-    "story": "The sound has already passed. What remains is the space it left behind. Breath slows. The ground listens. This moment belongs to what comes after — after the call, after the movement, after the watching eyes turn away. Where noise once lived — carrying what does not need to be explained.",
+    "story": "The sound has already passed. What remains is the space it left behind. Breath slows. The ground listens. This moment belongs to what comes after - after the call, after the movement, after the watching eyes turn away. Where noise once lived - carrying what does not need to be explained.",
     "notes": "Silence carries the weight here more than any visible action. The figure exists without performance, allowing presence itself to become the subject rather than narrative or event.\n\nThere is a clear lineage here tied to pictorialist restraint and early ethnographic portraiture, but without distance or objectification. The softened edges and tonal quiet pull the viewer into a slower kind of engagement-one that asks for patience rather than reaction. The result is a work that holds space rather than fills it, rewarding those willing to remain with it.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 4,
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-BJWt4zd",
     "title": "What the Grass Hides",
-    "description": "A Native American man kneels in tall grass with a flintlock rifle held low, reading the field the way he was taught — by what moves, and by what should not. Wayne Heim's painterly handling keeps the black and white portrait suspended in that reading: Native American fine art photography about vigilance and heritage, and the long second before a moment declares itself, offered as fine art wall art with the old West still breathing in it.\n\n© Wayne Heim",
+    "description": "A Native American man kneels in tall grass with a flintlock rifle held low, reading the field the way he was taught - by what moves, and by what should not. Wayne Heim's painterly handling keeps the black and white portrait suspended in that reading: Native American fine art photography about vigilance and heritage, and the long second before a moment declares itself, offered as fine art wall art with the old West still breathing in it.\n\n© Wayne Heim",
     "alt": "Native American man with long hair and a feather behind his ear, kneeling in tall grass in a fringed buckskin shirt, holding a flintlock rifle low across his body in a painterly black and white portrait.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-BJWt4zd/0/NJSmXVrmJtPJqH3xdwzJjCb6TJJ6h23nGVfV7PC9F/XL/_WHO0996-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-BJWt4zd/0/NJSmXVrmJtPJqH3xdwzJjCb6TJJ6h23nGVfV7PC9F/XL/_WHO0996-Edit-XL.jpg",
@@ -211,27 +199,32 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-BJWt4zd/0/LzS5M7pr8rd8PMSpmhGhm8wMbGzZMQ2g7N8phMJtT/S/_WHO0996-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-BJWt4zd/A",
-
     "keywords": [
-      "Native American art prints; Native American fine art photography; Native American photography; Native American portraits; painterly Native American portraits; Native American heritage art; Native American tradition; spirit of the West; Native American wall art; Native American hunter portrait"
+      "Native American art prints",
+      "Native American fine art photography",
+      "Native American photography",
+      "Native American portraits",
+      "painterly Native American portraits",
+      "Native American heritage art",
+      "Native American tradition",
+      "spirit of the West",
+      "Native American wall art",
+      "Native American hunter portrait"
     ],
-
-    "story": "The grass tells him first.\nIt always does — a bend where no wind is.\n\nHe does not lift the rifle.\nNot yet.\n\nWhatever is coming can still choose to be nothing.",
-    "notes": "The composition works on a single strong diagonal: the rifle's barrel runs low across the frame and points the eye back into the sitter's face, so the weapon reads as punctuation rather than subject. Wayne Heim breaks the standing-portrait convention of the genre by dropping to grass level — the camera kneels with the sitter, and the tall grass closes over the lower frame until figure and field share one texture. Tonal control does the rest: the fringed buckskin holds the mid-tones while the face carries the frame's deepest contrast, a hierarchy that keeps the vigilance in the expression, not the equipment.",
+    "story": "The grass tells him first.\nIt always does - a bend where no wind is.\n\nHe does not lift the rifle.\nNot yet.\n\nWhatever is coming can still choose to be nothing.",
+    "notes": "The composition works on a single strong diagonal: the rifle's barrel runs low across the frame and points the eye back into the sitter's face, so the weapon reads as punctuation rather than subject. Wayne Heim breaks the standing-portrait convention of the genre by dropping to grass level - the camera kneels with the sitter, and the tall grass closes over the lower frame until figure and field share one texture. Tonal control does the rest: the fringed buckskin holds the mid-tones while the face carries the frame's deepest contrast, a hierarchy that keeps the vigilance in the expression, not the equipment.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "show",
     "sortOrder": 5,
-    contentSource: "ai"
+    "contentSource": "human"
   },
   {
     "id": "i-8NsWqJQ",
     "title": "At Full Draw",
-    "description": "A Native American warrior at full draw fills the frame — buffalo-horn headdress, painted face, the longbow stretched across the picture like a held note. Wayne Heim's painterly black and white treatment strips the scene to muscle, horn, and intent: Native American fine art photography that confronts rather than poses, a warrior portrait made as fine art wall art for collectors who want the West at its most direct.\n\n© Wayne Heim",
+    "description": "A Native American warrior at full draw fills the frame - buffalo-horn headdress, painted face, the longbow stretched across the picture like a held note. Wayne Heim's painterly black and white treatment strips the scene to muscle, horn, and intent: Native American fine art photography that confronts rather than poses, a warrior portrait made as fine art wall art for collectors who want the West at its most direct.\n\n© Wayne Heim",
     "alt": "Native American warrior wearing a buffalo-horn headdress and striped face paint, drawing a longbow at full stretch with a shield on his back, a tipi edge behind him, in a painterly black and white portrait.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-8NsWqJQ/0/K7XTDHVRfmJ6r9fQptQSLP6tnmjD5ms88Wv6nKzrF/XL/_HF27362-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-8NsWqJQ/0/K7XTDHVRfmJ6r9fQptQSLP6tnmjD5ms88Wv6nKzrF/XL/_HF27362-Edit-XL.jpg",
@@ -240,27 +233,32 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-8NsWqJQ/0/M4GzLswrsPjXmSmBZhfrtSMdpXdDwZm9jcLp66fgd/S/_HF27362-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-8NsWqJQ/A",
-
     "keywords": [
-      "Native American art prints; Native American fine art photography; Native American photography; Native American portraits; painterly Native American portraits; Native American heritage art; Native American tradition; spirit of the West; Native American wall art; Native American warrior portrait"
+      "Native American art prints",
+      "Native American fine art photography",
+      "Native American photography",
+      "Native American portraits",
+      "painterly Native American portraits",
+      "Native American heritage art",
+      "Native American tradition",
+      "spirit of the West",
+      "Native American wall art",
+      "Native American warrior portrait"
     ],
-
     "story": "The string knows the rest.\n\nHis arm does not shake. It has forgotten how.\n\nWhatever stands in front of that arrow has already decided.\nIt just hasn't said so out loud.",
-    "notes": "The longbow is the composition's engine — a single diagonal that enters one edge of the frame and leaves the other, with the sitter's extended arm doubling it, so the whole picture leans into the draw. Against the genre's habit of profile views and averted gazes, this portrait is frontal and confrontational: the painted face meets the viewer at the exact moment of greatest tension. The high-key, washed background works like a studio backdrop dragged outdoors, isolating horn, feather, and muscle in hard tonal contrast while the shield's curve behind the shoulder quietly echoes the bow's arc.",
+    "notes": "The longbow is the composition's engine - a single diagonal that enters one edge of the frame and leaves the other, with the sitter's extended arm doubling it, so the whole picture leans into the draw. Against the genre's habit of profile views and averted gazes, this portrait is frontal and confrontational: the painted face meets the viewer at the exact moment of greatest tension. The high-key, washed background works like a studio backdrop dragged outdoors, isolating horn, feather, and muscle in hard tonal contrast while the shield's curve behind the shoulder quietly echoes the bow's arc.",
     "rating": 5,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "show",
     "sortOrder": 6,
-    contentSource: "ai"
+    "contentSource": "human"
   },
   {
     "id": "i-99sTMBF",
     "title": "Covering the Crossing",
-    "description": "Two Native American men cross a reed-lined river in a birchbark canoe, one paddling in silence while the other holds a drawn bow across the water. Wayne Heim's painterly black and white handling turns the crossing into Native American fine art photography about teamwork and trust — the paddle and the bow working as one instrument — offered as fine art wall art with a story already in motion.\n\n© Wayne Heim",
+    "description": "Two Native American men cross a reed-lined river in a birchbark canoe, one paddling in silence while the other holds a drawn bow across the water. Wayne Heim's painterly black and white handling turns the crossing into Native American fine art photography about teamwork and trust - the paddle and the bow working as one instrument - offered as fine art wall art with a story already in motion.\n\n© Wayne Heim",
     "alt": "Two Native American men in a birchbark canoe on a reed-lined river, the man in front drawing a bow across the water while the man behind him paddles, both in fringed buckskin, in a painterly black and white photograph.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-99sTMBF/0/XL/_WHO6352-1722-1723-1726-2-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-99sTMBF/0/XL/_WHO6352-1722-1723-1726-2-XL.jpg",
@@ -269,21 +267,163 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-99sTMBF/0/S/_WHO6352-1722-1723-1726-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-99sTMBF/A",
-
     "keywords": [
-      "Native American art prints; Native American fine art photography; Native American photography; Native American portraits; painterly Native American portraits; Native American heritage art; Native American tradition; spirit of the West; Native American wall art; Native American canoe photograph"
+      "Native American art prints",
+      "Native American fine art photography",
+      "Native American photography",
+      "Native American portraits",
+      "painterly Native American portraits",
+      "Native American heritage art",
+      "Native American tradition",
+      "spirit of the West",
+      "Native American wall art",
+      "Native American canoe photograph"
     ],
-
-    "story": "The paddle makes no sound worth hearing.\n\nIt took them all morning to earn this quiet — the reeds, the current, the held breath of the man behind him.\n\nThe far bank doesn't know yet.",
-    "notes": "Depth is the subject here: the drawn bow and the sitter's forearm stack across the foreground while the second man's face emerges over his shoulder, so two portraits occupy one vertical axis without crowding. The canoe's curved bow rises into the lower frame and answers the bow's arc above it — the same gesture at two scales. Horizontal bands of reed and riffled water hold the tonal middle, and the painterly handling dissolves the far bank into haze, keeping every hard edge where the story lives: hands, string, and paddle.",
+    "story": "The paddle makes no sound worth hearing.\n\nIt took them all morning to earn this quiet - the reeds, the current, the held breath of the man behind him.\n\nThe far bank doesn't know yet.",
+    "notes": "Depth is the subject here: the drawn bow and the sitter's forearm stack across the foreground while the second man's face emerges over his shoulder, so two portraits occupy one vertical axis without crowding. The canoe's curved bow rises into the lower frame and answers the bow's arc above it - the same gesture at two scales. Horizontal bands of reed and riffled water hold the tonal middle, and the painterly handling dissolves the far bank into haze, keeping every hard edge where the story lives: hands, string, and paddle.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 7,
-    contentSource: "ai"
+    "contentSource": "human"
+  },
+  {
+    "id": "i-8DsWgJq",
+    "title": "Held Against the Sky",
+    "description": "A Native American warrior stands beneath a breaking sky at Fiddlers Green, South Dakota, a feather in his hair and a rifle held low across his body, while a seated elder wrapped in a striped blanket rests in the foreground below him. Wayne Heim's painterly black and white treatment holds the portrait in the long second before anything is decided: Native American fine art photography about vigilance and lineage, a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
+    "alt": "Native American warrior with long hair and a feather behind his ear, wearing a fringed buckskin shirt and holding a rifle low across his body, standing behind a seated elder wrapped in a striped blanket, beneath a breaking cloudy sky, in a painterly black and white portrait.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NhMVLMdfz3qCSRCRHwQbjpTGprs4RnBDxwKPRvCSr/XL/_HF26564-Edit-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NhMVLMdfz3qCSRCRHwQbjpTGprs4RnBDxwKPRvCSr/XL/_HF26564-Edit-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NXfd9Rw94PWHPzrB6HPwBLhngLxrNHsb782p8HvfW/L/_HF26564-Edit-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/Mt3NhCgm5K62DjDPhSN2S6Tf9nhJWCDRnSJxthc65/M/_HF26564-Edit-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NHKnn4S3w7GzsMSvJMrN4FRrSNgJtsX67XQ8kJ9ZL/S/_HF26564-Edit-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/MgSJpPTp6CG7mfnmSb9ZmzLrVGnJb6zj4Vzkn2kjm/X2/_HF26564-Edit-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/C23MLDTXcnhBmnwxgFpCbz8CTCJ24NqpbtGfKzpBs-1796237926-O/i-8DsWgJq.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/A",
+    "keywords": [
+      "Native American art prints",
+      "Native American fine art photography",
+      "Native American portraits",
+      "painterly Native American portraits",
+      "Native American heritage art",
+      "Native American tradition",
+      "spirit of the West",
+      "Native American wall art",
+      "Native American warrior portrait",
+      "Native American black and white photography",
+      "Indigenous portrait photography",
+      "elder",
+      "rifle",
+      "blanket",
+      "striped blanket",
+      "feather",
+      "fringed buckskin",
+      "breaking sky",
+      "Fiddlers Green",
+      "South Dakota"
+    ],
+    "story": "The air is still deciding.\nNot calm. Not yet loud.\n\nThe waiting has a shape now - long, patient, and close.\n\nWhatever comes next - it is already on its way.",
+    "notes": "Light does the first work here: a breaking sky, dark at the left and opening to the right, sets the tonal range, and the figure is placed against the brightest part of it, so the outline holds even as the detail softens. The composition stacks two figures on a single vertical axis - the standing warrior above, the seated elder below, wrapped in a striped blanket and cropped by the lower edge - and the rifle's low diagonal answers the cloud line above, so the eye travels between sky and ground without ever settling. That second presence, admitted only halfway into the frame, is the non-traditional choice: where the genre favors a single centered portrait, this image lets the crop do the work of a second sitter. The lineage is pictorialist - atmosphere over incident, tone over detail - and the felt effect is suspension, a held breath the viewer is asked to share.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 8,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-kmQBbfs",
+    "title": "Two Against the Wind",
+    "description": "Two Native American men stand beneath a cloudy sky at Fiddlers Green, South Dakota, a younger warrior with a feather in his hair in front and an elder with long gray hair and a long rifle carried upright behind him, both in fringed buckskin and facing the same way. Wayne Heim's painterly black and white treatment leaves the portrait suspended between what has been carried and what comes next: Native American fine art photography about lineage and resolve, a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
+    "alt": "Two Native American men in fringed buckskin shirts standing beneath a cloudy sky, a younger warrior with a feather in his hair in front and an elder with long gray hair and a long rifle carried upright behind him, both facing the same way, in a painterly black and white portrait.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/NFcw7rgdVkzNwV2k4pFgCpcMRXHhLNDWg2K94rMTt/XL/_WHO1316-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/NFcw7rgdVkzNwV2k4pFgCpcMRXHhLNDWg2K94rMTt/XL/_WHO1316-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/MKngcvkvHWBBfrjk7hms4xCxs8fMn3GrRXMmV7mNL/L/_WHO1316-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/LjnX6G3Dr9G9b8tcPGQMQQpN6HTM6qKnQFF5JFWVf/M/_WHO1316-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/KxKb53L7VDGShFBnKFV532mcSrLcpVZhR8XhqLknL/S/_WHO1316-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/LmDJfmwqpL6QTjks32DcBsPnfqtFW7SwGc8nQ33rK/X2/_WHO1316-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/BFnVrDfGS744HP3nJZ9PBpzrDmhhWxw24V5kMLks-1796237925-O/i-kmQBbfs.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/A",
+    "keywords": [
+      "Native American art prints",
+      "Native American fine art photography",
+      "Native American portraits",
+      "painterly Native American portraits",
+      "Native American heritage art",
+      "Native American tradition",
+      "spirit of the West",
+      "Native American wall art",
+      "Native American warrior portrait",
+      "Native American black and white photography",
+      "Indigenous portrait photography",
+      "elder",
+      "rifle",
+      "buckskin",
+      "fringe",
+      "fringed buckskin",
+      "feather",
+      "cloudy sky",
+      "Fiddlers Green",
+      "South Dakota"
+    ],
+    "story": "The wind has already chosen a side.\nIt always does - and it does not ask.\n\nThe road behind is long. The road ahead is longer.\n\nWhatever is coming - it comes down the same road.",
+    "notes": "Light does the first work here: a cloudy sky, dark at the left and opening to the right, sets the tonal range, and both figures are placed against its brightest passage, so the outlines hold even as the detail softens. The composition stacks two profiles on a single horizontal axis - the younger man in front, the elder a half-step behind - and the elder's long gray hair streams in the wind, a leading line that pulls the eye from one face to the other and back to the rifle carried upright at the frame's edge. That pairing is the non-traditional choice: where the genre favors a single centered portrait, this image makes the second figure the measure of the first, and the wind does the work of a narrative. The lineage is pictorialist - atmosphere over incident, tone over detail - and the felt effect is steadiness, two figures holding one direction while the sky moves behind them.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 9,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
+  },
+  {
+    "id": "i-KdgTXhF",
+    "title": "The Cry Carries",
+    "description": "A Native American warrior raises a long rifle high overhead with one arm and cries out beneath a cloudy sky at Fiddlers Green, South Dakota, a feather in his hair and a fringed buckskin shirt catching the wind. Wayne Heim's painterly black and white treatment freezes the portrait at its loudest second: Native American fine art photography about defiance and voice, a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
+    "alt": "Native American warrior with long hair and a feather in his hair, wearing a fringed buckskin shirt, raising a long rifle high overhead with one arm and crying out beneath a cloudy sky, in a painterly black and white portrait.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MqtNdfvfcspDs8hqGgGR7WVLBDSckpMrnNRJZCqJG/XL/_WHO1384-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MqtNdfvfcspDs8hqGgGR7WVLBDSckpMrnNRJZCqJG/XL/_WHO1384-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MwBQMFRPJnRKHHGKxHhcKZBxBMRvw23HmLHP8VzBM/L/_WHO1384-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/KP5dXhkW7djVS4NGPK6Zw3CxmPXRGVxwDgBZVGgPR/M/_WHO1384-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/LnXjNWGbWqNGB2Bj7vh9wLtKfD5cSW7sCq3R3ZnzT/S/_WHO1384-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MrzDsS2Q8t32bQSzKFZZKJKW9ZPhbGt3D9KR7LHdX/X2/_WHO1384-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/kVmgkPfcBtV4qmxVnLDMbFMXkt5gJNRT2BsT2Rnn-1796237925-O/i-KdgTXhF.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/A",
+    "keywords": [
+      "Native American art prints",
+      "Native American fine art photography",
+      "Native American portraits",
+      "painterly Native American portraits",
+      "Native American heritage art",
+      "Native American tradition",
+      "spirit of the West",
+      "Native American wall art",
+      "Native American warrior portrait",
+      "Native American black and white photography",
+      "Indigenous portrait photography",
+      "feather",
+      "rifle",
+      "buckskin",
+      "fringe",
+      "fringed buckskin",
+      "cloudy sky",
+      "Fiddlers Green",
+      "South Dakota"
+    ],
+    "story": "The cry does not ask for an answer.\nIt asks only to be carried.\n\nThe air takes it. The wind takes it.\n\nSomewhere, an answer is already forming.",
+    "notes": "Light does the first work here: a cloudy sky, bright behind the figure and darker at the edges, sets the tonal range, and the raised arm is placed against the brightest passage, so the rifle reads as a black vertical against the light. The composition is built on a single rising diagonal - the arm and the rifle barrel form one unbroken line from the lower frame to the top edge - and the streaming hair answers it with a horizontal counter-line, so the eye is pulled up and then held there. That vertical is the non-traditional choice: where the genre favors stillness and lowered weapons, this image spends its whole frame on a single upward gesture, and the shout is the only sound the picture needs. The lineage is pictorialist - atmosphere over incident, tone over detail - and the felt effect is release, a held breath let go at full volume.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 10,
+    "first_seen": "2026-12-01",
+    "contentSource": "human"
   }
 ];

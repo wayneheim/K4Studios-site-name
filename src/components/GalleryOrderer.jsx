@@ -125,26 +125,18 @@ function prettyLabelFromPath(fullPath) {
   return `[${rootName}] ${segs.join(" / ")}`;
 }
 
-async function loadGalleryDataFresh(selectedPath, fallbackLoader, label = "GalleryOrderer") {
-  const cacheBust = `_t=${Date.now()}`;
-  const freshPath = `${selectedPath}${selectedPath.includes("?") ? "&" : "?"}${cacheBust}`;
-
-  try {
-    const mod = await import(/* @vite-ignore */ freshPath);
-    if (Array.isArray(mod)) return mod;
-    if (Array.isArray(mod?.galleryData)) return mod.galleryData;
-    if (Array.isArray(mod?.default)) return mod.default;
-  } catch (error) {
-    console.warn(`[${label}] Fresh import failed for ${selectedPath}; falling back to module map.`, error);
-  }
-
-  if (typeof fallbackLoader !== "function") return [];
-
-  const mod = await fallbackLoader();
-  if (Array.isArray(mod)) return mod;
-  if (Array.isArray(mod?.galleryData)) return mod.galleryData;
-  if (Array.isArray(mod?.default)) return mod.default;
-  return [];
+async function loadGalleryDataFresh(selectedPath) {
+  // Read live data without importing it into Vite's client module graph: writing
+  // an imported dataset triggers a full-page reload and interrupts transfers.
+  const response = await fetch("/.netlify/functions/updateGalleryOrder", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ action: "read", datasetPath: selectedPath.replace(/^\//, "") }),
+  });
+  if (!response.ok) throw new Error(await response.text());
+  const result = await response.json();
+  if (!Array.isArray(result.galleryData)) throw new Error("Gallery data could not be loaded.");
+  return result.galleryData;
 }
 
 /** Read ?dataset=... from URL (supports hash routers, too) */
@@ -166,28 +158,14 @@ function getDatasetFromUrl() {
   }
 }
 
-const SKIP_BACKUP_PROMPT_KEY = "k4-gallery-orderer:skipBackupPrompt";
-
-function readSkipBackupPromptPreference() {
-  try {
-    return sessionStorage.getItem(SKIP_BACKUP_PROMPT_KEY) === "1";
-  } catch {
-    return false;
-  }
-}
-
-function writeSkipBackupPromptPreference(value) {
-  try {
-    if (value) {
-      sessionStorage.setItem(SKIP_BACKUP_PROMPT_KEY, "1");
-    } else {
-      sessionStorage.removeItem(SKIP_BACKUP_PROMPT_KEY);
-    }
-  } catch {}
-}
-
 /* ========= Component (Grid-only, server save) ========= */
 export default function GalleryOrderer({ datasetPath = "" }) {
+  useEffect(() => {
+    if (!import.meta.hot) return;
+    import.meta.hot.send('k4:orderer-open');
+    return () => import.meta.hot.send('k4:orderer-close');
+  }, []);
+
   // discover datasets in BOTH roots
   const modules = useMemo(() => {
     const maps = [
@@ -217,7 +195,10 @@ export default function GalleryOrderer({ datasetPath = "" }) {
   const [selectedIds, setSelectedIds] = useState([]);
   const [backupData, setBackupData] = useState(null);   // full array as loaded (incl ghost)
   const [items, setItems] = useState([]);               // working order (ghost excluded)
-  const [backupMade, setBackupMade] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState("");
+  const operationRef = useRef(false);
   const [dirty, setDirty] = useState(false);
   const [lastAction, setLastAction] = useState(null);
   const [deletedIds, setDeletedIds] = useState([]);     // track deleted image IDs for series cleanup
@@ -232,13 +213,6 @@ export default function GalleryOrderer({ datasetPath = "" }) {
 
   // context menu state
   const [contextMenu, setContextMenu] = useState({ visible: false, x: 0, y: 0, itemId: null, action: null, targetPath: '' });
-  const [pendingTransfer, setPendingTransfer] = useState(null);
-  const [showBackupPrompt, setShowBackupPrompt] = useState(false);
-  const [backupOptions, setBackupOptions] = useState({ source: true, target: true });
-  const [skipBackupPrompt, setSkipBackupPrompt] = useState(() => {
-    if (typeof window === "undefined") return false;
-    return readSkipBackupPromptPreference();
-  });
 
   // --- Read ?dataset=... from URL (consistent with DataSwapper)
   const [urlDataset, setUrlDataset] = useState("");
@@ -282,28 +256,33 @@ export default function GalleryOrderer({ datasetPath = "" }) {
     }
   }, [selectedPath]);
 
-  useEffect(() => {
-    writeSkipBackupPromptPreference(skipBackupPrompt);
-  }, [skipBackupPrompt]);
-
   // load dataset
   useEffect(() => {
     let cancelled = false;
     async function load() {
       if (!selectedPath) return;
-      const arr = await loadGalleryDataFresh(selectedPath, modules[selectedPath], "GalleryOrderer");
-      if (cancelled) return;
+      setLoading(true);
+      setLoadError("");
+      setBackupData(null);
+      setItems([]);
+      try {
+        const arr = await loadGalleryDataFresh(selectedPath);
+        if (cancelled) return;
 
-      setBackupData(arr);
-      const vis = arr.filter(isRealItem);
-      setItems(vis);
-      setBackupMade(false);
-      setDirty(false);
-      setFilter("");
-      setShowTitles(false);
-      setDeletedIds([]); // Clear deleted IDs when switching galleries
-      lastMoveRef.current = null;
-      setLastAction(null);
+        setBackupData(arr);
+        const vis = arr.filter(isRealItem);
+        setItems(vis);
+        setDirty(false);
+        setFilter("");
+        setShowTitles(false);
+        setDeletedIds([]); // Clear deleted IDs when switching galleries
+        lastMoveRef.current = null;
+        setLastAction(null);
+      } catch (error) {
+        if (!cancelled) setLoadError(error.message);
+      } finally {
+        if (!cancelled) setLoading(false);
+      }
     }
     load();
     return () => { cancelled = true; };
@@ -313,14 +292,13 @@ export default function GalleryOrderer({ datasetPath = "" }) {
   // close context menu on outside click
   useEffect(() => {
     function handleClickOutside() {
-      if (showBackupPrompt) return;
       if (contextMenu.visible) {
         closeContextMenu();
       }
     }
     document.addEventListener('click', handleClickOutside);
     return () => document.removeEventListener('click', handleClickOutside);
-  }, [contextMenu.visible, showBackupPrompt]);
+  }, [contextMenu.visible]);
 
   function note(msg) {
     setLastAction(`${msg} — ${new Date().toLocaleTimeString()}`);
@@ -333,8 +311,7 @@ export default function GalleryOrderer({ datasetPath = "" }) {
     const galleryName = selectedPath ? prettyLabelFromPath(selectedPath).replace(/[^a-zA-Z0-9-_]/g, "-") : "unknown";
     downloadText(JSON.stringify(backupData, null, 2), `ORDER-BACKUP-${galleryName}-${ts}.json`);
     downloadText(buildMjsJson(backupData, "galleryData"), `ORDER-BACKUP-${galleryName}-${ts}.mjs`);
-    setBackupMade(true);
-    note("Backup created, ordering unlocked");
+    note("Downloaded loaded-data backup");
   }
 
   // filter
@@ -360,7 +337,7 @@ export default function GalleryOrderer({ datasetPath = "" }) {
   const dragFromIndex = useRef(null);
 
   function onDragStart(e, id) {
-    if (!backupMade) { e.preventDefault(); return; }
+    if (operationRef.current) { e.preventDefault(); return; }
     const idx = idxById.get(id);
     dragFromIndex.current = idx;
     e.dataTransfer.effectAllowed = "move";
@@ -407,9 +384,10 @@ export default function GalleryOrderer({ datasetPath = "" }) {
   useEffect(() => { setSelectedIds([]); }, [selectedPath, items]);
 
   function resetOrder() {
-    if (!backupData) return;
+    if (!backupData || operationRef.current) return;
     setItems(backupData.filter(isRealItem));
     setDirty(false);
+    setDeletedIds([]);
     lastMoveRef.current = null;
     note("Order reset to loaded");
   }
@@ -442,6 +420,7 @@ export default function GalleryOrderer({ datasetPath = "" }) {
 
     // Deep clone and normalize everything so no object references carry over
     const cloned = items.map((it) => ({
+      ...it,
       id: it.id,
       title: it.title ?? "",
       alt: it.alt ?? "",
@@ -506,9 +485,8 @@ export default function GalleryOrderer({ datasetPath = "" }) {
   }
 
   // Save to server (Netlify function) – send FULL ARRAY so visibility persists
-  async function saveOrderHere({ reload = true } = {}) {
-    if (!backupMade) { alert("Please create a backup first."); return; }
-    if (!selectedPath) return;
+  async function persistCurrentGallery() {
+    if (!selectedPath || !backupData) return false;
 
     const datasetPathClean = selectedPath.replace(/^\//, ""); // strip leading slash
     const fullArray = JSON.parse(JSON.stringify(buildFinalArray()));
@@ -525,6 +503,7 @@ export default function GalleryOrderer({ datasetPath = "" }) {
         }),
       });
       if (!res.ok) throw new Error(await res.text());
+      await res.json();
 
       // Clear series occurrences only after the gallery/release transaction succeeds.
       if (deletedAtSave.length > 0) {
@@ -552,26 +531,29 @@ export default function GalleryOrderer({ datasetPath = "" }) {
       note("Syncing with Archive...");
       await syncArchive(fullArray, datasetPathClean, deletedAtSave);
       
-      note("Saved order/visibility in-place");
+      setBackupData(fullArray);
+      setItems(fullArray.filter(isRealItem));
+      lastMoveRef.current = null;
+      note("Gallery saved");
       setDirty(false);
-      // Refresh page AFTER syncArchive completes (not before!)
-      if (reload) window.location.reload();
       return true;
     } catch (err) {
-      alert("Server save failed. Falling back to download.\n\n" + err.message);
-      const filename = datasetPathClean.split("/").pop() || "gallery.mjs";
-      const text = buildMjsJson(fullArray, "galleryData");
-      downloadText(text, filename);
-      note(`Downloaded → ${filename}`);
-      setDirty(deletedAtSave.length > 0);
+      alert("Gallery save failed. Your edits are still here. Retry Save Gallery or choose Download .mjs.\n\n" + err.message);
       return false;
     }
   }
 
-  useEffect(() => {
-    // On mount, always restore unlocked state (no backup prompt, ordering enabled)
-    setBackupMade(true);
-  }, []);
+  async function saveOrderHere() {
+    if (operationRef.current) return;
+    operationRef.current = true;
+    setBusy(true);
+    try {
+      await persistCurrentGallery();
+    } finally {
+      operationRef.current = false;
+      setBusy(false);
+    }
+  }
 
   // Optional manual download
   function saveAsDownload() {
@@ -581,7 +563,6 @@ export default function GalleryOrderer({ datasetPath = "" }) {
     const text = buildMjsJson(buildFinalArray(), "galleryData");
     downloadText(text, filename);
     note(`Downloaded → ${filename}`);
-    setDirty(false);
   }
 
   // context menu handler
@@ -602,7 +583,6 @@ export default function GalleryOrderer({ datasetPath = "" }) {
 
     setDeletedIds((prev) => Array.from(new Set([...prev, ...uniqueIds])));
     setItems((currentItems) => currentItems.filter((it) => !idSet.has(it.id)));
-    setBackupData((currentData) => currentData?.filter((it) => !idSet.has(it.id)) ?? currentData);
     setSelectedIds((currentSelected) => currentSelected.filter((id) => !idSet.has(id)));
     setDirty(true);
   }
@@ -625,109 +605,44 @@ export default function GalleryOrderer({ datasetPath = "" }) {
     return selectedIds.includes(itemId) ? selectedIds : [itemId];
   }
 
-  function startTransfer(actionType) {
-    if (!contextMenu.targetPath) return;
-
-    const transferRequest = {
-      itemId: contextMenu.itemId,
-      action: actionType,
-      targetPath: contextMenu.targetPath,
-    };
-    setPendingTransfer(transferRequest);
-
-    if (skipBackupPrompt) {
-      performAction({
-        transferRequestOverride: transferRequest,
-        actionOverride: actionType,
-        backupSelections: { source: false, target: false },
-        skipBackups: true,
-      });
-      closeContextMenu();
-      return;
-    }
-
-    setBackupOptions({ source: true, target: true });
-    setShowBackupPrompt(true);
+  function startTransfer(action) {
+    if (!contextMenu.targetPath || operationRef.current) return;
+    const request = { itemId: contextMenu.itemId, action, targetPath: contextMenu.targetPath };
     closeContextMenu();
+    void performAction(request);
   }
 
-  // perform move or copy
-  async function performAction(options = {}) {
-    const { actionOverride, backupSelections, skipBackups = false, transferRequestOverride } = options;
-    const transferRequest = transferRequestOverride || pendingTransfer || contextMenu;
-    const { itemId, action: contextAction, targetPath } = transferRequest;
-    const action = actionOverride || contextAction;
-    if (!itemId || !action || !targetPath) return;
-
-    // Warn if unsaved changes before moving
-    if (action === 'move' && dirty) {
-      const proceed = window.confirm('You have unsaved changes. Do you want to save before moving? Click OK to save, Cancel to discard changes and continue.');
-      if (proceed) {
-        // Keep this page alive until the transfer completes. Reloading during
-        // this save can abort the follow-up request that removes the source.
-        const saved = await saveOrderHere({ reload: false });
-        if (!saved) return;
-      } else {
-        setDirty(false);
-      }
-    }
-
+  async function performAction({ itemId, action, targetPath }) {
+    if (!itemId || !action || !targetPath || targetPath === selectedPath || operationRef.current) return;
+    // Capture selection before saving, since refreshing the saved baseline clears it.
     const actionItemIds = getActionItemIds(itemId);
-    const actionItems = actionItemIds
-      .map((id) => items.find((it) => it.id === id))
-      .filter(Boolean);
-    if (actionItems.length === 0) return;
+    const actionItems = actionItemIds.map(id => items.find(item => item.id === id)).filter(Boolean);
+    if (!actionItems.length) return;
 
-    // Load target data for backup download / duplicate preview
-    const targetData = await loadGalleryDataFresh(targetPath, modules[targetPath], "GalleryOrderer:target");
-    const targetIdSet = new Set(targetData.map((it) => it.id));
-    const itemsAlreadyInTarget = actionItems.filter((it) => targetIdSet.has(it.id));
-    const itemsToAdd = actionItems.filter((it) => !targetIdSet.has(it.id));
-
-    if (itemsAlreadyInTarget.length > 0) {
-      if (action === 'move') {
-        const confirmDelete = window.confirm(
-          itemsAlreadyInTarget.length === actionItems.length
-            ? 'The selected image(s) are already in the target gallery. Do you want to delete them from the source gallery?'
-            : `${itemsAlreadyInTarget.length} selected image(s) are already in the target gallery. They can be removed from the source while the remaining ${itemsToAdd.length} are added to the target. Continue?`
-        );
-        if (!confirmDelete) {
-          closeContextMenu();
-          return;
-        }
-      } else if (action === 'copy') {
-        if (itemsToAdd.length === 0) {
-          alert('All selected image(s) are already in the target gallery. Nothing to copy.');
-          closeContextMenu();
-          return;
-        }
-      }
-    }
-
-    // download backups if selected and not skipping for session
-    const effectiveBackupOptions = backupSelections || backupOptions;
-
-    if (!skipBackups) {
-      if (effectiveBackupOptions.source) {
-        const ts = new Date().toISOString().replace(/[:.]/g, "-");
-        const sourceFilename = `BACKUP-${selectedPath.split('/').pop()}-${ts}`;
-        downloadText(JSON.stringify(backupData, null, 2), `${sourceFilename}.json`);
-        downloadText(buildMjsJson(backupData, "galleryData"), `${sourceFilename}.mjs`);
-      }
-      if (effectiveBackupOptions.target) {
-        const ts = new Date().toISOString().replace(/[:.]/g, "-");
-        const targetFilename = `BACKUP-${targetPath.split('/').pop()}-${ts}`;
-        downloadText(JSON.stringify(targetData, null, 2), `${targetFilename}.json`);
-        downloadText(buildMjsJson(targetData, "galleryData"), `${targetFilename}.mjs`);
-      }
-    }
-
-    // prepare updated data
-    const normalizedItems = itemsToAdd.map((item) => normalizeItem(item));
-    const actionIdSet = new Set(actionItemIds);
-
+    operationRef.current = true;
+    setBusy(true);
     try {
-      const res = await fetch("/.netlify/functions/updateGalleryOrder", {
+      const targetData = await loadGalleryDataFresh(targetPath);
+      const targetIds = new Set(targetData.map(item => item.id));
+      const duplicates = actionItems.filter(item => targetIds.has(item.id));
+      const addedCount = actionItems.length - duplicates.length;
+      if (duplicates.length) {
+        if (action === 'copy' && !addedCount) {
+          alert('All selected image(s) are already in the target gallery. Nothing to copy.');
+          return;
+        }
+        if (action === 'move' && !window.confirm(
+          addedCount
+            ? `${duplicates.length} selected image(s) are already in the target gallery. Remove them from the source and move the remaining ${addedCount}?`
+            : 'The selected image(s) are already in the target gallery. Remove them from the source gallery?'
+        )) return;
+      }
+
+      // Persist current ordering, titles, visibility, and deletions before transferring.
+      // A failed save leaves the edits intact and prevents the transfer.
+      if (dirty && !await persistCurrentGallery()) return;
+
+      const response = await fetch("/.netlify/functions/updateGalleryOrder", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -738,40 +653,27 @@ export default function GalleryOrderer({ datasetPath = "" }) {
           itemIds: actionItemIds,
         }),
       });
-      if (!res.ok) throw new Error(await res.text());
-      await res.json();
-    } catch (err) {
-      alert(`Failed to ${action} item(s): ${err.message}`);
-      return;
-    }
+      if (!response.ok) throw new Error(await response.text());
+      await response.json();
 
-    setPendingTransfer(null);
-
-    // update local state if current dataset affected
-    if (action === 'move' && targetPath !== selectedPath) {
-      setItems((currentItems) => currentItems.filter((it) => !actionIdSet.has(it.id)));
-      setBackupData((currentData) => currentData?.filter((it) => !actionIdSet.has(it.id)) ?? currentData);
-      setSelectedIds((currentSelected) => currentSelected.filter((id) => !actionIdSet.has(id)));
-      // Both files were already persisted by the transfer endpoint.
-      setDirty(false);
-    }
-
-    const movedCount = actionItems.length;
-    const addedCount = normalizedItems.length;
-    const duplicateCount = itemsAlreadyInTarget.length;
-    if (action === 'move') {
-      if (duplicateCount > 0 && addedCount === 0) {
-        note(movedCount === 1 ? 'Deleted item from source (already in target)' : `Deleted ${movedCount} items from source (already in target)`);
-      } else if (duplicateCount > 0) {
-        note(`Moved ${addedCount} and removed ${duplicateCount} already in target`);
-      } else {
-        note(movedCount === 1 ? `Moved item to ${targetPath.split('/').pop()}` : `Moved ${movedCount} items to ${targetPath.split('/').pop()}`);
+      if (action === 'move') {
+        const movedIds = new Set(actionItemIds);
+        setItems(current => current.filter(item => !movedIds.has(item.id)));
+        setBackupData(current => current?.filter(item => !movedIds.has(item.id)) ?? current);
+        setSelectedIds(current => current.filter(id => !movedIds.has(id)));
+        lastMoveRef.current = null;
+        setDirty(false);
       }
-    } else {
-      note(addedCount === 1 ? `Copied item to ${targetPath.split('/').pop()}` : `Copied ${addedCount} items to ${targetPath.split('/').pop()}`);
+      const destination = targetPath.split('/').pop();
+      note(action === 'move'
+        ? `Moved ${actionItems.length} image(s) to ${destination}; galleries saved`
+        : `Copied ${addedCount} image(s) to ${destination}; galleries saved`);
+    } catch (error) {
+      alert(`Failed to ${action} image(s). You can keep editing and retry.\n\n${error.message}`);
+    } finally {
+      operationRef.current = false;
+      setBusy(false);
     }
-    window.location.reload();
-    closeContextMenu();
   }
 
   const total = items.length;
@@ -786,6 +688,8 @@ export default function GalleryOrderer({ datasetPath = "" }) {
         color: "#2a1f17",
       }}
     >
+      {loadError && <p role="alert" className="mb-3 text-red-700">Could not load gallery: {loadError}</p>}
+      <fieldset disabled={busy || loading} className="min-w-0" style={{ border: 0, padding: 0, margin: 0 }}>
       {/* Header Bar */}
       <div
         style={{
@@ -839,7 +743,7 @@ export default function GalleryOrderer({ datasetPath = "" }) {
         </button>
       </div>
 
-      {/* dataset + backup gate */}
+      {/* Dataset and optional backup download */}
       <div className="flex flex-wrap items-center gap-2 mb-3">
 
         <select
@@ -854,18 +758,9 @@ export default function GalleryOrderer({ datasetPath = "" }) {
           ))}
         </select>
 
-        {!backupMade ? (
-          <>
-            <button onClick={ensureBackup} className="px-3 py-1 rounded-md border bg-white">
-              1) Make Data Backup
-            </button>
-            <button onClick={() => { setBackupMade(true); }} className="px-3 py-1 rounded-md border bg-gray-50 ml-2">
-              Skip Backup
-            </button>
-          </>
-        ) : (
-          <span className="text-green-700">✅ Backup created — ordering unlocked</span>
-        )}
+        <button onClick={ensureBackup} className="px-3 py-1 rounded-md border bg-white">
+          Download Backup (.json + .mjs)
+        </button>
 
         <div className="ml-auto flex items-center gap-2">
           <input
@@ -899,8 +794,8 @@ export default function GalleryOrderer({ datasetPath = "" }) {
       <div className="mb-3 flex flex-wrap items-center gap-2">
         {dirty && <span className="text-red-600 font-medium">Unsaved changes</span>}
 
-        <button onClick={saveOrderHere} className="px-3 py-1 rounded-md border">
-          Save Here (server)
+        <button onClick={saveOrderHere} disabled={!backupData} className="px-3 py-1 rounded-md border bg-green-50">
+          {busy ? "Saving..." : "Save Gallery"}
         </button>
         <button onClick={saveAsDownload} className="px-3 py-1 rounded-md border">
           Download .mjs
@@ -943,7 +838,7 @@ export default function GalleryOrderer({ datasetPath = "" }) {
 
       {/* grid DnD */}
       <div
-        className={`${!backupMade ? "pointer-events-none opacity-60" : ""}`}
+        className={busy ? "pointer-events-none opacity-60" : ""}
         style={{
           display: "grid",
           gap: "0.75rem",
@@ -1013,7 +908,6 @@ export default function GalleryOrderer({ datasetPath = "" }) {
                     onChange={e => {
                       const newTitle = e.target.value;
                       setItems(items => items.map(item => item.id === it.id ? { ...item, title: newTitle } : item));
-                      setBackupData(data => data.map(item => item.id === it.id ? { ...item, title: newTitle } : item));
                       setDirty(true);
                     }}
                   />
@@ -1127,84 +1021,12 @@ export default function GalleryOrderer({ datasetPath = "" }) {
         </div>
       )}
 
-      {/* backup prompt */}
-      {showBackupPrompt && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50"
-          onClick={(e) => e.stopPropagation()}
-        >
-          <div
-            className="bg-white p-6 rounded-md shadow-lg max-w-md w-full"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <h3 className="text-lg font-semibold mb-4">Backup Before Proceeding</h3>
-            <p className="mb-4 text-sm">Before {pendingTransfer?.action === 'move' ? 'moving' : 'copying'} the item, download backups of the affected files?</p>
-            <div className="space-y-2 mb-4">
-              <label className="flex items-center">
-                <input
-                  type="checkbox"
-                  checked={backupOptions.source}
-                  onChange={(e) => setBackupOptions(prev => ({ ...prev, source: e.target.checked }))}
-                  className="mr-2"
-                />
-                Backup source file ({selectedPath.split('/').pop()})
-              </label>
-              <label className="flex items-center">
-                <input
-                  type="checkbox"
-                  checked={backupOptions.target}
-                  onChange={(e) => setBackupOptions(prev => ({ ...prev, target: e.target.checked }))}
-                  className="mr-2"
-                />
-                Backup target file ({pendingTransfer?.targetPath?.split('/').pop() || ''})
-              </label>
-              <label className="flex items-center">
-                <input
-                  type="checkbox"
-                  checked={skipBackupPrompt}
-                  onChange={(e) => setSkipBackupPrompt(e.target.checked)}
-                  className="mr-2"
-                />
-                Don't show backup prompt again this session
-              </label>
-            </div>
-            <div className="flex gap-2 justify-end">
-              <button
-                onClick={() => {
-                  const backupSelections = { ...backupOptions };
-                  const skipForThisAction = skipBackupPrompt;
-                  const transferRequest = pendingTransfer;
-                  setShowBackupPrompt(false);
-                  performAction({
-                    transferRequestOverride: transferRequest,
-                    backupSelections,
-                    skipBackups: skipForThisAction,
-                  });
-                }}
-                className="px-4 py-2 rounded-md border bg-blue-50 hover:bg-blue-100"
-              >
-                Proceed
-              </button>
-              <button
-                onClick={() => {
-                  setShowBackupPrompt(false);
-                  setPendingTransfer(null);
-                  closeContextMenu();
-                }}
-                className="px-4 py-2 rounded-md border"
-              >
-                Cancel
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
-
       <div className="mt-4 text-xs opacity-70">
-        Drag to reorder. Use the S/H buttons to show/hide items. Click <strong>Save Here (server)</strong> to overwrite
-        the dataset file via Netlify (order + visibility). If the server save fails, use <strong>Download .mjs</strong>
-        as a fallback.
+        Drag to reorder. Use S/H to show or hide images. <strong>Save Gallery</strong> saves your edits to the
+        stored gallery dataset. <strong>Download .mjs</strong> exports a local copy without saving the gallery.
+        Moving or copying images saves pending edits automatically. You can keep editing after every save.
       </div>
+      </fieldset>
     </div>
   );
 }

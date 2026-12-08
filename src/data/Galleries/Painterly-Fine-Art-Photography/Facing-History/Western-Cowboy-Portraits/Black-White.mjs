@@ -3901,9 +3901,9 @@ export const galleryData = [
   },
   {
     "id": "i-RRw2Tfr",
-    "title": "Frontier Life Cowboy",
-    "description": "Explore frontier life with Wayne Heim's western fine art. This rugged spirit piece conveys rustic charm, outlaw portraits, and frontier life, perfect for fans of western fine art.\n\n© Wayne Heim",
-    "alt": "A Western rider and horse pause along a rocky ridge in painterly Wild West photography.",
+    "title": "Branded",
+    "description": "An older cowboy fills the frame in a tight black-and-white portrait, his weathered face and full gray beard lit softly against a misty, clouded backdrop. A dark neckerchief wraps his throat, and his wide-brimmed hat carries a C on its crown. A rifle stands upright at his side, his hand resting on it, and his gaze meets the camera without flinching. There is no landscape behind him, no horse, no task at hand - only the man himself, held in a single quiet moment. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
+    "alt": "An older bearded cowboy in a wide-brimmed hat marked with a C looks straight into the camera, a rifle held upright at his side, in a tight black-and-white portrait against a soft, misty backdrop.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRw2Tfr/1/KQ4dV453DcJgz9GR4jX34vqXCDLh67Ld42TmSKv7m/XL/_WHO6275-934-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRw2Tfr/1/KQ4dV453DcJgz9GR4jX34vqXCDLh67Ld42TmSKv7m/XL/_WHO6275-934-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRw2Tfr/1/KphR2j8PbXDmSf3CQMP2P8ZmZv9GxGC4Rnwzc92D2/L/_WHO6275-934-L.jpg",
@@ -3911,6 +3911,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRw2Tfr/1/MzzcxHFTqmbttTRzHbhKkJ3StWdw5Zksmh5GWkv8Z/S/_WHO6275-934-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRw2Tfr/A",
+
     "keywords": [
       "fine art",
       "photography",
@@ -3920,27 +3921,36 @@ export const galleryData = [
       "portrait",
       "cowboy",
       "frontier life",
-      "western fine art",
-      "rugged spirit",
-      "rustic charm",
-      "outlaw portraits",
-      "wild west photography",
-      "frederic remington"
+      "frederic remington",
+      "bearded cowboy",
+      "weathered face",
+      "cowboy hat",
+      "hat mark",
+      "neckerchief",
+      "rifle",
+      "close-up portrait",
+      "black and white portrait",
+      "South Dakota",
+      "painterly photography"
     ],
-    "story": "This image embodies rugged spirit and wild west photography, captured by Wayne Heim in his signature style. It reflects frontier life, western fine art, and the open tension of the American West.\n\n© Wayne Heim",
-    "notes": "",
+
+    "story": "Nothing here is in a hurry. The years sit where the light cannot smooth them, and the road behind runs longer than the road ahead. What was carried this far is still being carried. The mark on the hat is the only signature it needs.\n\n© Wayne Heim",
+    "notes": "The light is soft and diffused, falling evenly across the sitter's face so that every line of weathering reads without harsh shadow. The composition is a tight head-and-shoulders crop, the brim of the hat forming a strong horizontal that anchors the frame while the upright rifle gives a quiet vertical counterweight at the edge. The backdrop dissolves into mist, removing all context so the portrait carries nothing but the man. In the lineage of Remington's character studies, the image trusts a single face to carry the whole West. The non-traditional choice is the closeness itself: no horse, no range, no action - the portrait refuses the wide open spaces the genre usually demands and asks the viewer to stand this close instead. The effect is intimate and unflinching; the sitter does not perform for the camera, and the viewer feels met rather than shown.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 101,
+
     "themes": {
       "sketches-of-legends": 109
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-kWGVCXW",
-    "title": "",
-    "description": "",
+    "title": "What She Watches",
+    "description": "A blonde woman in a plaid dress stands beneath a tree, her arms around two young girls with braided hair who lean their heads against her. The girl on one side looks toward the camera while the other rests with her eyes nearly closed, and the woman's own gaze travels past the frame. Dappled light filters through the branches above them, softening the black-and-white tones into something quiet and unhurried. This painterly narrative Western photograph, made in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A blonde woman in a plaid dress embraces two young girls with braided hair, who lean against her under a tree, in a black-and-white portrait.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/Kfgcp8MffmpqRvGzdtZ4SST55Qsbcs4PdPP2dM7T9/XL/_WHO3901-Edit-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/Kfgcp8MffmpqRvGzdtZ4SST55Qsbcs4PdPP2dM7T9/XL/_WHO3901-Edit-Edit-XL.jpg",
@@ -3965,10 +3975,14 @@ export const galleryData = [
       "black and white",
       "echoes of the west",
       "medora",
-      "north dakota"
+      "north dakota",
+      "blonde woman",
+      "daughters",
+      "mother and daughters",
+      "painterly photography"
     ],
-    "story": "",
-    "notes": "",
+    "story": "Two small weights settle against her, and she does not move. The branches hold the light the way they always have. Whatever she is watching has not arrived yet - and whatever it is, it will find them like this: together, unhurried, and already decided.\n\n© Wayne Heim",
+    "notes": "The light is dappled and soft, filtering through the branches above so that the three figures are lit in gentle patches rather than a single hard source. The composition is a tight triangular grouping, the mother's head at the apex and the two girls leaning in from either side, the tree trunk at the left giving a strong vertical that steadies the frame. The background dissolves into soft foliage, keeping all attention on the closeness of the group. In the lineage of the Pictorialist family portrait, the image trusts tenderness over grandeur to carry the West. The non-traditional choice is the subject itself: no rider, no range, no solitary figure against the sky - a mother and her daughters, held close under a tree, carry the frontier as surely as any cowboy. The effect is quiet and disarming; the viewer is not shown a story so much as allowed to stand beside it.",
     "rating": 4,
     "galleries": [
       "Other/Photo-Shoots/North-Dakota"

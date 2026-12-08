@@ -2321,6 +2321,1061 @@ export const chapterDoorwayAssignments = {
     "href": "/Western-Photography-Prints",
     "frameIndex": 4
   },
+  "i-gcx5g9X": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 0
+  },
+  "i-Dw9TGRH": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 1
+  },
+  "i-Bg5KWtk": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 2
+  },
+  "i-mxtsPmq": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 3
+  },
+  "i-TPbKRCS": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 4
+  },
+  "i-2cQVpgH": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 0
+  },
+  "i-HFtT4Q6": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 1
+  },
+  "i-mvWmnkT": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 2
+  },
+  "i-J7ZSksr": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 3
+  },
+  "i-P3zKJrZ": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 4
+  },
+  "i-hnzVv7N": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 0
+  },
+  "i-tWpm3PW": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 1
+  },
+  "i-5wzbMt4": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 2
+  },
+  "i-NMrtBSG": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 3
+  },
+  "i-57W5f2r": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 4
+  },
+  "i-KQz8wWh": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 0
+  },
+  "i-ddzwbnX": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 1
+  },
+  "i-Fq42GPr": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 2
+  },
+  "i-bg7f3fb": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 3
+  },
+  "i-wqPFcvt": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 4
+  },
+  "i-27bzZJ8": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 0
+  },
+  "i-SzT7KTB": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 1
+  },
+  "i-zwnJdVs": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 2
+  },
+  "i-zd65q94": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 3
+  },
+  "i-SDjNXTK": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 4
+  },
+  "i-CxHhsBx": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 0
+  },
+  "i-Z3S4JfF": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 1
+  },
+  "i-P9gxXrV": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 2
+  },
+  "i-HqGGCkJ": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 3
+  },
+  "i-DctTrNG": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 4
+  },
+  "i-sCTcLkz": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 0
+  },
+  "i-26JfdBG": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 1
+  },
+  "i-8Rhbq5s": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 2
+  },
+  "i-NHRmfkr": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 3
+  },
+  "i-rt4hFzL": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 4
+  },
+  "i-gvw9fpG": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 0
+  },
+  "i-LqQvxKs": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 1
+  },
+  "i-b3wKqDw": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 2
+  },
+  "i-VXj8V5h": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 3
+  },
+  "i-bdXk7Cx": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 4
+  },
+  "i-BMbRx5T": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 0
+  },
+  "i-GCKgRn2": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 1
+  },
+  "i-wcc8fnq": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 2
+  },
+  "i-XdRjTQX": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 3
+  },
+  "i-ZcD4fRZ": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 4
+  },
+  "i-ghFHq9T": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 0
+  },
+  "i-j4qKfDs": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 1
+  },
+  "i-gqXFFh6": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 2
+  },
+  "i-GBCGDnQ": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 3
+  },
+  "i-vSZD9vJ": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 4
+  },
+  "i-MV7XSMB": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 0
+  },
+  "i-FX3j9dj": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 1
+  },
+  "i-bk3NbBk": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 2
+  },
+  "i-T8zWV6j": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 3
+  },
+  "i-Hhz57kr": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 4
+  },
+  "i-8nNTpWp": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 0
+  },
+  "i-ZNQkw3G": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 1
+  },
+  "i-HKL4Wkz": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 2
+  },
+  "i-gLWcq2c": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 3
+  },
+  "i-Khr5m27": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 4
+  },
+  "i-hwxftjK": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 0
+  },
+  "i-rS5vJCv": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 1
+  },
+  "i-khxCLLB": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 2
+  },
+  "i-D8DM82H": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 3
+  },
+  "i-dBjHWS2": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 4
+  },
+  "i-6HJPwZC": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 0
+  },
+  "i-KSjhpnn": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 1
+  },
+  "i-gnHVDVn": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 2
+  },
+  "i-6cCgrSb": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 3
+  },
+  "i-dzbLJ9N": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 4
+  },
+  "i-wBqCvQv": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 0
+  },
+  "i-pvDDK2L": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 1
+  },
+  "i-XLhgVgj": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 2
+  },
+  "i-dMrfcnW": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 3
+  },
+  "i-p98hCBw": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 4
+  },
+  "i-2tVfbKt": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 0
+  },
+  "i-bk4CkXR": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 1
+  },
+  "i-swzQL2w": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 2
+  },
+  "i-qCwtSpd": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 3
+  },
+  "i-Ldvgx6c": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 4
+  },
+  "i-MkT5KvX": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 0
+  },
+  "i-ZpMZkMC": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 1
+  },
+  "i-rBM8m3p": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 2
+  },
+  "i-MPLV6j6": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 3
+  },
+  "i-LJqNMfd": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 4
+  },
+  "i-DmX6WnR": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 0
+  },
+  "i-5gjnxXr": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 1
+  },
+  "i-R6gkCKR": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 2
+  },
+  "i-BJjFTR7": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 3
+  },
+  "i-DPVn2Mt": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 4
+  },
+  "i-hbqxR2C": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 0
+  },
+  "i-rJTNHxr": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 1
+  },
+  "i-8MWD9Zk": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 2
+  },
+  "i-TvQDjS3": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 3
+  },
+  "i-p6Ttb2p": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 4
+  },
+  "i-cdd6kJ8": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 0
+  },
+  "i-LB84RMM": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 1
+  },
+  "i-MfL9wsj": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 2
+  },
+  "i-skxxqH3": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 3
+  },
+  "i-m6DR2FR": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 4
+  },
+  "i-Kncv2Pg": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 0
+  },
+  "i-5LbHbKg": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 1
+  },
+  "i-bFKhSX6": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 2
+  },
+  "i-RCdV4qG": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 3
+  },
+  "i-JJHwJmS": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 4
+  },
+  "i-RCwBnQv": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 0
+  },
+  "i-ffBV67P": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 1
+  },
+  "i-7fVrFW8": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 2
+  },
+  "i-Z2XjZxd": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 3
+  },
+  "i-M9nsFM2": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 4
+  },
+  "i-GTNbXhc": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 0
+  },
+  "i-cKQWBTh": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 1
+  },
+  "i-wgjW9P9": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 2
+  },
+  "i-wN86CBv": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 3
+  },
+  "i-HLgkWHw": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 4
+  },
+  "i-wCm7jmJ": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 0
+  },
+  "i-5b4rs3N": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 1
+  },
+  "i-5X25vZG": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 2
+  },
+  "i-42mw3W8": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 3
+  },
+  "i-ncB29Zj": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 4
+  },
+  "i-V6MpVGC": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 0
+  },
+  "i-WZ26bSb": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 1
+  },
+  "i-dDtNsQN": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 2
+  },
+  "i-PJKPfXv": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 3
+  },
+  "i-WHFm8dq": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 4
+  },
+  "i-HkPvwgM": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 0
+  },
+  "i-GMqtxfJ": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 1
+  },
+  "i-wN3Jm56": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 2
+  },
+  "i-mWdGWhz": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 3
+  },
+  "i-Wz5ChdB": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 4
+  },
+  "i-MTnkbbW": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 0
+  },
+  "i-vp25nsg": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 1
+  },
+  "i-BzksKgR": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 2
+  },
+  "i-KPtqdvB": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 3
+  },
+  "i-j3dqcgw": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 4
+  },
+  "i-G97JJGZ": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 0
+  },
+  "i-tpd6VnS": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 1
+  },
+  "i-6PVG6JB": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 2
+  },
+  "i-qS5cr4C": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 3
+  },
+  "i-JqBKZg5": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 4
+  },
+  "i-LJ85DTs": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 0
+  },
+  "i-VQ3wXnh": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 1
+  },
+  "i-phL7LGd": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 2
+  },
+  "i-hrkcBwd": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 3
+  },
+  "i-CpzJc6m": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 4
+  },
+  "i-zdVVWjr": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 0
+  },
+  "i-rXSB5Xk": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 1
+  },
+  "i-XQXSZzW": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 2
+  },
+  "i-5C4Ph8B": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 3
+  },
+  "i-Wtwbr3H": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 4
+  },
+  "i-p6NmgC2": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 0
+  },
+  "i-Vgq438x": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 1
+  },
+  "i-RSk94M9": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 2
+  },
+  "i-dc9X7hT": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 3
+  },
+  "i-RWN4LZn": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 4
+  },
+  "i-7bqwnm3": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 0
+  },
+  "i-H8rkkrz": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 1
+  },
+  "i-zbzV9Vs": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 2
+  },
+  "i-WkSzw97": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 3
+  },
+  "i-VmbmHdH": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 4
+  },
+  "i-6SnrfHn": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 0
+  },
+  "i-qRdRJrJ": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 1
+  },
+  "i-Gjkng3g": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 2
+  },
+  "i-JkQg5QR": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 3
+  },
+  "i-KKFT746": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 4
+  },
+  "i-VzCVb9V": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 0
+  },
+  "i-Mgmt7Dx": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 1
+  },
+  "i-qkcWxLr": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 2
+  },
+  "i-9BJr2pc": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 3
+  },
+  "i-V6hWQms": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 4
+  },
+  "i-JVgpDGC": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 0
+  },
+  "i-f6ktZZ4": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 1
+  },
+  "i-Lbd9fRD": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 2
+  },
+  "i-CGgQbpL": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 3
+  },
+  "i-RSJ5xX8": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 4
+  },
+  "i-MbtLmTk": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 0
+  },
+  "i-ckkf2x2": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 1
+  },
+  "i-r4vtqRZ": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 2
+  },
+  "i-MgfHLmJ": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 3
+  },
+  "i-v8JKwBT": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 4
+  },
+  "i-WBJ3qRg": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 0
+  },
+  "i-3x9Q8Zp": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 1
+  },
+  "i-sfHM7JG": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 2
+  },
+  "i-rkvTsCG": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 3
+  },
+  "i-gdmkLfh": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 4
+  },
+  "i-qbqVg6X": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 0
+  },
+  "i-M3fXnkq": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 1
+  },
+  "i-mKKzXgK": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 2
+  },
+  "i-qVp6kFw": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 3
+  },
+  "i-RmsxHdG": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 4
+  },
+  "i-PdXB57m": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 0
+  },
+  "i-WqfdZgm": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 1
+  },
+  "i-qrgr2Sr": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 2
+  },
+  "i-Hh389tf": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 3
+  },
+  "i-nCx27XD": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 4
+  },
+  "i-tt5Cp24": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 0
+  },
+  "i-87mwd9t": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 1
+  },
+  "i-5fjB6Xt": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 2
+  },
+  "i-WgjwjVs": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 3
+  },
+  "i-H5RR9Fs": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 4
+  },
+  "i-X96mCPq": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 0
+  },
+  "i-pG9NjFW": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 1
+  },
+  "i-k4B5f5g": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 2
+  },
+  "i-zPPCs4s": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 3
+  },
+  "i-NGJtWC2": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 4
+  },
+  "i-CdPF4Wx": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 0
+  },
+  "i-GPGwrks": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 1
+  },
+  "i-HBFJHND": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 2
+  },
+  "i-9BbQphG": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 3
+  },
+  "i-Qz68CtR": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 4
+  },
+  "i-7XF2NrG": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 0
+  },
   "i-mqQxwNn": {
     "theme": "western",
     "href": "/American-Western-Art",
@@ -3059,6 +4114,276 @@ export const chapterDoorwayAssignments = {
   "i-vmMfszQ": {
     "theme": "western",
     "href": "/cowboy-fine-art-prints",
+    "frameIndex": 4
+  },
+  "i-kKcx52H": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 1
+  },
+  "i-7Z2rczf": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 2
+  },
+  "i-vDwX3B8": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 3
+  },
+  "i-4NBJjDX": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 4
+  },
+  "i-5csGp2n": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 0
+  },
+  "i-wG2H7zm": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 1
+  },
+  "i-j3RgBNG": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 2
+  },
+  "i-9xnQbpJ": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 3
+  },
+  "i-wvg9ZKg": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 4
+  },
+  "i-KfBpfF6": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 0
+  },
+  "i-SbND2kk": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 1
+  },
+  "i-b94MfwV": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 2
+  },
+  "i-Mw2qHrj": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 3
+  },
+  "i-SWgzjbr": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 4
+  },
+  "i-Wf6JT6Z": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 0
+  },
+  "i-b2ctkGC": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 1
+  },
+  "i-NK73FJ9": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 2
+  },
+  "i-Pz3rfmR": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 3
+  },
+  "i-BRh4835": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 4
+  },
+  "i-R5K27Hv": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 0
+  },
+  "i-QzcBW9G": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 1
+  },
+  "i-dbK9xpf": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 2
+  },
+  "i-MQfFD3X": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 3
+  },
+  "i-QjxSGFd": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 4
+  },
+  "i-gVpntH9": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 0
+  },
+  "i-4m4P5PB": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 1
+  },
+  "i-qpFsCT6": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 2
+  },
+  "i-cGN4m2x": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 3
+  },
+  "i-c8KvSxs": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 4
+  },
+  "i-nTkWVjB": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 0
+  },
+  "i-htQtDrk": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 1
+  },
+  "i-nDVf27H": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 2
+  },
+  "i-nzJgHZH": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 3
+  },
+  "i-HRVmWkS": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 4
+  },
+  "i-tN2bchq": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 0
+  },
+  "i-StGvkhK": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 1
+  },
+  "i-p8t3Jrv": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 2
+  },
+  "i-7LQJtqD": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 3
+  },
+  "i-zhz33Wx": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 4
+  },
+  "i-bmR6Cq9": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 0
+  },
+  "i-zCk6kBX": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 1
+  },
+  "i-J5t9JbH": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 2
+  },
+  "i-XMNrMRs": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 3
+  },
+  "i-fCtJFdX": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 4
+  },
+  "i-pPwW7Tm": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 0
+  },
+  "i-KdgTXhF": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 1
+  },
+  "i-kmQBbfs": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 2
+  },
+  "i-qK9fkwj": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 3
+  },
+  "i-6hk4gXz": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 4
+  },
+  "i-gn2RzqJ": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 0
+  },
+  "i-8DsWgJq": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 1
+  },
+  "i-5QrNNHt": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 2
+  },
+  "i-LtrNcdT": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 3
+  },
+  "i-jhHLhDj": {
+    "theme": "western",
+    "href": "/western-art-prints",
     "frameIndex": 4
   },
   "i-6xn5rMd": {
@@ -3926,6 +5251,426 @@ export const chapterDoorwayAssignments = {
     "href": "/Western-Frontier-Art",
     "frameIndex": 2
   },
+  "i-5SK7RDF": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 0
+  },
+  "i-fHHC5b7": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 1
+  },
+  "i-jfcqxFP": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 2
+  },
+  "i-74QNFqc": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 3
+  },
+  "i-49n73fN": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 4
+  },
+  "i-cMx8dwr": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 0
+  },
+  "i-gx44F9F": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 1
+  },
+  "i-Kg4HCtT": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 2
+  },
+  "i-f5dsHNq": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 3
+  },
+  "i-QQSmgZx": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 4
+  },
+  "i-LZWqqWP": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 0
+  },
+  "i-CzgNDds": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 1
+  },
+  "i-7dwkDgT": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 2
+  },
+  "i-3Hq2CMD": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 3
+  },
+  "i-r992mSD": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 4
+  },
+  "i-KpcJwCN": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 0
+  },
+  "i-GF8K2NQ": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 1
+  },
+  "i-VhKPJF8": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 2
+  },
+  "i-C5Wf55X": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 3
+  },
+  "i-RPrQXKL": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 4
+  },
+  "i-fzrsjDB": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 0
+  },
+  "i-K33zTT2": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 1
+  },
+  "i-T6z8J3m": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 2
+  },
+  "i-mZ8G94s": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 3
+  },
+  "i-TWPrPbv": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 4
+  },
+  "i-JxWgV2f": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 0
+  },
+  "i-C5HrLkf": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 1
+  },
+  "i-Np88MRH": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 2
+  },
+  "i-TPNKMMJ": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 3
+  },
+  "i-xpz3DMq": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 4
+  },
+  "i-tRNTj7q": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 0
+  },
+  "i-9bXDW8t": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 1
+  },
+  "i-ZDpsxMD": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 2
+  },
+  "i-2CL9vVL": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 3
+  },
+  "i-qN3R6n3": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 4
+  },
+  "i-nrQv6QQ": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 0
+  },
+  "i-NGpmQGM": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 1
+  },
+  "i-tGNNdWW": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 2
+  },
+  "i-QSD8DFn": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 3
+  },
+  "i-9rhrBLc": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 4
+  },
+  "i-hzL3WfH": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 0
+  },
+  "i-J4WBBkT": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 1
+  },
+  "i-xvT3ks8": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 2
+  },
+  "i-4LZwPRM": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 3
+  },
+  "i-SvMvqZg": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 4
+  },
+  "i-xftSz6m": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 0
+  },
+  "i-83btwtJ": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 1
+  },
+  "i-Pxn5Tmc": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 2
+  },
+  "i-6rHLvWj": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 3
+  },
+  "i-BJSXZm2": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 4
+  },
+  "i-q5tPNKs": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 0
+  },
+  "i-tPMW8nM": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 1
+  },
+  "i-8fktWwm": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 2
+  },
+  "i-Mmx4PKD": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 3
+  },
+  "i-JLL58mn": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 4
+  },
+  "i-r3Mt3c3": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 0
+  },
+  "i-FGnS8fd": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 1
+  },
+  "i-bqMPwdJ": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 2
+  },
+  "i-GLQNz3L": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 3
+  },
+  "i-3CxTJ8M": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 4
+  },
+  "i-jjkpM3B": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 0
+  },
+  "i-5hf4MzH": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 1
+  },
+  "i-dKHZnG8": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 2
+  },
+  "i-tTsGM4D": {
+    "theme": "western",
+    "href": "/vintage-western-art",
+    "frameIndex": 3
+  },
+  "i-hvxrCcc": {
+    "theme": "western",
+    "href": "/wild-west-art",
+    "frameIndex": 4
+  },
+  "i-8xDTQMC": {
+    "theme": "western",
+    "href": "/Western-Frontier-Art",
+    "frameIndex": 0
+  },
+  "i-9JC9K3k": {
+    "theme": "western",
+    "href": "/American-Western-Art",
+    "frameIndex": 1
+  },
+  "i-XVhV6Jr": {
+    "theme": "western",
+    "href": "/western-artwork",
+    "frameIndex": 2
+  },
+  "i-HpwP9Qt": {
+    "theme": "western",
+    "href": "/western-art-prints",
+    "frameIndex": 3
+  },
+  "i-Lxjtx2V": {
+    "theme": "western",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 4
+  },
+  "i-PCKpb83": {
+    "theme": "western",
+    "href": "/western-photos",
+    "frameIndex": 0
+  },
+  "i-kVgHxsx": {
+    "theme": "western",
+    "href": "/cowboy-pictures",
+    "frameIndex": 1
+  },
+  "i-NgZFtd5": {
+    "theme": "western",
+    "href": "/western-cowboy-pictures",
+    "frameIndex": 2
+  },
+  "i-vHgzTrB": {
+    "theme": "western",
+    "href": "/cowboy-art-prints",
+    "frameIndex": 3
+  },
+  "i-2Zb65RB": {
+    "theme": "western",
+    "href": "/cowboy-fine-art-prints",
+    "frameIndex": 4
+  },
+  "i-GTRWHk8": {
+    "theme": "western",
+    "href": "/Western-Cowboy-Photography",
+    "frameIndex": 0
+  },
+  "i-nftNHC6": {
+    "theme": "western",
+    "href": "/Cowboy-Photography",
+    "frameIndex": 1
+  },
+  "i-h67C7BC": {
+    "theme": "western",
+    "href": "/western-portrait-photography",
+    "frameIndex": 2
+  },
+  "i-NxMcXSf": {
+    "theme": "western",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 3
+  },
+  "i-NXM7bSq": {
+    "theme": "western",
+    "href": "/Western-Wall-Art",
+    "frameIndex": 4
+  },
+  "i-JLcsMmx": {
+    "theme": "western",
+    "href": "/western-cowboy-art",
+    "frameIndex": 0
+  },
+  "i-qcvcxJ2": {
+    "theme": "western",
+    "href": "/Narrative-Western-Art",
+    "frameIndex": 1
+  },
+  "i-dJ48mgz": {
+    "theme": "western",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 2
+  },
+  "i-JZcx2vs": {
+    "theme": "western",
+    "href": "/Cowboy-Fine-Art-Photography",
+    "frameIndex": 3
+  },
   "i-2GsTkqf": {
     "theme": "western",
     "href": "/cowboy-fine-art-prints",
@@ -4365,6 +6110,16 @@ export const chapterDoorwayAssignments = {
     "theme": "western",
     "href": "/Western-Black-and-White-Photography",
     "frameIndex": 1
+  },
+  "i-kWGVCXW": {
+    "theme": "western",
+    "href": "/american-wild-west",
+    "frameIndex": 4
+  },
+  "i-8CMjLL3": {
+    "theme": "western",
+    "href": "/old-west-pictures",
+    "frameIndex": 0
   },
   "i-gQmqxZJ": {
     "theme": "nativeAmerican",
@@ -14940,17 +16695,12 @@ export const chapterDoorwayAssignments = {
     "theme": "engrained",
     "href": "/Engrained",
     "frameIndex": 1
-  },
-  "i-gcx5g9X": {
-    "theme": "western",
-    "href": "/western-cowboy-art",
-    "frameIndex": 0
   }
 };
 
 export const chapterDoorwayCursors = {
   "nativeAmerican": 32,
-  "western": 806,
+  "western": 1156,
   "civilWar": 92,
   "wwii": 729,
   "roaring20s": 48,
@@ -14961,11 +16711,11 @@ export const chapterDoorwayCursors = {
 };
 
 export const chapterDoorwayAssignmentMeta = {
-  "generatedAt": "2026-12-02T03:38:13.266Z",
-  "assignedCount": 2989,
+  "generatedAt": "2026-12-07T17:22:26.982Z",
+  "assignedCount": 3339,
   "themeCounts": {
     "nativeAmerican": 30,
-    "western": 760,
+    "western": 1110,
     "civilWar": 92,
     "wwii": 726,
     "roaring20s": 48,

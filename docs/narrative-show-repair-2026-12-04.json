@@ -1,0 +1,3237 @@
+{
+  "completedAt": "2026-12-04T12:41:22.178Z",
+  "status": "Live verification passed",
+  "cause": "The alt-work artifact copied a stale 3231-entry image manifest; the pre-alt deploy contained 3580 entries, including 12 book-show images missing from the stale copy.",
+  "repair": "Restored the exact pre-alt manifest; added storyData to manifest generation; changed only the manifest cache-key URL in the exact deployed image-worker bundle.",
+  "netlify": {
+    "site_id": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+    "site_name": "k4studios",
+    "deploy_id": "6b12b4146ceba4361b3dcfa5",
+    "deploy_url": "https://6b12b4146ceba4361b3dcfa5--k4studios.netlify.app",
+    "logs": "https://app.netlify.com/projects/k4studios/deploys/6b12b4146ceba4361b3dcfa5",
+    "function_logs": "https://app.netlify.com/projects/k4studios/logs/functions",
+    "edge_function_logs": "https://app.netlify.com/projects/k4studios/logs/edge-functions",
+    "url": "https://www.k4studios.com",
+    "publishedAt": "2026-12-04T12:38:05.224Z",
+    "previousProduction": "6b12a476147fcb91c2d50674",
+    "onlyPublicFileChanged": "/image-manifest.json",
+    "manifestEntries": 3580,
+    "manifestSha256": "677a1a59a032c5736a0531c51326d483d1ef17fc0eaf6921b0f308b59b99ffe3",
+    "newFunctions": 0,
+    "ssrAndCachePolicies": "Unchanged"
+  },
+  "worker": {
+    "completedAt": "2026-12-04T12:39:29.395Z",
+    "worker": "k4-image-proxy",
+    "published": true,
+    "change": "Only the manifest URL version changed in the currently deployed bundle",
+    "oldUrl": "https://www.k4studios.com/image-manifest.json?v=20260924-getting-past",
+    "newUrl": "https://www.k4studios.com/image-manifest.json?v=20261204-restored-677a1a59a032",
+    "beforeSha256": "d4415ff2d070a7b2d1284e68ac224aa7874f14e6fbb31a1614eb00349769b19b",
+    "afterSha256": "d9cbf09e0d807acaad702cc267e94e6a8129ec4b7b39c6466afd9158fb3b69a5",
+    "bindingsAndConfiguration": "Preserved by script-content-only API",
+    "siteDeployChanged": false,
+    "newFunctions": 0,
+    "cacheTTLChanges": 0,
+    "deployment": {
+      "id": "10f1c59d-9d1b-41d3-974e-a1e0bd5fbbbd",
+      "versions": [
+        {
+          "version_id": "e18c738f-585c-4aab-b117-43c6607d8346",
+          "percentage": 100
+        }
+      ]
+    }
+  },
+  "local": {
+    "checkedAt": "2026-12-04T12:34:43.572Z",
+    "origin": "http://127.0.0.1:4325",
+    "passed": true,
+    "results": [
+      {
+        "mobile": false,
+        "slides": [
+          {
+            "id": "i-dBjHWS2",
+            "title": "Narrative Western Art",
+            "src": "http://127.0.0.1:4325/img/i-dBjHWS2/narrative-western-art-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 583,
+            "narrationPlaying": true
+          },
+          {
+            "id": "i-LJqNMfd",
+            "title": "Evening Conversation",
+            "src": "http://127.0.0.1:4325/img/i-LJqNMfd/evening-conversation-narrative-western-art-v1.jpg",
+            "width": 444,
+            "height": 600,
+            "narrationPlaying": true
+          },
+          {
+            "id": "i-MTnkbbW",
+            "title": "H & P",
+            "src": "http://127.0.0.1:4325/img/i-MTnkbbW/h-and-p-narrative-western-art-v1.jpg",
+            "width": 396,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-DctTrNG",
+            "title": "Where's the Buffalo?",
+            "src": "http://127.0.0.1:4325/img/i-DctTrNG/where-s-the-buffalo-narrative-western-art-v1.jpg",
+            "width": 450,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-NKdPDCg",
+            "title": "Darn Socks",
+            "src": "http://127.0.0.1:4325/img/i-NKdPDCg/darn-socks-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 670,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-phL7LGd",
+            "title": "Speak Wyeth. Carry a Big Gun.",
+            "src": "http://127.0.0.1:4325/img/i-phL7LGd/speak-wyeth-carry-a-big-gun-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 595,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-XQXSZzW",
+            "title": "Whiskey, luck and bad decisions",
+            "src": "http://127.0.0.1:4325/img/i-XQXSZzW/whiskey-luck-and-bad-decisions-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 575,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-M3fXnkq",
+            "title": "Willing Another Tomorrow",
+            "src": "http://127.0.0.1:4325/img/i-M3fXnkq/willing-another-tomorrow-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 510,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-LqQvxKs",
+            "title": "Chicken Pot Pie",
+            "src": "http://127.0.0.1:4325/img/i-LqQvxKs/chicken-pot-pie-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-Vr8vzjt",
+            "title": "This Is Where I Stand",
+            "src": "http://127.0.0.1:4325/img/i-Vr8vzjt/this-is-where-i-stand-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-xpv7z8j",
+            "title": "Land of Promise and Threat",
+            "src": "http://127.0.0.1:4325/img/i-xpv7z8j/land-of-promise-and-threat-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 799,
+            "height": 336,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-7VWX9vk",
+            "title": "One Way Out",
+            "src": "http://127.0.0.1:4325/img/i-7VWX9vk/one-way-out-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 557,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-LL2Gp5r",
+            "title": "Special Delivery",
+            "src": "http://127.0.0.1:4325/img/i-LL2Gp5r/special-delivery-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 521,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-gxMVNh3",
+            "title": "Tumbleweed Whispers",
+            "src": "http://127.0.0.1:4325/img/i-gxMVNh3/tumbleweed-whispers-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-B7ZSdfs",
+            "title": "Till Death Do Us Part",
+            "src": "http://127.0.0.1:4325/img/i-B7ZSdfs/till-death-do-us-part-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 557,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-HBRmWg4",
+            "title": "Cough and Covenant",
+            "src": "http://127.0.0.1:4325/img/i-HBRmWg4/cough-and-covenant-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 576,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-rfFBRQM",
+            "title": "Untimely Parting",
+            "src": "http://127.0.0.1:4325/img/i-rfFBRQM/untimely-parting-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 576,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-cFhZXJc",
+            "title": "Dust or Desperation",
+            "src": "http://127.0.0.1:4325/img/i-cFhZXJc/dust-or-desperation-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 568,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-NxjDRLV",
+            "title": "No coyotes, just a snake!",
+            "src": "http://127.0.0.1:4325/img/i-NxjDRLV/no-coyotes-just-a-snake-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-JVgpDGC",
+            "title": "Devil's in the Details",
+            "src": "http://127.0.0.1:4325/img/i-JVgpDGC/devil-s-in-the-details-narrative-western-art-v1.jpg",
+            "width": 799,
+            "height": 584,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-trZrk2w",
+            "title": "Night Raid",
+            "src": "http://127.0.0.1:4325/img/i-trZrk2w/night-raid-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-XLhgVgj",
+            "title": "The Break of Dawn - The Final Chapter",
+            "src": "http://127.0.0.1:4325/img/i-XLhgVgj/the-break-of-dawn-the-final-chapter-narrative-western-art-v1.jpg",
+            "width": 750,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-9BhX2Lj",
+            "title": "Lenore",
+            "src": "http://127.0.0.1:4325/img/i-9BhX2Lj/lenore-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 576,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-VzCVb9V",
+            "title": "Plain Choices",
+            "src": "http://127.0.0.1:4325/img/i-VzCVb9V/plain-choices-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-r5Pb7zJ",
+            "title": "Signs",
+            "src": "http://127.0.0.1:4325/img/i-r5Pb7zJ/signs-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-qVp6kFw",
+            "title": "Nowhere Left to Turn",
+            "src": "http://127.0.0.1:4325/img/i-qVp6kFw/nowhere-left-to-turn-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 517,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-Vgq438x",
+            "title": "The Promised Land",
+            "src": "http://127.0.0.1:4325/img/i-Vgq438x/the-promised-land-narrative-western-art-v1.jpg",
+            "width": 780,
+            "height": 600,
+            "narrationPlaying": true
+          }
+        ],
+        "thumbnailsLoaded": 27,
+        "narrationSamples": 3
+      },
+      {
+        "mobile": true,
+        "slides": [
+          {
+            "id": "i-dBjHWS2",
+            "title": "Narrative Western Art",
+            "src": "http://127.0.0.1:4325/img/i-dBjHWS2/narrative-western-art-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 583,
+            "narrationPlaying": true
+          },
+          {
+            "id": "i-LJqNMfd",
+            "title": "Evening Conversation",
+            "src": "http://127.0.0.1:4325/img/i-LJqNMfd/evening-conversation-narrative-western-art-v1.jpg",
+            "width": 444,
+            "height": 600,
+            "narrationPlaying": true
+          },
+          {
+            "id": "i-MTnkbbW",
+            "title": "H & P",
+            "src": "http://127.0.0.1:4325/img/i-MTnkbbW/h-and-p-narrative-western-art-v1.jpg",
+            "width": 396,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-DctTrNG",
+            "title": "Where's the Buffalo?",
+            "src": "http://127.0.0.1:4325/img/i-DctTrNG/where-s-the-buffalo-narrative-western-art-v1.jpg",
+            "width": 450,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-NKdPDCg",
+            "title": "Darn Socks",
+            "src": "http://127.0.0.1:4325/img/i-NKdPDCg/darn-socks-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 670,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-phL7LGd",
+            "title": "Speak Wyeth. Carry a Big Gun.",
+            "src": "http://127.0.0.1:4325/img/i-phL7LGd/speak-wyeth-carry-a-big-gun-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 595,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-XQXSZzW",
+            "title": "Whiskey, luck and bad decisions",
+            "src": "http://127.0.0.1:4325/img/i-XQXSZzW/whiskey-luck-and-bad-decisions-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 575,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-M3fXnkq",
+            "title": "Willing Another Tomorrow",
+            "src": "http://127.0.0.1:4325/img/i-M3fXnkq/willing-another-tomorrow-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 510,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-LqQvxKs",
+            "title": "Chicken Pot Pie",
+            "src": "http://127.0.0.1:4325/img/i-LqQvxKs/chicken-pot-pie-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-Vr8vzjt",
+            "title": "This Is Where I Stand",
+            "src": "http://127.0.0.1:4325/img/i-Vr8vzjt/this-is-where-i-stand-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-xpv7z8j",
+            "title": "Land of Promise and Threat",
+            "src": "http://127.0.0.1:4325/img/i-xpv7z8j/land-of-promise-and-threat-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 799,
+            "height": 336,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-7VWX9vk",
+            "title": "One Way Out",
+            "src": "http://127.0.0.1:4325/img/i-7VWX9vk/one-way-out-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 557,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-LL2Gp5r",
+            "title": "Special Delivery",
+            "src": "http://127.0.0.1:4325/img/i-LL2Gp5r/special-delivery-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 521,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-gxMVNh3",
+            "title": "Tumbleweed Whispers",
+            "src": "http://127.0.0.1:4325/img/i-gxMVNh3/tumbleweed-whispers-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-B7ZSdfs",
+            "title": "Till Death Do Us Part",
+            "src": "http://127.0.0.1:4325/img/i-B7ZSdfs/till-death-do-us-part-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 557,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-HBRmWg4",
+            "title": "Cough and Covenant",
+            "src": "http://127.0.0.1:4325/img/i-HBRmWg4/cough-and-covenant-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 576,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-rfFBRQM",
+            "title": "Untimely Parting",
+            "src": "http://127.0.0.1:4325/img/i-rfFBRQM/untimely-parting-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 576,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-cFhZXJc",
+            "title": "Dust or Desperation",
+            "src": "http://127.0.0.1:4325/img/i-cFhZXJc/dust-or-desperation-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 568,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-NxjDRLV",
+            "title": "No coyotes, just a snake!",
+            "src": "http://127.0.0.1:4325/img/i-NxjDRLV/no-coyotes-just-a-snake-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-JVgpDGC",
+            "title": "Devil's in the Details",
+            "src": "http://127.0.0.1:4325/img/i-JVgpDGC/devil-s-in-the-details-narrative-western-art-v1.jpg",
+            "width": 799,
+            "height": 584,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-trZrk2w",
+            "title": "Night Raid",
+            "src": "http://127.0.0.1:4325/img/i-trZrk2w/night-raid-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-XLhgVgj",
+            "title": "The Break of Dawn - The Final Chapter",
+            "src": "http://127.0.0.1:4325/img/i-XLhgVgj/the-break-of-dawn-the-final-chapter-narrative-western-art-v1.jpg",
+            "width": 750,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-9BhX2Lj",
+            "title": "Lenore",
+            "src": "http://127.0.0.1:4325/img/i-9BhX2Lj/lenore-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 576,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-VzCVb9V",
+            "title": "Plain Choices",
+            "src": "http://127.0.0.1:4325/img/i-VzCVb9V/plain-choices-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-r5Pb7zJ",
+            "title": "Signs",
+            "src": "http://127.0.0.1:4325/img/i-r5Pb7zJ/signs-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-qVp6kFw",
+            "title": "Nowhere Left to Turn",
+            "src": "http://127.0.0.1:4325/img/i-qVp6kFw/nowhere-left-to-turn-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 517,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-Vgq438x",
+            "title": "The Promised Land",
+            "src": "http://127.0.0.1:4325/img/i-Vgq438x/the-promised-land-narrative-western-art-v1.jpg",
+            "width": 780,
+            "height": 600,
+            "narrationPlaying": true
+          }
+        ],
+        "thumbnailsLoaded": 27,
+        "narrationSamples": 3
+      }
+    ],
+    "requests": [
+      {
+        "url": "http://127.0.0.1:4325/img/i-k4studios/prologue-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-dBjHWS2/narrative-western-art-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-dBjHWS2/s/narrative-western-art-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LJqNMfd/s/evening-conversation-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-MTnkbbW/s/h-and-p-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-DctTrNG/s/where-s-the-buffalo-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NKdPDCg/s/darn-socks-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-phL7LGd/s/speak-wyeth-carry-a-big-gun-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XQXSZzW/s/whiskey-luck-and-bad-decisions-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-M3fXnkq/s/willing-another-tomorrow-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LqQvxKs/s/chicken-pot-pie-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vr8vzjt/s/this-is-where-i-stand-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-xpv7z8j/s/land-of-promise-and-threat-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-7VWX9vk/s/one-way-out-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LL2Gp5r/s/special-delivery-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-gxMVNh3/s/tumbleweed-whispers-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-B7ZSdfs/s/till-death-do-us-part-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-HBRmWg4/s/cough-and-covenant-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-rfFBRQM/s/untimely-parting-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-cFhZXJc/s/dust-or-desperation-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NxjDRLV/s/no-coyotes-just-a-snake-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-JVgpDGC/s/devil-s-in-the-details-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-trZrk2w/s/night-raid-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XLhgVgj/s/the-break-of-dawn-the-final-chapter-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-9BhX2Lj/s/lenore-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-VzCVb9V/s/plain-choices-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-r5Pb7zJ/s/signs-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-qVp6kFw/s/nowhere-left-to-turn-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vgq438x/s/the-promised-land-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-dBjHWS2/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LJqNMfd/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LJqNMfd/evening-conversation-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-MTnkbbW/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-MTnkbbW/h-and-p-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-DctTrNG/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-DctTrNG/where-s-the-buffalo-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NKdPDCg/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NKdPDCg/darn-socks-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-phL7LGd/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-phL7LGd/speak-wyeth-carry-a-big-gun-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XQXSZzW/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XQXSZzW/whiskey-luck-and-bad-decisions-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-M3fXnkq/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-M3fXnkq/willing-another-tomorrow-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LqQvxKs/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LqQvxKs/chicken-pot-pie-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vr8vzjt/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vr8vzjt/this-is-where-i-stand-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-xpv7z8j/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-xpv7z8j/land-of-promise-and-threat-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-7VWX9vk/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-7VWX9vk/one-way-out-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LL2Gp5r/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LL2Gp5r/special-delivery-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-gxMVNh3/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-gxMVNh3/tumbleweed-whispers-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-B7ZSdfs/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-B7ZSdfs/till-death-do-us-part-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-HBRmWg4/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-HBRmWg4/cough-and-covenant-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-rfFBRQM/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-rfFBRQM/untimely-parting-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-cFhZXJc/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-cFhZXJc/dust-or-desperation-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NxjDRLV/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NxjDRLV/no-coyotes-just-a-snake-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-JVgpDGC/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-JVgpDGC/devil-s-in-the-details-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-trZrk2w/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-trZrk2w/night-raid-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XLhgVgj/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XLhgVgj/the-break-of-dawn-the-final-chapter-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-9BhX2Lj/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-9BhX2Lj/lenore-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-VzCVb9V/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-VzCVb9V/plain-choices-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-r5Pb7zJ/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-r5Pb7zJ/signs-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-qVp6kFw/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-qVp6kFw/nowhere-left-to-turn-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vgq438x/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vgq438x/the-promised-land-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-dBjHWS2/s/dBjHWS2-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LJqNMfd/s/LJqNMfd-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-MTnkbbW/s/MTnkbbW-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NKdPDCg/s/darn-socks-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-phL7LGd/s/phL7LGd-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-DctTrNG/s/DctTrNG-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LqQvxKs/s/LqQvxKs-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XQXSZzW/s/XQXSZzW-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-M3fXnkq/s/M3fXnkq-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vr8vzjt/s/this-is-where-i-stand-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-xpv7z8j/s/land-of-promise-and-threat-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-7VWX9vk/s/one-way-out-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LL2Gp5r/s/special-delivery-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-gxMVNh3/s/tumbleweed-whispers-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-B7ZSdfs/s/till-death-do-us-part-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-HBRmWg4/s/cough-and-covenant-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-rfFBRQM/s/untimely-parting-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-cFhZXJc/s/dust-or-desperation-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NxjDRLV/s/no-coyotes-just-a-snake-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-JVgpDGC/s/JVgpDGC-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-trZrk2w/s/night-raid-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XLhgVgj/s/XLhgVgj-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-9BhX2Lj/s/lenore-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-VzCVb9V/s/VzCVb9V-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-r5Pb7zJ/s/signs-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-qVp6kFw/s/qVp6kFw-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vgq438x/s/Vgq438x-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-k4studios/prologue-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-dBjHWS2/narrative-western-art-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-dBjHWS2/s/narrative-western-art-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LJqNMfd/s/evening-conversation-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-MTnkbbW/s/h-and-p-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-DctTrNG/s/where-s-the-buffalo-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NKdPDCg/s/darn-socks-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-phL7LGd/s/speak-wyeth-carry-a-big-gun-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XQXSZzW/s/whiskey-luck-and-bad-decisions-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-M3fXnkq/s/willing-another-tomorrow-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LqQvxKs/s/chicken-pot-pie-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vr8vzjt/s/this-is-where-i-stand-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-xpv7z8j/s/land-of-promise-and-threat-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-7VWX9vk/s/one-way-out-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LL2Gp5r/s/special-delivery-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-gxMVNh3/s/tumbleweed-whispers-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-B7ZSdfs/s/till-death-do-us-part-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-HBRmWg4/s/cough-and-covenant-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-rfFBRQM/s/untimely-parting-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-cFhZXJc/s/dust-or-desperation-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NxjDRLV/s/no-coyotes-just-a-snake-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-JVgpDGC/s/devil-s-in-the-details-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-trZrk2w/s/night-raid-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XLhgVgj/s/the-break-of-dawn-the-final-chapter-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-9BhX2Lj/s/lenore-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-VzCVb9V/s/plain-choices-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-r5Pb7zJ/s/signs-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-qVp6kFw/s/nowhere-left-to-turn-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vgq438x/s/the-promised-land-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-dBjHWS2/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LJqNMfd/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LJqNMfd/evening-conversation-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-MTnkbbW/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-MTnkbbW/h-and-p-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-DctTrNG/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-DctTrNG/where-s-the-buffalo-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NKdPDCg/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NKdPDCg/darn-socks-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-phL7LGd/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-phL7LGd/speak-wyeth-carry-a-big-gun-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XQXSZzW/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XQXSZzW/whiskey-luck-and-bad-decisions-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-M3fXnkq/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-M3fXnkq/willing-another-tomorrow-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LqQvxKs/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LqQvxKs/chicken-pot-pie-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vr8vzjt/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vr8vzjt/this-is-where-i-stand-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-xpv7z8j/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-xpv7z8j/land-of-promise-and-threat-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-7VWX9vk/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-7VWX9vk/one-way-out-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LL2Gp5r/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LL2Gp5r/special-delivery-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-gxMVNh3/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-gxMVNh3/tumbleweed-whispers-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-B7ZSdfs/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-B7ZSdfs/till-death-do-us-part-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-HBRmWg4/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-HBRmWg4/cough-and-covenant-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-rfFBRQM/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-rfFBRQM/untimely-parting-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-cFhZXJc/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-cFhZXJc/dust-or-desperation-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NxjDRLV/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NxjDRLV/no-coyotes-just-a-snake-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-JVgpDGC/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-JVgpDGC/devil-s-in-the-details-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-trZrk2w/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-trZrk2w/night-raid-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XLhgVgj/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XLhgVgj/the-break-of-dawn-the-final-chapter-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-9BhX2Lj/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-9BhX2Lj/lenore-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-VzCVb9V/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-VzCVb9V/plain-choices-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-r5Pb7zJ/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-r5Pb7zJ/signs-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-qVp6kFw/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-qVp6kFw/nowhere-left-to-turn-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vgq438x/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vgq438x/the-promised-land-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-dBjHWS2/s/dBjHWS2-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LJqNMfd/s/LJqNMfd-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-MTnkbbW/s/MTnkbbW-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-DctTrNG/s/DctTrNG-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NKdPDCg/s/darn-socks-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-phL7LGd/s/phL7LGd-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XQXSZzW/s/XQXSZzW-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-M3fXnkq/s/M3fXnkq-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LqQvxKs/s/LqQvxKs-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vr8vzjt/s/this-is-where-i-stand-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-xpv7z8j/s/land-of-promise-and-threat-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-7VWX9vk/s/one-way-out-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-LL2Gp5r/s/special-delivery-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-gxMVNh3/s/tumbleweed-whispers-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-B7ZSdfs/s/till-death-do-us-part-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-HBRmWg4/s/cough-and-covenant-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-rfFBRQM/s/untimely-parting-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-cFhZXJc/s/dust-or-desperation-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-NxjDRLV/s/no-coyotes-just-a-snake-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-JVgpDGC/s/JVgpDGC-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-trZrk2w/s/night-raid-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-XLhgVgj/s/XLhgVgj-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-9BhX2Lj/s/lenore-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-VzCVb9V/s/VzCVb9V-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-r5Pb7zJ/s/signs-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-qVp6kFw/s/qVp6kFw-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "http://127.0.0.1:4325/img/i-Vgq438x/s/Vgq438x-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      }
+    ],
+    "failures": []
+  },
+  "live": {
+    "checkedAt": "2026-12-04T12:40:05.950Z",
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "results": [
+      {
+        "mobile": false,
+        "slides": [
+          {
+            "id": "i-dBjHWS2",
+            "title": "Narrative Western Art",
+            "src": "https://www.k4studios.com/img/i-dBjHWS2/narrative-western-art-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 583,
+            "narrationPlaying": true
+          },
+          {
+            "id": "i-LJqNMfd",
+            "title": "Evening Conversation",
+            "src": "https://www.k4studios.com/img/i-LJqNMfd/evening-conversation-narrative-western-art-v1.jpg",
+            "width": 444,
+            "height": 600,
+            "narrationPlaying": true
+          },
+          {
+            "id": "i-MTnkbbW",
+            "title": "H & P",
+            "src": "https://www.k4studios.com/img/i-MTnkbbW/h-and-p-narrative-western-art-v1.jpg",
+            "width": 396,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-DctTrNG",
+            "title": "Where's the Buffalo?",
+            "src": "https://www.k4studios.com/img/i-DctTrNG/where-s-the-buffalo-narrative-western-art-v1.jpg",
+            "width": 450,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-NKdPDCg",
+            "title": "Darn Socks",
+            "src": "https://www.k4studios.com/img/i-NKdPDCg/darn-socks-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 670,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-phL7LGd",
+            "title": "Speak Wyeth. Carry a Big Gun.",
+            "src": "https://www.k4studios.com/img/i-phL7LGd/speak-wyeth-carry-a-big-gun-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 595,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-XQXSZzW",
+            "title": "Whiskey, luck and bad decisions",
+            "src": "https://www.k4studios.com/img/i-XQXSZzW/whiskey-luck-and-bad-decisions-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 575,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-M3fXnkq",
+            "title": "Willing Another Tomorrow",
+            "src": "https://www.k4studios.com/img/i-M3fXnkq/willing-another-tomorrow-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 510,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-LqQvxKs",
+            "title": "Chicken Pot Pie",
+            "src": "https://www.k4studios.com/img/i-LqQvxKs/chicken-pot-pie-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-Vr8vzjt",
+            "title": "This Is Where I Stand",
+            "src": "https://www.k4studios.com/img/i-Vr8vzjt/this-is-where-i-stand-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-xpv7z8j",
+            "title": "Land of Promise and Threat",
+            "src": "https://www.k4studios.com/img/i-xpv7z8j/land-of-promise-and-threat-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 799,
+            "height": 336,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-7VWX9vk",
+            "title": "One Way Out",
+            "src": "https://www.k4studios.com/img/i-7VWX9vk/one-way-out-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 557,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-LL2Gp5r",
+            "title": "Special Delivery",
+            "src": "https://www.k4studios.com/img/i-LL2Gp5r/special-delivery-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 521,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-gxMVNh3",
+            "title": "Tumbleweed Whispers",
+            "src": "https://www.k4studios.com/img/i-gxMVNh3/tumbleweed-whispers-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-B7ZSdfs",
+            "title": "Till Death Do Us Part",
+            "src": "https://www.k4studios.com/img/i-B7ZSdfs/till-death-do-us-part-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 557,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-HBRmWg4",
+            "title": "Cough and Covenant",
+            "src": "https://www.k4studios.com/img/i-HBRmWg4/cough-and-covenant-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 576,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-rfFBRQM",
+            "title": "Untimely Parting",
+            "src": "https://www.k4studios.com/img/i-rfFBRQM/untimely-parting-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 576,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-cFhZXJc",
+            "title": "Dust or Desperation",
+            "src": "https://www.k4studios.com/img/i-cFhZXJc/dust-or-desperation-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 568,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-NxjDRLV",
+            "title": "No coyotes, just a snake!",
+            "src": "https://www.k4studios.com/img/i-NxjDRLV/no-coyotes-just-a-snake-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-JVgpDGC",
+            "title": "Devil's in the Details",
+            "src": "https://www.k4studios.com/img/i-JVgpDGC/devil-s-in-the-details-narrative-western-art-v1.jpg",
+            "width": 799,
+            "height": 584,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-trZrk2w",
+            "title": "Night Raid",
+            "src": "https://www.k4studios.com/img/i-trZrk2w/night-raid-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-XLhgVgj",
+            "title": "The Break of Dawn - The Final Chapter",
+            "src": "https://www.k4studios.com/img/i-XLhgVgj/the-break-of-dawn-the-final-chapter-narrative-western-art-v1.jpg",
+            "width": 750,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-9BhX2Lj",
+            "title": "Lenore",
+            "src": "https://www.k4studios.com/img/i-9BhX2Lj/lenore-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 576,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-VzCVb9V",
+            "title": "Plain Choices",
+            "src": "https://www.k4studios.com/img/i-VzCVb9V/plain-choices-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-r5Pb7zJ",
+            "title": "Signs",
+            "src": "https://www.k4studios.com/img/i-r5Pb7zJ/signs-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-qVp6kFw",
+            "title": "Nowhere Left to Turn",
+            "src": "https://www.k4studios.com/img/i-qVp6kFw/nowhere-left-to-turn-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 517,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-Vgq438x",
+            "title": "The Promised Land",
+            "src": "https://www.k4studios.com/img/i-Vgq438x/the-promised-land-narrative-western-art-v1.jpg",
+            "width": 780,
+            "height": 600,
+            "narrationPlaying": true
+          }
+        ],
+        "thumbnailsLoaded": 27,
+        "narrationSamples": 3
+      },
+      {
+        "mobile": true,
+        "slides": [
+          {
+            "id": "i-dBjHWS2",
+            "title": "Narrative Western Art",
+            "src": "https://www.k4studios.com/img/i-dBjHWS2/narrative-western-art-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 583,
+            "narrationPlaying": true
+          },
+          {
+            "id": "i-LJqNMfd",
+            "title": "Evening Conversation",
+            "src": "https://www.k4studios.com/img/i-LJqNMfd/evening-conversation-narrative-western-art-v1.jpg",
+            "width": 444,
+            "height": 600,
+            "narrationPlaying": true
+          },
+          {
+            "id": "i-MTnkbbW",
+            "title": "H & P",
+            "src": "https://www.k4studios.com/img/i-MTnkbbW/h-and-p-narrative-western-art-v1.jpg",
+            "width": 396,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-DctTrNG",
+            "title": "Where's the Buffalo?",
+            "src": "https://www.k4studios.com/img/i-DctTrNG/where-s-the-buffalo-narrative-western-art-v1.jpg",
+            "width": 450,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-NKdPDCg",
+            "title": "Darn Socks",
+            "src": "https://www.k4studios.com/img/i-NKdPDCg/darn-socks-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 670,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-phL7LGd",
+            "title": "Speak Wyeth. Carry a Big Gun.",
+            "src": "https://www.k4studios.com/img/i-phL7LGd/speak-wyeth-carry-a-big-gun-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 595,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-XQXSZzW",
+            "title": "Whiskey, luck and bad decisions",
+            "src": "https://www.k4studios.com/img/i-XQXSZzW/whiskey-luck-and-bad-decisions-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 575,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-M3fXnkq",
+            "title": "Willing Another Tomorrow",
+            "src": "https://www.k4studios.com/img/i-M3fXnkq/willing-another-tomorrow-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 510,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-LqQvxKs",
+            "title": "Chicken Pot Pie",
+            "src": "https://www.k4studios.com/img/i-LqQvxKs/chicken-pot-pie-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-Vr8vzjt",
+            "title": "This Is Where I Stand",
+            "src": "https://www.k4studios.com/img/i-Vr8vzjt/this-is-where-i-stand-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-xpv7z8j",
+            "title": "Land of Promise and Threat",
+            "src": "https://www.k4studios.com/img/i-xpv7z8j/land-of-promise-and-threat-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 799,
+            "height": 336,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-7VWX9vk",
+            "title": "One Way Out",
+            "src": "https://www.k4studios.com/img/i-7VWX9vk/one-way-out-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 557,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-LL2Gp5r",
+            "title": "Special Delivery",
+            "src": "https://www.k4studios.com/img/i-LL2Gp5r/special-delivery-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 521,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-gxMVNh3",
+            "title": "Tumbleweed Whispers",
+            "src": "https://www.k4studios.com/img/i-gxMVNh3/tumbleweed-whispers-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-B7ZSdfs",
+            "title": "Till Death Do Us Part",
+            "src": "https://www.k4studios.com/img/i-B7ZSdfs/till-death-do-us-part-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 557,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-HBRmWg4",
+            "title": "Cough and Covenant",
+            "src": "https://www.k4studios.com/img/i-HBRmWg4/cough-and-covenant-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 576,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-rfFBRQM",
+            "title": "Untimely Parting",
+            "src": "https://www.k4studios.com/img/i-rfFBRQM/untimely-parting-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 576,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-cFhZXJc",
+            "title": "Dust or Desperation",
+            "src": "https://www.k4studios.com/img/i-cFhZXJc/dust-or-desperation-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 568,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-NxjDRLV",
+            "title": "No coyotes, just a snake!",
+            "src": "https://www.k4studios.com/img/i-NxjDRLV/no-coyotes-just-a-snake-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-JVgpDGC",
+            "title": "Devil's in the Details",
+            "src": "https://www.k4studios.com/img/i-JVgpDGC/devil-s-in-the-details-narrative-western-art-v1.jpg",
+            "width": 799,
+            "height": 584,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-trZrk2w",
+            "title": "Night Raid",
+            "src": "https://www.k4studios.com/img/i-trZrk2w/night-raid-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-XLhgVgj",
+            "title": "The Break of Dawn - The Final Chapter",
+            "src": "https://www.k4studios.com/img/i-XLhgVgj/the-break-of-dawn-the-final-chapter-narrative-western-art-v1.jpg",
+            "width": 750,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-9BhX2Lj",
+            "title": "Lenore",
+            "src": "https://www.k4studios.com/img/i-9BhX2Lj/lenore-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 576,
+            "height": 768,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-VzCVb9V",
+            "title": "Plain Choices",
+            "src": "https://www.k4studios.com/img/i-VzCVb9V/plain-choices-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-r5Pb7zJ",
+            "title": "Signs",
+            "src": "https://www.k4studios.com/img/i-r5Pb7zJ/signs-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+            "width": 800,
+            "height": 600,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-qVp6kFw",
+            "title": "Nowhere Left to Turn",
+            "src": "https://www.k4studios.com/img/i-qVp6kFw/nowhere-left-to-turn-narrative-western-art-v1.jpg",
+            "width": 800,
+            "height": 517,
+            "narrationPlaying": false
+          },
+          {
+            "id": "i-Vgq438x",
+            "title": "The Promised Land",
+            "src": "https://www.k4studios.com/img/i-Vgq438x/the-promised-land-narrative-western-art-v1.jpg",
+            "width": 780,
+            "height": 600,
+            "narrationPlaying": true
+          }
+        ],
+        "thumbnailsLoaded": 27,
+        "narrationSamples": 3
+      }
+    ],
+    "requests": [
+      {
+        "url": "https://www.k4studios.com/img/i-k4studios/prologue-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-B7ZSdfs/s/till-death-do-us-part-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-trZrk2w/s/night-raid-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-rfFBRQM/s/untimely-parting-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-9BhX2Lj/s/lenore-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LL2Gp5r/s/special-delivery-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-r5Pb7zJ/s/signs-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NKdPDCg/s/darn-socks-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-HBRmWg4/s/cough-and-covenant-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-xpv7z8j/s/land-of-promise-and-threat-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-cFhZXJc/s/dust-or-desperation-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-M3fXnkq/s/willing-another-tomorrow-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-gxMVNh3/s/tumbleweed-whispers-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-7VWX9vk/s/one-way-out-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NxjDRLV/s/no-coyotes-just-a-snake-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vr8vzjt/s/this-is-where-i-stand-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-DctTrNG/s/where-s-the-buffalo-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-phL7LGd/s/speak-wyeth-carry-a-big-gun-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XLhgVgj/s/the-break-of-dawn-the-final-chapter-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-VzCVb9V/s/plain-choices-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LqQvxKs/s/chicken-pot-pie-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LJqNMfd/s/evening-conversation-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-dBjHWS2/s/narrative-western-art-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vgq438x/s/the-promised-land-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-dBjHWS2/narrative-western-art-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LJqNMfd/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XQXSZzW/s/whiskey-luck-and-bad-decisions-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-qVp6kFw/s/nowhere-left-to-turn-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-dBjHWS2/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-MTnkbbW/s/h-and-p-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-JVgpDGC/s/devil-s-in-the-details-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LJqNMfd/evening-conversation-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-MTnkbbW/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-MTnkbbW/h-and-p-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-DctTrNG/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-DctTrNG/where-s-the-buffalo-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NKdPDCg/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NKdPDCg/darn-socks-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-phL7LGd/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-phL7LGd/speak-wyeth-carry-a-big-gun-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XQXSZzW/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XQXSZzW/whiskey-luck-and-bad-decisions-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-M3fXnkq/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-M3fXnkq/willing-another-tomorrow-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LqQvxKs/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LqQvxKs/chicken-pot-pie-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-xpv7z8j/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vr8vzjt/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vr8vzjt/this-is-where-i-stand-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-7VWX9vk/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-xpv7z8j/land-of-promise-and-threat-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-7VWX9vk/one-way-out-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LL2Gp5r/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-gxMVNh3/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LL2Gp5r/special-delivery-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-gxMVNh3/tumbleweed-whispers-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-B7ZSdfs/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-B7ZSdfs/till-death-do-us-part-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-HBRmWg4/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-HBRmWg4/cough-and-covenant-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-rfFBRQM/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-rfFBRQM/untimely-parting-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-cFhZXJc/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-cFhZXJc/dust-or-desperation-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NxjDRLV/no-coyotes-just-a-snake-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NxjDRLV/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-JVgpDGC/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-trZrk2w/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-JVgpDGC/devil-s-in-the-details-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-trZrk2w/night-raid-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XLhgVgj/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XLhgVgj/the-break-of-dawn-the-final-chapter-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-9BhX2Lj/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-9BhX2Lj/lenore-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-r5Pb7zJ/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-VzCVb9V/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-VzCVb9V/plain-choices-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-r5Pb7zJ/signs-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-qVp6kFw/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-qVp6kFw/nowhere-left-to-turn-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vgq438x/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vgq438x/the-promised-land-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-dBjHWS2/s/dBjHWS2-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-xpv7z8j/s/land-of-promise-and-threat-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-phL7LGd/s/phL7LGd-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LqQvxKs/s/LqQvxKs-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-B7ZSdfs/s/till-death-do-us-part-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-cFhZXJc/s/dust-or-desperation-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LJqNMfd/s/LJqNMfd-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-r5Pb7zJ/s/signs-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NxjDRLV/s/no-coyotes-just-a-snake-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-MTnkbbW/s/MTnkbbW-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-gxMVNh3/s/tumbleweed-whispers-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-qVp6kFw/s/qVp6kFw-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-DctTrNG/s/DctTrNG-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-trZrk2w/s/night-raid-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-VzCVb9V/s/VzCVb9V-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XQXSZzW/s/XQXSZzW-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vr8vzjt/s/this-is-where-i-stand-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-HBRmWg4/s/cough-and-covenant-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LL2Gp5r/s/special-delivery-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-rfFBRQM/s/untimely-parting-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-M3fXnkq/s/M3fXnkq-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-7VWX9vk/s/one-way-out-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-JVgpDGC/s/JVgpDGC-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vgq438x/s/Vgq438x-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-9BhX2Lj/s/lenore-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XLhgVgj/s/XLhgVgj-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NKdPDCg/s/darn-socks-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-k4studios/prologue-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NxjDRLV/s/no-coyotes-just-a-snake-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-VzCVb9V/s/plain-choices-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LJqNMfd/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-r5Pb7zJ/s/signs-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-dBjHWS2/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-JVgpDGC/s/devil-s-in-the-details-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-B7ZSdfs/s/till-death-do-us-part-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-9BhX2Lj/s/lenore-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-gxMVNh3/s/tumbleweed-whispers-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-cFhZXJc/s/dust-or-desperation-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-M3fXnkq/s/willing-another-tomorrow-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vgq438x/s/the-promised-land-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LL2Gp5r/s/special-delivery-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-phL7LGd/s/speak-wyeth-carry-a-big-gun-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-rfFBRQM/s/untimely-parting-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NKdPDCg/s/darn-socks-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-xpv7z8j/s/land-of-promise-and-threat-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XLhgVgj/s/the-break-of-dawn-the-final-chapter-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LJqNMfd/s/evening-conversation-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-dBjHWS2/s/narrative-western-art-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-trZrk2w/s/night-raid-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-DctTrNG/s/where-s-the-buffalo-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-qVp6kFw/s/nowhere-left-to-turn-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LqQvxKs/s/chicken-pot-pie-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-dBjHWS2/narrative-western-art-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XQXSZzW/s/whiskey-luck-and-bad-decisions-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-7VWX9vk/s/one-way-out-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-HBRmWg4/s/cough-and-covenant-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-MTnkbbW/s/h-and-p-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vr8vzjt/s/this-is-where-i-stand-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-MTnkbbW/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LJqNMfd/evening-conversation-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-MTnkbbW/h-and-p-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-DctTrNG/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NKdPDCg/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-DctTrNG/where-s-the-buffalo-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NKdPDCg/darn-socks-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-phL7LGd/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XQXSZzW/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-phL7LGd/speak-wyeth-carry-a-big-gun-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XQXSZzW/whiskey-luck-and-bad-decisions-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-M3fXnkq/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LqQvxKs/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-M3fXnkq/willing-another-tomorrow-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vr8vzjt/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LqQvxKs/chicken-pot-pie-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-xpv7z8j/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vr8vzjt/this-is-where-i-stand-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-xpv7z8j/land-of-promise-and-threat-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-7VWX9vk/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LL2Gp5r/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-7VWX9vk/one-way-out-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-gxMVNh3/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LL2Gp5r/special-delivery-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-gxMVNh3/tumbleweed-whispers-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-B7ZSdfs/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-B7ZSdfs/till-death-do-us-part-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-HBRmWg4/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-rfFBRQM/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-HBRmWg4/cough-and-covenant-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-rfFBRQM/untimely-parting-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-cFhZXJc/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-cFhZXJc/dust-or-desperation-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NxjDRLV/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NxjDRLV/no-coyotes-just-a-snake-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-JVgpDGC/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-trZrk2w/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-JVgpDGC/devil-s-in-the-details-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XLhgVgj/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-trZrk2w/night-raid-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-9BhX2Lj/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XLhgVgj/the-break-of-dawn-the-final-chapter-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-9BhX2Lj/lenore-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-VzCVb9V/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-VzCVb9V/plain-choices-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-r5Pb7zJ/l.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-r5Pb7zJ/signs-narrative-western-art-v1.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-qVp6kFw/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-qVp6kFw/nowhere-left-to-turn-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vgq438x/l.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vgq438x/the-promised-land-narrative-western-art-v1.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-MTnkbbW/s/MTnkbbW-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-gxMVNh3/s/tumbleweed-whispers-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XQXSZzW/s/XQXSZzW-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NKdPDCg/s/darn-socks-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-dBjHWS2/s/dBjHWS2-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-VzCVb9V/s/VzCVb9V-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-rfFBRQM/s/untimely-parting-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-DctTrNG/s/DctTrNG-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-qVp6kFw/s/qVp6kFw-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-HBRmWg4/s/cough-and-covenant-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vr8vzjt/s/this-is-where-i-stand-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LqQvxKs/s/LqQvxKs-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-XLhgVgj/s/XLhgVgj-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-phL7LGd/s/phL7LGd-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-xpv7z8j/s/land-of-promise-and-threat-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-9BhX2Lj/s/lenore-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-7VWX9vk/s/one-way-out-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-r5Pb7zJ/s/signs-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-Vgq438x/s/Vgq438x-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LL2Gp5r/s/special-delivery-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-JVgpDGC/s/JVgpDGC-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-trZrk2w/s/night-raid-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-M3fXnkq/s/M3fXnkq-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-LJqNMfd/s/LJqNMfd-k4-fine-art-photography.jpg",
+        "status": 200,
+        "source": "proxy-fallback"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-B7ZSdfs/s/till-death-do-us-part-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-cFhZXJc/s/dust-or-desperation-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      },
+      {
+        "url": "https://www.k4studios.com/img/i-NxjDRLV/s/no-coyotes-just-a-snake-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "status": 200,
+        "source": "r2"
+      }
+    ],
+    "failures": []
+  },
+  "buffaloApi": {
+    "checkedAt": "2026-12-04T12:39:28.404Z",
+    "imageId": "i-DctTrNG",
+    "serial": 1,
+    "apiImageUrl": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/1/KjTvXNfQrWbrFPCFGn3rzmcZ5pfNxFGpfrMLGN6m3/L/_HF20644-Edit_2-Edit-L.jpg",
+    "sizes": {
+      "TinyImageUrl": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/1/KwBNR7DxgpnV8X9QjzkbX7RTCjsRxWdNFtpf5DxNq/Ti/_HF20644-Edit_2-Edit-Ti.jpg",
+      "ThumbImageUrl": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/1/LgtpzgZzV3x96cqMtwJtGh8Lz3bSchrPggPdSfdJt/Th/_HF20644-Edit_2-Edit-Th.jpg",
+      "SmallImageUrl": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/1/M5PXPwJcCj5SJvqrn5MbbQ55qvzqbh8dggGLhV7dj/S/_HF20644-Edit_2-Edit-S.jpg",
+      "MediumImageUrl": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/1/LV56Zrb84g5HwTnwhN69rXKPGwJVxqWrQMSDVfBXJ/M/_HF20644-Edit_2-Edit-M.jpg",
+      "LargeImageUrl": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/1/KjTvXNfQrWbrFPCFGn3rzmcZ5pfNxFGpfrMLGN6m3/L/_HF20644-Edit_2-Edit-L.jpg",
+      "LargestImageUrl": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/1/KjTvXNfQrWbrFPCFGn3rzmcZ5pfNxFGpfrMLGN6m3/L/_HF20644-Edit_2-Edit-L.jpg",
+      "Uri": "/api/v2/image/DctTrNG-1!sizes",
+      "UriDescription": "Sizes available for image",
+      "Uris": {
+        "ImageSizeTiny": {
+          "Uri": "/api/v2/image/DctTrNG-1!sizetiny",
+          "Locator": "ImageSizeTiny",
+          "LocatorType": "Object",
+          "UriDescription": "Image size: tiny",
+          "EndpointType": "ImageSizeTiny"
+        },
+        "ImageSizeThumb": {
+          "Uri": "/api/v2/image/DctTrNG-1!sizethumb",
+          "Locator": "ImageSizeThumb",
+          "LocatorType": "Object",
+          "UriDescription": "Image size: thumbnail",
+          "EndpointType": "ImageSizeThumb"
+        },
+        "ImageSizeSmall": {
+          "Uri": "/api/v2/image/DctTrNG-1!sizesmall",
+          "Locator": "ImageSizeSmall",
+          "LocatorType": "Object",
+          "UriDescription": "Image size: small",
+          "EndpointType": "ImageSizeSmall"
+        },
+        "ImageSizeMedium": {
+          "Uri": "/api/v2/image/DctTrNG-1!sizemedium",
+          "Locator": "ImageSizeMedium",
+          "LocatorType": "Object",
+          "UriDescription": "Image size: medium",
+          "EndpointType": "ImageSizeMedium"
+        },
+        "ImageSizeLarge": {
+          "Uri": "/api/v2/image/DctTrNG-1!sizelarge",
+          "Locator": "ImageSizeLarge",
+          "LocatorType": "Object",
+          "UriDescription": "Image size: large",
+          "EndpointType": "ImageSizeLarge"
+        },
+        "ImageSizeCustom": {
+          "Uri": "/api/v2/image/DctTrNG-1!sizecustom",
+          "Locator": "ImageSizeCustom",
+          "LocatorType": "Object",
+          "UriDescription": "Image size: custom",
+          "EndpointType": "ImageSizeCustom"
+        },
+        "LargestImage": {
+          "Uri": "/api/v2/image/DctTrNG-1!largestimage",
+          "Locator": "LargestImage",
+          "LocatorType": "Object",
+          "UriDescription": "Largest size available for image",
+          "EndpointType": "LargestImage"
+        }
+      }
+    },
+    "watermarkMetadata": {
+      "Watermark": "No",
+      "Watermarked": false
+    },
+    "imageFile": "tmp/narrative-show-repair-2026-12-04/buffalo-current-api.jpg",
+    "bytes": 119320
+  },
+  "bulkImageRefreshStarted": false,
+  "servingInventory": {
+    "publicBrowsing": {
+      "netlifyInvocationsPerDay": 0,
+      "newNetlifyFunctions": 0,
+      "newCloudflareFunctions": 0
+    },
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "mode": "SSR",
+      "cache": "no-cache",
+      "dailyInvocations": "Unmeasured; existing Wayne-only budgeted exception, unchanged"
+    },
+    "retiredQuote": {
+      "route": "/api/cart/quote",
+      "sourceRendering": "SSR",
+      "sourceCache": "no-store",
+      "publicResponse": "Static 410",
+      "publicSSRInvocationsPerDay": 0
+    }
+  }
+}

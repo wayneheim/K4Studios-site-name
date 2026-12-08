@@ -33,20 +33,22 @@ test("rating, visibility, and other non-copy changes preserve AI provenance", ()
   assert.deepEqual(getManualCopyPatch([]), {});
 });
 
-test("Scout can be enabled on an OIM without removing OIM", () => {
+test("selecting Scout clears OIM", () => {
   const review = toggleContentReview({ classification: "oim" }, "scout");
-  assert.deepEqual(getContentReviewState(review), { isOim: true, isScout: true });
+  assert.deepEqual(review, { classification: "scout" });
+  assert.deepEqual(getContentReviewState(review), { isOim: false, isScout: true });
 });
 
-test("OIM can be reactivated on an existing Scout record", () => {
+test("selecting OIM clears Scout", () => {
   const review = toggleContentReview({ classification: "scout" }, "oim");
-  assert.deepEqual(getContentReviewState(review), { isOim: true, isScout: true });
+  assert.deepEqual(review, { classification: "oim" });
+  assert.deepEqual(getContentReviewState(review), { isOim: true, isScout: false });
 });
 
-test("each review flag can be switched off independently", () => {
+test("selecting the active badge clears it without reactivating the other badge", () => {
   const both = { classification: "oim", scout: true };
-  assert.deepEqual(toggleContentReview(both, "scout"), { classification: "oim" });
-  assert.deepEqual(toggleContentReview(both, "oim"), { classification: "scout" });
+  assert.deepEqual(toggleContentReview(both, "scout"), { classification: "scout" });
+  assert.deepEqual(toggleContentReview(both, "oim"), { classification: null });
   assert.deepEqual(toggleContentReview({ classification: "scout" }, "scout"), { classification: null });
   assert.deepEqual(toggleContentReview({ classification: "oim" }, "oim"), { classification: null });
 });
@@ -55,6 +57,7 @@ test("existing records still resolve their original review state", () => {
   assert.deepEqual(getContentReviewState(null), { isOim: false, isScout: false });
   assert.deepEqual(getContentReviewState({ classification: "oim" }), { isOim: true, isScout: false });
   assert.deepEqual(getContentReviewState({ classification: "scout" }), { isOim: false, isScout: true });
+  assert.deepEqual(getContentReviewState({ classification: "oim", scout: true }), { isOim: true, isScout: false });
 });
 
 async function registryFixture() {
@@ -66,6 +69,7 @@ async function registryFixture() {
     exports: module.exports,
     process: { cwd: () => "/fixture" },
     require(name) {
+      if (name === "../lib/function-budget.cjs") return { withFunctionBudget: (_name, handler) => handler };
       if (name === "path") return path;
       if (name === "fs/promises") return {
         readFile: async () => saved,
@@ -82,11 +86,12 @@ async function registryFixture() {
   };
 }
 
-test("combined OIM and Scout survive saving and reloading the registry", async () => {
+test("saving OIM clears Scout even when an older client sends both flags", async () => {
   const request = await registryFixture();
   assert.equal((await request({ classification: "oim", scout: true })).status, 200);
   const { body } = await request();
-  assert.deepEqual(getContentReviewState(body.images["test:/gallery.mjs"]), { isOim: true, isScout: true });
+  assert.deepEqual(getContentReviewState(body.images["test:/gallery.mjs"]), { isOim: true, isScout: false });
+  assert.equal(Object.hasOwn(body.images["test:/gallery.mjs"], "scout"), false);
   assert.deepEqual(body.images["other:/gallery.mjs"], { classification: "scout" });
   assert.ok(body.images["test:/gallery.mjs"].updatedAt);
 });

@@ -1,3 +1,10 @@
+/* Match the chapter viewer's mobile zoom guard, including touch landscape. */
+@media (max-width: 767px), (max-width: 1024px) and (orientation: landscape) and (pointer: coarse) {
+  .chapter-image-mobile {
+    cursor: default !important;
+  }
+}
+
 @media (max-width: 767px) {
   .chapter-image-mobile {
     margin: 0 auto;
@@ -367,4 +374,20 @@ opacity: 0%;
 
 .show-notes-blink {
   animation: showNotesBlink 2s ease-in-out infinite;
+}
+
+/* Keep narrated photographs and their navigation together in desktop windows. */
+@media (min-width: 1024px) {
+  .picture-show-content[data-picture-show-mode="commercial-narration"] {
+    --narration-stage-height: auto;
+    --narration-image-max-height: min(70svh, max(120px, calc(100svh - 408px)));
+  }
+
+  .picture-show-content[data-picture-show-mode="commercial-narration"] [data-narration-stage] {
+    padding-top: 4rem;
+  }
+
+  .picture-show-content[data-picture-show-mode="commercial-narration"] .picture-show-rail {
+    margin-top: 1rem;
+  }
 }

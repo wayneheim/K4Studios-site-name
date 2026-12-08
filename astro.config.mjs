@@ -8,6 +8,7 @@ import { generateExpeditionSnapshots } from './scripts/generate-expedition-snaps
 import fs from 'node:fs';
 import { loadEnv } from 'vite';
 import {detectBuildResources} from './scripts/lib/build-resources.mjs';
+import {galleryOrdererDev} from './scripts/gallery-orderer-dev.mjs';
 
 // Exclude admin pages from production build
 const isProduction = process.env.NODE_ENV === 'production' || process.argv.includes('build');
@@ -93,7 +94,7 @@ export default defineConfig({
     },
   }),
   vite: {
-    plugins: [sanitizeSmugMugAssetUrls()],
+    plugins: [sanitizeSmugMugAssetUrls(), galleryOrdererDev()],
     optimizeDeps: {
       entries: ['src/pages/admin/**/*.astro', 'src/components/GalleryEditorPro.jsx'],
       include: [

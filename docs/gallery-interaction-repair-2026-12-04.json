@@ -1,0 +1,693 @@
+{
+  "recordedAt": "2026-12-04T11:41:40.912Z",
+  "status": "Published; automated live checks passed; Wayne reports remaining mobile issue",
+  "deployment": {
+    "site_id": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+    "site_name": "k4studios",
+    "deploy_id": "6b12a476147fcb91c2d50674",
+    "deploy_url": "https://6b12a476147fcb91c2d50674--k4studios.netlify.app",
+    "logs": "https://app.netlify.com/projects/k4studios/deploys/6b12a476147fcb91c2d50674",
+    "function_logs": "https://app.netlify.com/projects/k4studios/logs/functions",
+    "edge_function_logs": "https://app.netlify.com/projects/k4studios/logs/edge-functions",
+    "url": "https://www.k4studios.com",
+    "publishedAt": "2026-12-04T11:35:15.130Z",
+    "previousProduction": "6b12679727b8ed931d1cff0a",
+    "productionPromoted": true,
+    "authorization": "Wayne: fix, check, publish; confirm localhost before deploy. Wayne confirmed localhost working.",
+    "remainingSSR": [
+      "/admin/GalleryDataSwapper",
+      "/admin/gallerydataswapper",
+      "/admin/print/certificate/:certificateId",
+      "/admin/print/certificate/:certificateid",
+      "/api/cart/quote"
+    ],
+    "newFunctions": 0,
+    "cachePolicyChanges": 0
+  },
+  "local": {
+    "checkedAt": "2026-12-04T11:29:47.932Z",
+    "origin": "http://127.0.0.1:4325",
+    "htmlOrigin": "",
+    "passed": true,
+    "scriptFailures": [],
+    "results": [
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "mobile": false,
+        "hydrated": true,
+        "navigation": "Next advanced chapter",
+        "nextUrl": "http://127.0.0.1:4325/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b"
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "mobile": false,
+        "gridOpened": true,
+        "gridImageLoaded": true,
+        "gridCardOpenedChapter": true,
+        "gridImageId": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129"
+      },
+      {
+        "route": "/Other/Show/Lore-and-Legacy-Show",
+        "mobile": false,
+        "hydrated": true,
+        "loadingCleared": true,
+        "slideImageLoaded": true,
+        "narrationPlaying": [
+          {
+            "src": "https://media.k4studios.com/StoryShows/Lore-and-Legacy-Chapter-3/3%20dollar%20whiskey%20v3f.mp3",
+            "time": 0.219172,
+            "paused": false
+          }
+        ]
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "mobile": true,
+        "hydrated": true,
+        "navigation": "real touch swipe advanced chapter",
+        "nextUrl": "http://127.0.0.1:4325/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b"
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "mobile": true,
+        "gridOpened": true,
+        "gridImageLoaded": true,
+        "gridCardOpenedChapter": true,
+        "gridImageId": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129"
+      },
+      {
+        "route": "/Other/Show/Lore-and-Legacy-Show",
+        "mobile": true,
+        "hydrated": true,
+        "loadingCleared": true,
+        "slideImageLoaded": true,
+        "narrationPlaying": [
+          {
+            "src": "https://media.k4studios.com/StoryShows/Lore-and-Legacy-Chapter-3/3%20dollar%20whiskey%20v3f.mp3",
+            "time": 0.204222,
+            "paused": false
+          }
+        ]
+      }
+    ]
+  },
+  "cachedHtmlCompatibility": {
+    "checkedAt": "2026-12-04T11:30:13.247Z",
+    "origin": "http://127.0.0.1:4325",
+    "htmlOrigin": "https://6b124d0b80c6468013711579--k4studios.netlify.app",
+    "passed": true,
+    "scriptFailures": [],
+    "results": [
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "mobile": false,
+        "hydrated": true,
+        "navigation": "Next advanced chapter",
+        "nextUrl": "http://127.0.0.1:4325/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b"
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "mobile": false,
+        "gridOpened": true,
+        "gridImageLoaded": true,
+        "gridCardOpenedChapter": true,
+        "gridImageId": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129"
+      },
+      {
+        "route": "/Other/Show/Lore-and-Legacy-Show",
+        "mobile": false,
+        "hydrated": true,
+        "loadingCleared": true,
+        "slideImageLoaded": true,
+        "narrationPlaying": [
+          {
+            "src": "https://media.k4studios.com/StoryShows/Lore-and-Legacy-Chapter-3/3%20dollar%20whiskey%20v3f.mp3",
+            "time": 0.20851,
+            "paused": false
+          }
+        ]
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "mobile": true,
+        "hydrated": true,
+        "navigation": "real touch swipe advanced chapter",
+        "nextUrl": "http://127.0.0.1:4325/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b"
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "mobile": true,
+        "gridOpened": true,
+        "gridImageLoaded": true,
+        "gridCardOpenedChapter": true,
+        "gridImageId": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129"
+      },
+      {
+        "route": "/Other/Show/Lore-and-Legacy-Show",
+        "mobile": true,
+        "hydrated": true,
+        "loadingCleared": true,
+        "slideImageLoaded": true,
+        "narrationPlaying": [
+          {
+            "src": "https://media.k4studios.com/StoryShows/Lore-and-Legacy-Chapter-3/3%20dollar%20whiskey%20v3f.mp3",
+            "time": 0.213783,
+            "paused": false
+          }
+        ]
+      }
+    ]
+  },
+  "retainedAssets": {
+    "sources": [
+      {
+        "deployId": "6b12679727b8ed931d1cff0a",
+        "assets": 327
+      },
+      {
+        "deployId": "6b124d0b80c6468013711579",
+        "assets": 327
+      },
+      {
+        "deployId": "6b1245fb07c04067454289e1",
+        "assets": 327
+      },
+      {
+        "deployId": "6b12371654b5eecacc54e4ee",
+        "assets": 328
+      }
+    ],
+    "added": 187
+  },
+  "publicDomain": {
+    "checkedAt": "2026-12-04T11:53:42.879Z",
+    "origin": "https://www.k4studios.com",
+    "htmlOrigin": "",
+    "diagnosticEncodingOverride": false,
+    "passed": true,
+    "scriptFailures": [],
+    "results": [
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+        "mobile": false,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "mobile": false,
+        "hydrated": true,
+        "navigation": "Next advanced chapter",
+        "nextUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b"
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "mobile": false,
+        "gridOpened": true,
+        "gridImageLoaded": true,
+        "gridCardOpenedChapter": true,
+        "gridImageId": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129"
+      },
+      {
+        "route": "/Other/Show/Lore-and-Legacy-Show",
+        "mobile": false,
+        "hydrated": true,
+        "loadingCleared": true,
+        "slideImageLoaded": true,
+        "narrationPlaying": [
+          {
+            "src": "https://media.k4studios.com/StoryShows/Lore-and-Legacy-Chapter-3/3%20dollar%20whiskey%20v3f.mp3",
+            "time": 0.207366,
+            "paused": false
+          }
+        ]
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+        "mobile": true,
+        "hydrated": true,
+        "heroLoaded": true,
+        "copyPresent": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "mobile": true,
+        "hydrated": true,
+        "navigation": "real touch swipe advanced chapter",
+        "nextUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b"
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "mobile": true,
+        "gridOpened": true,
+        "gridImageLoaded": true,
+        "gridCardOpenedChapter": true,
+        "gridImageId": "/img/i-ncFcHDM/m/one-last-look-western-cowboy-portrait-art.webp?__k4delivery=r2-20261129"
+      },
+      {
+        "route": "/Other/Show/Lore-and-Legacy-Show",
+        "mobile": true,
+        "hydrated": true,
+        "loadingCleared": true,
+        "slideImageLoaded": true,
+        "narrationPlaying": [
+          {
+            "src": "https://media.k4studios.com/StoryShows/Lore-and-Legacy-Chapter-3/3%20dollar%20whiskey%20v3f.mp3",
+            "time": 0.210277,
+            "paused": false
+          }
+        ]
+      }
+    ]
+  },
+  "cachedError": [
+    {
+      "url": "https://www.k4studios.com/_astro/imageProxyCore.DTKCHW1m.js",
+      "status": 404,
+      "headers": {
+        "cf-cache-status": "HIT",
+        "age": "18206",
+        "vary": "Accept-Encoding",
+        "cache-control": "public, max-age=31536000, immutable",
+        "server": "cloudflare",
+        "content-type": "text/html; charset=utf-8",
+        "content-encoding": "zstd",
+        "cf-ray": "a64a8753ac97a40c-CMH",
+        "x-nf-request-id": "01M8ZW800WP332DPX9K2ZFGCW3"
+      },
+      "request": {
+        "accept": "*/*",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "referer": "https://www.k4studios.com/_astro/GalleryPreviewStrip.astro_astro_type_script_index_1_lang.Bok9vbx8.js",
+        "sec-fetch-dest": "script",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "same-origin",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.7390.37 Safari/537.36"
+      },
+      "body": ""
+    }
+  ],
+  "requiredAction": null,
+  "servingInventory": {
+    "publicPages": {
+      "mode": "Physical HTML/data files served from CDN",
+      "newNetlifyFunctions": 0,
+      "newCloudflareFunctions": 0,
+      "netlifyBrowsingInvocationsPerDay": 0
+    },
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "mode": "SSR",
+      "cache": "no-cache",
+      "dailyInvocations": "Not measured; existing Wayne-only exception, unchanged"
+    },
+    "retiredQuote": {
+      "route": "/api/cart/quote",
+      "mode": "SSR source retained; public API response static 410",
+      "sourceCache": "no-store",
+      "publicSSRInvocationsPerDay": 0
+    }
+  },
+  "previousPublicDomainFailure": {
+    "checkedAt": "2026-12-04T11:36:15.023Z",
+    "origin": "https://www.k4studios.com",
+    "passed": false,
+    "error": "page.waitForFunction: Timeout 20000ms exceeded.",
+    "scriptFailures": [
+      {
+        "url": "https://www.k4studios.com/_astro/imageProxyCore.DTKCHW1m.js",
+        "status": 404
+      }
+    ],
+    "results": []
+  },
+  "liveHomeAndCursor": {
+    "checkedAt": "2026-12-04T11:53:22.071Z",
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "results": [
+      {
+        "width": 390,
+        "height": 844,
+        "touch": true,
+        "homeLoaded": true,
+        "homeImageLoaded": true,
+        "chapterCursor": "default"
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "touch": true,
+        "homeLoaded": true,
+        "homeImageLoaded": true,
+        "chapterCursor": "default"
+      },
+      {
+        "width": 1440,
+        "height": 1000,
+        "touch": false,
+        "homeLoaded": true,
+        "homeImageLoaded": true,
+        "chapterCursor": "zoom-in"
+      }
+    ]
+  },
+  "liveCollections": {
+    "checkedAt": "2026-12-04T11:54:08.253Z",
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "results": [
+      {
+        "route": "/Western-Wall-Art",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "declared": 75,
+        "emitted": 75,
+        "displayedCards": 75,
+        "urlAndOrderMatch": "100%",
+        "descriptions": 75,
+        "otherSchemaUnchanged": true,
+        "altsAndVisibleContentUnchanged": true
+      },
+      {
+        "route": "/Modern-Western-Interior-Design-Art",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "declared": 68,
+        "emitted": 68,
+        "displayedCards": 68,
+        "urlAndOrderMatch": "100%",
+        "descriptions": 68,
+        "otherSchemaUnchanged": true,
+        "altsAndVisibleContentUnchanged": true
+      },
+      {
+        "route": "/Contemporary-Western-Art",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "declared": 114,
+        "emitted": 114,
+        "displayedCards": 114,
+        "urlAndOrderMatch": "100%",
+        "descriptions": 114,
+        "otherSchemaUnchanged": true,
+        "altsAndVisibleContentUnchanged": true
+      },
+      {
+        "route": "/cinematic-western-art",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "declared": 30,
+        "emitted": 30,
+        "displayedCards": 30,
+        "urlAndOrderMatch": "100%",
+        "descriptions": 30,
+        "otherSchemaUnchanged": true,
+        "altsAndVisibleContentUnchanged": true
+      },
+      {
+        "route": "/Western-Fine-Art",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "declared": 90,
+        "emitted": 90,
+        "displayedCards": 90,
+        "urlAndOrderMatch": "100%",
+        "descriptions": 90,
+        "otherSchemaUnchanged": true,
+        "altsAndVisibleContentUnchanged": true
+      },
+      {
+        "route": "/Narrative-Western-Art",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "jsonLdBlocks": 6,
+        "control": true
+      },
+      {
+        "route": "/One-Image-Movie",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "jsonLdBlocks": 3,
+        "control": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "jsonLdBlocks": 2,
+        "control": true
+      },
+      {
+        "route": "/",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "jsonLdBlocks": 6,
+        "control": true
+      },
+      {
+        "route": "/admin/GalleryDataSwapper",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "no-cache",
+        "jsonLdBlocks": 0,
+        "control": true
+      },
+      {
+        "route": "/Pictorialist-Photography",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "jsonLdBlocks": 6,
+        "control": true
+      },
+      {
+        "route": "/Blog/what-is-painterly-photography",
+        "passed": true,
+        "status": 200,
+        "cacheControl": "public,max-age=3600,must-revalidate",
+        "jsonLdBlocks": 4,
+        "control": true
+      }
+    ]
+  },
+  "completedAt": "2026-12-04T11:54:22.567Z",
+  "purgePerformedBy": "Wayne",
+  "mobileFollowUp": {
+    "reportedAt": "2026-12-04T11:57:39.269Z",
+    "state": "Awaiting affected page, symptom, and private-tab comparison",
+    "freshBrowserComparison": "390px chapter and landing hydrated; chapter screenshot matches the pre-alt deployment",
+    "deploymentSinceReport": false
+  }
+}

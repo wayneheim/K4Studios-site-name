@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef, useMemo, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { SquareChevronLeft, SquareChevronRight, ShoppingCart, Notebook, MonitorPlay, Volume2, VolumeX, Mail, House } from "lucide-react";
+import { SquareChevronLeft, SquareChevronRight, ShoppingCart, Notebook, MonitorPlay, Volume2, VolumeX, Mail, House, LayoutGrid } from "lucide-react";
 import { resolvePictureShowMode } from "../utils/pictureShowMode.js";
 import { bindNarrationZoom } from "../utils/narrationZoom.js";
 import "./ScrollFlipZoomStyles.css";
@@ -142,7 +142,7 @@ const usesEngrainedOrderModal = (image, basePath = "") => {
   return canonicalBasePath === ENGRAINED_BASE_PATH;
 };
 
-export default function PictureShowBase({ rawData = [], basePath = "", titleBase = "", globalAudioSrc = "", globalAudioMode = "score", presentationMode: legacyPresentationMode = false, showMode, showFooter = null, introMeta = {}, outroMeta = {} }) {
+export default function PictureShowBase({ rawData = [], basePath = "", titleBase = "", globalAudioSrc = "", globalAudioMode = "score", presentationMode: legacyPresentationMode = false, showMode, showFooter = null, introMeta = {}, outroMeta = {}, exitPath = "", closingText = "Every photograph carries a fragment of the past — thank you for walking through this story. Continue exploring the gallery below.", closingIndexText = "Click any image to view the full story and preview the series." }) {
   const resolvedShowMode = resolvePictureShowMode({ showMode, presentationMode: legacyPresentationMode });
   const presentationMode = resolvedShowMode !== 'standard';
   const isCommercialNarration = resolvedShowMode === 'commercial-narration';
@@ -254,7 +254,7 @@ export default function PictureShowBase({ rawData = [], basePath = "", titleBase
   }, [globalAudioSrc, effectiveGlobalAudioMode, filteredData]);
 
   const [volume, setVolume] = useState(defaultVolume);
-  const exitHref = basePath || "/";
+  const exitHref = exitPath || basePath || "/";
   const exitNavPendingRef = useRef(false);
 
   useEffect(() => {
@@ -953,6 +953,7 @@ const isSpeechActive = () => {
     <>
     <div
   className={`picture-show-content min-h-screen bg-white text-black font-serif px-4 sm:px-4 md:px-8 lg:px-12 pt-1 sm:pt-2 md:pt-8 pb-8 overflow-visible ${isCommercialNarration ? 'flex flex-col' : ''}`}
+  data-picture-show-mode={resolvedShowMode}
   style={{ fontFamily: "Glegoo, serif", boxSizing: 'border-box', ...(isCommercialNarration ? {minHeight:'100svh'} : {}) }}
 >
         <link
@@ -980,8 +981,7 @@ const isSpeechActive = () => {
                 </h1>
 
                 <p className="text-base md:text-lg text-gray-700 max-w-xl mb-10 leading-relaxed">
-                  Every photograph carries a fragment of the past — thank you for walking
-                  through this story. Continue exploring the gallery below.
+                  {closingText}
                 </p>
 
                 <hr className="w-full max-w-3xl border-gray-300 mb-8" />
@@ -994,10 +994,10 @@ const isSpeechActive = () => {
                 </h2>
 
                 <p className="text-sm text-gray-600 max-w-xl mb-8 leading-relaxed">
-                  Click any image to view the full story and preview the series.
+                  {closingIndexText}
                 </p>
 
-                <div className="flex flex-wrap justify-center gap-4 mb-10 max-w-[614px] mx-auto">
+                <div className="flex flex-wrap justify-center gap-4 mb-10 max-w-[614px] lg:max-w-[752px] mx-auto">
                   {filteredData.filter(img => 
                     img.id !== "i-k4studios" &&
                     img.id !== "i-k4video-intro" &&
@@ -1338,7 +1338,7 @@ const isSpeechActive = () => {
                   <div
                     className={`w-full px-5 sm:px-6 md:px-8 flex ${isCommercialNarration ? 'items-end' : 'items-start'} justify-center ${presentationMode ? 'pt-2 sm:pt-3 md:pt-6' : 'pt-2 sm:pt-4 md:pt-8'}`}
                     data-narration-stage={isCommercialNarration ? 'true' : undefined}
-                    style={{ boxSizing: 'border-box', height: isCommercialNarration ? 'calc(70svh + 1.5rem)' : undefined }}
+                    style={{ boxSizing: 'border-box', height: isCommercialNarration ? 'var(--narration-stage-height, calc(70svh + 1.5rem))' : undefined }}
                   >
                     <div
                       className={`relative ${isCommercialNarration ? 'overflow-hidden rounded-lg shadow-md' : ''}`}
@@ -1367,7 +1367,7 @@ const isSpeechActive = () => {
                           WebkitTouchCallout: 'none',
                           display: 'block',
                           willChange: isCommercialNarration ? 'transform' : undefined,
-                          maxHeight: isCommercialNarration ? '70svh' : '70vh',
+                          maxHeight: isCommercialNarration ? 'var(--narration-image-max-height, 70svh)' : '70vh',
                           maxWidth: '100%',
                           width: 'auto',
                           height: 'auto'
@@ -1524,15 +1524,16 @@ const isSpeechActive = () => {
                         setCurrentIndex(idx);
                       }}
                       aria-current={idx === currentIndex ? 'step' : undefined}
-                      className={`w-2 h-2.5 rounded-full transition-all duration-300 hover:ring-2 hover:ring-[#8B4513] hover:ring-opacity-100 ${
+                      className={`${idx === filteredData.length ? 'px-3 py-1 rounded-md border border-[#d9cec1] text-sm text-[#85644b]' : 'w-2 h-2.5 rounded-full'} transition-all duration-300 hover:ring-2 hover:ring-[#8B4513] hover:ring-opacity-100 ${
+                        idx === filteredData.length ? 'bg-[#faf7f2]' :
                         idx === currentIndex ? 'bg-[#8B4513]' : 'bg-gray-300'
                       }`}
                       style={{
-                        opacity: idx === currentIndex ? 1 : 0.4,
+                        opacity: idx === filteredData.length || idx === currentIndex ? 1 : 0.4,
                         transform: idx === currentIndex ? "scale(1.1)" : "scale(0.9)",
                       }}
-                      title={`Go to ${idx === 0 ? "Intro" : (idx === filteredData.length ? "End" : `Slide ${idx}`)}`}
-                    ></button>
+                      title={`Go to ${idx === 0 ? "Intro" : (idx === filteredData.length ? "Index" : `Slide ${idx}`)}`}
+                    >{idx === filteredData.length ? 'Index' : null}</button>
                   ))}
 
                   {/* NEXT BUTTON */}
@@ -1655,7 +1656,7 @@ const isSpeechActive = () => {
                 )}
               </motion.div>
               {presentationMode && currentIndex > 0 && presentationRailSlides.length > 0 && !isEndOfStory && (
-                <div className="mt-8 sm:mt-10 w-full px-2 sm:px-4 md:px-6 pb-2">
+                <div className="picture-show-rail mt-8 sm:mt-10 w-full px-2 sm:px-4 md:px-6 pb-2">
                   <style>{`
                     .presentation-rail-scroll {
                       scrollbar-width: thin;
@@ -1735,6 +1736,23 @@ const isSpeechActive = () => {
                               </button>
                             );
                           })}
+                          <button
+                            type="button"
+                            onClick={() => {
+                              stopSpeech();
+                              trackStoryAction('story_slider_click', currentImage?.id || null, {
+                                trigger: 'presentation_index'
+                              }, {
+                                sourceLayer: 'presentation_thumb_click_pixel_v1'
+                              });
+                              setCurrentIndex(filteredData.length);
+                            }}
+                            className="shrink-0 flex h-[86px] w-[86px] flex-col items-center justify-center gap-2 rounded-md border border-[#d9cec1] bg-[#faf7f2] text-[#85644b] hover:border-[#85644b] hover:shadow-md transition-all duration-200"
+                            title="Go to Index"
+                          >
+                            <LayoutGrid className="w-6 h-6" aria-hidden="true" />
+                            <span className="text-sm font-semibold">Index</span>
+                          </button>
                         </div>
                       </div>
                     </div>

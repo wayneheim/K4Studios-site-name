@@ -1,0 +1,186 @@
+{
+  "checkedAt": "2026-12-07T17:36:02.613Z",
+  "passed": true,
+  "published": false,
+  "feed": {
+    "offers": 8108,
+    "changedLinks": 13,
+    "unchangedOtherFields": true,
+    "preservedNamespace": true,
+    "expeditionOffers": 0
+  },
+  "sizesAreRepresentative": true,
+  "sizeCaveat": "Different isolated bundle graph and fixture metadata; this is not a precise full-site projection.",
+  "chapterRenderingLog": [
+    "12:35:40   └─ /Other/Expeditions/echoes-of-the-west-2026/index.html (+52ms) ",
+    "12:35:40   └─ /index.html (+107ms) ",
+    "12:35:40   ├─ /Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9/index.html (+32ms) ",
+    "12:35:40   ├─ /Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/index.html (+38ms) ",
+    "12:35:40   ├─ /Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/index.html (+42ms) ",
+    "12:35:40   ├─ /Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7/index.html (+53ms) ",
+    "12:35:40   ├─ /Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-xpv7z8j/index.html (+28ms) ",
+    "12:35:40   ├─ /Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-LCspRF4/index.html (+23ms) ",
+    "12:35:40   ├─ /Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-11x14-lustre/index.html (+19ms) ",
+    "12:35:40   ├─ /Other/K4-Select-Series/Engrained/Engrained-Series/i-4cdDwZt/print/engrained-i-4cdDwZt/index.html (+9ms) "
+  ],
+  "rows": [
+    {
+      "lane": "foundation",
+      "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958",
+      "variants": 3,
+      "existingParent": {
+        "bytes": 68268,
+        "gzipBytes": 17094
+      },
+      "existingVariantFilesCombined": {
+        "bytes": 201644,
+        "gzipBytes": 47890
+      },
+      "sharedChapter": {
+        "bytes": 71999,
+        "gzipBytes": 16544
+      },
+      "inlineProductGroupBytes": 6400,
+      "comparisons": [
+        {
+          "id": "i-22hf958-sketch",
+          "legacyRoute": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/sketch-5x7-pearl",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958?print=sketch-5x7-pearl",
+          "matchingPriceAvailabilityPolicy": true
+        },
+        {
+          "id": "i-22hf958-foundation-8x10-pearl",
+          "legacyRoute": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-8x10-pearl",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958?print=foundation-8x10-pearl",
+          "matchingPriceAvailabilityPolicy": true
+        },
+        {
+          "id": "i-22hf958-foundation-11x14-lustre",
+          "legacyRoute": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-11x14-lustre",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958?print=foundation-11x14-lustre",
+          "matchingPriceAvailabilityPolicy": true
+        }
+      ]
+    },
+    {
+      "lane": "chronicle",
+      "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7",
+      "variants": 2,
+      "existingParent": {
+        "bytes": 68329,
+        "gzipBytes": 17688
+      },
+      "existingVariantFilesCombined": {
+        "bytes": 135214,
+        "gzipBytes": 32428
+      },
+      "sharedChapter": {
+        "bytes": 70134,
+        "gzipBytes": 17142
+      },
+      "inlineProductGroupBytes": 4782,
+      "comparisons": [
+        {
+          "id": "i-2D49wp7-chronicle-11x17-cotton-rag",
+          "legacyRoute": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7/print/chronicle-11x17-cotton-rag",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7?print=chronicle-11x17-cotton-rag",
+          "matchingPriceAvailabilityPolicy": true
+        },
+        {
+          "id": "i-2D49wp7-chronicle-16x20-cotton-rag",
+          "legacyRoute": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7/print/chronicle-16x20-cotton-rag",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7?print=chronicle-16x20-cotton-rag",
+          "matchingPriceAvailabilityPolicy": true
+        }
+      ]
+    },
+    {
+      "lane": "legend",
+      "canonical": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C",
+      "variants": 5,
+      "existingParent": {
+        "bytes": 71977,
+        "gzipBytes": 17376
+      },
+      "existingVariantFilesCombined": {
+        "bytes": 355453,
+        "gzipBytes": 82542
+      },
+      "sharedChapter": {
+        "bytes": 83797,
+        "gzipBytes": 17307
+      },
+      "inlineProductGroupBytes": 9406,
+      "comparisons": [
+        {
+          "id": "i-3R8rc7C-chronicle-11x17-cotton-rag",
+          "legacyRoute": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/chronicle-11x17-cotton-rag",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C?print=chronicle-11x17-cotton-rag",
+          "matchingPriceAvailabilityPolicy": true
+        },
+        {
+          "id": "i-3R8rc7C-chronicle-16x20-cotton-rag",
+          "legacyRoute": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/chronicle-16x20-cotton-rag",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C?print=chronicle-16x20-cotton-rag",
+          "matchingPriceAvailabilityPolicy": true
+        },
+        {
+          "id": "i-3R8rc7C-chronicle-20x24-cotton-rag",
+          "legacyRoute": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/chronicle-20x24-cotton-rag",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C?print=chronicle-20x24-cotton-rag",
+          "matchingPriceAvailabilityPolicy": true
+        },
+        {
+          "id": "i-3R8rc7C-legend-30x40-cotton-rag",
+          "legacyRoute": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/legend-30x40-cotton-rag",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C?print=legend-30x40-cotton-rag",
+          "matchingPriceAvailabilityPolicy": true
+        },
+        {
+          "id": "i-3R8rc7C-legend-40x60-cotton-rag",
+          "legacyRoute": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/legend-40x60-cotton-rag",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C?print=legend-40x60-cotton-rag",
+          "matchingPriceAvailabilityPolicy": true
+        }
+      ]
+    },
+    {
+      "lane": "engrained",
+      "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9",
+      "variants": 3,
+      "existingParent": {
+        "bytes": 70194,
+        "gzipBytes": 17626
+      },
+      "existingVariantFilesCombined": {
+        "bytes": 212370,
+        "gzipBytes": 51146
+      },
+      "sharedChapter": {
+        "bytes": 75603,
+        "gzipBytes": 17411
+      },
+      "inlineProductGroupBytes": 6474,
+      "comparisons": [
+        {
+          "id": "i-8JHmjF9-chronicle-11x17-cotton-rag",
+          "legacyRoute": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9/print/chronicle-11x17-cotton-rag",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9?print=chronicle-11x17-cotton-rag",
+          "matchingPriceAvailabilityPolicy": true
+        },
+        {
+          "id": "i-8JHmjF9-chronicle-16x20-cotton-rag",
+          "legacyRoute": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9/print/chronicle-16x20-cotton-rag",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9?print=chronicle-16x20-cotton-rag",
+          "matchingPriceAvailabilityPolicy": true
+        },
+        {
+          "id": "i-4cdDwZt-engrained",
+          "legacyRoute": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-4cdDwZt/print/engrained-i-4cdDwZt",
+          "selectionUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/i-8JHmjF9?print=engrained-i-4cdDwZt",
+          "matchingPriceAvailabilityPolicy": true
+        }
+      ]
+    }
+  ]
+}

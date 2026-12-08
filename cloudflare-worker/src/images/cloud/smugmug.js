@@ -27,6 +27,7 @@ export async function imageSources(id,map,api){
  if(image?.ImageKey!==id.slice(2)||!/^[a-f0-9]{32}$/.test(image.ArchivedMD5||'')||!Number.isInteger(image.Serial))throw Error('Source identity unavailable');
  const ref=typeof image.Uris.ImageSizeDetails==='string'?image.Uris.ImageSizeDetails:image.Uris.ImageSizeDetails.Uri;
  const details=body.Expansions?.[ref]?.ImageSizeDetails||(await api(ref)).Response.ImageSizeDetails;
+ if(!details.ImageSizeXLarge)details.ImageSizeXLarge=(await api(image.Uri+'!sizexlarge')).Response.ImageSizeXLarge;
  if(!details.ImageSizeX2Large)details.ImageSizeX2Large=(await api(image.Uri+'!sizex2large')).Response.ImageSizeX2Large;
  const sources={};for(const slot of ['s','m','l','xl','x2']){
   const designator=slot==='x2'?'X2':map?.[slot]||slot.toUpperCase();if(!SIZE_FIELDS[designator])throw Error('Invalid mapped display size');

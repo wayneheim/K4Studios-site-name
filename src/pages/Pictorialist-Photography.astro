@@ -126,11 +126,35 @@ const forceImageSize = (src = '', size = 's', galleryPath = '') => {
   return id ? getSemanticImageUrl({ id }, { galleryPath }, size) : src;
 };
 const artworkAlt = (image: any) => `${cleanForDisplay(image.title)} - ${cleanForDisplay(image.alt || image.description)}`;
+const teachingCaptions: Record<string, string> = {
+  'i-LCspRF4': 'Day in Review — a modern pictorialist photograph: interpretation over record.',
+  'i-ncFcHDM': 'One Last Look — a modern pictorialist photograph: atmosphere over documentation.',
+  'i-SNtZNVm': 'The Long Bend — a modern pictorialist photograph: painterly composition, tonal depth.',
+  'i-gxMVNh3': 'Tumbleweed Whispers — atmosphere over documentation: mood built from light and texture.',
+  'i-rRdrQBg': 'Above the Divide — painterly composition: form and tonal hierarchy shaped like a painting.',
+  'i-k4b6c5b': 'What Remains — emotional suggestion: the story continues past the edge of the frame.',
+  'i-QWcX7JT': 'Eye Bound Promise — soft tonal transitions; controlled detail guides the eye.',
+  'i-G6gftd8': 'Open Country — composition borrowed from painting and illustration, not the snapshot.',
+  'i-g7SCMTD': 'The Pause Inside the Weather — visible atmosphere: light and weather become part of the subject.',
+};
+// Apply overrides only to teaching-image copies; catalog and master alts stay intact.
+const teachingAltOverrides: Record<string, (alt: string) => string> = {
+  'i-LCspRF4': alt => alt.replace('in painterly Western photograph', 'in a modern pictorialist Western photograph'),
+  'i-ncFcHDM': alt => `${alt} — a modern pictorialist portrait`,
+  'i-SNtZNVm': alt => alt.replace('Painterly western landscape photograph', 'Modern pictorialist western landscape photograph'),
+  'i-gxMVNh3': alt => alt.replace('soft painterly Western-style scene', 'soft modern pictorialist Western scene'),
+  'i-rRdrQBg': alt => `${alt} — a modern pictorialist photograph`,
+  'i-k4b6c5b': alt => alt.replace('painterly Western fine art portrait', 'modern pictorialist Western fine art portrait'),
+  'i-QWcX7JT': alt => alt.replace('Painterly Western portrait', 'Modern pictorialist Western portrait'),
+  'i-G6gftd8': alt => alt.replace('Painterly western landscape photograph', 'Modern pictorialist western landscape photograph'),
+  'i-g7SCMTD': alt => alt.replace('Painterly western mountain photograph', 'Modern pictorialist western mountain photograph'),
+};
 const artwork = (sectionIndex: number, id: string) => {
   const section = normalizedGridSections[sectionIndex];
   const image = section.items.find((item: any) => item.id === id);
   if (!image?.title || !image?.alt) throw new Error(`Missing pictorialist example: ${id}`);
-  return { ...image, href: `${section.galleryPath}/${id}`, src: getSectionProxySrc(image, section.galleryPath), alt: artworkAlt(image) };
+  const alt = teachingAltOverrides[id]?.(image.alt) || image.alt;
+  return { ...image, href: `${section.galleryPath}/${id}`, src: getSectionProxySrc(image, section.galleryPath), alt: artworkAlt({ ...image, alt }) };
 };
 const openingExamples = [artwork(0, 'i-LCspRF4'), artwork(2, 'i-ncFcHDM'), artwork(5, 'i-SNtZNVm')];
 const workedExamples: Record<string, Array<{ from: number; to: number; image: ReturnType<typeof artwork> }>> = {
@@ -284,7 +308,7 @@ const articleStructuredData = JSON.stringify({
               {openingExamples.map((image, index) => (
                 <figure>
                   <a href={image.href}><img src={image.src} alt={image.alt} loading={index === 0 ? 'eager' : 'lazy'} decoding="async" /></a>
-                  <figcaption><a href={image.href}>{image.title}</a></figcaption>
+                  <figcaption><a href={image.href}>{teachingCaptions[image.id]}</a></figcaption>
                 </figure>
               ))}
             </div>
@@ -293,7 +317,7 @@ const articleStructuredData = JSON.stringify({
             <div class="painterly-focus-grid" id={`example-${image.id}`}>
               <figure class="painterly-focus-side">
                 <a href={image.href}><img src={image.src} alt={image.alt} loading="lazy" decoding="async" /></a>
-                <figcaption><a href={image.href}>{image.title}</a></figcaption>
+                <figcaption><a href={image.href}>{teachingCaptions[image.id]}</a></figcaption>
               </figure>
               <ul class="painterly-focus-main">{section.list!.slice(from, to).map(item => <li set:html={item} />)}</ul>
             </div>

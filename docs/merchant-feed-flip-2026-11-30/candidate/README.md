@@ -4,13 +4,13 @@ Gate: **PASS**
 
 | Metric | Before | Candidate |
 |---|---:|---:|
-| Total | 3088 | 8111 |
-| Open | 3088 | 6753 |
-| Limited | 0 | 1311 |
+| Total | 3088 | 9153 |
+| Open | 3088 | 7767 |
+| Limited | 0 | 1339 |
 | Engrained | 0 | 47 |
 
 - Retained: 2592
-- Added: 5519
+- Added: 6561
 - Deleted: 496
 - Retained unexpected field changes: 0
 - Removed Sketch items for limited-lane artwork: 496

@@ -78,6 +78,13 @@ function pickPreferredUrl(existingUrl, candidateUrl, desiredRank) {
   if (!candidateUrl) return existingUrl;
   if (!existingUrl) return candidateUrl;
 
+  // A newer SmugMug revision supersedes cached derivatives of the same frame,
+  // including copies generated before an owner removed a watermark.
+  const current = String(existingUrl).match(/\/(i-[A-Za-z0-9]+)\/(\d+)\//);
+  const candidate = String(candidateUrl).match(/\/(i-[A-Za-z0-9]+)\/(\d+)\//);
+  if (current && candidate && current[1] === candidate[1] && current[2] !== candidate[2])
+    return Number(candidate[2]) > Number(current[2]) ? candidateUrl : existingUrl;
+
   const existingRank = detectUrlSizeRank(existingUrl);
   const candidateRank = detectUrlSizeRank(candidateUrl);
 
@@ -197,7 +204,8 @@ async function loadGalleryData(filePath) {
   const mod = await import(`${fileUrl}?t=${Date.now()}`);
 
   if (Array.isArray(mod.galleryData)) return mod.galleryData;
-  // Picture Shows use storyData and must retain working proxy fallbacks.
+  // Picture Shows carry the same display sources under storyData. Keep them in
+  // the proxy manifest so R2 delivery has its normal SmugMug fallback available.
   if (Array.isArray(mod.storyData)) return mod.storyData;
   if (Array.isArray(mod.default)) return mod.default;
   return [];

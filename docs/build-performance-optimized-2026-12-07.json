@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-07",
+  "status": "Local implementation and measurement; no deploy",
+  "command": "npm.cmd run build:local:fast",
+  "completeCanonicalBuild": true,
+  "preservation": {
+    "publicMerchantFeedUnchanged": true,
+    "productionVariantFilesRetained": 9153,
+    "productionServingChanged": false,
+    "allCanonicalGeneratorsAndGuardsRetained": true
+  },
+  "comparison": {
+    "earlierMeasuredStagesSeconds": 371.20475880000004,
+    "completeLocalBuildSeconds": 294.18423359999997,
+    "differenceSeconds": 77.02052520000007,
+    "percentDifference": 20.74879790037866,
+    "limitation": "Earlier result is summed instrumented stages with an Astro rerun; newer run is uninterrupted. Filesystem warmth, refreshed content and concurrent machine activity were not controlled. Not an isolated causal benchmark."
+  },
+  "sanitizer": {
+    "previousSeconds": 116.2041738,
+    "current": {
+      "sanitizer": "bounded-async-opt-in",
+      "directory": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\dist",
+      "concurrency": 16,
+      "dryRun": false,
+      "files": 14130,
+      "bytes": 1046790201,
+      "changedFiles": 4301,
+      "enumerationMilliseconds": 1497.0593000000001,
+      "totalMilliseconds": 47425.874899999995,
+      "cpuMilliseconds": 13500
+    },
+    "representativeByteEqualityFiles": 118,
+    "cleanOutputDryRun": {
+      "legacySeconds": 0.869,
+      "boundedAsyncSeconds": 3.976
+    },
+    "behavior": "Same exported transforms, eligibility and exclusions as original. Bounded asynchronous file I/O; default npm build retains legacy sanitizer. Fast local build scans all eligible text and rewrites only changed files.",
+    "limitation": "Full-site raw output was not duplicated for a full byte comparison. Paired representative raw outputs compare byte for byte; both required full-site publication audits passed. A clean output can be faster with the legacy rg candidate scan."
+  },
+  "indexedCatalogLookups": {
+    "previousSampledFindSeriesIdSeconds": 20.249,
+    "previousSampledIsOimSeconds": 7.93,
+    "currentFindSeriesIdSelfSamples": 0,
+    "currentIsOimSelfSamples": 0,
+    "policy": "Explicit indexes for imported published snapshots; original live admin readers remain uncached; entire current registries checked against original lookup semantics."
+  },
+  "bundling": {
+    "change": "Narrow chapter gallery glob to registered artwork dataset directories; exclude unrelated commerce/tests/scripts.",
+    "validation": "Every registered direct-chapter source resolves. Earlier merchantOffers.test client chunk no longer appears in final client output."
+  },
+  "git": {
+    "baselineFullSitemapSeconds": 36.4787192,
+    "currentFullSitemapStageSeconds": 44.213,
+    "batchPrototype": {
+      "checkedAt": "2026-12-07T17:37:12.075Z",
+      "seconds": 0.227781,
+      "gitProcesses": 2,
+      "expectedCleanSources": 461,
+      "foundSources": 461,
+      "commits": 1670,
+      "bytesRead": 814503,
+      "skippedDirty": [],
+      "differences": [],
+      "adoptedInPipeline": false,
+      "publicationChanged": false,
+      "limitations": "Validates this repository snapshot against its existing per-file timestamp report. Merge-history simplification, renames, unusual filenames, dirty/untracked timestamps and lastmod floors need isolated fixtures before replacing the current reader."
+    },
+    "status": "Read-only benchmark only; not adopted. Exact snapshot results are promising, but merge/rename and dirty/untracked fixtures are needed before replacing attribution logic."
+  },
+  "resources": {
+    "logicalCpusVisible": 32,
+    "memoryGiB": 96,
+    "astro": {
+      "pid": 5064,
+      "parent": 43504,
+      "script": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\node_modules\\astro\\astro.js",
+      "code": 0,
+      "wallSeconds": 154.02764960000002,
+      "cpuSeconds": 195.735,
+      "maxRssMB": 3076.6015625,
+      "fsReads": 25430,
+      "fsWrites": 44417,
+      "requests": {
+        "api.smugmug.com": {
+          "count": 21,
+          "milliseconds": 6521.476099999999,
+          "failures": 0
+        },
+        "telemetry.astro.build": {
+          "count": 1,
+          "milliseconds": 86.8762999999999,
+          "failures": 0
+        }
+      }
+    },
+    "averageProcessCpuCores": 1.270778334333552,
+    "finding": "Current bottlenecks are repeated work, mostly single-threaded rendering/transforms, and file/process overhead. Promise concurrency is not multithreaded JavaScript rendering. Raising a 24 GiB heap or concurrency above 16 is not a demonstrated optimization.",
+    "nextCandidates": [
+      "Retain output safety checks while emitting public-safe data earlier, before duplicated HTML serialization.",
+      "Remove Merchant variant rendering only after the staged migration is approved.",
+      "Batch Git status/history after semantic fixture coverage.",
+      "Measure regex/keyword-linking, stripNestedTags, HTML parsing and synchronous output cleanup now visible in the profile.",
+      "Consider sharded processes only after reducing duplicate work; duplicate bundle/config/API refresh and merging output require explicit coordination."
+    ]
+  },
+  "currentAstroStaticGenerationSeconds": 101.82,
+  "earlierAstroStaticGenerationSeconds": 128.035,
+  "merchantRouteElapsedSecondsApproximately": 67,
+  "merchantRouteFiles": 9153,
+  "buildEntryPoints": {
+    "localFast": "Reads scripts.build as sole source of truth; substitutes only sanitizer implementation.",
+    "defaultBuild": "Unchanged canonical step list; legacy sanitizer.",
+    "removedShortcutRisk": "Old local-fast runner omitted six generators, eligibility refresh, and two audits. This was a concrete publication completeness risk, not proof it caused any specific past omission."
+  },
+  "fullBuild": {
+    "completedAt": "2026-12-07T17:27:18.001Z",
+    "seconds": 294.18423359999997,
+    "exitCode": 0,
+    "fastSanitize": true,
+    "sourceOfTruth": "package.json scripts.build; every generator and guard retained in canonical order",
+    "canonicalPipelineSha256": "bbbe6bedd229d1be3f3379124028cc734a7fcf2adbd3d7e00ad3fbe6584257b1",
+    "publicMerchantFeedUnchanged": true,
+    "deployed": false,
+    "logicalCpus": 32,
+    "physicalMemoryGiB": 96,
+    "events": [
+      {
+        "seconds": 0.975,
+        "line": "> k4-studios@1.0.0 gen:master-data"
+      },
+      {
+        "seconds": 3.01,
+        "line": "> k4-studios@1.0.0 gen:chapter-doorway-links"
+      },
+      {
+        "seconds": 4.164,
+        "line": "> k4-studios@1.0.0 gen:image-filename-slugs"
+      },
+      {
+        "seconds": 5.351,
+        "line": "> k4-studios@1.0.0 gen:prefetch-map"
+      },
+      {
+        "seconds": 6.375,
+        "line": "> k4-studios@1.0.0 gen:image-id-map"
+      },
+      {
+        "seconds": 7.445,
+        "line": "> k4-studios@1.0.0 gen:image-sitemaps"
+      },
+      {
+        "seconds": 11.795,
+        "line": "> k4-studios@1.0.0 gen:merchant-products"
+      },
+      {
+        "seconds": 13.365,
+        "line": "> k4-studios@1.0.0 gen:sitemap"
+      },
+      {
+        "seconds": 57.578,
+        "line": "> k4-studios@1.0.0 gen:sitemap:matches"
+      },
+      {
+        "seconds": 58.627,
+        "line": "> k4-studios@1.0.0 gen:story-slider"
+      },
+      {
+        "seconds": 59.639,
+        "line": "> k4-studios@1.0.0 gen:image-manifest"
+      },
+      {
+        "seconds": 60.962,
+        "line": "> k4-studios@1.0.0 gen:carousel-pools"
+      },
+      {
+        "seconds": 62.201,
+        "line": "> k4-studios@1.0.0 gen:commerce-fulfillment-links"
+      },
+      {
+        "seconds": 63.195,
+        "line": "> k4-studios@1.0.0 gen:commerce-collector-notes"
+      },
+      {
+        "seconds": 64.336,
+        "line": "> k4-studios@1.0.0 copy:pricing"
+      },
+      {
+        "seconds": 66.979,
+        "line": "> k4-studios@1.0.0 copy:series-data"
+      },
+      {
+        "seconds": 68.049,
+        "line": "> k4-studios@1.0.0 gen:engrained-data"
+      },
+      {
+        "seconds": 69.052,
+        "line": "> k4-studios@1.0.0 gen:artwork-search"
+      },
+      {
+        "seconds": 71.034,
+        "line": "> k4-studios@1.0.0 build:astro:fast"
+      },
+      {
+        "seconds": 83.512,
+        "line": "12:23:47 [build] ✓ Completed in 1.05s."
+      },
+      {
+        "seconds": 90.114,
+        "line": "12:23:53 [build] Building server entrypoints..."
+      },
+      {
+        "seconds": 104.445,
+        "line": "12:24:08 [build] ✓ Completed in 14.33s."
+      },
+      {
+        "seconds": 226.687,
+        "line": "12:26:10 [build] Server built in 144.22s"
+      },
+      {
+        "seconds": 226.687,
+        "line": "12:26:10 [build] Complete!"
+      },
+      {
+        "seconds": 276.281,
+        "line": "{\"sanitizer\":\"bounded-async-opt-in\",\"directory\":\"C:\\\\Users\\\\Wayne\\\\Documents\\\\GitHub\\\\K4-Studios\\\\dist\",\"concurrency\":16,\"dryRun\":false,\"files\":14130,\"bytes\":1046790201,\"changedFiles\":4301,\"enumerationMilliseconds\":1497.0593000000001,\"totalMilliseconds\":47425.874899999995,\"cpuMilliseconds\":13500}"
+      },
+      {
+        "seconds": 277.173,
+        "line": "> k4-studios@1.0.0 audit:canonical-host"
+      },
+      {
+        "seconds": 282.207,
+        "line": "Canonical host audit passed: rendered public output uses https://www.k4studios.com."
+      },
+      {
+        "seconds": 283.137,
+        "line": "> k4-studios@1.0.0 audit:public-smugmug-links"
+      },
+      {
+        "seconds": 291.641,
+        "line": "Public checkout-link audit passed across 14059 rendered HTML, JavaScript, and XML files."
+      },
+      {
+        "seconds": 292.564,
+        "line": "> k4-studios@1.0.0 guard:deploy:ssr"
+      }
+    ],
+    "ssrRouting": {
+      "generatedAt": "2026-12-07T17:26:10.940Z",
+      "paths": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid",
+        "/api/cart/quote"
+      ],
+      "unusedSystemEndpointsRouted": false,
+      "unmatchedURLs": "CDN 404.html",
+      "patched": 1
+    }
+  },
+  "servingInventory": {
+    "changes": "None.",
+    "publicPages": "Existing physical static HTML; no new Netlify render calls or Cloudflare renderer.",
+    "existingNetlifySsr": {
+      "changes": "None; no deploy, new functions, schedules, or cache-policy changes.",
+      "publicHtml": "Physical build-time files; zero Netlify function invocations for serving these files.",
+      "ssrPaths": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid",
+        "/api/cart/quote"
+      ],
+      "cartQuote": {
+        "route": "/api/cart/quote",
+        "cache": "no-store; TTL 0",
+        "invocations": "One Netlify invocation per request; daily request count not measured in this audit."
+      },
+      "adminLane": {
+        "tools": [
+          "GalleryDataSwapper",
+          "print certificate"
+        ],
+        "cache": "No explicit route-level cache policy in these source files; prior hosted Data Swapper verification recorded no-cache. Current hosted policy was not remeasured.",
+        "dailyBudget": "Standing approved admin exception. No complete measured daily total available from this profiling run; do not extrapolate partial historical samples."
+      },
+      "cloudflare": "No worker deployment, schedule, or invocation budget change."
+    },
+    "adminDailyBudget": "Standing approved admin lane retained. No complete measured daily invocation total was obtained in this investigation; no extrapolation from short samples.",
+    "cloudflareDailyBudget": "No new production invocations from an alternate renderer; illustrative future workload above is not actual measured usage."
+  }
+}

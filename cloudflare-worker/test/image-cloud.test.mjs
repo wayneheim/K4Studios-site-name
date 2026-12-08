@@ -66,6 +66,14 @@ test('cloud converts only S/M/L at 60/50/75, verifies all five objects, and pres
  assert.ok(![...f.bucket.data.keys()].some(key=>/^display\/.+\/(s|m|l)\.jpg$/.test(key)));assert.equal(pointer.source.urls.l,'https://photos.smugmug.com/test/i-fixture/stable/L/test.jpg');
  const calls=f.encoded.length;assert.equal((await f.generation()).changed,false);assert.equal(f.encoded.length,calls,'ready assets do not transform on views');
 });
+test('confirmed nominal size rounding preserves decoded dimensions and records API dimensions',async()=>{
+ const f=await fixture();
+ const api=async path=>{const value=await f.api(path);for(const details of [value.Response,value.Expansions?.['/details']?.ImageSizeDetails])if(details?.ImageSizeLarge)details.ImageSizeLarge.Height=61;return value;};
+ const result=await prepareCloudImage(f.env,f.item,'acquire',policy,{api,fetcher:f.fetcher,storage:async()=>{}});
+ assert.equal(result.state,'ready');const pointer=await f.bucket.json('registry/'+f.id+'.json'),large=pointer.active.assets.l;
+ assert.equal(large.width,80);assert.equal(large.height,60);assert.deepEqual(large.apiNominalDimensions,{width:80,height:61});
+ assert.ok(f.calls.some(path=>path.endsWith('!sizelarge')));assert.equal(f.encoded.length,3);assert.equal(currentImageReady(pointer),true);
+});
 test('new watermark holds use no quota; failed byte verification never promotes a generation',async()=>{
  const f=await fixture();f.setWatermark(true);await assert.rejects(f.generation(),/watermarked/);assert.equal(f.encoded.length,0);assert.equal(await f.bucket.json('manager/cloud/budget/'+new Date().toISOString().slice(0,7)+'.json'),undefined);
  f.setWatermark(false);f.bucket.corrupt=`webp/${f.id}/${'1'.repeat(32)}/webp-s60-m50-l75-v2/l/test.webp`;await assert.rejects(f.generation(),/R2 verification failed/);assert.equal(await f.bucket.json('registry/'+f.id+'.json'),undefined);
@@ -93,6 +101,18 @@ test('a completed source image updates cloud inventory and durable job history w
  await f.bucket.put('manager/pending/'+id+'.json',JSON.stringify({id,kind:'acquire',imageId:f.id,gallery:f.gallery,freeOnly:true,state:'queued',error:'Previous delivery interrupted'}));
  await consume({...f.env,IMAGE_WORK:{send(){throw Error('Only one image');}}},id);
  assert.equal(await f.bucket.json('manager/pending/'+id+'.json'),undefined);assert.equal((await f.bucket.json('manager/jobs/'+id+'.json')).state,'completed');assert.equal((await f.bucket.json('manager/jobs/'+id+'.json')).error,null);assert.equal((await f.bucket.json('manager/status.json')).progress.ready,1);assert.equal(f.encoded.length,3);
+});
+test('catalog refresh uses Workers-compatible manual redirects and replaces a stale inventory',async()=>{
+ const f=await fixture(),originalFetch=globalThis.fetch;
+ const catalog={version:1,galleries:[f.gallery],images:{[f.id]:[0]},sizes:{[f.id]:f.item.sizes}};
+ await f.bucket.put('manager/cloud/policy.json',JSON.stringify(policy));await f.bucket.put('manager/cloud/state.json',JSON.stringify({readyIds:[],failed:{}}));
+ await f.bucket.put('manager/cloud/catalog.json',JSON.stringify({...catalog,images:{},fetchedAt:'2026-11-30T00:00:00Z'}));
+ let calls=0;globalThis.fetch=async(url,options)=>{calls++;assert.equal(options.redirect,'manual');assert.equal(new URL(url).searchParams.get('catalog'),'live-leaf-v2');return Response.json(catalog);};
+ try{
+  await pump({...f.env,CATALOG_URL:'https://www.k4studios.com/image-delivery-catalog.json'});
+  const cached=await f.bucket.json('manager/cloud/catalog.json');assert.equal(cached.loaderRevision,'live-leaf-v2');assert.ok(cached.images[f.id]);assert.equal(calls,1);
+  assert.ok((await f.bucket.json('manager/eligible.json')).images[f.id]);
+ }finally{globalThis.fetch=originalFetch;}
 });
 test('monthly-limit work survives in R2 and the scheduler resumes it after reset with native queue wakeup',async()=>{
  const f=await fixture(),id='bbbbbbbb-1111-1111-1111-111111111111',clock=Date.UTC(2026,10,30,20);

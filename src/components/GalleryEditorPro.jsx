@@ -114,9 +114,9 @@ async function saveBackupToLocalFolder(datasetPath, filename) {
   return res.json();
 }
 
-function pickImage(d = {}) {
+function pickPreviewImage(d = {}) {
   return (
-    d.url || d.srcXL || d.srcL || d.srcM || d.srcS || d.src || d.imageUrl || d.cover || d.hero?.src || d.preview?.src ||
+    d.srcL || d.srcM || d.srcS || d.url || d.srcXL || d.src || d.imageUrl || d.cover || d.hero?.src || d.preview?.src ||
     d.images?.[0]?.url || d.images?.[0]?.src || ""
   );
 }
@@ -327,10 +327,10 @@ function PerSizeEditionTracker({
   const isLimited = limit !== null;
 
   return (
-    <div className="mt-2 flex flex-wrap items-stretch gap-3">
+    <div className={seriesKey === "chronicle" ? "mt-2 grid grid-cols-1 sm:grid-cols-2 gap-3" : "mt-2 flex flex-wrap items-stretch gap-3"}>
       {/* Summary box (only for limited series) */}
       {isLimited && (
-        <div className="w-full flex flex-wrap items-center gap-2 p-2 rounded-lg border-2 border-amber-300 bg-amber-50">
+        <div className="col-span-full w-full flex flex-wrap items-center gap-2 p-2 rounded-lg border-2 border-amber-300 bg-amber-50">
           <div className="text-xs text-amber-700 font-medium text-center">Editions defined by size</div>
           <div className="flex items-center justify-center gap-1 text-xs">
             <span className="text-stone-600" title={getEditionSummary(seriesKey, sizes.filter(size => !(excludeSizes || []).includes(size))).tooltip}>{getEditionSummary(seriesKey, sizes.filter(size => !(excludeSizes || []).includes(size))).shorthand}</span>
@@ -339,7 +339,7 @@ function PerSizeEditionTracker({
       )}
       
       {/* Per-size boxes */}
-      {sizes.map(size => {
+      {sizes.map((size, sizeIndex) => {
         const sizeLimit = getSizeEditionLimit(seriesKey, size);
         const serverP = printedBySize[size] || 0;
         const serverS = soldBySize[size] || 0;
@@ -355,7 +355,7 @@ function PerSizeEditionTracker({
         return (
           <div 
             key={size} 
-            className={`flex flex-col items-center p-2 rounded-lg border-2 transition-all ${isLimited ? "min-w-0 flex-1 basis-44" : ""} ${
+            className={`flex flex-col items-center p-2 rounded-lg border-2 transition-all ${isLimited ? "min-w-0 flex-1 basis-44" : ""} ${seriesKey === "chronicle" && sizeIndex === 2 ? "sm:col-span-2" : ""} ${
               isAvailable 
                 ? "border-green-400 bg-green-50" 
                 : "border-gray-300 bg-gray-100"
@@ -992,7 +992,7 @@ function ContentClassificationButtons({ classification, scout = false, contentSo
   const isHuman = (contentSource || "human") === "human";
   const { isOim, isScout } = getContentReviewState({ classification, scout });
   const canToggleOim = isHuman || isScout || isOim;
-  const scoutColor = isOim ? "#15803d" : "#059669";
+  const scoutColor = "#059669";
   const base = "px-3 py-1 rounded-md border text-sm font-semibold transition-colors";
 
   return (
@@ -1012,7 +1012,7 @@ function ContentClassificationButtons({ classification, scout = false, contentSo
             ? "border-amber-500 bg-gray-800 text-amber-300 hover:bg-gray-700"
             : "border-amber-400 bg-white text-amber-700 hover:bg-amber-50"
         }`}
-        title={canToggleOim ? "Toggle OIM review source" : "OIM is available for Human or Scout-reviewed content"}
+        title={canToggleOim ? "OIM: all copy written by Wayne Heim" : "OIM is available for human-written copy"}
       >
         OIM
       </button>
@@ -1022,9 +1022,7 @@ function ContentClassificationButtons({ classification, scout = false, contentSo
         onClick={() => onToggle("scout")}
         style={isScout ? { backgroundColor: scoutColor, borderColor: scoutColor, color: "#ffffff" } : undefined}
         className={`${base} ${
-          isOim && isScout
-            ? "border-green-500 bg-green-700 text-white hover:bg-green-600"
-            : isScout
+          isScout
             ? "border-emerald-600 bg-emerald-600 text-white"
             : darkMode
             ? "border-emerald-400 bg-gray-700 text-white hover:bg-gray-600"
@@ -1034,17 +1032,6 @@ function ContentClassificationButtons({ classification, scout = false, contentSo
       >
         Scout
       </button>
-      {isOim && isScout && (
-        <span
-          title="Scout assisted meta writing"
-          aria-label="Scout assisted meta writing"
-          tabIndex={0}
-          className="cursor-help text-sm"
-          style={{ color: scoutColor }}
-        >
-          ★
-        </span>
-      )}
     </div>
   );
 }
@@ -1464,21 +1451,20 @@ export default function GalleryEditorPro() {
     : null;
   const currentClassification = currentReview?.classification || null;
   const { isOim: currentIsOim, isScout: currentIsScout } = getContentReviewState(currentReview);
-  const currentHasMetaAdjustments = currentIsOim && currentIsScout;
 
-  async function writeContentClassification(imageId, classification, galleryPath = selectedPath, scout = false) {
+  async function writeContentClassification(imageId, classification, galleryPath = selectedPath) {
     const key = contentClassificationKey(imageId, galleryPath);
     const res = await fetch("/.netlify/functions/contentClassificationRegistry", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ imageId, galleryPath, classification, scout }),
+      body: JSON.stringify({ imageId, galleryPath, classification }),
     });
     if (!res.ok) throw new Error(await res.text());
 
     setContentClassifications((previous) => {
       const next = { ...previous };
       if (classification == null) delete next[key];
-      else next[key] = { classification, ...(classification === "oim" && scout ? { scout: true } : {}), updatedAt: new Date().toISOString() };
+      else next[key] = { classification, updatedAt: new Date().toISOString() };
       return next;
     });
   }
@@ -1492,10 +1478,10 @@ export default function GalleryEditorPro() {
     if (classification === "oim" && contentSource !== "human" && !currentIsScout && !currentIsOim) return;
 
     try {
-      await writeContentClassification(current.id, nextReview.classification, selectedPath, nextReview.scout === true);
+      await writeContentClassification(current.id, nextReview.classification, selectedPath);
 
       // Scout assistance has its own review flag; only auto-generation sets AI-only provenance.
-      if ((currentIsScout || getContentReviewState(nextReview).isScout) && contentSource !== "human") {
+      if ((nextReview.classification === "oim" || currentIsScout || getContentReviewState(nextReview).isScout) && contentSource !== "human") {
         const res = await fetch("/.netlify/functions/updateGalleryItem", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -1512,7 +1498,7 @@ export default function GalleryEditorPro() {
       }
     } catch (error) {
       try {
-        await writeContentClassification(current.id, previousReview?.classification || null, selectedPath, previousReview?.scout === true);
+        await writeContentClassification(current.id, previousReview?.classification || null, selectedPath);
       } catch {}
       alert(`Classification could not be updated.\n\n${error.message}`);
     }
@@ -3040,19 +3026,19 @@ export default function GalleryEditorPro() {
 
         {/* main form */}
         {current ? (
-          <div className={`grid grid-cols-1 md:grid-cols-2 gap-4 ${!backupMade ? "pointer-events-none opacity-60" : ""}`}>
+          <div className={`grid grid-cols-1 lg:grid-cols-2 gap-4 ${!backupMade ? "pointer-events-none opacity-60" : ""}`}>
             {/* Left */}
             <div className="min-w-0 space-y-3">
               <div className="mb-1 text-xs uppercase tracking-wide opacity-70">
                 Chapter {idx + 1} of {data.length}
               </div>
               {(() => {
-                const imgUrl = pickImage(current);
+                const imgUrl = pickPreviewImage(current);
                 const hidden = current?.visibility === "hidden";
                 const contentSource = current?.contentSource || "human"; // Default to human if not set
                 return imgUrl ? (
-                  <div className="relative" onContextMenu={handleImageContextMenu}>
-                    <img src={imgUrl} alt="" className={`w-full rounded-lg shadow ${hidden ? "opacity-60" : ""}`} />
+                  <div className="relative w-fit max-w-full mx-auto" onContextMenu={handleImageContextMenu}>
+                    <img src={imgUrl} alt="" decoding="async" className={`w-auto h-auto max-w-full max-h-[min(60vh,600px)] object-contain rounded-lg shadow ${hidden ? "opacity-60" : ""}`} />
                     {hidden && (
                       <span className="absolute top-2 left-2 text-xs px-2 py-1 rounded bg-yellow-100 border border-yellow-300 text-yellow-900">
                         Hidden
@@ -3071,9 +3057,7 @@ export default function GalleryEditorPro() {
                       }`}
                       title={currentIsScout ? "Scout assisted meta writing" : contentSource === "ai" ? "Auto-generated copy" : "Content written by human (or not yet processed)"}
                     >
-                      {currentHasMetaAdjustments
-                        ? "OIM · Scout ★"
-                        : currentClassification === "scout"
+                      {currentClassification === "scout"
                         ? "Scout"
                         : currentClassification === "oim"
                         ? `OIM · ${contentSource === "ai" ? "AI" : "Human"}`
@@ -3278,7 +3262,7 @@ export default function GalleryEditorPro() {
                 {/* Left: Image */}
                 <div className="space-y-3">
                   {(() => {
-                    const imgUrl = pickImage(current);
+                    const imgUrl = pickPreviewImage(current);
                     const contentSource = current?.contentSource || "human";
                     return imgUrl ? (
                       <div className="relative" onContextMenu={handleImageContextMenu}>
@@ -3303,9 +3287,7 @@ export default function GalleryEditorPro() {
                           }`}
                           title={currentIsScout ? "Scout assisted meta writing" : contentSource === "ai" ? "Auto-generated copy" : undefined}
                         >
-                          {currentHasMetaAdjustments
-                            ? "OIM · Scout ★"
-                            : currentClassification === "scout"
+                          {currentClassification === "scout"
                             ? "Scout"
                             : currentClassification === "oim"
                             ? `OIM · ${contentSource === "ai" ? "AI" : "Human"}`

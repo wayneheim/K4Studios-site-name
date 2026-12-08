@@ -1,0 +1,278 @@
+{
+  "completedAt": "2026-12-04T13:37:39.973Z",
+  "status": "Published and verified on localhost and live",
+  "causes": [
+    "Eligibility used an older aggregate gallery snapshot rather than current leaf imports",
+    "Converter catalog refresh used redirect:error, unsupported by its deployed Cloudflare runtime; the exception silently retained the November 30 inventory",
+    "Deployed uploader and image-serving validators rejected the current preserved-filename R2 asset keys",
+    "SmugMug omitted some XL size-list entries; one current L JPEG also had a confirmed one-pixel nominal metadata difference"
+  ],
+  "changes": [
+    "Refresh eligibility from current leaf gallery records at build time",
+    "Use manual redirect rejection supported by the current Workers runtime; retain a private refresh diagnostic on failure",
+    "Deploy the existing named-asset validators to uploader, image proxy and converter",
+    "Resolve omitted XL metadata through the authenticated owner endpoint",
+    "Accept a one-pixel nominal size difference only after fresh clean owner metadata and two byte-identical downloads; preserve actual dimensions and audit reported dimensions",
+    "Restore shared R2-first slideshow behavior and current clean JPEG fallback; retain old hashed application assets"
+  ],
+  "coverage": {
+    "verifiedAt": "2026-12-04T13:36:14.882Z",
+    "galleries": [
+      {
+        "id": "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+        "label": "Painterly-Fine-Art-Photography / Facing-History / Wild-West / Western-Narratives / Color",
+        "images": 583,
+        "ready": 583,
+        "requiredConversions": 0,
+        "lastScanAt": "2026-12-02T04:51:28.147Z"
+      },
+      {
+        "id": "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+        "label": "Painterly-Fine-Art-Photography / Facing-History / Western-Cowboy-Portraits / Color",
+        "images": 289,
+        "ready": 289,
+        "requiredConversions": 0,
+        "lastScanAt": "2026-12-04T06:04:08.838Z"
+      },
+      {
+        "id": "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White",
+        "label": "Painterly-Fine-Art-Photography / Facing-History / Western-Cowboy-Portraits / Black-White",
+        "images": 104,
+        "ready": 104,
+        "requiredConversions": 0,
+        "lastScanAt": "2026-12-04T05:31:21.362Z"
+      }
+    ],
+    "imagesInVerifiedInventory": 944,
+    "newPointersSynchronized": 296,
+    "progress": {
+      "total": 3530,
+      "ready": 3476,
+      "failed": 0,
+      "queued": 54,
+      "running": 0,
+      "largeWebpReady": 3476,
+      "largeWebpRemaining": 0,
+      "profile": "webp-s60-m50-l75-v2",
+      "encoder": "cloudflare-images",
+      "cloudflareTransformsUsed": 3
+    },
+    "budget": {
+      "provider": "cloudflare-images",
+      "cloudflareVerified": true,
+      "accountUsageKnown": false,
+      "cloudflareRemaining": 4497,
+      "cloudflareTransformsUsed": 3,
+      "limit": 4500,
+      "cycle": "2026-12",
+      "resetsAt": "2027-01-01T00:00:00.000Z",
+      "dailyDispatchRemaining": 0,
+      "dailyDispatchResetsAt": "2026-12-05T00:00:00.000Z",
+      "remainingLabel": "Our cloud cap remaining"
+    },
+    "converterEnabled": true
+  },
+  "backfill": {
+    "newImagesPrepared": 297,
+    "cloudflareImageTransformationsForLocalBackfill": 0,
+    "sizes": "S/M/L WebP at quality 60/50/75; XL/X2 current display JPEG, no originals"
+  },
+  "checks": {
+    "unitTestsPassed": 29,
+    "localhost": "http://127.0.0.1:4325",
+    "live": "https://www.k4studios.com",
+    "slidesPerViewport": 27,
+    "viewports": [
+      "Desktop",
+      "Mobile"
+    ],
+    "fallback": "Forced missing WebP; JPEG bytes exactly match the clean current owner-API photograph in both viewports",
+    "galleryInteractionsPassed": true,
+    "liveR2Samples": [
+      {
+        "id": "i-qRdRJrJ",
+        "status": 200,
+        "source": "r2",
+        "width": 442,
+        "height": 599
+      },
+      {
+        "id": "i-DctTrNG",
+        "status": 200,
+        "source": "r2",
+        "width": 450,
+        "height": 600
+      },
+      {
+        "id": "i-9BbQphG",
+        "status": 200,
+        "source": "r2",
+        "width": 450,
+        "height": 600
+      },
+      {
+        "id": "i-Qz68CtR",
+        "status": 200,
+        "source": "r2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "id": "i-7XF2NrG",
+        "status": 200,
+        "source": "r2",
+        "width": 799,
+        "height": 426
+      },
+      {
+        "id": "i-qcvcxJ2",
+        "status": 200,
+        "source": "r2",
+        "width": 799,
+        "height": 533
+      },
+      {
+        "id": "i-dJ48mgz",
+        "status": 200,
+        "source": "r2",
+        "width": 500,
+        "height": 600
+      },
+      {
+        "id": "i-JZcx2vs",
+        "status": 200,
+        "source": "r2",
+        "width": 447,
+        "height": 599
+      },
+      {
+        "id": "i-RRw2Tfr",
+        "status": 200,
+        "source": "r2",
+        "width": 456,
+        "height": 600
+      },
+      {
+        "id": "i-kWGVCXW",
+        "status": 200,
+        "source": "r2",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "id": "i-8CMjLL3",
+        "status": 200,
+        "source": "r2",
+        "width": 431,
+        "height": 600
+      }
+    ]
+  },
+  "publication": {
+    "netlify": {
+      "site_id": "0849dde2-1b6e-4016-b0f4-1d609f1b8283",
+      "site_name": "k4studios",
+      "deploy_id": "6b12bd889340eb653074a75f",
+      "deploy_url": "https://6b12bd889340eb653074a75f--k4studios.netlify.app",
+      "logs": "https://app.netlify.com/projects/k4studios/deploys/6b12bd889340eb653074a75f",
+      "function_logs": "https://app.netlify.com/projects/k4studios/logs/functions",
+      "edge_function_logs": "https://app.netlify.com/projects/k4studios/logs/edge-functions",
+      "url": "https://www.k4studios.com",
+      "publishedAt": "2026-12-04T13:23:24.146Z",
+      "previousProduction": "6b12b4146ceba4361b3dcfa5",
+      "remainingSSR": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid",
+        "/api/cart/quote"
+      ],
+      "newFunctions": 0,
+      "cachePolicies": "Unchanged"
+    },
+    "imageProxy": {
+      "completedAt": "2026-12-04T13:17:55.430Z",
+      "worker": "k4-image-proxy",
+      "published": true,
+      "change": "Accept the existing validated named R2 asset format as well as generic keys",
+      "configuration": "Preserved",
+      "versions": [
+        {
+          "version_id": "cf318555-52e9-4d60-b312-a9401dd12073",
+          "percentage": 100
+        }
+      ]
+    },
+    "privateUploader": {
+      "completedAt": "2026-12-04T12:59:17.539Z",
+      "worker": "k4-image-stage",
+      "changed": "Existing private uploader accepts the current validated named asset format",
+      "bindings": "Preserved",
+      "publicRoutesChanged": false,
+      "newFunctions": 0
+    },
+    "converter": {
+      "publishedAt": "2026-12-04T13:35:05.838Z",
+      "worker": "k4-image-cloud-test",
+      "configuration": "Preserved; content-only update",
+      "changes": [
+        "Current named-file validators",
+        "Current gallery catalog revision",
+        "Explicit XL owner lookup",
+        "Confirmed one-pixel source metadata rounding without resizing",
+        "Replace unsupported redirect:error with manual redirect rejection; verify fresh 3,530-image catalog loaded"
+      ],
+      "versions": [
+        {
+          "version_id": "80e41cac-b26f-438f-a80a-bfcfe34f9d5b",
+          "percentage": 100
+        }
+      ]
+    }
+  },
+  "automaticWork": {
+    "trigger": "Existing visible chapter image-load signal; raw image GETs, preloaders and slideshows do not enqueue conversions",
+    "converterEnabled": true,
+    "catalogImages": 3530,
+    "catalogGalleries": 54,
+    "dailyDispatchRemaining": 0,
+    "dailyDispatchResetsAt": "2026-12-05T00:00:00.000Z",
+    "localReset": "2026-12-04 19:00 America/New_York",
+    "budgetsChanged": false,
+    "otherGalleriesPending": 54
+  },
+  "servingInventory": {
+    "publicHTMLAndData": {
+      "rendering": "Physical build-generated HTML/data files served by CDN",
+      "netlifyBrowsingInvocationsPerDay": 0,
+      "newNetlifyFunctions": 0
+    },
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "rendering": "SSR",
+      "cache": "no-cache",
+      "dailyInvocations": "Unmeasured; existing Wayne-only budgeted exception, unchanged"
+    },
+    "retiredQuote": {
+      "route": "/api/cart/quote",
+      "sourceRendering": "SSR",
+      "sourceCache": "no-store",
+      "publicResponse": "Physical static 410",
+      "publicSSRInvocationsPerDay": 0
+    },
+    "cloudflare": {
+      "existingImageProxy": "Request-driven image delivery/acquisition; measured daily count unavailable, unchanged",
+      "existingPrivateConverterSchedule": "1 execution/minute × 60 minutes × 24 hours = 1,440 scheduled executions/day, unchanged",
+      "existingQueueDispatchLimitPerDay": 1000,
+      "existingQueueConsumer": "At most 1,000 dispatched deliveries/day before any independently generated traffic; existing max_retries=0",
+      "monthlyImageTransformLimit": 4500,
+      "newWorkers": 0,
+      "newSchedules": 0
+    }
+  }
+}

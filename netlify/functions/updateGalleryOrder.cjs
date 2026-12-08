@@ -213,6 +213,21 @@ exports.handler = async (event) => {
     const body = JSON.parse(event.body || "{}");
     let { datasetPath, orderIds, fullArray, sourceArray } = body;
 
+    if (body.action === "read") {
+      let absPath;
+      try {
+        absPath = resolveDatasetAbsolute(datasetPath);
+      } catch (error) {
+        return { statusCode: 400, body: error.message };
+      }
+      const galleryData = await readGalleryArray(absPath);
+      return {
+        statusCode: 200,
+        headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+        body: JSON.stringify({ galleryData }),
+      };
+    }
+
     if (body.action === "transfer") {
       const mode = body.mode === "copy" ? "copy" : "move";
       const sourceDatasetPath = body.sourceDatasetPath;

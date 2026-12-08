@@ -1,0 +1,27 @@
+{
+  "createdAt": "2026-12-07T17:35:48.442Z",
+  "output": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\shared-products",
+  "pages": 10,
+  "canonicalChapterPages": 6,
+  "independentLegacyControlPages": 2,
+  "expeditionRegressionGalleryPages": 1,
+  "candidateOffers": 13,
+  "expeditionFeedOffers": 0,
+  "build": {
+    "label": "astro-build",
+    "seconds": 11.6044688
+  },
+  "sanitize": {
+    "label": "sanitize",
+    "seconds": 5.518567999999999
+  },
+  "fastSanitize": {
+    "label": "sanitize-fast",
+    "seconds": 1.6710727999999981
+  },
+  "sanitizerEquivalentFiles": 118,
+  "protectedProductionInputsUnchanged": true,
+  "deployed": false,
+  "newRuntimeFunctions": 0,
+  "caveat": "Representative isolated static build, not a full-site before/after benchmark. Existing production variant files remain in dist."
+}

@@ -1,5 +1,6 @@
-import React, { useState, useEffect, useMemo } from "react";
+import React, { useState, useEffect, useMemo, useRef } from "react";
 import { generateSmartMetadata } from "../utils/autoTextGenerator.mjs";
+import { buildDataSwapRequest, createSwapperDraft, saveDataSwap } from "../utils/galleryDataSwapper.mjs";
 
 
 // ✅ local replacements
@@ -245,6 +246,9 @@ export default function GalleryDataSwapper({ datasetPath = "" }) {
   const [adjustPopupOpen, setAdjustPopupOpen] = useState(false);
   const [editData, setEditData] = useState(null);
   const [adjustData, setAdjustData] = useState(null);
+  const [savingAdjustment, setSavingAdjustment] = useState(false);
+  const adjustmentInFlight = useRef(false);
+  const [adjustmentError, setAdjustmentError] = useState("");
   const [showRefreshPrompt, setShowRefreshPrompt] = useState(false);
   const [showSavedModal, setShowSavedModal] = useState(false);
   const [showTitleGen, setShowTitleGen] = useState(false);
@@ -280,7 +284,7 @@ export default function GalleryDataSwapper({ datasetPath = "" }) {
 
   function handleEditClick() {
     const item = items.find((i) => i.id === selectedIds[0]);
-    setEditData(item ? { ...item } : null);
+    setEditData(item ? createSwapperDraft(item) : null);
     setEditPopupOpen(true);
     setContextMenu({ visible: false, x: 0, y: 0 });
   }
@@ -288,7 +292,8 @@ export default function GalleryDataSwapper({ datasetPath = "" }) {
   function handleAdjustClick() {
     const itemA = items.find((i) => i.id === selectedIds[0]);
     const itemB = items.find((i) => i.id === selectedIds[1]);
-    setAdjustData(itemA && itemB ? { a: { ...itemA }, b: { ...itemB } } : null);
+    setAdjustData(itemA && itemB ? { a: createSwapperDraft(itemA), b: createSwapperDraft(itemB) } : null);
+    setAdjustmentError("");
     setAdjustPopupOpen(true);
     setContextMenu({ visible: false, x: 0, y: 0 });
   }
@@ -1210,6 +1215,9 @@ export default function GalleryDataSwapper({ datasetPath = "" }) {
       {/* --- Adjust Data Popup (two images) --- */}
       {adjustPopupOpen && selectedIds.length === 2 && adjustData && (
   <div
+    role="dialog"
+    aria-modal="true"
+    aria-label="Adjust image data"
     style={{
       position: "fixed",
       top: 0,
@@ -1263,6 +1271,7 @@ export default function GalleryDataSwapper({ datasetPath = "" }) {
                   <button
                     type="button"
                     title="Swap this field between A and B"
+                    disabled={savingAdjustment}
                     onClick={() => swapField(field)}
                     style={miniBtnStyle}
                   >
@@ -1273,6 +1282,7 @@ export default function GalleryDataSwapper({ datasetPath = "" }) {
                   <button
                     type="button"
                     title={`Clone ${field} from ${side.toUpperCase()} to ${side === "a" ? "B" : "A"}`}
+                    disabled={savingAdjustment}
                     onClick={() => cloneField(side, field)}
                     style={miniBtnStyle}
                   >
@@ -1296,6 +1306,7 @@ export default function GalleryDataSwapper({ datasetPath = "" }) {
                     background: "#faf9f7",
                   }}
                   value={adjustData[side][field] || ""}
+                  disabled={savingAdjustment}
                   onChange={(e) =>
                     setAdjustData((d) => ({
                       ...d,
@@ -1321,6 +1332,7 @@ export default function GalleryDataSwapper({ datasetPath = "" }) {
                         : adjustData[side][field] || ""
                       : adjustData[side][field] || ""
                   }
+                  disabled={savingAdjustment}
                   onChange={(e) =>
                     setAdjustData((d) => ({
                       ...d,
@@ -1352,6 +1364,7 @@ export default function GalleryDataSwapper({ datasetPath = "" }) {
       >
         <button
           onClick={() => setAdjustPopupOpen(false)}
+          disabled={savingAdjustment}
           style={{
             padding: "8px 16px",
             border: "1px solid #888",
@@ -1364,15 +1377,24 @@ export default function GalleryDataSwapper({ datasetPath = "" }) {
         </button>
         <button
           onClick={async () => {
-            const [a, b] = [adjustData.a, adjustData.b];
-            const okA = await saveUpdatedItemToServer(a);
-            const okB = await saveUpdatedItemToServer(b);
-            if (okA || okB) {
+            if (adjustmentInFlight.current) return;
+            adjustmentInFlight.current = true;
+            setSavingAdjustment(true);
+            setAdjustmentError("");
+            try {
+              const request = buildDataSwapRequest(selectedPath, adjustData, items);
+              await saveDataSwap(request);
               await refreshItems();
               setAdjustPopupOpen(false);
               setShowSavedModal(true);
+            } catch (error) {
+              setAdjustmentError(error.message || "Unable to save both images. Your adjustment is still open.");
+            } finally {
+              adjustmentInFlight.current = false;
+              setSavingAdjustment(false);
             }
           }}
+          disabled={savingAdjustment}
           style={{
             padding: "8px 16px",
             border: "1px solid #6b5b4b",
@@ -1383,8 +1405,9 @@ export default function GalleryDataSwapper({ datasetPath = "" }) {
             cursor: "pointer",
           }}
         >
-          Save Changes
+          {savingAdjustment ? "Saving both images…" : "Save Changes"}
         </button>
+        {adjustmentError && <p role="alert" style={{ maxWidth: 180, color: "#b91c1c", fontSize: 13 }}>{adjustmentError}</p>}
       </div>
     </div>
   </div>

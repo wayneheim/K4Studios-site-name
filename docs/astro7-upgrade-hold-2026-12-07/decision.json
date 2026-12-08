@@ -1,0 +1,74 @@
+{
+  "checkedAt": "2026-12-07T21:58:35.004Z",
+  "decision": "Prepare and archive locally; hold every Astro 7 deployment.",
+  "activeProduction": {
+    "astro": "5.12.9",
+    "netlifyAdapter": "6.5.6",
+    "reactIntegration": "4.3.0",
+    "unchanged": true
+  },
+  "branches": {
+    "independentBuildOptimizations": "review/build-round2-2026-12-07",
+    "astro7Experiment": "review/astro7-parallel-2026-12-07",
+    "archiveTag": "archive/astro7-prepared-on-hold-2026-12-07"
+  },
+  "gates": [
+    {
+      "name": "Native stability",
+      "status": "unresolved",
+      "evidence": [
+        "tmp/astro7-results/workers-16",
+        "tmp/astro7-results/workers-16-retry",
+        "tmp/build-round2/optimized-adaptive-final",
+        "tmp/build-hardware/html-results.json"
+      ],
+      "findings": "Recorded parse5 method failure plus native 0xc0000005 exits; native failures occurred in both Astro 5/Node 24 and Astro 7/Node 22 workloads. No out-of-memory diagnosis or specific hardware/framework cause is established.",
+      "next": "Capture a native crash dump and faulting stack during a separately controlled reproduction, then verify the identified correction against the same workload. Successful four-worker runs do not prove the cause fixed."
+    },
+    {
+      "name": "PDF text parity",
+      "status": "corrected locally",
+      "evidence": "docs/astro7-upgrade-hold-2026-12-07/pdf-parity.json",
+      "findings": "Removed runtime-dependent TextDecoder from the existing PDF literal-byte path. Deterministic latin1 expansion retains the existing cp1252 punctuation map. Complete actual PDF text on Node 22.23.5 and Node 24.11.0 now matches the measured Node 24 baseline SHA-256 exactly.",
+      "limits": "The real PDF extractor was tested in both runtimes. No complete Astro build or hosted validation was rerun after this isolated source correction."
+    },
+    {
+      "name": "Netlify hosted runtime compatibility",
+      "status": "pending; deployment held",
+      "findings": "Local adapter compilation, five-path SSR safeguard, 21 browser interaction checks, full catalog checks and real photograph checks passed before the PDF-only correction. No Astro 7 hosted deployment exists.",
+      "next": "After stability is resolved and a preview is authorized, validate actual Netlify static delivery, existing quote/admin runtime, redirects, hydration, environment/Node requirements and absence of a catch-all function. Keep the production feed unchanged throughout preview validation."
+    }
+  ],
+  "releaseSequence": [
+    "Wayne confirms Google has cleared the already deployed Merchant architecture.",
+    "Deploy the independently reversible Astro 5 build improvements as their own reviewed release; retain the working Merchant architecture, feed and storefront.",
+    "Complete the remaining Astro 7 stability and hosted compatibility gates; rerun complete artifact/output validation including the PDF correction.",
+    "Treat any Astro 7 adoption as a separate subsequent release decision, with its own recovery point."
+  ],
+  "benchmarkQualification": "The roughly 67% total historical improvement mixes architectural and pipeline changes and earlier measurement conditions. Controlled shared-architecture pipeline comparison is 255.71s -> 126.81s mean (~50.4%); the final instrumented adaptive run took 139.48s. Original pre-migration summed stages were 371.20s with stated limitations. Do not label 67% as a single controlled experiment.",
+  "servingInventory": {
+    "newPublicSSR": 0,
+    "newFunctions": 0,
+    "newSchedules": 0,
+    "newRuntimeCosts": 0,
+    "publicBrowsing": "Existing physical static HTML/data delivery unchanged.",
+    "cartQuote": {
+      "route": "/api/cart/quote",
+      "cachePolicy": "no-store",
+      "expectedInvocationsPerDay": "One per quote request; daily traffic not measured."
+    },
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "cachePolicy": "Existing live admin policies unchanged.",
+      "expectedInvocationsPerDay": "Wayne-only usage; admin-only daily count not measured."
+    }
+  },
+  "noPush": true,
+  "noDeployment": true,
+  "productionFeedChanged": false
+}

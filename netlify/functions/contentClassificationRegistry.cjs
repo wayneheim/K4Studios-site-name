@@ -69,7 +69,6 @@ exports.handler = async (event) => {
     } else {
       registry.images[key] = {
         classification,
-        ...(classification === "oim" && scout ? { scout: true } : {}),
         updatedAt: new Date().toISOString(),
       };
     }

@@ -877,6 +877,7 @@ function makePage({
   heroPath,
   heroSrc,
   heroObjectPosition,
+  heroAlt,
   entranceData = cowboyEntranceData,
   leftDock = blogDock.standardLeft,
   rightDock = blogDock.standardRight,
@@ -942,6 +943,7 @@ function makePage({
   heroPath: string;
   heroSrc?: string;
   heroObjectPosition?: string;
+  heroAlt?: string;
   entranceData?: any;
   leftDock?: any[];
   rightDock?: any[];
@@ -1098,7 +1100,7 @@ function makePage({
       archiveContextKicker,
       archiveContextTitle,
       gatewayHeroTitle: `${label} by Wayne Heim`,
-      gatewayHeroAlt: `${label} hero image by Wayne Heim.`,
+      gatewayHeroAlt: heroAlt || `${label} hero image by Wayne Heim.`,
       gatewayHeroHref: `${heroPath}/${hero}`,
       gatewayHeroSrc: heroSrc || `/img/${hero}/m.jpg`,
       gatewayHeroSrcSet: heroSrc ? `${heroSrc} 720w` : `/img/${hero}/s.jpg 400w, /img/${hero}/m.jpg 720w`,
@@ -1269,6 +1271,7 @@ export const commercialIntentPages = {
     subject: "present-day Western fine art, camera-based painterly photography, historical frontier storytelling, contemporary cowboy portraiture, Native American portrait work, and Western narratives that reimagine the West through reflection on the past",
     sections: ["narrativeColor", "cowboyColor", "nativeColor", "narrativeBlackWhite", "cowboyBlackWhite", "landscapeWest"],
     hero: "i-LCspRF4",
+    heroAlt: "A cowboy stands beside a frontier wagon at sunset on open prairie, warm golden light tracing his hat and coat — a contemporary Western art photograph.",
     heroPath: sources.narrativeColor.galleryPath,
     leftDock: [
       supportDock("Explore 1800s Cowboy Art", "/1800s-cowboy-art", "/img/i-LCspRF4/s.jpg"),
@@ -1408,6 +1411,7 @@ export const commercialIntentPages = {
       cinematicNarrativeBlackWhite: 15,
     },
     hero: "i-LCspRF4",
+    heroAlt: "A lone cowboy pauses beside a frontier wagon as sunset lights the prairie — a cinematic Western art photograph.",
     heroPath: sources.narrativeColor.galleryPath,
     layoutVariant: "cinematic-concept",
     leftDock: [
@@ -2447,6 +2451,7 @@ The tradition that Russell and Remington established and that serious Western co
     subject: "restrained Western portraits, monochrome work, landscapes, and art choices for modern interiors",
     sections: ["cowboyBlackWhite", "landscapeWest", "mountains", "cowboyColor"],
     hero: "i-DJMTZ8z",
+    heroAlt: "A cowboy in a wide-brimmed hat sits with hands clasped beside a coiled rope — a monochrome portrait presented as modern Western interior design art.",
     heroPath: sources.cowboyBlackWhite.galleryPath,
     leftDock: blogDock.interiorLeft,
     rightDock: blogDock.interiorRight,

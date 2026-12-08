@@ -1,0 +1,126 @@
+{
+  "updatedAt": "2026-12-07T16:53:05.267Z",
+  "status": "Deployed; final email acceptance test awaits explicit credential-source approval",
+  "git": {
+    "checkoutAndAlerts": "1687b724",
+    "preservePictureShowRegistration": "0234f7fe",
+    "workerCompatibility": "d799286f"
+  },
+  "netlify": {
+    "deployId": "6b16df2fbebaa8b4fbe9e906",
+    "commit": "0234f7fe0065676b99fe51382017c1f1adca719f",
+    "publishedAt": "2026-12-07T16:41:30.446Z",
+    "production": true,
+    "gitTriggeredBuild": true
+  },
+  "cloudflare": {
+    "commerceVersion": "72ea5be0-ac70-44a8-9d5e-3fe0df2e188b",
+    "analyticsVersion": "b98d2e39-025c-4ab6-9f2c-b2b76d9debcf",
+    "migrationApplied": true
+  },
+  "verification": {
+    "focusedTests": 30,
+    "focusedTestsPassed": 30,
+    "realCloudflareRuntimePassed": true,
+    "browser": {
+      "checkedAt": "2026-12-07T16:49:58.886Z",
+      "checkout": {
+        "configStatus": 200,
+        "configured": true,
+        "livePaymentsEnabled": true,
+        "formOpened": true,
+        "missingServiceError": false,
+        "sandboxWarning": false,
+        "orderOrPaymentSubmitted": false
+      },
+      "photographs": {
+        "expedition": {
+          "route": "/Other/Expeditions/fiddlers-green-2026",
+          "realPhotographLoaded": true
+        },
+        "pictureShow": {
+          "route": "/Other/Stories/Narrative-Western-Art-V1",
+          "realPhotographLoaded": true
+        }
+      },
+      "analyticsWritesBlocked": true
+    },
+    "initialEmailTest": {
+      "status": "failed before delivery",
+      "cause": "Cloudflare does not support redirect:error",
+      "correctedAndDeployed": true,
+      "budgetAttemptRetained": true
+    },
+    "finalEmailTest": "Pending explicit approval to use the embedded Stats login; no inbox-delivery claim"
+  },
+  "budget": {
+    "netlify": {
+      "ordinaryBrowsingAdditionalInvocationsPerDay": 0,
+      "emailAttemptsPerEasternDay": 10,
+      "max31DayMonth": 310,
+      "monthlyAllowance": 125000,
+      "maxAllowancePercent": 0.248
+    },
+    "cloudflare": {
+      "newScheduledExecutionsPerDay": 0,
+      "serviceBindingAdditionalRequestFees": 0,
+      "usageModel": "standard",
+      "cpuAndD1Work": "Additional; separate meters"
+    },
+    "unchangedCommerceSchedule": {
+      "cron": "*/5 * * * *",
+      "arithmetic": "12 per hour ? 24 hours = 288 existing Cloudflare executions/day; zero added"
+    }
+  },
+  "alerts": {
+    "stageCooldownMinutes": 60,
+    "resetTimeZone": "America/New_York",
+    "cancellationsAlert": false,
+    "customerDetailsIncluded": false,
+    "pollingAdded": false,
+    "automaticRetryAdded": false
+  },
+  "closingServingInventory": {
+    "publicPageSSR": [],
+    "publicPages": "Physical HTML/data files; zero Netlify function invocations",
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "cache": "Uncached SSR; route source adds no explicit cache header; adapter cacheOnDemandPages remains false",
+      "invocations": "One per request; no new admin traffic added",
+      "measuredDailyBudget": "0?2 requests in pre-release 24-hour window: two total SSR reports were unclassified, so admin/cart shares cannot be separated"
+    },
+    "cartQuote": {
+      "route": "/api/cart/quote",
+      "serving": "SSR",
+      "cache": "Cache-Control: no-store",
+      "invocations": "One per quote request; expected daily count equals quote requests/day; no new traffic added"
+    },
+    "sharedMeasuredSSRBaseline": {
+      "checkedAt": "2026-12-07T15:53:04.912Z",
+      "windowHours": 24,
+      "ssrReportRequests": 2,
+      "adminLaneMeasuredDaily": 0,
+      "cartQuoteMeasuredDaily": 0,
+      "unclassifiedMarkers": 0,
+      "truncated": false,
+      "source": "Netlify management logs; no website function invocation",
+      "limitations": [
+        "Observed last 24 hours, not a hard budget or a guarantee of future daily volume.",
+        "Provider log retention and counters may lag."
+      ]
+    },
+    "notifications": {
+      "endpoint": "/.netlify/functions/order-email",
+      "cache": "Cache-Control: no-store",
+      "invocations": "Existing order notifications plus at most 10 checkout-alert attempts/day"
+    }
+  },
+  "unrelatedWorkingTreeEditsCommitted": false,
+  "localBuildsStopped": true,
+  "abandonedPreviewsCanceled": true
+}

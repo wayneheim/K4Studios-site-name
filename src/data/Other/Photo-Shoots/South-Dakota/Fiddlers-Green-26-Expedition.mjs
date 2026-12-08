@@ -35,7 +35,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/0/M6df7CrQqh9xzv2LFhKFHK4JVkHDqVh4fbx5gmjrq/X2/_HF26695-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/0/DgFdmsN2FSHcXsBm49bcdHM4RD2PPTvr4rPPKtSK4-1796237920-O/i-WkSzw97.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/A",
-
     "keywords": [
       "man",
       "rifle",
@@ -48,19 +47,16 @@ export const galleryData = [
       "standing",
       "outdoor"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 0,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-n2Fv2rp",
@@ -75,7 +71,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-n2Fv2rp/0/LNdqffxJd8hvhPZFngkxHgxKGNVmxkMgmhF9nfNqw/X2/_WHO1351-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-n2Fv2rp/0/DfS6xfz4XNw2JzLSZbQsLv2KdND4QnGZgQPnXrBPh-1796237920-O/i-n2Fv2rp.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-n2Fv2rp/A",
-
     "keywords": [
       "cowboy",
       "man",
@@ -89,19 +84,16 @@ export const galleryData = [
       "sitting",
       "outdoor"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 1,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-5fGf75D",
@@ -116,7 +108,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fGf75D/0/LQRpSVHMZmtpw2MngGFbh3bZKRJg2qjnXTvM57kdf/X2/_WHO1346-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fGf75D/0/CN6pVVXs2scjmd5ZM6q7ZfBDnrntFPWZ4XChfHQJX-1796237920-O/i-5fGf75D.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fGf75D/A",
-
     "keywords": [
       "cowboy",
       "man",
@@ -131,19 +122,16 @@ export const galleryData = [
       "sitting",
       "outdoor"
     ],
-
     "story": "",
     "notes": "",
     "rating": 3,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 2,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-rNqXgFQ",
@@ -158,7 +146,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rNqXgFQ/0/MmJzntQtDSm3x6tnD38rCGwg48JwsjTrfptPRGjX8/X2/_WHO1190-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rNqXgFQ/0/M8pXWjRNFTDPHCcTqJfm95Rgj3zKp6KbmXTTgpWZ-1796237920-O/i-rNqXgFQ.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rNqXgFQ/A",
-
     "keywords": [
       "cowboy",
       "man",
@@ -173,19 +160,16 @@ export const galleryData = [
       "sky",
       "standing"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 3,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-FGQXghv",
@@ -200,7 +184,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-FGQXghv/0/L42c3BhRhwdNsbsd3SpZw29bnQ9dwVKQkVX95NRHs/X2/_WHO1167-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-FGQXghv/0/b6dgjk9PkVM9pRQWwDC9hDLRgfcvQJ73G8CGtWkp-1796237920-O/i-FGQXghv.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-FGQXghv/A",
-
     "keywords": [
       "cowboy",
       "man",
@@ -215,19 +198,16 @@ export const galleryData = [
       "standing",
       "outdoor"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 4,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-Z3qX4nz",
@@ -242,7 +222,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Z3qX4nz/0/NVDdDhxqd7WGBwt4b88FBLtMZ2JpmhMgzVssrwxNS/X2/_WHO0995-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Z3qX4nz/0/b9xcCxHnc52gJK8szVpXwQLdWpRVhVpQssk4HRRN-1796237920-O/i-Z3qX4nz.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Z3qX4nz/A",
-
     "keywords": [
       "cowboy",
       "man",
@@ -255,19 +234,16 @@ export const galleryData = [
       "portrait",
       "outdoor"
     ],
-
     "story": "",
     "notes": "",
     "rating": 5,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 5,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-vhNGxg4",
@@ -282,7 +258,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vhNGxg4/0/KFStMrSTXrdnTFFMbWjdzDrB3BPw2VrhpN3PsNSqk/X2/_WHO0977-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vhNGxg4/0/DS7F789zF3VzbNP6XnhhzZrVcW39rz4bH7xjRJPrP-1796237920-O/i-vhNGxg4.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vhNGxg4/A",
-
     "keywords": [
       "cowboy",
       "man",
@@ -298,19 +273,16 @@ export const galleryData = [
       "standing",
       "outdoor"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 6,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-VmbmHdH",
@@ -325,7 +297,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/LQP3sb7v8ht7ZhZ4GFXcWZ38wBjb3NRqdC6nG83st/X2/_HF24377-Edit-Edit-3-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/C6ZT7R6fwXNTcBjgzF52ChcmQGBq8tmfjw6WNvt5K-1796237920-O/i-VmbmHdH.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/A",
-
     "keywords": [
       "cowboy",
       "man",
@@ -340,19 +311,16 @@ export const galleryData = [
       "standing",
       "outdoor"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 7,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-jjkpM3B",
@@ -367,7 +335,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/0/NVSXcKsdBRcQ7xMvmCDKGH3khnH6FL5mgnHMvbZB7/X2/_HF25588-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/0/FMk2KCcPWrz55tQ8csN2BhXCqppGRgbXkfKvrFg3f-1796237920-O/i-jjkpM3B.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/A",
-
     "keywords": [
       "woman",
       "dress",
@@ -380,19 +347,16 @@ export const galleryData = [
       "portrait",
       "outdoor"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 8,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-6SnrfHn",
@@ -407,7 +371,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/Kw7Fx9jQ7X6vJ8ZW3nkPBKTtwhWQ98Nz3vSsjSMxN/X2/_HF21289-Edit-2-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/CTJtKM3b8BBsCgKSzjp4k9mHNXdZDp3Ld6h6dpCT4-1796237920-O/i-6SnrfHn.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/A",
-
     "keywords": [
       "group",
       "family",
@@ -423,19 +386,16 @@ export const galleryData = [
       "sky",
       "cloud"
     ],
-
     "story": "",
     "notes": "",
     "rating": 5,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 9,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-qRdRJrJ",
@@ -468,15 +428,13 @@ export const galleryData = [
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 10,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-J5t9JbH",
@@ -491,7 +449,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/LHtVz5fkKqxpmMpwzRF8DqTvxBrDhZsNBbrMKFjkh/X2/_HF21261-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/CnPvsZ9RtCJshqx5QVR7WrNwDCMKR5hz4bgDQSXs8-1796237921-O/i-J5t9JbH.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/A",
-
     "keywords": [
       "cowboy",
       "girl",
@@ -508,19 +465,16 @@ export const galleryData = [
       "portrait",
       "black and white"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 11,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-Gjkng3g",
@@ -535,7 +489,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/0/MQsdVXqsBtBsBTtvrDfCbBXNSP3fG3Rg82Hc62X4C/X2/_HF20950-Edit2-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/0/CXFgmxtHWfRv8BHQ7kXzWPdg8M963Lq3NQcBXSJGh-1796237921-O/i-Gjkng3g.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -549,19 +502,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 12,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-JkQg5QR",
@@ -576,7 +526,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/0/KtHJqGvk8pSgTRRPhbnVr7HDBdr5tMhtd9MFHWL2m/X2/_HF20805-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/0/FkbvGfgtJK4cDdmdPNxvfgmkz7Hh4Vm2RkbQWdhL-1796237921-O/i-JkQg5QR.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/A",
-
     "keywords": [
       "mountain man",
       "white beard",
@@ -594,19 +543,16 @@ export const galleryData = [
       "fiddlers green",
       "south dakota"
     ],
-
     "story": "Once the hunter, now the hunted.",
     "notes": "The composition is a study in white: snow, sky, and fur coat nearly the same tone, with the dark tree trunk and the rifle as the only hard verticals. The figure's pose does the work — leaned against the tree, turned back over his shoulder — so the viewer is put in the position of whatever he is watching for. It is a painterly, almost monochromatic image, and the restraint of its palette is what makes the single dark shape of the rifle land as hard as it does.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 13,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-KKFT746",
@@ -621,7 +567,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/0/LMRWWtGQbDLS2Rj7z9sgxszwGzCTpfDNCtVBJBLpC/X2/_HF26751-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/0/CSNPVKbF736rF5SpWrWQXxp9zLHRkzcwVMtPbWQdj-1796237921-O/i-KKFT746.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/A",
-
     "keywords": [
       "man",
       "cowboy",
@@ -638,19 +583,16 @@ export const galleryData = [
       "fiddlers green",
       "south dakota"
     ],
-
     "story": "A bargain. A moral debt that cannot be settled.\nOnce an act of survival, now each action confines.\nA revolving albatross of penance.",
     "notes": "The frame is a study in what is withheld: a head bowed down and out of the picture, a face the viewer never sees, and a torso that has to carry the whole story. The checked vest does the composing — its pattern holds the center, the light blue shirt quiets the field around it, and the purple-pink paisley neckerchief is the one patterned note against the check. The gun belt and holstered revolver anchor the lower edge, the hand resting by the belt, and the hat brim at the top is the only trace of the man above the crop.\n\nWhat makes it land is how little is given: no face, no expression, no gesture beyond the hand at the belt, and the whole image hangs on the moment before something is decided. It is pictorialist in its softness and its restraint, and it borrows the tradition of the cropped figure — a single torso, a single belt, and a viewer left to wonder what bargain was struck.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 14,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-5hf4MzH",
@@ -665,7 +607,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/0/MnPCkMsNrQgVJhNBDQjW3hhVQVCF5nZ3jJHXjg3Sq/X2/_HF26747-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/0/FgcqkbXHH2S2x7J6wSzw2HhHFqQvLzXddxWp6BrR8-1796237921-O/i-5hf4MzH.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -681,19 +622,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 15,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-VzCVb9V",
@@ -708,7 +646,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/LH7w8cXZtNN3tzwDbkSBtb4RX9hd87RJznhgnKG95/X2/_HF24872-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/Fgcgt48dR27J8vtwkgFcbPSjPMrn7qH87WcDMk7CL-1796237921-O/i-VzCVb9V.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/A",
-
     "keywords": [
       "woman",
       "dress",
@@ -722,19 +659,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 16,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-Mgmt7Dx",
@@ -749,7 +683,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/2/LnVJvxRGFPxLgqPGwf9MmTTDkwbCQtgTcsBHk6NLs/X2/_HF25817-Edit-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/2/DFKXhVBqCr9X5kDHBjWm5ztkh7sPmg6xZ2f9Nz4QH-1796237921-O/i-Mgmt7Dx.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/A",
-
     "keywords": [
       "cowboy",
       "woman",
@@ -763,19 +696,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 17,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-dKHZnG8",
@@ -790,7 +720,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/Mb8DbtWn7kz3nKbDcg55FW5bz5VcLWZBshT9K5wLx/X2/_HF26346-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/FWJ4QQzznHCJwrLptzBFqm3W79G2JcdddMkZ8kSSZ-1796237921-O/i-dKHZnG8.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -805,19 +734,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 18,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-XMNrMRs",
@@ -832,7 +758,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/NTj5Jcf8DTNw7knm8qLVv3XQxXFRJ4MJDh9R7XgSc/X2/_HF26346-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/9nQzncG3Zjk4GcpRNXrGjhNBbc7pmdCpCtkwWghK-1796237921-O/i-XMNrMRs.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -847,19 +772,16 @@ export const galleryData = [
       "portrait",
       "black and white"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 19,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-gPdCB7R",
@@ -874,7 +796,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gPdCB7R/0/NCDf6RKxxhB5mXb6ZnSgDd4NkVW4Bbp5L7R3SZ8qX/X2/_HF29979-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gPdCB7R/0/DrLNSbdJ9NpTqRRtnrbdr5jKkZCD6JNtGL4kbKL2X-1796237922-O/i-gPdCB7R.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gPdCB7R/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -885,19 +806,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 20,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-qkcWxLr",
@@ -912,7 +830,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/0/MZ7bRshQ9vK8n5CVPQ2DrMjb2jbF6FqNrzFRrJmCx/X2/_HF28530-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/0/qt6L6RckDgLxTTdLxVdb92sjsrgB65p8DnFX24p3-1796237922-O/i-qkcWxLr.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -923,19 +840,16 @@ export const galleryData = [
       "sitting",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 21,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-tTsGM4D",
@@ -950,7 +864,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/1/KNfkM2SJRx5xpZStLDhtbPpwvk8W8tqBmfqNnnmBQ/X2/_HF28477-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/1/CMtKmHxtmMpfrj77sChLqLpBjHNXTGRsfGSST4X2H-1796237922-O/i-tTsGM4D.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -961,19 +874,16 @@ export const galleryData = [
       "portrait",
       "outdoor"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 22,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-hvxrCcc",
@@ -988,7 +898,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/0/MvZNk3kcj9qSpLzWwV6jjWWBmBT4B5SwTHnxjr6Bp/X2/_HF28403-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/0/CdvB7DJ5N4qKLpSFHmN3bvKsVC7Rp9shsHprDW9z5-1796237922-O/i-hvxrCcc.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -1006,19 +915,16 @@ export const galleryData = [
       "fiddlers green",
       "south dakota"
     ],
-
     "story": "They said I'd be impressed.\nEasy to please they said.\nGoing on three months now...\nAnother day of waiting to be impressed by this.",
     "notes": "The light does everything here: soft window light through a curtain, falling across the sofa and the white dress and leaving the rest of the room in a warm half-dark. The pose is the composition — one arm resting up on the sofa back, the body turned away, the gaze lifted off to the side — so the viewer is placed at the edge of a private moment rather than in front of it. It is a painterly, impressionistic image in the literal sense, all soft edges and muted tones, and the checkered neckerchief is the one sharp note that keeps the whole frame from dissolving into light.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 23,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-9BJr2pc",
@@ -1033,7 +939,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/KcKHgHHHQgnzHHbcVv49mdMPR3TCBgNZNHPwHHDFn/X2/_HF28398-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/DJvs6Ljptw89McwgWw6v64g7CfMchQRWT3gtX5Lrk-1796237922-O/i-9BJr2pc.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/A",
-
     "keywords": [
       "girl",
       "long hair",
@@ -1044,19 +949,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 24,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-CxZ8Kn6",
@@ -1071,19 +973,25 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CxZ8Kn6/1/MpzdXhwdgtLDbzJVvp87bhWk2jxJTqFKWnGGdzjfq/X2/_HF28206-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CxZ8Kn6/1/CQ3K5c95Hqnt7X9Jh2FHS32jKKZZpdx3xdQgWWDtm-1796237922-O/i-CxZ8Kn6.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CxZ8Kn6/A",
-    "keywords": ["girl", "long hair", "face", "window", "light", "indoor", "portrait"],
+    "keywords": [
+      "girl",
+      "long hair",
+      "face",
+      "window",
+      "light",
+      "indoor",
+      "portrait"
+    ],
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 25,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-V6hWQms",
@@ -1098,7 +1006,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/0/KfZRRKHwcnr68rgtJCcT25V2g9qh7pZhBbKjkQF3b/X2/_HF28106-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/0/Cbjfc77JZwCrCRVqHdwz6gzJcmTb5BmtpXSVC82Kt-1796237922-O/i-V6hWQms.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -1116,19 +1023,16 @@ export const galleryData = [
       "fiddlers green",
       "south dakota"
     ],
-
     "story": "She's spotted it — the small thing about to unravel somebody's careful plan. The only question is whether she watches it happen... or becomes it.",
     "notes": "The frame is a study in withheld information: a palm flat against the glass, a face turned in profile, and a gaze aimed somewhere the viewer cannot see. The window does the composing — its vertical mullion splits the frame, the soft light falls on one side of her face and leaves the other in shadow, and the checkered scarf is the one patterned note in an otherwise quiet field of warm tones.\n\nWhat makes it land is how little is given: no gesture beyond the hand, no expression beyond the waiting, and the whole image hangs on the moment before something happens. It is pictorialist in its softness and its restraint, and it borrows the tradition of the interior portrait — a single figure, a single light source, and a viewer left to wonder what she has seen.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 26,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-fCtJFdX",
@@ -1143,7 +1047,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/MXztkrTcVCvh2cV99hC38CXfr3dXtX2CThPjZd2Ls/X2/_HF28106-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/CNVjxFGsWKCD49rDj5HVqJbxpcw6H7Fsj7DVmtGZV-1796237922-O/i-fCtJFdX.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -1162,19 +1065,16 @@ export const galleryData = [
       "fiddlers green",
       "south dakota"
     ],
-
     "story": "She's spotted it — the small thing about to unravel somebody's careful plan. The only question is whether she watches it happen... or becomes it.",
     "notes": "The frame is a study in withheld information: a palm flat against the glass, a face turned in profile, and a gaze aimed somewhere the viewer cannot see. The window does the composing — its vertical mullion splits the frame, the soft light falls on one side of her face and leaves the other in shadow, and the checkered scarf is the one patterned note in an otherwise quiet field of warm tones.\n\nWhat makes it land is how little is given: no gesture beyond the hand, no expression beyond the waiting, and the whole image hangs on the moment before something happens. It is pictorialist in its softness and its restraint, and it borrows the tradition of the interior portrait — a single figure, a single light source, and a viewer left to wonder what she has seen.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 27,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-8xDTQMC",
@@ -1189,7 +1089,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/LJQjBtpbWSn45Mc6HPf9spzP9KZCfHfMKbPDNrGhx/X2/_HF23905-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/DN47j8H52FLCZhcvJQ6Xqwrgg5Bxr9hswXmD3m7dt-1796237922-O/i-8xDTQMC.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/A",
-
     "keywords": [
       "cowboy",
       "beard",
@@ -1203,19 +1102,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 28,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-6JVJjgz",
@@ -1230,7 +1126,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6JVJjgz/1/KTTBQ3XsDx3t78wG2BQQc2xwXmrJzsJt2QMg558KX/X2/_WHO2125-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6JVJjgz/1/FQrQGnKC23D7qTRL53hkN5zwph99sfzLNPvdP9LSq-1796237922-O/i-6JVJjgz.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6JVJjgz/A",
-
     "keywords": [
       "cowboy",
       "boy",
@@ -1242,19 +1137,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 29,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-HpwP9Qt",
@@ -1269,7 +1161,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/0/KJtktfmh63Nxt8NRzkrN33P8j2gFC8p687XqW2Mh5/X2/_WHO2112-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/0/WCqCT3H4NRNmwj26MhtmCsZFGzf6QfWNHLJjdkjK-1796237924-O/i-HpwP9Qt.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/A",
-
     "keywords": [
       "cowboy",
       "long hair",
@@ -1281,19 +1172,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 30,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-Lxjtx2V",
@@ -1308,7 +1196,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/0/MTvQJqDdXLJwpZT3bWbC8qbXb9dLbR67XTfNsrRkK/X2/_WHO1661-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/0/CnR7k4wjdxLtdcsjDx8dbhD2fMRSvnSXPzKpc25mH-1796237924-O/i-Lxjtx2V.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/A",
-
     "keywords": [
       "native american",
       "boy",
@@ -1320,19 +1207,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 31,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-XVhV6Jr",
@@ -1347,7 +1231,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/0/Lg3nV6PrtX9L8hdQVvdvVKZGMShBwtjR6fR8tGqgr/X2/_HF22413-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/0/qtKjVFP3wbJRk7xmCQF3NxmxhZKwVKZFKC7q9k4B-1796237924-O/i-XVhV6Jr.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/A",
-
     "keywords": [
       "woman",
       "pioneer",
@@ -1358,19 +1241,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 32,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-JVgpDGC",
@@ -1385,7 +1265,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/1/KSx792574kx8rbSn9cfBcbz8LWZFQHKVWdSTwKnDP/X2/_WHO1617-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/1/DSxtZsGMkr8n7wn6b8cZmXBGH7s5HjknpG9F6PmbH-1796237924-O/i-JVgpDGC.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/A",
-
     "keywords": [
       "native american",
       "woman",
@@ -1405,19 +1284,16 @@ export const galleryData = [
       "fiddlers green",
       "south dakota"
     ],
-
     "story": "Twisted and spurred, miles of division separating what was once one. Carves, segments, and divides with indifference to the past — past and traditions that worked.\n\nIn the name of \"progress and innovation... for the betterment of all.\" Coming and going, and no way yet to tell which is which.\n\nBent, stretched taut, held under pressure... Something has to give.",
     "notes": "The composition is built on the wire itself: a hard horizontal cutting the frame in two, with the woman's profile and the fence post anchoring the left side while the open sky fills the rest. The light is high and bright, the clouds huge and slow, so the figure reads small against a sky that refuses to stay in the background — the frame is mostly air, and she is the one solid thing in it.\n\nWhat makes it land is the turn of her head. A portrait that refuses the face, her gaze carried out over the prairie instead of toward the viewer, puts the viewer standing where she stands, looking at what she is looking at. It is pictorialist in its softness and mood, and it borrows the Remington tradition of a single figure carrying a whole landscape's argument, with the wire running taut between her hand and the horizon and the sky doing most of the talking.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 33,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-f6ktZZ4",
@@ -1432,7 +1308,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/0/KskvhGxn8Kcc5dxTgTj658rB28k2Qm2hwzPZ3MCmK/X2/_HF29988-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/0/FRT45QLpCwJ6HqRCGmbSd6MZ9hcK7BZmtqFhRDQmJ-1796237924-O/i-f6ktZZ4.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/A",
-
     "keywords": [
       "girl",
       "braid",
@@ -1444,19 +1319,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 34,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-9JC9K3k",
@@ -1471,19 +1343,24 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/0/LPrK5ZjrLCnV9ZRn2pPnFXqnQcd7mDWhQBSwhLktP/X2/_HF28320-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/0/C5bfkJVM6HtLp5JZv6xGRGjJTTJXr8CdGKvvqSrJf-1796237924-O/i-9JC9K3k.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/A",
-    "keywords": ["girl", "long hair", "neckerchief", "blouse", "looking back", "portrait"],
+    "keywords": [
+      "girl",
+      "long hair",
+      "neckerchief",
+      "blouse",
+      "looking back",
+      "portrait"
+    ],
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 35,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-pPwW7Tm",
@@ -1498,7 +1375,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/NXTZMVwwZh4tJ5wHpKTJ4qk5GXMktD9MKs7FTcZMN/X2/_HF28320-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/FSd3vSqq62jzjqhVTbpvqK6Cx66DVSDBjrBn2RBX7-1796237924-O/i-pPwW7Tm.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/A",
-
     "keywords": [
       "girl",
       "long hair",
@@ -1508,19 +1384,16 @@ export const galleryData = [
       "portrait",
       "black and white"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 36,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-Lbd9fRD",
@@ -1535,7 +1408,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/1/NHHv9MVcksxpfntzscBkVg8PXDwWBtZzhbjcX8zX5/X2/_HF20152-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/1/DMcn4FRGGrH7QdDzJ8jvtz2S8SRG7NjWRbsc9MsWG-1796237924-O/i-Lbd9fRD.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/A",
-
     "keywords": [
       "cowboy",
       "beard",
@@ -1547,19 +1419,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 37,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-CGgQbpL",
@@ -1574,7 +1443,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/LwSSHD7rzMCQRbh9r56TFjr9WgD5bvb5kPL2sZjJk/X2/_WHO1617-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/CM8vvVjPKW6g9VX2HQ5MCZPWjHQPsJwCV6ZmCT84g-1796237924-O/i-CGgQbpL.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/A",
-
     "keywords": [
       "native american",
       "woman",
@@ -1588,19 +1456,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 38,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-RSJ5xX8",
@@ -1615,7 +1480,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/LmjZn3DKwR5bGMmrDdCV8S3HMNxVpGZdwxbMtgfvg/X2/_WHO1424-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/Db2fF8NkkzdWRPnR2bfKNLQ5dFqgG36jffV4h92Lw-1796237924-O/i-RSJ5xX8.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -1625,19 +1489,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 39,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-KdgTXhF",
@@ -1652,7 +1513,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MrzDsS2Q8t32bQSzKFZZKJKW9ZPhbGt3D9KR7LHdX/X2/_WHO1384-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/kVmgkPfcBtV4qmxVnLDMbFMXkt5gJNRT2BsT2Rnn-1796237925-O/i-KdgTXhF.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -1666,19 +1526,16 @@ export const galleryData = [
       "portrait",
       "black and white"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 40,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-MbtLmTk",
@@ -1693,7 +1550,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/1/MdWNqKgNmBSHD6LJBFJCVRwQhG6wHXhdm5ThtcX7w/X2/_WHO1384-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/1/CjqShRdz4dmv6DHL8HqMzcHTLKWnfDj3mT78zssTx-1796237925-O/i-MbtLmTk.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -1706,19 +1562,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 41,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-kmQBbfs",
@@ -1733,7 +1586,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/LmDJfmwqpL6QTjks32DcBsPnfqtFW7SwGc8nQ33rK/X2/_WHO1316-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/BFnVrDfGS744HP3nJZ9PBpzrDmhhWxw24V5kMLks-1796237925-O/i-kmQBbfs.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -1747,19 +1599,16 @@ export const galleryData = [
       "portrait",
       "black and white"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 42,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-ckkf2x2",
@@ -1774,7 +1623,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/KvCfhB77cPXqxDQk4Q9FLCsN82Q3mjjpXb9ZBbp8v/X2/_WHO1316-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/CrcMmgV9dqKm653nHFXgkjnQ5XZXTdnnJ5hzcMVzk-1796237925-O/i-ckkf2x2.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -1787,19 +1635,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 43,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-r4vtqRZ",
@@ -1814,7 +1659,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/1/NGg5tj6CbfZ5v3mfMw55fmdQRbbczHdMjzrBg7bvQ/X2/_HF26279-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/1/FXhzcLS3m4kDX4jChfZCxDkRLHMt4trHtr2wh47fd-1796237925-O/i-r4vtqRZ.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/A",
-
     "keywords": [
       "native american",
       "woman",
@@ -1826,19 +1670,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 44,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-w5qVTLZ",
@@ -1853,7 +1694,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-w5qVTLZ/0/KQsvgSDNBzsHmsxd5xGrrThvzp356xZz3HnT25cnF/X2/_HF26270-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-w5qVTLZ/0/Fcdk69xb2w8qzqqHH9w4dwPQdXndLbfQpvjtQnmVx-1796237925-O/i-w5qVTLZ.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-w5qVTLZ/A",
-
     "keywords": [
       "native american",
       "woman",
@@ -1865,19 +1705,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 45,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-MgfHLmJ",
@@ -1892,7 +1729,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/1/K879dmXKDr6dTmcNj2XkqPKrpDMSkVPMs85tTC5Rb/X2/_HF26097-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/1/CRBRZwWWDqQbjrTWX93CKQ2XxmtmfSRVZ2sJLhZqX-1796237925-O/i-MgfHLmJ.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/A",
-
     "keywords": [
       "native american",
       "girl",
@@ -1904,19 +1740,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 46,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-v8JKwBT",
@@ -1931,7 +1764,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/2/LRk6JSMzqHfgFHcFWD5fmWNt2wpRCTT5SVW97qPvF/X2/_HF26080-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/2/872wxRqWX3hk8VkHCNBFHdrvfKCRsjBfgfB6CTvQ-1796237925-O/i-v8JKwBT.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/A",
-
     "keywords": [
       "native american",
       "girl",
@@ -1943,19 +1775,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 47,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-qK9fkwj",
@@ -1970,7 +1799,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/NNNn8cNCdhk3XXD4xcw3HZzkgbPrHcq47V4SZ4nxR/X2/_WHO0776-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/BgZ6k4VPwT7Dn8VCtF9xsbCpfDrRHJPFFg596hHS-1796237925-O/i-qK9fkwj.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -1983,19 +1811,16 @@ export const galleryData = [
       "landscape",
       "black and white"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 48,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-WBJ3qRg",
@@ -2010,7 +1835,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/0/KQxpMwjvQpL5dwDdQVnrwd2VB8RkpJ3FK2ZZcZT8N/X2/_WHO0776-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/0/ktqXWxdh65tkMdWMsqbr2kSNgtmLvhvtXHHk8tVg-1796237925-O/i-WBJ3qRg.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -2022,19 +1846,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 49,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-3x9Q8Zp",
@@ -2049,7 +1870,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/0/Kg6j6ChN9DsvDv984FkKZ3wf42tdpj3LKRHnh5XDP/X2/_HF23330-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/0/zXW2z8n8n6S3Z8HsNM9vK3djTc787VvbJjRWshG2-1796237926-O/i-3x9Q8Zp.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -2062,19 +1882,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 50,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-x5jNB9P",
@@ -2089,7 +1906,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-x5jNB9P/1/KR78dh9Php67gfn6hT49NCc2hLvNSDDprhPhqwH78/X2/_HF27941-Edit-Edit-2-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-x5jNB9P/1/D65hpRNfVChVm22LvJM2KgSFNTZjqQcS8XVq7F8pW-1796237926-O/i-x5jNB9P.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-x5jNB9P/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -2102,19 +1918,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 51,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-PCKpb83",
@@ -2129,7 +1942,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/LH7RbLngw2xXFtVWKk5bDMCjwCWLs6tHt9sZhGjK7/X2/_HF28022-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/FJdKbfdN5bT4nvWkcc6xr4hbL5Vdbv7NcJ5sncMc7-1796237926-O/i-PCKpb83.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/A",
-
     "keywords": [
       "woman",
       "pioneer",
@@ -2143,19 +1955,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 52,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-kVgHxsx",
@@ -2170,7 +1979,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/MStq2FSwLJbn8NQTLh47xrKjzbmp9HKP3TwPndsQJ/X2/_WHO1229-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/DpMRK5FVcbKJj47XKvLqGr7JxMhLcSmmcPFrZRSQz-1796237926-O/i-kVgHxsx.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -2184,19 +1992,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 53,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-NgZFtd5",
@@ -2211,7 +2016,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/LCmZg63wcXHnFZ8Z6DKGB2Pzjrx4qW4CnHMDpM2Cb/X2/_HF22390-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/CRxMJ3SRSxKQQ6x2PVVmq3KXK4rMWG7C4zdkxwdQV-1796237926-O/i-NgZFtd5.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/A",
-
     "keywords": [
       "woman",
       "pioneer",
@@ -2225,19 +2029,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 54,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-6hk4gXz",
@@ -2252,7 +2053,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/M3Bj33Mwt5NCMMCz8Bx7sJGqrPrk4qgD8rbs5hWD7/X2/_HF22385-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/FfxSfXVdQdSnqNCCQZHR3KFscxKS8wjvGPjVq2wrq-1796237926-O/i-6hk4gXz.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/A",
-
     "keywords": [
       "woman",
       "pioneer",
@@ -2267,19 +2067,16 @@ export const galleryData = [
       "portrait",
       "black and white"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 55,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-sfHM7JG",
@@ -2294,7 +2091,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/LVfmkX7Gjkh8j72k3s9gMsZmcW5hkRvnKPXSHBL4C/X2/_HF27078-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/CqxbgntvhVX62H9BLJKDXHGd5Tpc6sc9B2SPfcPk-1796237926-O/i-sfHM7JG.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/A",
-
     "keywords": [
       "horse",
       "tree",
@@ -2306,19 +2102,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 56,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-rkvTsCG",
@@ -2333,7 +2126,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/MBXCnmxXNpfQSktvjbSvrPRKFZM7FL7FDhVtJJ8Rd/X2/_HF26679-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/D9mBdVSt7VN45QcQq326fQgdQNkvR74VbBNM84tX-1796237926-O/i-rkvTsCG.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -2346,19 +2138,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 57,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-8DsWgJq",
@@ -2373,7 +2162,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/MgSJpPTp6CG7mfnmSb9ZmzLrVGnJb6zj4Vzkn2kjm/X2/_HF26564-Edit-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/C23MLDTXcnhBmnwxgFpCbz8CTCJ24NqpbtGfKzpBs-1796237926-O/i-8DsWgJq.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -2386,19 +2174,16 @@ export const galleryData = [
       "portrait",
       "black and white"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 58,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-gdmkLfh",
@@ -2413,7 +2198,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/Kn8ZV68VktHZSTVbpc3zLz5KQmDH5WzXCNSSKSsB6/X2/_HF26564-Edit-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/8LnKSPMB2rBbrFRnjkqm7RvcnRj3bnV6Kw2pBLKJ-1796237926-O/i-gdmkLfh.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -2425,19 +2209,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 59,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-qbqVg6X",
@@ -2452,7 +2233,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/2/MDxgWCngcQ7vTk6sNqPBRwG2kQP2RwpNHDJxNPPTk/X2/_HF25962-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/2/zPMfDTTQDZRNDCFzRTnLjfCLKCrBtfMhNS6F8Ms6-1796237927-O/i-qbqVg6X.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/A",
-
     "keywords": [
       "cowboy",
       "beard",
@@ -2468,19 +2248,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 60,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-vHgzTrB",
@@ -2495,7 +2272,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/MPJbtS4RKvR3ksJBRG6h4qwMkwS5v8gBs9GgQPLS3/X2/_WHO0455-Edit-2-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/CKRS6rnqfgBXBTrG2jWTbJFFpRHj9zgBgKtkmgnvd-1796237927-O/i-vHgzTrB.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -2506,19 +2282,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 61,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-h67C7BC",
@@ -2533,7 +2306,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/0/NL5bsGW5GCDDXWHj7cWJxp4TLmdH7VCdLW6h82XTz/X2/_HF21485-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/0/j7xcPWvxHZKDGNdwJjVMXztCFk3zFFBwpmnvXFGd-1796237927-O/i-h67C7BC.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -2546,19 +2318,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 62,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-gn2RzqJ",
@@ -2573,7 +2342,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/MmF9hd7Bk8XL4JWgdT5rg2mF6g28Vbz98z3hMtR7H/X2/_HF21485-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/H84snjngtFngMqKDHntZN3S39CWLsgLbQLJRQPmz-1796237927-O/i-gn2RzqJ.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -2587,19 +2355,16 @@ export const galleryData = [
       "portrait",
       "black and white"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 63,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-t8L7vRk",
@@ -2614,7 +2379,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-t8L7vRk/0/Lv9CDH7jF8m4WCv4mLKHLSwSbRdB77X8qG6vQFvFP/X2/_WHO0379-Edit-2-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-t8L7vRk/0/CtvQ96jVr83h92fwnz7QsgLLzSgqsWk8dc6qVzMxB-1796237927-O/i-t8L7vRk.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-t8L7vRk/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -2625,19 +2389,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 64,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-2Zb65RB",
@@ -2652,7 +2413,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/Lqw6jvJhWzT5bncWLsw2p7SbNvWHsBgrm6cwcKqzf/X2/_WHO1797-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/CWwn4W267P8dr95cHrz44Cp2G5RwFkLhMTrdz3FKz-1796237927-O/i-2Zb65RB.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -2664,19 +2424,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 65,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-M3fXnkq",
@@ -2691,7 +2448,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/MwQdkcbnb68bHqMjLwKvDCcvPXWCwtbTdGKH3M8p3/X2/_WHO1071-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/bDgFJntJgRcprs9hdC8k5hJnRcB7sbq7GpxkPGxF-1796237927-O/i-M3fXnkq.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/A",
-
     "keywords": [
       "woman",
       "dress",
@@ -2702,19 +2458,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 66,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-nftNHC6",
@@ -2729,7 +2482,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/1/M3DqBjCjfxDQrpdSNBm7SWS4Mjj95mcQG99GRVQjx/X2/_HF24974-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/1/CPnmSJmLbK9XTkXpGCmTGsdG4QKzfpmZvRdtVTd8w-1796237927-O/i-nftNHC6.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/A",
-
     "keywords": [
       "girl",
       "long hair",
@@ -2743,19 +2495,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 67,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-mKKzXgK",
@@ -2770,7 +2519,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/0/NGR9SZdwvfPKTpxVVHMfmxfzbkCBz5Dd7MhKfTQQs/X2/_WHO1803-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/0/FMPKZf4cBTB9PCndHV876v3MQHPRSTdBPfDkq8tqh-1796237927-O/i-mKKzXgK.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -2784,19 +2532,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 68,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-GTRWHk8",
@@ -2811,7 +2556,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/LntpvTP3d59FLZr4dG6chttPFKgc9D7ws6cjNZhqg/X2/_HF24988-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/DLTtPDsHBKHMs8rGdRgdccLw9M8fzfxH367Fzq4Pj-1796237927-O/i-GTRWHk8.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/A",
-
     "keywords": [
       "native american",
       "girl",
@@ -2821,19 +2565,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 69,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-5QrNNHt",
@@ -2848,7 +2589,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/NZtk82ngTx9gQQctQ3qpdTjLk5PzBmkGBq73JgN6N/X2/_HF24988-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/rkR8TkjdFRvCxXPvbrHLhscrqWtQnSZ2FSKFJkCK-1796237928-O/i-5QrNNHt.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/A",
-
     "keywords": [
       "native american",
       "girl",
@@ -2859,19 +2599,16 @@ export const galleryData = [
       "portrait",
       "black and white"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 70,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-LtrNcdT",
@@ -2886,7 +2623,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/MJXk653frTX6rK3m3JxTsSk4wNK3f4LvrfRbfXBJp/X2/_HF24420-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/pQLqZcnfg3nrPNHXst546kxSktGnZJJ3hpXVSWQc-1796237928-O/i-LtrNcdT.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -2899,19 +2635,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 71,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-qVp6kFw",
@@ -2926,7 +2659,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/0/MrPHgW9BNVRSVLmhcmXPHDG4cThSPvVp9dvSDQ25t/X2/_HF24420-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/0/cq7xjxfQp65vbskKjw8Xjj2v79Fzj34bCdJMpJZs-1796237928-O/i-qVp6kFw.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -2939,19 +2671,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 72,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-RmsxHdG",
@@ -2966,7 +2695,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/Ks389R67BnxRMNTxBHFpw6N3CVbCmmDGDH92Nd32r/X2/_WHO2454-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/XrZJJJQXCqfX5nT6tLJGVpqvFSSM34ZbhQgbxXJm-1796237928-O/i-RmsxHdG.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -2982,19 +2710,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 73,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-gJ9dPt9",
@@ -3009,7 +2734,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gJ9dPt9/3/NSFCVTKN4X5PWtQmbd9W47NtgZvcb2sgDjwdHV7J3/X2/_WHO2501-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gJ9dPt9/3/FW9P65vd3F3GsqPSqphtPgbZ7CTWTfGXN2Q8ntCF4-1796237928-O/i-gJ9dPt9.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gJ9dPt9/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -3025,19 +2749,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 74,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-PdXB57m",
@@ -3052,7 +2773,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/Lf9f4ShTcLSQj2zqfBsr3fzpdvtmV6ftTcQtpsFsB/X2/_HF24351-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/FQm7GRp5tBHH2NwKBrR8MwvwdCFkZxVMP52qR8c99-1796237928-O/i-PdXB57m.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/A",
-
     "keywords": [
       "cowboy",
       "flag",
@@ -3066,19 +2786,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 75,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-WqfdZgm",
@@ -3093,7 +2810,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/LNpPppqgKSJ3xB2C7VQBx45b6jv5Pm2P2c8sw72dZ/X2/_WHO1580-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/DgFqLQbprQLdKMqkhfHbHjkwMtGfrCvSTkQ6dghb6-1796237928-O/i-WqfdZgm.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/A",
-
     "keywords": [
       "cowboy",
       "campfire",
@@ -3108,19 +2824,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 76,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-NxMcXSf",
@@ -3135,7 +2848,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/2/MdhK72LKnmNJJdWbBXj5VxsS43FHtzh3MzSs62Snq/X2/_HF23819-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/2/4j5d4fSKHH6zVF4Rg7976kZ9W3pBWPfC5ndW8ph9-1796237928-O/i-NxMcXSf.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -3151,19 +2863,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 77,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-ZMGdXgK",
@@ -3178,7 +2887,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ZMGdXgK/2/Lc3KLCsTSxSKjj9C5SNvn2zKfVSG3qNpGvcb8Mg7M/X2/_HF23748-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ZMGdXgK/2/CXKPZSZn4fMRRm6JVPHmBDLj4pWVGWxV22Rff72mt-1796237928-O/i-ZMGdXgK.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ZMGdXgK/A",
-
     "keywords": [
       "cowboy",
       "wagon",
@@ -3194,19 +2902,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 78,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-qrgr2Sr",
@@ -3221,7 +2926,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/NWXbh2Qh2V3s7SqDRhH92NHRVrzdTNX4B2ZrgtsVK/X2/_WHO1849-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/XbsNpQtgSrzgm3SqzSrMD5fRJphTdkcFLpKMZbs3-1796237928-O/i-qrgr2Sr.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -3237,19 +2941,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 79,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-Hh389tf",
@@ -3264,7 +2965,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/0/LjhNcxC7nz6LF4zXScHBZFPgvd2ZC8rdMFRd3zPw6/X2/_WHO1977-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/0/C3k7nQsX7bPFJb8hHRm2T7vbz3WnGnLrkVcpKHswt-1796237929-O/i-Hh389tf.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -3280,19 +2980,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 80,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-nCx27XD",
@@ -3307,7 +3004,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/KG6B68WhdPmSqfz3njGNKhmXjhhRKSh6CXx4QvFXj/X2/_WHO1200-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/DBB877PzNqcR3KqWgPrm9RHPbmzRj33ZRGDhJM7qz-1796237929-O/i-nCx27XD.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/A",
-
     "keywords": [
       "cowboy",
       "native american",
@@ -3324,19 +3020,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 81,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-4kjL5dN",
@@ -3351,7 +3044,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/0/NKX6GS4qTrsfsDRKm3xcPSrPFC2Bpmn5NXH8z8pR8/X2/_WHO1138-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/0/mkcdzwd27bbJgcbrZbmsk92JSfQW8tBCrm6sZTxd-1796237929-O/i-4kjL5dN.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/A",
-
     "keywords": [
       "cowboy",
       "native american",
@@ -3368,19 +3060,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 82,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-qcvcxJ2",
@@ -3395,7 +3084,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/1/Kw5x38fhmrLZVP74jDQLL8qmZxRLSxwn5R3sJzK22/X2/_HF25977-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/1/DP8p9k6TvfmpN4m77qFzgdhKgdCc7Q6RF3WXnGs7M-1796237929-O/i-qcvcxJ2.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/A",
-
     "keywords": [
       "women",
       "long hair",
@@ -3410,19 +3098,16 @@ export const galleryData = [
       "fiddlers green",
       "south dakota"
     ],
-
     "story": "Hell hath no fury like a broken Dawn!",
     "notes": "The picture is built on a single decision: both faces turned up and both sets of eyes closed, so the viewer is given the light and the posture and nothing else to read. The two figures mirror each other — same hats, same blouses, same lift of the chin — and that symmetry does the work of a composition, holding the frame steady without a single prop. It is a soft, almost hazy image, and the refusal to show a single open eye is what makes it linger: the moment belongs entirely to the two women, and the viewer is only allowed to stand beside them.",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 83,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-NXM7bSq",
@@ -3437,7 +3122,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/Nc4GsFXm2Z5mBgTDMmN8WTjLNGN2tBHkmbNV9Nj5t/X2/_HF25353-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/DxM2LkW9cFzzFr7CGnfG5RKgDNhX6j2vJL5P7pQTn-1796237929-O/i-NXM7bSq.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -3451,19 +3135,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 84,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-PVSpFGZ",
@@ -3478,7 +3159,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PVSpFGZ/2/M25dX8d2GGnxDk9mB6BmR96KN2mzPJQLx89ssmQf5/X2/_HF25036-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PVSpFGZ/2/CjnWXdmq4XQG9kbpbH6JZ3ksK7bs48gzhHxSxjBP-1796237929-O/i-PVSpFGZ.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PVSpFGZ/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -3489,19 +3169,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 85,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-tt5Cp24",
@@ -3516,7 +3193,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/LzgCF5FKx9p6CjPKTKVmJ36Bc5cpWTs5h8GCMjPXz/X2/_HF25036-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/FBrKck76KJfxc8M5ZkcGLsbnsXHGMCBDcKvqGZtGQ-1796237929-O/i-tt5Cp24.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -3527,19 +3203,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 86,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-87mwd9t",
@@ -3554,7 +3227,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/KspkCXhhFp9bcNJWQWz4mrPw5WczQWgBbRQB8VNh7/X2/_WHO2047-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/p3qjqZ6ZPgz88MP83NNpdWc8KsJ7j8Fhxrf9m2pb-1796237929-O/i-87mwd9t.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/A",
-
     "keywords": [
       "native american",
       "warrior",
@@ -3569,19 +3241,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 87,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-JLcsMmx",
@@ -3596,7 +3265,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/2/KP98jm3DPptZw92KZLxd3RL2bsmwHtHHMnDbqB6Ts/X2/_WHO1474-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/2/kShgS3SPTMbf2rpng3L5ZvxG9GwPRNpTLL65p4R9-1796237929-O/i-JLcsMmx.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/A",
-
     "keywords": [
       "woman",
       "long hair",
@@ -3610,19 +3278,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 88,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-BTwqxPd",
@@ -3637,7 +3302,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-BTwqxPd/1/NN4qRc3MwX3ddpjJnnd27gBcHFWHSWwKPgd8393f9/X2/_WHO1209-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-BTwqxPd/1/FPVC5dpLbdWMSsTss2vj5pzvcsLZsPQ7p2cC4CmwT-1796237929-O/i-BTwqxPd.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-BTwqxPd/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -3650,19 +3314,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 89,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-gxGGvmG",
@@ -3677,7 +3338,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gxGGvmG/1/KnZJHGXMndDtwnP8jLxmSMcStxSmkFXXbTJbhxJfC/X2/_WHO1002-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gxGGvmG/1/L6G2WKjDkt7jhwQcvHxwhB26Z4CGwD7pGrWb3T4t-1796237930-O/i-gxGGvmG.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gxGGvmG/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -3690,19 +3350,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 90,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-VzHB8sL",
@@ -3717,7 +3374,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzHB8sL/1/NPBmL2Hc6n3bBMdD3gqLgmx8mNH8tCLzMV5WbBBp5/X2/_WHO0982-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzHB8sL/1/CS9KVf8hdVqZK5bZLNzVZmk8fjVNMVmdHFdZqq6tT-1796237930-O/i-VzHB8sL.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzHB8sL/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -3729,19 +3385,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 91,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-BX6WZFd",
@@ -3756,7 +3409,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-BX6WZFd/1/NCxmLPn23vZFQqrVvnNTPrNSDwpPD72GDfx6kCNPd/X2/_WHO0057-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-BX6WZFd/1/FCb9vxqkMvBb4Dgpsz2FHZVnkL2RVpWzZ9Djt3jRC-1796237930-O/i-BX6WZFd.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-BX6WZFd/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -3771,19 +3423,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 92,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-5fjB6Xt",
@@ -3798,7 +3447,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/1/LcK7SHrF5JkTrPgLPcLHKfh9zgjFg7cNscSrtW8GP/X2/_WHO4312-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/1/Dz46SPKfh7kjwsvkJmZw83B7RdqLnmcTDMJqJ2HLd-1796237930-O/i-5fjB6Xt.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/A",
-
     "keywords": [
       "prairie",
       "landscape",
@@ -3810,19 +3458,16 @@ export const galleryData = [
       "creek",
       "outdoor"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 93,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-WgjwjVs",
@@ -3837,7 +3482,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/LNkdrmVGtJ3hQHgMP9Ks8mKb9Nmbwc7R9tmHtBqn4/X2/_WHO4137-Edit-Edit-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/FWQtm5jGDhX25QWkLZDvtwQ5WXRB46Bm6WgLRqBTD-1796237930-O/i-WgjwjVs.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -3853,19 +3497,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 94,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-H5RR9Fs",
@@ -3880,7 +3521,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/NFcndP9mPZpkpV9dm3VzzXN7NbqskXqMcM9qWQQqR/X2/_WHO3964-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/ZMZPM8PzCTchcQvrzWGLLJWRNqwhJzkqBp4PxnRj-1796237930-O/i-H5RR9Fs.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -3896,19 +3536,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 95,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-X96mCPq",
@@ -3923,7 +3560,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/3/MxbsDnLRws9fLqghs3vS2hxdP5Qq37BBkDB5kBssq/X2/_WHO3067-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/3/vKJ5WSS2KGGqcb7dk3H3vRg8Nc4gRqp7w8S3V2HQ-1796237930-O/i-X96mCPq.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -3938,19 +3574,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 96,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-jhHLhDj",
@@ -3965,7 +3598,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/NjkrBb28S3ZqfGQ9rcFgBBRFRTbcfmjNtdrFgr5wr/X2/_WHO2969-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/DnVBj54mfdvxxxFFkGSCZcbWcmjQhcjWhTwTjgcc4-1796237930-O/i-jhHLhDj.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -3981,19 +3613,16 @@ export const galleryData = [
       "landscape",
       "black and white"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 97,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-pG9NjFW",
@@ -4008,7 +3637,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/KfbktWkwPbcBWVCdwfNWR6Jnjtb7mSSkCts8ps4Df/X2/_WHO2969-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/DkWj8vZfS6HKgKCJcMWm5b7pHtFL6485JcnkcMJh9-1796237930-O/i-pG9NjFW.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -4023,19 +3651,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 98,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-k4B5f5g",
@@ -4050,7 +3675,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/3/NKF7dsXMXM3dwWKfgSnQDPhNjKVzGwX4xX5X8ScBG/X2/_WHO2960-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/3/CPJTZxh7xk2frNRbpZJRxm7q4KpB7B9594kMXPqG7-1796237930-O/i-k4B5f5g.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -4065,19 +3689,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 99,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-zPPCs4s",
@@ -4092,7 +3713,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/MvPJMj7XGcJj95z6TSjXf9Kn8LCzcMmhrX7572WL8/X2/_WHO2790-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/CKxG75V94rSPwMrqKVjD4k2NqV56gVQfmrCnrmPxC-1796237931-O/i-zPPCs4s.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/A",
-
     "keywords": [
       "wagon",
       "landscape",
@@ -4105,19 +3725,16 @@ export const galleryData = [
       "figure",
       "outdoor"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 100,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-dJ48mgz",
@@ -4132,7 +3749,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/KKZj72QCjBnmr2MwT4JdXwv8dwmT3NwktCgszDqVS/X2/_HF23950-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/FgPkT6VrJnT7psVB4hmt7MKtZzLQCrFT9FLWz5ntN-1796237931-O/i-dJ48mgz.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/A",
-
     "keywords": [
       "cowboy",
       "beard",
@@ -4145,19 +3761,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 101,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-H9WnQws",
@@ -4172,7 +3785,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H9WnQws/3/MqBdTScJ9QJ6ff2GGQqVwTG3WGQfKv2TddK8RNSQt/X2/_HF20514-Edit-2-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H9WnQws/3/Cgwj6pPVPwwPk5GW4d6V5ZzPXw5chbkc26CVwxmGs-1796237931-O/i-H9WnQws.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H9WnQws/A",
-
     "keywords": [
       "woman",
       "straw hat",
@@ -4187,19 +3799,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 102,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-kKcx52H",
@@ -4214,7 +3823,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/MFh83gNFBrLQR8pLPXLBvSdMC78h7cQPQCKnMBgQh/X2/_HF20313-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/CPBNQ3HLVXCbVfjkkgL6Tf54n7wnwMfqV44zMmVWZ-1796237931-O/i-kKcx52H.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/A",
-
     "keywords": [
       "woman",
       "vest",
@@ -4227,19 +3835,16 @@ export const galleryData = [
       "portrait",
       "black and white"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 103,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-NGJtWC2",
@@ -4254,7 +3859,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/KV4TJPXF3466HWJ4WfCLbSxpC3n5rB7w5n6555gvj/X2/_WHO4729-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/FWqVKh8P3KGck8zwbvVWNshqz8Hg9WNsqzKkpCt42-1796237931-O/i-NGJtWC2.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -4266,19 +3870,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 104,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-CdPF4Wx",
@@ -4293,7 +3894,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/3/L9DCdKXXmVP5BJbbBdtHVT4N32sRZN2S6CDMhjwsV/X2/_WHO4729-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/3/D6v5WG2CbVLmhk54HxTgT3zWBTW5dwP96X3JmkBR3-1796237931-O/i-CdPF4Wx.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -4305,19 +3905,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 105,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-GPGwrks",
@@ -4332,7 +3929,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/Lw2gV8r4sLpZJF3CTTwkdFH9JD5rp7GWWMXXDFMF6/X2/_WHO4704-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/s7rX7dG849BHWzvW525K3cv32S5m5kH3XWjkQWNt-1796237931-O/i-GPGwrks.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/A",
-
     "keywords": [
       "cowboy",
       "rifle",
@@ -4344,19 +3940,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 106,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-HBFJHND",
@@ -4371,7 +3964,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/KHSmJFwFfk6pZ9x4tnHZmqdFnnQzRZMm9xFK3KHZN/X2/_WHO4693-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/DmfFkb99cMGG2vtZV5JF435v7FBgCrg6zZbCTPQ2-1796237931-O/i-HBFJHND.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/A",
-
     "keywords": [
       "cowboy",
       "beard",
@@ -4383,19 +3975,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 107,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-9BbQphG",
@@ -4410,7 +3999,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/K6TjRd379V7gk2kpZjz8H5q4g3KwP4z3xXnJnBvFB/X2/_HF28558-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/D2ZSGVZkn5Tzk5PbX8sMmDP4r2PzTPPXxPnm2jgJ6-1796237931-O/i-9BbQphG.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -4421,19 +4009,16 @@ export const galleryData = [
       "sitting",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 108,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-JZcx2vs",
@@ -4448,7 +4033,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/3/LLpGMBJSSvpLLxhbLL38hCkqjKjr6xwPQP6dsZBp4/X2/_HF26719-Edit-Edit-2-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/3/DRkqBmxxBKqZFDFd8R294H4GRptNJqLHxdXzQ8Fq6-1796237931-O/i-JZcx2vs.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/A",
-
     "keywords": [
       "cowboy",
       "hat",
@@ -4464,19 +4048,16 @@ export const galleryData = [
       "outdoor",
       "portrait"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 109,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-Qz68CtR",
@@ -4491,7 +4072,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/MmWFz24ZShh4L3L28NsWpSqc5LM5DwQD66j7Phbfm/X2/_HF25792-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/P7JS6BLHzFhknbKJcNkVHjbKbxRLngCnzgvhpmCQ-1796237932-O/i-Qz68CtR.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/A",
-
     "keywords": [
       "native american",
       "couple",
@@ -4508,19 +4088,16 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 110,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-mQMTCJd",
@@ -4535,19 +4112,25 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mQMTCJd/3/Mm2F9fcT85XHTkZ9jTt6s2fnmCVkXNbZtpLV8QqHc/X2/_HF25626-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mQMTCJd/3/j2fSpVtMbcV22X2jzdWwXsh88gzJtN7RGFB7kCvC-1796237932-O/i-mQMTCJd.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mQMTCJd/A",
-    "keywords": ["man", "beard", "pointed hat", "robe", "staff", "elder", "portrait"],
+    "keywords": [
+      "man",
+      "beard",
+      "pointed hat",
+      "robe",
+      "staff",
+      "elder",
+      "portrait"
+    ],
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 111,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
   },
   {
     "id": "i-7XF2NrG",
@@ -4562,7 +4145,6 @@ export const galleryData = [
     "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/4/KLQBn3SrBZkDhX8FwtsrNL2vsFXZcp2jQTF8VQDJQ/X2/_WHO2852-Edit-Edit-X2.jpg",
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/4/DPBVFxsrJXKmggqK7Gdf4GkF43XvPsV6x5PsBsKJh-1796237932-O/i-7XF2NrG.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/A",
-
     "keywords": [
       "cowboy",
       "horse",
@@ -4579,18 +4161,141 @@ export const galleryData = [
       "outdoor",
       "landscape"
     ],
-
     "story": "",
     "notes": "",
     "rating": 4,
-
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
     ],
-
     "visibility": "normal",
     "sortOrder": 112,
     "first_seen": "2026-12-01",
-    contentSource: "human"
+    "contentSource": "human"
+  },
+  {
+    "id": "i-CDWDNGQ",
+    "title": "",
+    "description": "",
+    "alt": "_WHO3367-Edit-Edit.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CDWDNGQ/1/LnqLdz5Zs2V3FX3cRb4bKP3KT5fkfC3K6BRcMZ7Rn/XL/_WHO3367-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CDWDNGQ/1/LnqLdz5Zs2V3FX3cRb4bKP3KT5fkfC3K6BRcMZ7Rn/XL/_WHO3367-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CDWDNGQ/1/NTntZjh4K5gftw7k9GJBXNpX3rLbt5g7rP8mwst33/L/_WHO3367-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CDWDNGQ/1/NTkDjDx7LwscbtkZBHBk9bx59wrr4qTnr5frrBWTW/M/_WHO3367-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CDWDNGQ/1/KwrTNx9qK6SMJ3RmVFm2P7fMDrZvjfdLvqzJ8xVGm/S/_WHO3367-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CDWDNGQ/1/MsHjnNfr7pjbXh4nx2DgrwQ893kbZpGKNf598jcBd/X2/_WHO3367-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CDWDNGQ/1/CZm68PcSDRbn2np9RFFhNjZDH6BRKZJdmPQSQnPRD-1796787561-O/i-CDWDNGQ.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CDWDNGQ/A",
+    "keywords": [],
+    "story": "",
+    "notes": "",
+    "rating": 0,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 113,
+    "first_seen": "2026-12-08"
+  },
+  {
+    "id": "i-KhK9tWq",
+    "title": "",
+    "description": "",
+    "alt": "_WHO3228-Edit-Edit.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KhK9tWq/0/M97Rrr7QSSGsCFmGXs9J9Wsmt4rQZg53SCXSJpwCH/XL/_WHO3228-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KhK9tWq/0/M97Rrr7QSSGsCFmGXs9J9Wsmt4rQZg53SCXSJpwCH/XL/_WHO3228-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KhK9tWq/0/K59SHbF6dHk2MT3NXK3Fckh89qdgGxw95Fctj6MJg/L/_WHO3228-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KhK9tWq/0/L7ntJzJQNvqmPgc3gRjqnWJFWbxcm3ssdV9nkHWZn/M/_WHO3228-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KhK9tWq/0/KsJCq4DmmWGcTWWK46gfBBWx8vvDM6KTPvn85xgbj/S/_WHO3228-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KhK9tWq/0/MVJZbwTQFGqn3KjsqkrJJ5RDxgmCBCJCCvTwQq6fh/X2/_WHO3228-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KhK9tWq/0/RLxHLhtV8ChrWg42SXh4L9jjQwCTRp9L7xX8CPJM-1796787561-O/i-KhK9tWq.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KhK9tWq/A",
+    "keywords": [
+      "WHO3228"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 0,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 114,
+    "first_seen": "2026-12-08"
+  },
+  {
+    "id": "i-KVG74h3",
+    "title": "",
+    "description": "",
+    "alt": "_HF27439-Edit.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KVG74h3/0/MBxKzrzmMP66pVH63mm2c2zFf7L262p4nTHmmznNw/XL/_HF27439-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KVG74h3/0/MBxKzrzmMP66pVH63mm2c2zFf7L262p4nTHmmznNw/XL/_HF27439-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KVG74h3/0/M322smHSzWZm9Z2Rnf7K2wXccXw28PgkrGvns8MdH/L/_HF27439-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KVG74h3/0/LHsPpDF2J5bdCjgWVc2zxnXmwnL8xZZv3839QpMp4/M/_HF27439-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KVG74h3/0/Kf9W7px5SKDVqHbXQkrPmdtRVQNdJLMzhMV5ZxRh8/S/_HF27439-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KVG74h3/0/Mx7ZQ7hh95MNskftb5ZMw96mcMKgFm65dZVvMzZSP/X2/_HF27439-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KVG74h3/0/DJr86n9FXsBf5ZzGTMBxTN8G6KskPdgK838WRFPvH-1796787561-O/i-KVG74h3.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KVG74h3/A",
+    "keywords": [
+      "HF27439"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 0,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 115,
+    "first_seen": "2026-12-08"
+  },
+  {
+    "id": "i-jF6NGMV",
+    "title": "",
+    "description": "",
+    "alt": "_WHO2154-Edit-Edit.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jF6NGMV/1/LBwWcNXrCxFH4r39gMXqKGwHmTGxwK8k4nrt2K8cS/XL/_WHO2154-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jF6NGMV/1/LBwWcNXrCxFH4r39gMXqKGwHmTGxwK8k4nrt2K8cS/XL/_WHO2154-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jF6NGMV/1/Kgcnm7f5cVWTwk3HSkqVtJwmrtfQtCMrB9QgLXd5R/L/_WHO2154-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jF6NGMV/1/LmrrD9fcf6jt6TJ9Fvc5XvFpSvMXkHzNGNk495T5H/M/_WHO2154-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jF6NGMV/1/MJLvXFb8ggvPHmwZ9k48nvPCFCts7pb86pDD23tSj/S/_WHO2154-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jF6NGMV/1/KJBzRXkg5R44zCrjdL3rksHJJgxZzD9LVpdD7VqxB/X2/_WHO2154-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jF6NGMV/1/FNcHqbj8HgRFNQZww7s79CRNcFrpkptVDp6P2RcRk-1796787561-O/i-jF6NGMV.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jF6NGMV/A",
+    "keywords": [],
+    "story": "",
+    "notes": "",
+    "rating": 0,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 116,
+    "first_seen": "2026-12-08"
+  },
+  {
+    "id": "i-JwPHbxK",
+    "title": "",
+    "description": "",
+    "alt": "_WHO2154-Edit-Edit.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JwPHbxK/0/MrRT3rCXXn7NdcBDKdJ4v5v3fv6Q77f789WxS6mh7/XL/_WHO2154-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JwPHbxK/0/MrRT3rCXXn7NdcBDKdJ4v5v3fv6Q77f789WxS6mh7/XL/_WHO2154-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JwPHbxK/0/MxNn9B4gPtKVpWWfQr57gNPt26qJdrG4m2DGQpF35/L/_WHO2154-Edit-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JwPHbxK/0/L2Fbv4qmXMXVNvhpc8mCCX55pvgsmRpN4sXSf82Gk/M/_WHO2154-Edit-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JwPHbxK/0/KqZz4Ddk4759b34995fsPwCFVJrsN7335CQ9LtvbK/S/_WHO2154-Edit-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JwPHbxK/0/MjQWLZDHwtWrd878rWxSf5pHBMFBtmNT68qQrrL6k/X2/_WHO2154-Edit-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JwPHbxK/0/JhBhgFPkv2CmnDQPK47dZk3VBvx4cCpqJh7SCX7Q-1796787561-O/i-JwPHbxK.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JwPHbxK/A",
+    "keywords": [
+      "WHO2154"
+    ],
+    "story": "",
+    "notes": "",
+    "rating": 0,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 117,
+    "first_seen": "2026-12-08"
   }
 ];

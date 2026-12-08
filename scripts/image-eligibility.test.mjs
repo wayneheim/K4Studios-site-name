@@ -21,3 +21,18 @@ test('build metadata tracks new named imports in one process without activation 
   assert.deepEqual(Object.keys(output.eligibleImages),['i-one','i-two']);assert.equal(fs.existsSync(path.join(root,'tmp/image-migration')),false);
  }finally{assert.ok(path.resolve(root).startsWith(path.resolve(prefix)));fs.rmSync(root,{recursive:true,force:true});}
 });
+
+test('eligibility reads current leaf imports when the aggregate gallery snapshot is older',async()=>{
+ const prefix=path.join(os.tmpdir(),'k4-leaf-eligibility-'),root=fs.mkdtempSync(prefix);
+ try{
+  fs.mkdirSync(path.join(root,'src/data/galleryMaps'),{recursive:true});fs.mkdirSync(path.join(root,'src/data/Galleries'),{recursive:true});fs.mkdirSync(path.join(root,'public'));
+  fs.writeFileSync(path.join(root,'src/data/galleryMaps/MasterGalleryData.mjs'),'export const galleryDataMap = {"/Galleries/Example":[{"id":"i-one","visibility":"show"}]};');
+  fs.writeFileSync(path.join(root,'src/data/Galleries/Example.mjs'),'export const galleryData = [{"id":"i-one","visibility":"show"},{"id":"i-new","visibility":"normal"},{"id":"i-hidden","visibility":"hidden"}];');
+  const manifest=Object.fromEntries(['i-one','i-new','i-hidden'].map(id=>[id,Object.fromEntries(['s','m','l','xl'].map(slot=>[slot,`https://photos.smugmug.com/Example/${id}/${slot.toUpperCase()}/photo.jpg`]))]));
+  fs.writeFileSync(path.join(root,'public/image-manifest.json'),JSON.stringify(manifest));
+  fs.writeFileSync(path.join(root,'src/data/imageDeliveryReady.json'),JSON.stringify({enabled:true,acquisitionEnabled:true,images:{}}));
+  assert.equal((await refreshImageEligibility(root)).images,2);
+  const output=JSON.parse(fs.readFileSync(path.join(root,'src/data/imageDeliveryReady.json')));
+  assert.deepEqual(Object.keys(output.eligibleImages),['i-one','i-new']);assert.equal(output.acquisitionEnabled,true);
+ }finally{assert.ok(path.resolve(root).startsWith(path.resolve(prefix)));fs.rmSync(root,{recursive:true,force:true});}
+});

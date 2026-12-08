@@ -892,6 +892,10 @@ force = true
   K4_MERCHANT_ARCHITECTURE = "shared"
   PUBLIC_K4_COMMERCE_API_BASE = "https://k4-commerce-live.wayneheim.workers.dev"
 
+[context.dev.environment]
+  # Match the build's R2-first photo and thumbnail delivery in local previews.
+  PUBLIC_IMAGE_R2_ENABLED = "true"
+
 # Public service address, compiled into the cart; contains no credentials.
 [context.production.environment]
   K4_MERCHANT_ARCHITECTURE = "shared"

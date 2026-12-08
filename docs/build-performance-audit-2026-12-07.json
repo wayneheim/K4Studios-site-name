@@ -1,0 +1,321 @@
+{
+  "auditDate": "2026-12-07",
+  "purpose": "Local build performance and publication completeness audit",
+  "scope": {
+    "productionCodeChanged": false,
+    "deployed": false,
+    "normalGeneratedFilesRefreshed": true,
+    "profilingArtifacts": "tmp/build-performance",
+    "measurementLimitation": "Instrumented local build stages, not an uninterrupted clean-room benchmark. Pre-build completed in the first attempt; sandbox filesystem restrictions blocked config loading; Astro was rerun with normal filesystem access, then all post-build stages ran successfully."
+  },
+  "hardware": {
+    "node": "v24.11.0",
+    "logicalCpusVisibleToNode": 32,
+    "ramGB": 96
+  },
+  "versions": {
+    "astro": "5.12.9",
+    "netlifyAdapter": "6.5.6"
+  },
+  "resources": {
+    "configuredConcurrency": 16,
+    "configuredLibuvThreads": 32,
+    "configuredHeapMB": 24576,
+    "astroProcess": {
+      "pid": 30524,
+      "parent": 14148,
+      "script": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\node_modules\\astro\\astro.js",
+      "code": 0,
+      "wallSeconds": 178.525328,
+      "cpuSeconds": 218.484,
+      "maxRssMB": 3497.375,
+      "fsReads": 25554,
+      "fsWrites": 44450,
+      "requests": {
+        "api.smugmug.com": {
+          "count": 21,
+          "milliseconds": 6008.981599999997,
+          "failures": 0
+        },
+        "telemetry.astro.build": {
+          "count": 1,
+          "milliseconds": 134.65290000000095,
+          "failures": 0
+        }
+      }
+    }
+  },
+  "timings": {
+    "prebuildSeconds": 56.025,
+    "sitemapSeconds": 36.4787192,
+    "astroWrapperSeconds": 181.578,
+    "serverCompilationSeconds": 13.89,
+    "clientCompilationSeconds": 6.07,
+    "staticGenerationSeconds": 128.035,
+    "merchantVariantsSecondsApproximately": 75,
+    "postbuild": {
+      "seconds": 133.6017588,
+      "stages": [
+        {
+          "script": "copy:redirects",
+          "seconds": 1.5269077,
+          "code": 0
+        },
+        {
+          "script": "sanitize:public-output",
+          "seconds": 116.2041738,
+          "code": 0
+        },
+        {
+          "script": "audit:canonical-host",
+          "seconds": 5.676855899999995,
+          "code": 0
+        },
+        {
+          "script": "audit:public-smugmug-links",
+          "seconds": 8.115570800000002,
+          "code": 0
+        },
+        {
+          "script": "guard:deploy:ssr",
+          "seconds": 2.0774416999999956,
+          "code": 0
+        }
+      ]
+    },
+    "totalMeasuredStageSeconds": 371.20475880000004
+  },
+  "output": {
+    "renderedPages": 13739,
+    "merchantVariants": 9153,
+    "publicMerchantFeedItems": 8108,
+    "publicMerchantFeedPrintVariantLinks": 8108,
+    "publicMerchantFeedLegacySketchLinks": 0,
+    "candidateMerchantFeedItems": 9153,
+    "outputFiles": 14322,
+    "outputHtmlFilesIncludingRedirects": 13767,
+    "outputMiBApproximately": 1028,
+    "sanitizerRewrittenFiles": 4305
+  },
+  "priorities": [
+    {
+      "rank": 1,
+      "problem": "Sanitizer scans generated output, then synchronously reads and rewrites 4305 files.",
+      "file": "scripts/sanitize-public-output.cjs",
+      "measuredSeconds": 116.2041738,
+      "recommendation": "Trace legacy public URLs upstream and emit already sanitized public payloads. Retain validation; consider bounded concurrency and a combined per-file sanitize/audit pass. Do not change private fulfillment URLs.",
+      "limitation": "Filesystem wait versus endpoint-security overhead was not isolated; no claim about the underlying disk or antivirus."
+    },
+    {
+      "rank": 2,
+      "problem": "Repeated whole-registry fallback scans during static rendering.",
+      "files": [
+        "src/data/seriesAvailability.js",
+        "src/utils/contentReview.mjs"
+      ],
+      "sampledSelfSeconds": {
+        "findSeriesId": 20.249,
+        "isOimImage": 7.93
+      },
+      "recommendation": "Build reusable per-registry indexes, preserving exact-key precedence and first-match behavior. Scope caches to registry identity and invalidate for live admin changes.",
+      "prototypes": {
+        "indexSeconds": 0.0050291,
+        "benchmarks": [
+          {
+            "name": "series",
+            "calls": 4082,
+            "originalSeconds": 0.7380485,
+            "indexedSeconds": 0.0020948999999999387,
+            "differences": 0
+          },
+          {
+            "name": "oim-without-gallery",
+            "calls": 4082,
+            "originalSeconds": 1.9370128000000002,
+            "indexedSeconds": 0.0003730000000000473,
+            "differences": 0
+          }
+        ],
+        "limitation": "Read-only prototypes over current catalog; no production code changed. Complete semantic tests still needed."
+      }
+    },
+    {
+      "rank": 3,
+      "problem": "Sitemap spawns one git status and usually one git log process per unique source file.",
+      "file": "scripts/lib/sitemap-file-timestamps.mjs",
+      "approximateGitProcessCount": 926,
+      "recommendation": "Batch dirty-file discovery and collect source dates in a shared streamed git history pass.",
+      "prototype": {
+        "seconds": 0.18620140000000002,
+        "expectedFiles": 461,
+        "foundFiles": 461,
+        "differences": 0,
+        "examples": [],
+        "commits": 1132,
+        "bytes": 586917,
+        "code": null,
+        "error": ""
+      },
+      "limitation": "Current 461 clean source dates all matched; rename, merge, staged/untracked, and unusual-path cases need semantic tests before production replacement."
+    },
+    {
+      "rank": 4,
+      "problem": "9153 separate Merchant variant pages dominate page count and add about 75 seconds of rendering.",
+      "file": "src/pages/[...gallery]/[imageId]/print/[variant].astro",
+      "recommendation": "Compare current Astro rendering, shared Cloudflare rendering, build-time static transforms, and a single static chapter document containing all ProductGroup variants with client-side URL selection. Preserve the working /print/ URLs during investigation. Google does not require a separate physical HTML file or selected-offer injection when all variant structured data is already in the initial HTML."
+    },
+    {
+      "rank": 5,
+      "problem": "BaseLayout identifies image pages by final path segment starting i-; print variants therefore receive gallery/editorial HTML processing.",
+      "file": "src/layouts/BaseLayout.astro",
+      "recommendation": "Use explicit page semantics to avoid unnecessary keyword-linking and HTML parsing on artwork variant surfaces while preserving required schema and links."
+    },
+    {
+      "rank": 6,
+      "problem": "Broad data globs compile test and backup modules into client bundles.",
+      "file": "src/components/ChapterGalleryDirect.jsx",
+      "evidence": [
+        "merchantOffers.test client chunk: 2606.90 kB",
+        "MasterGalleryData client chunk: 2811.50 kB",
+        "essays copy client chunk: 11.49 kB"
+      ],
+      "recommendation": "Generate an explicit loader map for actual gallery modules and exclude tests/backups."
+    },
+    {
+      "rank": 7,
+      "problem": "All full-build data generators run serially through separate npm processes.",
+      "file": "package.json",
+      "recommendation": "Use one shared dependency-aware pipeline. Parallelize independent generators, preserve every required generator and audit, and wait for all children before finishing or failing."
+    },
+    {
+      "rank": 8,
+      "problem": "SmugMug snapshot refresh runs serially at configuration load before Astro reports its own timer.",
+      "file": "scripts/generate-expedition-snapshots.mjs",
+      "requests": 21,
+      "measuredFetchSeconds": 6.0089816,
+      "recommendation": "Reuse per-album metadata and consider bounded fetch concurrency. Preserve Expedition freshness and existing public photo URLs; do not replace live freshness with publish-only updates."
+    }
+  ],
+  "publicationFindings": {
+    "buildAndBuildFastIdentical": true,
+    "localFastMissing": [
+      "gen:chapter-doorway-links",
+      "gen:image-filename-slugs",
+      "gen:merchant-products",
+      "gen:commerce-fulfillment-links",
+      "gen:commerce-collector-notes",
+      "gen:artwork-search",
+      "image eligibility refresh",
+      "audit:canonical-host",
+      "audit:public-smugmug-links"
+    ],
+    "prebuiltDeployDoesNotBuild": true,
+    "prebuiltGuardDoesNotValidateAllSourceFreshness": true,
+    "recommendation": "Converge on one complete pipeline and require a successful build manifest proving all inputs, generated outputs, checks, and deployed artifact belong to the same build.",
+    "merchantClarification": "The current 8108-offer /print/ production feed is a known-working processed baseline confirmed by Wayne. The 9153-entry locally regenerated candidate is a separate unpublished artifact. Its existence does not make the production implementation untested.",
+    "adminExclusionCommentMisleading": "The top-level exclude option in astro.config.mjs is absent from the installed Astro configuration schema and does not exclude admin pages. Admin functionality must remain available."
+  },
+  "validation": {
+    "astroBuild": "PASS",
+    "postBuildStages": [
+      {
+        "stage": "copy:redirects",
+        "status": "PASS"
+      },
+      {
+        "stage": "sanitize:public-output",
+        "status": "PASS"
+      },
+      {
+        "stage": "audit:canonical-host",
+        "status": "PASS"
+      },
+      {
+        "stage": "audit:public-smugmug-links",
+        "status": "PASS"
+      },
+      {
+        "stage": "guard:deploy:ssr",
+        "status": "PASS"
+      }
+    ],
+    "checks": {
+      "retiredSketchDestinations": 3088,
+      "merchantVariantHtml": 9153,
+      "collections": 29,
+      "expeditionPagination": "physical HTML verified"
+    },
+    "browserReleaseVerification": "Not performed; local profiling only, no release"
+  },
+  "servingInventory": {
+    "changes": "None; no deploy, new functions, schedules, or cache-policy changes.",
+    "publicHtml": "Physical build-time files; zero Netlify function invocations for serving these files.",
+    "ssrPaths": [
+      "/admin/GalleryDataSwapper",
+      "/admin/gallerydataswapper",
+      "/admin/print/certificate/:certificateId",
+      "/admin/print/certificate/:certificateid",
+      "/api/cart/quote"
+    ],
+    "cartQuote": {
+      "route": "/api/cart/quote",
+      "cache": "no-store; TTL 0",
+      "invocations": "One Netlify invocation per request; daily request count not measured in this audit."
+    },
+    "adminLane": {
+      "tools": [
+        "GalleryDataSwapper",
+        "print certificate"
+      ],
+      "cache": "No explicit route-level cache policy in these source files; prior hosted Data Swapper verification recorded no-cache. Current hosted policy was not remeasured.",
+      "dailyBudget": "Standing approved admin exception. No complete measured daily total available from this profiling run; do not extrapolate partial historical samples."
+    },
+    "cloudflare": "No worker deployment, schedule, or invocation budget change."
+  },
+  "liveMerchantFeedVerification": {
+    "checkedAt": "2026-12-07T16:10:52.227Z",
+    "feedUrl": "https://www.k4studios.com/google-merchant-feed.xml",
+    "status": 200,
+    "cacheControl": "public,max-age=3600,must-revalidate",
+    "lastModified": null,
+    "items": 8108,
+    "artworkGroups": 3134,
+    "printVariantLinks": 8108,
+    "legacySketchLinks": 0,
+    "regularArtworkLinks": 0,
+    "lanes": {
+      "foundation": 4125,
+      "sketch": 2625,
+      "chronicle": 1252,
+      "legend": 59,
+      "engrained": 47
+    },
+    "matchesLocalPublicFeed": true,
+    "examples": [
+      {
+        "id": "i-22hf958-foundation-11x14-lustre",
+        "title": "Foundation Series 11 x 14 in Physical Photographic Print - Low and Fast",
+        "price": "150.00 USD",
+        "landingUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-11x14-lustre"
+      },
+      {
+        "id": "i-22hf958-foundation-8x10-pearl",
+        "title": "Foundation Series 8 x 10 in Physical Photographic Print - Low and Fast",
+        "price": "75.00 USD",
+        "landingUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-8x10-pearl"
+      },
+      {
+        "id": "i-22hf958-sketch",
+        "title": "Open Edition 5 x 7 Physical Photographic Print - Low and Fast",
+        "price": "25.00 USD",
+        "landingUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/sketch-5x7-pearl"
+      }
+    ],
+    "limitation": "Live public feed contents verified; Google Merchant Center ingestion status and configured feed URL were not accessible in this check."
+  },
+  "establishedProductionBaseline": {
+    "confirmedBy": "Wayne, 2026-12-07",
+    "status": "Current /print/ feed has been processed successfully by Google and is working in production.",
+    "doNotChange": "Feed URLs, product IDs, purchasing experience, serving architecture, or cache rules during this investigation."
+  }
+}

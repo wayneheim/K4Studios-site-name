@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-07",
+  "status": "Investigation only; production implementation retained; no feed, routing, build-pipeline, cache, or purchasing-code changes.",
+  "establishedProductionBaseline": {
+    "confirmedBy": "Wayne, 2026-12-07",
+    "status": "Current /print/ feed has been processed successfully by Google and is working in production.",
+    "doNotChange": "Feed URLs, product IDs, purchasing experience, serving architecture, or cache rules during this investigation."
+  },
+  "centralCorrection": "Selected product information need not be injected separately at request time or generated as a separate document. A shared static chapter containing all variant Product/Offer data in its initial HTML can support client-side URL selection. Earlier statements implying otherwise were overly conservative.",
+  "measurements": {
+    "advertisedOffers": 8108,
+    "advertisedArtworkDocuments": 3173,
+    "currentLocalCatalogOffers": 9153,
+    "publishedOfferVariantHtmlMiB": 521.809193611145,
+    "uniqueParentArtworkHtmlMiB": 208.34444999694824,
+    "fullCurrentOfferJsonMiB": 11.633790969848633,
+    "maxPerArtworkOfferShardBytes": 7367,
+    "existingVariantAstroRenderingSecondsApproximately": 75,
+    "fullMeasuredBuildStagesSeconds": 371.20475880000004,
+    "otherMajorCosts": {
+      "sanitizationSeconds": 116.2041738,
+      "sitemapSeconds": 36.4787192,
+      "repeatedLookupSampledCpuSeconds": 28.179
+    },
+    "caveat": "The published 8108 offers and locally generated 9153 offers are different snapshots. No production feed publication occurred."
+  },
+  "verifiedBaseline": {
+    "all8108": {
+      "variantAndParentFilesExist": true,
+      "skuPriceAvailabilityCanonicalAndHydrationProductKeyMatchPublishedFeed": true
+    },
+    "browser": {
+      "passed": true,
+      "cases": 6,
+      "coverage": "Sketch/Foundation/Chronicle/Legend/Engrained and mobile Foundation; hydration retains /print/ URL, matching price/size adds the correct product and quantity to cart, cart view opens, no browser exceptions.",
+      "limitations": "Local image placeholders; no real image-delivery release verification, payments, hosted function calls, or complete analytics validation. Analytics events were not observed in these local runs; parity is not proven."
+    },
+    "productionCanonical": {
+      "lanesChecked": 5,
+      "allSelfCanonical": true
+    },
+    "userAgentComparison": {
+      "allSampledProductSchemasCanonicalHydrationPropsAndTextMatch": true,
+      "rawBytesMatch": false,
+      "observedDifference": "Cloudflare font CSS output differs in order/subsets. Do not conflate raw HTML hashes with product-content differences.",
+      "limitation": "Spoofed User-Agent checks do not assert verified Googlebot identity or identical geographic/network behavior."
+    }
+  },
+  "canonicalPolicy": {
+    "current": "Existing /print/<productKey> documents self-canonicalize; parent artwork documents separately self-canonicalize.",
+    "singleDocumentProposal": "One canonical parent chapter URL for the ProductGroup; selection query URLs serve identical initial HTML containing all variants.",
+    "meaning": "Physical file count does not determine whether an architecture uses one canonical product-family document or multiple canonical variant documents.",
+    "searchGuidance": "Google documents single-page selectable variants with distinct selection URLs, and multi-page variants with self-contained markup. Single-page ProductGroup uses one canonical group URL; multi-page guidance does not impose one group canonical.",
+    "currentSchema": "Current variants use Product and inProductGroupWithID; source does not emit a full ProductGroup/hasVariant graph. Known Merchant processing success is preserved; Search enhancements and canonical changes are separate decisions.",
+    "noAutomaticMigration": "Reusing chapter bytes under /print/ paths would also require deciding whether to adopt the parent canonical. Do not silently change existing self-canonical tags."
+  },
+  "actualRequirementsVersusPreferences": {
+    "requirementsOrDocumentedConditions": [
+      "Accurate Product/Offer identities, prices, currency, availability and product attributes that agree with what shoppers can purchase.",
+      "Every advertised variant needs an address that selects the corresponding variant; query selection is supported.",
+      "All variant data intended for initial structured-data discovery must actually be in the initial static HTML, not created only after JavaScript runs.",
+      "Selected variant must be applied consistently to the purchasing interface and cart, and remain correct through navigation.",
+      "Single-page ProductGroup canonical and grouping relationships must be coherent."
+    ],
+    "notRequirements": [
+      "A separate physical HTML file for every variant.",
+      "An additional Astro/React render for every variant.",
+      "A Cloudflare Worker or server-side transformation.",
+      "Only the selected Offer being present in the initial HTML; all variants may be present."
+    ],
+    "conservativePreferences": [
+      "Matching the current selected-offer document byte for byte is a migration safety target, not a Google requirement.",
+      "The current /print/ implementation is a successful baseline and should remain the fallback until any replacement is verified."
+    ]
+  },
+  "currentCodeChangesNeededForSingleStaticDocument": [
+    {
+      "file": "src/components/utils/getStructuredData.ts",
+      "finding": "Ordinary chapters currently emit an aggregate offer, a Sketch product, or a limited-print aggregate. They do not already contain complete ProductGroup and individual Product/Offer records for all advertised variants.",
+      "change": "Generate complete public ProductGroup/hasVariant data once per artwork using the same authoritative merchant offer/catalog helpers. Match feed SKUs and group IDs. Do not derive sellable eligibility from query strings."
+    },
+    {
+      "file": "src/components/ChapterGalleryBase.jsx",
+      "finding": "selectedMerchantProductKey initializes from initialMerchantProductKey; no print query initialization exists. The selected key currently primarily preserves the /print/ path.",
+      "change": "Resolve and validate print query or existing /print/ path selection before displaying purchasing controls, using hydration-safe initialization."
+    },
+    {
+      "file": "src/components/ChapterGalleryBase.jsx; src/components/SeriesOrderModal.jsx; src/components/commerce/CollectionOrderModal.jsx",
+      "finding": "The selected Merchant key is not passed into the normal order modal as a preselection property.",
+      "change": "Thread explicit product selection through the existing order/cart flow; prove actual displayed selection and added cart item match the URL. Preserve normal purchasing UI."
+    },
+    {
+      "file": "src/components/ChapterGalleryBase.jsx",
+      "finding": "URL effects preserve selected products by constructing /print/ paths; theme cleanup can discard the full search string.",
+      "change": "Preserve intended selection format and campaign parameters; clear variant only when navigating to another artwork. Test direct load, back/forward, theme/grid entry, refresh and invalid selection."
+    },
+    {
+      "file": "src/layouts/BaseLayout.astro; src/components/GalleryShellCore.astro",
+      "finding": "Current variant canonical policy is self-referential.",
+      "change": "For the proposed single-document ProductGroup design, use the parent chapter canonical consistently; treat this as an explicit SEO migration decision."
+    }
+  ],
+  "architectures": [
+    {
+      "id": "A",
+      "name": "Current Astro render per variant",
+      "physicalVariantDocuments": 9153,
+      "build": "Measured ~75 seconds rendering variants, plus writing/sanitizing/auditing their files.",
+      "deployment": "Existing local output ~1028 MiB; 8108 published-offer HTML files account for ~522 MiB.",
+      "runtime": "Physical CDN files; zero new Netlify or Cloudflare compute for this implementation. Existing gateway/analytics work is separate.",
+      "maintenance": "Lowest migration risk; existing components/helpers remain authoritative.",
+      "cache": "Current sampled live response: public,max-age=3600,must-revalidate. No cache policy change in this investigation.",
+      "compliance": "Known-working processed production baseline.",
+      "rollback": "Existing deployment rollback."
+    },
+    {
+      "id": "B",
+      "name": "Cloudflare shared runtime renderer",
+      "physicalVariantDocuments": 0,
+      "build": "Can remove variant Astro rendering and file writes/audits; shared canonical assets and product data still require a release.",
+      "deployment": "Remove variant HTML from the origin artifact, add version-pinned canonical assets and authoritative offer data. Hosting integration may duplicate parent assets (~208 MiB for currently advertised parents).",
+      "runtime": "SSR, proposed cache: browser and edge TTL 86400 seconds, no stale-while-revalidate. Cloudflare runtime/request charges; no Netlify function fetches allowed.",
+      "maintenance": "Highest complexity: HTML/hydration transforms, routing, version coherence, cache/invalidation and rollback.",
+      "cache": "Version-specific cache keys include renderer, asset and offer revisions; full path identifies variant. Ignore only approved attribution query keys in HTML cache identity; never serve cached visitor state/cookies. Cache successful public responses only. No unselected parent 200 fallback.",
+      "compliance": "Possible without changing existing Merchant URLs, but not implemented or validated; runtime errors can affect both shoppers and crawlers.",
+      "rollback": "Keep full static documents while validating. After removing them, instant rollback requires an intact same-catalog static artifact; an older differently priced artifact is unsafe."
+    },
+    {
+      "id": "C",
+      "name": "Render artwork once; transform variants at build time",
+      "physicalVariantDocuments": 9153,
+      "build": "Avoid repeated Astro/React rendering; small offline transforms and file writes remain. Actual speedup is unmeasured.",
+      "deployment": "Same variant URL/file inventory and broadly similar HTML byte volume. Does not solve deployment-size duplication.",
+      "runtime": "Physical HTML served exactly as today; no additional runtime dependencies or function invocations.",
+      "maintenance": "Moderate: a shared typed variant view model, stable transformation boundaries and exact regression checks; avoid duplicating price/eligibility rules.",
+      "cache": "Preserve current serving policy; no new runtime invalidation mechanism.",
+      "compliance": "Initial HTML can match the current baseline; fail the build on any mismatch and retain existing production artifact.",
+      "rollback": "Restore the existing Astro variant build path and redeploy; no edge routing rollback."
+    },
+    {
+      "id": "D",
+      "name": "One static chapter with all ProductGroup variants and client-side selection",
+      "physicalVariantDocuments": 0,
+      "build": "Generate full offer graph once per artwork and use one chapter HTML file. Removes repeat variant rendering and duplicated HTML writes; schema growth and new client work need measurement.",
+      "deployment": "Smallest conceptual delivery artifact among the proposals; all-variant structured data increases each artwork document. No Worker code, asset mirror or extra origin required for direct query URLs.",
+      "runtime": "Same physical HTML file for all selection queries; client reads/validates URL and selects offer. Zero new Netlify/Cloudflare rendering invocations.",
+      "maintenance": "Fewer production components; requires correct grouping, hydration-safe selection, modal/cart wiring and URL/canonical behavior.",
+      "cache": "Selection queries may map to identical static bytes. Browser/CDN key behavior must be checked, but no variant-dependent server cache is needed.",
+      "compliance": "Matches the documented single-page model in principle. Current chapter schema/client are not yet sufficient unchanged. Verify complete initial variant data and real visible selection/cart behavior before changing published links.",
+      "rollback": "Keep current /print/ files/feed until staged tests pass. Direct query feed URLs would require an explicitly approved URL/canonical migration; product IDs can stay unchanged."
+    }
+  ],
+  "routingInvestigation": {
+    "standardWorkerRoutes": "Only prefix/trailing wildcard routing, not arbitrary */print/* matching. Per-artwork routes exceed the documented 1000-route zone limit for 3173 parent paths. This limitation does not apply to static-assets run_worker_first patterns.",
+    "assetFirst": {
+      "worksInPrinciple": true,
+      "mechanism": "A matched artifact in the selected Worker version asset set can be served without Worker script execution. An absent variant can invoke that version renderer.",
+      "hostingRequirement": "Netlify files are not automatically Worker Static Assets. Upload/mirror the relevant canonical assets and public product data, and explicitly integrate hosting and existing gateway/analytics/admin routes. Do not move all traffic or bypass gateway policies silently.",
+      "missingPathCost": "Unmatched non-Merchant paths can also reach Worker fallback. Their request volume must be included in cost estimates."
+    },
+    "selectiveRunWorkerFirst": {
+      "supportedByInstalledWranglerSchema": true,
+      "mechanism": "Static Assets run_worker_first accepts deep glob patterns, for example /Galleries/*/print/* and /Other/*/print/*; ordinary matching assets continue asset-first. These are illustrative patterns, not deployed settings.",
+      "navigationTrap": "With SPA/404 not_found_handling and modern navigation behavior, Sec-Fetch-Mode:navigate can prefer asset fallback while non-navigation fetches invoke the script. Force Merchant patterns through the renderer consistently and test both. Avoid SPA fallback 200s for invalid products.",
+      "guardrails": "Preserve trailingSlash never via appropriate HTML handling; no accidental slash redirects. Version-pinned ASSETS binding avoids cross-release data/HTML mixing."
+    },
+    "netlifyStaticRewriteAlternative": {
+      "status": "Additional investigation candidate, not configured or proven against this site routing.",
+      "idea": "Preserve existing /print/ URLs using same-site CDN rewrites to their physical parent chapter files, then parse the variant from pathname. One chapter can contain all ProductGroup variants. This could combine existing URLs with zero runtime rendering.",
+      "caveats": "Verify concrete rule matching/limits, forced shadowing, existing smart-404 edge behavior, native aliases, HTTP status and query preservation. A rewrite to a function is forbidden; the destination must be the physical chapter file. Parent canonical policy is a separate change."
+    },
+    "snippets": "Rule-based selective dispatch is another option on eligible paid zone plans, but Snippets have tight limits and add another configuration dependency. Not preferred over a static-only solution."
+  },
+  "sharedTransformationContract": {
+    "authorities": [
+      "src/data/commerce/merchantInventory.js",
+      "src/data/commerce/merchantOffers.js",
+      "src/data/commerce/catalog.js",
+      "src/utils/merchantVariantSchema.js",
+      "src/data/seriesRegistry.json",
+      "Engrained source/inventory data"
+    ],
+    "fields": [
+      "SKU, group ID, product key, price, currency, availability, size, material, shipping and return policy",
+      "Product/Offer and ImageObject/VisualArtwork entities and URL references",
+      "canonical, social URLs and WebPage identity as required by the chosen policy",
+      "Astro tagged serialized props and SSR/hydration consistency",
+      "visible prices, normal Order/cart behavior, navigation, sharing and analytics attribution"
+    ],
+    "importantSourceDifference": "Ordinary artwork pages use full leaf datasets, while most Merchant inventory comes from the minimal MasterGalleryData snapshot. Four sampled paper lanes have different initial directImagePayload records; Engrained sampled payload matches. A blind clone plus URL replacement is not an equivalent implementation.",
+    "reuse": "Use common helpers and a versioned public view model. Do not call SmugMug, a Netlify function, or a live price publishing endpoint to construct public pages."
+  },
+  "functionImpactStatementForRuntimeOption": {
+    "status": "Proposed only; no implementation/deployment authorization requested or inferred.",
+    "affected": "Existing allowlisted /Galleries/.../i-ID/print/productKey and /Other/K4-Select-Series/Engrained/.../print/productKey",
+    "whyNotStatic": "The existing implementation can be static and already is. Runtime rendering is needed only if choosing to omit physical variant files while still producing variant-specific response bytes. The all-variant single-static-document architecture avoids this need entirely.",
+    "cache": "Proposed successful HTML: Cache-Control public,max-age=86400,s-maxage=86400,must-revalidate; no stale-while-revalidate or stale-if-error. Release-scoped cache keys; same-revision complete static fallback only. Any proposed short-TTL/no-store error policy requires its own approval. No wrong-product 200 fallback.",
+    "dailyMath": {
+      "netlifyBrowsing": "0 function invocations/day: all sources must be physical assets or Worker asset bindings, never Astro/Netlify SSR.",
+      "netlifyTransactions": "No expansion; existing quote/cart/admin behavior unchanged.",
+      "cloudflareBrowsing": "R = Merchant requests + unmatched fallback requests + any newly intercepted organic requests. Cache API hits still execute Worker code; new Workers Caching hits also count toward its request meter.",
+      "illustrativeScenario": "8108 one-offer crawls + 1000 human Merchant visits + 200 invalid/missing requests = 9308/day; 9308 x 30 = 279240 requests/month. This is a scenario, not measured Google or human traffic.",
+      "organicAssets": "0 additional Worker-script invocations for ordinary artwork requests that match deployed Static Assets under correct asset-first routing; moving origin delivery still changes infrastructure.",
+      "scheduled": "0 scheduled executions/day. No cron or background refresh proposed.",
+      "cost": "Standard pricing: account minimum $5/month, shared 10 million requests and 30 million CPU ms/month included; excess $0.30/million requests and $0.02/million CPU ms. If all allowances were already consumed, 279240 requests cost $0.083772; assuming a conservative unmeasured 10ms CPU/request adds $0.055848, total ~$0.14/month incremental for this scenario, excluding base plan and other services. Actual plan/usage and CPU are unverified."
+    },
+    "freshness": "Source edits still require Save -> build -> deploy. Edge keys can switch to the new complete revision immediately after promotion; already cached browser HTML may persist up to 24 hours. Do not stack independent unversioned source TTLs. No automatic live price publication.",
+    "staticAlternatives": "Current full static rendering, build-time static transforms, and one static ProductGroup document remain viable; none has been rejected."
+  },
+  "comparisonAndMigration": {
+    "offlineComparator": "scripts/audit-merchant-shared-rendering.mjs; --candidate-dir compares exported proposed HTML against all published baseline URLs. Includes canonical/schema/offer/serialized props/text/assets checks.",
+    "comparatorValidation": {
+      "baselineSelfComparison": "PASS_OFFLINE_HTML_ONLY",
+      "deliberatePriceCorruption": "FAIL"
+    },
+    "notProven": "No alternate renderer or ProductGroup selection implementation exists. Comparator self-comparison and baseline browser success do not prove equivalence of a proposed architecture.",
+    "requiredTests": [
+      "Every published SKU/price/availability/group/URL remains covered; preserve product IDs and feed bytes unless a separately approved migration changes links.",
+      "Human and crawler requests, including Sec-Fetch-Mode navigation differences, return consistent product semantics and HTTP status.",
+      "All five lanes, mobile, no-JS structured-data inspection, invalid/hidden/sold-out/AP exclusion, linked Engrained artwork and duplicate gallery identities.",
+      "Hydration produces no mismatch, preserves correct selection, and adds exact product/price/quantity to cart. Test back/forward, next/previous, theme/grid mode, refresh, campaign params and removed/unknown products.",
+      "Count analytics page/chapter/cart events using intercepted sinks without writing production analytics; maintain entry URL and attribution.",
+      "Runtime option: cache hit/miss, revision change, stale browser HTML, asset retention, source outage, corrupt/missing catalog and rollback; measure CPU and p50/p95 latency rather than assuming.",
+      "Static alternatives: final output canonical/schema/checkout audits remain mandatory; no shortcuts or stale fallback files."
+    ],
+    "stages": [
+      "Keep production and feed unchanged; record baseline hashes.",
+      "Build any proposed alternative only into an isolated output directory after its applicable approval gate.",
+      "Run offline semantic comparison and full browser/HTTP tests; fail on unexplained differences.",
+      "Review any canonical/URL decision separately from build performance.",
+      "Use a reversible fixed path allowlist for a runtime pilot, identical for humans/crawlers; retain all static files.",
+      "Only after approval and successful comparison remove redundant files or publish migrated feed links. Retain a complete same-catalog rollback artifact and hashed assets."
+    ]
+  },
+  "broaderBuildAudit": {
+    "recommendation": "First batch sitemap Git calls, index repeated registry lookups, narrow production globs, emit public-safe data before output writing, and unify all complete build entry points. These do not require changing Merchant URLs or serving architecture.",
+    "doNotCopyShortcut": "build:local:fast omits current generators/checks; build and build:fast are currently identical. A new faster pipeline must preserve every generator/audit and establish source/output provenance.",
+    "parallelism": "Current Astro 5 concurrency is asynchronous page concurrency, not multiple JS rendering threads. Node sees 32 logical CPUs and 96GB RAM; observed Astro peak ~3.4GB. Independent generator processes and offline transformation batches can use cores; benchmark bounded concurrency before raising it. Larger heap alone will not remove serial CPU/IO work.",
+    "adminAndExpeditions": "Preserve live admin data and save endpoints, Expedition no-publish freshness, working public photo URLs, and pricing Save -> build -> deploy."
+  },
+  "recommendation": "The single-static-document ProductGroup approach is technically viable and now the simplest architecture to investigate first, with explicit query URL versus preserved-path rewrite and canonical decisions. Build-time static transforms are a fallback if exact current per-URL response/canonical behavior must be retained. Runtime Cloudflare transformation is optional, higher-complexity, and not a compliance necessity. Keep the current known-working production implementation until a replacement passes the appropriate checks.",
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+      "supports": "All-variant single-page markup, selectable variant URLs, canonical policy and group identity."
+    },
+    {
+      "url": "https://support.google.com/merchants/answer/4752265?hl=en",
+      "supports": "Variant landing behavior and matching price/availability."
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers/static-assets/routing/worker-script/",
+      "supports": "Asset-first matching and Worker fallback."
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers/static-assets/binding/",
+      "supports": "Selective run_worker_first, version-specific ASSETS binding."
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers/static-assets/routing/static-site-generation/",
+      "supports": "Navigation/404 handling caveat."
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "supports": "Separate request and CPU pricing."
+    },
+    {
+      "url": "https://docs.netlify.com/manage/routing/redirects/rewrites-proxies/",
+      "supports": "Potential same-site static rewrite alternative."
+    }
+  ],
+  "servingInventory": {
+    "changes": "None.",
+    "publicPages": "Existing physical static HTML; no new Netlify render calls or Cloudflare renderer.",
+    "existingNetlifySsr": {
+      "changes": "None; no deploy, new functions, schedules, or cache-policy changes.",
+      "publicHtml": "Physical build-time files; zero Netlify function invocations for serving these files.",
+      "ssrPaths": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid",
+        "/api/cart/quote"
+      ],
+      "cartQuote": {
+        "route": "/api/cart/quote",
+        "cache": "no-store; TTL 0",
+        "invocations": "One Netlify invocation per request; daily request count not measured in this audit."
+      },
+      "adminLane": {
+        "tools": [
+          "GalleryDataSwapper",
+          "print certificate"
+        ],
+        "cache": "No explicit route-level cache policy in these source files; prior hosted Data Swapper verification recorded no-cache. Current hosted policy was not remeasured.",
+        "dailyBudget": "Standing approved admin exception. No complete measured daily total available from this profiling run; do not extrapolate partial historical samples."
+      },
+      "cloudflare": "No worker deployment, schedule, or invocation budget change."
+    },
+    "adminDailyBudget": "Standing approved admin lane retained. No complete measured daily invocation total was obtained in this investigation; no extrapolation from short samples.",
+    "cloudflareDailyBudget": "No new production invocations from an alternate renderer; illustrative future workload above is not actual measured usage."
+  }
+}

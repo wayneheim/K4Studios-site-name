@@ -1,7 +1,9 @@
 export function getContentReviewState(entry) {
+  const isOim = entry?.classification === "oim";
   return {
-    isOim: entry?.classification === "oim",
-    isScout: entry?.classification === "scout" || entry?.scout === true,
+    isOim,
+    // OIM means Wayne wrote all copy, including on older combined records.
+    isScout: !isOim && (entry?.classification === "scout" || entry?.scout === true),
   };
 }
 
@@ -32,13 +34,8 @@ export function getManualCopyPatch(changedFields) {
 }
 
 export function toggleContentReview(entry, source) {
-  let { isOim, isScout } = getContentReviewState(entry);
-  if (source === "oim") isOim = !isOim;
-  if (source === "scout") isScout = !isScout;
-
-  // Keep the existing registry classifications compatible with older records.
-  return {
-    classification: isOim ? "oim" : isScout ? "scout" : null,
-    ...(isOim && isScout ? { scout: true } : {}),
-  };
+  const { isOim, isScout } = getContentReviewState(entry);
+  if (source === "oim") return { classification: isOim ? null : "oim" };
+  if (source === "scout") return { classification: isScout ? null : "scout" };
+  return { classification: isOim ? "oim" : isScout ? "scout" : null };
 }

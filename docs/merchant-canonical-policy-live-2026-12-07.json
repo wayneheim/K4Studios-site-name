@@ -1,0 +1,177 @@
+{
+  "checkedAt": "2026-12-07T16:34:44.411Z",
+  "purpose": "Read-only five-lane canonical and User-Agent comparison; no feed or serving changes",
+  "limitation": "User-Agent strings only; crawler requests do not assert verified Googlebot identity. Ten requests are not a latency distribution.",
+  "rows": [
+    {
+      "lane": "foundation",
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-11x14-lustre",
+      "selfCanonical": true,
+      "sameBodyAcrossUserAgents": false,
+      "responses": [
+        {
+          "client": "human",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-11x14-lustre",
+          "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-11x14-lustre",
+          "cacheControl": "public,max-age=3600,must-revalidate",
+          "cdnCacheControl": null,
+          "cfCacheStatus": "DYNAMIC",
+          "age": "0",
+          "bytes": 68792,
+          "sha256": "27fdb2218936ae3ade313a7ed6e2ac7380ae7248b332abaa39f420910fffb667",
+          "elapsedMs": 595.5005
+        },
+        {
+          "client": "crawler",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-11x14-lustre",
+          "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/foundation-11x14-lustre",
+          "cacheControl": "public,max-age=3600,must-revalidate",
+          "cdnCacheControl": null,
+          "cfCacheStatus": "DYNAMIC",
+          "age": "0",
+          "bytes": 68792,
+          "sha256": "a3aba9064af32053008fcf9822022b863af4dc572bb865713b52000ca476efc1",
+          "elapsedMs": 115.74039999999991
+        }
+      ]
+    },
+    {
+      "lane": "sketch",
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/sketch-5x7-pearl",
+      "selfCanonical": true,
+      "sameBodyAcrossUserAgents": false,
+      "responses": [
+        {
+          "client": "human",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/sketch-5x7-pearl",
+          "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/sketch-5x7-pearl",
+          "cacheControl": "public,max-age=3600,must-revalidate",
+          "cdnCacheControl": null,
+          "cfCacheStatus": "DYNAMIC",
+          "age": "0",
+          "bytes": 69530,
+          "sha256": "a30e6db685c35215a20dee4487c91d0824841cd40d64c11d991e8d337410fefc",
+          "elapsedMs": 263.62389999999994
+        },
+        {
+          "client": "crawler",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/sketch-5x7-pearl",
+          "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/i-22hf958/print/sketch-5x7-pearl",
+          "cacheControl": "public,max-age=3600,must-revalidate",
+          "cdnCacheControl": null,
+          "cfCacheStatus": "DYNAMIC",
+          "age": "1",
+          "bytes": 69530,
+          "sha256": "baa77efce4f503e5cf929b40b992dcce66910099b8ea2288cf101a579f868f65",
+          "elapsedMs": 103.82619999999986
+        }
+      ]
+    },
+    {
+      "lane": "chronicle",
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7/print/chronicle-11x17-cotton-rag",
+      "selfCanonical": true,
+      "sameBodyAcrossUserAgents": false,
+      "responses": [
+        {
+          "client": "human",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7/print/chronicle-11x17-cotton-rag",
+          "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7/print/chronicle-11x17-cotton-rag",
+          "cacheControl": "public,max-age=3600,must-revalidate",
+          "cdnCacheControl": null,
+          "cfCacheStatus": "DYNAMIC",
+          "age": "0",
+          "bytes": 69510,
+          "sha256": "37e5896b2cbf52057a2212f4dbf94a193c53f91970280fe94145361bc7578f0b",
+          "elapsedMs": 249.3225
+        },
+        {
+          "client": "crawler",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7/print/chronicle-11x17-cotton-rag",
+          "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-2D49wp7/print/chronicle-11x17-cotton-rag",
+          "cacheControl": "public,max-age=3600,must-revalidate",
+          "cdnCacheControl": null,
+          "cfCacheStatus": "DYNAMIC",
+          "age": "0",
+          "bytes": 69510,
+          "sha256": "d841d3e12b43a82530045cf951ff35f5dfb9b33287e50de72b0241d261f9a00c",
+          "elapsedMs": 79.26240000000007
+        }
+      ]
+    },
+    {
+      "lane": "legend",
+      "route": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/legend-30x40-cotton-rag",
+      "selfCanonical": true,
+      "sameBodyAcrossUserAgents": false,
+      "responses": [
+        {
+          "client": "human",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/legend-30x40-cotton-rag",
+          "canonical": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/legend-30x40-cotton-rag",
+          "cacheControl": "public,max-age=3600,must-revalidate",
+          "cdnCacheControl": null,
+          "cfCacheStatus": "DYNAMIC",
+          "age": "0",
+          "bytes": 73227,
+          "sha256": "aca68f5ca999f7d0eb7e376a7fb4934b6d56e5c7e6f11f6f0a288aad7b803012",
+          "elapsedMs": 323.5263
+        },
+        {
+          "client": "crawler",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/legend-30x40-cotton-rag",
+          "canonical": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/i-3R8rc7C/print/legend-30x40-cotton-rag",
+          "cacheControl": "public,max-age=3600,must-revalidate",
+          "cdnCacheControl": null,
+          "cfCacheStatus": "DYNAMIC",
+          "age": "0",
+          "bytes": 73227,
+          "sha256": "a636e4830ad02a6e1284b24b706f23d19e022e68cc95b642c0d90ec7411929bd",
+          "elapsedMs": 118.37890000000016
+        }
+      ]
+    },
+    {
+      "lane": "engrained",
+      "route": "/Other/K4-Select-Series/Engrained/Engrained-Series/i-4cdDwZt/print/engrained-i-4cdDwZt",
+      "selfCanonical": true,
+      "sameBodyAcrossUserAgents": false,
+      "responses": [
+        {
+          "client": "human",
+          "status": 200,
+          "url": "https://www.k4studios.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-4cdDwZt/print/engrained-i-4cdDwZt",
+          "canonical": "https://www.k4studios.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-4cdDwZt/print/engrained-i-4cdDwZt",
+          "cacheControl": "public,max-age=3600,must-revalidate",
+          "cdnCacheControl": null,
+          "cfCacheStatus": "DYNAMIC",
+          "age": "2",
+          "bytes": 76881,
+          "sha256": "03119e7e5f91701f5f20b49ab4a1a3201a664557462fb4233b1a92902f0a88e3",
+          "elapsedMs": 276.20870000000014
+        },
+        {
+          "client": "crawler",
+          "status": 200,
+          "url": "https://www.k4studios.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-4cdDwZt/print/engrained-i-4cdDwZt",
+          "canonical": "https://www.k4studios.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-4cdDwZt/print/engrained-i-4cdDwZt",
+          "cacheControl": "public,max-age=3600,must-revalidate",
+          "cdnCacheControl": null,
+          "cfCacheStatus": "DYNAMIC",
+          "age": "0",
+          "bytes": 76881,
+          "sha256": "8a5c198f4ef2376407b4134b42e40705bda6fff373589c0c94be1131287247fd",
+          "elapsedMs": 84.47130000000016
+        }
+      ]
+    }
+  ]
+}

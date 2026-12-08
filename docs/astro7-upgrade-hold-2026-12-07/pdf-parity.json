@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-07T21:58:32.590Z",
+  "passed": true,
+  "baselineReference": "8097e8797844e899817c4a7fb2017d42d67e2a6c",
+  "rows": {
+    "baseline24": {
+      "node": "v24.11.0",
+      "characters": 46508,
+      "sha256": "41d2801a1693e7725242bbd8a27deda9a8a26f0f8a5acef49ddf4b57a5f2e357"
+    },
+    "baseline22": {
+      "node": "v22.23.5",
+      "characters": 46567,
+      "sha256": "a17f80e814219474463257d4c350eb9665fd17700250b91244802d903beb4186"
+    },
+    "corrected24": {
+      "node": "v24.11.0",
+      "characters": 46508,
+      "sha256": "41d2801a1693e7725242bbd8a27deda9a8a26f0f8a5acef49ddf4b57a5f2e357"
+    },
+    "corrected22": {
+      "node": "v22.23.5",
+      "characters": 46508,
+      "sha256": "41d2801a1693e7725242bbd8a27deda9a8a26f0f8a5acef49ddf4b57a5f2e357"
+    }
+  },
+  "method": "Extract the complete real PDF through the actual Astro page functions, transpiled without the surrounding template. Exact SHA-256 text comparison across two Node executables.",
+  "servingChanged": false,
+  "deployed": false
+}

@@ -6699,6 +6699,2736 @@ export const galleryDataMap   = {
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
       ]
+    },
+    {
+      "id": "i-Dw9TGRH",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/0/LcskHRPN5NhLmgf7dr3pr5FVGxQR5GTLxmZB23P2h/S/_HF24220-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/0/LWBNw4Njsv5gqrJjKHbstPKJ82NrFhmTDzf5Jsw7X/M/_HF24220-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/0/KwV4LWs32Sk2n5VFPKjSSmDjJFmGRPgbnbR3zdSdt/L/_HF24220-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/0/LdLvZxzNpNchs2H7sK3w7wQd9WJDgVXPNmrv9hsXc/XL/_HF24220-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/0/LcskHRPN5NhLmgf7dr3pr5FVGxQR5GTLxmZB23P2h/S/_HF24220-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Bg5KWtk",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Bg5KWtk/0/Lq5FSqRr8jz3m3DPMV9WQhTp7KVv4wfSkLvWjg67V/S/_HF23938-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Bg5KWtk/0/Kd6jnrQHzGTnqC7ZWSRSw9GjWsPmnQQdXQgSFZJcH/M/_HF23938-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Bg5KWtk/0/KM4qPGLFMXxDqnnHbghqWRPbDDxvq2jq86q3JVP7G/L/_HF23938-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Bg5KWtk/0/LqNVQqzJ8MWs9SvLSTdwJSTs76xLPgJVTwQJnCH9m/XL/_HF23938-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Bg5KWtk/0/Lq5FSqRr8jz3m3DPMV9WQhTp7KVv4wfSkLvWjg67V/S/_HF23938-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-mxtsPmq",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mxtsPmq/0/LrdQP3wMKq2T6vbRcXqGp5xqPWNhXM7RXCtLmxSMK/S/_HF23573-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mxtsPmq/0/NJBSBwHbG9d2vvvfGWqT386LmQCqfCJZGbqsNz4tt/M/_HF23573-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mxtsPmq/0/NLqBvJ8Tk72nGqChVRNWHfbzXJJsftwPwrN7Hdf9B/L/_HF23573-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mxtsPmq/0/NGnLsmr7xg2dZCJrRT9P6mcKWpspCcwfqDNrT7XrB/XL/_HF23573-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mxtsPmq/0/LrdQP3wMKq2T6vbRcXqGp5xqPWNhXM7RXCtLmxSMK/S/_HF23573-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-TPbKRCS",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPbKRCS/0/K8LW9MkMCZXR3Q3QrkKDQvVtSNTGKTgZ7t3qHsp4m/S/_WHO3965-Edit-Edit-Edit-2-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPbKRCS/0/LcBsGhxHjJnWvfqGFR2pGw9KnmhCSSQWkZSG9CcwX/M/_WHO3965-Edit-Edit-Edit-2-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPbKRCS/0/L87FPT8k4PZRGMWmB8rFLhL5ZwFbMm9QqN4p3HCtr/L/_WHO3965-Edit-Edit-Edit-2-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPbKRCS/0/Mrfv9fBTR2jC3DFQ497FmnwJwwQBm4ZTKnjJhGR3P/XL/_WHO3965-Edit-Edit-Edit-2-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPbKRCS/0/K8LW9MkMCZXR3Q3QrkKDQvVtSNTGKTgZ7t3qHsp4m/S/_WHO3965-Edit-Edit-Edit-2-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-2cQVpgH",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2cQVpgH/0/KVFsFdQf7jTs6xpBZMCRQwzV4LDdBfBRdjrK7QLpw/S/_HF26973-Edit-2-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2cQVpgH/0/KNTkbNZmkMHd7r8JHVrVJrQFBShM8WB4XKcXJRpX3/M/_HF26973-Edit-2-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2cQVpgH/0/LhFZ3hzXsn7kTCTjz6fZktW5GzZTwb8ppN35hKZqC/L/_HF26973-Edit-2-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2cQVpgH/0/LJc2h8jdgLF7brfXxBbJggJSJvVF3Jc6jFcXpJTcT/XL/_HF26973-Edit-2-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2cQVpgH/0/KVFsFdQf7jTs6xpBZMCRQwzV4LDdBfBRdjrK7QLpw/S/_HF26973-Edit-2-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-HFtT4Q6",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HFtT4Q6/0/K8D3kQ4VCnQQRrk8vBzpV4Z63Nk9W7r7s8rHbxwSw/S/_WHO1258-Edit-2-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HFtT4Q6/0/Mkp3whMffDBHQhGTktxkkmL8DdcNqgVqfFLJDfnZf/M/_WHO1258-Edit-2-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HFtT4Q6/0/MFjK83XmTVhXxRLLrz5kp3rgVFt9c6K2rHnL4h4WD/L/_WHO1258-Edit-2-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HFtT4Q6/0/NVg3cX9c6vDmWHNvmgmXDNVWdJRVdPDjTRBH7cbZK/XL/_WHO1258-Edit-2-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HFtT4Q6/0/K8D3kQ4VCnQQRrk8vBzpV4Z63Nk9W7r7s8rHbxwSw/S/_WHO1258-Edit-2-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-mvWmnkT",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mvWmnkT/0/Ljw8Lp957kp4BSRGqvrXK9fr2drPGQ4t9R2sK6LtP/S/_WHO2615-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mvWmnkT/0/K3L6sc7rVxVd73Qckwn9zj62hQK2MKVQgDH3gjzCH/M/_WHO2615-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mvWmnkT/0/KPxjdTv7fSrQdrkWbfgVkT7rjTrV8rGrjQ8pcgjKt/L/_WHO2615-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mvWmnkT/0/MLrZ5LhLwrTcD9mXzMW8K43cv9WZ9Bd8m2zNVcNfC/XL/_WHO2615-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mvWmnkT/0/Ljw8Lp957kp4BSRGqvrXK9fr2drPGQ4t9R2sK6LtP/S/_WHO2615-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-J7ZSksr",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-J7ZSksr/0/Lq4nQT8r8h42w8jp6vB4knQbsL7Vg39CPtJBpn5NW/S/_HF25771-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-J7ZSksr/0/KjhxV9hPqHfTbQLv4Fb3M97TbBFxGrfm7gsDSxWPH/M/_HF25771-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-J7ZSksr/0/L7ngLfWZ9szKWgLDwQZCTQPzmsPKHxpLQTmc9LRHH/L/_HF25771-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-J7ZSksr/0/MN8WxPZZThMQx2MQV9hpNd4qdmShHRT6KRmRP2NVP/XL/_HF25771-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-J7ZSksr/0/Lq4nQT8r8h42w8jp6vB4knQbsL7Vg39CPtJBpn5NW/S/_HF25771-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-P3zKJrZ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P3zKJrZ/2/KTPWXqKVmZsSQtpdhpdK9jP2DwQLbQSC2rsG65NNN/S/_WHO3611-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P3zKJrZ/2/NKpx2D7WttBrJmtNdFBcmKPpn9Nbdv4pQmWJcBCvm/M/_WHO3611-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P3zKJrZ/2/Mkj8BbxwVmv5K5fqKzZmkBmmZrd6P59p6vHRNwjVn/L/_WHO3611-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P3zKJrZ/2/MffPWbpVFb3L9znFhPLWF8zzDLBV8ggvvFWbwsbsK/XL/_WHO3611-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P3zKJrZ/2/KTPWXqKVmZsSQtpdhpdK9jP2DwQLbQSC2rsG65NNN/S/_WHO3611-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-hnzVv7N",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hnzVv7N/2/LNDxFDSxhZ9VWVmnKwDFrjLHKnhwD44sFtF438DxH/S/_HF24032-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hnzVv7N/2/NBgcbJNQrgBQ4FLNNhbQ74wt2rBNHSqDBhVtKPCPc/M/_HF24032-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hnzVv7N/2/LHQ38xWFmPMtX9qNSHDqVfsTHWZcTsNDrQwnQ6VZw/L/_HF24032-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hnzVv7N/2/NC3zfPc8Fg9GQ37PdK8bwnz48J2CDjN4gLmkrpZrr/XL/_HF24032-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hnzVv7N/2/LNDxFDSxhZ9VWVmnKwDFrjLHKnhwD44sFtF438DxH/S/_HF24032-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-tWpm3PW",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tWpm3PW/0/KSwGwxJZ4R6BG5Nhc224bSJjJnJwPHdfcLhx9H9fw/S/_HF23370-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tWpm3PW/0/LmzgBgJB8xB2BRGsQZ3tqv8nrDftLV8mmvC3Tgfd6/M/_HF23370-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tWpm3PW/0/MkzwnBGvck6BPPVHn34sZC8XWJj53jXhnnX6ct6VG/L/_HF23370-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tWpm3PW/0/K4CGBjwVd4gMPPWdhHgjvN22N6d5gWBbjWzLPHNc4/XL/_HF23370-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tWpm3PW/0/KSwGwxJZ4R6BG5Nhc224bSJjJnJwPHdfcLhx9H9fw/S/_HF23370-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-5wzbMt4",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/NC2qRhnJXGSXV5ksJF3cgzhdfkR8VDWj796fLZ25d/S/_HF22669-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/LZkNB5QF8Vrfpcrtt2ZhSkKCTwrsX7Kb2JJQHp53s/M/_HF22669-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/LdTvHWB4q6VXQDKjNLZJn9dsrgjsVphfWgkbCrdj2/L/_HF22669-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/NN4PtVrz4kHKvCnsFtTSXVnGTDgznLVtQFRpV5Hpc/XL/_HF22669-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/NC2qRhnJXGSXV5ksJF3cgzhdfkR8VDWj796fLZ25d/S/_HF22669-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-NMrtBSG",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NMrtBSG/1/NFhXNsMrxp2NLNhdj5QkV8FdWP8R2mV6vp6k6WsCX/S/_HF21305-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NMrtBSG/1/KssJsCGhGQM9Ppb96mnHK8Fggt8XHMM9M4b73c8nn/M/_HF21305-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NMrtBSG/1/Lv9N3SmgDRwJq8hNLjcTnGRx9QpgwGbnChT6CVQK8/L/_HF21305-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NMrtBSG/1/LP9ZHn6xmNXQtSBCZJbzM56KDKTbj2bD8Gj3VKb9D/XL/_HF21305-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NMrtBSG/1/NFhXNsMrxp2NLNhdj5QkV8FdWP8R2mV6vp6k6WsCX/S/_HF21305-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-57W5f2r",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-57W5f2r/0/MKM997nXdRpDbfL7TRQsGWWnk525NG3WvSWDgbsTZ/S/_HF20806-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-57W5f2r/0/LHz8Jm5qP6kx3WfCNN9V9x8khdKVZHJjd8MnrSTn5/M/_HF20806-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-57W5f2r/0/M6Rnf5b9QmRZvNNf3hgCHhqMgvVSnmMn4cd2Nrsmk/L/_HF20806-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-57W5f2r/0/Mbw52CXLkQKx5Bmj7pP5brV9BzjxHXPQvskdJvpx4/XL/_HF20806-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-57W5f2r/0/MKM997nXdRpDbfL7TRQsGWWnk525NG3WvSWDgbsTZ/S/_HF20806-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-KQz8wWh",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KQz8wWh/2/LXPNKRH9J3MPqTM5whr3PPcVg3jc5VcsjZ4DtDrCX/S/_HF20518-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KQz8wWh/2/Mz4Nrnhkr5c2VC83pJZ59fFHBzctBfN83xW3hQcnV/M/_HF20518-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KQz8wWh/2/L5vMXcWM6zpd5nMM4HsJBBXNSmV6ZTqNWwGTpMn8D/L/_HF20518-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KQz8wWh/2/Ngpw9TR7SZgBbqmsBknJRJVT4rxw6K9QPMBd4Tfg4/XL/_HF20518-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KQz8wWh/2/LXPNKRH9J3MPqTM5whr3PPcVg3jc5VcsjZ4DtDrCX/S/_HF20518-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-ddzwbnX",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ddzwbnX/0/LLRrrGF3Bmv765NnMFM2sDcGbNTN7dBWNXhTvDkhk/S/_WHO1301-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ddzwbnX/0/MtrJtkQFXMbPSDJBxJcQ3f4jgvMsXC3mb3Qwr53Lm/M/_WHO1301-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ddzwbnX/0/MR9b4rSjCz2JGNRTCQC7ZvFCtwtTbccvtQKgJ63Tv/L/_WHO1301-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ddzwbnX/0/LCBxB7H3bSRw9qwgzPcFXdsDQ9z9TrdjdcPQMB3Qx/XL/_WHO1301-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ddzwbnX/0/LLRrrGF3Bmv765NnMFM2sDcGbNTN7dBWNXhTvDkhk/S/_WHO1301-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Fq42GPr",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Fq42GPr/0/MhdDvhDjc9DcQ5wSKg7NzDMC5dSZjCnSTBbFhXv8Z/S/_WHO0462-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Fq42GPr/0/Mw62TxkZvPqv359qXXXN2DLQjDHQ26ZxxDZCkKGj9/M/_WHO0462-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Fq42GPr/0/MZH9nq49B6h938FsZZCGKwSfjWstVMHSFLw96sDk2/L/_WHO0462-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Fq42GPr/0/M7QkzVD5LX76kQ8fdV328L6R3qSQP2HD9wRBkbgrz/XL/_WHO0462-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Fq42GPr/0/MhdDvhDjc9DcQ5wSKg7NzDMC5dSZjCnSTBbFhXv8Z/S/_WHO0462-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-bg7f3fb",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bg7f3fb/0/LLbxP3Zmd3zTtPtJDZNnvwQLCxqdrmZ5jvgPXwLT7/S/_WHO0025-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bg7f3fb/0/NhwKS7c23XjCb8dtm4dPFK27qHrW9RQsNZ76HqfNP/M/_WHO0025-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bg7f3fb/0/M9T69bHsvzP8GFVv3FT4gpS4zCM9JrGmnMqtgGScR/L/_WHO0025-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bg7f3fb/0/Mr6KkTkzNxc2kHxjvF2wMv3vTmMXQqwHNjTwC4B3J/XL/_WHO0025-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bg7f3fb/0/LLbxP3Zmd3zTtPtJDZNnvwQLCxqdrmZ5jvgPXwLT7/S/_WHO0025-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-wqPFcvt",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/MDGX2r8G4zPrnVn2T3sXsfZL5xLr7bJh7J5zGWggz/S/_WHO3901-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/MjbQvH9LgmZnnvNsgtnL4sSGr9CX7hrvtt37s8zqZ/M/_WHO3901-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/LJd8R3VXqpcKN7K2GtGN8FsVNVB9NxmrhzXh73WCK/L/_WHO3901-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/KMhpHSZqkZL4wWdvkX7VKBFnBLCWsTvVLrRLCgkPL/XL/_WHO3901-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/MDGX2r8G4zPrnVn2T3sXsfZL5xLr7bJh7J5zGWggz/S/_WHO3901-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-27bzZJ8",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-27bzZJ8/0/KVXwkKtr5LMfJJCDHSppPcgRTNcN5VSpt3ZbLTwhn/S/_HF28989-Edit-Edit-3-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-27bzZJ8/0/M9f5Hc7hvnLLpdRCGncDHftc4L9RM6ChX55qGvmJR/M/_HF28989-Edit-Edit-3-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-27bzZJ8/0/Kj92rmvS5PJVc4vjVL3jWP8jfMcz2gJcS9dbj62Zz/L/_HF28989-Edit-Edit-3-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-27bzZJ8/0/LTGCjmf2HPpQWfP78QPWRGvvw4M56ZSKSwmfRqsx8/XL/_HF28989-Edit-Edit-3-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-27bzZJ8/0/KVXwkKtr5LMfJJCDHSppPcgRTNcN5VSpt3ZbLTwhn/S/_HF28989-Edit-Edit-3-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-SzT7KTB",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SzT7KTB/0/M3tR9rSJctWxKQf7mJQMJVgmxPpFDsKm9MDMVNcWt/S/_HF28654-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SzT7KTB/0/K5pgf4x2WNnzqMG86LgcDXQWHvRfjkZtpbHz3cgL6/M/_HF28654-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SzT7KTB/0/L222FkXQpzssVZMKK2gLtZFMWbBnpjVfz8b6PG658/L/_HF28654-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SzT7KTB/0/MfDbvPd69Qn8HFDKZ6Fxbqgj3jwK6NVNR2kzsTJf4/XL/_HF28654-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SzT7KTB/0/M3tR9rSJctWxKQf7mJQMJVgmxPpFDsKm9MDMVNcWt/S/_HF28654-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-zwnJdVs",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zwnJdVs/0/NG5M86H4x47kNzQJjZsGF8tcWj7bqx62XD4d54w9j/S/_HF27867-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zwnJdVs/0/MRnN742Fnj6vQnZQ9DwJbTSwbCrJbRjFcpLFSD386/M/_HF27867-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zwnJdVs/0/MDGC9cgtJd33whV3Khf42P9R2c5LkvxF3DsRCDQpm/L/_HF27867-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zwnJdVs/0/MLW3z6WrhcVQTDF7bC5KHNdDMGzNv8JqQkscBTDPw/XL/_HF27867-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zwnJdVs/0/NG5M86H4x47kNzQJjZsGF8tcWj7bqx62XD4d54w9j/S/_HF27867-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-zd65q94",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zd65q94/0/KT9PtJjrGQPhjdzhPdQvv3vkLmLt9QzH7bKwBzCWS/S/_HF24744-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zd65q94/0/Ms3x9XTW2fDsLGvskZtQ3GXwXLZRLJFfDVtK5bRWb/M/_HF24744-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zd65q94/0/NSKqVXK7nx6xSS4ZJKHjzHhnjn4t9XkSdG3j4pdjT/L/_HF24744-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zd65q94/0/KdzN2CvHH7RBNWBFzksfjGGcmx4pkCr3LTc2RXBD4/XL/_HF24744-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zd65q94/0/KT9PtJjrGQPhjdzhPdQvv3vkLmLt9QzH7bKwBzCWS/S/_HF24744-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-SDjNXTK",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SDjNXTK/0/KqbtqV8X8TWbtkQ2RGRctv4cPCgqFswSH4xGgVJL8/S/_WHO0978-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SDjNXTK/0/KDrhCk8KFdCXWVXktP5sQCs8NDC3kGZcMfZrrZJkk/M/_WHO0978-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SDjNXTK/0/LQ88vQ5hxFfC83SHgVz9kjtkLHvKBc7dszt7ZsMB5/L/_WHO0978-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SDjNXTK/0/KLpWC5MvNVPJvnscLPhh9TbdnpFN9PCGWxnqMZdH7/XL/_WHO0978-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SDjNXTK/0/KqbtqV8X8TWbtkQ2RGRctv4cPCgqFswSH4xGgVJL8/S/_WHO0978-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-CxHhsBx",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CxHhsBx/0/KpLjJQ7rg94gxhVQQJJc9wKd4kGRDQFbMCQLxgS98/S/_WHO4073-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CxHhsBx/0/M9V3TcLBTnhBn47Qfch9554hcmDpHD4FRB2FmnnDN/M/_WHO4073-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CxHhsBx/0/MgBx6RNJt6vK5ZKnQDH4hBhn5drBGj2q6Ff3bHjQM/L/_WHO4073-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CxHhsBx/0/KspLpb59m7FdgpKfqVbXWNsgrNxWXXhh8kQb5fzcs/XL/_WHO4073-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CxHhsBx/0/KpLjJQ7rg94gxhVQQJJc9wKd4kGRDQFbMCQLxgS98/S/_WHO4073-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Z3S4JfF",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z3S4JfF/0/LkxJVMrPGWd5WSXdrvz4K2dGW2GCv8zjVHPcP7xqr/S/_WHO3758-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z3S4JfF/0/M43CFKMS5Lx988skh8tvm57XQncN9PR2SHnC33PCg/M/_WHO3758-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z3S4JfF/0/KnMT9P9zQ3D28QfdRjq7g6qN9LvNcvQ5wBDbCFBcZ/L/_WHO3758-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z3S4JfF/0/Ms5g2tPRCJJL3HfLN4p8VwxmPRKjkRz34zHPBrVV3/XL/_WHO3758-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z3S4JfF/0/LkxJVMrPGWd5WSXdrvz4K2dGW2GCv8zjVHPcP7xqr/S/_WHO3758-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-P9gxXrV",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P9gxXrV/0/Ng7BfjWq7JnNch2Zr7fc4KzMpQtfP8QzS5q8s7k44/S/_WHO3055-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P9gxXrV/0/NDsbjbfJqTqBtq9DBLFzzm7bvKT48Jwdfx2z7GzNN/M/_WHO3055-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P9gxXrV/0/NWqzWmkW5XRFBkgBf7pSbSzFmW2sTtGR64Hqm42QH/L/_WHO3055-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P9gxXrV/0/MdNdVznGdZWFjGNmX69mBDXdMV4m96CDhW6CDCvjd/XL/_WHO3055-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P9gxXrV/0/Ng7BfjWq7JnNch2Zr7fc4KzMpQtfP8QzS5q8s7k44/S/_WHO3055-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-HqGGCkJ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HqGGCkJ/0/LCJNDNNcMXnBcgvWgph9bnNLT8nmz5rmpGjmd8cXf/S/_HF20795-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HqGGCkJ/0/LHvghvCttHHg5TB3tr9ThV4xz974KrkKM5Gn9hFgG/M/_HF20795-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HqGGCkJ/0/Mq8VLGJ7862CVx7gGPJ8LzXF6rMZntCDDnzfJwCBz/L/_HF20795-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HqGGCkJ/0/LFXfzJWfV69k8GQCBKpRPP37VS2BTMJMWjrm792d5/XL/_HF20795-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HqGGCkJ/0/LCJNDNNcMXnBcgvWgph9bnNLT8nmz5rmpGjmd8cXf/S/_HF20795-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-DctTrNG",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/0/LSqSS8RxD97g86jNf7tC3bMdtpSbtFG6gBbzQZb4n/S/_HF20644-Edit_2-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/0/L4MKPSSsH7JCkCbnPGLkNpr38bD55VW8SQ7jJvCGn/M/_HF20644-Edit_2-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/0/KwdGJgRzg73XZx39xRp3LSLtvDZH67PTMKhLMvvdk/L/_HF20644-Edit_2-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/0/LRnv5Q3bSWWHfXGrkQbpmQcgXKVstjddgSZBgFzZb/XL/_HF20644-Edit_2-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/0/LSqSS8RxD97g86jNf7tC3bMdtpSbtFG6gBbzQZb4n/S/_HF20644-Edit_2-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-sCTcLkz",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-sCTcLkz/0/KL5nfxVPLfmW7TgvjMzTvN74WmJXW9JzGgJRzvwLB/S/_WHO3630-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-sCTcLkz/0/MGLq6f5XpMZwMbMJ4znfXsrLz3LDvbXhRzRQTJNK4/M/_WHO3630-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-sCTcLkz/0/KWRj9GXPWzgXNtvjH7BKjKFXDLnvsht5H2Zv3LrQJ/L/_WHO3630-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-sCTcLkz/0/MTQrmCB3GZq77s8B8RW3TTzMTccZLCJDKPMnSCDWN/XL/_WHO3630-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-sCTcLkz/0/KL5nfxVPLfmW7TgvjMzTvN74WmJXW9JzGgJRzvwLB/S/_WHO3630-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-26JfdBG",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-26JfdBG/2/LVxjC58smpBKDxqZHGw3fb7NBDWxBb8gqFMhZHJNH/S/_HF28700-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-26JfdBG/2/Kx6cGwGbtwCNDLXqh56rn8hzCzQt2tBdxxx6Kh9FL/M/_HF28700-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-26JfdBG/2/MPr6Rsjf3mpF6BQ7nbv9mLVGjkshzQMZVtnTWRM98/L/_HF28700-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-26JfdBG/2/LzC4MnFPGCpmXC8D5xfCMgtzXzRx2Q8DTHL9Jfq8B/XL/_HF28700-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-26JfdBG/2/LVxjC58smpBKDxqZHGw3fb7NBDWxBb8gqFMhZHJNH/S/_HF28700-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-8Rhbq5s",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8Rhbq5s/1/LchnhxQtg8GK3L55ZfF37Hx2K7r2J7JCp4QsFT5hX/S/_HF26158-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8Rhbq5s/1/Lg4CsGRCr28BmT9bHbTC4sZGMf7w9nKrWjJjtC58R/M/_HF26158-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8Rhbq5s/1/KZNHJ3kGXwR63VQfgB38ckSX97mBt4phM55Hk6nT6/L/_HF26158-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8Rhbq5s/1/NMMDzb7W9XT3wGkJ5qVX4vdW2QHZjsdddVdLkn6tx/XL/_HF26158-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8Rhbq5s/1/LchnhxQtg8GK3L55ZfF37Hx2K7r2J7JCp4QsFT5hX/S/_HF26158-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-NHRmfkr",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NHRmfkr/0/KWt7WHwdj8kqzcjChcfrT7vxj77bJSBPszfjgW44B/S/_WHO0999-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NHRmfkr/0/NN54st49wFWcL4W5Ddn2tx9xRBmtpffHrz2KqPKhX/M/_WHO0999-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NHRmfkr/0/MV8pVGXZXdgv3GT5NFcLkWNDvSNZ6SFwpGLpTDVCH/L/_WHO0999-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NHRmfkr/0/MLDMvCRhmgJKkNtRMhxhKDMF956Qh7HKbfjzDsmCF/XL/_WHO0999-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NHRmfkr/0/KWt7WHwdj8kqzcjChcfrT7vxj77bJSBPszfjgW44B/S/_WHO0999-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-rt4hFzL",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rt4hFzL/1/LKPN46h8DPFbmHXMH2Qgz5GtqRZ86rZHthcn7WVdR/S/_WHO1774-Edit-2-Edit-Edit-2-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rt4hFzL/1/MsjzfqVKvjXr9ksqh53LFtvCShMnMhdQFn6NZTBRT/M/_WHO1774-Edit-2-Edit-Edit-2-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rt4hFzL/1/Kvb5d4pBp2LxwGvFkb4F7Gv9NGFL3MbQdrkVfQN7g/L/_WHO1774-Edit-2-Edit-Edit-2-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rt4hFzL/1/MF9J9bkpTQcs5hV6B7fhP39tzRkKGRHtNThWMLQHp/XL/_WHO1774-Edit-2-Edit-Edit-2-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rt4hFzL/1/LKPN46h8DPFbmHXMH2Qgz5GtqRZ86rZHthcn7WVdR/S/_WHO1774-Edit-2-Edit-Edit-2-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-gvw9fpG",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gvw9fpG/0/LpmVS6k3Mcdj7vshGhmQcMsCMdZ9QBL3TD7VpN6gb/S/_HF25362-Edit-2-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gvw9fpG/0/LnbSSCksxfTXJHM3msrVF6sCTZcJTbh76NnTRXk99/M/_HF25362-Edit-2-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gvw9fpG/0/NSp8BQktgwTTLBNNhKWTZPWwR3CmN57qR7drtTLsg/L/_HF25362-Edit-2-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gvw9fpG/0/Nf2s5GpTCVWC8Js7NZgnF8xL52rXWB3783BkNx4t6/XL/_HF25362-Edit-2-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gvw9fpG/0/LpmVS6k3Mcdj7vshGhmQcMsCMdZ9QBL3TD7VpN6gb/S/_HF25362-Edit-2-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-LqQvxKs",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LqQvxKs/0/MqrMGZ2Ch8qs8jxmkWpTzC5m4v8w43tfzsvML3JN7/S/_HF20984-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LqQvxKs/0/LjNSGqh2BDqLXd5WX7Mcwhh5MkDw6jWdtV2XVK9x4/M/_HF20984-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LqQvxKs/0/L6cfjxRLSMB9F7Bz3M2ZJpwZMZpTRwZvhC5jPQ2sF/L/_HF20984-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LqQvxKs/0/LKNqBHBw6cWQCXJW3Gnmhx54HZPLxzCZMqW5GJG62/XL/_HF20984-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LqQvxKs/0/MqrMGZ2Ch8qs8jxmkWpTzC5m4v8w43tfzsvML3JN7/S/_HF20984-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-b3wKqDw",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b3wKqDw/0/LkhMFqsjnFdLWktWKtvfqPd83kN9gzrmJJS8wwddV/S/_HF29818-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b3wKqDw/0/Kmc579V4mR36w5DwWBj9c2G9XWJV5wCrKmdbFqrDn/M/_HF29818-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b3wKqDw/0/KWBd9xw9R2vzWN3LXSGF49PQkw5wTnsrLzXwhzFNK/L/_HF29818-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b3wKqDw/0/LgvPHLh59KRGDVxftTpwLpw3XngLThmNFH7Wqp3tn/XL/_HF29818-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b3wKqDw/0/LkhMFqsjnFdLWktWKtvfqPd83kN9gzrmJJS8wwddV/S/_HF29818-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-VXj8V5h",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VXj8V5h/0/MwTpgjzwQ3g6v4Sm9QLBFmTGVD4J6PGPSKTcvLwkG/S/_HF27018-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VXj8V5h/0/LdW96fVQbZjDwP8WXDKKv93Pv4DCpBHrXMcM3M9Qz/M/_HF27018-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VXj8V5h/0/Lt3mFdfkBZkMgQtzNHKvrvXqC9qHnmR9Kd53VjMFd/L/_HF27018-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VXj8V5h/0/K6fbMgwgpZms8ZxJkj3vGzs9vvcMpT6hNZCGrwMMT/XL/_HF27018-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VXj8V5h/0/MwTpgjzwQ3g6v4Sm9QLBFmTGVD4J6PGPSKTcvLwkG/S/_HF27018-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-bdXk7Cx",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bdXk7Cx/1/MP7zHCvZtmnwLG83fHmvbX8Gh2tKFGhc8v6SzDC4W/S/_HF26936-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bdXk7Cx/1/LFWqNBPfng2mRbFWRCS7fGXQBxv987V9TJtGLG567/M/_HF26936-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bdXk7Cx/1/LLZKvHgJsjTJjr9zcJmXw2bVLGLqTZczmGGWrpF7K/L/_HF26936-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bdXk7Cx/1/K6k6T55V9Q9Kwk4smBC3JVtdDHKWtGD9n5cG98kFc/XL/_HF26936-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bdXk7Cx/1/MP7zHCvZtmnwLG83fHmvbX8Gh2tKFGhc8v6SzDC4W/S/_HF26936-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-BMbRx5T",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BMbRx5T/0/MLpr6Tx8p66VRTnJHRdPkpKSFstCbxdGcZSxbQJDh/S/_HF26029-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BMbRx5T/0/Lf732cx9x5tdcWnkTPkfK7q5qmqRw4Qm63vQ7LR7R/M/_HF26029-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BMbRx5T/0/LZZ4bFb29MDJpbN4gMZ7Mh8sX4G6kwBWT9GW3ddCf/L/_HF26029-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BMbRx5T/0/L9pDZhbbzhHKgtnsPvqfvphCc37tSTLmFbxZSSBMp/XL/_HF26029-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BMbRx5T/0/MLpr6Tx8p66VRTnJHRdPkpKSFstCbxdGcZSxbQJDh/S/_HF26029-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-GCKgRn2",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GCKgRn2/0/LcPM33dR4PJqR9Hmvkx9hVBxmqzbd5dwrLFDjmnD4/S/_HF25396-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GCKgRn2/0/Nhp4nSmgWCsxtfs42k6WRtW7bbG5r96VFXRgGw52n/M/_HF25396-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GCKgRn2/0/LDNJRDLCDcbvRtXn7WxFcC38sp4NhXLdLG4vbZKWw/L/_HF25396-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GCKgRn2/0/Lt34gTzLjk4cFGjvR8rrvWZKDMbvt8brH9r93vJxt/XL/_HF25396-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GCKgRn2/0/LcPM33dR4PJqR9Hmvkx9hVBxmqzbd5dwrLFDjmnD4/S/_HF25396-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-wcc8fnq",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wcc8fnq/1/LR6gkdsvKppqrtkBnd4fDbxrTvtVjLmML9DjcSK6f/S/_WHO3124-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wcc8fnq/1/KhRbC6mNRnD3vZR7r7RdtjZDBbsZGwbtmjd98CDXh/M/_WHO3124-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wcc8fnq/1/MKwNfsP9hnj5n6ndccQcCXqG9nLRmVbhzPPwcRzX8/L/_WHO3124-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wcc8fnq/1/MwmhWPVf8NPWMB5NqkmqL8HQScF2cFZKgbR4zsVBm/XL/_WHO3124-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wcc8fnq/1/LR6gkdsvKppqrtkBnd4fDbxrTvtVjLmML9DjcSK6f/S/_WHO3124-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-XdRjTQX",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XdRjTQX/2/LVTkNRBcRPBp9PS8C2mdGWMLZJwLhdntdBWR55XsF/S/_WHO3113-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XdRjTQX/2/KSTDDjGxJgV5BcP699c9pt9mLPVsmmVJZj2kNrVZH/M/_WHO3113-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XdRjTQX/2/Lvkb5JLP5fHmN6wjN46gCJRdTsHMKdHdmTp8xW5Px/L/_WHO3113-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XdRjTQX/2/MKDcLBpXTpxj5wVQdRhLVBZK5GmpKhknVx4jbPnBX/XL/_WHO3113-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XdRjTQX/2/LVTkNRBcRPBp9PS8C2mdGWMLZJwLhdntdBWR55XsF/S/_WHO3113-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-ZcD4fRZ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZcD4fRZ/3/NXLj2PLkgmkNgd5ZSJMVR3V9vQHGVrL3r8hrkbzwp/S/_HF23701-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZcD4fRZ/3/KWSr7jpFPb7PdRmjSxNkpQhPhhGprWT2KZV445sdS/M/_HF23701-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZcD4fRZ/3/Ngr453wKTfDBZ83dj8Dtbp9f7mpj29CBPsTDHwSx5/L/_HF23701-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZcD4fRZ/3/L5VNV6ds5zHFBxqvW2fZWK35SmqMGQXpT963Bw5xr/XL/_HF23701-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZcD4fRZ/3/NXLj2PLkgmkNgd5ZSJMVR3V9vQHGVrL3r8hrkbzwp/S/_HF23701-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-ghFHq9T",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ghFHq9T/1/Ksc5QQ88phCVVtmcPWLhXqmV6phMfKsDg3hwnHmfV/S/_HF23701-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ghFHq9T/1/M6bdztWLBg7cfVwdRdbkDmzpdmsDgSWQ6qDGXJXVz/M/_HF23701-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ghFHq9T/1/NS4CmVLH9L4nv4BWRDmzGQfLNLWsB9qw3pQ9qfDZp/L/_HF23701-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ghFHq9T/1/MKRv8cqTs7rvFNFhgQ5Zqt4J7Q7wmw3VH2XRwDJCB/XL/_HF23701-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ghFHq9T/1/Ksc5QQ88phCVVtmcPWLhXqmV6phMfKsDg3hwnHmfV/S/_HF23701-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-j4qKfDs",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j4qKfDs/1/MjTbJwQrsHKnJD3ZnSFXBPkk9fXjTsB6SgnVt9s6Z/S/_HF23687-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j4qKfDs/1/KQSxVSr8QKDLMJmH7sQ7BKXmsBvwNhLc2bMx2SS26/M/_HF23687-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j4qKfDs/1/MjPthk654wKF25gKvGMSnfgWtctSjGRw7xJhr6QWD/L/_HF23687-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j4qKfDs/1/MK8bQLpb8sBwgwt5tZtpFHsw2mVbgd9stD5npG79g/XL/_HF23687-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j4qKfDs/1/MjTbJwQrsHKnJD3ZnSFXBPkk9fXjTsB6SgnVt9s6Z/S/_HF23687-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-gqXFFh6",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gqXFFh6/0/KDvSSKGL8JKbfgxKhbssGMK2DGTM6hPrpvG7LfTKF/S/_WHO3802-Edit-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gqXFFh6/0/KLRBp7v9pPVqdLkd6MBCzJkN8QPpfFtMsTfmPbX2p/M/_WHO3802-Edit-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gqXFFh6/0/KrV2DR8v6mTmTMfnTw6wGPrzwD2ZJ6QCT9KfJn9Qn/L/_WHO3802-Edit-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gqXFFh6/0/KRjRhcTnJS4bgC5hvmckJskLG9TjwWffDC3Jv2sV4/XL/_WHO3802-Edit-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gqXFFh6/0/KDvSSKGL8JKbfgxKhbssGMK2DGTM6hPrpvG7LfTKF/S/_WHO3802-Edit-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-GBCGDnQ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GBCGDnQ/3/MH9bTrhnVXdWwcsBp3TX3JKZFSnZpMSww3m7hfmhw/S/_WHO3197-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GBCGDnQ/3/KjV3G3cmPdxRst5Z5r33rqCLvh3SR9NZ8M9hggWWr/M/_WHO3197-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GBCGDnQ/3/K42Zhw5G8ZnZfrBzP6LFvZWWkGZmZb3vkDmM5dxtw/L/_WHO3197-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GBCGDnQ/3/MPNbCJhNtXHjd3SghCjVXdnbkWvtvZ6tzFN3QX9mP/XL/_WHO3197-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GBCGDnQ/3/MH9bTrhnVXdWwcsBp3TX3JKZFSnZpMSww3m7hfmhw/S/_WHO3197-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-vSZD9vJ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vSZD9vJ/3/KLmSVTPdsQP98Ww3brdCc5SCj3LCRTq8QbQZsQmnc/S/_WHO3197-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vSZD9vJ/3/K4THNWxD2nSxrfv9Q2XrGmN7Dw6qX86GjQL7Nz822/M/_WHO3197-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vSZD9vJ/3/MTTSWPBG2b2drbKxrchRScdNJpnFmj9jN9dHr9nRw/L/_WHO3197-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vSZD9vJ/3/MQGRLcbLjvWKg8HSr9T6pFTq3zpcX9NrgKjLmPRZr/XL/_WHO3197-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vSZD9vJ/3/KLmSVTPdsQP98Ww3brdCc5SCj3LCRTq8QbQZsQmnc/S/_WHO3197-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-MV7XSMB",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MV7XSMB/0/NDSmxHrBQCvRcTGhN9rkd2mBZ8gpKmmMWB7nswtPS/S/_WHO3283-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MV7XSMB/0/K3LpxHcs5dhsnpNrt5vjTWxbP8LPQm96qqvCh5RhV/M/_WHO3283-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MV7XSMB/0/LfP7qF598S8D5xZfG5mQqJpNPftjLZM6DbtqZc5Wc/L/_WHO3283-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MV7XSMB/0/LzmDSN5xDrW4RF9t3qqbhzFgmdgVfgCgLjXSfPRHG/XL/_WHO3283-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MV7XSMB/0/NDSmxHrBQCvRcTGhN9rkd2mBZ8gpKmmMWB7nswtPS/S/_WHO3283-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-FX3j9dj",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-FX3j9dj/0/MkNmkWhrr3vsqzKB6n8wD2XBqTtLTkXRGx62h2zLt/S/_WHO1510-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-FX3j9dj/0/MRPmd42nhVxtQpVQkTTHH7TqGdDzjFpMTfjmFbrhs/M/_WHO1510-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-FX3j9dj/0/MTCcDM55Q2pZVSwBBC6N5GHKKqxdHRSF6wmSKsQXV/L/_WHO1510-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-FX3j9dj/0/M2mt6nfnkCCv7GGbVcmxZB7WGMrDx2mjTLmHmVQhD/XL/_WHO1510-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-FX3j9dj/0/MkNmkWhrr3vsqzKB6n8wD2XBqTtLTkXRGx62h2zLt/S/_WHO1510-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-bk3NbBk",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk3NbBk/0/Kxv24SBQqgLqZB5nmQs2L8HwQ5dgsVpfGxfGGvtFm/S/_WHO1626-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk3NbBk/0/LBRw7mGPrrj8gmJcLDFV3tCWWwVfgX55vGccbNCs4/M/_WHO1626-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk3NbBk/0/Lz3vRw8DMfDZSvvkwkd4cRcswW4RVQ4qT47bnpV7F/L/_WHO1626-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk3NbBk/0/KJwhkVQV54ppLBgXDfNzC5RbwzxXfKDMJ2pQ7bwdB/XL/_WHO1626-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk3NbBk/0/Kxv24SBQqgLqZB5nmQs2L8HwQ5dgsVpfGxfGGvtFm/S/_WHO1626-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-T8zWV6j",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T8zWV6j/1/MDtZNXh2PcrcpmRB4H848Cbm4B8RsxwwmJMdzjQwM/S/_WHO1614-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T8zWV6j/1/KXtMLMMGjXMZzGbvLq8dpz5jXcjTCp2rZ94PzPH9t/M/_WHO1614-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T8zWV6j/1/Lpv4XQg7xh79kGQbscmK8tqfqvWbLbLFFXBSCjzgX/L/_WHO1614-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T8zWV6j/1/KkmH6zSF6QK8h8j9CS653TLKf7DSjMv4tNGzbNSNP/XL/_WHO1614-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T8zWV6j/1/MDtZNXh2PcrcpmRB4H848Cbm4B8RsxwwmJMdzjQwM/S/_WHO1614-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Hhz57kr",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Hhz57kr/1/LtBRM52DRszr7d9g5wZhMStJshvG97LDXLz7w8m4P/S/_WHO3413-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Hhz57kr/1/L3KNwTQ7TJB4pzddJpmL9hTnPSFSpBBjRSkVn8p5r/M/_WHO3413-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Hhz57kr/1/KbNDCtJ8GCPGFvdnFvtzS5kRR4HrMnmh93cFSc4zj/L/_WHO3413-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Hhz57kr/1/NLZJC36h4NXDW8ZRcrxqPj4qP87m6dxxWQzFKTtMs/XL/_WHO3413-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Hhz57kr/1/LtBRM52DRszr7d9g5wZhMStJshvG97LDXLz7w8m4P/S/_WHO3413-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-8nNTpWp",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8nNTpWp/2/Lcq5BBPhxB3wCxvnP33NCf4TWPN43GbbtX74Trhpq/S/_WHO4329-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8nNTpWp/2/Msx2zsDVnPMZPKb9XXDDVPTbxWQQwKVQ3H7jgCkqW/M/_WHO4329-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8nNTpWp/2/KRQGMT3dxhbkP7zqGwGswMg6R5nGFZv94qtMVts3j/L/_WHO4329-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8nNTpWp/2/Kgczhn524xBpV8zXDhbN64zn4QFVQ8t782Rzc58gK/XL/_WHO4329-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8nNTpWp/2/Lcq5BBPhxB3wCxvnP33NCf4TWPN43GbbtX74Trhpq/S/_WHO4329-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-ZNQkw3G",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZNQkw3G/1/McSsnQL8K9vQ885HjZGmZLC4LpcgzRbrHnKbxZ9Rc/S/_HF27284-Edit-Edit-3-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZNQkw3G/1/MbCJXv7msXP7NBpLJWX2JBr9dVnrkLT452BhWprP5/M/_HF27284-Edit-Edit-3-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZNQkw3G/1/KPnx2LG69csCcXw8zqCNqDqNDBfTnrLjLZNNdzqst/L/_HF27284-Edit-Edit-3-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZNQkw3G/1/NG2HV4fSBWdSJHMTSSbrNNkG5sHFWfGgZb9GHCW3H/XL/_HF27284-Edit-Edit-3-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZNQkw3G/1/McSsnQL8K9vQ885HjZGmZLC4LpcgzRbrHnKbxZ9Rc/S/_HF27284-Edit-Edit-3-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-HKL4Wkz",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HKL4Wkz/1/KbSFfFFdbnFqwcJX8TTWs3LMrJF63fbKGDCtJf6j5/S/_HF27274-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HKL4Wkz/1/MtgPJWVj8bL4Ph8hNS2k57P2CK95KLBxqtKwfM5Ws/M/_HF27274-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HKL4Wkz/1/KPFjRw2wZqn6d62crxwqC2djrgC5qFdSHFLfZrW7X/L/_HF27274-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HKL4Wkz/1/KmSKDssVcPCK6GNkqzGVGPMGTZ5R5KrVLf6rR8tkM/XL/_HF27274-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HKL4Wkz/1/KbSFfFFdbnFqwcJX8TTWs3LMrJF63fbKGDCtJf6j5/S/_HF27274-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-gLWcq2c",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gLWcq2c/2/Kh2HmWcB9srQbhttnWcjxLP9XsvwnBLHdfhr5tPHS/S/_HF27227-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gLWcq2c/2/NfNpJgrtk6dzkx8N4Mrgdj5KScLjg8gD3VG4m5bS9/M/_HF27227-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gLWcq2c/2/LKV6KvTBtZdMgT4NM9w3SZR8XGf2DkQPvc5vbtrjW/L/_HF27227-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gLWcq2c/2/M7gfDqNz8rXtcrWdVqkjzhQQ74rLQNBLVmczTCv8h/XL/_HF27227-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gLWcq2c/2/Kh2HmWcB9srQbhttnWcjxLP9XsvwnBLHdfhr5tPHS/S/_HF27227-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Khr5m27",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Khr5m27/1/MMrdjCkPCk6zDD7JKqDp6B3rc9SN6Hn6Zjrd8fjBB/S/_WHO2327-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Khr5m27/1/LfBmdQNk68rxhQ2k39bM3Fw4VCt2Qv8Dnw222MwBh/M/_WHO2327-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Khr5m27/1/KdwRSCWhGRV2j8vBmvm279jLKMgQXM4pR8rNnmgLq/L/_WHO2327-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Khr5m27/1/MdVM6bsGXrfTxMsHKRR8mNztWZVV4jc48NKcDQfXk/XL/_WHO2327-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Khr5m27/1/MMrdjCkPCk6zDD7JKqDp6B3rc9SN6Hn6Zjrd8fjBB/S/_WHO2327-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-hwxftjK",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hwxftjK/1/MF72FbMk7Jp67swbgRNTtBjr2jpCrBhqzwL5bsMFs/S/_HF20365-Edit-3-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hwxftjK/1/LR2V2frszRZ9Xm6Q53KFKk9PjSKKnmqnx4DCWbNwB/M/_HF20365-Edit-3-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hwxftjK/1/MVLDGvsPLdD3c93Fpg7dJpPMWSCznvPJrG3vbQVr2/L/_HF20365-Edit-3-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hwxftjK/1/MBxgjw68pdJZCZScPrXwNQrGdpx2CPtz7txr6t63P/XL/_HF20365-Edit-3-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hwxftjK/1/MF72FbMk7Jp67swbgRNTtBjr2jpCrBhqzwL5bsMFs/S/_HF20365-Edit-3-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-rS5vJCv",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rS5vJCv/0/LJN8dVtX7nGcSs7t2KgKkLGwTB7XnfPJWjJ4NbhnX/S/_HF29504-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rS5vJCv/0/MdG2pWHDLWSHncLbhg5r3mwZHKRC5TjzhdQXtSbLC/M/_HF29504-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rS5vJCv/0/LB8LZBLzNNsqTsJ5QgtT3wRnfqDRp9dXWMGV8FMCW/L/_HF29504-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rS5vJCv/0/KqF2699B5tLrnk7cBV7crRp9N2VdZBVCS7fKCcGPm/XL/_HF29504-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rS5vJCv/0/LJN8dVtX7nGcSs7t2KgKkLGwTB7XnfPJWjJ4NbhnX/S/_HF29504-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-khxCLLB",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-khxCLLB/0/KzScXBHj2jrv2dsHKrWLMpLVCNXfZ9k27z57GBPXN/S/_HF27611-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-khxCLLB/0/NPxWNnsNSwtDZgz3PBLm9jbDW25WMZGJD53bc7SKs/M/_HF27611-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-khxCLLB/0/LsczzdqFH4FD54mB73ZV4QMmsmsx3ZRmVjJPWv9p2/L/_HF27611-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-khxCLLB/0/LsWm2DqQSsP3vctCPNzJQSg73bwTMHMtjG7fJsXhs/XL/_HF27611-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-khxCLLB/0/KzScXBHj2jrv2dsHKrWLMpLVCNXfZ9k27z57GBPXN/S/_HF27611-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-D8DM82H",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-D8DM82H/0/Kx4xL6bXPv96PvwVjBzGK2Q97X3JnpCH9m4LNdbsm/S/_HF21553-Edit-2-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-D8DM82H/0/Mv35gHQNZTZktKPZJGsWmbspxs5cKqH3wjhczJgwx/M/_HF21553-Edit-2-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-D8DM82H/0/MCbt5w8wLzr5PfXLSZqHw6F4xx5jfHGXvtWzjcZh9/L/_HF21553-Edit-2-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-D8DM82H/0/KgXLxKs8jqQM5x9v48TQdqxGpCWw4h2PT6xR33SJK/XL/_HF21553-Edit-2-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-D8DM82H/0/Kx4xL6bXPv96PvwVjBzGK2Q97X3JnpCH9m4LNdbsm/S/_HF21553-Edit-2-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-dBjHWS2",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dBjHWS2/0/NSWbhvCSrhcPnFnzPFLhn7vphcmKftpT28qzxzfcs/S/_WHO0568-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dBjHWS2/0/KJvp2mVGmTPjgKXQ3wCwpxtcw3xS9kFR69LdSRxVW/M/_WHO0568-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dBjHWS2/0/Ms4CVv2BrCXz4N9Q2MtgjCTnggQ8Fnfwr8WhLCwNp/L/_WHO0568-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dBjHWS2/0/NfM4SKfBj5zth2KwdPCtmqNwLndBh4k2LFRfB8HQH/XL/_WHO0568-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dBjHWS2/0/NSWbhvCSrhcPnFnzPFLhn7vphcmKftpT28qzxzfcs/S/_WHO0568-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-6HJPwZC",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6HJPwZC/1/MQPgVrXF7SzrZ3bqtCqTqV2723NFsQbVrfTCpbHbB/S/_WHO0386-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6HJPwZC/1/KSV5qswcCbm368cr4F5HLxZR7bL3gtPFg88Q39Qdv/M/_WHO0386-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6HJPwZC/1/L8Qqhd5jpxP5XBN2gDpx5mg78CTqN3Thms8VNFr2M/L/_WHO0386-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6HJPwZC/1/NdNM6K26q2BwNBSKrXjNGk48JGMKxXvZ75htKPzRs/XL/_WHO0386-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6HJPwZC/1/MQPgVrXF7SzrZ3bqtCqTqV2723NFsQbVrfTCpbHbB/S/_WHO0386-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-KSjhpnn",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KSjhpnn/3/NHspVKRbg5PMSg97FR2qTvLHJtdZJ68md7BdfVXhZ/S/_WHO3286-Edit-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KSjhpnn/3/M79LnhqBsVWKpmfMXZD8T3j9DHWgbCW6m5TwVrz8D/M/_WHO3286-Edit-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KSjhpnn/3/Mgdrs8frMxGq6XHnMqp5MZnL3Ldm8Sq6bgMLJsVP4/L/_WHO3286-Edit-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KSjhpnn/3/KKrQS5zGdmnZHjbBpQ9mCwwnKGkBhDLHjRbt6m3Np/XL/_WHO3286-Edit-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KSjhpnn/3/NHspVKRbg5PMSg97FR2qTvLHJtdZJ68md7BdfVXhZ/S/_WHO3286-Edit-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-gnHVDVn",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gnHVDVn/1/KMsq4DJMFb98hHDb8MCt4PfztDtqFt33GpXcMJQrq/S/_WHO3528-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gnHVDVn/1/M4ntpb2dZT2CxxS2gxks6QxZNx7dpvkfJNGqnvHjk/M/_WHO3528-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gnHVDVn/1/MkDTSCk4ScWxnTkJWWkQnvbmrBLLpvRPKtMWjvR3v/L/_WHO3528-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gnHVDVn/1/MPkz8NfC43RRXkmkR3MmT5MLRTmzPQD5FgdzsT4dk/XL/_WHO3528-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gnHVDVn/1/KMsq4DJMFb98hHDb8MCt4PfztDtqFt33GpXcMJQrq/S/_WHO3528-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-6cCgrSb",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6cCgrSb/1/KJ4ffmCLdMF4nD2KwKnPSzBD7GKcZwB7czJWLcx2N/S/_HF25030-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6cCgrSb/1/LnN6th9WSwFHD43KV6qtxk96pspZGDcjcRQ5NTqL8/M/_HF25030-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6cCgrSb/1/Kf36LFBFqJLrzVD9F6XhHLZVb2wsTcrvFzFMxw3cJ/L/_HF25030-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6cCgrSb/1/LcZ6cB2Gjz3BtBhcwnFTXKHkZ7DkW3MRpw3mFbF44/XL/_HF25030-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6cCgrSb/1/KJ4ffmCLdMF4nD2KwKnPSzBD7GKcZwB7czJWLcx2N/S/_HF25030-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-dzbLJ9N",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/LXf5gNVmhLpf7mXqJCBkXDR26DCZbLJkX5Z2kdwsD/S/_HF24509-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/LpnNBTpnsW97CLDHzhfSTjj4QFH63XtNVN9gXvp4L/M/_HF24509-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/NSZB8RkrqNjt5zcpHZh7WLZVHXzrpdsmpFPsfnPXp/L/_HF24509-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/LXf5gNVmhLpf7mXqJCBkXDR26DCZbLJkX5Z2kdwsD/S/_HF24509-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-wBqCvQv",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wBqCvQv/1/MmNWF7JZvrCH2nWkBSj8RTNsDN5RND7QR9Nf4fD7M/S/_WHO0689-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wBqCvQv/1/LCwJKpf9xb43PsssrV6w94LQQDg7kfSvKn6hmdQ4F/M/_WHO0689-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wBqCvQv/1/LHXH7XrnQ8GGx5PnGr2tC4mMB3ztXGJRcTMRp3rtt/L/_WHO0689-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wBqCvQv/1/LfR3cQCWnGdnGqQ2Xkvb24KMzbhSD9jC6TPBfvPW2/XL/_WHO0689-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wBqCvQv/1/MmNWF7JZvrCH2nWkBSj8RTNsDN5RND7QR9Nf4fD7M/S/_WHO0689-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-pvDDK2L",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-pvDDK2L/0/LVdjTgczQvN24nK6Wb29wkqwFpJ6bCTpR5X4mktVS/S/_HF29694-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-pvDDK2L/0/MqFtHKtKNP3cMHZ6HmMLdGjPQFgktWSW8SHwn9fVm/M/_HF29694-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-pvDDK2L/0/KjkTmvSwsMgp6W5cMQQBVgP9wnVXkVqjXhhW8j2br/L/_HF29694-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-pvDDK2L/0/Lhm4HLrvPX4gBSDmsCmBzhKNckghWbj6cGQwBRPdK/XL/_HF29694-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-pvDDK2L/0/LVdjTgczQvN24nK6Wb29wkqwFpJ6bCTpR5X4mktVS/S/_HF29694-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-XLhgVgj",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XLhgVgj/1/Mp9bm98T4wfvCsxMP24WrvdnNXRcH6CxXKfCkLhB3/S/_HF29786-Edit-Edit-4-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XLhgVgj/1/L9ZfHRK4FQ2qhdZwfVFQ3dC6R7LqKmmRNQs54KNDd/M/_HF29786-Edit-Edit-4-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XLhgVgj/1/LnmDtXRX5HgZjkmjrPtq78vfzTw57KRBHQCQJtsNF/L/_HF29786-Edit-Edit-4-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XLhgVgj/1/NK5qgR2FMtPmGqGrfzxNH2XmZ3TT6LjNm9GPckwXS/XL/_HF29786-Edit-Edit-4-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XLhgVgj/1/Mp9bm98T4wfvCsxMP24WrvdnNXRcH6CxXKfCkLhB3/S/_HF29786-Edit-Edit-4-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-dMrfcnW",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dMrfcnW/2/LRhWz6dMjHmCcG7QbJBnDkqhjpsLXfhSnD2GpZk4N/S/_HF29729-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dMrfcnW/2/KMJLsvxt2WJbMGGZzT4JLg56xNNkqJRtkzgqZXNJd/M/_HF29729-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dMrfcnW/2/LjBPnkZgSTmP4GnjFVrxKPvH9THnwc95JX4fcfxxQ/L/_HF29729-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dMrfcnW/2/NRPCVfr4NXcfzhPL8L63JwspPMMWZmVvCCbqPtxmq/XL/_HF29729-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dMrfcnW/2/LRhWz6dMjHmCcG7QbJBnDkqhjpsLXfhSnD2GpZk4N/S/_HF29729-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-p98hCBw",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p98hCBw/1/KVnNXNvtbkN4NLzGVkkNNF78kGvZGns3FLLRkfLqR/S/_HF29651-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p98hCBw/1/KVT64Qfw5dr7Dqcq6pDMQmJ5ZWGbpMsHNFgbQ2c35/M/_HF29651-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p98hCBw/1/LXdWTTGcgJKvKsJgZWz7rSxBX6Mx4bK6LQ43gZBK2/L/_HF29651-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p98hCBw/1/McZbRmDDQH3fpbtcpL6KWhTSCbPfFBfR85mTcSW5k/XL/_HF29651-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p98hCBw/1/KVnNXNvtbkN4NLzGVkkNNF78kGvZGns3FLLRkfLqR/S/_HF29651-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-2tVfbKt",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2tVfbKt/0/LX8smHWXCRKrrQxgr7T2c73F3XCTtWPG5n9NzFRkT/S/_WHO2352-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2tVfbKt/0/Mgv4wHkkqsQnnFj5hR2rjp9jvDP9dZ5SdMmnpK7rM/M/_WHO2352-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2tVfbKt/0/MnzswPKk4cnC94d9vrzbjR4vSBWfFV7vw3SZ7wN3g/L/_WHO2352-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2tVfbKt/0/KbkVMhjtj4gr3j3fQM29Vzq8dH3d9twNKDGPpM7wB/XL/_WHO2352-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2tVfbKt/0/LX8smHWXCRKrrQxgr7T2c73F3XCTtWPG5n9NzFRkT/S/_WHO2352-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-bk4CkXR",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk4CkXR/1/MJxQq8gVxCCJFXLcbh4Q2ZZkknSKQHFX3Qvjddb9r/S/_HF28146-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk4CkXR/1/Mr9h4VDzpnbV6JzbPMHPmsNBPqWCRZZNxHfLbs6MD/M/_HF28146-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk4CkXR/1/MCMdMMGMpswS3WQBdLm4LfFhxwTX96Ww2MxD8hNZ6/L/_HF28146-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk4CkXR/1/KJPtHqrZcgMhqFzzMxXJkTx5Tv36nq2n4dbN2wdxQ/XL/_HF28146-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk4CkXR/1/MJxQq8gVxCCJFXLcbh4Q2ZZkknSKQHFX3Qvjddb9r/S/_HF28146-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-swzQL2w",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-swzQL2w/0/LC4X7V7whD73fzKpx8jNVTnTDQWPgTXB96h49ffMb/S/_HF27763-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-swzQL2w/0/MxKJ49pLN5KxQsqZx7wW2kQnzmb5Fj97SfcRCrZ2Q/M/_HF27763-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-swzQL2w/0/LQmFSHthzKwBfsD5sPpmMBS7P9BmPtcd2CXSHVfHV/L/_HF27763-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-swzQL2w/0/KdGxGsV6P6q4WgVvcK3Jd8RZX6sqGjFjSMpPhLFmZ/XL/_HF27763-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-swzQL2w/0/LC4X7V7whD73fzKpx8jNVTnTDQWPgTXB96h49ffMb/S/_HF27763-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-qCwtSpd",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qCwtSpd/0/NdPSDFQjQggbfJzPdcj2WSrnG2tBRNFJk9w8x4RC5/S/_HF27269-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qCwtSpd/0/KpnP8LvdMqxsMWPGjRN8jPfRnFVWVVhWkRv5X6TXC/M/_HF27269-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qCwtSpd/0/L9jMMRJcMXD54HBW86zTHsCN2s9sgNF2mrhhRZj7C/L/_HF27269-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qCwtSpd/0/L85KFvbxb9b5NXCXqL2GHcPgQPTJd5c7Ft5Bf7Brq/XL/_HF27269-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qCwtSpd/0/NdPSDFQjQggbfJzPdcj2WSrnG2tBRNFJk9w8x4RC5/S/_HF27269-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Ldvgx6c",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Ldvgx6c/3/MTcH3rsBKvj7ZkM343CFVrqWtggMXm2v7hTx6DMct/S/_HF27769-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Ldvgx6c/3/NDhhg5MVnKWMG8Qp6z9BvqzHTXf6NKHMQRbj8FpXt/M/_HF27769-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Ldvgx6c/3/K8G2DsnWDMjXP2Qgbz2x3sV4pFLf6XzkdvCp64kRm/L/_HF27769-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Ldvgx6c/3/MfbcGsLD46WLMxfNLjX39XP7Zm6nxDNjLgLhKnT5m/XL/_HF27769-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Ldvgx6c/3/MTcH3rsBKvj7ZkM343CFVrqWtggMXm2v7hTx6DMct/S/_HF27769-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-MkT5KvX",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MkT5KvX/3/L9399kpjZLnB7csXN5PhKBpz8PGQnzp5kDwZMXTXt/S/_WHO1185-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MkT5KvX/3/KJLWgpDbhPZKNvGQ5s7bhK9fLmLWScNwQdNpfgPjS/M/_WHO1185-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MkT5KvX/3/KKzcpj3Vng9GhP2kD7NZR2kVHV3NFW4xF38mxFgzH/L/_WHO1185-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MkT5KvX/3/MCVn368L59rhLCCtJPFqjpGT86ZxjRQr58P7T4mdF/XL/_WHO1185-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MkT5KvX/3/L9399kpjZLnB7csXN5PhKBpz8PGQnzp5kDwZMXTXt/S/_WHO1185-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-ZpMZkMC",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZpMZkMC/2/ND69XHpZ5KDpQtfsHKMPWQ2jmHwPGfKMTJbNcQQBF/S/_WHO1258-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZpMZkMC/2/MtLRWsHZg6mL824gsgBgP4gnJ9J5v6WDx3cPdq2LK/M/_WHO1258-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZpMZkMC/2/LDjqCjQCLHxtncBtmxB5JcQ5qcQSMS7XtxtJ5Hs5D/L/_WHO1258-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZpMZkMC/2/LGrBNffwPjSrGqhNC4PWZTbKfWMD8cGLF2V465X3Z/XL/_WHO1258-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZpMZkMC/2/ND69XHpZ5KDpQtfsHKMPWQ2jmHwPGfKMTJbNcQQBF/S/_WHO1258-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-rBM8m3p",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rBM8m3p/4/M3PTchjmjQPHw5w5TzxXzGLF9drbNpgPPPBdDfPh3/S/_HF28675-Edit-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rBM8m3p/4/LV6kdvSLGgp87NwbKTcMjgHmfhM2xWsrtwq3XgTn6/M/_HF28675-Edit-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rBM8m3p/4/Lx9WkQ5ZHGs2Q6QPbJ7xjqH9ZG784KckpQhmVVhmB/L/_HF28675-Edit-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rBM8m3p/4/MzJmr9QShF26bGd37JBdfc5RCQfCrxpL4jvbrX92S/XL/_HF28675-Edit-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rBM8m3p/4/M3PTchjmjQPHw5w5TzxXzGLF9drbNpgPPPBdDfPh3/S/_HF28675-Edit-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-MPLV6j6",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MPLV6j6/0/MCqfBVkFtdtRqBj36LBW4F3xF3CCW2NrsZFjfSfhw/S/_WHO0391-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MPLV6j6/0/NSWhfTRx9mSShc2bDSRRJ5VQvm55FBbzXzj55DgBZ/M/_WHO0391-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MPLV6j6/0/KDRcSpL2jZ4LzNctQhGDVC9hT97p2mvkwGw8CRjCK/L/_WHO0391-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MPLV6j6/0/KNmjzrFqgSZvC4BRQzLH3xd8tBz7mmvHgJWB7tHWj/XL/_WHO0391-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MPLV6j6/0/MCqfBVkFtdtRqBj36LBW4F3xF3CCW2NrsZFjfSfhw/S/_WHO0391-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-LJqNMfd",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LJqNMfd/0/MgCBwszP6WNhBGjgsdvg6Ckw6kSc6KLQ99W3vLmjP/S/_WHO3965-Edit-Edit-Edit-2-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LJqNMfd/0/MbM3L4sPRWNBzczSHswVx2VXbxRSk4WxKWxCdGt4g/M/_WHO3965-Edit-Edit-Edit-2-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LJqNMfd/0/K72mgj7NV7KkPrNzpP2h9Cq9rf7W5J4nBSVpZJDKR/L/_WHO3965-Edit-Edit-Edit-2-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LJqNMfd/0/KLT9rC4F6FLXxptmq8MCdXPMzcTNzr5QH33PCXJL7/XL/_WHO3965-Edit-Edit-Edit-2-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LJqNMfd/0/MgCBwszP6WNhBGjgsdvg6Ckw6kSc6KLQ99W3vLmjP/S/_WHO3965-Edit-Edit-Edit-2-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-DmX6WnR",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/MpRZPCNCTM5SRjRfMRDh5fSqZKt2Fx6TGpNcTNZ6K/S/_WHO3965-Edit-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/KPzHTDdKk5rfR34ZqgLB5kwZ8Rp9TFzz89D7Ht8ct/M/_WHO3965-Edit-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/KpJ53NNkLpRXGfsZXpMqZsCWj8WJrTcZH3384hcjB/L/_WHO3965-Edit-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/M3N5FpzMRjPZHLgRxnNsDxLhbkn2CMZwQqRwsQ5pm/XL/_WHO3965-Edit-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/MpRZPCNCTM5SRjRfMRDh5fSqZKt2Fx6TGpNcTNZ6K/S/_WHO3965-Edit-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-5gjnxXr",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5gjnxXr/3/Lc9k8zhT6xHQddJQMr4cMCDRrBTk5JFRNB3sC7g5w/S/_WHO3965-Edit-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5gjnxXr/3/MmntqL4WvP49bH39D7SV8jdWhxFPwzLFStzrW4FJz/M/_WHO3965-Edit-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5gjnxXr/3/MdBtP22fLLf9C5z8JNJNwdd9M6mNKt6QCSX7V5VHL/L/_WHO3965-Edit-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5gjnxXr/3/M8QhwJGcsZ2vrSZg7jhJ8TW7MWz22zqkNNWTPB5P3/XL/_WHO3965-Edit-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5gjnxXr/3/Lc9k8zhT6xHQddJQMr4cMCDRrBTk5JFRNB3sC7g5w/S/_WHO3965-Edit-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-R6gkCKR",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R6gkCKR/0/LWQPV9mgGHdwkzhcXbdghQRK2FhzRtgjT6vFN9NSB/S/_WHO3897-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R6gkCKR/0/K39wmKXdgJ9Rvx88jwV4vQxskXTDdZBZGTzj8VL8X/M/_WHO3897-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R6gkCKR/0/KnFB5njx8bD7H5fnDGzWwdH5p9Sxkx3HnrzwZZ4Qx/L/_WHO3897-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R6gkCKR/0/MhfswdrqtXswZc9Tx8qZcdfcQN426ssQHTkP3bvth/XL/_WHO3897-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R6gkCKR/0/LWQPV9mgGHdwkzhcXbdghQRK2FhzRtgjT6vFN9NSB/S/_WHO3897-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-BJjFTR7",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BJjFTR7/2/KHcxzZfjWTwXcwpb8b3MbS2vS8VfCSrN2PN2LP59d/S/_WHO3714-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BJjFTR7/2/NQ8qrWhdd3BnQjHDsh6kVcwhBQgKXmpKXFgbBTS8W/M/_WHO3714-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BJjFTR7/2/NHd54WdhLwGssLFr4HVSB7fcxCTjqKRdqwbc2rqKX/L/_WHO3714-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BJjFTR7/2/LQsJvBVnXFH4bMnDvTFCfvxGbXhJfTcJjL5TM8MVL/XL/_WHO3714-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BJjFTR7/2/KHcxzZfjWTwXcwpb8b3MbS2vS8VfCSrN2PN2LP59d/S/_WHO3714-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-DPVn2Mt",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DPVn2Mt/5/MpqTchKvBJC52wV4sPWkhrsWmt8DCBHwVsLt93hGM/S/_WHO3337-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DPVn2Mt/5/MnP3B65cb2wDm9bKx9Bd2dMnCDS5gtx2FcjcQqncn/M/_WHO3337-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DPVn2Mt/5/MW7jK5F4Ngzk6z9FQz8wQWNRWGCkRW4nsz6xvbcTg/L/_WHO3337-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DPVn2Mt/5/MrwK5jCpJPw7V4RT7D6BzjZKDC6X2nQJHTj4GTMHT/XL/_WHO3337-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DPVn2Mt/5/MpqTchKvBJC52wV4sPWkhrsWmt8DCBHwVsLt93hGM/S/_WHO3337-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-hbqxR2C",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hbqxR2C/1/KJw3tTWTXsxs9m2gh4T35wg9zZC8xmM8NCzBQMHtD/S/_HF23547-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hbqxR2C/1/MvtSRZzRVvk9Cx5bCqzx73RNKgb3JfsnVQKXXCN6c/M/_HF23547-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hbqxR2C/1/Mj22JgndQ4hHxtbgdBPFmpSsNMsQ7LW67FgLtcPpX/L/_HF23547-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hbqxR2C/1/MSt7ZX89f2ZJT8zP2xP43xw6s8jM9vFLWx8hXq6Kh/XL/_HF23547-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hbqxR2C/1/KJw3tTWTXsxs9m2gh4T35wg9zZC8xmM8NCzBQMHtD/S/_HF23547-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-rJTNHxr",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rJTNHxr/3/LntZqkW9cGBPfsNS8F6xxGPSBrNLPRSPcpMKd8BhV/S/_HF29754-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rJTNHxr/3/KK7MZn8SK6kPjQ2cgshRVq3T7JjD3MgGv5zvDbwJk/M/_HF29754-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rJTNHxr/3/KGmgG9TDSf2prNJX3QnbZpm79XcftjQ6K2W6vFBHc/L/_HF29754-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rJTNHxr/3/NTBJsj4xWRJmg5S7GKnHCjqc6PCkkxnw86XqKhmDq/XL/_HF29754-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rJTNHxr/3/LntZqkW9cGBPfsNS8F6xxGPSBrNLPRSPcpMKd8BhV/S/_HF29754-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-8MWD9Zk",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8MWD9Zk/2/Lh4HzRnMKJFPDsKPMZV72vhhtw6Q5CspsWr2sGHWP/S/_HF28492-Edit-2-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8MWD9Zk/2/KXSShV9rmkLzGXGPPZB3dZTbh7SjZFZkwBV76FfDG/M/_HF28492-Edit-2-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8MWD9Zk/2/LZRLwvnPfxVGRWVjbRt7NSz4fLDcjT2V7jk2cG2ch/L/_HF28492-Edit-2-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8MWD9Zk/2/LMMmQSwbqMZqGCPmC2nMkH9vMGTWMH3mBTc6Hq4R7/XL/_HF28492-Edit-2-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8MWD9Zk/2/Lh4HzRnMKJFPDsKPMZV72vhhtw6Q5CspsWr2sGHWP/S/_HF28492-Edit-2-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-TvQDjS3",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TvQDjS3/1/K5tC3BrC5whsLjmkqRfTGHgFPfvdTrsQLLGc6dH3k/S/_WHO1229-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TvQDjS3/1/LWkbw4db6QNgb8H7VkfgPbk64JBnDn9hhhcbxm3nQ/M/_WHO1229-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TvQDjS3/1/KZ97rMWB2v2xSz286XMDhWDp583QKjFSJqrNJtTWx/L/_WHO1229-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TvQDjS3/1/LQRZ9VLhcMwtFJM4bJt6Pb979Fw9kvLCM2GMcsHRc/XL/_WHO1229-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TvQDjS3/1/K5tC3BrC5whsLjmkqRfTGHgFPfvdTrsQLLGc6dH3k/S/_WHO1229-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-p6Ttb2p",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p6Ttb2p/0/McNJJHqjmtWQF69CNcMZzppn7H8BvS7DgHrNWfxTs/S/_HF25817-Pano-Edit-Edit-3-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p6Ttb2p/0/LtMpktksxvGB2wJH4gKZRPT5m8rMKwwZKNp4pKts6/M/_HF25817-Pano-Edit-Edit-3-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p6Ttb2p/0/LCKqcDL4vwnFGckFCzfRGksnVnkgRkQ3qGzfM5TG9/L/_HF25817-Pano-Edit-Edit-3-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p6Ttb2p/0/NRjbXcQkkfW3S546nLP6J6PTnVnXH4P7b69zLC2t2/XL/_HF25817-Pano-Edit-Edit-3-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p6Ttb2p/0/McNJJHqjmtWQF69CNcMZzppn7H8BvS7DgHrNWfxTs/S/_HF25817-Pano-Edit-Edit-3-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-cdd6kJ8",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cdd6kJ8/2/NBGpNtkPNhghbSGsVDrT9Wk5D75NnhmdZTQ4hj9GB/S/_WHO1049-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cdd6kJ8/2/KHN49wBwNm5mLB56mLHmd8WCQBBVxzTNhwcMXSVdZ/M/_WHO1049-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cdd6kJ8/2/MZ9XWM5vT2Z8fXmt7GL9mxtbVjLFg2jF6DzhRs7DT/L/_WHO1049-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cdd6kJ8/2/MRCMg8fKcJhQFptvMHHSHBGQH78thZwwxnhb5j3jH/XL/_WHO1049-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cdd6kJ8/2/NBGpNtkPNhghbSGsVDrT9Wk5D75NnhmdZTQ4hj9GB/S/_WHO1049-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-LB84RMM",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LB84RMM/3/NP5WPPX8sFHRH8tk2nNQ5pmX8Btdvn8qGKMNr3jMp/S/_HF25687-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LB84RMM/3/NDvx972KpHjDVtpwxX53KPNJxsnBRLgCw4X5KGXxB/M/_HF25687-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LB84RMM/3/LLGz48GK8Jq3wLZjb3HmvdcBCXh7hp7KBCzr5WLQH/L/_HF25687-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LB84RMM/3/MgFLdS6DLvGn9kk6rG4Ff63gGkxJBRcxhtKB9kJzq/XL/_HF25687-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LB84RMM/3/NP5WPPX8sFHRH8tk2nNQ5pmX8Btdvn8qGKMNr3jMp/S/_HF25687-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-MfL9wsj",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MfL9wsj/0/LkDz7F9Gv4ZdDN7tGhPmNt9ZRZxxnPVk6DhCKKKwq/S/_WHO0383-Pano-Edit-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MfL9wsj/0/M9RD3gPdb4W2PQhmm86C8WJ7HMHpmZnF7dsFCw5b3/M/_WHO0383-Pano-Edit-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MfL9wsj/0/MC2nn6Hfjgkb8xQPrpdn5JvfNscLhmGJf55qxjBFN/L/_WHO0383-Pano-Edit-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MfL9wsj/0/NTrdQKRQDPZsmLwRGJvghzrRLqkBfSCWktCffZG7g/XL/_WHO0383-Pano-Edit-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MfL9wsj/0/LkDz7F9Gv4ZdDN7tGhPmNt9ZRZxxnPVk6DhCKKKwq/S/_WHO0383-Pano-Edit-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-skxxqH3",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-skxxqH3/2/MdnHfqKW36TQRqPWcLnQ5tq54Grj2HrbbKbLWgcrZ/S/_WHO1993-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-skxxqH3/2/KzK6xtqqppPGnkVqrkKBF3WTpbdgsfdStDM2W3QsD/M/_WHO1993-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-skxxqH3/2/Nb9m5xjr48Djh6bRkwgGdSg7gcnVVZzPgWpBcBmtN/L/_WHO1993-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-skxxqH3/2/LVGT5DXdMrPKc9csmHsKbN8QLWrhKLVnTF2RsnxLT/XL/_WHO1993-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-skxxqH3/2/MdnHfqKW36TQRqPWcLnQ5tq54Grj2HrbbKbLWgcrZ/S/_WHO1993-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-m6DR2FR",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-m6DR2FR/2/Lw9J8TndpLSPqjBCjKFHJrM2zMrPG6s8XfwtTjrRL/S/_HF24289-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-m6DR2FR/2/KwsFFNc7WGsDwjg7B7TvSw7Nwdq7Q7MFFkPJ7HLqS/M/_HF24289-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-m6DR2FR/2/MsvSs47wGL55jJcHmBS5JQ3J3Xbbc6DnTHgQSNB3F/L/_HF24289-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-m6DR2FR/2/M7wsxmsJvgmrRqjHSHVr698wWCxvbtr5vTzTbg8tB/XL/_HF24289-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-m6DR2FR/2/Lw9J8TndpLSPqjBCjKFHJrM2zMrPG6s8XfwtTjrRL/S/_HF24289-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Kncv2Pg",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kncv2Pg/1/MDQg9qWdd3c5ZSKTdb5GMmPqxpFRKjN529RCfBTkc/S/_HF22615-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kncv2Pg/1/Lwbhn6ggKTTxVPnnX53Zzcdr8wTMSKb9QLD3GJWtz/M/_HF22615-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kncv2Pg/1/KgnvBXrDTrfq4M554Q6nDNzkFCXhpFP9qtKtbN3qW/L/_HF22615-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kncv2Pg/1/M5Pj4hqpDN43TM9TtHDxNFvGvWXSKPBgfgg8G7DMj/XL/_HF22615-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kncv2Pg/1/MDQg9qWdd3c5ZSKTdb5GMmPqxpFRKjN529RCfBTkc/S/_HF22615-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-5LbHbKg",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5LbHbKg/0/MKRCwnBrR2Fv4tF68mTxZqLr76dnNhTxG4VcM4Rg6/S/_WHO1634-Edit-3-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5LbHbKg/0/NQhqsL4F9stcM3G34XwnJJq8Z8jWQrPWMzTfJ6rJB/M/_WHO1634-Edit-3-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5LbHbKg/0/MWwsLwbp7HnMv6w7DCptC9xBxNt5jfJhQwRqJMr8G/L/_WHO1634-Edit-3-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5LbHbKg/0/LQgVDqrsSgnbx5c9q79mdmFL9HmxxnJqpFtngfPJk/XL/_WHO1634-Edit-3-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5LbHbKg/0/MKRCwnBrR2Fv4tF68mTxZqLr76dnNhTxG4VcM4Rg6/S/_WHO1634-Edit-3-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-bFKhSX6",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bFKhSX6/0/Kw9xjGGV7Sjg7dMnLGfqddXSp4pZxjmRMNVq6PGHQ/S/_HF22260-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bFKhSX6/0/MvhGTf2GVxdDswfDNzxjHgk8DvhgB89dNkfrWHZrs/M/_HF22260-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bFKhSX6/0/KxrZKdcjj3GStGMB5QWtnqPdCbSDn4dQ8RGGJsTqW/L/_HF22260-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bFKhSX6/0/LvTpSJftPQ3NmtHpd55DRWGsftJQhjn7mgdbLBm5v/XL/_HF22260-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bFKhSX6/0/Kw9xjGGV7Sjg7dMnLGfqddXSp4pZxjmRMNVq6PGHQ/S/_HF22260-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-RCdV4qG",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCdV4qG/0/Mg7qTKZTJc2BnkjjNwFBd3sFPbLHhWtGFB7dvLmTP/S/_HF21759-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCdV4qG/0/Mt3wf7xnsxjhcXLVsCNfXDn4F2DnszvW2vDVN3QZs/M/_HF21759-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCdV4qG/0/MgZnTNggmfrfsHKFTsNCRZdmjLsVNJXZgng6V3h9x/L/_HF21759-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCdV4qG/0/K9ZspvTpDqdM9cvGJmvTQwS726QW4bWK4S4hBWHdK/XL/_HF21759-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCdV4qG/0/Mg7qTKZTJc2BnkjjNwFBd3sFPbLHhWtGFB7dvLmTP/S/_HF21759-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-JJHwJmS",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JJHwJmS/1/MVvnsncGN6zcJwSzfPTq56BWZFHWmPZrPpJF8dH3V/S/_HF21734-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JJHwJmS/1/LXBrvzjJgnG4ZNKG6kW4HbXLd27Bgdg2LBVsZrjnM/M/_HF21734-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JJHwJmS/1/LzdGCLR6qBJCTdZDjfqGWPzfH7SZ656pwDZhtDM2T/L/_HF21734-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JJHwJmS/1/MjGXW69mB7q8rVM4vBKcRKw3sQk5QpbV7bngQX9XB/XL/_HF21734-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JJHwJmS/1/MVvnsncGN6zcJwSzfPTq56BWZFHWmPZrPpJF8dH3V/S/_HF21734-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-RCwBnQv",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCwBnQv/2/K2CBjTKFFBVGcCmsZDsRMHzZ3QF2BKkKXnzTq44Wx/S/_WHO1349-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCwBnQv/2/LtRCQ9DpKWm7ckQKSChmzsZKhPjFTNKWqww4Dn8KQ/M/_WHO1349-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCwBnQv/2/NfqpFmpJVgsspvtbGFV7dWqMkNv2w5GVgfDcF8tHr/L/_WHO1349-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCwBnQv/2/MSVjRpjKCJsbSTXcQk7X6xpQ9tFhbp2pHDSCJFdTp/XL/_WHO1349-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCwBnQv/2/K2CBjTKFFBVGcCmsZDsRMHzZ3QF2BKkKXnzTq44Wx/S/_WHO1349-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-ffBV67P",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ffBV67P/3/MxXm3hVTK7mCdHJJ4fLrNnNrNJRfzwSjXxs7nRHVs/S/_WHO0531-Edit-2-Edit-2-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ffBV67P/3/KZPtNvJqPHF3fhVqGFrCX8HSvkXcvndw5JXCbj8dv/M/_WHO0531-Edit-2-Edit-2-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ffBV67P/3/NRtF7Tp9vGm9Bk8ZbTJS3M2crBkdwW6Mt2DR6f8pR/L/_WHO0531-Edit-2-Edit-2-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ffBV67P/3/MsvkgTrGTW4NWffbQCfTZ9hJ2NV4QxWLQvVzjq7hH/XL/_WHO0531-Edit-2-Edit-2-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ffBV67P/3/MxXm3hVTK7mCdHJJ4fLrNnNrNJRfzwSjXxs7nRHVs/S/_WHO0531-Edit-2-Edit-2-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-7fVrFW8",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7fVrFW8/0/L8Xwz6dCJ3x239sH6SqGcwXFtBrPhFZQ97Mm9Rfhr/S/_HF29873-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7fVrFW8/0/NJdsJksVXQzzBpsPZst8QM9fx9CQ4767pQMdMHm9V/M/_HF29873-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7fVrFW8/0/Kgz7b3wD9sWQBwNwWssHxGpgxL7Lsx4Q9HhHgpPVw/L/_HF29873-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7fVrFW8/0/KWmRVmtCMfwwvq32WKQVvD65XwzdvdCDczmGgNvJF/XL/_HF29873-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7fVrFW8/0/L8Xwz6dCJ3x239sH6SqGcwXFtBrPhFZQ97Mm9Rfhr/S/_HF29873-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Z2XjZxd",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z2XjZxd/3/NR37TNSxFFDQspjKhkjXJsgfSmRHd7T73hvLcCgXK/S/_HF29844-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z2XjZxd/3/NhW6mSwXj7SKfXW2W4g8pXZFF2ncmsgPggCNKDbqL/M/_HF29844-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z2XjZxd/3/LTrxRqv4gVsrfGd6FF8C65hnR9WZDNVrwxw4VmdJ7/L/_HF29844-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z2XjZxd/3/Mc65pN6Dcc5QFS425qKVHfj9XQT6rnSRnfcPcqkG2/XL/_HF29844-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z2XjZxd/3/NR37TNSxFFDQspjKhkjXJsgfSmRHd7T73hvLcCgXK/S/_HF29844-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-M9nsFM2",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-M9nsFM2/4/KzTdDmt9Ww7QQ3d9FxrKfZvbcBb5pQDN7ghJfVkkt/S/_HF29767-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-M9nsFM2/4/MHN5xQVWN5Jr66GR4Jh4KxbFpcmWLTJKpzvjgHWD9/M/_HF29767-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-M9nsFM2/4/KMBpJJTBDs4KQbnbS3mp8Bgv7GF7tNPxrtXzPpFTK/L/_HF29767-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-M9nsFM2/4/Mq9jD2tQ2bfG5Hg2RLzD86PpXCHsgvWJxMCwF6MRs/XL/_HF29767-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-M9nsFM2/4/KzTdDmt9Ww7QQ3d9FxrKfZvbcBb5pQDN7ghJfVkkt/S/_HF29767-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-GTNbXhc",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GTNbXhc/2/LQB4tZXdv5WKwvJPFZM9Wh7qsWpdDDL23QBbGj2NX/S/_WHO3677-Edit-3-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GTNbXhc/2/NCBzcWGD3M87ww876hLMzQWQTdbQHQSZmz4Tr3Wwz/M/_WHO3677-Edit-3-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GTNbXhc/2/KDdNDC73LW8BXrqLWLJpKPdxS4kd3f99JNrS7C4Wd/L/_WHO3677-Edit-3-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GTNbXhc/2/KjtwSDSBRXG9WdtMq4rRvktNGQZh2q5759PQ4cMrS/XL/_WHO3677-Edit-3-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GTNbXhc/2/LQB4tZXdv5WKwvJPFZM9Wh7qsWpdDDL23QBbGj2NX/S/_WHO3677-Edit-3-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-cKQWBTh",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cKQWBTh/0/NGgTvqfZS5j7stV8jKXS2MfBppLQK9M8cdBqmNbpQ/S/_WHO3448-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cKQWBTh/0/KbP622PMZW9zNcSqxMpf9496MB59bt7bds7KsDFdL/M/_WHO3448-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cKQWBTh/0/MVwxKm76ct8Gj2PXX36nRxwDbsSFF6ShF4vsq9j3V/L/_WHO3448-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cKQWBTh/0/NfrKhNxdqQ2hxDPVNNTtjCKzbsKDdK6tsS7WWXzsC/XL/_WHO3448-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cKQWBTh/0/NGgTvqfZS5j7stV8jKXS2MfBppLQK9M8cdBqmNbpQ/S/_WHO3448-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-wgjW9P9",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wgjW9P9/0/MMRRctm4bNnSkk7dmG9PFSbGsXK8zzFMwk8WdH4kb/S/_HF28505-Edit-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wgjW9P9/0/NXbDkSqhwsXVq6Xsjc5HjRxDHCXDJSDRncN27Md8t/M/_HF28505-Edit-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wgjW9P9/0/MwrGBLDNdrzJBM8rGLZ6RVhx9s56Gc3VC2DMqtF6G/L/_HF28505-Edit-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wgjW9P9/0/LGBP8QTFgC2wCZzJB2txZn4gLV37ZcH2vLWnmMzC2/XL/_HF28505-Edit-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wgjW9P9/0/MMRRctm4bNnSkk7dmG9PFSbGsXK8zzFMwk8WdH4kb/S/_HF28505-Edit-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-wN86CBv",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN86CBv/0/MGDLfqmLDMDmhNsRtVKgQjv8z8Wv2rxBrTdrdfG83/S/_HF28470-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN86CBv/0/LnwdFDCpzx5cLgqTqc5RnwcZpP6vgZvSw2ZpfG4Wm/M/_HF28470-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN86CBv/0/KJrBjnWFM2kzfDMjKBw9tHnwVs9wTSQTR39dkDhnX/L/_HF28470-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN86CBv/0/KTnzHfsG39JSCJHh2CTP4fZfqMG5R2RWcdBQpR4Sz/XL/_HF28470-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN86CBv/0/MGDLfqmLDMDmhNsRtVKgQjv8z8Wv2rxBrTdrdfG83/S/_HF28470-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-HLgkWHw",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HLgkWHw/4/MqjbQRcLr4K8vhbWbsV7V5Wj4K4NrqSWdR8LRtT6x/S/_HF28450-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HLgkWHw/4/NcbStk8pXKLccbxXT8rRxXM9J2FPrGjWzMvJTPHhx/M/_HF28450-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HLgkWHw/4/NgccDNP8DsDQ3sbJXf6rSK5RFmx5J62MR5HBsddG5/L/_HF28450-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HLgkWHw/4/LR9fhdTjtQWWV5jxHLzg72ndNMvw4vqMpXM25DnS7/XL/_HF28450-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HLgkWHw/4/MqjbQRcLr4K8vhbWbsV7V5Wj4K4NrqSWdR8LRtT6x/S/_HF28450-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-wCm7jmJ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wCm7jmJ/3/MBn5w53w6cVKVLm4RwGdwmD4Wt5RGsnB2QDh6B4Zt/S/_HF28438-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wCm7jmJ/3/KHK5gV3g5NDTbTpVw72DnDn9X8vXQxRz2PR4JQKhD/M/_HF28438-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wCm7jmJ/3/MdsngmtxsnvKfQzFNjhXdWG3gDGSnwjrzqnP7zm63/L/_HF28438-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wCm7jmJ/3/LZkcqcn2HcvSP24bVRXh7RT8kQWSC5Ng2sbdxPjFK/XL/_HF28438-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wCm7jmJ/3/MBn5w53w6cVKVLm4RwGdwmD4Wt5RGsnB2QDh6B4Zt/S/_HF28438-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-5b4rs3N",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5b4rs3N/2/M44CKGcGX84sTd6dgk6QCDrvQ2W3QTmzKGtThBtRP/S/_HF28410-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5b4rs3N/2/KQGvcmKXRqjWnWLX96Z33gxZD2Fh3LqqXjcwWfkHv/M/_HF28410-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5b4rs3N/2/Kk6G3ncB9FNx8HThP2cGDD4KwsncpcZHbZf77Zq2W/L/_HF28410-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5b4rs3N/2/NcPJvzmMmK3ZKpkPcM9gZv4H8vdrCm95WzJSGXhcn/XL/_HF28410-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5b4rs3N/2/M44CKGcGX84sTd6dgk6QCDrvQ2W3QTmzKGtThBtRP/S/_HF28410-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-5X25vZG",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/KSV3qpZqJvnbrSpRqqTgQxTRgPTGrR9C99ZCnGfCR/S/_HF28242-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/M5Kmh5bDqcpqjjRfR2GjN6jzQ8QhCTJ2tCjrfcx2H/M/_HF28242-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/LksTXvVpkJTQpGQ27FSWSgVDrC6p2pgWBtKNJX63w/L/_HF28242-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/NHvJ7GrqQvbbrGkK4kqVHxSDjLQBnZM95XMv4cD8W/XL/_HF28242-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/KSV3qpZqJvnbrSpRqqTgQxTRgPTGrR9C99ZCnGfCR/S/_HF28242-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-42mw3W8",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-42mw3W8/3/M8CHKRRzpxtk3JrtfjDTbRHN2XqkQqBNH7sS4z8h9/S/_HF27467-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-42mw3W8/3/KmwL29sMfD8KZnx497TSJNK64q6fMZHDjvFKM4cGR/M/_HF27467-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-42mw3W8/3/M5xB7JsXvckZTnjxRzZzDgXTs4P2HJRzvxLj79fNm/L/_HF27467-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-42mw3W8/3/LMqX33tf3hPsRR5nh4qC95JbLD2p5WjVCXTs9CgLs/XL/_HF27467-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-42mw3W8/3/M8CHKRRzpxtk3JrtfjDTbRHN2XqkQqBNH7sS4z8h9/S/_HF27467-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-ncB29Zj",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ncB29Zj/0/Kj3vbhz7x6GsNLkk2B7xChcFRZwdtBCjkjKH8rTpL/S/_HF27458-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ncB29Zj/0/MZhPNPZTfRxztczKZNNhxSzR7sVXhrLC35QT5KFKZ/M/_HF27458-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ncB29Zj/0/KHDTqstvpTMBmkbzcjvvVgjxGW8jVF33ZvTPkFfvV/L/_HF27458-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ncB29Zj/0/Mzfm2WTGRPCK7rQ6BjPG98qkJg6sCchx3RTtMpqhq/XL/_HF27458-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ncB29Zj/0/Kj3vbhz7x6GsNLkk2B7xChcFRZwdtBCjkjKH8rTpL/S/_HF27458-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-V6MpVGC",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-V6MpVGC/2/KtFKNnRMnMDtPNwMvCqTmN3CdXPLrj9RQ647SHNWr/S/_HF27210-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-V6MpVGC/2/LJk4wx2SvrKZS8fFDtNwtdd7wnmCT6Qcv2Pztw4SL/M/_HF27210-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-V6MpVGC/2/Kgcx9srfcDt6qFt7Tf9rFz9GVQjntg84RgQBFCqJx/L/_HF27210-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-V6MpVGC/2/NWgqh9VNzt8m6p8kkV4XS3tpws3jnfHTqdSkhsZGT/XL/_HF27210-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-V6MpVGC/2/KtFKNnRMnMDtPNwMvCqTmN3CdXPLrj9RQ647SHNWr/S/_HF27210-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-WZ26bSb",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WZ26bSb/5/LNBmLfRVrTjnWFTTgKzpsdGXWxCnQSPFmSqv5W8rC/S/_HF27209-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WZ26bSb/5/LHxHcdNPr8PKtMHkBmdDd3hKwQMdRLv3qnd5BKGsM/M/_HF27209-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WZ26bSb/5/NBK2sRFWjKh5wX6f55BSCSrCPzm9HqCSzXtTsPqPF/L/_HF27209-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WZ26bSb/5/M3Thp8nZS2ZF8vvScTsfqcgH4KVDd4XBsNZzNFcqS/XL/_HF27209-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WZ26bSb/5/LNBmLfRVrTjnWFTTgKzpsdGXWxCnQSPFmSqv5W8rC/S/_HF27209-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-dDtNsQN",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dDtNsQN/2/LHhL9g429tvpQzWS8HctqrLcHsJPCKt5hgKB7DBWC/S/_HF27205-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dDtNsQN/2/LznNpWQhcmDPXL6B9gLfLZH8BBKNhXWGXqLZd7Ntk/M/_HF27205-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dDtNsQN/2/MKnssGg5B4TKDdXgDZdPB7CWwqBHbzZ5zKbGTkwwM/L/_HF27205-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dDtNsQN/2/KbPtx9S44spqDD5s86dFc3CZfSWZDCj5S5pKq27ht/XL/_HF27205-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dDtNsQN/2/LHhL9g429tvpQzWS8HctqrLcHsJPCKt5hgKB7DBWC/S/_HF27205-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-PJKPfXv",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-PJKPfXv/0/KhnLjssMnw8ZDKCCT8ZTZSdV82k8SXSnkFVCMfMfm/S/_HF27197-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-PJKPfXv/0/Lf6X746nJsvB3tkCsVBBTMBr3GHpRBtmh9dmrwdhm/M/_HF27197-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-PJKPfXv/0/LwHLmWBP4gtkgnnrd7p2fCsgMr6bgHSKkQcVF8sTh/L/_HF27197-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-PJKPfXv/0/NZzhzCdwqWx5B8NG5H4MFK3FJSqfGBzfGMFH8RMFf/XL/_HF27197-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-PJKPfXv/0/KhnLjssMnw8ZDKCCT8ZTZSdV82k8SXSnkFVCMfMfm/S/_HF27197-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-WHFm8dq",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WHFm8dq/0/NdNzts5fwJZwZTmJm5BpPWNN8K5Dqh8gKwJB3brXB/S/_WHO2408-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WHFm8dq/0/Lk2K4nxcFxfn7kwc6K4LwDnDmkdqKQ4GxK4LCfHSC/M/_WHO2408-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WHFm8dq/0/MP2phpZWbj2s9xxP54KbrVqbpqLHgB4bXhhzn38gZ/L/_WHO2408-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WHFm8dq/0/MxFJtwkJzLcBgVkWmvRrfjpL4ncJc4zC8vbqgS9PH/XL/_WHO2408-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WHFm8dq/0/NdNzts5fwJZwZTmJm5BpPWNN8K5Dqh8gKwJB3brXB/S/_WHO2408-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-HkPvwgM",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HkPvwgM/1/NKD56DbW5VNmqNTndfWwzJ5hVQTwSwbbds4LRPnpq/S/_WHO2423-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HkPvwgM/1/KQ6GzvxsCTtdwmVs3dHR28LmBqtzrshWz62zz24zP/M/_WHO2423-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HkPvwgM/1/MWPjzLr4sVSjzrG5fwZGZPwNjppZmZP7rsXWb2Shb/L/_WHO2423-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HkPvwgM/1/L4w9d3SMHw4gGggHQq87gmrW2d386q2fPSrZrPWjn/XL/_WHO2423-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HkPvwgM/1/NKD56DbW5VNmqNTndfWwzJ5hVQTwSwbbds4LRPnpq/S/_WHO2423-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-GMqtxfJ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GMqtxfJ/2/NhJrcrwsFV2cWJNdwk3mFKdNhB6QBnGVgS2GRxckV/S/_HF27221-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GMqtxfJ/2/KNzVvt84HbTXvhkpRvQTsXx2ghRr4hrfGKnQLwDLD/M/_HF27221-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GMqtxfJ/2/KJpJCvmWS6fsDStdDJVf4XLhbzvrwGGDbpvzVq2Nf/L/_HF27221-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GMqtxfJ/2/KVdBWkGNHvtPnqcqwPZrwttZprDBp2fm83DK8hfx8/XL/_HF27221-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GMqtxfJ/2/NhJrcrwsFV2cWJNdwk3mFKdNhB6QBnGVgS2GRxckV/S/_HF27221-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-wN3Jm56",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN3Jm56/1/L3mSkHW2FpGbJQXS9w2Tr4Hn7t555f9tS4HKPBqdr/S/_WHO0577-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN3Jm56/1/MtsRtrgwJrVF3LLgXSbhZCqqZfb2bbKDmVtTcPvf7/M/_WHO0577-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN3Jm56/1/MSxhmJQsg4TfTdnrBr2VprN32thLcFzvM5zNg4FjG/L/_WHO0577-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN3Jm56/1/KvwTqmjtCM8ptXRq6nqMsRzttmTW9D9FvMNk9NCNk/XL/_WHO0577-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN3Jm56/1/L3mSkHW2FpGbJQXS9w2Tr4Hn7t555f9tS4HKPBqdr/S/_WHO0577-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-mWdGWhz",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mWdGWhz/1/MpwQhMTg6KxQQpn2X64NjqtR52SJSGQ5RbrTrCLnt/S/_HF26565-Edit-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mWdGWhz/1/MJ7THkvbHx9wKK3JHRw3smCRJrbHzpxv2r2GLG4p4/M/_HF26565-Edit-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mWdGWhz/1/NPkqBWSpTnkHZ9HT5r7ZL9XtwzvbJ6q7MTNNcZqXg/L/_HF26565-Edit-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mWdGWhz/1/KRJdVf3NLdT5ncTksxKWLsCLNfKVn7CwBz9wmT9c3/XL/_HF26565-Edit-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mWdGWhz/1/MpwQhMTg6KxQQpn2X64NjqtR52SJSGQ5RbrTrCLnt/S/_HF26565-Edit-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Wz5ChdB",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wz5ChdB/1/NNC7pFJczrJqsMjNnDLzrqSkS45MDdtwc29mDnzsB/S/_HF26442-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wz5ChdB/1/LTqXhqtMnktSmw8mWRCfbDv2f6FkxMxHPJG92H7wP/M/_HF26442-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wz5ChdB/1/MvcBNGNmzH8rwLTS45BwRmMCRk8ZKMDvK4MC3hwFQ/L/_HF26442-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wz5ChdB/1/MHfVgh77NBBrD3vCJpQb6wntW6CwXPD2ncGkkFQBJ/XL/_HF26442-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wz5ChdB/1/NNC7pFJczrJqsMjNnDLzrqSkS45MDdtwc29mDnzsB/S/_HF26442-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-MTnkbbW",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-MTnkbbW/0/MpkXmX2XTLM7WGCvSjVqPjcFfNBkrKJnNkCZMtMdF/S/_HF20500-Edit-Edit-Edit-3-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-MTnkbbW/0/KW39JxFkzP6khRRHFGN9G7Rz8KPtf39q6H6d2GFpm/M/_HF20500-Edit-Edit-Edit-3-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-MTnkbbW/0/MtgLqMfmpZkHZ5rJfKwzTvjfF6CRShGKMzQ5mWNDJ/L/_HF20500-Edit-Edit-Edit-3-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-MTnkbbW/0/LS3X7fCbskNpmDP48KTMsHs5L88xNfq2gCCf47MZq/XL/_HF20500-Edit-Edit-Edit-3-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-MTnkbbW/0/MpkXmX2XTLM7WGCvSjVqPjcFfNBkrKJnNkCZMtMdF/S/_HF20500-Edit-Edit-Edit-3-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-vp25nsg",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-vp25nsg/1/KtrjM3kSChK3ZKSNBKf8hQ9McPrMNzs9FjD5ZvLp4/S/_WHO7862-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-vp25nsg/1/KsPdr8NxsVrnSxz7PNn89KH5g9Cp9Fr6ZmQ7MM5LV/M/_WHO7862-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-vp25nsg/1/Kkw9dt6TgNctVS3W4FfLsqgDBW4RZH5KkL79fnNMC/L/_WHO7862-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-vp25nsg/1/MThxxssjC3cNGbJd5SwMrpfTbDkPK3FsHMcmDM5BH/XL/_WHO7862-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-vp25nsg/1/KtrjM3kSChK3ZKSNBKf8hQ9McPrMNzs9FjD5ZvLp4/S/_WHO7862-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-BzksKgR",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/NQRcvxNCRNkNhmdhMVnB8G9NFnNMdvdSpp5kjqv5d/S/_HF21956-Edit-Edit-3-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/MBXCwrJdNkTm7nGXcmTQLPZhGn3xMdQ6cVvFNW7td/M/_HF21956-Edit-Edit-3-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/KnxsjK6GFc3PFgRZk2HNL9LK22CmPMrPPJ6C9BBrP/L/_HF21956-Edit-Edit-3-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/LhfxXWqZfqMBFRL37M9QrMG3cKdF7qXLwwCssVMtv/XL/_HF21956-Edit-Edit-3-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/NQRcvxNCRNkNhmdhMVnB8G9NFnNMdvdSpp5kjqv5d/S/_HF21956-Edit-Edit-3-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-KPtqdvB",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-KPtqdvB/0/LGvtGmDrBZ6Mfsgh5B8D4dC6NWc4dVdTw6ZFkRXmr/S/_WHO0177-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-KPtqdvB/0/K8Q6hZFcJBv555VNNTv3W9pP4GJWT7B7Ldbx8bBjz/M/_WHO0177-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-KPtqdvB/0/KjCLCBshCJv98sM5wMDX6T5mJGgNmQsJfZ7NcxbCB/L/_WHO0177-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-KPtqdvB/0/LFGfJPh965WcrgM22Nmc4L6BZLw6jfgvB6HmRrPDJ/XL/_WHO0177-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-KPtqdvB/0/LGvtGmDrBZ6Mfsgh5B8D4dC6NWc4dVdTw6ZFkRXmr/S/_WHO0177-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-j3dqcgw",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-j3dqcgw/0/L23wk8KcDmbpS7xzfxZMVv6rvmJ7PXbhRgcQ2GBXW/S/_HF29885-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-j3dqcgw/0/M7f69C3Lk8DSKxR3Fkm6SbbwR9p7rvvNsKCkFSqK5/M/_HF29885-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-j3dqcgw/0/Kq4NdpfjHNv5fQXpfJscLgqh7dHZ8HWFkn9jWrjmC/L/_HF29885-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-j3dqcgw/0/Kb7Q84LL5n4fMg89gMfhtG8GW5k44KmTqCwzP5Zxg/XL/_HF29885-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-j3dqcgw/0/L23wk8KcDmbpS7xzfxZMVv6rvmJ7PXbhRgcQ2GBXW/S/_HF29885-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-G97JJGZ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-G97JJGZ/0/NfRjQZwtc4k7NWQxcb38mdbhVV9VRWJg4JL3sQPLF/S/_WHO3868-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-G97JJGZ/0/MgPGdT7wVFhT2vMT4BKjxsqMn6W5tn7GQvBpbVJPq/M/_WHO3868-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-G97JJGZ/0/MSvwnJwDTRZKgHgdMgBTLZWPRFmHd3XZwNFQKzXmz/L/_WHO3868-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-G97JJGZ/0/Nf9jmf2HJR5SST3FgJrGbSzqHvcTpXh8W4HXWDXqn/XL/_WHO3868-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-G97JJGZ/0/NfRjQZwtc4k7NWQxcb38mdbhVV9VRWJg4JL3sQPLF/S/_WHO3868-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-tpd6VnS",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tpd6VnS/0/NF4QXSRdSXhRJzZtjdWTtGRsztNDvjv2HDXJfkcDL/S/_HF20975-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tpd6VnS/0/L5c4mSbWGXCj5L7bj23VDBBtzgQm9gNsdfkrZPTwJ/M/_HF20975-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tpd6VnS/0/KtjW94DXLqTkkL4gQC5WXzWkMkwsvqpCPsxVmsGLT/L/_HF20975-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tpd6VnS/0/NDNJm9PkH3hQ8hHTB77w248bQ2VXTJXxGrhBrL8n9/XL/_HF20975-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tpd6VnS/0/NF4QXSRdSXhRJzZtjdWTtGRsztNDvjv2HDXJfkcDL/S/_HF20975-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-6PVG6JB",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6PVG6JB/1/MnfHvkGzMJrNgtScMz82qSJtJccgR7xP9rs4bckCf/S/_WHO2330-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6PVG6JB/1/LfgrnJcMxZs9bZpGLmTGmtjKDMWnPJwXVKkcVC7Mw/M/_WHO2330-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6PVG6JB/1/L2Rfrx5hZNcspDQtmdDZHXXjBNrqcCrVJXkJC3kHF/L/_WHO2330-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6PVG6JB/1/K9fpmtZth4vZsCmhvXfcMnrr4VPQsdd4tvdqBbhjf/XL/_WHO2330-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6PVG6JB/1/MnfHvkGzMJrNgtScMz82qSJtJccgR7xP9rs4bckCf/S/_WHO2330-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-qS5cr4C",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-qS5cr4C/0/K4nZfLwGv7SmzrSMBh7xfjbsQ2TfXFds8jDQCbjfN/S/_HF20207-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-qS5cr4C/0/K7jLh2Z92ScWkCStqD3zkjT6hnPQWtn4K5ZjBZspJ/M/_HF20207-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-qS5cr4C/0/MjF8dBsDJtbTvmQMNQjHwXBwCpjQQXtgpPG7Zhvkw/L/_HF20207-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-qS5cr4C/0/MKkPDt23JnH5mXVGr3qFkg98sSSPnh3vzLTD4KkVT/XL/_HF20207-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-qS5cr4C/0/K4nZfLwGv7SmzrSMBh7xfjbsQ2TfXFds8jDQCbjfN/S/_HF20207-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-JqBKZg5",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/MG3JCwVTc4VkDJc4ZtWQK2kJpMpsjd2R5t65PKwVR/S/_HF20208-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/MkR3TJxxXSJn7QhbLKhgG5xWkmGjzwW97X2BtS7Bp/M/_HF20208-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/MfWBV7Kq5pKJnq3j5B3HJv6JwGp6nwZQQgm3zFDXL/L/_HF20208-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/NKZr5FGZcrcVDDP97dpZNVWGvzf7w7c7JDwZLpnGM/XL/_HF20208-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/MG3JCwVTc4VkDJc4ZtWQK2kJpMpsjd2R5t65PKwVR/S/_HF20208-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-LJ85DTs",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-LJ85DTs/0/LXMsnHwPdHZ9QC7LCZgGB3nwChGsVhFW699mPKNTq/S/_WHO2217-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-LJ85DTs/0/Mr9pQxQSvkjgmhsMQvccwX8VLkCKd9cWwwVM4GCtF/M/_WHO2217-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-LJ85DTs/0/Kv7nfcSFRTTZGxgPWMFjBDJKHKfqDZGjXQWvJ8wXJ/L/_WHO2217-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-LJ85DTs/0/Kg8X576hjmhXJL4bfbHtggKMphvdDZPQbM8CcjBdp/XL/_WHO2217-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-LJ85DTs/0/LXMsnHwPdHZ9QC7LCZgGB3nwChGsVhFW699mPKNTq/S/_WHO2217-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-VQ3wXnh",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-VQ3wXnh/0/LQ7cTk4NXDhp3CCTTDNSGBqCNvbCRmsQVKb5MkJ8w/S/_HF22782-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-VQ3wXnh/0/MRHnsm794HVFLK3fbjn4WW8kc26DwQd8kJrjMP8HK/M/_HF22782-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-VQ3wXnh/0/NSdFm3cBMHLXBVm8DTMg92CRpjKHFhjj8GbFH3JRQ/L/_HF22782-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-VQ3wXnh/0/MVxrSnj8DPNrB6Sh9GXf8bQbZ5mXNpPmJv9MQJsZq/XL/_HF22782-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-VQ3wXnh/0/LQ7cTk4NXDhp3CCTTDNSGBqCNvbCRmsQVKb5MkJ8w/S/_HF22782-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-phL7LGd",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-phL7LGd/1/LCSFCwBW95VSgRvxC9zFCVgG7sdGg4XkCN6JNWNDM/S/_HF22501-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-phL7LGd/1/NPZWCFxxk2SzGGsc4hhcr6qW5gzwLr37KhJ3b9LbQ/M/_HF22501-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-phL7LGd/1/Kk5sdtZPmcLdPbszSZQXZ7XD4XskSHF63g5bRJB6M/L/_HF22501-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-phL7LGd/1/M6GqhsxCG5hnM5tq3K84bLbtdbnqxFbkTqnpJd9RT/XL/_HF22501-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-phL7LGd/1/LCSFCwBW95VSgRvxC9zFCVgG7sdGg4XkCN6JNWNDM/S/_HF22501-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-hrkcBwd",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-hrkcBwd/0/MLNPFJPk94NPQNpGJ3D4DT9qQ9cZcD7vbBH2stJPV/S/_WHO7870-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-hrkcBwd/0/LdSFdGkCQ4mvrxzzL9jPwxqr75rNrL5HzmWbnNxpX/M/_WHO7870-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-hrkcBwd/0/LgDQ9WsHrcc66L4Rpg3hVCBhpktfHQmWNrrSx8D24/L/_WHO7870-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-hrkcBwd/0/K3jFSvZMww4X3RZCCm34DK4hL8BJghFWzLLpxz9PF/XL/_WHO7870-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-hrkcBwd/0/MLNPFJPk94NPQNpGJ3D4DT9qQ9cZcD7vbBH2stJPV/S/_WHO7870-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-CpzJc6m",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-CpzJc6m/1/KN9RFBchZjxqT4LXNbSzHC6dnNKCfFvWTSFFQnKp2/S/_HF22975-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-CpzJc6m/1/KvS8WkjKLdL9CNWg6xHBtRXr4GF5MwMptr2HtwZKj/M/_HF22975-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-CpzJc6m/1/LZx72s6XGVXhR2jv69bs875qJKCVrQKPjHrNvFXvt/L/_HF22975-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-CpzJc6m/1/MqCmFcSCwVCFjWgqmhNSKVRvksttHqvNwTMbXsxVD/XL/_HF22975-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-CpzJc6m/1/KN9RFBchZjxqT4LXNbSzHC6dnNKCfFvWTSFFQnKp2/S/_HF22975-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-zdVVWjr",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zdVVWjr/0/LhcN4h8tRnQW9fCMPFWv3HKBRv765zgxr45rPPPVt/S/_HF22834-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zdVVWjr/0/MHF8HTZWpMCvszs4tJ9s8vJpH3LCSKVvtStqWJdBk/M/_HF22834-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zdVVWjr/0/MSTWNH5jFgW77fVSzGx2MqmvtBc6kScL3njK8XHVG/L/_HF22834-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zdVVWjr/0/MGvP7dnPPxrwcvjPDgx3Dv2v4nkqg3GT8r68hMbVq/XL/_HF22834-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zdVVWjr/0/LhcN4h8tRnQW9fCMPFWv3HKBRv765zgxr45rPPPVt/S/_HF22834-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-rXSB5Xk",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-rXSB5Xk/1/K7LSfsFPcKsp4PJ7Txd9dfddvBZHnsJQgPVFDhk4x/S/_HF22501-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-rXSB5Xk/1/KzWPH2Tw9wfjCbdcSgDHQRLpRSTV3DrZv9fx6sjHn/M/_HF22501-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-rXSB5Xk/1/L4f97GDd3XbDnfcqxXm8q6xTB76Fj7g4g9zrwHt2p/L/_HF22501-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-rXSB5Xk/1/MDdNCzgCj4Lm8dJmM5ZLGnHCf5NxzXVhvf4pKZ2Bj/XL/_HF22501-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-rXSB5Xk/1/K7LSfsFPcKsp4PJ7Txd9dfddvBZHnsJQgPVFDhk4x/S/_HF22501-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-XQXSZzW",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-XQXSZzW/1/LD2QmV5g8CGGbcbRpkG67WNvQwLmw6BhqbF2L3J7R/S/_HF22123-Edit-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-XQXSZzW/1/LFnZ6WTRWj4cp9PbSSWztv83CgC6DMTK9W4b8zXTk/M/_HF22123-Edit-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-XQXSZzW/1/NTgC4cX6scnb2WBB9dThSD7SxvDdjgXVg4JpSGCwX/L/_HF22123-Edit-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-XQXSZzW/1/MS83SFtCTqbk7DBwg7GZsFHfkxB5z8mmGNCxkGXxQ/XL/_HF22123-Edit-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-XQXSZzW/1/LD2QmV5g8CGGbcbRpkG67WNvQwLmw6BhqbF2L3J7R/S/_HF22123-Edit-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-5C4Ph8B",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-5C4Ph8B/1/NDkRv73ZMN3Xrb7J4S3cMvJvHNGzz5Ck7K3n5pXcL/S/_HF22112-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-5C4Ph8B/1/Lzm9pxN9MPxhfGBFspz24dPkXFmF578VTTtrjnqt9/M/_HF22112-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-5C4Ph8B/1/M7gqdq43bMmpb9SxWBx4zNPsfsfqGrN84t8CgdDX2/L/_HF22112-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-5C4Ph8B/1/MhZKGPj79v5WRmDVJ84t6HKxL2qfXBdjCM4xjLnxv/XL/_HF22112-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-5C4Ph8B/1/NDkRv73ZMN3Xrb7J4S3cMvJvHNGzz5Ck7K3n5pXcL/S/_HF22112-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Wtwbr3H",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Wtwbr3H/0/NCRJ6BBD7nmQ8DzwHCNdCXf5jW377zkFC76w4PCXc/S/_HF22077-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Wtwbr3H/0/MCq8M2MD3kMRZPXwGMfLTghVLZ5Xsn7TzhFmZtLQ9/M/_HF22077-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Wtwbr3H/0/LcQGVNRtz3r7JK3mm3bd6t49VbzmcWRPCsTS55Wmc/L/_HF22077-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Wtwbr3H/0/MhZcSQjPD8qKXkkzs5hhCPT9mnR3CGgfpGm5BK82F/XL/_HF22077-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Wtwbr3H/0/NCRJ6BBD7nmQ8DzwHCNdCXf5jW377zkFC76w4PCXc/S/_HF22077-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-p6NmgC2",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p6NmgC2/0/LMg6FkPLHnpPJLzCShftPD79DMgJrDqSNvkJtBLhw/S/_HF22061-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p6NmgC2/0/KvK7TKDRxpjFVDPbP8ffzF3vgfHvvSgZrzgBRzbfx/M/_HF22061-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p6NmgC2/0/KFKwPfg9nH6fNkTZnJWXHdpHJ2zxdkLWRK9k388Jz/L/_HF22061-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p6NmgC2/0/M8vphbDBv5LRNJs8FSnTctVpFQCvgfXdV4rgBcMMb/XL/_HF22061-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p6NmgC2/0/LMg6FkPLHnpPJLzCShftPD79DMgJrDqSNvkJtBLhw/S/_HF22061-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Vgq438x",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Vgq438x/2/NJbCsMSvHNk57P44TF5xrjq3D349rpNKTDtdGMs7d/S/_HF21751-Edit-Edit-4-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Vgq438x/2/NJNsXqmJQx922MPqtvbwXB9d4pwnk2nKNcs55DMBn/M/_HF21751-Edit-Edit-4-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Vgq438x/2/NgTVGfzNdKHWFpKw2rDDBj5v7j4qRWDd7S6pCsS6X/L/_HF21751-Edit-Edit-4-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Vgq438x/2/KMst3VFdt4wvLP8HKTCcZ35s2f8SxGtnBPHLqnqLz/XL/_HF21751-Edit-Edit-4-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Vgq438x/2/NJbCsMSvHNk57P44TF5xrjq3D349rpNKTDtdGMs7d/S/_HF21751-Edit-Edit-4-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-RSk94M9",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RSk94M9/0/LNcmk8RtWB3CrkgWB2Vb4Fr9G7V3ZtNM7wkF9bs42/S/_WHO0574-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RSk94M9/0/NVFvVDwxz2CncXqgShvdRJQKL42DHzX8fsJhWnTk9/M/_WHO0574-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RSk94M9/0/KsKrzQHfWskZDxSzGMQFzNMP3mGJjWRFt56pFnRd3/L/_WHO0574-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RSk94M9/0/LDqSD56H2PjRpzxFvBkn7pN4DwpCmLWqZRtcW59zr/XL/_WHO0574-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RSk94M9/0/LNcmk8RtWB3CrkgWB2Vb4Fr9G7V3ZtNM7wkF9bs42/S/_WHO0574-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-dc9X7hT",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-dc9X7hT/0/NdGpxgDpsNcBpgQz7227j84Rs2Gzkqdhz2rFpM6M6/S/_WHO0567-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-dc9X7hT/0/M45SbSXgqtCHsDrb7wQbVGjJXrjCxhCCC8r7MN6HD/M/_WHO0567-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-dc9X7hT/0/LrBh7GzxgbWDVHDG6pQCvLM4vshr2KQVVNbQVb8zs/L/_WHO0567-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-dc9X7hT/0/LzFKxR29LcdzrtBvWwJC8DHR79NQjNZ32Ntj6X8F2/XL/_WHO0567-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-dc9X7hT/0/NdGpxgDpsNcBpgQz7227j84Rs2Gzkqdhz2rFpM6M6/S/_WHO0567-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-RWN4LZn",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RWN4LZn/0/Lhd8Wtcvq35hC4zBjwW2G4McLKdVdN56wGrhqF6Sc/S/_WHO0446-Edit-2-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RWN4LZn/0/KHZrFCNZbrxdsccZVCVwwKs6ZdxVtkfQgnq3VHfW5/M/_WHO0446-Edit-2-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RWN4LZn/0/Mn3LtZFcwK6wWg5Z3vhtwqLQr8JkK7WbF4NkX8ktc/L/_WHO0446-Edit-2-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RWN4LZn/0/MHtXXnPxnV3bgK374NQK2JrvHMLjDR35mRb9tKK63/XL/_WHO0446-Edit-2-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RWN4LZn/0/Lhd8Wtcvq35hC4zBjwW2G4McLKdVdN56wGrhqF6Sc/S/_WHO0446-Edit-2-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-7bqwnm3",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7bqwnm3/0/K9NsBcqPMP9R7zWjGHn73688FXkj9VNBz4tc4crdf/S/_HF24028-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7bqwnm3/0/LB5wjjgKjRdzxZFFxWLw5wFgTkzSRctXb8R6X3LjX/M/_HF24028-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7bqwnm3/0/LF2X9t4VH2rLKnb6WDLwZSjNw7dbRgGSf4htp6X7f/L/_HF24028-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7bqwnm3/0/MZNDFKDZXgNLsDjvRVZ3KSDW7s5wPJfKbCKG5PgBf/XL/_HF24028-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7bqwnm3/0/K9NsBcqPMP9R7zWjGHn73688FXkj9VNBz4tc4crdf/S/_HF24028-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-H8rkkrz",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-H8rkkrz/1/Mwt9KBkrms26NhrKqMLFz2HFwbDdvLpWhq6pJdw52/S/_HF23970-Edit-3-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-H8rkkrz/1/KzrrNtgMwXKq56ZkJ86TBcXknjBvnjhZ3Z4hgSxRs/M/_HF23970-Edit-3-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-H8rkkrz/1/MLnkJK6jXMtdbPdfSbb7FFWvd43S8LNvtf5nLppVC/L/_HF23970-Edit-3-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-H8rkkrz/1/LJBfQbSHhCfkvL4RX7CpVP6rsTf7vGtzBf35p3vbb/XL/_HF23970-Edit-3-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-H8rkkrz/1/Mwt9KBkrms26NhrKqMLFz2HFwbDdvLpWhq6pJdw52/S/_HF23970-Edit-3-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-zbzV9Vs",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/L2ZQ6Qt6LTNjnSm33ng5BstWQzDPM26DBWzsfvhFZ/S/_HF23850-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/MQJzCPLtwntzz3k89skhP6wFvMnRSPXvc2nKb9XwC/M/_HF23850-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/LV4VGdRQHBRQmhd2C5JRSj29cQRVC26DdztGgCw4W/L/_HF23850-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/MvtRsN5cHWVqQTzfCdQRcNRg2nw7Tdrgcz2CD29DJ/XL/_HF23850-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/L2ZQ6Qt6LTNjnSm33ng5BstWQzDPM26DBWzsfvhFZ/S/_HF23850-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-WkSzw97",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/0/ML6tG6KpPs5RxPHwbFcNWD3Xzs4rcKG22QJ9qQTCM/S/_HF26695-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/0/NHZZpqxGmkDmrL6WCsW7jQZTD96FHmBrhkcRwj77q/M/_HF26695-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/0/MbqPH9L9WzSv3cR8kht8CscVppSbRWHgMP3GgW8LD/L/_HF26695-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/0/LfhjXZbBqd36tkqdx5VRJnjHbN8W4RmC7bk7ZvRsv/XL/_HF26695-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/0/ML6tG6KpPs5RxPHwbFcNWD3Xzs4rcKG22QJ9qQTCM/S/_HF26695-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-VmbmHdH",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/Kppxs9vVRFSd7gdvK4qttJK5dHBxkVHpLr7zZQtH7/S/_HF24377-Edit-Edit-3-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/MhD29shpxtZ3q3kDxTwVSFTHHV8Dggzgbb3bh7rvJ/M/_HF24377-Edit-Edit-3-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/NLbGf3DRgPrDFjxCw8xQ5sjMkhvH737P3mDXzCW3D/L/_HF24377-Edit-Edit-3-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/LmhNB4sZVQKLscxjJJ4cQxkWMCtsNDRptWsQfKZvJ/XL/_HF24377-Edit-Edit-3-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/Kppxs9vVRFSd7gdvK4qttJK5dHBxkVHpLr7zZQtH7/S/_HF24377-Edit-Edit-3-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-6SnrfHn",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/LngFz6fHRMsVc6WsNKd2wM4tWvkMt9DMNSh9M8qVd/S/_HF21289-Edit-2-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/MjGztNT9qcvb9QgHzL48972HqVWcDkn8FNmCd96K8/M/_HF21289-Edit-2-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/LKj2cnBhVx58J6z3TQzFw5Rf6wGCd6XWdK4BZjdPZ/L/_HF21289-Edit-2-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/K5K3M3wprXJs6VQthkrz6JwH3gsxwVdJXGkCcJ68g/XL/_HF21289-Edit-2-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/LngFz6fHRMsVc6WsNKd2wM4tWvkMt9DMNSh9M8qVd/S/_HF21289-Edit-2-Edit-S.jpg",
+      "rating": 5,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-qRdRJrJ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qRdRJrJ/0/K9xzQCspMnjCqWWwpXD3Rr6B5jW532gqCGqMSjB82/S/_HF21261-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qRdRJrJ/0/KkD3t6JPCCQprrLN8bqtPQ4gCxqpGLGzz7bKkTDfL/M/_HF21261-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qRdRJrJ/0/LZTB3zKqdNVTHhBDRzZ7mWQDvZPjKgVcLbQPmCFxv/L/_HF21261-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qRdRJrJ/0/NLQ3rcKwHBwkBGMTTjRRPnpfPxLJXLmdHXV96qZwn/XL/_HF21261-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qRdRJrJ/0/K9xzQCspMnjCqWWwpXD3Rr6B5jW532gqCGqMSjB82/S/_HF21261-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Gjkng3g",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/0/L5NZP32ZD6k2skhS5v3bQggSppX939LqNKz56f2JB/S/_HF20950-Edit2-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/0/M9SbcVkfLrsDr6XN3hTmQDfMfDqxQSnS3DVnpFhxV/M/_HF20950-Edit2-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/0/KZDQgQnzbgLgjdFDvs95vqrT7Hzc7ddbHTMGdc9dx/L/_HF20950-Edit2-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/0/KhL4xc2wgJDH9PmZz27NHdCZtjtBnL33ZmLG9Z8KW/XL/_HF20950-Edit2-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/0/L5NZP32ZD6k2skhS5v3bQggSppX939LqNKz56f2JB/S/_HF20950-Edit2-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-JkQg5QR",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/0/Mk4m9SBNwnRH6skxz2Z5JsP5S7pLg9TJDjXxQ9Pdz/S/_HF20805-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/0/LQ5DQWKzj5Mb5KxdvbBPqJvQ8wCC7txFpGrdrm6kQ/M/_HF20805-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/0/KJw9WPzXBQwb95pJZzBShKNW6nkVLW98vWN5sHZtJ/L/_HF20805-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/0/NTC48Fw9ZfmKkC3ZZSLxTJpj8kz6pSrQTtgnTnMhG/XL/_HF20805-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/0/Mk4m9SBNwnRH6skxz2Z5JsP5S7pLg9TJDjXxQ9Pdz/S/_HF20805-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-KKFT746",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/0/Mv7gxrRNkcT4qZnQF4qLwbk8Gtn9t88xGstvZcJNk/S/_HF26751-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/0/KZLTTvrTQzJJj9wvTN2gjvrpRHWhSTX4Tc3d6nTPN/M/_HF26751-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/0/NB3znJLDKLPcJJrLT3b8SpMZmKZxvztmwZF2qP29W/L/_HF26751-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/0/K5rDTQbL5vNkznrMjRnnVDRtvRpFnMBkKjcXtp2Dm/XL/_HF26751-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/0/Mv7gxrRNkcT4qZnQF4qLwbk8Gtn9t88xGstvZcJNk/S/_HF26751-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-VzCVb9V",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/NNfZZB82bfhBcBFgL67PzBRKjHpQCnkfpphCJRRrw/S/_HF24872-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/LN9CqX5nPV5t5fQwkFjJRKL2LVnFBkdCvPDBdCCv4/M/_HF24872-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/MqrbDqkWpbchhLQbWhwzhjBzgqC4MHQTxtvzxcXxK/L/_HF24872-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/MSBnKQ67HjZfg6S2KwB6ZNjh6p5Rd67pBd4X7j4Qs/XL/_HF24872-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/NNfZZB82bfhBcBFgL67PzBRKjHpQCnkfpphCJRRrw/S/_HF24872-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Mgmt7Dx",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/2/Lxc5H56Cjz4cjpCdBDSHbRSMSM4FDwqDFV3HTTXXj/S/_HF25817-Edit-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/2/KKLZbXfr73KPCzVLR5zJbQbfqxMrv4KXzZmjkzf2w/M/_HF25817-Edit-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/2/LgJrT7zKtWS5FNx7VhbQjGhSLMkg7zG33tpp5zfxx/L/_HF25817-Edit-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/2/M2Wzspw4SMt5VM2tt5MzgrJmmk2L7MhTcQXmTn2gH/XL/_HF25817-Edit-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/2/Lxc5H56Cjz4cjpCdBDSHbRSMSM4FDwqDFV3HTTXXj/S/_HF25817-Edit-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-qkcWxLr",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/0/Lvv29d6cbVg4DCVSns54hJNW7wTzWMQ72L5gJHRWm/S/_HF28530-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/0/K6sLtShFmmgzgVbBPF93Rb9dqgqbDDFf8cKtqFqvh/M/_HF28530-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/0/LC2sFrPKsRhgctkgJRvCJwTr5R3xX7XTSc3Ztwp69/L/_HF28530-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/0/Lzg6QrpLwq9fwFTnh7bg7FxGcXXpM6xZq5HwnFPdr/XL/_HF28530-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/0/Lvv29d6cbVg4DCVSns54hJNW7wTzWMQ72L5gJHRWm/S/_HF28530-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-9BJr2pc",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/KpHxLqk4NSxf9mTVQSpM5xXT9vCF334L7c4GPcPJw/S/_HF28398-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/Mck9hqbr37XKJpMqK4PjLTkzRtp9RvCZWB3xC4Tdq/M/_HF28398-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/L5GbRcd4cR6kf2WZFvDhTWh7JGJXXzGSjpfDr4Fhp/L/_HF28398-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/NfTmRXtxwbk2HnSM9Rjkzn7dxqpGFNQDcG8pfFNq8/XL/_HF28398-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/KpHxLqk4NSxf9mTVQSpM5xXT9vCF334L7c4GPcPJw/S/_HF28398-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-V6hWQms",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/0/KQH49JMnHj3n6zhThjQTb2mjS6cKsHMxW7zCMM4wx/S/_HF28106-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/0/Lb86K3NjmxP7zRvw3MDPB5MCLf98tp66NtCTbmw9g/M/_HF28106-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/0/K6g4vcHQn4Kk9Xm4ZrtmnQbDb7frP4bsVmHrqbq4t/L/_HF28106-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/0/M6vgfmzFv7w94msJZmGkwZ5gJPVRbXm9xncF7T6sV/XL/_HF28106-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/0/KQH49JMnHj3n6zhThjQTb2mjS6cKsHMxW7zCMM4wx/S/_HF28106-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-JVgpDGC",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/1/LzChVSSMKD6FbfcvQtqctzPXmHDTm5DHPxfvZq8cF/S/_WHO1617-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/1/MKnjChFMPTGF63RrFHPr38f7K47WHp9x5cwpkk5nX/M/_WHO1617-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/1/M5qJgbm4bxF8DPhvKJSwhw3MQTkBzT53RRMxTgC6M/L/_WHO1617-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/1/KvxCvzpTMMBXV9h6n3MGhhMthbGdDSdCVbsLwqwCD/XL/_WHO1617-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/1/LzChVSSMKD6FbfcvQtqctzPXmHDTm5DHPxfvZq8cF/S/_WHO1617-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-f6ktZZ4",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/0/KZBD7dHWQdP7spSVWW6TVcbJXC5j3dc4X2sHBt7Wq/S/_HF29988-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/0/MR2fddrrmg8Hz7TkjRfkvh4Lv88jD5ZgfQbzkhkLH/M/_HF29988-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/0/K9h8TmS24n6794rWGDJZNKnxsDQpS6N5gLKPRngQg/L/_HF29988-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/0/LMjfswMjjfhttN5nXtWdJPLTG2PzjS4Sj6hzGnJNJ/XL/_HF29988-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/0/KZBD7dHWQdP7spSVWW6TVcbJXC5j3dc4X2sHBt7Wq/S/_HF29988-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Lbd9fRD",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/1/L2XZ6QsZngrrDFwsjFQDCvTtMgD6F6Bpvnb2sGd28/S/_HF20152-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/1/LBWMpdMjDWN4RzgSh8wBmHN8W4nWGLn2trhZbVMPx/M/_HF20152-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/1/MPdksmwmJBCzm8T7MZCNcxjBDHN7HZk2WcJ56nHS3/L/_HF20152-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/1/LL58q3mDG7GSZCvRtRKwFkHnjcDCmxSCmn5PDsZdn/XL/_HF20152-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/1/L2XZ6QsZngrrDFwsjFQDCvTtMgD6F6Bpvnb2sGd28/S/_HF20152-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-CGgQbpL",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/Lq4BzBtb3BzDkBr3bcdxsPL6HdvRvFgjfCbdPC7zC/S/_WHO1617-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/Lb44ZPBj6z4ntFxLZLgJ9bBZrzDZM84D6Qdf9Gc67/M/_WHO1617-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/MSTftTf6V8C29gQnBQ3ZVfW69tGCpGNJP6mXGxwwd/L/_WHO1617-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/L9VXDrDHJN72BcbnDNVFPH3x5LfDrZ8MFFpvvJ7R4/XL/_WHO1617-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/Lq4BzBtb3BzDkBr3bcdxsPL6HdvRvFgjfCbdPC7zC/S/_WHO1617-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-RSJ5xX8",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/LH5g4jqdfpLH9B7bwP6pR5t9tXBw5xPNmcfqKfcmB/S/_WHO1424-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/LL826zrMczbCzGhmXCp6cLj9P5sbXP5X9bndfLsbP/M/_WHO1424-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/NC4rkXjX2sGpH5B3V8HB2fZZwnFSqMZp9MNmD6Vvh/L/_WHO1424-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/NKTHNVsL5b8FDk4wfmKRHtQzQHg759j6r5bb5LfLt/XL/_WHO1424-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/LH5g4jqdfpLH9B7bwP6pR5t9tXBw5xPNmcfqKfcmB/S/_WHO1424-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-MbtLmTk",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/1/MFxbHqnw5mpprn42DXLVCVLZm5JcKK7WB6MPHZGQS/S/_WHO1384-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/1/LW79M9DjWxBZ5FzQWkzM88cG5w29cBZ4nr68jtMCQ/M/_WHO1384-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/1/LFNkcBkX8Zp4q5XZDKvnDK6sgPLZxjJ93RcG6b369/L/_WHO1384-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/1/NLGBD6Xtbr8wRb5Bf75Px9QjG8HBKRbmfTtbBq5DN/XL/_WHO1384-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/1/MFxbHqnw5mpprn42DXLVCVLZm5JcKK7WB6MPHZGQS/S/_WHO1384-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-ckkf2x2",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/L5bFtf2Mxn5GrFHXhPSgDJC2fwjvLj2qwTwjMb65L/S/_WHO1316-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/LN4SCTdFFjk5Fbzqsv2CqSX5m7Js4Nz9xDqd4374W/M/_WHO1316-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/LjMwx6xcjpzDBJdkcJjhJB3CvwTdVR9kfqgzxkr7H/L/_WHO1316-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/NBHGhs9LccCfK2t7b6QDfMxsrxChdMZ8MjFnthhRC/XL/_WHO1316-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/L5bFtf2Mxn5GrFHXhPSgDJC2fwjvLj2qwTwjMb65L/S/_WHO1316-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-r4vtqRZ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/1/KVxDHKHRz9JmhrVSbWbT4FxcGPGrx4WNrwgp7zxC2/S/_HF26279-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/1/KdWCgZkdDxSD5FGxdF6fxVFjhf8RT34VZ3NKtK5zh/M/_HF26279-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/1/LfxR3gTg997D2fmtdQ77rpn7KnPBKv4MHkRbggCCG/L/_HF26279-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/1/Nffxp5Vvq6KmFZcxH3MMKj2bFPQ7bTBghBtDrpZZm/XL/_HF26279-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/1/KVxDHKHRz9JmhrVSbWbT4FxcGPGrx4WNrwgp7zxC2/S/_HF26279-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-MgfHLmJ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/1/NMJHgLBhsFz6t9R9KhwvZt2phdBVSq9qc78mBwRMm/S/_HF26097-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/1/NCVtT2kGNHPzsWH6dLskXv4pt3Wvkk7dxjBwP9LF2/M/_HF26097-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/1/MJhHPbKNdBVBQQQXZ9XMGgq76SNwk2wJFVvWkQcR9/L/_HF26097-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/1/Mb6HNJQTtVjj3stZTnrQbm8C2ckzWn6K4XBKpx2vz/XL/_HF26097-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/1/NMJHgLBhsFz6t9R9KhwvZt2phdBVSq9qc78mBwRMm/S/_HF26097-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-v8JKwBT",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/2/LzwJNvXcQ2bmHKnp4MmBgkPbQG9cbSHdWL3QWpndK/S/_HF26080-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/2/LTSD8S53kPS6qGgRM3QqRgZzNQmRMXjNH4PgGqXJc/M/_HF26080-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/2/MCTPS49qpmDHJbqMCnzHLkstCj4R4GhF2bdvLBcz7/L/_HF26080-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/2/KwNDZN7wWjzJQv4VS8zsFcVdtc5zVxzLJ2Lp4kWmr/XL/_HF26080-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/2/LzwJNvXcQ2bmHKnp4MmBgkPbQG9cbSHdWL3QWpndK/S/_HF26080-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-WBJ3qRg",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/0/LkjLmmrLmpbwVcKqtjNg8D3vH8zr3hZHcxJxCFChJ/S/_WHO0776-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/0/KH4HFxr57CKPTjqJXMP52CvKtsBvf3NnXF8ZRXzj9/M/_WHO0776-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/0/LW6pNDXZtcszkNkHbDBqtgNzFRsPMvkZG384vNhNx/L/_WHO0776-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/0/NTJHqJHqZd4GFqmShWjRwfwRhZVB2Jkzxv5QFq3Kn/XL/_WHO0776-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/0/LkjLmmrLmpbwVcKqtjNg8D3vH8zr3hZHcxJxCFChJ/S/_WHO0776-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-3x9Q8Zp",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/0/MSTXd5tLdHdnpM43NLR4Jf8ZJJk8VBkKfDp9ndpKP/S/_HF23330-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/0/LDdQ2L2n8cgpg76gtq68MStXTtmkKm6M5WcFNN7Qr/M/_HF23330-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/0/M7W6jgXsXghhjm85fPrQh2bKfPXLD8tKdcqJCSBdt/L/_HF23330-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/0/MWtcwftPvhhjcRMzpvwXL9pVH4drnvS3hqDkRHNj6/XL/_HF23330-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/0/MSTXd5tLdHdnpM43NLR4Jf8ZJJk8VBkKfDp9ndpKP/S/_HF23330-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-sfHM7JG",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/NGhN5Cp8KRsgD8K5RgwBRmBG7G7BSQxdwV3jt8pSm/S/_HF27078-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/KW2J5sRkRKc6H2Sdf2zPwjQmdkBJp33rztmpXLrDH/M/_HF27078-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/KckTRG33GFQsF8LX6Gr26LvTsnZ5kZWhGnbKkT8JB/L/_HF27078-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/Kc7BGjwmcsRvdWjsf6VhWtjbKvbskrRkbL6LSWRMp/XL/_HF27078-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/NGhN5Cp8KRsgD8K5RgwBRmBG7G7BSQxdwV3jt8pSm/S/_HF27078-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-rkvTsCG",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/MssPzcdBFSqSNzQ8sP96R79dnGvNNqbgsG39v7QdT/S/_HF26679-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/Lzwd5XQTtvxGTqMGQ3xW9CbPkWMPf4CGkcGg9qrfR/M/_HF26679-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/MrLzQGHJHx3NM5nr8xmrhCbfH5bbSKnmGqPLP3vXS/L/_HF26679-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/K2nR7s9cRbRNtKsfV7bLdvG7Ld46FGn3X6H7LBHMK/XL/_HF26679-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/MssPzcdBFSqSNzQ8sP96R79dnGvNNqbgsG39v7QdT/S/_HF26679-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-gdmkLfh",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/KNT8MFqBvf99vJknhZR7fH3BNrmfCH3vLx9cGKMjp/S/_HF26564-Edit-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/MwTqzMkr6Pk5VdFHqHjMV2z3j8vmzJGkPz4LzBBPM/M/_HF26564-Edit-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/MxVGnHjvMNpJWNk52HJf89Fs9cTKcn9xn89JRVvnC/L/_HF26564-Edit-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/LZng5hHmrS472Dvn8GqFfqfG82zTTXbLjvjXLKG9g/XL/_HF26564-Edit-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/KNT8MFqBvf99vJknhZR7fH3BNrmfCH3vLx9cGKMjp/S/_HF26564-Edit-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-qbqVg6X",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/2/MVt7sfSXx2DjPNF5GHWsbrZQ7X897pMNsR8zjhZqp/S/_HF25962-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/2/KZgGzHRS6mJL6JvZTshjtRBRkhGL5mZcTcqLmHWZ9/M/_HF25962-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/2/KG3mPFxjpfPTd4k7n8HcZ7GKv4mJG8thdHTMRssZD/L/_HF25962-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/2/KPHPr6MVkM33X78HMczXgGB9F8kchWCFGTj3wjMQV/XL/_HF25962-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/2/MVt7sfSXx2DjPNF5GHWsbrZQ7X897pMNsR8zjhZqp/S/_HF25962-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-M3fXnkq",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/MdGbBRcpmBVMcPczBr7nVqsjk58tJPVpZXNdQV6Ct/S/_WHO1071-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/KP4q63QBnvxJqWxK47fGvbnNMV5vtkjd8B7vN37qX/M/_WHO1071-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/Kv59w2rmr9RrdJtj2FxPxrRF3vVFzRnNjpxM6BqCV/L/_WHO1071-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/K6q7NdQnVHCPZzz7ZvLnRK7TNRN6mLq9C28sbwgc4/XL/_WHO1071-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/MdGbBRcpmBVMcPczBr7nVqsjk58tJPVpZXNdQV6Ct/S/_WHO1071-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-mKKzXgK",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/0/L865nszHM4HRcfFvRsp6PTfHFNT8m9cL2rRSzLjnT/S/_WHO1803-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/0/L2pctH6B2ZdKJGhM4KJwH5tcFqWV74c45RqdfVCms/M/_WHO1803-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/0/Mq9zJgN8pDh7XgB8zvMcWHfFPGFQWGVTBDPpM3zPW/L/_WHO1803-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/0/LDMxnf5H7LHb5cNVrkP29JjpCtzTBg5GBZSc4B5L9/XL/_WHO1803-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/0/L865nszHM4HRcfFvRsp6PTfHFNT8m9cL2rRSzLjnT/S/_WHO1803-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-qVp6kFw",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/0/K2XNrtMvXtcJhjSz7Snvm5N9mk2rQxPxnmh9f3mZp/S/_HF24420-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/0/NMMg3LcKQnDpsVn6dvTBkDcf8G5TDwg4TW3WjcGWw/M/_HF24420-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/0/KZ6HNM2PRwFftVkfZR6vHMhc5VsXGH7Kqq79kLh9C/L/_HF24420-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/0/MVjGWJfrsDVxjhBHGPXKrHgf999kHJQb79wDgPj8P/XL/_HF24420-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/0/K2XNrtMvXtcJhjSz7Snvm5N9mk2rQxPxnmh9f3mZp/S/_HF24420-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-RmsxHdG",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/LG3bHTF6rQ8vF5HD9PnqvVrGMRh36MTNWZNg8Q74H/S/_WHO2454-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/Lhv3rWPf2vH2qbbnj9m9mbfxGkfcK5WghWNbwzHzX/M/_WHO2454-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/LDLj9k3HsK7tpB455x2FSbTCCcTDF9RDDxQ3L7FBZ/L/_WHO2454-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/K539tx3NdMJPSwB5Hc3x3Zt3QdLCwFcMjtgX9VJxp/XL/_WHO2454-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/LG3bHTF6rQ8vF5HD9PnqvVrGMRh36MTNWZNg8Q74H/S/_WHO2454-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-PdXB57m",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/KGLf2Bbx6PLszTxqRwF4Q2j5FP4dkXthn2NS3Ssr2/S/_HF24351-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/KzRMTzkztKtd3KXB9sBq2Zzrh64QQsDrpzxMvdH3w/M/_HF24351-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/MWtsdWq7DTtzr4P7wCHckrSjbL2vZXWSPNLH8zgZP/L/_HF24351-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/M5Z5RhvL9cjzv96hh5fCj2QGVgHTNmMrSn59SrZc4/XL/_HF24351-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/KGLf2Bbx6PLszTxqRwF4Q2j5FP4dkXthn2NS3Ssr2/S/_HF24351-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-WqfdZgm",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/K8rxccZtNT4NKpXC9FjD3V9FpJk4mk5WHvHCbjpcb/S/_WHO1580-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/KgFhFmcZnSSZ7G5rm789tvDS6zjxcVbD9VxjfzKr6/M/_WHO1580-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/M7bwThwRhFzj4cQ4tRMfsgwS3Jvd2BcpPXc5QXMXL/L/_WHO1580-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/M3GXVpTXwj4LNJ8KF828sdXK2WdFjtFvH8SvPtpFJ/XL/_WHO1580-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/K8rxccZtNT4NKpXC9FjD3V9FpJk4mk5WHvHCbjpcb/S/_WHO1580-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-qrgr2Sr",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/Ks5WHTLk2NtRbRh9WcH4jwMCtDjXZt9VKFjRRQLX9/S/_WHO1849-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/MVMzQZmPhMcGqrccS95rHw767RXGrRtb44TkjKRb9/M/_WHO1849-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/LML96fsPv5cPDBH3kjqhrbssMjQpKzfDjRXFfCxNT/L/_WHO1849-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/Khgs8R6cGKhVKjW5G7rdqzmnmx5MXwcVc8PCNPczk/XL/_WHO1849-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/Ks5WHTLk2NtRbRh9WcH4jwMCtDjXZt9VKFjRRQLX9/S/_WHO1849-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Hh389tf",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/0/LcJJMpbgHvVV7rjHMgnN7mwr9HGthTNV8k6B48SHX/S/_WHO1977-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/0/KRVK9gKFbqHqChcRHnN59qzKqkvVL8vZfj2c5tQgk/M/_WHO1977-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/0/NLr96NGsPjNLK5CxqqsWZ7GzJKWxNB4xW2HxCBQNs/L/_WHO1977-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/0/MC3JmKNtMQFP9NHR7dsHXg3TwmQ2Cc7kLzWHDcV6F/XL/_WHO1977-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/0/LcJJMpbgHvVV7rjHMgnN7mwr9HGthTNV8k6B48SHX/S/_WHO1977-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-nCx27XD",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/MbFDLTKhpRZgjcCfb6wCdd4S2DXLhqNZLKdgkKq8k/S/_WHO1200-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/NjB9TfJSwPPh9XdW9LxCJhsfdPLnVbKHLqSXRxz8p/M/_WHO1200-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/LDmDP7m96f5B54cDZCZRnDkdLLWKcwn9qdfvVBcnx/L/_WHO1200-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/NHTDFgvkkZqbB8LXPPwcNCHrSb8F9PmrV4KBVMcBs/XL/_WHO1200-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/MbFDLTKhpRZgjcCfb6wCdd4S2DXLhqNZLKdgkKq8k/S/_WHO1200-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-tt5Cp24",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/MTz8CcdQMdRkDDhpZD8p4tcLjMh57vjMjj2d7gv8K/S/_HF25036-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/NRqwdptf57NpLQN7SR46KDGLCVLqrLLd5FG6T4xPp/M/_HF25036-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/L4fKmzKXDwj2SKmFxSMvC2Jjkg85KpsjHQ9cwLmxT/L/_HF25036-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/Lp8zQVzkvQVqJQkVkFQ4G5JJbs78XhXVWvBsGRwNm/XL/_HF25036-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/MTz8CcdQMdRkDDhpZD8p4tcLjMh57vjMjj2d7gv8K/S/_HF25036-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-87mwd9t",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/NRgWS32LqJSCXJTGm8kpVFhtvH5rjQP2PJZqPSMNw/S/_WHO2047-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/Mgt84b6rDjMGvrbN5ftS2CJ93MPs8x6Vs5jwDPXBt/M/_WHO2047-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/NNCrcgjxdkMtrbqwxcWQqLnDTfxFwNw4rBrCqDDpM/L/_WHO2047-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/MwNVxP4GnJhzpzCLGzBbskLjcNkvRw77SvLHFwmnS/XL/_WHO2047-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/NRgWS32LqJSCXJTGm8kpVFhtvH5rjQP2PJZqPSMNw/S/_WHO2047-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-5fjB6Xt",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/1/MDf8prgg6kBW3S9BKWk4nD7pqmvxfQwj9mhPGWDBp/S/_WHO4312-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/1/NQkDQDsWgXtXQvz3bfcRv4mvskQL9ZvMCJ684M5t9/M/_WHO4312-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/1/NJMS2qtJrqJLqnBCdcBCNXgtdSHJSRjLnmvnZksHg/L/_WHO4312-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/1/MK6cVqmmGVfPLwGF4DZnzngZp4mgLnJ7TP7QxVD5h/XL/_WHO4312-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/1/MDf8prgg6kBW3S9BKWk4nD7pqmvxfQwj9mhPGWDBp/S/_WHO4312-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-WgjwjVs",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/NPDLWxRK4X72H85kvPJhNjmcVR7xSPcbXzLf5Hdp3/S/_WHO4137-Edit-Edit-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/NXgxx8582r3x6cHKJNfFTnsLnZtfj8HgWJhBXq8BC/M/_WHO4137-Edit-Edit-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/KsNq65hfG4FDChkRjxTSpqrSff4wHkMxSSwVJRSrB/L/_WHO4137-Edit-Edit-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/LKrJM2MMRBQKXZ2ZC5fLbBBt8kFvn8Cfxb4j3pD4h/XL/_WHO4137-Edit-Edit-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/NPDLWxRK4X72H85kvPJhNjmcVR7xSPcbXzLf5Hdp3/S/_WHO4137-Edit-Edit-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-H5RR9Fs",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/NdVS7NSJ2cqrVj25dDttHFsxKBTCVdtgW4qBt69HL/S/_WHO3964-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/LrVWJhwcjkbBmnWdgwXBfwvsbw8LM5TVjMpWXr3vS/M/_WHO3964-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/KXzjJqxBvPzvcHVSCMMDB9Q2S4tKzT4qvF9KgSXCb/L/_WHO3964-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/KdtbCgwdJbGNrmFgVMTML5P2FpZk2xrNGKmQd9K2T/XL/_WHO3964-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/NdVS7NSJ2cqrVj25dDttHFsxKBTCVdtgW4qBt69HL/S/_WHO3964-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-X96mCPq",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/3/NR6S6tLvGCxWCK2pcSbjS3fZpw5QKVCTBNMppMVVs/S/_WHO3067-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/3/KxsFxLNK3xcdbBzjzk9rDSN5qzKgXZgbq2vk9fzRN/M/_WHO3067-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/3/K6NfJXNX8mmTjVHT2krqTwqBbXHNJ773JcZVH5kCR/L/_WHO3067-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/3/LqRzv3cMGPnzHbL8XMvGw2p5vNvhGdT4Kd55bGRJD/XL/_WHO3067-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/3/NR6S6tLvGCxWCK2pcSbjS3fZpw5QKVCTBNMppMVVs/S/_WHO3067-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-pG9NjFW",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/LbF6PKGWHCzXS4QdMfWzppqgcvj8hJPPPf4bRXNq6/S/_WHO2969-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/KKq3qjXspfSrfW5PhSZ6kN2D2HbzXVWVJmLV8TTsk/M/_WHO2969-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/KVtSm48bkMCkBRgKnGg4ThSxQzVsGJfHHkX6Bv8ZP/L/_WHO2969-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/Ktjh4ng3s3frgfG4dJBCmcHF3tW72jbCtp2qDhpmx/XL/_WHO2969-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/LbF6PKGWHCzXS4QdMfWzppqgcvj8hJPPPf4bRXNq6/S/_WHO2969-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-k4B5f5g",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/3/LH278xJWpvPGDHk9hfGgFDmLmKTzbSGtQX5Xgp5ph/S/_WHO2960-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/3/KXQSdkBJWVqWJHRJHcMW5bSTf6QW27nTHSZV5fkPk/M/_WHO2960-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/3/MbKpMpPfgRtsPfRDXhP2LMDW4cv9RJxFbLr9jPp4m/L/_WHO2960-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/3/NZF86JVXWWV6zPVQjTsmTCDTQgKKjKpvwP8zVLmJ4/XL/_WHO2960-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/3/LH278xJWpvPGDHk9hfGgFDmLmKTzbSGtQX5Xgp5ph/S/_WHO2960-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-zPPCs4s",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/Lv7rc9MMrBHp4TSbRmvwJNMGd675sKcfvt6LRDsPc/S/_WHO2790-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/M4r6CLCgMgPwvwWjHsvMbkgd2bKWrHbGBxszG67Nq/M/_WHO2790-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/MQGXkggFZDQsX6DcTKxxNr7cFZGjfxjsDXkDG58f6/L/_WHO2790-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/MDzm9Lz25BpJkTjGdKXQRt54H35RHN66fKhRQnSzF/XL/_WHO2790-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/Lv7rc9MMrBHp4TSbRmvwJNMGd675sKcfvt6LRDsPc/S/_WHO2790-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-NGJtWC2",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/LZ5QTPf6LTc7sxTMzrDMDfC8DQCbf3FPLTN88zHp4/S/_WHO4729-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/LnJD6p5pHRbVcCMWhGKmV3SxSKcxbsKnGb2K7wZD7/M/_WHO4729-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/LKxnjwPS45pT3fmrCQFj7gQ3CF9hV7wD95hLHKzw2/L/_WHO4729-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/MDckW4ZqNTk2NJL6H6cZhmm9fwjWzPr3T8wtLBNpX/XL/_WHO4729-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/LZ5QTPf6LTc7sxTMzrDMDfC8DQCbf3FPLTN88zHp4/S/_WHO4729-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-CdPF4Wx",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/3/MdkR2WHPNRbFjVmvmzqDNFdszNwx3GmfGQQFMZHVT/S/_WHO4729-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/3/KP3N7g78SQkvgPBxjShFnQpGs2qGxr69fvV29SRjW/M/_WHO4729-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/3/MZRS959JfdV4LMWdcfJVnZQDSknbF69Ngt7MtCMhK/L/_WHO4729-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/3/KwZjNVTLbrrgnpKD6pvxhCsmL9htJxjzTvvFrxJMX/XL/_WHO4729-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/3/MdkR2WHPNRbFjVmvmzqDNFdszNwx3GmfGQQFMZHVT/S/_WHO4729-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-GPGwrks",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/MZWD5pJhsbPwRzjzbsMnWW8JjnQ7hF4246tbg8sKt/S/_WHO4704-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/Kgc49c585JdJKqtmQHDhQMKqvqHbHhdQNbp2jvgbm/M/_WHO4704-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/MsR9WxqKWG6MrpbBp6XKXTnZfFkG8zqGQtBqGHXnt/L/_WHO4704-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/NX2fqfk6DG66t5Jm5TVjsh5SngFXKkFMvckVTD2Hr/XL/_WHO4704-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/MZWD5pJhsbPwRzjzbsMnWW8JjnQ7hF4246tbg8sKt/S/_WHO4704-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-HBFJHND",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/KHS3jDVzvVRf6qBZm4LmLPXddvpmTdphj5VdV95jM/S/_WHO4693-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/KW8th8SJs5pgKF9Nzdvrd4dBZNzSPVJz7GmBLbk2C/M/_WHO4693-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/KZqg38zPz64qpZMGmv7fsZHbRs8j4p4ggqnDtfCtg/L/_WHO4693-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/Lc9cGLbxdFSNVZD5TmzRwJ43pCThJdMXR8BpG2DL2/XL/_WHO4693-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/KHS3jDVzvVRf6qBZm4LmLPXddvpmTdphj5VdV95jM/S/_WHO4693-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-9BbQphG",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/NMtpv78sMDnpCB9fwFNXsh54dVXDhDJF8KtVV2s8S/S/_HF28558-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/NhwZ5qDHRTcPmsznr5rcXHHLMtLS53qcKJRTmB5R7/M/_HF28558-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/NWvtN8mxVfMJ6Vz8WTHCD6XRxK5Gdz5BR7xRTbN2g/L/_HF28558-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/KvD3GmcngszsnP4ZBqBKpQtwLdq39J6pzPHCNdQDc/XL/_HF28558-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/NMtpv78sMDnpCB9fwFNXsh54dVXDhDJF8KtVV2s8S/S/_HF28558-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-Qz68CtR",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/K955G2jgKHcQLttXdSG2v7K5GNspXSz4HShQj8855/S/_HF25792-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/Ndrq8DB7rXJhs6jgbfCrwrWJCH2rnsf2z9vTsZspv/M/_HF25792-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/MNDGgms8FvgX7gMfHPr74Dzpx3qjLB3ZdJDMZdhft/L/_HF25792-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/LCGp6fjKFvTjZDr3KSBRmNQ34LTXwm6gGdfCpfbgp/XL/_HF25792-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/K955G2jgKHcQLttXdSG2v7K5GNspXSz4HShQj8855/S/_HF25792-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-7XF2NrG",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/4/NfKKZmPsmF6MwsczCV7WbmHLRm5V8HHVTXXXkMqz6/S/_WHO2852-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/4/NKJKR5QTXjbJmjc7F6B7XKzZT7pHqLLWWkV6NWmnf/M/_WHO2852-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/4/MGcxXxxppzhFSNz5D5kfm9GTg2KbfPmbgkvD9Bzjk/L/_WHO2852-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/4/M4PQZC8RVdV4PWC56kgNJ3c9p8QfLdGB5Wjvzj9n2/XL/_WHO2852-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/4/NfKKZmPsmF6MwsczCV7WbmHLRm5V8HHVTXXXkMqz6/S/_WHO2852-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
     }
   ],
   "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White": [
@@ -8620,6 +11350,708 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-vmMfszQ/0/L/_HF22771-1628-2-L.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-vmMfszQ/0/XL/_HF22771-1628-2-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-vmMfszQ/0/S/_HF22771-1628-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-kKcx52H",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/MPJgFjsP8DfkqMRcch82QfKqxKZzCgcDh9LkhWq8r/S/_HF20313-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/L9pLCC3m6LDpmrcrxZkJgs37LQfFhLqfRFTntJQDs/M/_HF20313-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/MqRnH643F9P92D45pCRT2bnPnVPWDj44WH7nQDj5q/L/_HF20313-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/NJJDXFxkr4DzgbmCt4NkNCsMZT8CRXBbc6nC3PDch/XL/_HF20313-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/MPJgFjsP8DfkqMRcch82QfKqxKZzCgcDh9LkhWq8r/S/_HF20313-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-7Z2rczf",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/KkmX8dVVZr89xvG69vMjcmjkvLZRNx3sdJHx9f8N5/S/_HF27908-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/Mj57bPmzrXCHTRC64PNwKKdtXzDMX39vQjNxzW2Qr/M/_HF27908-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/KdKdmWQK2h7cwFrM4pD73KcPcnDC2mtBhgc3QXZgZ/L/_HF27908-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/Kfxdcxzz9p8zDcqSMsCW82gpbT6gB89Tj9hD7sBgR/XL/_HF27908-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/KkmX8dVVZr89xvG69vMjcmjkvLZRNx3sdJHx9f8N5/S/_HF27908-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-vDwX3B8",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/M7HktsFzv4k6G8K3VtSCg4GZRj7FPKkCQNJhdRB2j/S/_WHO3758-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/LpXtsgnVRMPh8LjRDq6fxtN7W8jZfsQsFDVpZBJq7/M/_WHO3758-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/KtVLdS68kcnfnqf9cLxbrwhGNrqd9rXbDFDK9P732/L/_WHO3758-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/MLTBpQMzFPK8jKmtpNwsbVnkW4phdT4P2tHBqhgDX/XL/_WHO3758-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/M7HktsFzv4k6G8K3VtSCg4GZRj7FPKkCQNJhdRB2j/S/_WHO3758-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-4NBJjDX",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/L3pBnCh2w53ggqRfqMvB9g9vczbRj4NMqXnPQJNWN/S/_HF27468-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/KhNHgHWcw4ZXzsfXDTRLv8wz8PsHfnT5RndJpPZpv/M/_HF27468-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/L6WjKbLbfXgBhSwF6XzRCtMr8hgTSKHhzDQX7c4HX/L/_HF27468-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/Kpp5qKh6pw5XSZFjhzR7KWpDmD9ZLZXGXsKtRDnQM/XL/_HF27468-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/L3pBnCh2w53ggqRfqMvB9g9vczbRj4NMqXnPQJNWN/S/_HF27468-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-5csGp2n",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/MchVF5nD48TFBmJsT939n9fdLBkv9SmbMDLsGkcK8/S/_HF26044-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/KwBNmfLMZRN68NnNk5Jcp4ccdmcm2pwjsFp2xxJ7x/M/_HF26044-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/KJNpCB8x3hRgKfqDKDmNzcSnV8DQtrdCNGrSdRCrP/L/_HF26044-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/NQBbvPwJfsjBsPcDFtQBnhmQtRTxL6LHTCWrk8j7f/XL/_HF26044-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/MchVF5nD48TFBmJsT939n9fdLBkv9SmbMDLsGkcK8/S/_HF26044-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-wG2H7zm",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/K7TFb62RH7f3JknmGqSjH6GspmLGLRVgTpzGFwdw5/S/_HF25771-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/MDSnBS5KhK3NtFmJ98nQvFhWhsDsJhjv2Bzkfbn8X/M/_HF25771-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/KRC8KwswLxnVvhD9p5sPtQkGk5x6nNHdjfKpHQ8Xv/L/_HF25771-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/L58B6fVH9Cf2NZfLqVvj2rbVmLjMJMhmRNvGwd3hh/XL/_HF25771-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/K7TFb62RH7f3JknmGqSjH6GspmLGLRVgTpzGFwdw5/S/_HF25771-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-j3RgBNG",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/LZsQTCVGhMkNRkcMGZr47GK5skxrxZBdgsXW34P3L/S/_HF28700-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/McNB9VhxPVGRTNp8nt6L98ZWRmmh22wQcz9JCxnWb/M/_HF28700-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/Mg9BWvJStSvr27knbMMVfhGFtvzdX3zGdBcKXnfZj/L/_HF28700-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/Kx5XB83wKZQWgGqf4L4GsXjxRnxDSjHQDMfKsD4KM/XL/_HF28700-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/LZsQTCVGhMkNRkcMGZr47GK5skxrxZBdgsXW34P3L/S/_HF28700-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-9xnQbpJ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/MvLVxmDT45Tf88TctbssNxbVnpvHvBLzddLjWBpQk/S/_HF26605-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/Mbz7RnHbwftmpPHXPVdHWh3FskzdLzt4pgdRSBStf/M/_HF26605-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/KK2c9zgnPb2tVQmzmBNJmBFJ6xXXdGkTSzL4VhWgm/L/_HF26605-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/MXZftQdp5GvP2j3wL4RLsTp5F5qHKwg5QP3XmFKPW/XL/_HF26605-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/MvLVxmDT45Tf88TctbssNxbVnpvHvBLzddLjWBpQk/S/_HF26605-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-wvg9ZKg",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/LbPCqF4zdB53Dqcrt2VKbm8Cd9LsVphkzrg4DHG4d/S/_WHO2933-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/NCSghWgz7QnXBpfQBxbfq2JJtX8X2372xFgz7m8Ft/M/_WHO2933-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/NWtQkN6hT3QFgC7LvKDjR8mBqP36ZPjgW8Krm5g2D/L/_WHO2933-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/LXfmzx9ffzVrm2GbPfXXM8vXDsXqGBCHmfTc6pnd5/XL/_WHO2933-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/LbPCqF4zdB53Dqcrt2VKbm8Cd9LsVphkzrg4DHG4d/S/_WHO2933-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-KfBpfF6",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/LSdK6dCp4LtHHp8c3K3StGGgbNP5cGBKrfC6wzKDb/S/_WHO3802-Edit-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/K5TpccDdmChB5xQFqL9VsdpQNxgxg79hMhzdjPk2S/M/_WHO3802-Edit-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/MMWjF6nPTPkNrNqzqGzT8gNnXXtH9ngNWThz25fp4/L/_WHO3802-Edit-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/MJq3nbKPfcZf95RVPWzfDjNZggS35LxrD5MX6ZjtT/XL/_WHO3802-Edit-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/LSdK6dCp4LtHHp8c3K3StGGgbNP5cGBKrfC6wzKDb/S/_WHO3802-Edit-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-SbND2kk",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/NCnpQr9pdTZPGJ2Pw5CBvqDgg6Ptz2J6GbJxsmL2W/S/_WHO2327-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/MkXmDKT84NjZzzBQxtZBWRrHc5b73Bb9h7TZZg6z3/M/_WHO2327-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/M93RzxLMgGbgFKJ5cQr53QMmxBF2jNQbPFgLzspHD/L/_WHO2327-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/LNHsWLgDMRK78z7cGCLpCfVXzrnWTmdk7t47bk74f/XL/_WHO2327-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/NCnpQr9pdTZPGJ2Pw5CBvqDgg6Ptz2J6GbJxsmL2W/S/_WHO2327-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-b94MfwV",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/NJ5CvkFcSndzqrwrd4bBgrM3jkHBcBcQXSQ6NFpHv/S/_HF27227-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/LCbmvzGnrXM3H8JcdhPFzcvsvkgs9bcgchq8SPWc2/M/_HF27227-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/MPtv6ZcFbrz79Chn2vXxfJFjbwBQ89k24PDzgjB39/L/_HF27227-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/L7VbT538bt7xHs3h4jgKFFmXh5RjRCzqvqfqfFwnz/XL/_HF27227-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/NJ5CvkFcSndzqrwrd4bBgrM3jkHBcBcQXSQ6NFpHv/S/_HF27227-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-Mw2qHrj",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/NTJQtSH93HFLFDC3WDhSmN2TVkv29wZb7NFWdN7Cs/S/_WHO1882-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/NC65Zt8WvJfBjKgxqwBsrLB4tsSf5vMwXj9569bHn/M/_WHO1882-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/K7Dgb69SRStKPZcHtcfXF4zvWjjM8XkGZ8Z6gLgH8/L/_WHO1882-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/Lp87hhR8d95c23bzq2GKHrtjWTD3VTbWbfJVRb4Gd/XL/_WHO1882-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/NTJQtSH93HFLFDC3WDhSmN2TVkv29wZb7NFWdN7Cs/S/_WHO1882-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-SWgzjbr",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/NTSLR9FLw6sqdxR43QCVf4t4X9XCd44BZHvmP52KG/S/_WHO1900-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/Lt3GK5xxVDMZsHDJ5KqVwxCtxFbb3xvLwRxg8kSDX/M/_WHO1900-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/M98BqRV9nw4QwjWBWG96XC5BhLZxG4cMcwmKmFMM3/L/_WHO1900-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/KkkQGmvPg4vbFRr85HSkg3ZLxMCHDv8C4W2bJbB6q/XL/_WHO1900-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/NTSLR9FLw6sqdxR43QCVf4t4X9XCd44BZHvmP52KG/S/_WHO1900-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-Wf6JT6Z",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/MQKXLWVGBWGFMtcjBs48ZGfprW624vL5hwXNpg7LH/S/_WHO1774-Edit-2-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/LwTZNbtbtmGJckqR2tVhmf5CKRfxMNLRDfXLBSZnG/M/_WHO1774-Edit-2-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/KDwTBgTWCZkfnbRvcg9XCCPVsSjhqT7WCfmvZ7BZt/L/_WHO1774-Edit-2-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/NDF4MgCM5VqXjs7f6grnM7MLzXcvKbRzRtxxKJfRM/XL/_WHO1774-Edit-2-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/MQKXLWVGBWGFMtcjBs48ZGfprW624vL5hwXNpg7LH/S/_WHO1774-Edit-2-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-b2ctkGC",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/KKz4DFjrB7bnNqGhm8KqpbF6LGwbXMgt5GSr7FP6x/S/_WHO0305-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/Kz75bhKGzDRcFDH6tM3dsjQbtmfLPK38tcLsvKR28/M/_WHO0305-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/MhWXtfzPpZ3LNvSZcdnccPBGq86dg2bbB48XCjxGj/L/_WHO0305-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/LCZ3NNGBg6DngMLwtpm6bxzQHj7dzkMtGg4rvqdQS/XL/_WHO0305-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/KKz4DFjrB7bnNqGhm8KqpbF6LGwbXMgt5GSr7FP6x/S/_WHO0305-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-NK73FJ9",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/KTM8qtKjdkBkBgRs4Q6zbNGfjwhJB8xtNv85kMsGL/S/_WHO3286-Edit-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/L8tjSJjZpXJLMxnzvFDFGJwxvDPCpcScRdzjRXhBz/M/_WHO3286-Edit-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/MJnVXztgH7J5H7cjVp2st4crGB6sJrJ6LvF78sJ3T/L/_WHO3286-Edit-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/MJw4T7bSM7LpmhHcZtBNQxhtkkXSxTcWnJj5RxRkb/XL/_WHO3286-Edit-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/KTM8qtKjdkBkBgRs4Q6zbNGfjwhJB8xtNv85kMsGL/S/_WHO3286-Edit-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-Pz3rfmR",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/LZH5hwKzfQXhfbLhnGJLm8CtK6nFrTgPTWjRvZNp8/S/_HF29509-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/M32XBWs4jhCx6NnvqSWnJn5RRzDgnjZXkhhHLqDch/M/_HF29509-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/NNXW4Tg6qbX9rHG928GL6NJHQJdQHgVPvp2pJmBB6/L/_HF29509-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/Lf9RDv9dGDXZ72Rjhp6J6H7FXHM5nd6qkXzFjF3PP/XL/_HF29509-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/LZH5hwKzfQXhfbLhnGJLm8CtK6nFrTgPTWjRvZNp8/S/_HF29509-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-BRh4835",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/M8zzwLG3KGbxhpSSFvdZZcXc2nDnGr4hCTVjzNmkQ/S/_HF29626-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/LzM9WcKsxHcDbVW67M7mLzphMpFwC3qJ5bFHKwk7d/M/_HF29626-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/NBTJTZH6TnX8QCXhBRvBgfnJjVhGjTWs3qXDXtKqd/L/_HF29626-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/NB469chLX3t94ZGDR89DtjVxQfMTsL5tBTbQVJVXJ/XL/_HF29626-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/M8zzwLG3KGbxhpSSFvdZZcXc2nDnGr4hCTVjzNmkQ/S/_HF29626-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-R5K27Hv",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/LmnX2LwRkLGSkrkTfZ7XKq4zKGKtVT2W8pZfZm5jW/S/_HF25162-Edit-2-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/ML2HhJpcWcDPWpjxkcvH39KzrKzNbghp2ZJ7zVrG8/M/_HF25162-Edit-2-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/LFKkh4gTtSsf5pVG5kmtS28kzW3wsvz27WGbtvdpW/L/_HF25162-Edit-2-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/MCjwMsSqS8ftzzxpzM5pK2s2PfqdNjS9NpsX5vnTT/XL/_HF25162-Edit-2-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/LmnX2LwRkLGSkrkTfZ7XKq4zKGKtVT2W8pZfZm5jW/S/_HF25162-Edit-2-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-QzcBW9G",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/K3bRzddrKVdVx5Xzzg2vX53SptK94ZjrDsPV3NKbM/S/_HF25152-Edit-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/LnzrQX4Qk46n7V32DQ3DK3XMzWRH5TgfgK29q2P2R/M/_HF25152-Edit-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/NFvKstrSPdCRHb5vBB7GCs6rjjB4vNx5cdkWnpFm4/L/_HF25152-Edit-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/NgBVXdBQTXvFdsbkxQTBhwPwWQMGgsdRFSKKHKkTJ/XL/_HF25152-Edit-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/K3bRzddrKVdVx5Xzzg2vX53SptK94ZjrDsPV3NKbM/S/_HF25152-Edit-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-dbK9xpf",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/MN5d3N53psdRCsnXRZskd2f2xmdzD3SWz5vLCvWHd/S/_HF29786-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/L7pct8ZT9SmCxnN2SZjwTMHHJ7D8N9cSfBg4DMmHN/M/_HF29786-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/MHFJ8Q9DpjJMNvCvvSW6T2gt2JW4ggVDzxbqKcBK7/L/_HF29786-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/MR9SMngp3tWrHHFcMf3978ZRqxxzShHvjwp65mg3B/XL/_HF29786-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/MN5d3N53psdRCsnXRZskd2f2xmdzD3SWz5vLCvWHd/S/_HF29786-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-MQfFD3X",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/NHcxKDLb9d5mRzgsQc5tH5TtZdSHCS8gK8RcTBQMW/S/_WHO0531-Edit-2-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/NDFtkv2MF2j8mPjPzsFXfJ3dVG6B4ZSSR4SNXWtrs/M/_WHO0531-Edit-2-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/NV5mWf6XqcFLLsGTcS5kLsfVCzB4CXqzW5vF75vpg/L/_WHO0531-Edit-2-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/KP8gRt2pwQR2NJ696NMDjxLwq8jpcG72vPxmP5v4t/XL/_WHO0531-Edit-2-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/NHcxKDLb9d5mRzgsQc5tH5TtZdSHCS8gK8RcTBQMW/S/_WHO0531-Edit-2-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-QjxSGFd",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/Lgw633H526VtmBkZ6WRMcNBfR6Msc7RrxfrMLZvJz/S/_WHO3677-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/K5CTzdQZnbFFGWjxt39tccxF2NHFGMDqC7MLM9MX3/M/_WHO3677-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/NJ3gqgxqpHBHcJ4dT7qrkBwhRKK4HrVmz58gcbpVh/L/_WHO3677-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/Kf3TVKwpWBJsGPWSj5km6L53GLtdTQM3cR5wm3vzK/XL/_WHO3677-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/Lgw633H526VtmBkZ6WRMcNBfR6Msc7RrxfrMLZvJz/S/_WHO3677-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-gVpntH9",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/KTHxWpwT529LJssCqJN6D7Qhjf4WH8NR5jmv263pq/S/_WHO3448-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/LJBkvRdRN9xq8kmvsz3qqZ4PcwR7NwWNdQTjpWWSM/M/_WHO3448-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/K28S4zGNgCn525tdRMx2Vzsk4M39WBtDSGzZWD24x/L/_WHO3448-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/NfqsdrB4HfZkbDnMNsCKJ2whqLhBwSGxNGm4mTTpH/XL/_WHO3448-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/KTHxWpwT529LJssCqJN6D7Qhjf4WH8NR5jmv263pq/S/_WHO3448-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-4m4P5PB",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/NJ4JBC6fnpvmfLq9LXNFV5Rnc4dwSDSZWWsSp4fCf/S/_HF28460-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/LNrP38Z4tS7MLNKdN2WpBbb3xJQ2W8VXcfzpHPLQt/M/_HF28460-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/KsVmhpr8NLb9kxJcB8WTtdS3HZGDCJSNBqCjmMrvN/L/_HF28460-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/LrTnM4k3LXBfXmKVf8SrgNfxtcVK4MCMMGhsLL6Pd/XL/_HF28460-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/NJ4JBC6fnpvmfLq9LXNFV5Rnc4dwSDSZWWsSp4fCf/S/_HF28460-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-qpFsCT6",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/LHTJxrFpX8wPHJMSQD2GCjwc4DDMQB65H8BB7kGVP/S/_HF28242-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/KdJthcTJRmnKjDGvvVBxXvD5rWQPtrBWnmCj7Vj2w/M/_HF28242-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/LPNt7RKKSQmnh4xfsDfd4MNpN9zhWC3MzPHPgTTxc/L/_HF28242-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/MBJ3SJ46SWw8LfW3hhtpmcmQ7sC9kLk8nNKzDDxhC/XL/_HF28242-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/LHTJxrFpX8wPHJMSQD2GCjwc4DDMQB65H8BB7kGVP/S/_HF28242-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-cGN4m2x",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/NJZvkNW2PrMGWfswWKXbS8PLJkCMCVWPLF7fPCnrG/S/_HF27205-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/NXkp95tqSdbThZHSfZhcMRCWgjXfpJ37crTGV6kWC/M/_HF27205-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/KWhPVRfr57CnxmKT3hXVwRBVVRD2Xp7nZrGRp7QSX/L/_HF27205-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/KQhtkzkwfGr4Sk8gw2thJZFsHv2W5C5gTX8g4jQT9/XL/_HF27205-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/NJZvkNW2PrMGWfswWKXbS8PLJkCMCVWPLF7fPCnrG/S/_HF27205-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-c8KvSxs",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/KHqtZzPtW8TjVw5SfGgWzfKHMTJcRBMGLFVzkxVX3/S/_HF27209-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/K3W32LCzFLfrgJmJ3CxRb6k3q5QpWc8XWFz8tWW7J/M/_HF27209-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/McVdwx7SgGWWPDGZ2C4nvCXt7chQb7KM2452mNHjB/L/_HF27209-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/Kgpvxnm7n78Hn5ZJxMBr5SxHLbh3BBwQsLhDQWVSM/XL/_HF27209-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/KHqtZzPtW8TjVw5SfGgWzfKHMTJcRBMGLFVzkxVX3/S/_HF27209-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-nTkWVjB",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/Mgg2F9GLt5cHdCSBVbqFMzcnKwFMVnbRhSZShVHLN/S/_HF27197-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/KkWGVkjptTqm5TCPr3nszTDBJTdxwpmJjf6KffQCN/M/_HF27197-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/MQZZnfNVTgRJmvNCZHN748gbTMjtR7cHwLnM9tLzj/L/_HF27197-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/Kzz8R2hqt5kJT3n4g7GV9m8CCq3CsjPZgZH4vcncx/XL/_HF27197-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/Mgg2F9GLt5cHdCSBVbqFMzcnKwFMVnbRhSZShVHLN/S/_HF27197-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-htQtDrk",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/K2DZ5ssF2dPtnHPWFzsdcL8FR55FFNcPS9RqqL5Mc/S/_WHO6737-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/MgZDVMWXvgJ88KWFkjHCqSQdhHZFRGS2MZh97kdnC/M/_WHO6737-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/Ngm3S5cJ85qjM6k3mJp7M6vGCN6LwBMGNb8B3Mt58/L/_WHO6737-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/Lb2pq3pWDRkGh4dVqLT9NvB7s2t34sb9VRMwBZv75/XL/_WHO6737-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/K2DZ5ssF2dPtnHPWFzsdcL8FR55FFNcPS9RqqL5Mc/S/_WHO6737-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-nDVf27H",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/KKx2H3qdNZz2LRF9z9hdGZG3T7DgRPLF4RnKgLRvj/S/_HF21956-Edit-Edit-3-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/NhT7vz22PV2qVptMfkgPntqTFV9qZXJZsvq8Z37Nb/M/_HF21956-Edit-Edit-3-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/LwnJcJXZmwPRmgXh8kQcpgwpnJTrjp7QsFvZ6XL4b/L/_HF21956-Edit-Edit-3-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/LZjsvfNjkPWG3JkjVKtKx5TZ4xVFSHSpC295zJxQF/XL/_HF21956-Edit-Edit-3-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/KKx2H3qdNZz2LRF9z9hdGZG3T7DgRPLF4RnKgLRvj/S/_HF21956-Edit-Edit-3-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-nzJgHZH",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/Kxz7zRwftJh8mQ3gJKkWfkKtsqM35ShnqZ8TMSxqJ/S/_WHO1449-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/MjD6Db2Pt8X7QF5JqGNGJV9C2dgtL39GMdqsqp5wW/M/_WHO1449-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/LmZtGDLszNXvPRkFHnGVXgWnhWhJ7Bfpm4TQB2P9G/L/_WHO1449-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/MJWksLQ6KXcBndT7s9ccVKGtdK6ZnfPh6wjpsTWgX/XL/_WHO1449-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/Kxz7zRwftJh8mQ3gJKkWfkKtsqM35ShnqZ8TMSxqJ/S/_WHO1449-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-HRVmWkS",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/L3x3KG4XPvchQQQBwsKNb5sKTkrgBw737JGkGLjDP/S/_HF20500-Edit-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/NGd7dHDmj7sZvrfq4j5V5xZRcJm4MZ99D6FF4Rz2C/M/_HF20500-Edit-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/KvdmXKHcZmHGHTPtZs7Ffqrsz53bR5kScLKHpVnNg/L/_HF20500-Edit-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/KKbcfNCxFMQVW5DKnt5cGXqBwfwPcTtr85SHqMqBh/XL/_HF20500-Edit-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/L3x3KG4XPvchQQQBwsKNb5sKTkrgBw737JGkGLjDP/S/_HF20500-Edit-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-tN2bchq",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/MZsw93bHXwW7Qg2Bp9q8xrMfcPV2rsJ2gf6WwtrQS/S/_HF20207-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/NPhvdhKvrg8xM8VbxDkcVsQm9xvXJ6WhVrQdfstcX/M/_HF20207-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/KKPP6zSmc35bw8KQLWzKbrGQKkLCL6ZcgcxXHb533/L/_HF20207-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/MjK9Z63xJw4qzcRdggVRr6Lf26qc5tDXPHtqSfL9b/XL/_HF20207-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/MZsw93bHXwW7Qg2Bp9q8xrMfcPV2rsJ2gf6WwtrQS/S/_HF20207-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-StGvkhK",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/LPzr2TNb7zMq8ZsThPPKPbtn5BBqtkmWDHKLzBFGW/S/_HF20811-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/MSmCmrXHD8RtPtrwbcvHkRttnX3SxCwn5bCwn6VBR/M/_HF20811-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/M7KXCHCHqfSJ5sqx2TCLWNZfr7wH6vrs868SfztqL/L/_HF20811-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/LgkbPsbCPvVgjnz89rxdRmXrBwz6Qh7SJ3swWm7FL/XL/_HF20811-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/LPzr2TNb7zMq8ZsThPPKPbtn5BBqtkmWDHKLzBFGW/S/_HF20811-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-p8t3Jrv",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/LP42R6zDMzZzX6bHfsKjNWNqkbWmc6nZ9PWdJ2PVS/S/_WHO0676-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/Lg6JvfxJbhGtj26h2wT6KMvFw4FxGrxGnxWRKWGkP/M/_WHO0676-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/MBrV5CtSb69kPkpmd8LJT9TjnM2KZSqz6xjj5ZTC3/L/_WHO0676-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/LkWpwhR3dF7NvCmVGHt3HFX9tfG8wP5XjZjcRGC52/XL/_WHO0676-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/LP42R6zDMzZzX6bHfsKjNWNqkbWmc6nZ9PWdJ2PVS/S/_WHO0676-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-7LQJtqD",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/LMzBCJBBxhst8p2NcqLVzpHt7FbPxwWgm5XTSSjJq/S/_HF20935-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/KPM4Q9QMJN2vjWwrGMCrZX7ftTRqXzH3MSbGQLwLq/M/_HF20935-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/L6QnrqPWj3J8PKG4KnM5ckFLTBHqxQJsqh5ZqC8NR/L/_HF20935-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/KSbVnkDRTJTFB4DWxFzD9kLSXpt9DVJzFvX2Tc2Kk/XL/_HF20935-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/LMzBCJBBxhst8p2NcqLVzpHt7FbPxwWgm5XTSSjJq/S/_HF20935-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-zhz33Wx",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/Nb2C8cMrK99v83PqKLqkTTRfL7LgvzWzjSMsmGLLd/S/_HF22123-Edit-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/LPJMWjhmpFmwXpJQngKnTS8kTvWZjJ7X4CQgJtnSK/M/_HF22123-Edit-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/LdzSj9CTmH8WD7KXRFbLCRqDsq6Nj54M2FMdhFW99/L/_HF22123-Edit-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/L4QSvQT3LHhphJZ9jKpbwZTZvfbkJ4BMNzCw38rwJ/XL/_HF22123-Edit-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/Nb2C8cMrK99v83PqKLqkTTRfL7LgvzWzjSMsmGLLd/S/_HF22123-Edit-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-bmR6Cq9",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/LfjhBqX4vnVwSgHPjpvp4Qzbhp896dSQQqzFCjm95/S/_HF22077-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/NDWCpCdZT9KhRZ3NM8Gm2V5F3Tps2xFDMhHWMcG8N/M/_HF22077-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/Knnh3dNZrXTZSpB6qQ6gLfQsNm2BF93zFrn5zv2qJ/L/_HF22077-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/KmWtgWqSmzQfJLVC8pVWVVRkCHmLNpvrfRkFXrmj3/XL/_HF22077-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/LfjhBqX4vnVwSgHPjpvp4Qzbhp896dSQQqzFCjm95/S/_HF22077-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-zCk6kBX",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/McW7Vvs5vhsFbCwJqTw6CQf7HNfKbMcswHh9fR5wC/S/_HF21751-Edit-Edit-4-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/K3pjnNkSXdfXtr2zV5mbprs7Fs6z2dXBZFFWtskGr/M/_HF21751-Edit-Edit-4-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/MRGDgzVqzBGMLrb6CwQChTTDctd8JzKVdFvrgg265/L/_HF21751-Edit-Edit-4-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/LmjMGNZJTzmvP5wfSHXRz8QJbnQLv8TL4bGbLnb8b/XL/_HF21751-Edit-Edit-4-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/McW7Vvs5vhsFbCwJqTw6CQf7HNfKbMcswHh9fR5wC/S/_HF21751-Edit-Edit-4-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-J5t9JbH",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/MKnwbVq34MVh9sZsMh3bkG26WgVF2j6gHzC5RMTdb/S/_HF21261-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/LWqkTdQMThQDFBLHtBNkfnJ4xD9R86vgpJ8CDgr98/M/_HF21261-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/LwvCMK56ShCz5wdbwdCmJ723w4hFvpBCJRnNsHwd9/L/_HF21261-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/MfxDnJ9vHw38XC5BmQ6SxdwwG3D4hqwnDbLkv7c5L/XL/_HF21261-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/MKnwbVq34MVh9sZsMh3bkG26WgVF2j6gHzC5RMTdb/S/_HF21261-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-XMNrMRs",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/Mx4rcmRqX6WcXnkmRSQcWds9g3ndzh7gfshR8rtdT/S/_HF26346-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/LjrjshLchLbqKH36jRFTvRvnJdjWcnvfdQFQ57wMN/M/_HF26346-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/LCNQhbDXs6SSsfW7WtHBX8mFMx4ssR7DfVCK753gF/L/_HF26346-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/NbSxcLGrzcwffT7Vc3dv9zPvjfznQQj2ZvvVt4JZ6/XL/_HF26346-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/Mx4rcmRqX6WcXnkmRSQcWds9g3ndzh7gfshR8rtdT/S/_HF26346-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-fCtJFdX",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/LMfhWPTPkRFrv8dS3GB6xfBkBt5j9TBLgHK4VcfKh/S/_HF28106-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/KdVgvTmZFRCVBPkRNsttGJ9j9ggXLRxFpDWrXRDcb/M/_HF28106-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/L9vmVKLrSq2FjKSmwGkCHhSJzWCbMg2kpVH6s53vk/L/_HF28106-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/KQfXszZ2JbSCfxrxHLRxq7xC3bHjNpksBtG7fTrrs/XL/_HF28106-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/LMfhWPTPkRFrv8dS3GB6xfBkBt5j9TBLgHK4VcfKh/S/_HF28106-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-pPwW7Tm",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/MNZ8TpfqrTj8XZZLj5Gvs3FwZkHGwTBfv9SqFqqRJ/S/_HF28320-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/NKWXVHPqMprr2xdqKjGSNpF9X6qP2MhhJRfFt7L4b/M/_HF28320-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/KxpbkVJR439qxdL6Q3btSTtwNW2wqwsT3D4sTX969/L/_HF28320-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/NW5h3bns2h4492T9vmZT276bjhzDfvXFFtHPZ4KhX/XL/_HF28320-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/MNZ8TpfqrTj8XZZLj5Gvs3FwZkHGwTBfv9SqFqqRJ/S/_HF28320-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-KdgTXhF",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/LnXjNWGbWqNGB2Bj7vh9wLtKfD5cSW7sCq3R3ZnzT/S/_WHO1384-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/KP5dXhkW7djVS4NGPK6Zw3CxmPXRGVxwDgBZVGgPR/M/_WHO1384-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MwBQMFRPJnRKHHGKxHhcKZBxBMRvw23HmLHP8VzBM/L/_WHO1384-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MqtNdfvfcspDs8hqGgGR7WVLBDSckpMrnNRJZCqJG/XL/_WHO1384-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/LnXjNWGbWqNGB2Bj7vh9wLtKfD5cSW7sCq3R3ZnzT/S/_WHO1384-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-kmQBbfs",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/KxKb53L7VDGShFBnKFV532mcSrLcpVZhR8XhqLknL/S/_WHO1316-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/LjnX6G3Dr9G9b8tcPGQMQQpN6HTM6qKnQFF5JFWVf/M/_WHO1316-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/MKngcvkvHWBBfrjk7hms4xCxs8fMn3GrRXMmV7mNL/L/_WHO1316-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/NFcw7rgdVkzNwV2k4pFgCpcMRXHhLNDWg2K94rMTt/XL/_WHO1316-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/KxKb53L7VDGShFBnKFV532mcSrLcpVZhR8XhqLknL/S/_WHO1316-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-qK9fkwj",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/MPGcW4qSbWj5QWfKG4BdqGpjdBfnr2gXFmSz92Bf6/S/_WHO0776-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/NBGR7495v6Tgst37TFkqCXhWbVhRtK9G4CZFnVw2z/M/_WHO0776-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/Mp9b9wn9ZHGZw6dhZj3C8CCLn3DM5HsqkqFH2Wgbn/L/_WHO0776-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/MHRSdCzNw5hs7Qv8K6jgRt6Xvfbh8cRhDSLWbRXKt/XL/_WHO0776-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/MPGcW4qSbWj5QWfKG4BdqGpjdBfnr2gXFmSz92Bf6/S/_WHO0776-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-6hk4gXz",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/KPQ86NB7L8FF4czKkQcNLXqmw9MN6W533RjsvF74p/S/_HF22385-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/KwNQWQ35448bcc8WM2zm5cQfZF2TN35tf2n8rfmDR/M/_HF22385-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/LJ6tvjJH9BFzgf2qJk8z94bHQTwgQT8vBXD2Xmc7r/L/_HF22385-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/K3pz9KXSQZsBZxgbLRTJGNRV32mwNxDJGmpz5Xhnx/XL/_HF22385-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/KPQ86NB7L8FF4czKkQcNLXqmw9MN6W533RjsvF74p/S/_HF22385-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-gn2RzqJ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/LHgdzcmSsTBBGgm2rQwjmw3gM9dH9Zbh8xbfn48vQ/S/_HF21485-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/KkCFsdNrv4sd8gDhLDTRmnvQgbdFCN2bKNJrXZ2sK/M/_HF21485-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/KXqGRqBW2JpnFRnHJ675XJ8MdFXX2nR9m45MLgr3C/L/_HF21485-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/K42fD6ZQNjkj559B3LrBK3SD5Q7QnNjDCWs5jR8qx/XL/_HF21485-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/LHgdzcmSsTBBGgm2rQwjmw3gM9dH9Zbh8xbfn48vQ/S/_HF21485-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-8DsWgJq",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NHKnn4S3w7GzsMSvJMrN4FRrSNgJtsX67XQ8kJ9ZL/S/_HF26564-Edit-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/Mt3NhCgm5K62DjDPhSN2S6Tf9nhJWCDRnSJxthc65/M/_HF26564-Edit-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NXfd9Rw94PWHPzrB6HPwBLhngLxrNHsb782p8HvfW/L/_HF26564-Edit-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NhMVLMdfz3qCSRCRHwQbjpTGprs4RnBDxwKPRvCSr/XL/_HF26564-Edit-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NHKnn4S3w7GzsMSvJMrN4FRrSNgJtsX67XQ8kJ9ZL/S/_HF26564-Edit-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-5QrNNHt",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/NDQjH24p97J727c4rsjxK2GvX8q9n6N6rSdfpFmF2/S/_HF24988-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/KSp3S7tqHZpk5zGZ4t32nbkrTTWLG8PbwLzFnQPrF/M/_HF24988-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/MvQ3mWXR3Ggnsb8GbkFpJQ4QKzjkzLr7bQT3m4TZP/L/_HF24988-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/MDvBft3pSjMJ79mGsw28Xbg7zngzHJj4ZMVJFCXSB/XL/_HF24988-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/NDQjH24p97J727c4rsjxK2GvX8q9n6N6rSdfpFmF2/S/_HF24988-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-LtrNcdT",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/NGf8DtMLn74ZjJZzVGGg666VwhN8vcn7LsLxgjVQM/S/_HF24420-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/MGBq44bjHVQrznFL9r24tQfBwVT9fFfpk48zcN2hP/M/_HF24420-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/LLGspcmR8gX8fL7gBCdDkshn5RQ4Jz32Gt64Mcqz8/L/_HF24420-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/MK3bbsWRDkXbMvkfnN5MxcG8XwJHfLcFqjCqvmzk7/XL/_HF24420-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/NGf8DtMLn74ZjJZzVGGg666VwhN8vcn7LsLxgjVQM/S/_HF24420-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-jhHLhDj",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/KGScctCvjBH5DbB777ZrTvHT8Gh3Hwh2WCrTKq8Bd/S/_WHO2969-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/LSCLZ5Fb6BJ4jV7ggpGBqvGzrbkzmW4k5tQ69DbCr/M/_WHO2969-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/Kjc7WQpBbMMhHG8HXTrTbQWfdRrJK3CDFzW97pq6H/L/_WHO2969-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/MtTQG4gKSMn8MtPWCCxB4M9ZrrPz9FFnbGJpGBt7r/XL/_WHO2969-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/KGScctCvjBH5DbB777ZrTvHT8Gh3Hwh2WCrTKq8Bd/S/_WHO2969-Edit-S.jpg",
       "rating": 4,
       "visibility": "show",
       "galleries": [
@@ -11487,6 +14919,1098 @@ export const galleryDataMap   = {
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
       ]
+    },
+    {
+      "id": "i-5SK7RDF",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/LQZ8G76qzGZdjntz5ccsZV4g2HwBNnXpXt8nS54fH/S/_HF20143-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/KJLCbCDb4QhT2Xk69svsgk9GK7Wfnb8zb5dcG2LMH/M/_HF20143-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/KnWjmdkTtkTMhz65vX9tqbpkM5B8SHQNfzsb8mQkr/L/_HF20143-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/KVz5mv6nTkvKzKCQR7JxFTGNNgdVZfrmQQg4Fbj9P/XL/_HF20143-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/LQZ8G76qzGZdjntz5ccsZV4g2HwBNnXpXt8nS54fH/S/_HF20143-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-fHHC5b7",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/MdFMBC4wxZNxBCbX6stXkCzmk6xCTGpRDGGPWRb4S/S/_WHO3924-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/MvxW4bsPp889mwHtWq4qkp7ppSKjbTkS4GB9s7Sn6/M/_WHO3924-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/LLDbxQb7RtMcNZcn86fNNwx8PxccZsxhKCnrNQ4sP/L/_WHO3924-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/KRBNMtqSWv42XzKbxmRGCC936hb99s6rTdsbfn4J4/XL/_WHO3924-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/MdFMBC4wxZNxBCbX6stXkCzmk6xCTGpRDGGPWRb4S/S/_WHO3924-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-jfcqxFP",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-jfcqxFP/0/KdXRgJxpzqwP5SJq5BZZxNLVC7G5nWzmMQcLx8cn2/S/_HF25005-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-jfcqxFP/0/Lbh3z2xrRq3XL6BXsvBcGvBrD8466jgGbWfBHtRQQ/M/_HF25005-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-jfcqxFP/0/KpNKfVpLgXPZ3QtnqG5zJNVMr9Bz8sZpTrdv9pbhB/L/_HF25005-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-jfcqxFP/0/KmK6fjF2mTxkvVNqWvxMVzVtmcFB898p3wNBWmf3S/XL/_HF25005-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-jfcqxFP/0/KdXRgJxpzqwP5SJq5BZZxNLVC7G5nWzmMQcLx8cn2/S/_HF25005-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-74QNFqc",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/NGkX6TZSHWgDnMpLB5hxLMXd3F8SMFfPxc82pkBbw/S/_HF26605-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/KnBnL4XmBW6JKSXK7gcW57kjNsbjP7WhKJJD4dH6m/M/_HF26605-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/MhVFkgC8Dc6NPzKSwwH87MS35ZQS9jGTZhQN3w7CC/L/_HF26605-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/LLLhWcvDfdnnkF5jLnvbDBfsLmShPZGP347pbqvKg/XL/_HF26605-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/NGkX6TZSHWgDnMpLB5hxLMXd3F8SMFfPxc82pkBbw/S/_HF26605-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-49n73fN",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/KT79pQfSvS37CnPpJdVg6TPwFxHH6dtPg6GZQ4vX9/S/_HF27295-Edit-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/NV3kHq9djvkLZmHCZsgSWG8bZZQqXtTQq7mfW6bMH/M/_HF27295-Edit-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/LWcVWCpHsNLhhDhXVRqWPGNM7N9hDt2GCHQGNTSVx/L/_HF27295-Edit-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/Mph38FFdVCgxKQXJ7N66dWSBGXCMJV4TSj3PdzVbq/XL/_HF27295-Edit-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/KT79pQfSvS37CnPpJdVg6TPwFxHH6dtPg6GZQ4vX9/S/_HF27295-Edit-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-cMx8dwr",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/NRNRZVcktcXhk4Xq5HQkd7kZ26PzdDX5KCTLVs32S/S/_WHO2933-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/K2RHGR5V9WbRtkPwTJNqkHTddrS9hfz6GBpzG4DSk/M/_WHO2933-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/MHXgHgXNhqwwJnCr3LMGDNG8LJ82JwsKhjvB5qgZc/L/_WHO2933-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/MC5zmzqSgWwntfRsKSxQJj4dX8BdL93WNrPvDGjdm/XL/_WHO2933-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/NRNRZVcktcXhk4Xq5HQkd7kZ26PzdDX5KCTLVs32S/S/_WHO2933-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-gx44F9F",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/LkscBtNv7GdP3tgC7mVp6NbQ2Sxzv8rDTqsPTCPFf/S/_WHO2088-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/ND9JjQJfHDqPtTMR3VqjWqk7mWpq3knzwdxxjN4xN/M/_WHO2088-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/KVdhfPSsBp9dNgMKLrjM5TNdkN7wzqFcjMrB7Rwc2/L/_WHO2088-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/Kf8T9HHwFHSHVhDzwJKdFhH2Nr3BbD46sCpmjxvzc/XL/_WHO2088-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/LkscBtNv7GdP3tgC7mVp6NbQ2Sxzv8rDTqsPTCPFf/S/_WHO2088-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-Kg4HCtT",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kg4HCtT/0/NHQV5VxzJWHjpzR6RqBFf8rN6RvDdbn74HJ3SbqDn/S/_WHO2060-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kg4HCtT/0/MHXSpBckL4xwmf7t4s4CcpTww737qHT7TnsfBzQ8r/M/_WHO2060-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kg4HCtT/0/Mw6J5NQ33PdDhQZfNXhQzrSkrHX7GRrvB6CZBFgtH/L/_WHO2060-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kg4HCtT/0/KTdfCN6vrTdfxn4rq7wtNWWD29QDDbM48LkCKP7s6/XL/_WHO2060-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kg4HCtT/0/NHQV5VxzJWHjpzR6RqBFf8rN6RvDdbn74HJ3SbqDn/S/_WHO2060-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-f5dsHNq",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/LTMXGGgscx5wfjm9d8V5sVFjH3T58FkGFq6fJLDjm/S/_WHO3330-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/KmcWqcGVjTN6fnQQCTPTp3g7Qvtgn99R3gRfxpr7m/M/_WHO3330-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/MRm8BM4sNzwnW4bddR5Fd6WHB6KSzV2q7QfG8B8cr/L/_WHO3330-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/KsBwCcsHJwFwPCWvVCPh6FZRGBKSrBrCrJRHVL5Js/XL/_WHO3330-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/LTMXGGgscx5wfjm9d8V5sVFjH3T58FkGFq6fJLDjm/S/_WHO3330-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-QQSmgZx",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QQSmgZx/1/KG87mvZ6PqJP2gwqD4qRFqdkQg3SGTxTNmGDKzFsK/S/_WHO2448-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QQSmgZx/1/M94JPQZXqSSc7J8fh8LJfdbtqkCCGDtN7xFz5CDx3/M/_WHO2448-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QQSmgZx/1/LcsKb5zbvFZxLDbNQbJZwTvVRvTPpm9ZJ787BNLVf/L/_WHO2448-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QQSmgZx/1/Njm7QmT9kGnGXFRPd3zZqGjrz5GFSjjRFLwrKLTfT/XL/_WHO2448-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QQSmgZx/1/KG87mvZ6PqJP2gwqD4qRFqdkQg3SGTxTNmGDKzFsK/S/_WHO2448-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-LZWqqWP",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LZWqqWP/0/LqnDdSPGgXHMhHzMctcQzv96jt9kRz6zqsj9q2Ngw/S/_WHO1889-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LZWqqWP/0/NCV2dzdS4JrV3Wx4GkxTc7KVHSf6HG5CbjwpKBgxX/M/_WHO1889-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LZWqqWP/0/NHjwL7LrP3RKHGwvvXWgRmTFbCnv2X4VgS93Mv2Db/L/_WHO1889-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LZWqqWP/0/NbTJgVPbtKGb82n5JLBZpNm6s2bSbQqdvKzGW26Vj/XL/_WHO1889-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LZWqqWP/0/LqnDdSPGgXHMhHzMctcQzv96jt9kRz6zqsj9q2Ngw/S/_WHO1889-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-CzgNDds",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CzgNDds/1/M2bCrKLSwTBKW5XCDJ7pLMB55j8Lhg7jr5XJFDffB/S/_HF26879-Edit-2-b-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CzgNDds/1/LTtvx7fnGDgCkqzGsPZb5QjqZsZ8wcDNM5Vr7fVLK/M/_HF26879-Edit-2-b-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CzgNDds/1/LNkJC9M4BmHpBt5R4CcwLPBfQ3mf7v6JbsVq2V7Lp/L/_HF26879-Edit-2-b-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CzgNDds/1/MTtZG69LV2H4b6pxVkhvh4kgt4c8kFng2Xx3wfc26/XL/_HF26879-Edit-2-b-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CzgNDds/1/M2bCrKLSwTBKW5XCDJ7pLMB55j8Lhg7jr5XJFDffB/S/_HF26879-Edit-2-b-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-7dwkDgT",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7dwkDgT/0/NKSMCzxsDCFpjddpRzWnrzdRF3BM4LJN46Jj7CCsH/S/_HF25548-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7dwkDgT/0/NLfpDDCZmSmqg6GkjfKRMjc7qrqvBS4cssnfNccp6/M/_HF25548-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7dwkDgT/0/NZ25M5HGHZWqbBnmR49TKjBd5fnD9477Gns9wMvZC/L/_HF25548-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7dwkDgT/0/M7QQTmT9MfTD9dfN95VBVDjFRVLx8Hx5QkSPFBXPB/XL/_HF25548-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7dwkDgT/0/NKSMCzxsDCFpjddpRzWnrzdRF3BM4LJN46Jj7CCsH/S/_HF25548-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-3Hq2CMD",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-3Hq2CMD/0/NdzjxPrMfBWwxm4dgNxHh29G8zzWjRLNwMPq5bCcQ/S/_WHO1882-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-3Hq2CMD/0/MtfpvC74xkfqXCGGL3z6SDQkrm9LDXsddnF8sfRqz/M/_WHO1882-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-3Hq2CMD/0/NN45wCmpJ498Sp24cHdP7rn8ccRHsJv5nJmJ5ZJmc/L/_WHO1882-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-3Hq2CMD/0/KvpPrGbftGjVF53MvJqzbLVV4hNVCPCqBqFB7fSkt/XL/_WHO1882-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-3Hq2CMD/0/NdzjxPrMfBWwxm4dgNxHh29G8zzWjRLNwMPq5bCcQ/S/_WHO1882-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-r992mSD",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-r992mSD/1/K4BpzkntPBKj9z7CJQQ9mWKNS6f46k4zJXB2QVRnh/S/_WHO1900-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-r992mSD/1/MhGL9N2CbcvXgmdKdg6GKjT5wcJvnRtsswqcpzBCq/M/_WHO1900-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-r992mSD/1/MGvpP7dw49rKD5cpb8HkNxHQJ7q5mqKKzw24jgxZR/L/_WHO1900-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-r992mSD/1/KNTtgSdsxFKFMRxKCJBKTf2rf9SDB6zHt5RqW2D4V/XL/_WHO1900-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-r992mSD/1/K4BpzkntPBKj9z7CJQQ9mWKNS6f46k4zJXB2QVRnh/S/_WHO1900-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-KpcJwCN",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/NRF2wVMMckdHPwHkvN49GMZLWLbR5XG8rDgWFqnhW/S/_WHO0116-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/MVBr826bsSM34qw5wtQ5rLFqQC4SJMcncTzgP29Xd/M/_WHO0116-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/KwxJ8mJCbQ6rDKHd8mbbkXvNvSKpnKDPMSwzq92pH/L/_WHO0116-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/KTgf6GXRMPdjXsv4z6zmFpzgCRK3Td4Xrj5jpZMB8/XL/_WHO0116-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/NRF2wVMMckdHPwHkvN49GMZLWLbR5XG8rDgWFqnhW/S/_WHO0116-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-GF8K2NQ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GF8K2NQ/2/MFhH8b3cGkft3BXB4gM4B7gxFFLD7KnCwk5WgJ9nw/S/_HF20010-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GF8K2NQ/2/LDGpT2DRnWLqwMNxfvv49sPZNRB97X2vqcHZ2mBCM/M/_HF20010-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GF8K2NQ/2/KH3Tw769pDjGQLkvk8H3S9rCVjhFc5VPgDnj6KL7K/L/_HF20010-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GF8K2NQ/2/KxLn92ckx8DbsWwtxBHR769V6xp7pC9WQgtfJGk77/XL/_HF20010-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GF8K2NQ/2/MFhH8b3cGkft3BXB4gM4B7gxFFLD7KnCwk5WgJ9nw/S/_HF20010-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-VhKPJF8",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/KTf7KztnVQQkF8fhpG6ZDHfGwZ3G65bv87J5W4RR8/S/_HF29915-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/KS9nTg4DkhzkQ7d9sWFW627H2Mc434fVZCKJtStFd/M/_HF29915-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/LSRg7sPGNF7cJQmGKKv4NMMc8TkWGwSDjhNvpwdhX/L/_HF29915-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/MvJjw8XQw86gpwPXCRr78h8bVK9fPz8B3rHQRmZZ7/XL/_HF29915-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/KTf7KztnVQQkF8fhpG6ZDHfGwZ3G65bv87J5W4RR8/S/_HF29915-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-C5Wf55X",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5Wf55X/0/MHxtWTwRMWR78xk2CVgqZLNh5Q9Df8DvmXwh6bN94/S/_HF26235-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5Wf55X/0/LqQT4Nqn8gPKr8wGVJvXbWqsfgZDWnhDkVXmkxdrt/M/_HF26235-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5Wf55X/0/MSnQj5m8bxDZ62pdJsFmjF4fxtvTtwWTJKfj58tJc/L/_HF26235-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5Wf55X/0/M4MRpSVknbNh9dL5SSRtxQ3jXQkGft3CX2RTHcB9b/XL/_HF26235-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5Wf55X/0/MHxtWTwRMWR78xk2CVgqZLNh5Q9Df8DvmXwh6bN94/S/_HF26235-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-RPrQXKL",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RPrQXKL/0/Mf3rKssMjqVSLWJFXq2pMv2tdBkmpztWx5Tw46GRZ/S/_WHO1058-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RPrQXKL/0/LNWdb5jjsJvv9vH5Sv3DGP29cLN9wqzFKzfNLXppT/M/_WHO1058-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RPrQXKL/0/LZmCwHWQbr9NtBX5JGrc3s8vNZfZqC5BndMWp2TjV/L/_WHO1058-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RPrQXKL/0/KM7XZpsBGWBwvJWXxCBJdmbntSfcBqb7TGDFxWj3C/XL/_WHO1058-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RPrQXKL/0/Mf3rKssMjqVSLWJFXq2pMv2tdBkmpztWx5Tw46GRZ/S/_WHO1058-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-fzrsjDB",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fzrsjDB/2/K5gCC6J4L46RTHR3DQ58XNWMBsHpbBrHcGRLz7XC9/S/_HF24661-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fzrsjDB/2/LKrFBNkk4FVSh38FPTBbDvX5qZ3zcLWLsM9469KZx/M/_HF24661-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fzrsjDB/2/Lw5Wbfbbb8Dz8mMWbnQc3WC5zJgjqBHPdhcSsJpRB/L/_HF24661-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fzrsjDB/2/L2XN8DPccn25sKbJc7TnHCQ45bCfP4B5dFGvjLGCR/XL/_HF24661-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fzrsjDB/2/K5gCC6J4L46RTHR3DQ58XNWMBsHpbBrHcGRLz7XC9/S/_HF24661-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-K33zTT2",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/MS5dmM4SD9kM83wfzTCm83WVQRwS5xG5rtNLf88kd/S/_HF24824-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/NPkG6pSg64NvqGJjvKdw9q47wH95438CkgWx7tHtK/M/_HF24824-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/KrJQBc2QTRrLwtvWMHmFC5wpG9RncHF4QNSr55sWQ/L/_HF24824-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/KR2NFMSWLKtnw7MHZLLrkFJsMwQGV8LzWndKhfnqp/XL/_HF24824-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/MS5dmM4SD9kM83wfzTCm83WVQRwS5xG5rtNLf88kd/S/_HF24824-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-T6z8J3m",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/Kc5bDfZQcSf3ncxqngbkPBfk3rq22zB8Pvh8x4mnp/S/_HF25072-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/LSrTtJC2rDBQjrLHZGgGbj5bNMZ3KXsS5rrHBtVNn/M/_HF25072-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/NRNtHCg7JMRqDgv9VvmW588fV5Tmvsprt2m8kHkkK/L/_HF25072-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/L3hLc8m8XL6tg7kXLFZM2ZMvdSMR5F7WtB93HMz6N/XL/_HF25072-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/Kc5bDfZQcSf3ncxqngbkPBfk3rq22zB8Pvh8x4mnp/S/_HF25072-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-mZ8G94s",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mZ8G94s/3/MXXGV7kHvcVpqMq963BP5FRVG2WzjQkzCHk22hSTV/S/_HF25152-Edit-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mZ8G94s/3/L3zjXpV84HS363XFjxzjqfNP2XL6sMkDjq6szMcSQ/M/_HF25152-Edit-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mZ8G94s/3/Lhhw2gKvQ9fqVj82p82KMH6fFk7NkjPpbPLgnNmzn/L/_HF25152-Edit-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mZ8G94s/3/Mx767hk5jM92LGLrVDfHRNhsNQvtZkrGpZjkpPgGn/XL/_HF25152-Edit-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mZ8G94s/3/MXXGV7kHvcVpqMq963BP5FRVG2WzjQkzCHk22hSTV/S/_HF25152-Edit-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-TWPrPbv",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/MbK67tP5X6Fpwf5sDF7dzfZjJhtWmQgwznv6qqTMC/S/_HF25162-Edit-2-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/L7jRbFVBGt7dm7sks3NRFRnMf7L9fkttd9PCSMhH4/M/_HF25162-Edit-2-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/KfBsgc7VWkfCt8c3t9q5jbjBrQ5rgvgsbfMH6qSkC/L/_HF25162-Edit-2-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/MKHMhd6nBR3NTCj2gvpVbhbCZLQ3Rtf97c2zPCDsF/XL/_HF25162-Edit-2-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/MbK67tP5X6Fpwf5sDF7dzfZjJhtWmQgwznv6qqTMC/S/_HF25162-Edit-2-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-JxWgV2f",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JxWgV2f/1/KptdPpXFQbPvMC5NnmBwSzBKCwpwHWjVSbJV9wss4/S/_HF24608-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JxWgV2f/1/KWT2t32JCCqXX3TPF2ckwM5Mx7nx3f5KtXhbHSLGS/M/_HF24608-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JxWgV2f/1/MBHmkNgJVhPGJdszxqbhMqXVFQWMG2L26XmtxGCMP/L/_HF24608-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JxWgV2f/1/KsszqN4GsQ7sfZG6G95nHjsCR4KHw57bxMnjGzJQ5/XL/_HF24608-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JxWgV2f/1/KptdPpXFQbPvMC5NnmBwSzBKCwpwHWjVSbJV9wss4/S/_HF24608-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-C5HrLkf",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/MgdZLCcSJXKSMLf6mjPWvfwhFg2TpDf5fqfvTs5sz/S/_HF28656-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/NTwqRhthnC8LgJNZtXJ5DRjvnTc3QtjkrGzqzDtVR/M/_HF28656-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/LDkvZgk6N87ZvHbLdVp3g3j6d7tVrV43fbsLjMkDQ/L/_HF28656-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/NdKNBCr7tmVkVT2k56dFwnGdkrKRjTC7QFbFpNjg5/XL/_HF28656-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/MgdZLCcSJXKSMLf6mjPWvfwhFg2TpDf5fqfvTs5sz/S/_HF28656-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-Np88MRH",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Np88MRH/1/LMZw9FBP9hg6jzGVkRZs7pBzMZxfvLvBdgfcB7PML/S/_HF29359-Edit-3-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Np88MRH/1/MdxZNfc54TM7zPtJ98Ndfx5V2RLnNjbDd5zV8ztSD/M/_HF29359-Edit-3-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Np88MRH/1/MM8HhXdZGnJvjVMfN4PM9ftbf3TjBCQdGP2Bt7ZC3/L/_HF29359-Edit-3-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Np88MRH/1/MRtw3gR69CnRKw6RJm26Mk38szZJPrGVkNkQTrwjn/XL/_HF29359-Edit-3-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Np88MRH/1/LMZw9FBP9hg6jzGVkRZs7pBzMZxfvLvBdgfcB7PML/S/_HF29359-Edit-3-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-TPNKMMJ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPNKMMJ/3/KgVx4LCKHbCd4BjSr2LXJfw5LGkNhmvhRf8skdDvC/S/_HF28726-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPNKMMJ/3/LMz4K23xhBNmFvphPvRWbLmCSSzDnd3DNpzcztS4T/M/_HF28726-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPNKMMJ/3/KMsr3v7ZCzwz3Tt8tCHXJK78J7BhThTcSJB2cbWfN/L/_HF28726-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPNKMMJ/3/L4MMXD3mrr8kDHS6TNTVZqtBXMGQQmxD29FHq74Zn/XL/_HF28726-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPNKMMJ/3/KgVx4LCKHbCd4BjSr2LXJfw5LGkNhmvhRf8skdDvC/S/_HF28726-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-xpz3DMq",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-xpz3DMq/0/MDNJsP9dN7jtFxRRNRZTsK3hWKZwk4GG6KwqjK7wh/S/_HF27292-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-xpz3DMq/0/NLsFNjKRbxStL8Fk4s2xg5nhjZPG596tPGvKG5JKx/M/_HF27292-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-xpz3DMq/0/Mqwd32LZ8cHDNNjfpX3Ms9dXGdMfhQ8cK4rCPjmxr/L/_HF27292-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-xpz3DMq/0/K9VzxJfTWS2rZQShkH7fDNHNNrKKwdbX4rBPXHTMc/XL/_HF27292-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-xpz3DMq/0/MDNJsP9dN7jtFxRRNRZTsK3hWKZwk4GG6KwqjK7wh/S/_HF27292-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-tRNTj7q",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/LFhn4BjQFjTL3pKDDk7p9X98n996NQZ4WTcCMH388/S/_WHO4139-Edit-2-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/LfJfM2sq2Xhq2PkkRVxfF4PzVJZgDgHnPQdrwnkZT/M/_WHO4139-Edit-2-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/LbwnwRKHVs5jGRKhbdVpjmSsNJCbgWQQKSvMX22Mk/L/_WHO4139-Edit-2-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/Kp6F27gLMsKqLwc6HW6BKjJGFsGnfQt4PLzKkZ2RH/XL/_WHO4139-Edit-2-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/LFhn4BjQFjTL3pKDDk7p9X98n996NQZ4WTcCMH388/S/_WHO4139-Edit-2-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-9bXDW8t",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/M9LT9LDwdxn4qXbDTbcrCGWhD57D6mmQ9G39P6hL4/S/_HF23461-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/KJFsx3zm3Bdc77Zfkj7PsBNsJKXsNmGbh4bNKfVDv/M/_HF23461-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/MqwKP7VtB8gnzGH4t7h57cpCF73L7mbNQzkhbVcFs/L/_HF23461-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/K4tBbfFvK7JTdWbCSNjPKnDHTHCHTQb5QSQs8ZNgs/XL/_HF23461-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/M9LT9LDwdxn4qXbDTbcrCGWhD57D6mmQ9G39P6hL4/S/_HF23461-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-ZDpsxMD",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/MmgbVMfbS4fbd65TZTWjwB2V5GpCSc3WMvgVqCbwq/S/_HF29039-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/M7BtNLGhWXSzNhmtbWMJGPJXC8Dz3Wh7v83qwTTsZ/M/_HF29039-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/KZRhMcGGSM8cv3n3RMLjsHMs96g3cGjKrjnZ8KzVg/L/_HF29039-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/MNbt3NSgrvkdFvtLdDpQBspPKsdvS4qPKghNw9kPk/XL/_HF29039-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/MmgbVMfbS4fbd65TZTWjwB2V5GpCSc3WMvgVqCbwq/S/_HF29039-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-2CL9vVL",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/Mn5gTDTXrhdxqqCw7fVRTtmH3vDNt7hBwWw26MLxd/S/_HF29032-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/NZqSFQ8Cc5JLRkxf2Mr5MQJn5Xb56n92Kf9Sphp6x/M/_HF29032-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/NDcw5rQ7pFmBvQP3gkzHv4BNpf2nqnjBtjKNvh2tF/L/_HF29032-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/NZGMDZHf5s7s45mPhnkP2J6g8mzCKgqF2DqLV7HfZ/XL/_HF29032-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/Mn5gTDTXrhdxqqCw7fVRTtmH3vDNt7hBwWw26MLxd/S/_HF29032-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-qN3R6n3",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/MrFSWr3QW3cxPHjsbqxjWJrq3ZmMTKxWL26XLVgJV/S/_WHO1800-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/MfDHsCm2LTNqCsfmZcKqmDkq26hmZMRB5PQ5bbdKc/M/_WHO1800-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/Ms9fgssfS6jgPVnGcNPRj9TKdtPLbkjbFQgcF47gk/L/_WHO1800-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/LCbxbVkWQRPHLSQRRt68wqDxHLVFd4gX7nTpxwdBz/XL/_WHO1800-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/MrFSWr3QW3cxPHjsbqxjWJrq3ZmMTKxWL26XLVgJV/S/_WHO1800-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-nrQv6QQ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/LRqv3XkgbvGhzDPxmtcPCxxW737sZm6r3tKZJK8z4/S/_HF24637-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/MB5mGpkPHGxNFVpkpvJCFB3PcKKwHRP7Bf86L5gCK/M/_HF24637-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/LrGgjSWvnTWzgq536qX8ZWSPX8XRmsFT8XdBvgwxH/L/_HF24637-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/MdxRLqkKzTGDFt53BqJD8ngjH7rqTLwzJPM46WMtf/XL/_HF24637-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/LRqv3XkgbvGhzDPxmtcPCxxW737sZm6r3tKZJK8z4/S/_HF24637-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-NGpmQGM",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/L7XtG3QPcF552X4Dc78JDK4ZpZZRzJMb7V3r8cbvh/S/_HF29900-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/NLtmXLdHPNwrTRwPfs3tbVtv9jthDT9L6gLHFgd3N/M/_HF29900-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/LqcpMqjXjZdRMNdkBDpKQMXQssSHTK2vKJmRJC8LF/L/_HF29900-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/KsjDp8GfqNqxLJQbtFqBNNZJZw2ZJSnJJZnwSQw3L/XL/_HF29900-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/L7XtG3QPcF552X4Dc78JDK4ZpZZRzJMb7V3r8cbvh/S/_HF29900-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-tGNNdWW",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tGNNdWW/0/NMr3Np5r7kG8fbQkCLZHDHTB8xGhDSQWkWwhGMvDT/S/_WHO3824-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tGNNdWW/0/K54GH9Kqnph92jmpqRDfwpk8R6RZ2rWBHjpxWPBtr/M/_WHO3824-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tGNNdWW/0/KTbfWpF6m7jVRrCtgRscMk6dH2gspDtXBWTBDmV2b/L/_WHO3824-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tGNNdWW/0/MDFbc7dqQk4CvH7MWFdbKsW5DVsLjm5DMJj48CzcZ/XL/_WHO3824-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tGNNdWW/0/NMr3Np5r7kG8fbQkCLZHDHTB8xGhDSQWkWwhGMvDT/S/_WHO3824-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-QSD8DFn",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/KqfRVpqbS2Kmkm7ZVxXCfqsnmHJTR6gNxG2Rx2mb2/S/_HF25528-Edit-Edit-Edit-3-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/NWfMs2hKTR54NgNwBXdk5vVbTjGHD3kN2BjJ8ZBxg/M/_HF25528-Edit-Edit-Edit-3-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/L97GwvFpXw3B5Q5CzzB8QHX3hcDbTPbWNR2rqqXrg/L/_HF25528-Edit-Edit-Edit-3-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/MTB52PDR8MqjfBhfrnrS3cm25r6mFmZZZ8TWGHLqh/XL/_HF25528-Edit-Edit-Edit-3-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/KqfRVpqbS2Kmkm7ZVxXCfqsnmHJTR6gNxG2Rx2mb2/S/_HF25528-Edit-Edit-Edit-3-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-9rhrBLc",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/L3T7mFKnT7BJ9FD9zs4s4bXrv8b2J7KtXD6sbbTPW/S/_HF26662-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/NFphjRHW5KH2RgzVTHzVkxttzScTcrMh2JW7pKxFQ/M/_HF26662-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/KZ3sdv2cHthfrGHzWsp6V8nQ8Sm4sKQwrQsxVKffh/L/_HF26662-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/MXt6x6X4Tdv9wwc68t652c3Tsf5M6299X2qzshzhJ/XL/_HF26662-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/L3T7mFKnT7BJ9FD9zs4s4bXrv8b2J7KtXD6sbbTPW/S/_HF26662-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-hzL3WfH",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hzL3WfH/1/NBGKSxxfhmpB896rNZXbjMvLKHTL9dxTTKVz43F7w/S/_HF27088-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hzL3WfH/1/KpvTfFq643sN8f7qJ8BSWDZkmt3hrx2hxCPWpqpdD/M/_HF27088-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hzL3WfH/1/LwbLhVrjprBhfggvH3HfCV7zm2HxXKJGmS9vfbmsK/L/_HF27088-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hzL3WfH/1/MPr4kVMH65ttRfL7Gsf5RSG6Q9VJ9Rwk7CS64Zx97/XL/_HF27088-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hzL3WfH/1/NBGKSxxfhmpB896rNZXbjMvLKHTL9dxTTKVz43F7w/S/_HF27088-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-J4WBBkT",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-J4WBBkT/1/M9pbqm6VVR3b4mck2GgtFKrhS3Ld83JJk5jZQ5GBb/S/_WHO6737-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-J4WBBkT/1/Lznfq8zNjSrZNMRJHDXt5zhnjpsJKQ37MvtMxGvdr/M/_WHO6737-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-J4WBBkT/1/KmktQ6Mk6jdTftKb9qjQRVzbCrQQkSSLmCbrLg9zV/L/_WHO6737-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-J4WBBkT/1/NQR7qmbM69Zt8bvN3xczSLmcVj5Kw7tM9mCrzp6Zv/XL/_WHO6737-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-J4WBBkT/1/M9pbqm6VVR3b4mck2GgtFKrhS3Ld83JJk5jZQ5GBb/S/_WHO6737-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-xvT3ks8",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xvT3ks8/0/LLWZwMzWms9C2qPk8TrLJ2LRGDTmwVfRz6sFkHC4m/S/_WHO4863-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xvT3ks8/0/MtdH2WXhgP8qMjz4ds9tg5jJTc8zQ83k8jJR8v6w8/M/_WHO4863-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xvT3ks8/0/LQc64j9SwD83ZDS2Qmcqm4tvmPmXJkrVWbcWjjtXr/L/_WHO4863-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xvT3ks8/0/KLRdZvv2v4pkbJGCJTfc2mhQNp6mh28w6mb6xCnCV/XL/_WHO4863-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xvT3ks8/0/LLWZwMzWms9C2qPk8TrLJ2LRGDTmwVfRz6sFkHC4m/S/_WHO4863-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-4LZwPRM",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-4LZwPRM/0/MTGTd8qKv8FFKBnRkJJwRHM59qsr3tPwCk5svVhbC/S/_WHO1449-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-4LZwPRM/0/Kkgpsvzvj4Gh7P8Q8JgqXCBfqvqBwjCF4qZ9svkVd/M/_WHO1449-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-4LZwPRM/0/KWpd6r3p4nM9TbZgLbPkr2zpkQRBBSdj4TmmL3k4J/L/_WHO1449-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-4LZwPRM/0/M7Tf5DHvZbg5vBPzf4SB7dsSQS64ppSRNDhmdxL4x/XL/_WHO1449-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-4LZwPRM/0/MTGTd8qKv8FFKBnRkJJwRHM59qsr3tPwCk5svVhbC/S/_WHO1449-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-SvMvqZg",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-SvMvqZg/0/KrD7GQH4LxxnFpQ45SQrxWdSmk8wnfBx67cHxfgKV/S/_HF20829-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-SvMvqZg/0/NT5dBSn45p6zB2KnsZmFnCtJDsRsfGZkMmgX8K6Bg/M/_HF20829-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-SvMvqZg/0/NBv4ND8dgngsmZRg79gWCp2dspMHPBj9pJ3fj2c4k/L/_HF20829-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-SvMvqZg/0/MFPFLz2R2B2TwQKGW5Qk2wStWSQL4fGz2gnNSGNND/XL/_HF20829-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-SvMvqZg/0/KrD7GQH4LxxnFpQ45SQrxWdSmk8wnfBx67cHxfgKV/S/_HF20829-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-xftSz6m",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xftSz6m/0/MQ58CPswQ2L68kjxRPZpvNcdz3SwdPk8vDsC7pcBx/S/_WHO2368-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xftSz6m/0/NZK9VcfKsnWqGnH7L4T7LfG99qxRCTKD385FxcvzP/M/_WHO2368-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xftSz6m/0/LDM99kZHpvVMRR6Jr33S3wXF586tp6ws9pNdPjmnn/L/_WHO2368-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xftSz6m/0/K9BfbnPqMGXkFMPqQ7vDtxBXHLqGWHq3vsxrqtZFr/XL/_WHO2368-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xftSz6m/0/MQ58CPswQ2L68kjxRPZpvNcdz3SwdPk8vDsC7pcBx/S/_WHO2368-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-83btwtJ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-83btwtJ/0/K35PhjGXBz85jp38WGJsB24pgBMpBq4mSnLv6H9DK/S/_HF20974-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-83btwtJ/0/L54RCcNLkqW4MGXVVBN8GqWC6bkrm88qbDrsG8nxR/M/_HF20974-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-83btwtJ/0/NHvKf5R9cwrjnWRjs3XFzDfcpvJ9XzgmsSsfMdMxJ/L/_HF20974-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-83btwtJ/0/Mnz2wK3GbXXPKdKmx8s4VTnzzGStD52Rr57qzH95P/XL/_HF20974-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-83btwtJ/0/K35PhjGXBz85jp38WGJsB24pgBMpBq4mSnLv6H9DK/S/_HF20974-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-Pxn5Tmc",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Pxn5Tmc/0/LTMn8NFFDgPDdfnMzjk7nkNVqt4r4FGhhbH2k2x6m/S/_HF20365-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Pxn5Tmc/0/L8G7Zr9F3wcqzWGm5p84N889PcSjv5z5Rf54ZQt5G/M/_HF20365-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Pxn5Tmc/0/Nd6sSMw35Bv3g8m4WhnkcR5L8RQKhFq6hXmQhG6Dz/L/_HF20365-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Pxn5Tmc/0/Kkn7RrD3pFzc38HPNMwZjwFkn8gT8fWHLwRVDLKm3/XL/_HF20365-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Pxn5Tmc/0/LTMn8NFFDgPDdfnMzjk7nkNVqt4r4FGhhbH2k2x6m/S/_HF20365-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-6rHLvWj",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6rHLvWj/1/KDgfzWpQbnMNG5jJVszgPMjZdtFfS7K2Fv2R8xMfs/S/_WHO0692-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6rHLvWj/1/L2TwwjRCbhS5Vtxrk5PDkqrtzZVFQkPKwXSRpRM8T/M/_WHO0692-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6rHLvWj/1/NgthvX7sxbGZ8GFgS2bK6BqJzF6nwrwmvkQLvnTX2/L/_WHO0692-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6rHLvWj/1/LFBGpbt3s3tbWm8TQFkvrkM3VdqsPLkg3Lpq8Dj5X/XL/_WHO0692-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6rHLvWj/1/KDgfzWpQbnMNG5jJVszgPMjZdtFfS7K2Fv2R8xMfs/S/_WHO0692-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-BJSXZm2",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BJSXZm2/0/MkkDSNPVqTQ47mHhRhQVBPtxgWgrnxzRNG2Wqv3Z6/S/_WHO0657-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BJSXZm2/0/Ksmg3TMTbHffq6BTvLbvjKt6tRJVWc2bm8s6cF687/M/_WHO0657-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BJSXZm2/0/MzHgrGPTqXpbTZgJB6RSxCnvTs8LXSsdGsWBcHVVS/L/_WHO0657-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BJSXZm2/0/MBZHqvPrcSjfBknCBpnNVk2W7b4wKt96S5Jhfq4Zx/XL/_WHO0657-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BJSXZm2/0/MkkDSNPVqTQ47mHhRhQVBPtxgWgrnxzRNG2Wqv3Z6/S/_WHO0657-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-q5tPNKs",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-q5tPNKs/2/NjcrbPL3qbRw9TF5mwhL654WqzScL3pxcqpjFchdz/S/_HF29964-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-q5tPNKs/2/Lw7Mg3PzwDjGrwR8PMb3hqhxbXgm4wrRmCxLCBVTQ/M/_HF29964-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-q5tPNKs/2/MfTPLkLpQVg8k4JhGFJH9pVWH5w4FfmsWhz4SDbnd/L/_HF29964-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-q5tPNKs/2/M48524MzTNJncBVgrKBp25W3cNkSQNnLcHkqK2JDR/XL/_HF29964-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-q5tPNKs/2/NjcrbPL3qbRw9TF5mwhL654WqzScL3pxcqpjFchdz/S/_HF29964-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-tPMW8nM",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tPMW8nM/1/LPrHfvRLTQTzzgRzrb6cB2w3Fx5XvJZVZBmV4FNLq/S/_WHO0007-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tPMW8nM/1/M88z4bPsrNBVLrLbjKB7fDXdpDKgVVVQ8SrwgPSKL/M/_WHO0007-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tPMW8nM/1/KZBXsTRq3M763SC99DnhrfvBBZKHbMRg9nb8srdVQ/L/_WHO0007-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tPMW8nM/1/K2JgZxqzXXNWr52V2fcCRtk9ZzWZXdTWZdqcB7L8J/XL/_WHO0007-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tPMW8nM/1/LPrHfvRLTQTzzgRzrb6cB2w3Fx5XvJZVZBmV4FNLq/S/_WHO0007-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-8fktWwm",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-8fktWwm/0/LBBPQnc6WbB5gbnd9xBDjJxWQQdqC2jB462b7TcFc/S/_HF20971-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-8fktWwm/0/KTPwsg4ZJDf8t7CwwB5S3CgMsDgpGc22GP38c3Nfb/M/_HF20971-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-8fktWwm/0/KqWQzsvCf7sbSgWjLWBMXnS68jzm6Hq5Sp8mZzQsF/L/_HF20971-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-8fktWwm/0/NhXPDB4ChR7n4pdgsbCRsNvSnX8ZLMG7PZNp23wH6/XL/_HF20971-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-8fktWwm/0/LBBPQnc6WbB5gbnd9xBDjJxWQQdqC2jB462b7TcFc/S/_HF20971-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-Mmx4PKD",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Mmx4PKD/0/L5WzFMz9G6NvhqmxLTqGgffwd44z53n7h68htmWGT/S/_WHO3856-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Mmx4PKD/0/LCm5VVG86xsxQJ79BBk66WdJjnHcKvR5NmSVhT226/M/_WHO3856-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Mmx4PKD/0/LxVg9DLd6hXWGkN2G9fpQqwPSDkNXbpNLcHSNvd3v/L/_WHO3856-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Mmx4PKD/0/LgJ7rd9Q4V6WMV98SxKLbg6FNjCPckscn9LFbnDG6/XL/_WHO3856-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Mmx4PKD/0/L5WzFMz9G6NvhqmxLTqGgffwd44z53n7h68htmWGT/S/_WHO3856-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-JLL58mn",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JLL58mn/1/KbVH4NdPd3FkdmcgSCH29wL29kpj8Bhdxw3s3MpQD/S/_WHO0676-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JLL58mn/1/L5DC77z7RWHvsnbK4TH4wvL76LwQNP8BFFtthXqcR/M/_WHO0676-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JLL58mn/1/Mr9WqXqC6TtfsfngRhJVv6HjvMjpf7wQCDJmd3WPr/L/_WHO0676-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JLL58mn/1/K8WjSTc7zSJbDsq8xxNPsbFxTvsVz5M9RCmFcsXHx/XL/_WHO0676-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JLL58mn/1/KbVH4NdPd3FkdmcgSCH29wL29kpj8Bhdxw3s3MpQD/S/_WHO0676-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-r3Mt3c3",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/LGQ5NThwnHWSRt2wdSd7MhkrtsG2M9GPMPP25Qnzw/S/_HF20863-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/Mccz3phRVFXqbnCNb5Zp2WCSWFcNLCKpkHB2gNFCV/M/_HF20863-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/KsCsqjtCf9gXm6qdgcVBdRNrB7RHrw7cDhD4SLTkH/L/_HF20863-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/KnpSVwHzPF3HSXhNbJsPMwN6W9H88bHRZ42kQB22b/XL/_HF20863-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/LGQ5NThwnHWSRt2wdSd7MhkrtsG2M9GPMPP25Qnzw/S/_HF20863-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-FGnS8fd",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-FGnS8fd/2/L4gJQXpDhppdFLPVsbFwGqLp3PfvP9VRjbMKtdQVW/S/_HF20935-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-FGnS8fd/2/KcB3wZ4SCwD2BHGKV9Xjjkc9Jq2L5sJndmGrp6v95/M/_HF20935-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-FGnS8fd/2/MWT7Mb3kM9znC3PDwfpjcqG2WdL7NqC4bgqWt8SCP/L/_HF20935-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-FGnS8fd/2/LwMnMwXBDxWPLx5KMZMGSghKL6t6C4kgxx5gGC9g5/XL/_HF20935-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-FGnS8fd/2/L4gJQXpDhppdFLPVsbFwGqLp3PfvP9VRjbMKtdQVW/S/_HF20935-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-bqMPwdJ",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bqMPwdJ/1/MFQB4PfBd8Bt74cfgCfGMn5m5bVXLHptds8xs7ws7/S/_WHO0008-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bqMPwdJ/1/MqJs84ZKh2MdjrcLHNVsG49H9x38Gjckg96GcsrZz/M/_WHO0008-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bqMPwdJ/1/L8KWvPCMv3SCKtGzRh8cg5G6JvKLrgN7C5LqPCFMT/L/_WHO0008-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bqMPwdJ/1/NRnfXqmtQpLZDHWQRxqWZLcf9xTdMFw4PPgRvnNKC/XL/_WHO0008-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bqMPwdJ/1/MFQB4PfBd8Bt74cfgCfGMn5m5bVXLHptds8xs7ws7/S/_WHO0008-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-GLQNz3L",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-GLQNz3L/0/KL2MZ8XWVmcR8jHVJfffCHkSCvCnsFH3pNkZhSL8L/S/_HF22061-Edit-3-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-GLQNz3L/0/NhkDjHW55j3Cb322d93vKVj4TxCvPzxw2MNPLzmP3/M/_HF22061-Edit-3-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-GLQNz3L/0/LkjNwN446R79xKXfHmF78qRW5p6cNkrp7Hvff7Tqp/L/_HF22061-Edit-3-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-GLQNz3L/0/MfTHvtKb2m6BtQtnkKCC5cq4ZXZvw5SFksBDq7pLD/XL/_HF22061-Edit-3-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-GLQNz3L/0/KL2MZ8XWVmcR8jHVJfffCHkSCvCnsFH3pNkZhSL8L/S/_HF22061-Edit-3-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-3CxTJ8M",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-3CxTJ8M/0/LfVwh2QMfQfxv8NTm645FBsXNCsqdtNhfLTCjf8th/S/_WHO3560-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-3CxTJ8M/0/Kf6m9TsppqfTqkXvcVqddV6mzPHpz89TxxqMzPQGN/M/_WHO3560-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-3CxTJ8M/0/KVJkWZ2rwKx98qX33Z4sfmtqZkdjsxKdNCL58pfpP/L/_WHO3560-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-3CxTJ8M/0/NNHswDhzsrRXW6zXTHbX8xgsG3gNkTSkqVKbkB5pG/XL/_WHO3560-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-3CxTJ8M/0/LfVwh2QMfQfxv8NTm645FBsXNCsqdtNhfLTCjf8th/S/_WHO3560-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-jjkpM3B",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/0/L9Vn2HtBLBHsgth6FDchHpP6hMBJMtxTWZjK5CKPS/S/_HF25588-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/0/LjFQ67cw7wndVRwj6qcmkTRNpbwDwtqxwhjnNLXTq/M/_HF25588-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/0/L8DTvkqtfzpXnDVxpBQJvpm9hzNHGjm8mSW423mSW/L/_HF25588-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/0/NLbRF2TpBD4NNQgWxp4Cnp94VwvfRrftzh9pf2bkV/XL/_HF25588-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/0/L9Vn2HtBLBHsgth6FDchHpP6hMBJMtxTWZjK5CKPS/S/_HF25588-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-5hf4MzH",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/0/LcwgqwBkrbwbWWsg8z3CdhpCF8vbTtrmvDvjhTd2B/S/_HF26747-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/0/MChSkkXFkK3TLbCBvsxmkVSN8PVSnf7LRLxLWzPjM/M/_HF26747-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/0/NctPPdFwb7T4bnZbxxHZSvMt2mJrCvV9c4PdhTx9B/L/_HF26747-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/0/LBxZgVSbmp9KcQvtHHcJDcRRzngnJpDP58q5FbxRj/XL/_HF26747-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/0/LcwgqwBkrbwbWWsg8z3CdhpCF8vbTtrmvDvjhTd2B/S/_HF26747-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-dKHZnG8",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/MtPzD887v9pzktf8k7q9MHCB64pr45Wm3stRZ8Sqt/S/_HF26346-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/NbXtKG9Fq7wdzPs9mFh4tC3CmPGNXMzBs3TPj2FP5/M/_HF26346-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/M9qDqvm5LJBR2TD35jnnGrjmdBrGrpFPv5mj77Ng8/L/_HF26346-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/KK4T2H86J7Q7WrbqnVwdh6FngFqcRjvx6m4GcRjX9/XL/_HF26346-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/MtPzD887v9pzktf8k7q9MHCB64pr45Wm3stRZ8Sqt/S/_HF26346-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-tTsGM4D",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/1/M8QXsJrtNWfKtJDB9JnbBMVBHqcwWcVvTQwp5C2d9/S/_HF28477-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/1/LD4dW3gQgC77kbq8nVq5wz6hzngq4w4bskJ8pjBbS/M/_HF28477-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/1/LTJNJhq6R57D3mrbbx3d7xMVdRzKWpgRR4kmv2CPB/L/_HF28477-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/1/NTzjzRT84LHNMS99nPVxBXWRjcMHwWqVN4fqWQdMT/XL/_HF28477-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/1/M8QXsJrtNWfKtJDB9JnbBMVBHqcwWcVvTQwp5C2d9/S/_HF28477-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-hvxrCcc",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/0/KXwW4GGqNDmZfS29nQMnBWH7mGq3SQGHfpPpJB8CB/S/_HF28403-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/0/MTxbC8nPKB2KQKb6sc6xSM7Vb4TfsfSRqX3zWXdLD/M/_HF28403-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/0/KHwhkvrbgt2Swb4cGpfMSWF2hk8zLHRGPPwZZMrHr/L/_HF28403-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/0/MM3TW32BV664PngsSVLgkv785TTDXS8TzddBxXrCF/XL/_HF28403-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/0/KXwW4GGqNDmZfS29nQMnBWH7mGq3SQGHfpPpJB8CB/S/_HF28403-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-8xDTQMC",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/NLg2vqmz3ZVV3vSfhW9RDzJT2DwzMXQSW48cP3WZq/S/_HF23905-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/Mt4XT5hQpqXFNrj7DXfhrZrMV2t4Q9mkMFhQffPT3/M/_HF23905-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/KwJxmdrK7dh7ZQ9TBNzFRs6gHp7JFx2zWxXc7WkhR/L/_HF23905-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/Kcv8xMWmK9qrm29dwNVG4qhqCJVW5Dg62pzhvqPXF/XL/_HF23905-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/NLg2vqmz3ZVV3vSfhW9RDzJT2DwzMXQSW48cP3WZq/S/_HF23905-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-9JC9K3k",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/0/MngXK7MFL4x2qZZJGhgSCTxqxw8LqhjQcbDbjQhJk/S/_HF28320-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/0/NhZpDML5K3NNP4C4qTCTQdpRb9KPTkWC2rHp6jxgb/M/_HF28320-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/0/MktjKDzfhLKxTFkBpSMBDwbbKTDXTBcnqP9vMj9CS/L/_HF28320-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/0/M7tvZmKPTXDcx5XVRBQDbsmX6gQJf9PvsMmnMXbMg/XL/_HF28320-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/0/MngXK7MFL4x2qZZJGhgSCTxqxw8LqhjQcbDbjQhJk/S/_HF28320-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-XVhV6Jr",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/0/NKmGZqWHxFrSphNrXmXQx8P6RdZJXnJG8LDwVTB76/S/_HF22413-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/0/MdgHGCxPkWpFPSZwshQW4PqqHvzbv7CFG2VxrvBxn/M/_HF22413-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/0/NDZJ9qzNkqXmFGwVprfndx855vRnNC336bsPFRPsJ/L/_HF22413-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/0/Kk92SRfJVcwcDpVcBXSVHQ4Sh9mRPvKMKhKQx3D7F/XL/_HF22413-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/0/NKmGZqWHxFrSphNrXmXQx8P6RdZJXnJG8LDwVTB76/S/_HF22413-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-HpwP9Qt",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/0/MQstCQFpLCWktdvv5cqGSpGC64zTKrL7ZNPXXRqSD/S/_WHO2112-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/0/LbtRN3BzBK5kmDCZr5t7shdTbspWrZcsvnZTQmQPV/M/_WHO2112-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/0/K4kLDZSrmdQB2NcCKpFD8jjtnjrQDDB6F9M5tf7tL/L/_WHO2112-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/0/MdGRknbBB7vHB9D5SfmZdhbZXbCPMntnMB46KXSHf/XL/_WHO2112-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/0/MQstCQFpLCWktdvv5cqGSpGC64zTKrL7ZNPXXRqSD/S/_WHO2112-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-Lxjtx2V",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/0/KxzN6qPGfcn2QBQRkpQ6wWFZM7mzGvhSGbFPPB2gC/S/_WHO1661-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/0/MG653G4xWLpZsCfP46HVsMhmcfq954LBrkHHNr7XW/M/_WHO1661-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/0/KDQLf62jTFvz6QBx8x54M2sqBdfwMsbPXfVqv3HRH/L/_WHO1661-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/0/LXtVLwWdLg2L59qk4FPWLTfx6r6r5F5LNcQXqzmcb/XL/_WHO1661-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/0/KxzN6qPGfcn2QBQRkpQ6wWFZM7mzGvhSGbFPPB2gC/S/_WHO1661-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-PCKpb83",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/KnMkczD2Zt69CjXjzKqTXzpRcMPw85BdN9hXf3Kdm/S/_HF28022-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/KrmmLjzB3k88bbZLq3N32WxSdPMCbQXQM3wCbtrsp/M/_HF28022-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/LZTddxmkwmVVtLDXSS24RQVqgXFDdBzPQJzp9vhGr/L/_HF28022-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/M33ptZC7WnsZfQrt3f4dh2f7GQmZSdvjRBH8qpNL8/XL/_HF28022-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/KnMkczD2Zt69CjXjzKqTXzpRcMPw85BdN9hXf3Kdm/S/_HF28022-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-kVgHxsx",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/MnsPhHKnGK8gSVqkWfS3hk7bDNWVFGn9drBkBp6B9/S/_WHO1229-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/M9C27fnHTfcGrq3QGjfxxkqHcFpzc955psmTZ5r4H/M/_WHO1229-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/MdMtWZmfdQKchd39WCJ6t6f3wRRpTzWjjbL56dDqQ/L/_WHO1229-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/NSF6fjqCjSfGtRdHnt8KQqRkdfxPxQkP9QhtXzsft/XL/_WHO1229-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/MnsPhHKnGK8gSVqkWfS3hk7bDNWVFGn9drBkBp6B9/S/_WHO1229-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-NgZFtd5",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/KKP3Z9KPPrWfpFDFC7KZRVT9CcSZT7RkqbRr38cFf/S/_HF22390-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/KgVJRVmn75XLKzdTsJKLxhQwmjVZmLbFx8QzSqVj5/M/_HF22390-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/Mhg3fnLv5W9pSGw2b2qvBfbDXBZSPQzkNd8wZc9pP/L/_HF22390-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/MgVHz5dmJKFtqPZtfBNk5qxNR54mhpWkm8wTbNBRq/XL/_HF22390-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/KKP3Z9KPPrWfpFDFC7KZRVT9CcSZT7RkqbRr38cFf/S/_HF22390-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-vHgzTrB",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/LNCGZD5hTpsvrHGR5dGZZSsk3QN3rTgfpMWtQVQVX/S/_WHO0455-Edit-2-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/M9pHWn3qqRbBRLCVSNXs7bCS9W7qtv9gVdvLXC9Vm/M/_WHO0455-Edit-2-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/NHdPnVf88kB8BJk3TChtLXSsG45GPkLMGm6wjtC8J/L/_WHO0455-Edit-2-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/L7bSCwVk3ZVvsqTPkt8BVJpSM2cptcDrWjGPQ7NHr/XL/_WHO0455-Edit-2-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/LNCGZD5hTpsvrHGR5dGZZSsk3QN3rTgfpMWtQVQVX/S/_WHO0455-Edit-2-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-2Zb65RB",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/NFfsfWV6VLmm9n86WLjkmjGqnkFPSWXZKZswwDGH7/S/_WHO1797-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/K6mdzh9mwq8ws9Gs3JWWq9znkHWPVL6HJ3567zxKV/M/_WHO1797-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/MRvzw9PqLtCSZPXgdfQwh7tjZz8kfbz7mFBSkvFw6/L/_WHO1797-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/NLvvpQPmc8ZxZSv2bmRgmPMfXKrfVgFNpQr7w2XvX/XL/_WHO1797-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/NFfsfWV6VLmm9n86WLjkmjGqnkFPSWXZKZswwDGH7/S/_WHO1797-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-GTRWHk8",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/LbnqP6tw9xxsLXjCgqNZZFXTDzFg3GhkwbdbwK4Gw/S/_HF24988-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/K5799kmRFwrtMGFzLJhD4QJDJn6jL29ZLhCqcQGc8/M/_HF24988-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/MbnPDF2776hLX4dR3Z3qB4Bgcdnrg4kDQBkZPfVGN/L/_HF24988-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/MMfKzTJrsGWG7cFGQrXmZ3V6h3p6FfkvfvNZ4gSX6/XL/_HF24988-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/LbnqP6tw9xxsLXjCgqNZZFXTDzFg3GhkwbdbwK4Gw/S/_HF24988-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-nftNHC6",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/1/M8XZ8x2VjmsQ24pXxq5GkPCTznFh88dmhMcn9pfNP/S/_HF24974-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/1/LNwbMfQcmq4SJZnwR8MtcpPTzvXTbXvhzpjmmTkXH/M/_HF24974-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/1/LQkv34XcZs6X9V27n6wVj2Dzf4mkS8CqB2xzQrq6t/L/_HF24974-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/1/M6bT9S4DCJ9p76tZf7zRdskLzgs9RnQGv2nJQ424V/XL/_HF24974-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/1/M8XZ8x2VjmsQ24pXxq5GkPCTznFh88dmhMcn9pfNP/S/_HF24974-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-h67C7BC",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/0/MbfW5NSTbdVp3NBr5JgQfxQfSfhqVktt2NWKNnqWx/S/_HF21485-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/0/Kbqk5MdzKxQ99tTcF9kt8WMBQtsVr65DTcvJG2c98/M/_HF21485-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/0/KG7s8GPDxkh8QsdKRcV7M4hMr73xb4CfS6cjgXt2j/L/_HF21485-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/0/NWLDqSFZG6HGhRhTtzpnnMnsXfqfq53C6szqv85cZ/XL/_HF21485-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/0/MbfW5NSTbdVp3NBr5JgQfxQfSfhqVktt2NWKNnqWx/S/_HF21485-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-NxMcXSf",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/2/NVmWXSbVdpmHPMmkW5K7rcP3scVF65qqnvC6Cw5jr/S/_HF23819-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/2/NP9Tz7tWkGXJZM5xGsX6qtDcdPxtttdP23WZ7wDnz/M/_HF23819-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/2/K4RBkGRQBZ9TvBg5HZD68vRKQTmPmGKbWQwwfjMNz/L/_HF23819-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/2/LDMpk24hsS5L4Qj8shgJBbShQxwW2P7HG9rGB52mG/XL/_HF23819-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/2/NVmWXSbVdpmHPMmkW5K7rcP3scVF65qqnvC6Cw5jr/S/_HF23819-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-NXM7bSq",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/LpxHGPWCDgMCPjsh5cB7gT8px8KzSKJQMKJHRZztq/S/_HF25353-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/LMPP5VHVkJ7mcfFdZkTGjzTSGqsZGfhdrfg2TPM6B/M/_HF25353-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/M5VJTNVWt4rBKn7pzd5w6P7KtkHz2Ks3FDQDwVtdD/L/_HF25353-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/MMGg9VWJzQrK82XK2mjFpCXkW9vc77BwCgDfSVCXw/XL/_HF25353-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/LpxHGPWCDgMCPjsh5cB7gT8px8KzSKJQMKJHRZztq/S/_HF25353-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-JLcsMmx",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/2/NS89XXVJX5Gsd6TjKcx33qJtr5KZr3MnDPT4hcX5X/S/_WHO1474-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/2/Mdm2m2BrxFRbbHrfF3GBmsgStbkjKSxwfRx5QHcLP/M/_WHO1474-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/2/KFVkdGM5bwKkMX2PwC4fXfMW5ZqmXjvxS2mtDnz2L/L/_WHO1474-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/2/M5mswD4Phw4dX56vn44bG8NR3ZzsFJk7FLzcXrfKX/XL/_WHO1474-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/2/NS89XXVJX5Gsd6TjKcx33qJtr5KZr3MnDPT4hcX5X/S/_WHO1474-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-qcvcxJ2",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/1/LcpsZVQBt75w42SCrnPtLNmtWMN6hnWp5nLFNCggW/S/_HF25977-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/1/Kc4pnQzjzZQqhjvGhtJC2KvkQcBgcH7zc4tSscfdV/M/_HF25977-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/1/MzPQnWr5wd73qrXKgVhjtXsH8S9CSj4hgxvbGZGwp/L/_HF25977-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/1/L5WFn7dGRZrqKdt9VsKkf8CKFzFQtL92q63MDchpK/XL/_HF25977-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/1/LcpsZVQBt75w42SCrnPtLNmtWMN6hnWp5nLFNCggW/S/_HF25977-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-dJ48mgz",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/LfLB2Sqhn9R6V9PPvjFF4mR6QT4rFNPwtXBmDqRBW/S/_HF23950-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/KQBPsgMTWwzVnmL5F8BgqGCTh43K95Q39rdpBv7BD/M/_HF23950-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/KPTDfcSH9hsbnZrPW3bWrscggdVqnfwsc8TMmCgPR/L/_HF23950-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/M9PsMtGp3D7XjBKqPRjLVCr8fHsNRNdSdq75s8cKk/XL/_HF23950-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/LfLB2Sqhn9R6V9PPvjFF4mR6QT4rFNPwtXBmDqRBW/S/_HF23950-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-JZcx2vs",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/3/NfdxhfPPt97g9Sk2jNv8xfWwkP5Qfc39sJDwS2bcF/S/_HF26719-Edit-Edit-2-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/3/NbWNRzMTwVzKZ478JhmpbzWptb2vbXwPBbXZfRVqR/M/_HF26719-Edit-Edit-2-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/3/MCL7mw6TWWtHHZgq3fkVBTR232z3nrMSr9Tf5Bkvd/L/_HF26719-Edit-Edit-2-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/3/L4QRn7qNJpBKF4CdzGKdDTB8JzpKsWQcQjvpNg9Ts/XL/_HF26719-Edit-Edit-2-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/3/NfdxhfPPt97g9Sk2jNv8xfWwkP5Qfc39sJDwS2bcF/S/_HF26719-Edit-Edit-2-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
     }
   ],
   "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White": [
@@ -12810,6 +17334,32 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRw2Tfr/1/KphR2j8PbXDmSf3CQMP2P8ZmZv9GxGC4Rnwzc92D2/L/_WHO6275-934-L.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRw2Tfr/1/KQ4dV453DcJgz9GR4jX34vqXCDLh67Ld42TmSKv7m/XL/_WHO6275-934-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRw2Tfr/1/MzzcxHFTqmbttTRzHbhKkJ3StWdw5Zksmh5GWkv8Z/S/_WHO6275-934-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White"
+      ]
+    },
+    {
+      "id": "i-kWGVCXW",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/NBvHTDGCRMvBc9dVm6SP5BNpsL3rs5Rk2hbb4RxSs/S/_WHO3901-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/NcQnxr8Fz4Hk8PFSGxvP52tC7qWkq3cNPKt7VW42w/M/_WHO3901-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/M8pWcDVg4mKqjJQX5NkG96pWnRpRcnmTGgLR6WdRt/L/_WHO3901-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/Kfgcp8MffmpqRvGzdtZ4SST55Qsbcs4PdPP2dM7T9/XL/_WHO3901-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/NBvHTDGCRMvBc9dVm6SP5BNpsL3rs5Rk2hbb4RxSs/S/_WHO3901-Edit-Edit-S.jpg",
+      "rating": 4,
+      "visibility": "show",
+      "galleries": [
+        "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White"
+      ]
+    },
+    {
+      "id": "i-8CMjLL3",
+      "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8CMjLL3/0/MrFBk9WdGw3bTTKJ62HRQKC2KdxgzNNz3dmpqvZ35/S/_HF23370-Edit-Edit-S.jpg",
+      "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8CMjLL3/0/K4mNSNm7JZhqmx8jrbZvP8NSwXrVzkxs2HXm57qSf/M/_HF23370-Edit-Edit-M.jpg",
+      "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8CMjLL3/0/Kn2FdQx6hKJ92tZXdgBq7ppsV4C7KnRpN45f8vXjK/L/_HF23370-Edit-Edit-L.jpg",
+      "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8CMjLL3/0/M2N55VFSGQjpFSD7tVb3kZ9ZcTzkmKfjT6vhSn2kg/XL/_HF23370-Edit-Edit-XL.jpg",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8CMjLL3/0/MrFBk9WdGw3bTTKJ62HRQKC2KdxgzNNz3dmpqvZ35/S/_HF23370-Edit-Edit-S.jpg",
       "rating": 4,
       "visibility": "show",
       "galleries": [
@@ -56684,6 +61234,2736 @@ export const allImages        = [
     ]
   },
   {
+    "id": "i-Dw9TGRH",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/0/LcskHRPN5NhLmgf7dr3pr5FVGxQR5GTLxmZB23P2h/S/_HF24220-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/0/LWBNw4Njsv5gqrJjKHbstPKJ82NrFhmTDzf5Jsw7X/M/_HF24220-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/0/KwV4LWs32Sk2n5VFPKjSSmDjJFmGRPgbnbR3zdSdt/L/_HF24220-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/0/LdLvZxzNpNchs2H7sK3w7wQd9WJDgVXPNmrv9hsXc/XL/_HF24220-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/0/LcskHRPN5NhLmgf7dr3pr5FVGxQR5GTLxmZB23P2h/S/_HF24220-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Bg5KWtk",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Bg5KWtk/0/Lq5FSqRr8jz3m3DPMV9WQhTp7KVv4wfSkLvWjg67V/S/_HF23938-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Bg5KWtk/0/Kd6jnrQHzGTnqC7ZWSRSw9GjWsPmnQQdXQgSFZJcH/M/_HF23938-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Bg5KWtk/0/KM4qPGLFMXxDqnnHbghqWRPbDDxvq2jq86q3JVP7G/L/_HF23938-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Bg5KWtk/0/LqNVQqzJ8MWs9SvLSTdwJSTs76xLPgJVTwQJnCH9m/XL/_HF23938-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Bg5KWtk/0/Lq5FSqRr8jz3m3DPMV9WQhTp7KVv4wfSkLvWjg67V/S/_HF23938-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-mxtsPmq",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mxtsPmq/0/LrdQP3wMKq2T6vbRcXqGp5xqPWNhXM7RXCtLmxSMK/S/_HF23573-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mxtsPmq/0/NJBSBwHbG9d2vvvfGWqT386LmQCqfCJZGbqsNz4tt/M/_HF23573-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mxtsPmq/0/NLqBvJ8Tk72nGqChVRNWHfbzXJJsftwPwrN7Hdf9B/L/_HF23573-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mxtsPmq/0/NGnLsmr7xg2dZCJrRT9P6mcKWpspCcwfqDNrT7XrB/XL/_HF23573-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mxtsPmq/0/LrdQP3wMKq2T6vbRcXqGp5xqPWNhXM7RXCtLmxSMK/S/_HF23573-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-TPbKRCS",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPbKRCS/0/K8LW9MkMCZXR3Q3QrkKDQvVtSNTGKTgZ7t3qHsp4m/S/_WHO3965-Edit-Edit-Edit-2-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPbKRCS/0/LcBsGhxHjJnWvfqGFR2pGw9KnmhCSSQWkZSG9CcwX/M/_WHO3965-Edit-Edit-Edit-2-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPbKRCS/0/L87FPT8k4PZRGMWmB8rFLhL5ZwFbMm9QqN4p3HCtr/L/_WHO3965-Edit-Edit-Edit-2-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPbKRCS/0/Mrfv9fBTR2jC3DFQ497FmnwJwwQBm4ZTKnjJhGR3P/XL/_WHO3965-Edit-Edit-Edit-2-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPbKRCS/0/K8LW9MkMCZXR3Q3QrkKDQvVtSNTGKTgZ7t3qHsp4m/S/_WHO3965-Edit-Edit-Edit-2-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-2cQVpgH",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2cQVpgH/0/KVFsFdQf7jTs6xpBZMCRQwzV4LDdBfBRdjrK7QLpw/S/_HF26973-Edit-2-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2cQVpgH/0/KNTkbNZmkMHd7r8JHVrVJrQFBShM8WB4XKcXJRpX3/M/_HF26973-Edit-2-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2cQVpgH/0/LhFZ3hzXsn7kTCTjz6fZktW5GzZTwb8ppN35hKZqC/L/_HF26973-Edit-2-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2cQVpgH/0/LJc2h8jdgLF7brfXxBbJggJSJvVF3Jc6jFcXpJTcT/XL/_HF26973-Edit-2-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2cQVpgH/0/KVFsFdQf7jTs6xpBZMCRQwzV4LDdBfBRdjrK7QLpw/S/_HF26973-Edit-2-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-HFtT4Q6",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HFtT4Q6/0/K8D3kQ4VCnQQRrk8vBzpV4Z63Nk9W7r7s8rHbxwSw/S/_WHO1258-Edit-2-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HFtT4Q6/0/Mkp3whMffDBHQhGTktxkkmL8DdcNqgVqfFLJDfnZf/M/_WHO1258-Edit-2-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HFtT4Q6/0/MFjK83XmTVhXxRLLrz5kp3rgVFt9c6K2rHnL4h4WD/L/_WHO1258-Edit-2-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HFtT4Q6/0/NVg3cX9c6vDmWHNvmgmXDNVWdJRVdPDjTRBH7cbZK/XL/_WHO1258-Edit-2-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HFtT4Q6/0/K8D3kQ4VCnQQRrk8vBzpV4Z63Nk9W7r7s8rHbxwSw/S/_WHO1258-Edit-2-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-mvWmnkT",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mvWmnkT/0/Ljw8Lp957kp4BSRGqvrXK9fr2drPGQ4t9R2sK6LtP/S/_WHO2615-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mvWmnkT/0/K3L6sc7rVxVd73Qckwn9zj62hQK2MKVQgDH3gjzCH/M/_WHO2615-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mvWmnkT/0/KPxjdTv7fSrQdrkWbfgVkT7rjTrV8rGrjQ8pcgjKt/L/_WHO2615-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mvWmnkT/0/MLrZ5LhLwrTcD9mXzMW8K43cv9WZ9Bd8m2zNVcNfC/XL/_WHO2615-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mvWmnkT/0/Ljw8Lp957kp4BSRGqvrXK9fr2drPGQ4t9R2sK6LtP/S/_WHO2615-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-J7ZSksr",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-J7ZSksr/0/Lq4nQT8r8h42w8jp6vB4knQbsL7Vg39CPtJBpn5NW/S/_HF25771-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-J7ZSksr/0/KjhxV9hPqHfTbQLv4Fb3M97TbBFxGrfm7gsDSxWPH/M/_HF25771-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-J7ZSksr/0/L7ngLfWZ9szKWgLDwQZCTQPzmsPKHxpLQTmc9LRHH/L/_HF25771-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-J7ZSksr/0/MN8WxPZZThMQx2MQV9hpNd4qdmShHRT6KRmRP2NVP/XL/_HF25771-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-J7ZSksr/0/Lq4nQT8r8h42w8jp6vB4knQbsL7Vg39CPtJBpn5NW/S/_HF25771-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-P3zKJrZ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P3zKJrZ/2/KTPWXqKVmZsSQtpdhpdK9jP2DwQLbQSC2rsG65NNN/S/_WHO3611-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P3zKJrZ/2/NKpx2D7WttBrJmtNdFBcmKPpn9Nbdv4pQmWJcBCvm/M/_WHO3611-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P3zKJrZ/2/Mkj8BbxwVmv5K5fqKzZmkBmmZrd6P59p6vHRNwjVn/L/_WHO3611-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P3zKJrZ/2/MffPWbpVFb3L9znFhPLWF8zzDLBV8ggvvFWbwsbsK/XL/_WHO3611-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P3zKJrZ/2/KTPWXqKVmZsSQtpdhpdK9jP2DwQLbQSC2rsG65NNN/S/_WHO3611-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-hnzVv7N",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hnzVv7N/2/LNDxFDSxhZ9VWVmnKwDFrjLHKnhwD44sFtF438DxH/S/_HF24032-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hnzVv7N/2/NBgcbJNQrgBQ4FLNNhbQ74wt2rBNHSqDBhVtKPCPc/M/_HF24032-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hnzVv7N/2/LHQ38xWFmPMtX9qNSHDqVfsTHWZcTsNDrQwnQ6VZw/L/_HF24032-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hnzVv7N/2/NC3zfPc8Fg9GQ37PdK8bwnz48J2CDjN4gLmkrpZrr/XL/_HF24032-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hnzVv7N/2/LNDxFDSxhZ9VWVmnKwDFrjLHKnhwD44sFtF438DxH/S/_HF24032-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-tWpm3PW",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tWpm3PW/0/KSwGwxJZ4R6BG5Nhc224bSJjJnJwPHdfcLhx9H9fw/S/_HF23370-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tWpm3PW/0/LmzgBgJB8xB2BRGsQZ3tqv8nrDftLV8mmvC3Tgfd6/M/_HF23370-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tWpm3PW/0/MkzwnBGvck6BPPVHn34sZC8XWJj53jXhnnX6ct6VG/L/_HF23370-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tWpm3PW/0/K4CGBjwVd4gMPPWdhHgjvN22N6d5gWBbjWzLPHNc4/XL/_HF23370-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tWpm3PW/0/KSwGwxJZ4R6BG5Nhc224bSJjJnJwPHdfcLhx9H9fw/S/_HF23370-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-5wzbMt4",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/NC2qRhnJXGSXV5ksJF3cgzhdfkR8VDWj796fLZ25d/S/_HF22669-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/LZkNB5QF8Vrfpcrtt2ZhSkKCTwrsX7Kb2JJQHp53s/M/_HF22669-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/LdTvHWB4q6VXQDKjNLZJn9dsrgjsVphfWgkbCrdj2/L/_HF22669-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/NN4PtVrz4kHKvCnsFtTSXVnGTDgznLVtQFRpV5Hpc/XL/_HF22669-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/NC2qRhnJXGSXV5ksJF3cgzhdfkR8VDWj796fLZ25d/S/_HF22669-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-NMrtBSG",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NMrtBSG/1/NFhXNsMrxp2NLNhdj5QkV8FdWP8R2mV6vp6k6WsCX/S/_HF21305-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NMrtBSG/1/KssJsCGhGQM9Ppb96mnHK8Fggt8XHMM9M4b73c8nn/M/_HF21305-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NMrtBSG/1/Lv9N3SmgDRwJq8hNLjcTnGRx9QpgwGbnChT6CVQK8/L/_HF21305-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NMrtBSG/1/LP9ZHn6xmNXQtSBCZJbzM56KDKTbj2bD8Gj3VKb9D/XL/_HF21305-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NMrtBSG/1/NFhXNsMrxp2NLNhdj5QkV8FdWP8R2mV6vp6k6WsCX/S/_HF21305-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-57W5f2r",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-57W5f2r/0/MKM997nXdRpDbfL7TRQsGWWnk525NG3WvSWDgbsTZ/S/_HF20806-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-57W5f2r/0/LHz8Jm5qP6kx3WfCNN9V9x8khdKVZHJjd8MnrSTn5/M/_HF20806-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-57W5f2r/0/M6Rnf5b9QmRZvNNf3hgCHhqMgvVSnmMn4cd2Nrsmk/L/_HF20806-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-57W5f2r/0/Mbw52CXLkQKx5Bmj7pP5brV9BzjxHXPQvskdJvpx4/XL/_HF20806-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-57W5f2r/0/MKM997nXdRpDbfL7TRQsGWWnk525NG3WvSWDgbsTZ/S/_HF20806-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-KQz8wWh",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KQz8wWh/2/LXPNKRH9J3MPqTM5whr3PPcVg3jc5VcsjZ4DtDrCX/S/_HF20518-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KQz8wWh/2/Mz4Nrnhkr5c2VC83pJZ59fFHBzctBfN83xW3hQcnV/M/_HF20518-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KQz8wWh/2/L5vMXcWM6zpd5nMM4HsJBBXNSmV6ZTqNWwGTpMn8D/L/_HF20518-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KQz8wWh/2/Ngpw9TR7SZgBbqmsBknJRJVT4rxw6K9QPMBd4Tfg4/XL/_HF20518-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KQz8wWh/2/LXPNKRH9J3MPqTM5whr3PPcVg3jc5VcsjZ4DtDrCX/S/_HF20518-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-ddzwbnX",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ddzwbnX/0/LLRrrGF3Bmv765NnMFM2sDcGbNTN7dBWNXhTvDkhk/S/_WHO1301-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ddzwbnX/0/MtrJtkQFXMbPSDJBxJcQ3f4jgvMsXC3mb3Qwr53Lm/M/_WHO1301-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ddzwbnX/0/MR9b4rSjCz2JGNRTCQC7ZvFCtwtTbccvtQKgJ63Tv/L/_WHO1301-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ddzwbnX/0/LCBxB7H3bSRw9qwgzPcFXdsDQ9z9TrdjdcPQMB3Qx/XL/_WHO1301-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ddzwbnX/0/LLRrrGF3Bmv765NnMFM2sDcGbNTN7dBWNXhTvDkhk/S/_WHO1301-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Fq42GPr",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Fq42GPr/0/MhdDvhDjc9DcQ5wSKg7NzDMC5dSZjCnSTBbFhXv8Z/S/_WHO0462-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Fq42GPr/0/Mw62TxkZvPqv359qXXXN2DLQjDHQ26ZxxDZCkKGj9/M/_WHO0462-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Fq42GPr/0/MZH9nq49B6h938FsZZCGKwSfjWstVMHSFLw96sDk2/L/_WHO0462-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Fq42GPr/0/M7QkzVD5LX76kQ8fdV328L6R3qSQP2HD9wRBkbgrz/XL/_WHO0462-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Fq42GPr/0/MhdDvhDjc9DcQ5wSKg7NzDMC5dSZjCnSTBbFhXv8Z/S/_WHO0462-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-bg7f3fb",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bg7f3fb/0/LLbxP3Zmd3zTtPtJDZNnvwQLCxqdrmZ5jvgPXwLT7/S/_WHO0025-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bg7f3fb/0/NhwKS7c23XjCb8dtm4dPFK27qHrW9RQsNZ76HqfNP/M/_WHO0025-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bg7f3fb/0/M9T69bHsvzP8GFVv3FT4gpS4zCM9JrGmnMqtgGScR/L/_WHO0025-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bg7f3fb/0/Mr6KkTkzNxc2kHxjvF2wMv3vTmMXQqwHNjTwC4B3J/XL/_WHO0025-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bg7f3fb/0/LLbxP3Zmd3zTtPtJDZNnvwQLCxqdrmZ5jvgPXwLT7/S/_WHO0025-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-wqPFcvt",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/MDGX2r8G4zPrnVn2T3sXsfZL5xLr7bJh7J5zGWggz/S/_WHO3901-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/MjbQvH9LgmZnnvNsgtnL4sSGr9CX7hrvtt37s8zqZ/M/_WHO3901-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/LJd8R3VXqpcKN7K2GtGN8FsVNVB9NxmrhzXh73WCK/L/_WHO3901-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/KMhpHSZqkZL4wWdvkX7VKBFnBLCWsTvVLrRLCgkPL/XL/_WHO3901-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/MDGX2r8G4zPrnVn2T3sXsfZL5xLr7bJh7J5zGWggz/S/_WHO3901-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-27bzZJ8",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-27bzZJ8/0/KVXwkKtr5LMfJJCDHSppPcgRTNcN5VSpt3ZbLTwhn/S/_HF28989-Edit-Edit-3-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-27bzZJ8/0/M9f5Hc7hvnLLpdRCGncDHftc4L9RM6ChX55qGvmJR/M/_HF28989-Edit-Edit-3-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-27bzZJ8/0/Kj92rmvS5PJVc4vjVL3jWP8jfMcz2gJcS9dbj62Zz/L/_HF28989-Edit-Edit-3-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-27bzZJ8/0/LTGCjmf2HPpQWfP78QPWRGvvw4M56ZSKSwmfRqsx8/XL/_HF28989-Edit-Edit-3-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-27bzZJ8/0/KVXwkKtr5LMfJJCDHSppPcgRTNcN5VSpt3ZbLTwhn/S/_HF28989-Edit-Edit-3-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-SzT7KTB",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SzT7KTB/0/M3tR9rSJctWxKQf7mJQMJVgmxPpFDsKm9MDMVNcWt/S/_HF28654-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SzT7KTB/0/K5pgf4x2WNnzqMG86LgcDXQWHvRfjkZtpbHz3cgL6/M/_HF28654-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SzT7KTB/0/L222FkXQpzssVZMKK2gLtZFMWbBnpjVfz8b6PG658/L/_HF28654-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SzT7KTB/0/MfDbvPd69Qn8HFDKZ6Fxbqgj3jwK6NVNR2kzsTJf4/XL/_HF28654-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SzT7KTB/0/M3tR9rSJctWxKQf7mJQMJVgmxPpFDsKm9MDMVNcWt/S/_HF28654-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-zwnJdVs",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zwnJdVs/0/NG5M86H4x47kNzQJjZsGF8tcWj7bqx62XD4d54w9j/S/_HF27867-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zwnJdVs/0/MRnN742Fnj6vQnZQ9DwJbTSwbCrJbRjFcpLFSD386/M/_HF27867-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zwnJdVs/0/MDGC9cgtJd33whV3Khf42P9R2c5LkvxF3DsRCDQpm/L/_HF27867-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zwnJdVs/0/MLW3z6WrhcVQTDF7bC5KHNdDMGzNv8JqQkscBTDPw/XL/_HF27867-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zwnJdVs/0/NG5M86H4x47kNzQJjZsGF8tcWj7bqx62XD4d54w9j/S/_HF27867-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-zd65q94",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zd65q94/0/KT9PtJjrGQPhjdzhPdQvv3vkLmLt9QzH7bKwBzCWS/S/_HF24744-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zd65q94/0/Ms3x9XTW2fDsLGvskZtQ3GXwXLZRLJFfDVtK5bRWb/M/_HF24744-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zd65q94/0/NSKqVXK7nx6xSS4ZJKHjzHhnjn4t9XkSdG3j4pdjT/L/_HF24744-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zd65q94/0/KdzN2CvHH7RBNWBFzksfjGGcmx4pkCr3LTc2RXBD4/XL/_HF24744-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-zd65q94/0/KT9PtJjrGQPhjdzhPdQvv3vkLmLt9QzH7bKwBzCWS/S/_HF24744-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-SDjNXTK",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SDjNXTK/0/KqbtqV8X8TWbtkQ2RGRctv4cPCgqFswSH4xGgVJL8/S/_WHO0978-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SDjNXTK/0/KDrhCk8KFdCXWVXktP5sQCs8NDC3kGZcMfZrrZJkk/M/_WHO0978-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SDjNXTK/0/LQ88vQ5hxFfC83SHgVz9kjtkLHvKBc7dszt7ZsMB5/L/_WHO0978-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SDjNXTK/0/KLpWC5MvNVPJvnscLPhh9TbdnpFN9PCGWxnqMZdH7/XL/_WHO0978-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SDjNXTK/0/KqbtqV8X8TWbtkQ2RGRctv4cPCgqFswSH4xGgVJL8/S/_WHO0978-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-CxHhsBx",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CxHhsBx/0/KpLjJQ7rg94gxhVQQJJc9wKd4kGRDQFbMCQLxgS98/S/_WHO4073-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CxHhsBx/0/M9V3TcLBTnhBn47Qfch9554hcmDpHD4FRB2FmnnDN/M/_WHO4073-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CxHhsBx/0/MgBx6RNJt6vK5ZKnQDH4hBhn5drBGj2q6Ff3bHjQM/L/_WHO4073-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CxHhsBx/0/KspLpb59m7FdgpKfqVbXWNsgrNxWXXhh8kQb5fzcs/XL/_WHO4073-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CxHhsBx/0/KpLjJQ7rg94gxhVQQJJc9wKd4kGRDQFbMCQLxgS98/S/_WHO4073-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Z3S4JfF",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z3S4JfF/0/LkxJVMrPGWd5WSXdrvz4K2dGW2GCv8zjVHPcP7xqr/S/_WHO3758-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z3S4JfF/0/M43CFKMS5Lx988skh8tvm57XQncN9PR2SHnC33PCg/M/_WHO3758-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z3S4JfF/0/KnMT9P9zQ3D28QfdRjq7g6qN9LvNcvQ5wBDbCFBcZ/L/_WHO3758-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z3S4JfF/0/Ms5g2tPRCJJL3HfLN4p8VwxmPRKjkRz34zHPBrVV3/XL/_WHO3758-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z3S4JfF/0/LkxJVMrPGWd5WSXdrvz4K2dGW2GCv8zjVHPcP7xqr/S/_WHO3758-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-P9gxXrV",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P9gxXrV/0/Ng7BfjWq7JnNch2Zr7fc4KzMpQtfP8QzS5q8s7k44/S/_WHO3055-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P9gxXrV/0/NDsbjbfJqTqBtq9DBLFzzm7bvKT48Jwdfx2z7GzNN/M/_WHO3055-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P9gxXrV/0/NWqzWmkW5XRFBkgBf7pSbSzFmW2sTtGR64Hqm42QH/L/_WHO3055-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P9gxXrV/0/MdNdVznGdZWFjGNmX69mBDXdMV4m96CDhW6CDCvjd/XL/_WHO3055-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-P9gxXrV/0/Ng7BfjWq7JnNch2Zr7fc4KzMpQtfP8QzS5q8s7k44/S/_WHO3055-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-HqGGCkJ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HqGGCkJ/0/LCJNDNNcMXnBcgvWgph9bnNLT8nmz5rmpGjmd8cXf/S/_HF20795-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HqGGCkJ/0/LHvghvCttHHg5TB3tr9ThV4xz974KrkKM5Gn9hFgG/M/_HF20795-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HqGGCkJ/0/Mq8VLGJ7862CVx7gGPJ8LzXF6rMZntCDDnzfJwCBz/L/_HF20795-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HqGGCkJ/0/LFXfzJWfV69k8GQCBKpRPP37VS2BTMJMWjrm792d5/XL/_HF20795-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HqGGCkJ/0/LCJNDNNcMXnBcgvWgph9bnNLT8nmz5rmpGjmd8cXf/S/_HF20795-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-DctTrNG",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/0/LSqSS8RxD97g86jNf7tC3bMdtpSbtFG6gBbzQZb4n/S/_HF20644-Edit_2-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/0/L4MKPSSsH7JCkCbnPGLkNpr38bD55VW8SQ7jJvCGn/M/_HF20644-Edit_2-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/0/KwdGJgRzg73XZx39xRp3LSLtvDZH67PTMKhLMvvdk/L/_HF20644-Edit_2-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/0/LRnv5Q3bSWWHfXGrkQbpmQcgXKVstjddgSZBgFzZb/XL/_HF20644-Edit_2-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DctTrNG/0/LSqSS8RxD97g86jNf7tC3bMdtpSbtFG6gBbzQZb4n/S/_HF20644-Edit_2-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-sCTcLkz",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-sCTcLkz/0/KL5nfxVPLfmW7TgvjMzTvN74WmJXW9JzGgJRzvwLB/S/_WHO3630-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-sCTcLkz/0/MGLq6f5XpMZwMbMJ4znfXsrLz3LDvbXhRzRQTJNK4/M/_WHO3630-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-sCTcLkz/0/KWRj9GXPWzgXNtvjH7BKjKFXDLnvsht5H2Zv3LrQJ/L/_WHO3630-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-sCTcLkz/0/MTQrmCB3GZq77s8B8RW3TTzMTccZLCJDKPMnSCDWN/XL/_WHO3630-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-sCTcLkz/0/KL5nfxVPLfmW7TgvjMzTvN74WmJXW9JzGgJRzvwLB/S/_WHO3630-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-26JfdBG",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-26JfdBG/2/LVxjC58smpBKDxqZHGw3fb7NBDWxBb8gqFMhZHJNH/S/_HF28700-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-26JfdBG/2/Kx6cGwGbtwCNDLXqh56rn8hzCzQt2tBdxxx6Kh9FL/M/_HF28700-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-26JfdBG/2/MPr6Rsjf3mpF6BQ7nbv9mLVGjkshzQMZVtnTWRM98/L/_HF28700-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-26JfdBG/2/LzC4MnFPGCpmXC8D5xfCMgtzXzRx2Q8DTHL9Jfq8B/XL/_HF28700-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-26JfdBG/2/LVxjC58smpBKDxqZHGw3fb7NBDWxBb8gqFMhZHJNH/S/_HF28700-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-8Rhbq5s",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8Rhbq5s/1/LchnhxQtg8GK3L55ZfF37Hx2K7r2J7JCp4QsFT5hX/S/_HF26158-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8Rhbq5s/1/Lg4CsGRCr28BmT9bHbTC4sZGMf7w9nKrWjJjtC58R/M/_HF26158-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8Rhbq5s/1/KZNHJ3kGXwR63VQfgB38ckSX97mBt4phM55Hk6nT6/L/_HF26158-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8Rhbq5s/1/NMMDzb7W9XT3wGkJ5qVX4vdW2QHZjsdddVdLkn6tx/XL/_HF26158-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8Rhbq5s/1/LchnhxQtg8GK3L55ZfF37Hx2K7r2J7JCp4QsFT5hX/S/_HF26158-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-NHRmfkr",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NHRmfkr/0/KWt7WHwdj8kqzcjChcfrT7vxj77bJSBPszfjgW44B/S/_WHO0999-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NHRmfkr/0/NN54st49wFWcL4W5Ddn2tx9xRBmtpffHrz2KqPKhX/M/_WHO0999-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NHRmfkr/0/MV8pVGXZXdgv3GT5NFcLkWNDvSNZ6SFwpGLpTDVCH/L/_WHO0999-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NHRmfkr/0/MLDMvCRhmgJKkNtRMhxhKDMF956Qh7HKbfjzDsmCF/XL/_WHO0999-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NHRmfkr/0/KWt7WHwdj8kqzcjChcfrT7vxj77bJSBPszfjgW44B/S/_WHO0999-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-rt4hFzL",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rt4hFzL/1/LKPN46h8DPFbmHXMH2Qgz5GtqRZ86rZHthcn7WVdR/S/_WHO1774-Edit-2-Edit-Edit-2-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rt4hFzL/1/MsjzfqVKvjXr9ksqh53LFtvCShMnMhdQFn6NZTBRT/M/_WHO1774-Edit-2-Edit-Edit-2-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rt4hFzL/1/Kvb5d4pBp2LxwGvFkb4F7Gv9NGFL3MbQdrkVfQN7g/L/_WHO1774-Edit-2-Edit-Edit-2-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rt4hFzL/1/MF9J9bkpTQcs5hV6B7fhP39tzRkKGRHtNThWMLQHp/XL/_WHO1774-Edit-2-Edit-Edit-2-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rt4hFzL/1/LKPN46h8DPFbmHXMH2Qgz5GtqRZ86rZHthcn7WVdR/S/_WHO1774-Edit-2-Edit-Edit-2-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-gvw9fpG",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gvw9fpG/0/LpmVS6k3Mcdj7vshGhmQcMsCMdZ9QBL3TD7VpN6gb/S/_HF25362-Edit-2-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gvw9fpG/0/LnbSSCksxfTXJHM3msrVF6sCTZcJTbh76NnTRXk99/M/_HF25362-Edit-2-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gvw9fpG/0/NSp8BQktgwTTLBNNhKWTZPWwR3CmN57qR7drtTLsg/L/_HF25362-Edit-2-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gvw9fpG/0/Nf2s5GpTCVWC8Js7NZgnF8xL52rXWB3783BkNx4t6/XL/_HF25362-Edit-2-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gvw9fpG/0/LpmVS6k3Mcdj7vshGhmQcMsCMdZ9QBL3TD7VpN6gb/S/_HF25362-Edit-2-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-LqQvxKs",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LqQvxKs/0/MqrMGZ2Ch8qs8jxmkWpTzC5m4v8w43tfzsvML3JN7/S/_HF20984-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LqQvxKs/0/LjNSGqh2BDqLXd5WX7Mcwhh5MkDw6jWdtV2XVK9x4/M/_HF20984-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LqQvxKs/0/L6cfjxRLSMB9F7Bz3M2ZJpwZMZpTRwZvhC5jPQ2sF/L/_HF20984-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LqQvxKs/0/LKNqBHBw6cWQCXJW3Gnmhx54HZPLxzCZMqW5GJG62/XL/_HF20984-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LqQvxKs/0/MqrMGZ2Ch8qs8jxmkWpTzC5m4v8w43tfzsvML3JN7/S/_HF20984-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-b3wKqDw",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b3wKqDw/0/LkhMFqsjnFdLWktWKtvfqPd83kN9gzrmJJS8wwddV/S/_HF29818-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b3wKqDw/0/Kmc579V4mR36w5DwWBj9c2G9XWJV5wCrKmdbFqrDn/M/_HF29818-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b3wKqDw/0/KWBd9xw9R2vzWN3LXSGF49PQkw5wTnsrLzXwhzFNK/L/_HF29818-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b3wKqDw/0/LgvPHLh59KRGDVxftTpwLpw3XngLThmNFH7Wqp3tn/XL/_HF29818-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b3wKqDw/0/LkhMFqsjnFdLWktWKtvfqPd83kN9gzrmJJS8wwddV/S/_HF29818-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-VXj8V5h",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VXj8V5h/0/MwTpgjzwQ3g6v4Sm9QLBFmTGVD4J6PGPSKTcvLwkG/S/_HF27018-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VXj8V5h/0/LdW96fVQbZjDwP8WXDKKv93Pv4DCpBHrXMcM3M9Qz/M/_HF27018-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VXj8V5h/0/Lt3mFdfkBZkMgQtzNHKvrvXqC9qHnmR9Kd53VjMFd/L/_HF27018-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VXj8V5h/0/K6fbMgwgpZms8ZxJkj3vGzs9vvcMpT6hNZCGrwMMT/XL/_HF27018-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VXj8V5h/0/MwTpgjzwQ3g6v4Sm9QLBFmTGVD4J6PGPSKTcvLwkG/S/_HF27018-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-bdXk7Cx",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bdXk7Cx/1/MP7zHCvZtmnwLG83fHmvbX8Gh2tKFGhc8v6SzDC4W/S/_HF26936-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bdXk7Cx/1/LFWqNBPfng2mRbFWRCS7fGXQBxv987V9TJtGLG567/M/_HF26936-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bdXk7Cx/1/LLZKvHgJsjTJjr9zcJmXw2bVLGLqTZczmGGWrpF7K/L/_HF26936-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bdXk7Cx/1/K6k6T55V9Q9Kwk4smBC3JVtdDHKWtGD9n5cG98kFc/XL/_HF26936-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bdXk7Cx/1/MP7zHCvZtmnwLG83fHmvbX8Gh2tKFGhc8v6SzDC4W/S/_HF26936-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-BMbRx5T",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BMbRx5T/0/MLpr6Tx8p66VRTnJHRdPkpKSFstCbxdGcZSxbQJDh/S/_HF26029-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BMbRx5T/0/Lf732cx9x5tdcWnkTPkfK7q5qmqRw4Qm63vQ7LR7R/M/_HF26029-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BMbRx5T/0/LZZ4bFb29MDJpbN4gMZ7Mh8sX4G6kwBWT9GW3ddCf/L/_HF26029-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BMbRx5T/0/L9pDZhbbzhHKgtnsPvqfvphCc37tSTLmFbxZSSBMp/XL/_HF26029-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BMbRx5T/0/MLpr6Tx8p66VRTnJHRdPkpKSFstCbxdGcZSxbQJDh/S/_HF26029-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-GCKgRn2",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GCKgRn2/0/LcPM33dR4PJqR9Hmvkx9hVBxmqzbd5dwrLFDjmnD4/S/_HF25396-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GCKgRn2/0/Nhp4nSmgWCsxtfs42k6WRtW7bbG5r96VFXRgGw52n/M/_HF25396-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GCKgRn2/0/LDNJRDLCDcbvRtXn7WxFcC38sp4NhXLdLG4vbZKWw/L/_HF25396-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GCKgRn2/0/Lt34gTzLjk4cFGjvR8rrvWZKDMbvt8brH9r93vJxt/XL/_HF25396-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GCKgRn2/0/LcPM33dR4PJqR9Hmvkx9hVBxmqzbd5dwrLFDjmnD4/S/_HF25396-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-wcc8fnq",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wcc8fnq/1/LR6gkdsvKppqrtkBnd4fDbxrTvtVjLmML9DjcSK6f/S/_WHO3124-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wcc8fnq/1/KhRbC6mNRnD3vZR7r7RdtjZDBbsZGwbtmjd98CDXh/M/_WHO3124-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wcc8fnq/1/MKwNfsP9hnj5n6ndccQcCXqG9nLRmVbhzPPwcRzX8/L/_WHO3124-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wcc8fnq/1/MwmhWPVf8NPWMB5NqkmqL8HQScF2cFZKgbR4zsVBm/XL/_WHO3124-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wcc8fnq/1/LR6gkdsvKppqrtkBnd4fDbxrTvtVjLmML9DjcSK6f/S/_WHO3124-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-XdRjTQX",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XdRjTQX/2/LVTkNRBcRPBp9PS8C2mdGWMLZJwLhdntdBWR55XsF/S/_WHO3113-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XdRjTQX/2/KSTDDjGxJgV5BcP699c9pt9mLPVsmmVJZj2kNrVZH/M/_WHO3113-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XdRjTQX/2/Lvkb5JLP5fHmN6wjN46gCJRdTsHMKdHdmTp8xW5Px/L/_WHO3113-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XdRjTQX/2/MKDcLBpXTpxj5wVQdRhLVBZK5GmpKhknVx4jbPnBX/XL/_WHO3113-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XdRjTQX/2/LVTkNRBcRPBp9PS8C2mdGWMLZJwLhdntdBWR55XsF/S/_WHO3113-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-ZcD4fRZ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZcD4fRZ/3/NXLj2PLkgmkNgd5ZSJMVR3V9vQHGVrL3r8hrkbzwp/S/_HF23701-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZcD4fRZ/3/KWSr7jpFPb7PdRmjSxNkpQhPhhGprWT2KZV445sdS/M/_HF23701-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZcD4fRZ/3/Ngr453wKTfDBZ83dj8Dtbp9f7mpj29CBPsTDHwSx5/L/_HF23701-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZcD4fRZ/3/L5VNV6ds5zHFBxqvW2fZWK35SmqMGQXpT963Bw5xr/XL/_HF23701-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZcD4fRZ/3/NXLj2PLkgmkNgd5ZSJMVR3V9vQHGVrL3r8hrkbzwp/S/_HF23701-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-ghFHq9T",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ghFHq9T/1/Ksc5QQ88phCVVtmcPWLhXqmV6phMfKsDg3hwnHmfV/S/_HF23701-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ghFHq9T/1/M6bdztWLBg7cfVwdRdbkDmzpdmsDgSWQ6qDGXJXVz/M/_HF23701-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ghFHq9T/1/NS4CmVLH9L4nv4BWRDmzGQfLNLWsB9qw3pQ9qfDZp/L/_HF23701-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ghFHq9T/1/MKRv8cqTs7rvFNFhgQ5Zqt4J7Q7wmw3VH2XRwDJCB/XL/_HF23701-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ghFHq9T/1/Ksc5QQ88phCVVtmcPWLhXqmV6phMfKsDg3hwnHmfV/S/_HF23701-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-j4qKfDs",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j4qKfDs/1/MjTbJwQrsHKnJD3ZnSFXBPkk9fXjTsB6SgnVt9s6Z/S/_HF23687-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j4qKfDs/1/KQSxVSr8QKDLMJmH7sQ7BKXmsBvwNhLc2bMx2SS26/M/_HF23687-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j4qKfDs/1/MjPthk654wKF25gKvGMSnfgWtctSjGRw7xJhr6QWD/L/_HF23687-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j4qKfDs/1/MK8bQLpb8sBwgwt5tZtpFHsw2mVbgd9stD5npG79g/XL/_HF23687-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j4qKfDs/1/MjTbJwQrsHKnJD3ZnSFXBPkk9fXjTsB6SgnVt9s6Z/S/_HF23687-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-gqXFFh6",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gqXFFh6/0/KDvSSKGL8JKbfgxKhbssGMK2DGTM6hPrpvG7LfTKF/S/_WHO3802-Edit-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gqXFFh6/0/KLRBp7v9pPVqdLkd6MBCzJkN8QPpfFtMsTfmPbX2p/M/_WHO3802-Edit-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gqXFFh6/0/KrV2DR8v6mTmTMfnTw6wGPrzwD2ZJ6QCT9KfJn9Qn/L/_WHO3802-Edit-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gqXFFh6/0/KRjRhcTnJS4bgC5hvmckJskLG9TjwWffDC3Jv2sV4/XL/_WHO3802-Edit-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gqXFFh6/0/KDvSSKGL8JKbfgxKhbssGMK2DGTM6hPrpvG7LfTKF/S/_WHO3802-Edit-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-GBCGDnQ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GBCGDnQ/3/MH9bTrhnVXdWwcsBp3TX3JKZFSnZpMSww3m7hfmhw/S/_WHO3197-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GBCGDnQ/3/KjV3G3cmPdxRst5Z5r33rqCLvh3SR9NZ8M9hggWWr/M/_WHO3197-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GBCGDnQ/3/K42Zhw5G8ZnZfrBzP6LFvZWWkGZmZb3vkDmM5dxtw/L/_WHO3197-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GBCGDnQ/3/MPNbCJhNtXHjd3SghCjVXdnbkWvtvZ6tzFN3QX9mP/XL/_WHO3197-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GBCGDnQ/3/MH9bTrhnVXdWwcsBp3TX3JKZFSnZpMSww3m7hfmhw/S/_WHO3197-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-vSZD9vJ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vSZD9vJ/3/KLmSVTPdsQP98Ww3brdCc5SCj3LCRTq8QbQZsQmnc/S/_WHO3197-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vSZD9vJ/3/K4THNWxD2nSxrfv9Q2XrGmN7Dw6qX86GjQL7Nz822/M/_WHO3197-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vSZD9vJ/3/MTTSWPBG2b2drbKxrchRScdNJpnFmj9jN9dHr9nRw/L/_WHO3197-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vSZD9vJ/3/MQGRLcbLjvWKg8HSr9T6pFTq3zpcX9NrgKjLmPRZr/XL/_WHO3197-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vSZD9vJ/3/KLmSVTPdsQP98Ww3brdCc5SCj3LCRTq8QbQZsQmnc/S/_WHO3197-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-MV7XSMB",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MV7XSMB/0/NDSmxHrBQCvRcTGhN9rkd2mBZ8gpKmmMWB7nswtPS/S/_WHO3283-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MV7XSMB/0/K3LpxHcs5dhsnpNrt5vjTWxbP8LPQm96qqvCh5RhV/M/_WHO3283-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MV7XSMB/0/LfP7qF598S8D5xZfG5mQqJpNPftjLZM6DbtqZc5Wc/L/_WHO3283-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MV7XSMB/0/LzmDSN5xDrW4RF9t3qqbhzFgmdgVfgCgLjXSfPRHG/XL/_WHO3283-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MV7XSMB/0/NDSmxHrBQCvRcTGhN9rkd2mBZ8gpKmmMWB7nswtPS/S/_WHO3283-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-FX3j9dj",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-FX3j9dj/0/MkNmkWhrr3vsqzKB6n8wD2XBqTtLTkXRGx62h2zLt/S/_WHO1510-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-FX3j9dj/0/MRPmd42nhVxtQpVQkTTHH7TqGdDzjFpMTfjmFbrhs/M/_WHO1510-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-FX3j9dj/0/MTCcDM55Q2pZVSwBBC6N5GHKKqxdHRSF6wmSKsQXV/L/_WHO1510-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-FX3j9dj/0/M2mt6nfnkCCv7GGbVcmxZB7WGMrDx2mjTLmHmVQhD/XL/_WHO1510-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-FX3j9dj/0/MkNmkWhrr3vsqzKB6n8wD2XBqTtLTkXRGx62h2zLt/S/_WHO1510-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-bk3NbBk",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk3NbBk/0/Kxv24SBQqgLqZB5nmQs2L8HwQ5dgsVpfGxfGGvtFm/S/_WHO1626-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk3NbBk/0/LBRw7mGPrrj8gmJcLDFV3tCWWwVfgX55vGccbNCs4/M/_WHO1626-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk3NbBk/0/Lz3vRw8DMfDZSvvkwkd4cRcswW4RVQ4qT47bnpV7F/L/_WHO1626-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk3NbBk/0/KJwhkVQV54ppLBgXDfNzC5RbwzxXfKDMJ2pQ7bwdB/XL/_WHO1626-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk3NbBk/0/Kxv24SBQqgLqZB5nmQs2L8HwQ5dgsVpfGxfGGvtFm/S/_WHO1626-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-T8zWV6j",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T8zWV6j/1/MDtZNXh2PcrcpmRB4H848Cbm4B8RsxwwmJMdzjQwM/S/_WHO1614-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T8zWV6j/1/KXtMLMMGjXMZzGbvLq8dpz5jXcjTCp2rZ94PzPH9t/M/_WHO1614-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T8zWV6j/1/Lpv4XQg7xh79kGQbscmK8tqfqvWbLbLFFXBSCjzgX/L/_WHO1614-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T8zWV6j/1/KkmH6zSF6QK8h8j9CS653TLKf7DSjMv4tNGzbNSNP/XL/_WHO1614-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T8zWV6j/1/MDtZNXh2PcrcpmRB4H848Cbm4B8RsxwwmJMdzjQwM/S/_WHO1614-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Hhz57kr",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Hhz57kr/1/LtBRM52DRszr7d9g5wZhMStJshvG97LDXLz7w8m4P/S/_WHO3413-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Hhz57kr/1/L3KNwTQ7TJB4pzddJpmL9hTnPSFSpBBjRSkVn8p5r/M/_WHO3413-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Hhz57kr/1/KbNDCtJ8GCPGFvdnFvtzS5kRR4HrMnmh93cFSc4zj/L/_WHO3413-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Hhz57kr/1/NLZJC36h4NXDW8ZRcrxqPj4qP87m6dxxWQzFKTtMs/XL/_WHO3413-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Hhz57kr/1/LtBRM52DRszr7d9g5wZhMStJshvG97LDXLz7w8m4P/S/_WHO3413-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-8nNTpWp",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8nNTpWp/2/Lcq5BBPhxB3wCxvnP33NCf4TWPN43GbbtX74Trhpq/S/_WHO4329-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8nNTpWp/2/Msx2zsDVnPMZPKb9XXDDVPTbxWQQwKVQ3H7jgCkqW/M/_WHO4329-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8nNTpWp/2/KRQGMT3dxhbkP7zqGwGswMg6R5nGFZv94qtMVts3j/L/_WHO4329-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8nNTpWp/2/Kgczhn524xBpV8zXDhbN64zn4QFVQ8t782Rzc58gK/XL/_WHO4329-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8nNTpWp/2/Lcq5BBPhxB3wCxvnP33NCf4TWPN43GbbtX74Trhpq/S/_WHO4329-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-ZNQkw3G",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZNQkw3G/1/McSsnQL8K9vQ885HjZGmZLC4LpcgzRbrHnKbxZ9Rc/S/_HF27284-Edit-Edit-3-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZNQkw3G/1/MbCJXv7msXP7NBpLJWX2JBr9dVnrkLT452BhWprP5/M/_HF27284-Edit-Edit-3-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZNQkw3G/1/KPnx2LG69csCcXw8zqCNqDqNDBfTnrLjLZNNdzqst/L/_HF27284-Edit-Edit-3-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZNQkw3G/1/NG2HV4fSBWdSJHMTSSbrNNkG5sHFWfGgZb9GHCW3H/XL/_HF27284-Edit-Edit-3-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZNQkw3G/1/McSsnQL8K9vQ885HjZGmZLC4LpcgzRbrHnKbxZ9Rc/S/_HF27284-Edit-Edit-3-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-HKL4Wkz",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HKL4Wkz/1/KbSFfFFdbnFqwcJX8TTWs3LMrJF63fbKGDCtJf6j5/S/_HF27274-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HKL4Wkz/1/MtgPJWVj8bL4Ph8hNS2k57P2CK95KLBxqtKwfM5Ws/M/_HF27274-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HKL4Wkz/1/KPFjRw2wZqn6d62crxwqC2djrgC5qFdSHFLfZrW7X/L/_HF27274-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HKL4Wkz/1/KmSKDssVcPCK6GNkqzGVGPMGTZ5R5KrVLf6rR8tkM/XL/_HF27274-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HKL4Wkz/1/KbSFfFFdbnFqwcJX8TTWs3LMrJF63fbKGDCtJf6j5/S/_HF27274-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-gLWcq2c",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gLWcq2c/2/Kh2HmWcB9srQbhttnWcjxLP9XsvwnBLHdfhr5tPHS/S/_HF27227-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gLWcq2c/2/NfNpJgrtk6dzkx8N4Mrgdj5KScLjg8gD3VG4m5bS9/M/_HF27227-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gLWcq2c/2/LKV6KvTBtZdMgT4NM9w3SZR8XGf2DkQPvc5vbtrjW/L/_HF27227-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gLWcq2c/2/M7gfDqNz8rXtcrWdVqkjzhQQ74rLQNBLVmczTCv8h/XL/_HF27227-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gLWcq2c/2/Kh2HmWcB9srQbhttnWcjxLP9XsvwnBLHdfhr5tPHS/S/_HF27227-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Khr5m27",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Khr5m27/1/MMrdjCkPCk6zDD7JKqDp6B3rc9SN6Hn6Zjrd8fjBB/S/_WHO2327-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Khr5m27/1/LfBmdQNk68rxhQ2k39bM3Fw4VCt2Qv8Dnw222MwBh/M/_WHO2327-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Khr5m27/1/KdwRSCWhGRV2j8vBmvm279jLKMgQXM4pR8rNnmgLq/L/_WHO2327-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Khr5m27/1/MdVM6bsGXrfTxMsHKRR8mNztWZVV4jc48NKcDQfXk/XL/_WHO2327-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Khr5m27/1/MMrdjCkPCk6zDD7JKqDp6B3rc9SN6Hn6Zjrd8fjBB/S/_WHO2327-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-hwxftjK",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hwxftjK/1/MF72FbMk7Jp67swbgRNTtBjr2jpCrBhqzwL5bsMFs/S/_HF20365-Edit-3-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hwxftjK/1/LR2V2frszRZ9Xm6Q53KFKk9PjSKKnmqnx4DCWbNwB/M/_HF20365-Edit-3-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hwxftjK/1/MVLDGvsPLdD3c93Fpg7dJpPMWSCznvPJrG3vbQVr2/L/_HF20365-Edit-3-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hwxftjK/1/MBxgjw68pdJZCZScPrXwNQrGdpx2CPtz7txr6t63P/XL/_HF20365-Edit-3-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hwxftjK/1/MF72FbMk7Jp67swbgRNTtBjr2jpCrBhqzwL5bsMFs/S/_HF20365-Edit-3-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-rS5vJCv",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rS5vJCv/0/LJN8dVtX7nGcSs7t2KgKkLGwTB7XnfPJWjJ4NbhnX/S/_HF29504-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rS5vJCv/0/MdG2pWHDLWSHncLbhg5r3mwZHKRC5TjzhdQXtSbLC/M/_HF29504-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rS5vJCv/0/LB8LZBLzNNsqTsJ5QgtT3wRnfqDRp9dXWMGV8FMCW/L/_HF29504-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rS5vJCv/0/KqF2699B5tLrnk7cBV7crRp9N2VdZBVCS7fKCcGPm/XL/_HF29504-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rS5vJCv/0/LJN8dVtX7nGcSs7t2KgKkLGwTB7XnfPJWjJ4NbhnX/S/_HF29504-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-khxCLLB",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-khxCLLB/0/KzScXBHj2jrv2dsHKrWLMpLVCNXfZ9k27z57GBPXN/S/_HF27611-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-khxCLLB/0/NPxWNnsNSwtDZgz3PBLm9jbDW25WMZGJD53bc7SKs/M/_HF27611-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-khxCLLB/0/LsczzdqFH4FD54mB73ZV4QMmsmsx3ZRmVjJPWv9p2/L/_HF27611-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-khxCLLB/0/LsWm2DqQSsP3vctCPNzJQSg73bwTMHMtjG7fJsXhs/XL/_HF27611-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-khxCLLB/0/KzScXBHj2jrv2dsHKrWLMpLVCNXfZ9k27z57GBPXN/S/_HF27611-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-D8DM82H",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-D8DM82H/0/Kx4xL6bXPv96PvwVjBzGK2Q97X3JnpCH9m4LNdbsm/S/_HF21553-Edit-2-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-D8DM82H/0/Mv35gHQNZTZktKPZJGsWmbspxs5cKqH3wjhczJgwx/M/_HF21553-Edit-2-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-D8DM82H/0/MCbt5w8wLzr5PfXLSZqHw6F4xx5jfHGXvtWzjcZh9/L/_HF21553-Edit-2-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-D8DM82H/0/KgXLxKs8jqQM5x9v48TQdqxGpCWw4h2PT6xR33SJK/XL/_HF21553-Edit-2-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-D8DM82H/0/Kx4xL6bXPv96PvwVjBzGK2Q97X3JnpCH9m4LNdbsm/S/_HF21553-Edit-2-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-dBjHWS2",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dBjHWS2/0/NSWbhvCSrhcPnFnzPFLhn7vphcmKftpT28qzxzfcs/S/_WHO0568-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dBjHWS2/0/KJvp2mVGmTPjgKXQ3wCwpxtcw3xS9kFR69LdSRxVW/M/_WHO0568-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dBjHWS2/0/Ms4CVv2BrCXz4N9Q2MtgjCTnggQ8Fnfwr8WhLCwNp/L/_WHO0568-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dBjHWS2/0/NfM4SKfBj5zth2KwdPCtmqNwLndBh4k2LFRfB8HQH/XL/_WHO0568-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dBjHWS2/0/NSWbhvCSrhcPnFnzPFLhn7vphcmKftpT28qzxzfcs/S/_WHO0568-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-6HJPwZC",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6HJPwZC/1/MQPgVrXF7SzrZ3bqtCqTqV2723NFsQbVrfTCpbHbB/S/_WHO0386-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6HJPwZC/1/KSV5qswcCbm368cr4F5HLxZR7bL3gtPFg88Q39Qdv/M/_WHO0386-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6HJPwZC/1/L8Qqhd5jpxP5XBN2gDpx5mg78CTqN3Thms8VNFr2M/L/_WHO0386-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6HJPwZC/1/NdNM6K26q2BwNBSKrXjNGk48JGMKxXvZ75htKPzRs/XL/_WHO0386-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6HJPwZC/1/MQPgVrXF7SzrZ3bqtCqTqV2723NFsQbVrfTCpbHbB/S/_WHO0386-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-KSjhpnn",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KSjhpnn/3/NHspVKRbg5PMSg97FR2qTvLHJtdZJ68md7BdfVXhZ/S/_WHO3286-Edit-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KSjhpnn/3/M79LnhqBsVWKpmfMXZD8T3j9DHWgbCW6m5TwVrz8D/M/_WHO3286-Edit-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KSjhpnn/3/Mgdrs8frMxGq6XHnMqp5MZnL3Ldm8Sq6bgMLJsVP4/L/_WHO3286-Edit-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KSjhpnn/3/KKrQS5zGdmnZHjbBpQ9mCwwnKGkBhDLHjRbt6m3Np/XL/_WHO3286-Edit-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KSjhpnn/3/NHspVKRbg5PMSg97FR2qTvLHJtdZJ68md7BdfVXhZ/S/_WHO3286-Edit-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-gnHVDVn",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gnHVDVn/1/KMsq4DJMFb98hHDb8MCt4PfztDtqFt33GpXcMJQrq/S/_WHO3528-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gnHVDVn/1/M4ntpb2dZT2CxxS2gxks6QxZNx7dpvkfJNGqnvHjk/M/_WHO3528-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gnHVDVn/1/MkDTSCk4ScWxnTkJWWkQnvbmrBLLpvRPKtMWjvR3v/L/_WHO3528-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gnHVDVn/1/MPkz8NfC43RRXkmkR3MmT5MLRTmzPQD5FgdzsT4dk/XL/_WHO3528-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gnHVDVn/1/KMsq4DJMFb98hHDb8MCt4PfztDtqFt33GpXcMJQrq/S/_WHO3528-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-6cCgrSb",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6cCgrSb/1/KJ4ffmCLdMF4nD2KwKnPSzBD7GKcZwB7czJWLcx2N/S/_HF25030-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6cCgrSb/1/LnN6th9WSwFHD43KV6qtxk96pspZGDcjcRQ5NTqL8/M/_HF25030-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6cCgrSb/1/Kf36LFBFqJLrzVD9F6XhHLZVb2wsTcrvFzFMxw3cJ/L/_HF25030-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6cCgrSb/1/LcZ6cB2Gjz3BtBhcwnFTXKHkZ7DkW3MRpw3mFbF44/XL/_HF25030-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6cCgrSb/1/KJ4ffmCLdMF4nD2KwKnPSzBD7GKcZwB7czJWLcx2N/S/_HF25030-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-dzbLJ9N",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/LXf5gNVmhLpf7mXqJCBkXDR26DCZbLJkX5Z2kdwsD/S/_HF24509-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/LpnNBTpnsW97CLDHzhfSTjj4QFH63XtNVN9gXvp4L/M/_HF24509-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/NSZB8RkrqNjt5zcpHZh7WLZVHXzrpdsmpFPsfnPXp/L/_HF24509-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/LXf5gNVmhLpf7mXqJCBkXDR26DCZbLJkX5Z2kdwsD/S/_HF24509-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-wBqCvQv",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wBqCvQv/1/MmNWF7JZvrCH2nWkBSj8RTNsDN5RND7QR9Nf4fD7M/S/_WHO0689-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wBqCvQv/1/LCwJKpf9xb43PsssrV6w94LQQDg7kfSvKn6hmdQ4F/M/_WHO0689-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wBqCvQv/1/LHXH7XrnQ8GGx5PnGr2tC4mMB3ztXGJRcTMRp3rtt/L/_WHO0689-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wBqCvQv/1/LfR3cQCWnGdnGqQ2Xkvb24KMzbhSD9jC6TPBfvPW2/XL/_WHO0689-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wBqCvQv/1/MmNWF7JZvrCH2nWkBSj8RTNsDN5RND7QR9Nf4fD7M/S/_WHO0689-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-pvDDK2L",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-pvDDK2L/0/LVdjTgczQvN24nK6Wb29wkqwFpJ6bCTpR5X4mktVS/S/_HF29694-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-pvDDK2L/0/MqFtHKtKNP3cMHZ6HmMLdGjPQFgktWSW8SHwn9fVm/M/_HF29694-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-pvDDK2L/0/KjkTmvSwsMgp6W5cMQQBVgP9wnVXkVqjXhhW8j2br/L/_HF29694-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-pvDDK2L/0/Lhm4HLrvPX4gBSDmsCmBzhKNckghWbj6cGQwBRPdK/XL/_HF29694-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-pvDDK2L/0/LVdjTgczQvN24nK6Wb29wkqwFpJ6bCTpR5X4mktVS/S/_HF29694-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-XLhgVgj",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XLhgVgj/1/Mp9bm98T4wfvCsxMP24WrvdnNXRcH6CxXKfCkLhB3/S/_HF29786-Edit-Edit-4-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XLhgVgj/1/L9ZfHRK4FQ2qhdZwfVFQ3dC6R7LqKmmRNQs54KNDd/M/_HF29786-Edit-Edit-4-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XLhgVgj/1/LnmDtXRX5HgZjkmjrPtq78vfzTw57KRBHQCQJtsNF/L/_HF29786-Edit-Edit-4-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XLhgVgj/1/NK5qgR2FMtPmGqGrfzxNH2XmZ3TT6LjNm9GPckwXS/XL/_HF29786-Edit-Edit-4-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-XLhgVgj/1/Mp9bm98T4wfvCsxMP24WrvdnNXRcH6CxXKfCkLhB3/S/_HF29786-Edit-Edit-4-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-dMrfcnW",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dMrfcnW/2/LRhWz6dMjHmCcG7QbJBnDkqhjpsLXfhSnD2GpZk4N/S/_HF29729-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dMrfcnW/2/KMJLsvxt2WJbMGGZzT4JLg56xNNkqJRtkzgqZXNJd/M/_HF29729-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dMrfcnW/2/LjBPnkZgSTmP4GnjFVrxKPvH9THnwc95JX4fcfxxQ/L/_HF29729-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dMrfcnW/2/NRPCVfr4NXcfzhPL8L63JwspPMMWZmVvCCbqPtxmq/XL/_HF29729-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dMrfcnW/2/LRhWz6dMjHmCcG7QbJBnDkqhjpsLXfhSnD2GpZk4N/S/_HF29729-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-p98hCBw",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p98hCBw/1/KVnNXNvtbkN4NLzGVkkNNF78kGvZGns3FLLRkfLqR/S/_HF29651-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p98hCBw/1/KVT64Qfw5dr7Dqcq6pDMQmJ5ZWGbpMsHNFgbQ2c35/M/_HF29651-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p98hCBw/1/LXdWTTGcgJKvKsJgZWz7rSxBX6Mx4bK6LQ43gZBK2/L/_HF29651-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p98hCBw/1/McZbRmDDQH3fpbtcpL6KWhTSCbPfFBfR85mTcSW5k/XL/_HF29651-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p98hCBw/1/KVnNXNvtbkN4NLzGVkkNNF78kGvZGns3FLLRkfLqR/S/_HF29651-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-2tVfbKt",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2tVfbKt/0/LX8smHWXCRKrrQxgr7T2c73F3XCTtWPG5n9NzFRkT/S/_WHO2352-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2tVfbKt/0/Mgv4wHkkqsQnnFj5hR2rjp9jvDP9dZ5SdMmnpK7rM/M/_WHO2352-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2tVfbKt/0/MnzswPKk4cnC94d9vrzbjR4vSBWfFV7vw3SZ7wN3g/L/_WHO2352-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2tVfbKt/0/KbkVMhjtj4gr3j3fQM29Vzq8dH3d9twNKDGPpM7wB/XL/_WHO2352-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2tVfbKt/0/LX8smHWXCRKrrQxgr7T2c73F3XCTtWPG5n9NzFRkT/S/_WHO2352-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-bk4CkXR",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk4CkXR/1/MJxQq8gVxCCJFXLcbh4Q2ZZkknSKQHFX3Qvjddb9r/S/_HF28146-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk4CkXR/1/Mr9h4VDzpnbV6JzbPMHPmsNBPqWCRZZNxHfLbs6MD/M/_HF28146-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk4CkXR/1/MCMdMMGMpswS3WQBdLm4LfFhxwTX96Ww2MxD8hNZ6/L/_HF28146-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk4CkXR/1/KJPtHqrZcgMhqFzzMxXJkTx5Tv36nq2n4dbN2wdxQ/XL/_HF28146-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bk4CkXR/1/MJxQq8gVxCCJFXLcbh4Q2ZZkknSKQHFX3Qvjddb9r/S/_HF28146-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-swzQL2w",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-swzQL2w/0/LC4X7V7whD73fzKpx8jNVTnTDQWPgTXB96h49ffMb/S/_HF27763-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-swzQL2w/0/MxKJ49pLN5KxQsqZx7wW2kQnzmb5Fj97SfcRCrZ2Q/M/_HF27763-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-swzQL2w/0/LQmFSHthzKwBfsD5sPpmMBS7P9BmPtcd2CXSHVfHV/L/_HF27763-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-swzQL2w/0/KdGxGsV6P6q4WgVvcK3Jd8RZX6sqGjFjSMpPhLFmZ/XL/_HF27763-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-swzQL2w/0/LC4X7V7whD73fzKpx8jNVTnTDQWPgTXB96h49ffMb/S/_HF27763-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-qCwtSpd",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qCwtSpd/0/NdPSDFQjQggbfJzPdcj2WSrnG2tBRNFJk9w8x4RC5/S/_HF27269-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qCwtSpd/0/KpnP8LvdMqxsMWPGjRN8jPfRnFVWVVhWkRv5X6TXC/M/_HF27269-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qCwtSpd/0/L9jMMRJcMXD54HBW86zTHsCN2s9sgNF2mrhhRZj7C/L/_HF27269-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qCwtSpd/0/L85KFvbxb9b5NXCXqL2GHcPgQPTJd5c7Ft5Bf7Brq/XL/_HF27269-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qCwtSpd/0/NdPSDFQjQggbfJzPdcj2WSrnG2tBRNFJk9w8x4RC5/S/_HF27269-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Ldvgx6c",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Ldvgx6c/3/MTcH3rsBKvj7ZkM343CFVrqWtggMXm2v7hTx6DMct/S/_HF27769-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Ldvgx6c/3/NDhhg5MVnKWMG8Qp6z9BvqzHTXf6NKHMQRbj8FpXt/M/_HF27769-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Ldvgx6c/3/K8G2DsnWDMjXP2Qgbz2x3sV4pFLf6XzkdvCp64kRm/L/_HF27769-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Ldvgx6c/3/MfbcGsLD46WLMxfNLjX39XP7Zm6nxDNjLgLhKnT5m/XL/_HF27769-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Ldvgx6c/3/MTcH3rsBKvj7ZkM343CFVrqWtggMXm2v7hTx6DMct/S/_HF27769-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-MkT5KvX",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MkT5KvX/3/L9399kpjZLnB7csXN5PhKBpz8PGQnzp5kDwZMXTXt/S/_WHO1185-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MkT5KvX/3/KJLWgpDbhPZKNvGQ5s7bhK9fLmLWScNwQdNpfgPjS/M/_WHO1185-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MkT5KvX/3/KKzcpj3Vng9GhP2kD7NZR2kVHV3NFW4xF38mxFgzH/L/_WHO1185-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MkT5KvX/3/MCVn368L59rhLCCtJPFqjpGT86ZxjRQr58P7T4mdF/XL/_WHO1185-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MkT5KvX/3/L9399kpjZLnB7csXN5PhKBpz8PGQnzp5kDwZMXTXt/S/_WHO1185-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-ZpMZkMC",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZpMZkMC/2/ND69XHpZ5KDpQtfsHKMPWQ2jmHwPGfKMTJbNcQQBF/S/_WHO1258-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZpMZkMC/2/MtLRWsHZg6mL824gsgBgP4gnJ9J5v6WDx3cPdq2LK/M/_WHO1258-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZpMZkMC/2/LDjqCjQCLHxtncBtmxB5JcQ5qcQSMS7XtxtJ5Hs5D/L/_WHO1258-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZpMZkMC/2/LGrBNffwPjSrGqhNC4PWZTbKfWMD8cGLF2V465X3Z/XL/_WHO1258-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZpMZkMC/2/ND69XHpZ5KDpQtfsHKMPWQ2jmHwPGfKMTJbNcQQBF/S/_WHO1258-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-rBM8m3p",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rBM8m3p/4/M3PTchjmjQPHw5w5TzxXzGLF9drbNpgPPPBdDfPh3/S/_HF28675-Edit-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rBM8m3p/4/LV6kdvSLGgp87NwbKTcMjgHmfhM2xWsrtwq3XgTn6/M/_HF28675-Edit-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rBM8m3p/4/Lx9WkQ5ZHGs2Q6QPbJ7xjqH9ZG784KckpQhmVVhmB/L/_HF28675-Edit-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rBM8m3p/4/MzJmr9QShF26bGd37JBdfc5RCQfCrxpL4jvbrX92S/XL/_HF28675-Edit-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rBM8m3p/4/M3PTchjmjQPHw5w5TzxXzGLF9drbNpgPPPBdDfPh3/S/_HF28675-Edit-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-MPLV6j6",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MPLV6j6/0/MCqfBVkFtdtRqBj36LBW4F3xF3CCW2NrsZFjfSfhw/S/_WHO0391-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MPLV6j6/0/NSWhfTRx9mSShc2bDSRRJ5VQvm55FBbzXzj55DgBZ/M/_WHO0391-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MPLV6j6/0/KDRcSpL2jZ4LzNctQhGDVC9hT97p2mvkwGw8CRjCK/L/_WHO0391-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MPLV6j6/0/KNmjzrFqgSZvC4BRQzLH3xd8tBz7mmvHgJWB7tHWj/XL/_WHO0391-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MPLV6j6/0/MCqfBVkFtdtRqBj36LBW4F3xF3CCW2NrsZFjfSfhw/S/_WHO0391-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-LJqNMfd",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LJqNMfd/0/MgCBwszP6WNhBGjgsdvg6Ckw6kSc6KLQ99W3vLmjP/S/_WHO3965-Edit-Edit-Edit-2-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LJqNMfd/0/MbM3L4sPRWNBzczSHswVx2VXbxRSk4WxKWxCdGt4g/M/_WHO3965-Edit-Edit-Edit-2-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LJqNMfd/0/K72mgj7NV7KkPrNzpP2h9Cq9rf7W5J4nBSVpZJDKR/L/_WHO3965-Edit-Edit-Edit-2-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LJqNMfd/0/KLT9rC4F6FLXxptmq8MCdXPMzcTNzr5QH33PCXJL7/XL/_WHO3965-Edit-Edit-Edit-2-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LJqNMfd/0/MgCBwszP6WNhBGjgsdvg6Ckw6kSc6KLQ99W3vLmjP/S/_WHO3965-Edit-Edit-Edit-2-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-DmX6WnR",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/MpRZPCNCTM5SRjRfMRDh5fSqZKt2Fx6TGpNcTNZ6K/S/_WHO3965-Edit-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/KPzHTDdKk5rfR34ZqgLB5kwZ8Rp9TFzz89D7Ht8ct/M/_WHO3965-Edit-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/KpJ53NNkLpRXGfsZXpMqZsCWj8WJrTcZH3384hcjB/L/_WHO3965-Edit-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/M3N5FpzMRjPZHLgRxnNsDxLhbkn2CMZwQqRwsQ5pm/XL/_WHO3965-Edit-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/MpRZPCNCTM5SRjRfMRDh5fSqZKt2Fx6TGpNcTNZ6K/S/_WHO3965-Edit-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-5gjnxXr",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5gjnxXr/3/Lc9k8zhT6xHQddJQMr4cMCDRrBTk5JFRNB3sC7g5w/S/_WHO3965-Edit-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5gjnxXr/3/MmntqL4WvP49bH39D7SV8jdWhxFPwzLFStzrW4FJz/M/_WHO3965-Edit-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5gjnxXr/3/MdBtP22fLLf9C5z8JNJNwdd9M6mNKt6QCSX7V5VHL/L/_WHO3965-Edit-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5gjnxXr/3/M8QhwJGcsZ2vrSZg7jhJ8TW7MWz22zqkNNWTPB5P3/XL/_WHO3965-Edit-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5gjnxXr/3/Lc9k8zhT6xHQddJQMr4cMCDRrBTk5JFRNB3sC7g5w/S/_WHO3965-Edit-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-R6gkCKR",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R6gkCKR/0/LWQPV9mgGHdwkzhcXbdghQRK2FhzRtgjT6vFN9NSB/S/_WHO3897-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R6gkCKR/0/K39wmKXdgJ9Rvx88jwV4vQxskXTDdZBZGTzj8VL8X/M/_WHO3897-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R6gkCKR/0/KnFB5njx8bD7H5fnDGzWwdH5p9Sxkx3HnrzwZZ4Qx/L/_WHO3897-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R6gkCKR/0/MhfswdrqtXswZc9Tx8qZcdfcQN426ssQHTkP3bvth/XL/_WHO3897-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R6gkCKR/0/LWQPV9mgGHdwkzhcXbdghQRK2FhzRtgjT6vFN9NSB/S/_WHO3897-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-BJjFTR7",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BJjFTR7/2/KHcxzZfjWTwXcwpb8b3MbS2vS8VfCSrN2PN2LP59d/S/_WHO3714-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BJjFTR7/2/NQ8qrWhdd3BnQjHDsh6kVcwhBQgKXmpKXFgbBTS8W/M/_WHO3714-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BJjFTR7/2/NHd54WdhLwGssLFr4HVSB7fcxCTjqKRdqwbc2rqKX/L/_WHO3714-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BJjFTR7/2/LQsJvBVnXFH4bMnDvTFCfvxGbXhJfTcJjL5TM8MVL/XL/_WHO3714-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BJjFTR7/2/KHcxzZfjWTwXcwpb8b3MbS2vS8VfCSrN2PN2LP59d/S/_WHO3714-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-DPVn2Mt",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DPVn2Mt/5/MpqTchKvBJC52wV4sPWkhrsWmt8DCBHwVsLt93hGM/S/_WHO3337-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DPVn2Mt/5/MnP3B65cb2wDm9bKx9Bd2dMnCDS5gtx2FcjcQqncn/M/_WHO3337-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DPVn2Mt/5/MW7jK5F4Ngzk6z9FQz8wQWNRWGCkRW4nsz6xvbcTg/L/_WHO3337-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DPVn2Mt/5/MrwK5jCpJPw7V4RT7D6BzjZKDC6X2nQJHTj4GTMHT/XL/_WHO3337-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DPVn2Mt/5/MpqTchKvBJC52wV4sPWkhrsWmt8DCBHwVsLt93hGM/S/_WHO3337-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-hbqxR2C",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hbqxR2C/1/KJw3tTWTXsxs9m2gh4T35wg9zZC8xmM8NCzBQMHtD/S/_HF23547-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hbqxR2C/1/MvtSRZzRVvk9Cx5bCqzx73RNKgb3JfsnVQKXXCN6c/M/_HF23547-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hbqxR2C/1/Mj22JgndQ4hHxtbgdBPFmpSsNMsQ7LW67FgLtcPpX/L/_HF23547-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hbqxR2C/1/MSt7ZX89f2ZJT8zP2xP43xw6s8jM9vFLWx8hXq6Kh/XL/_HF23547-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hbqxR2C/1/KJw3tTWTXsxs9m2gh4T35wg9zZC8xmM8NCzBQMHtD/S/_HF23547-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-rJTNHxr",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rJTNHxr/3/LntZqkW9cGBPfsNS8F6xxGPSBrNLPRSPcpMKd8BhV/S/_HF29754-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rJTNHxr/3/KK7MZn8SK6kPjQ2cgshRVq3T7JjD3MgGv5zvDbwJk/M/_HF29754-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rJTNHxr/3/KGmgG9TDSf2prNJX3QnbZpm79XcftjQ6K2W6vFBHc/L/_HF29754-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rJTNHxr/3/NTBJsj4xWRJmg5S7GKnHCjqc6PCkkxnw86XqKhmDq/XL/_HF29754-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rJTNHxr/3/LntZqkW9cGBPfsNS8F6xxGPSBrNLPRSPcpMKd8BhV/S/_HF29754-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-8MWD9Zk",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8MWD9Zk/2/Lh4HzRnMKJFPDsKPMZV72vhhtw6Q5CspsWr2sGHWP/S/_HF28492-Edit-2-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8MWD9Zk/2/KXSShV9rmkLzGXGPPZB3dZTbh7SjZFZkwBV76FfDG/M/_HF28492-Edit-2-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8MWD9Zk/2/LZRLwvnPfxVGRWVjbRt7NSz4fLDcjT2V7jk2cG2ch/L/_HF28492-Edit-2-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8MWD9Zk/2/LMMmQSwbqMZqGCPmC2nMkH9vMGTWMH3mBTc6Hq4R7/XL/_HF28492-Edit-2-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8MWD9Zk/2/Lh4HzRnMKJFPDsKPMZV72vhhtw6Q5CspsWr2sGHWP/S/_HF28492-Edit-2-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-TvQDjS3",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TvQDjS3/1/K5tC3BrC5whsLjmkqRfTGHgFPfvdTrsQLLGc6dH3k/S/_WHO1229-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TvQDjS3/1/LWkbw4db6QNgb8H7VkfgPbk64JBnDn9hhhcbxm3nQ/M/_WHO1229-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TvQDjS3/1/KZ97rMWB2v2xSz286XMDhWDp583QKjFSJqrNJtTWx/L/_WHO1229-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TvQDjS3/1/LQRZ9VLhcMwtFJM4bJt6Pb979Fw9kvLCM2GMcsHRc/XL/_WHO1229-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TvQDjS3/1/K5tC3BrC5whsLjmkqRfTGHgFPfvdTrsQLLGc6dH3k/S/_WHO1229-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-p6Ttb2p",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p6Ttb2p/0/McNJJHqjmtWQF69CNcMZzppn7H8BvS7DgHrNWfxTs/S/_HF25817-Pano-Edit-Edit-3-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p6Ttb2p/0/LtMpktksxvGB2wJH4gKZRPT5m8rMKwwZKNp4pKts6/M/_HF25817-Pano-Edit-Edit-3-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p6Ttb2p/0/LCKqcDL4vwnFGckFCzfRGksnVnkgRkQ3qGzfM5TG9/L/_HF25817-Pano-Edit-Edit-3-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p6Ttb2p/0/NRjbXcQkkfW3S546nLP6J6PTnVnXH4P7b69zLC2t2/XL/_HF25817-Pano-Edit-Edit-3-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-p6Ttb2p/0/McNJJHqjmtWQF69CNcMZzppn7H8BvS7DgHrNWfxTs/S/_HF25817-Pano-Edit-Edit-3-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-cdd6kJ8",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cdd6kJ8/2/NBGpNtkPNhghbSGsVDrT9Wk5D75NnhmdZTQ4hj9GB/S/_WHO1049-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cdd6kJ8/2/KHN49wBwNm5mLB56mLHmd8WCQBBVxzTNhwcMXSVdZ/M/_WHO1049-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cdd6kJ8/2/MZ9XWM5vT2Z8fXmt7GL9mxtbVjLFg2jF6DzhRs7DT/L/_WHO1049-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cdd6kJ8/2/MRCMg8fKcJhQFptvMHHSHBGQH78thZwwxnhb5j3jH/XL/_WHO1049-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cdd6kJ8/2/NBGpNtkPNhghbSGsVDrT9Wk5D75NnhmdZTQ4hj9GB/S/_WHO1049-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-LB84RMM",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LB84RMM/3/NP5WPPX8sFHRH8tk2nNQ5pmX8Btdvn8qGKMNr3jMp/S/_HF25687-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LB84RMM/3/NDvx972KpHjDVtpwxX53KPNJxsnBRLgCw4X5KGXxB/M/_HF25687-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LB84RMM/3/LLGz48GK8Jq3wLZjb3HmvdcBCXh7hp7KBCzr5WLQH/L/_HF25687-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LB84RMM/3/MgFLdS6DLvGn9kk6rG4Ff63gGkxJBRcxhtKB9kJzq/XL/_HF25687-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LB84RMM/3/NP5WPPX8sFHRH8tk2nNQ5pmX8Btdvn8qGKMNr3jMp/S/_HF25687-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-MfL9wsj",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MfL9wsj/0/LkDz7F9Gv4ZdDN7tGhPmNt9ZRZxxnPVk6DhCKKKwq/S/_WHO0383-Pano-Edit-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MfL9wsj/0/M9RD3gPdb4W2PQhmm86C8WJ7HMHpmZnF7dsFCw5b3/M/_WHO0383-Pano-Edit-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MfL9wsj/0/MC2nn6Hfjgkb8xQPrpdn5JvfNscLhmGJf55qxjBFN/L/_WHO0383-Pano-Edit-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MfL9wsj/0/NTrdQKRQDPZsmLwRGJvghzrRLqkBfSCWktCffZG7g/XL/_WHO0383-Pano-Edit-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MfL9wsj/0/LkDz7F9Gv4ZdDN7tGhPmNt9ZRZxxnPVk6DhCKKKwq/S/_WHO0383-Pano-Edit-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-skxxqH3",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-skxxqH3/2/MdnHfqKW36TQRqPWcLnQ5tq54Grj2HrbbKbLWgcrZ/S/_WHO1993-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-skxxqH3/2/KzK6xtqqppPGnkVqrkKBF3WTpbdgsfdStDM2W3QsD/M/_WHO1993-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-skxxqH3/2/Nb9m5xjr48Djh6bRkwgGdSg7gcnVVZzPgWpBcBmtN/L/_WHO1993-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-skxxqH3/2/LVGT5DXdMrPKc9csmHsKbN8QLWrhKLVnTF2RsnxLT/XL/_WHO1993-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-skxxqH3/2/MdnHfqKW36TQRqPWcLnQ5tq54Grj2HrbbKbLWgcrZ/S/_WHO1993-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-m6DR2FR",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-m6DR2FR/2/Lw9J8TndpLSPqjBCjKFHJrM2zMrPG6s8XfwtTjrRL/S/_HF24289-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-m6DR2FR/2/KwsFFNc7WGsDwjg7B7TvSw7Nwdq7Q7MFFkPJ7HLqS/M/_HF24289-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-m6DR2FR/2/MsvSs47wGL55jJcHmBS5JQ3J3Xbbc6DnTHgQSNB3F/L/_HF24289-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-m6DR2FR/2/M7wsxmsJvgmrRqjHSHVr698wWCxvbtr5vTzTbg8tB/XL/_HF24289-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-m6DR2FR/2/Lw9J8TndpLSPqjBCjKFHJrM2zMrPG6s8XfwtTjrRL/S/_HF24289-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Kncv2Pg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kncv2Pg/1/MDQg9qWdd3c5ZSKTdb5GMmPqxpFRKjN529RCfBTkc/S/_HF22615-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kncv2Pg/1/Lwbhn6ggKTTxVPnnX53Zzcdr8wTMSKb9QLD3GJWtz/M/_HF22615-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kncv2Pg/1/KgnvBXrDTrfq4M554Q6nDNzkFCXhpFP9qtKtbN3qW/L/_HF22615-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kncv2Pg/1/M5Pj4hqpDN43TM9TtHDxNFvGvWXSKPBgfgg8G7DMj/XL/_HF22615-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kncv2Pg/1/MDQg9qWdd3c5ZSKTdb5GMmPqxpFRKjN529RCfBTkc/S/_HF22615-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-5LbHbKg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5LbHbKg/0/MKRCwnBrR2Fv4tF68mTxZqLr76dnNhTxG4VcM4Rg6/S/_WHO1634-Edit-3-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5LbHbKg/0/NQhqsL4F9stcM3G34XwnJJq8Z8jWQrPWMzTfJ6rJB/M/_WHO1634-Edit-3-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5LbHbKg/0/MWwsLwbp7HnMv6w7DCptC9xBxNt5jfJhQwRqJMr8G/L/_WHO1634-Edit-3-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5LbHbKg/0/LQgVDqrsSgnbx5c9q79mdmFL9HmxxnJqpFtngfPJk/XL/_WHO1634-Edit-3-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5LbHbKg/0/MKRCwnBrR2Fv4tF68mTxZqLr76dnNhTxG4VcM4Rg6/S/_WHO1634-Edit-3-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-bFKhSX6",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bFKhSX6/0/Kw9xjGGV7Sjg7dMnLGfqddXSp4pZxjmRMNVq6PGHQ/S/_HF22260-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bFKhSX6/0/MvhGTf2GVxdDswfDNzxjHgk8DvhgB89dNkfrWHZrs/M/_HF22260-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bFKhSX6/0/KxrZKdcjj3GStGMB5QWtnqPdCbSDn4dQ8RGGJsTqW/L/_HF22260-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bFKhSX6/0/LvTpSJftPQ3NmtHpd55DRWGsftJQhjn7mgdbLBm5v/XL/_HF22260-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-bFKhSX6/0/Kw9xjGGV7Sjg7dMnLGfqddXSp4pZxjmRMNVq6PGHQ/S/_HF22260-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-RCdV4qG",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCdV4qG/0/Mg7qTKZTJc2BnkjjNwFBd3sFPbLHhWtGFB7dvLmTP/S/_HF21759-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCdV4qG/0/Mt3wf7xnsxjhcXLVsCNfXDn4F2DnszvW2vDVN3QZs/M/_HF21759-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCdV4qG/0/MgZnTNggmfrfsHKFTsNCRZdmjLsVNJXZgng6V3h9x/L/_HF21759-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCdV4qG/0/K9ZspvTpDqdM9cvGJmvTQwS726QW4bWK4S4hBWHdK/XL/_HF21759-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCdV4qG/0/Mg7qTKZTJc2BnkjjNwFBd3sFPbLHhWtGFB7dvLmTP/S/_HF21759-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-JJHwJmS",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JJHwJmS/1/MVvnsncGN6zcJwSzfPTq56BWZFHWmPZrPpJF8dH3V/S/_HF21734-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JJHwJmS/1/LXBrvzjJgnG4ZNKG6kW4HbXLd27Bgdg2LBVsZrjnM/M/_HF21734-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JJHwJmS/1/LzdGCLR6qBJCTdZDjfqGWPzfH7SZ656pwDZhtDM2T/L/_HF21734-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JJHwJmS/1/MjGXW69mB7q8rVM4vBKcRKw3sQk5QpbV7bngQX9XB/XL/_HF21734-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JJHwJmS/1/MVvnsncGN6zcJwSzfPTq56BWZFHWmPZrPpJF8dH3V/S/_HF21734-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-RCwBnQv",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCwBnQv/2/K2CBjTKFFBVGcCmsZDsRMHzZ3QF2BKkKXnzTq44Wx/S/_WHO1349-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCwBnQv/2/LtRCQ9DpKWm7ckQKSChmzsZKhPjFTNKWqww4Dn8KQ/M/_WHO1349-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCwBnQv/2/NfqpFmpJVgsspvtbGFV7dWqMkNv2w5GVgfDcF8tHr/L/_WHO1349-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCwBnQv/2/MSVjRpjKCJsbSTXcQk7X6xpQ9tFhbp2pHDSCJFdTp/XL/_WHO1349-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RCwBnQv/2/K2CBjTKFFBVGcCmsZDsRMHzZ3QF2BKkKXnzTq44Wx/S/_WHO1349-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-ffBV67P",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ffBV67P/3/MxXm3hVTK7mCdHJJ4fLrNnNrNJRfzwSjXxs7nRHVs/S/_WHO0531-Edit-2-Edit-2-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ffBV67P/3/KZPtNvJqPHF3fhVqGFrCX8HSvkXcvndw5JXCbj8dv/M/_WHO0531-Edit-2-Edit-2-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ffBV67P/3/NRtF7Tp9vGm9Bk8ZbTJS3M2crBkdwW6Mt2DR6f8pR/L/_WHO0531-Edit-2-Edit-2-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ffBV67P/3/MsvkgTrGTW4NWffbQCfTZ9hJ2NV4QxWLQvVzjq7hH/XL/_WHO0531-Edit-2-Edit-2-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ffBV67P/3/MxXm3hVTK7mCdHJJ4fLrNnNrNJRfzwSjXxs7nRHVs/S/_WHO0531-Edit-2-Edit-2-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-7fVrFW8",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7fVrFW8/0/L8Xwz6dCJ3x239sH6SqGcwXFtBrPhFZQ97Mm9Rfhr/S/_HF29873-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7fVrFW8/0/NJdsJksVXQzzBpsPZst8QM9fx9CQ4767pQMdMHm9V/M/_HF29873-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7fVrFW8/0/Kgz7b3wD9sWQBwNwWssHxGpgxL7Lsx4Q9HhHgpPVw/L/_HF29873-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7fVrFW8/0/KWmRVmtCMfwwvq32WKQVvD65XwzdvdCDczmGgNvJF/XL/_HF29873-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7fVrFW8/0/L8Xwz6dCJ3x239sH6SqGcwXFtBrPhFZQ97Mm9Rfhr/S/_HF29873-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Z2XjZxd",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z2XjZxd/3/NR37TNSxFFDQspjKhkjXJsgfSmRHd7T73hvLcCgXK/S/_HF29844-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z2XjZxd/3/NhW6mSwXj7SKfXW2W4g8pXZFF2ncmsgPggCNKDbqL/M/_HF29844-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z2XjZxd/3/LTrxRqv4gVsrfGd6FF8C65hnR9WZDNVrwxw4VmdJ7/L/_HF29844-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z2XjZxd/3/Mc65pN6Dcc5QFS425qKVHfj9XQT6rnSRnfcPcqkG2/XL/_HF29844-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z2XjZxd/3/NR37TNSxFFDQspjKhkjXJsgfSmRHd7T73hvLcCgXK/S/_HF29844-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-M9nsFM2",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-M9nsFM2/4/KzTdDmt9Ww7QQ3d9FxrKfZvbcBb5pQDN7ghJfVkkt/S/_HF29767-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-M9nsFM2/4/MHN5xQVWN5Jr66GR4Jh4KxbFpcmWLTJKpzvjgHWD9/M/_HF29767-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-M9nsFM2/4/KMBpJJTBDs4KQbnbS3mp8Bgv7GF7tNPxrtXzPpFTK/L/_HF29767-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-M9nsFM2/4/Mq9jD2tQ2bfG5Hg2RLzD86PpXCHsgvWJxMCwF6MRs/XL/_HF29767-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-M9nsFM2/4/KzTdDmt9Ww7QQ3d9FxrKfZvbcBb5pQDN7ghJfVkkt/S/_HF29767-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-GTNbXhc",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GTNbXhc/2/LQB4tZXdv5WKwvJPFZM9Wh7qsWpdDDL23QBbGj2NX/S/_WHO3677-Edit-3-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GTNbXhc/2/NCBzcWGD3M87ww876hLMzQWQTdbQHQSZmz4Tr3Wwz/M/_WHO3677-Edit-3-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GTNbXhc/2/KDdNDC73LW8BXrqLWLJpKPdxS4kd3f99JNrS7C4Wd/L/_WHO3677-Edit-3-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GTNbXhc/2/KjtwSDSBRXG9WdtMq4rRvktNGQZh2q5759PQ4cMrS/XL/_WHO3677-Edit-3-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GTNbXhc/2/LQB4tZXdv5WKwvJPFZM9Wh7qsWpdDDL23QBbGj2NX/S/_WHO3677-Edit-3-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-cKQWBTh",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cKQWBTh/0/NGgTvqfZS5j7stV8jKXS2MfBppLQK9M8cdBqmNbpQ/S/_WHO3448-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cKQWBTh/0/KbP622PMZW9zNcSqxMpf9496MB59bt7bds7KsDFdL/M/_WHO3448-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cKQWBTh/0/MVwxKm76ct8Gj2PXX36nRxwDbsSFF6ShF4vsq9j3V/L/_WHO3448-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cKQWBTh/0/NfrKhNxdqQ2hxDPVNNTtjCKzbsKDdK6tsS7WWXzsC/XL/_WHO3448-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cKQWBTh/0/NGgTvqfZS5j7stV8jKXS2MfBppLQK9M8cdBqmNbpQ/S/_WHO3448-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-wgjW9P9",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wgjW9P9/0/MMRRctm4bNnSkk7dmG9PFSbGsXK8zzFMwk8WdH4kb/S/_HF28505-Edit-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wgjW9P9/0/NXbDkSqhwsXVq6Xsjc5HjRxDHCXDJSDRncN27Md8t/M/_HF28505-Edit-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wgjW9P9/0/MwrGBLDNdrzJBM8rGLZ6RVhx9s56Gc3VC2DMqtF6G/L/_HF28505-Edit-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wgjW9P9/0/LGBP8QTFgC2wCZzJB2txZn4gLV37ZcH2vLWnmMzC2/XL/_HF28505-Edit-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wgjW9P9/0/MMRRctm4bNnSkk7dmG9PFSbGsXK8zzFMwk8WdH4kb/S/_HF28505-Edit-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-wN86CBv",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN86CBv/0/MGDLfqmLDMDmhNsRtVKgQjv8z8Wv2rxBrTdrdfG83/S/_HF28470-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN86CBv/0/LnwdFDCpzx5cLgqTqc5RnwcZpP6vgZvSw2ZpfG4Wm/M/_HF28470-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN86CBv/0/KJrBjnWFM2kzfDMjKBw9tHnwVs9wTSQTR39dkDhnX/L/_HF28470-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN86CBv/0/KTnzHfsG39JSCJHh2CTP4fZfqMG5R2RWcdBQpR4Sz/XL/_HF28470-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN86CBv/0/MGDLfqmLDMDmhNsRtVKgQjv8z8Wv2rxBrTdrdfG83/S/_HF28470-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-HLgkWHw",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HLgkWHw/4/MqjbQRcLr4K8vhbWbsV7V5Wj4K4NrqSWdR8LRtT6x/S/_HF28450-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HLgkWHw/4/NcbStk8pXKLccbxXT8rRxXM9J2FPrGjWzMvJTPHhx/M/_HF28450-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HLgkWHw/4/NgccDNP8DsDQ3sbJXf6rSK5RFmx5J62MR5HBsddG5/L/_HF28450-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HLgkWHw/4/LR9fhdTjtQWWV5jxHLzg72ndNMvw4vqMpXM25DnS7/XL/_HF28450-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HLgkWHw/4/MqjbQRcLr4K8vhbWbsV7V5Wj4K4NrqSWdR8LRtT6x/S/_HF28450-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-wCm7jmJ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wCm7jmJ/3/MBn5w53w6cVKVLm4RwGdwmD4Wt5RGsnB2QDh6B4Zt/S/_HF28438-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wCm7jmJ/3/KHK5gV3g5NDTbTpVw72DnDn9X8vXQxRz2PR4JQKhD/M/_HF28438-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wCm7jmJ/3/MdsngmtxsnvKfQzFNjhXdWG3gDGSnwjrzqnP7zm63/L/_HF28438-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wCm7jmJ/3/LZkcqcn2HcvSP24bVRXh7RT8kQWSC5Ng2sbdxPjFK/XL/_HF28438-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wCm7jmJ/3/MBn5w53w6cVKVLm4RwGdwmD4Wt5RGsnB2QDh6B4Zt/S/_HF28438-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-5b4rs3N",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5b4rs3N/2/M44CKGcGX84sTd6dgk6QCDrvQ2W3QTmzKGtThBtRP/S/_HF28410-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5b4rs3N/2/KQGvcmKXRqjWnWLX96Z33gxZD2Fh3LqqXjcwWfkHv/M/_HF28410-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5b4rs3N/2/Kk6G3ncB9FNx8HThP2cGDD4KwsncpcZHbZf77Zq2W/L/_HF28410-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5b4rs3N/2/NcPJvzmMmK3ZKpkPcM9gZv4H8vdrCm95WzJSGXhcn/XL/_HF28410-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5b4rs3N/2/M44CKGcGX84sTd6dgk6QCDrvQ2W3QTmzKGtThBtRP/S/_HF28410-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-5X25vZG",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/KSV3qpZqJvnbrSpRqqTgQxTRgPTGrR9C99ZCnGfCR/S/_HF28242-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/M5Kmh5bDqcpqjjRfR2GjN6jzQ8QhCTJ2tCjrfcx2H/M/_HF28242-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/LksTXvVpkJTQpGQ27FSWSgVDrC6p2pgWBtKNJX63w/L/_HF28242-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/NHvJ7GrqQvbbrGkK4kqVHxSDjLQBnZM95XMv4cD8W/XL/_HF28242-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/KSV3qpZqJvnbrSpRqqTgQxTRgPTGrR9C99ZCnGfCR/S/_HF28242-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-42mw3W8",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-42mw3W8/3/M8CHKRRzpxtk3JrtfjDTbRHN2XqkQqBNH7sS4z8h9/S/_HF27467-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-42mw3W8/3/KmwL29sMfD8KZnx497TSJNK64q6fMZHDjvFKM4cGR/M/_HF27467-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-42mw3W8/3/M5xB7JsXvckZTnjxRzZzDgXTs4P2HJRzvxLj79fNm/L/_HF27467-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-42mw3W8/3/LMqX33tf3hPsRR5nh4qC95JbLD2p5WjVCXTs9CgLs/XL/_HF27467-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-42mw3W8/3/M8CHKRRzpxtk3JrtfjDTbRHN2XqkQqBNH7sS4z8h9/S/_HF27467-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-ncB29Zj",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ncB29Zj/0/Kj3vbhz7x6GsNLkk2B7xChcFRZwdtBCjkjKH8rTpL/S/_HF27458-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ncB29Zj/0/MZhPNPZTfRxztczKZNNhxSzR7sVXhrLC35QT5KFKZ/M/_HF27458-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ncB29Zj/0/KHDTqstvpTMBmkbzcjvvVgjxGW8jVF33ZvTPkFfvV/L/_HF27458-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ncB29Zj/0/Mzfm2WTGRPCK7rQ6BjPG98qkJg6sCchx3RTtMpqhq/XL/_HF27458-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ncB29Zj/0/Kj3vbhz7x6GsNLkk2B7xChcFRZwdtBCjkjKH8rTpL/S/_HF27458-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-V6MpVGC",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-V6MpVGC/2/KtFKNnRMnMDtPNwMvCqTmN3CdXPLrj9RQ647SHNWr/S/_HF27210-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-V6MpVGC/2/LJk4wx2SvrKZS8fFDtNwtdd7wnmCT6Qcv2Pztw4SL/M/_HF27210-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-V6MpVGC/2/Kgcx9srfcDt6qFt7Tf9rFz9GVQjntg84RgQBFCqJx/L/_HF27210-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-V6MpVGC/2/NWgqh9VNzt8m6p8kkV4XS3tpws3jnfHTqdSkhsZGT/XL/_HF27210-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-V6MpVGC/2/KtFKNnRMnMDtPNwMvCqTmN3CdXPLrj9RQ647SHNWr/S/_HF27210-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-WZ26bSb",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WZ26bSb/5/LNBmLfRVrTjnWFTTgKzpsdGXWxCnQSPFmSqv5W8rC/S/_HF27209-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WZ26bSb/5/LHxHcdNPr8PKtMHkBmdDd3hKwQMdRLv3qnd5BKGsM/M/_HF27209-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WZ26bSb/5/NBK2sRFWjKh5wX6f55BSCSrCPzm9HqCSzXtTsPqPF/L/_HF27209-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WZ26bSb/5/M3Thp8nZS2ZF8vvScTsfqcgH4KVDd4XBsNZzNFcqS/XL/_HF27209-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WZ26bSb/5/LNBmLfRVrTjnWFTTgKzpsdGXWxCnQSPFmSqv5W8rC/S/_HF27209-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-dDtNsQN",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dDtNsQN/2/LHhL9g429tvpQzWS8HctqrLcHsJPCKt5hgKB7DBWC/S/_HF27205-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dDtNsQN/2/LznNpWQhcmDPXL6B9gLfLZH8BBKNhXWGXqLZd7Ntk/M/_HF27205-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dDtNsQN/2/MKnssGg5B4TKDdXgDZdPB7CWwqBHbzZ5zKbGTkwwM/L/_HF27205-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dDtNsQN/2/KbPtx9S44spqDD5s86dFc3CZfSWZDCj5S5pKq27ht/XL/_HF27205-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dDtNsQN/2/LHhL9g429tvpQzWS8HctqrLcHsJPCKt5hgKB7DBWC/S/_HF27205-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-PJKPfXv",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-PJKPfXv/0/KhnLjssMnw8ZDKCCT8ZTZSdV82k8SXSnkFVCMfMfm/S/_HF27197-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-PJKPfXv/0/Lf6X746nJsvB3tkCsVBBTMBr3GHpRBtmh9dmrwdhm/M/_HF27197-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-PJKPfXv/0/LwHLmWBP4gtkgnnrd7p2fCsgMr6bgHSKkQcVF8sTh/L/_HF27197-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-PJKPfXv/0/NZzhzCdwqWx5B8NG5H4MFK3FJSqfGBzfGMFH8RMFf/XL/_HF27197-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-PJKPfXv/0/KhnLjssMnw8ZDKCCT8ZTZSdV82k8SXSnkFVCMfMfm/S/_HF27197-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-WHFm8dq",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WHFm8dq/0/NdNzts5fwJZwZTmJm5BpPWNN8K5Dqh8gKwJB3brXB/S/_WHO2408-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WHFm8dq/0/Lk2K4nxcFxfn7kwc6K4LwDnDmkdqKQ4GxK4LCfHSC/M/_WHO2408-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WHFm8dq/0/MP2phpZWbj2s9xxP54KbrVqbpqLHgB4bXhhzn38gZ/L/_WHO2408-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WHFm8dq/0/MxFJtwkJzLcBgVkWmvRrfjpL4ncJc4zC8vbqgS9PH/XL/_WHO2408-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-WHFm8dq/0/NdNzts5fwJZwZTmJm5BpPWNN8K5Dqh8gKwJB3brXB/S/_WHO2408-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-HkPvwgM",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HkPvwgM/1/NKD56DbW5VNmqNTndfWwzJ5hVQTwSwbbds4LRPnpq/S/_WHO2423-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HkPvwgM/1/KQ6GzvxsCTtdwmVs3dHR28LmBqtzrshWz62zz24zP/M/_WHO2423-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HkPvwgM/1/MWPjzLr4sVSjzrG5fwZGZPwNjppZmZP7rsXWb2Shb/L/_WHO2423-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HkPvwgM/1/L4w9d3SMHw4gGggHQq87gmrW2d386q2fPSrZrPWjn/XL/_WHO2423-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HkPvwgM/1/NKD56DbW5VNmqNTndfWwzJ5hVQTwSwbbds4LRPnpq/S/_WHO2423-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-GMqtxfJ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GMqtxfJ/2/NhJrcrwsFV2cWJNdwk3mFKdNhB6QBnGVgS2GRxckV/S/_HF27221-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GMqtxfJ/2/KNzVvt84HbTXvhkpRvQTsXx2ghRr4hrfGKnQLwDLD/M/_HF27221-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GMqtxfJ/2/KJpJCvmWS6fsDStdDJVf4XLhbzvrwGGDbpvzVq2Nf/L/_HF27221-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GMqtxfJ/2/KVdBWkGNHvtPnqcqwPZrwttZprDBp2fm83DK8hfx8/XL/_HF27221-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GMqtxfJ/2/NhJrcrwsFV2cWJNdwk3mFKdNhB6QBnGVgS2GRxckV/S/_HF27221-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-wN3Jm56",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN3Jm56/1/L3mSkHW2FpGbJQXS9w2Tr4Hn7t555f9tS4HKPBqdr/S/_WHO0577-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN3Jm56/1/MtsRtrgwJrVF3LLgXSbhZCqqZfb2bbKDmVtTcPvf7/M/_WHO0577-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN3Jm56/1/MSxhmJQsg4TfTdnrBr2VprN32thLcFzvM5zNg4FjG/L/_WHO0577-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN3Jm56/1/KvwTqmjtCM8ptXRq6nqMsRzttmTW9D9FvMNk9NCNk/XL/_WHO0577-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN3Jm56/1/L3mSkHW2FpGbJQXS9w2Tr4Hn7t555f9tS4HKPBqdr/S/_WHO0577-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-mWdGWhz",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mWdGWhz/1/MpwQhMTg6KxQQpn2X64NjqtR52SJSGQ5RbrTrCLnt/S/_HF26565-Edit-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mWdGWhz/1/MJ7THkvbHx9wKK3JHRw3smCRJrbHzpxv2r2GLG4p4/M/_HF26565-Edit-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mWdGWhz/1/NPkqBWSpTnkHZ9HT5r7ZL9XtwzvbJ6q7MTNNcZqXg/L/_HF26565-Edit-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mWdGWhz/1/KRJdVf3NLdT5ncTksxKWLsCLNfKVn7CwBz9wmT9c3/XL/_HF26565-Edit-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mWdGWhz/1/MpwQhMTg6KxQQpn2X64NjqtR52SJSGQ5RbrTrCLnt/S/_HF26565-Edit-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Wz5ChdB",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wz5ChdB/1/NNC7pFJczrJqsMjNnDLzrqSkS45MDdtwc29mDnzsB/S/_HF26442-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wz5ChdB/1/LTqXhqtMnktSmw8mWRCfbDv2f6FkxMxHPJG92H7wP/M/_HF26442-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wz5ChdB/1/MvcBNGNmzH8rwLTS45BwRmMCRk8ZKMDvK4MC3hwFQ/L/_HF26442-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wz5ChdB/1/MHfVgh77NBBrD3vCJpQb6wntW6CwXPD2ncGkkFQBJ/XL/_HF26442-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wz5ChdB/1/NNC7pFJczrJqsMjNnDLzrqSkS45MDdtwc29mDnzsB/S/_HF26442-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-MTnkbbW",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-MTnkbbW/0/MpkXmX2XTLM7WGCvSjVqPjcFfNBkrKJnNkCZMtMdF/S/_HF20500-Edit-Edit-Edit-3-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-MTnkbbW/0/KW39JxFkzP6khRRHFGN9G7Rz8KPtf39q6H6d2GFpm/M/_HF20500-Edit-Edit-Edit-3-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-MTnkbbW/0/MtgLqMfmpZkHZ5rJfKwzTvjfF6CRShGKMzQ5mWNDJ/L/_HF20500-Edit-Edit-Edit-3-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-MTnkbbW/0/LS3X7fCbskNpmDP48KTMsHs5L88xNfq2gCCf47MZq/XL/_HF20500-Edit-Edit-Edit-3-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-MTnkbbW/0/MpkXmX2XTLM7WGCvSjVqPjcFfNBkrKJnNkCZMtMdF/S/_HF20500-Edit-Edit-Edit-3-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-vp25nsg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-vp25nsg/1/KtrjM3kSChK3ZKSNBKf8hQ9McPrMNzs9FjD5ZvLp4/S/_WHO7862-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-vp25nsg/1/KsPdr8NxsVrnSxz7PNn89KH5g9Cp9Fr6ZmQ7MM5LV/M/_WHO7862-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-vp25nsg/1/Kkw9dt6TgNctVS3W4FfLsqgDBW4RZH5KkL79fnNMC/L/_WHO7862-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-vp25nsg/1/MThxxssjC3cNGbJd5SwMrpfTbDkPK3FsHMcmDM5BH/XL/_WHO7862-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-vp25nsg/1/KtrjM3kSChK3ZKSNBKf8hQ9McPrMNzs9FjD5ZvLp4/S/_WHO7862-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-BzksKgR",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/NQRcvxNCRNkNhmdhMVnB8G9NFnNMdvdSpp5kjqv5d/S/_HF21956-Edit-Edit-3-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/MBXCwrJdNkTm7nGXcmTQLPZhGn3xMdQ6cVvFNW7td/M/_HF21956-Edit-Edit-3-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/KnxsjK6GFc3PFgRZk2HNL9LK22CmPMrPPJ6C9BBrP/L/_HF21956-Edit-Edit-3-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/LhfxXWqZfqMBFRL37M9QrMG3cKdF7qXLwwCssVMtv/XL/_HF21956-Edit-Edit-3-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/NQRcvxNCRNkNhmdhMVnB8G9NFnNMdvdSpp5kjqv5d/S/_HF21956-Edit-Edit-3-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-KPtqdvB",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-KPtqdvB/0/LGvtGmDrBZ6Mfsgh5B8D4dC6NWc4dVdTw6ZFkRXmr/S/_WHO0177-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-KPtqdvB/0/K8Q6hZFcJBv555VNNTv3W9pP4GJWT7B7Ldbx8bBjz/M/_WHO0177-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-KPtqdvB/0/KjCLCBshCJv98sM5wMDX6T5mJGgNmQsJfZ7NcxbCB/L/_WHO0177-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-KPtqdvB/0/LFGfJPh965WcrgM22Nmc4L6BZLw6jfgvB6HmRrPDJ/XL/_WHO0177-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-KPtqdvB/0/LGvtGmDrBZ6Mfsgh5B8D4dC6NWc4dVdTw6ZFkRXmr/S/_WHO0177-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-j3dqcgw",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-j3dqcgw/0/L23wk8KcDmbpS7xzfxZMVv6rvmJ7PXbhRgcQ2GBXW/S/_HF29885-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-j3dqcgw/0/M7f69C3Lk8DSKxR3Fkm6SbbwR9p7rvvNsKCkFSqK5/M/_HF29885-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-j3dqcgw/0/Kq4NdpfjHNv5fQXpfJscLgqh7dHZ8HWFkn9jWrjmC/L/_HF29885-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-j3dqcgw/0/Kb7Q84LL5n4fMg89gMfhtG8GW5k44KmTqCwzP5Zxg/XL/_HF29885-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-j3dqcgw/0/L23wk8KcDmbpS7xzfxZMVv6rvmJ7PXbhRgcQ2GBXW/S/_HF29885-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-G97JJGZ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-G97JJGZ/0/NfRjQZwtc4k7NWQxcb38mdbhVV9VRWJg4JL3sQPLF/S/_WHO3868-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-G97JJGZ/0/MgPGdT7wVFhT2vMT4BKjxsqMn6W5tn7GQvBpbVJPq/M/_WHO3868-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-G97JJGZ/0/MSvwnJwDTRZKgHgdMgBTLZWPRFmHd3XZwNFQKzXmz/L/_WHO3868-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-G97JJGZ/0/Nf9jmf2HJR5SST3FgJrGbSzqHvcTpXh8W4HXWDXqn/XL/_WHO3868-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-G97JJGZ/0/NfRjQZwtc4k7NWQxcb38mdbhVV9VRWJg4JL3sQPLF/S/_WHO3868-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-tpd6VnS",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tpd6VnS/0/NF4QXSRdSXhRJzZtjdWTtGRsztNDvjv2HDXJfkcDL/S/_HF20975-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tpd6VnS/0/L5c4mSbWGXCj5L7bj23VDBBtzgQm9gNsdfkrZPTwJ/M/_HF20975-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tpd6VnS/0/KtjW94DXLqTkkL4gQC5WXzWkMkwsvqpCPsxVmsGLT/L/_HF20975-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tpd6VnS/0/NDNJm9PkH3hQ8hHTB77w248bQ2VXTJXxGrhBrL8n9/XL/_HF20975-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tpd6VnS/0/NF4QXSRdSXhRJzZtjdWTtGRsztNDvjv2HDXJfkcDL/S/_HF20975-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-6PVG6JB",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6PVG6JB/1/MnfHvkGzMJrNgtScMz82qSJtJccgR7xP9rs4bckCf/S/_WHO2330-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6PVG6JB/1/LfgrnJcMxZs9bZpGLmTGmtjKDMWnPJwXVKkcVC7Mw/M/_WHO2330-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6PVG6JB/1/L2Rfrx5hZNcspDQtmdDZHXXjBNrqcCrVJXkJC3kHF/L/_WHO2330-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6PVG6JB/1/K9fpmtZth4vZsCmhvXfcMnrr4VPQsdd4tvdqBbhjf/XL/_WHO2330-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6PVG6JB/1/MnfHvkGzMJrNgtScMz82qSJtJccgR7xP9rs4bckCf/S/_WHO2330-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-qS5cr4C",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-qS5cr4C/0/K4nZfLwGv7SmzrSMBh7xfjbsQ2TfXFds8jDQCbjfN/S/_HF20207-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-qS5cr4C/0/K7jLh2Z92ScWkCStqD3zkjT6hnPQWtn4K5ZjBZspJ/M/_HF20207-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-qS5cr4C/0/MjF8dBsDJtbTvmQMNQjHwXBwCpjQQXtgpPG7Zhvkw/L/_HF20207-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-qS5cr4C/0/MKkPDt23JnH5mXVGr3qFkg98sSSPnh3vzLTD4KkVT/XL/_HF20207-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-qS5cr4C/0/K4nZfLwGv7SmzrSMBh7xfjbsQ2TfXFds8jDQCbjfN/S/_HF20207-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-JqBKZg5",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/MG3JCwVTc4VkDJc4ZtWQK2kJpMpsjd2R5t65PKwVR/S/_HF20208-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/MkR3TJxxXSJn7QhbLKhgG5xWkmGjzwW97X2BtS7Bp/M/_HF20208-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/MfWBV7Kq5pKJnq3j5B3HJv6JwGp6nwZQQgm3zFDXL/L/_HF20208-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/NKZr5FGZcrcVDDP97dpZNVWGvzf7w7c7JDwZLpnGM/XL/_HF20208-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/MG3JCwVTc4VkDJc4ZtWQK2kJpMpsjd2R5t65PKwVR/S/_HF20208-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-LJ85DTs",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-LJ85DTs/0/LXMsnHwPdHZ9QC7LCZgGB3nwChGsVhFW699mPKNTq/S/_WHO2217-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-LJ85DTs/0/Mr9pQxQSvkjgmhsMQvccwX8VLkCKd9cWwwVM4GCtF/M/_WHO2217-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-LJ85DTs/0/Kv7nfcSFRTTZGxgPWMFjBDJKHKfqDZGjXQWvJ8wXJ/L/_WHO2217-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-LJ85DTs/0/Kg8X576hjmhXJL4bfbHtggKMphvdDZPQbM8CcjBdp/XL/_WHO2217-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-LJ85DTs/0/LXMsnHwPdHZ9QC7LCZgGB3nwChGsVhFW699mPKNTq/S/_WHO2217-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-VQ3wXnh",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-VQ3wXnh/0/LQ7cTk4NXDhp3CCTTDNSGBqCNvbCRmsQVKb5MkJ8w/S/_HF22782-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-VQ3wXnh/0/MRHnsm794HVFLK3fbjn4WW8kc26DwQd8kJrjMP8HK/M/_HF22782-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-VQ3wXnh/0/NSdFm3cBMHLXBVm8DTMg92CRpjKHFhjj8GbFH3JRQ/L/_HF22782-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-VQ3wXnh/0/MVxrSnj8DPNrB6Sh9GXf8bQbZ5mXNpPmJv9MQJsZq/XL/_HF22782-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-VQ3wXnh/0/LQ7cTk4NXDhp3CCTTDNSGBqCNvbCRmsQVKb5MkJ8w/S/_HF22782-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-phL7LGd",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-phL7LGd/1/LCSFCwBW95VSgRvxC9zFCVgG7sdGg4XkCN6JNWNDM/S/_HF22501-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-phL7LGd/1/NPZWCFxxk2SzGGsc4hhcr6qW5gzwLr37KhJ3b9LbQ/M/_HF22501-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-phL7LGd/1/Kk5sdtZPmcLdPbszSZQXZ7XD4XskSHF63g5bRJB6M/L/_HF22501-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-phL7LGd/1/M6GqhsxCG5hnM5tq3K84bLbtdbnqxFbkTqnpJd9RT/XL/_HF22501-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-phL7LGd/1/LCSFCwBW95VSgRvxC9zFCVgG7sdGg4XkCN6JNWNDM/S/_HF22501-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-hrkcBwd",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-hrkcBwd/0/MLNPFJPk94NPQNpGJ3D4DT9qQ9cZcD7vbBH2stJPV/S/_WHO7870-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-hrkcBwd/0/LdSFdGkCQ4mvrxzzL9jPwxqr75rNrL5HzmWbnNxpX/M/_WHO7870-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-hrkcBwd/0/LgDQ9WsHrcc66L4Rpg3hVCBhpktfHQmWNrrSx8D24/L/_WHO7870-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-hrkcBwd/0/K3jFSvZMww4X3RZCCm34DK4hL8BJghFWzLLpxz9PF/XL/_WHO7870-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-hrkcBwd/0/MLNPFJPk94NPQNpGJ3D4DT9qQ9cZcD7vbBH2stJPV/S/_WHO7870-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-CpzJc6m",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-CpzJc6m/1/KN9RFBchZjxqT4LXNbSzHC6dnNKCfFvWTSFFQnKp2/S/_HF22975-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-CpzJc6m/1/KvS8WkjKLdL9CNWg6xHBtRXr4GF5MwMptr2HtwZKj/M/_HF22975-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-CpzJc6m/1/LZx72s6XGVXhR2jv69bs875qJKCVrQKPjHrNvFXvt/L/_HF22975-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-CpzJc6m/1/MqCmFcSCwVCFjWgqmhNSKVRvksttHqvNwTMbXsxVD/XL/_HF22975-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-CpzJc6m/1/KN9RFBchZjxqT4LXNbSzHC6dnNKCfFvWTSFFQnKp2/S/_HF22975-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-zdVVWjr",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zdVVWjr/0/LhcN4h8tRnQW9fCMPFWv3HKBRv765zgxr45rPPPVt/S/_HF22834-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zdVVWjr/0/MHF8HTZWpMCvszs4tJ9s8vJpH3LCSKVvtStqWJdBk/M/_HF22834-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zdVVWjr/0/MSTWNH5jFgW77fVSzGx2MqmvtBc6kScL3njK8XHVG/L/_HF22834-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zdVVWjr/0/MGvP7dnPPxrwcvjPDgx3Dv2v4nkqg3GT8r68hMbVq/XL/_HF22834-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zdVVWjr/0/LhcN4h8tRnQW9fCMPFWv3HKBRv765zgxr45rPPPVt/S/_HF22834-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-rXSB5Xk",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-rXSB5Xk/1/K7LSfsFPcKsp4PJ7Txd9dfddvBZHnsJQgPVFDhk4x/S/_HF22501-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-rXSB5Xk/1/KzWPH2Tw9wfjCbdcSgDHQRLpRSTV3DrZv9fx6sjHn/M/_HF22501-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-rXSB5Xk/1/L4f97GDd3XbDnfcqxXm8q6xTB76Fj7g4g9zrwHt2p/L/_HF22501-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-rXSB5Xk/1/MDdNCzgCj4Lm8dJmM5ZLGnHCf5NxzXVhvf4pKZ2Bj/XL/_HF22501-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-rXSB5Xk/1/K7LSfsFPcKsp4PJ7Txd9dfddvBZHnsJQgPVFDhk4x/S/_HF22501-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-XQXSZzW",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-XQXSZzW/1/LD2QmV5g8CGGbcbRpkG67WNvQwLmw6BhqbF2L3J7R/S/_HF22123-Edit-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-XQXSZzW/1/LFnZ6WTRWj4cp9PbSSWztv83CgC6DMTK9W4b8zXTk/M/_HF22123-Edit-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-XQXSZzW/1/NTgC4cX6scnb2WBB9dThSD7SxvDdjgXVg4JpSGCwX/L/_HF22123-Edit-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-XQXSZzW/1/MS83SFtCTqbk7DBwg7GZsFHfkxB5z8mmGNCxkGXxQ/XL/_HF22123-Edit-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-XQXSZzW/1/LD2QmV5g8CGGbcbRpkG67WNvQwLmw6BhqbF2L3J7R/S/_HF22123-Edit-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-5C4Ph8B",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-5C4Ph8B/1/NDkRv73ZMN3Xrb7J4S3cMvJvHNGzz5Ck7K3n5pXcL/S/_HF22112-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-5C4Ph8B/1/Lzm9pxN9MPxhfGBFspz24dPkXFmF578VTTtrjnqt9/M/_HF22112-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-5C4Ph8B/1/M7gqdq43bMmpb9SxWBx4zNPsfsfqGrN84t8CgdDX2/L/_HF22112-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-5C4Ph8B/1/MhZKGPj79v5WRmDVJ84t6HKxL2qfXBdjCM4xjLnxv/XL/_HF22112-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-5C4Ph8B/1/NDkRv73ZMN3Xrb7J4S3cMvJvHNGzz5Ck7K3n5pXcL/S/_HF22112-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Wtwbr3H",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Wtwbr3H/0/NCRJ6BBD7nmQ8DzwHCNdCXf5jW377zkFC76w4PCXc/S/_HF22077-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Wtwbr3H/0/MCq8M2MD3kMRZPXwGMfLTghVLZ5Xsn7TzhFmZtLQ9/M/_HF22077-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Wtwbr3H/0/LcQGVNRtz3r7JK3mm3bd6t49VbzmcWRPCsTS55Wmc/L/_HF22077-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Wtwbr3H/0/MhZcSQjPD8qKXkkzs5hhCPT9mnR3CGgfpGm5BK82F/XL/_HF22077-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Wtwbr3H/0/NCRJ6BBD7nmQ8DzwHCNdCXf5jW377zkFC76w4PCXc/S/_HF22077-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-p6NmgC2",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p6NmgC2/0/LMg6FkPLHnpPJLzCShftPD79DMgJrDqSNvkJtBLhw/S/_HF22061-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p6NmgC2/0/KvK7TKDRxpjFVDPbP8ffzF3vgfHvvSgZrzgBRzbfx/M/_HF22061-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p6NmgC2/0/KFKwPfg9nH6fNkTZnJWXHdpHJ2zxdkLWRK9k388Jz/L/_HF22061-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p6NmgC2/0/M8vphbDBv5LRNJs8FSnTctVpFQCvgfXdV4rgBcMMb/XL/_HF22061-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p6NmgC2/0/LMg6FkPLHnpPJLzCShftPD79DMgJrDqSNvkJtBLhw/S/_HF22061-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Vgq438x",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Vgq438x/2/NJbCsMSvHNk57P44TF5xrjq3D349rpNKTDtdGMs7d/S/_HF21751-Edit-Edit-4-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Vgq438x/2/NJNsXqmJQx922MPqtvbwXB9d4pwnk2nKNcs55DMBn/M/_HF21751-Edit-Edit-4-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Vgq438x/2/NgTVGfzNdKHWFpKw2rDDBj5v7j4qRWDd7S6pCsS6X/L/_HF21751-Edit-Edit-4-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Vgq438x/2/KMst3VFdt4wvLP8HKTCcZ35s2f8SxGtnBPHLqnqLz/XL/_HF21751-Edit-Edit-4-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Vgq438x/2/NJbCsMSvHNk57P44TF5xrjq3D349rpNKTDtdGMs7d/S/_HF21751-Edit-Edit-4-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-RSk94M9",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RSk94M9/0/LNcmk8RtWB3CrkgWB2Vb4Fr9G7V3ZtNM7wkF9bs42/S/_WHO0574-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RSk94M9/0/NVFvVDwxz2CncXqgShvdRJQKL42DHzX8fsJhWnTk9/M/_WHO0574-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RSk94M9/0/KsKrzQHfWskZDxSzGMQFzNMP3mGJjWRFt56pFnRd3/L/_WHO0574-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RSk94M9/0/LDqSD56H2PjRpzxFvBkn7pN4DwpCmLWqZRtcW59zr/XL/_WHO0574-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RSk94M9/0/LNcmk8RtWB3CrkgWB2Vb4Fr9G7V3ZtNM7wkF9bs42/S/_WHO0574-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-dc9X7hT",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-dc9X7hT/0/NdGpxgDpsNcBpgQz7227j84Rs2Gzkqdhz2rFpM6M6/S/_WHO0567-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-dc9X7hT/0/M45SbSXgqtCHsDrb7wQbVGjJXrjCxhCCC8r7MN6HD/M/_WHO0567-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-dc9X7hT/0/LrBh7GzxgbWDVHDG6pQCvLM4vshr2KQVVNbQVb8zs/L/_WHO0567-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-dc9X7hT/0/LzFKxR29LcdzrtBvWwJC8DHR79NQjNZ32Ntj6X8F2/XL/_WHO0567-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-dc9X7hT/0/NdGpxgDpsNcBpgQz7227j84Rs2Gzkqdhz2rFpM6M6/S/_WHO0567-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-RWN4LZn",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RWN4LZn/0/Lhd8Wtcvq35hC4zBjwW2G4McLKdVdN56wGrhqF6Sc/S/_WHO0446-Edit-2-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RWN4LZn/0/KHZrFCNZbrxdsccZVCVwwKs6ZdxVtkfQgnq3VHfW5/M/_WHO0446-Edit-2-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RWN4LZn/0/Mn3LtZFcwK6wWg5Z3vhtwqLQr8JkK7WbF4NkX8ktc/L/_WHO0446-Edit-2-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RWN4LZn/0/MHtXXnPxnV3bgK374NQK2JrvHMLjDR35mRb9tKK63/XL/_WHO0446-Edit-2-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-RWN4LZn/0/Lhd8Wtcvq35hC4zBjwW2G4McLKdVdN56wGrhqF6Sc/S/_WHO0446-Edit-2-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-7bqwnm3",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7bqwnm3/0/K9NsBcqPMP9R7zWjGHn73688FXkj9VNBz4tc4crdf/S/_HF24028-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7bqwnm3/0/LB5wjjgKjRdzxZFFxWLw5wFgTkzSRctXb8R6X3LjX/M/_HF24028-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7bqwnm3/0/LF2X9t4VH2rLKnb6WDLwZSjNw7dbRgGSf4htp6X7f/L/_HF24028-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7bqwnm3/0/MZNDFKDZXgNLsDjvRVZ3KSDW7s5wPJfKbCKG5PgBf/XL/_HF24028-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7bqwnm3/0/K9NsBcqPMP9R7zWjGHn73688FXkj9VNBz4tc4crdf/S/_HF24028-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-H8rkkrz",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-H8rkkrz/1/Mwt9KBkrms26NhrKqMLFz2HFwbDdvLpWhq6pJdw52/S/_HF23970-Edit-3-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-H8rkkrz/1/KzrrNtgMwXKq56ZkJ86TBcXknjBvnjhZ3Z4hgSxRs/M/_HF23970-Edit-3-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-H8rkkrz/1/MLnkJK6jXMtdbPdfSbb7FFWvd43S8LNvtf5nLppVC/L/_HF23970-Edit-3-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-H8rkkrz/1/LJBfQbSHhCfkvL4RX7CpVP6rsTf7vGtzBf35p3vbb/XL/_HF23970-Edit-3-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-H8rkkrz/1/Mwt9KBkrms26NhrKqMLFz2HFwbDdvLpWhq6pJdw52/S/_HF23970-Edit-3-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-zbzV9Vs",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/L2ZQ6Qt6LTNjnSm33ng5BstWQzDPM26DBWzsfvhFZ/S/_HF23850-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/MQJzCPLtwntzz3k89skhP6wFvMnRSPXvc2nKb9XwC/M/_HF23850-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/LV4VGdRQHBRQmhd2C5JRSj29cQRVC26DdztGgCw4W/L/_HF23850-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/MvtRsN5cHWVqQTzfCdQRcNRg2nw7Tdrgcz2CD29DJ/XL/_HF23850-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/L2ZQ6Qt6LTNjnSm33ng5BstWQzDPM26DBWzsfvhFZ/S/_HF23850-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-WkSzw97",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/0/ML6tG6KpPs5RxPHwbFcNWD3Xzs4rcKG22QJ9qQTCM/S/_HF26695-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/0/NHZZpqxGmkDmrL6WCsW7jQZTD96FHmBrhkcRwj77q/M/_HF26695-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/0/MbqPH9L9WzSv3cR8kht8CscVppSbRWHgMP3GgW8LD/L/_HF26695-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/0/LfhjXZbBqd36tkqdx5VRJnjHbN8W4RmC7bk7ZvRsv/XL/_HF26695-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WkSzw97/0/ML6tG6KpPs5RxPHwbFcNWD3Xzs4rcKG22QJ9qQTCM/S/_HF26695-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-VmbmHdH",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/Kppxs9vVRFSd7gdvK4qttJK5dHBxkVHpLr7zZQtH7/S/_HF24377-Edit-Edit-3-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/MhD29shpxtZ3q3kDxTwVSFTHHV8Dggzgbb3bh7rvJ/M/_HF24377-Edit-Edit-3-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/NLbGf3DRgPrDFjxCw8xQ5sjMkhvH737P3mDXzCW3D/L/_HF24377-Edit-Edit-3-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/LmhNB4sZVQKLscxjJJ4cQxkWMCtsNDRptWsQfKZvJ/XL/_HF24377-Edit-Edit-3-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/Kppxs9vVRFSd7gdvK4qttJK5dHBxkVHpLr7zZQtH7/S/_HF24377-Edit-Edit-3-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-6SnrfHn",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/LngFz6fHRMsVc6WsNKd2wM4tWvkMt9DMNSh9M8qVd/S/_HF21289-Edit-2-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/MjGztNT9qcvb9QgHzL48972HqVWcDkn8FNmCd96K8/M/_HF21289-Edit-2-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/LKj2cnBhVx58J6z3TQzFw5Rf6wGCd6XWdK4BZjdPZ/L/_HF21289-Edit-2-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/K5K3M3wprXJs6VQthkrz6JwH3gsxwVdJXGkCcJ68g/XL/_HF21289-Edit-2-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/LngFz6fHRMsVc6WsNKd2wM4tWvkMt9DMNSh9M8qVd/S/_HF21289-Edit-2-Edit-S.jpg",
+    "rating": 5,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-qRdRJrJ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qRdRJrJ/0/K9xzQCspMnjCqWWwpXD3Rr6B5jW532gqCGqMSjB82/S/_HF21261-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qRdRJrJ/0/KkD3t6JPCCQprrLN8bqtPQ4gCxqpGLGzz7bKkTDfL/M/_HF21261-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qRdRJrJ/0/LZTB3zKqdNVTHhBDRzZ7mWQDvZPjKgVcLbQPmCFxv/L/_HF21261-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qRdRJrJ/0/NLQ3rcKwHBwkBGMTTjRRPnpfPxLJXLmdHXV96qZwn/XL/_HF21261-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qRdRJrJ/0/K9xzQCspMnjCqWWwpXD3Rr6B5jW532gqCGqMSjB82/S/_HF21261-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Gjkng3g",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/0/L5NZP32ZD6k2skhS5v3bQggSppX939LqNKz56f2JB/S/_HF20950-Edit2-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/0/M9SbcVkfLrsDr6XN3hTmQDfMfDqxQSnS3DVnpFhxV/M/_HF20950-Edit2-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/0/KZDQgQnzbgLgjdFDvs95vqrT7Hzc7ddbHTMGdc9dx/L/_HF20950-Edit2-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/0/KhL4xc2wgJDH9PmZz27NHdCZtjtBnL33ZmLG9Z8KW/XL/_HF20950-Edit2-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Gjkng3g/0/L5NZP32ZD6k2skhS5v3bQggSppX939LqNKz56f2JB/S/_HF20950-Edit2-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-JkQg5QR",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/0/Mk4m9SBNwnRH6skxz2Z5JsP5S7pLg9TJDjXxQ9Pdz/S/_HF20805-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/0/LQ5DQWKzj5Mb5KxdvbBPqJvQ8wCC7txFpGrdrm6kQ/M/_HF20805-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/0/KJw9WPzXBQwb95pJZzBShKNW6nkVLW98vWN5sHZtJ/L/_HF20805-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/0/NTC48Fw9ZfmKkC3ZZSLxTJpj8kz6pSrQTtgnTnMhG/XL/_HF20805-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JkQg5QR/0/Mk4m9SBNwnRH6skxz2Z5JsP5S7pLg9TJDjXxQ9Pdz/S/_HF20805-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-KKFT746",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/0/Mv7gxrRNkcT4qZnQF4qLwbk8Gtn9t88xGstvZcJNk/S/_HF26751-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/0/KZLTTvrTQzJJj9wvTN2gjvrpRHWhSTX4Tc3d6nTPN/M/_HF26751-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/0/NB3znJLDKLPcJJrLT3b8SpMZmKZxvztmwZF2qP29W/L/_HF26751-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/0/K5rDTQbL5vNkznrMjRnnVDRtvRpFnMBkKjcXtp2Dm/XL/_HF26751-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KKFT746/0/Mv7gxrRNkcT4qZnQF4qLwbk8Gtn9t88xGstvZcJNk/S/_HF26751-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-VzCVb9V",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/NNfZZB82bfhBcBFgL67PzBRKjHpQCnkfpphCJRRrw/S/_HF24872-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/LN9CqX5nPV5t5fQwkFjJRKL2LVnFBkdCvPDBdCCv4/M/_HF24872-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/MqrbDqkWpbchhLQbWhwzhjBzgqC4MHQTxtvzxcXxK/L/_HF24872-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/MSBnKQ67HjZfg6S2KwB6ZNjh6p5Rd67pBd4X7j4Qs/XL/_HF24872-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/NNfZZB82bfhBcBFgL67PzBRKjHpQCnkfpphCJRRrw/S/_HF24872-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Mgmt7Dx",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/2/Lxc5H56Cjz4cjpCdBDSHbRSMSM4FDwqDFV3HTTXXj/S/_HF25817-Edit-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/2/KKLZbXfr73KPCzVLR5zJbQbfqxMrv4KXzZmjkzf2w/M/_HF25817-Edit-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/2/LgJrT7zKtWS5FNx7VhbQjGhSLMkg7zG33tpp5zfxx/L/_HF25817-Edit-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/2/M2Wzspw4SMt5VM2tt5MzgrJmmk2L7MhTcQXmTn2gH/XL/_HF25817-Edit-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Mgmt7Dx/2/Lxc5H56Cjz4cjpCdBDSHbRSMSM4FDwqDFV3HTTXXj/S/_HF25817-Edit-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-qkcWxLr",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/0/Lvv29d6cbVg4DCVSns54hJNW7wTzWMQ72L5gJHRWm/S/_HF28530-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/0/K6sLtShFmmgzgVbBPF93Rb9dqgqbDDFf8cKtqFqvh/M/_HF28530-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/0/LC2sFrPKsRhgctkgJRvCJwTr5R3xX7XTSc3Ztwp69/L/_HF28530-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/0/Lzg6QrpLwq9fwFTnh7bg7FxGcXXpM6xZq5HwnFPdr/XL/_HF28530-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qkcWxLr/0/Lvv29d6cbVg4DCVSns54hJNW7wTzWMQ72L5gJHRWm/S/_HF28530-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-9BJr2pc",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/KpHxLqk4NSxf9mTVQSpM5xXT9vCF334L7c4GPcPJw/S/_HF28398-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/Mck9hqbr37XKJpMqK4PjLTkzRtp9RvCZWB3xC4Tdq/M/_HF28398-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/L5GbRcd4cR6kf2WZFvDhTWh7JGJXXzGSjpfDr4Fhp/L/_HF28398-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/NfTmRXtxwbk2HnSM9Rjkzn7dxqpGFNQDcG8pfFNq8/XL/_HF28398-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/KpHxLqk4NSxf9mTVQSpM5xXT9vCF334L7c4GPcPJw/S/_HF28398-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-V6hWQms",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/0/KQH49JMnHj3n6zhThjQTb2mjS6cKsHMxW7zCMM4wx/S/_HF28106-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/0/Lb86K3NjmxP7zRvw3MDPB5MCLf98tp66NtCTbmw9g/M/_HF28106-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/0/K6g4vcHQn4Kk9Xm4ZrtmnQbDb7frP4bsVmHrqbq4t/L/_HF28106-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/0/M6vgfmzFv7w94msJZmGkwZ5gJPVRbXm9xncF7T6sV/XL/_HF28106-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-V6hWQms/0/KQH49JMnHj3n6zhThjQTb2mjS6cKsHMxW7zCMM4wx/S/_HF28106-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-JVgpDGC",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/1/LzChVSSMKD6FbfcvQtqctzPXmHDTm5DHPxfvZq8cF/S/_WHO1617-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/1/MKnjChFMPTGF63RrFHPr38f7K47WHp9x5cwpkk5nX/M/_WHO1617-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/1/M5qJgbm4bxF8DPhvKJSwhw3MQTkBzT53RRMxTgC6M/L/_WHO1617-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/1/KvxCvzpTMMBXV9h6n3MGhhMthbGdDSdCVbsLwqwCD/XL/_WHO1617-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JVgpDGC/1/LzChVSSMKD6FbfcvQtqctzPXmHDTm5DHPxfvZq8cF/S/_WHO1617-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-f6ktZZ4",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/0/KZBD7dHWQdP7spSVWW6TVcbJXC5j3dc4X2sHBt7Wq/S/_HF29988-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/0/MR2fddrrmg8Hz7TkjRfkvh4Lv88jD5ZgfQbzkhkLH/M/_HF29988-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/0/K9h8TmS24n6794rWGDJZNKnxsDQpS6N5gLKPRngQg/L/_HF29988-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/0/LMjfswMjjfhttN5nXtWdJPLTG2PzjS4Sj6hzGnJNJ/XL/_HF29988-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-f6ktZZ4/0/KZBD7dHWQdP7spSVWW6TVcbJXC5j3dc4X2sHBt7Wq/S/_HF29988-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Lbd9fRD",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/1/L2XZ6QsZngrrDFwsjFQDCvTtMgD6F6Bpvnb2sGd28/S/_HF20152-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/1/LBWMpdMjDWN4RzgSh8wBmHN8W4nWGLn2trhZbVMPx/M/_HF20152-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/1/MPdksmwmJBCzm8T7MZCNcxjBDHN7HZk2WcJ56nHS3/L/_HF20152-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/1/LL58q3mDG7GSZCvRtRKwFkHnjcDCmxSCmn5PDsZdn/XL/_HF20152-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lbd9fRD/1/L2XZ6QsZngrrDFwsjFQDCvTtMgD6F6Bpvnb2sGd28/S/_HF20152-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-CGgQbpL",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/Lq4BzBtb3BzDkBr3bcdxsPL6HdvRvFgjfCbdPC7zC/S/_WHO1617-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/Lb44ZPBj6z4ntFxLZLgJ9bBZrzDZM84D6Qdf9Gc67/M/_WHO1617-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/MSTftTf6V8C29gQnBQ3ZVfW69tGCpGNJP6mXGxwwd/L/_WHO1617-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/L9VXDrDHJN72BcbnDNVFPH3x5LfDrZ8MFFpvvJ7R4/XL/_WHO1617-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/Lq4BzBtb3BzDkBr3bcdxsPL6HdvRvFgjfCbdPC7zC/S/_WHO1617-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-RSJ5xX8",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/LH5g4jqdfpLH9B7bwP6pR5t9tXBw5xPNmcfqKfcmB/S/_WHO1424-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/LL826zrMczbCzGhmXCp6cLj9P5sbXP5X9bndfLsbP/M/_WHO1424-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/NC4rkXjX2sGpH5B3V8HB2fZZwnFSqMZp9MNmD6Vvh/L/_WHO1424-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/NKTHNVsL5b8FDk4wfmKRHtQzQHg759j6r5bb5LfLt/XL/_WHO1424-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/LH5g4jqdfpLH9B7bwP6pR5t9tXBw5xPNmcfqKfcmB/S/_WHO1424-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-MbtLmTk",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/1/MFxbHqnw5mpprn42DXLVCVLZm5JcKK7WB6MPHZGQS/S/_WHO1384-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/1/LW79M9DjWxBZ5FzQWkzM88cG5w29cBZ4nr68jtMCQ/M/_WHO1384-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/1/LFNkcBkX8Zp4q5XZDKvnDK6sgPLZxjJ93RcG6b369/L/_WHO1384-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/1/NLGBD6Xtbr8wRb5Bf75Px9QjG8HBKRbmfTtbBq5DN/XL/_WHO1384-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MbtLmTk/1/MFxbHqnw5mpprn42DXLVCVLZm5JcKK7WB6MPHZGQS/S/_WHO1384-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-ckkf2x2",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/L5bFtf2Mxn5GrFHXhPSgDJC2fwjvLj2qwTwjMb65L/S/_WHO1316-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/LN4SCTdFFjk5Fbzqsv2CqSX5m7Js4Nz9xDqd4374W/M/_WHO1316-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/LjMwx6xcjpzDBJdkcJjhJB3CvwTdVR9kfqgzxkr7H/L/_WHO1316-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/NBHGhs9LccCfK2t7b6QDfMxsrxChdMZ8MjFnthhRC/XL/_WHO1316-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/L5bFtf2Mxn5GrFHXhPSgDJC2fwjvLj2qwTwjMb65L/S/_WHO1316-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-r4vtqRZ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/1/KVxDHKHRz9JmhrVSbWbT4FxcGPGrx4WNrwgp7zxC2/S/_HF26279-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/1/KdWCgZkdDxSD5FGxdF6fxVFjhf8RT34VZ3NKtK5zh/M/_HF26279-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/1/LfxR3gTg997D2fmtdQ77rpn7KnPBKv4MHkRbggCCG/L/_HF26279-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/1/Nffxp5Vvq6KmFZcxH3MMKj2bFPQ7bTBghBtDrpZZm/XL/_HF26279-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-r4vtqRZ/1/KVxDHKHRz9JmhrVSbWbT4FxcGPGrx4WNrwgp7zxC2/S/_HF26279-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-MgfHLmJ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/1/NMJHgLBhsFz6t9R9KhwvZt2phdBVSq9qc78mBwRMm/S/_HF26097-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/1/NCVtT2kGNHPzsWH6dLskXv4pt3Wvkk7dxjBwP9LF2/M/_HF26097-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/1/MJhHPbKNdBVBQQQXZ9XMGgq76SNwk2wJFVvWkQcR9/L/_HF26097-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/1/Mb6HNJQTtVjj3stZTnrQbm8C2ckzWn6K4XBKpx2vz/XL/_HF26097-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-MgfHLmJ/1/NMJHgLBhsFz6t9R9KhwvZt2phdBVSq9qc78mBwRMm/S/_HF26097-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-v8JKwBT",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/2/LzwJNvXcQ2bmHKnp4MmBgkPbQG9cbSHdWL3QWpndK/S/_HF26080-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/2/LTSD8S53kPS6qGgRM3QqRgZzNQmRMXjNH4PgGqXJc/M/_HF26080-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/2/MCTPS49qpmDHJbqMCnzHLkstCj4R4GhF2bdvLBcz7/L/_HF26080-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/2/KwNDZN7wWjzJQv4VS8zsFcVdtc5zVxzLJ2Lp4kWmr/XL/_HF26080-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-v8JKwBT/2/LzwJNvXcQ2bmHKnp4MmBgkPbQG9cbSHdWL3QWpndK/S/_HF26080-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-WBJ3qRg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/0/LkjLmmrLmpbwVcKqtjNg8D3vH8zr3hZHcxJxCFChJ/S/_WHO0776-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/0/KH4HFxr57CKPTjqJXMP52CvKtsBvf3NnXF8ZRXzj9/M/_WHO0776-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/0/LW6pNDXZtcszkNkHbDBqtgNzFRsPMvkZG384vNhNx/L/_WHO0776-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/0/NTJHqJHqZd4GFqmShWjRwfwRhZVB2Jkzxv5QFq3Kn/XL/_WHO0776-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WBJ3qRg/0/LkjLmmrLmpbwVcKqtjNg8D3vH8zr3hZHcxJxCFChJ/S/_WHO0776-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-3x9Q8Zp",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/0/MSTXd5tLdHdnpM43NLR4Jf8ZJJk8VBkKfDp9ndpKP/S/_HF23330-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/0/LDdQ2L2n8cgpg76gtq68MStXTtmkKm6M5WcFNN7Qr/M/_HF23330-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/0/M7W6jgXsXghhjm85fPrQh2bKfPXLD8tKdcqJCSBdt/L/_HF23330-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/0/MWtcwftPvhhjcRMzpvwXL9pVH4drnvS3hqDkRHNj6/XL/_HF23330-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-3x9Q8Zp/0/MSTXd5tLdHdnpM43NLR4Jf8ZJJk8VBkKfDp9ndpKP/S/_HF23330-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-sfHM7JG",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/NGhN5Cp8KRsgD8K5RgwBRmBG7G7BSQxdwV3jt8pSm/S/_HF27078-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/KW2J5sRkRKc6H2Sdf2zPwjQmdkBJp33rztmpXLrDH/M/_HF27078-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/KckTRG33GFQsF8LX6Gr26LvTsnZ5kZWhGnbKkT8JB/L/_HF27078-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/Kc7BGjwmcsRvdWjsf6VhWtjbKvbskrRkbL6LSWRMp/XL/_HF27078-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/NGhN5Cp8KRsgD8K5RgwBRmBG7G7BSQxdwV3jt8pSm/S/_HF27078-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-rkvTsCG",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/MssPzcdBFSqSNzQ8sP96R79dnGvNNqbgsG39v7QdT/S/_HF26679-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/Lzwd5XQTtvxGTqMGQ3xW9CbPkWMPf4CGkcGg9qrfR/M/_HF26679-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/MrLzQGHJHx3NM5nr8xmrhCbfH5bbSKnmGqPLP3vXS/L/_HF26679-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/K2nR7s9cRbRNtKsfV7bLdvG7Ld46FGn3X6H7LBHMK/XL/_HF26679-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/MssPzcdBFSqSNzQ8sP96R79dnGvNNqbgsG39v7QdT/S/_HF26679-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-gdmkLfh",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/KNT8MFqBvf99vJknhZR7fH3BNrmfCH3vLx9cGKMjp/S/_HF26564-Edit-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/MwTqzMkr6Pk5VdFHqHjMV2z3j8vmzJGkPz4LzBBPM/M/_HF26564-Edit-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/MxVGnHjvMNpJWNk52HJf89Fs9cTKcn9xn89JRVvnC/L/_HF26564-Edit-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/LZng5hHmrS472Dvn8GqFfqfG82zTTXbLjvjXLKG9g/XL/_HF26564-Edit-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/KNT8MFqBvf99vJknhZR7fH3BNrmfCH3vLx9cGKMjp/S/_HF26564-Edit-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-qbqVg6X",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/2/MVt7sfSXx2DjPNF5GHWsbrZQ7X897pMNsR8zjhZqp/S/_HF25962-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/2/KZgGzHRS6mJL6JvZTshjtRBRkhGL5mZcTcqLmHWZ9/M/_HF25962-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/2/KG3mPFxjpfPTd4k7n8HcZ7GKv4mJG8thdHTMRssZD/L/_HF25962-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/2/KPHPr6MVkM33X78HMczXgGB9F8kchWCFGTj3wjMQV/XL/_HF25962-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qbqVg6X/2/MVt7sfSXx2DjPNF5GHWsbrZQ7X897pMNsR8zjhZqp/S/_HF25962-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-M3fXnkq",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/MdGbBRcpmBVMcPczBr7nVqsjk58tJPVpZXNdQV6Ct/S/_WHO1071-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/KP4q63QBnvxJqWxK47fGvbnNMV5vtkjd8B7vN37qX/M/_WHO1071-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/Kv59w2rmr9RrdJtj2FxPxrRF3vVFzRnNjpxM6BqCV/L/_WHO1071-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/K6q7NdQnVHCPZzz7ZvLnRK7TNRN6mLq9C28sbwgc4/XL/_WHO1071-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/MdGbBRcpmBVMcPczBr7nVqsjk58tJPVpZXNdQV6Ct/S/_WHO1071-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-mKKzXgK",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/0/L865nszHM4HRcfFvRsp6PTfHFNT8m9cL2rRSzLjnT/S/_WHO1803-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/0/L2pctH6B2ZdKJGhM4KJwH5tcFqWV74c45RqdfVCms/M/_WHO1803-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/0/Mq9zJgN8pDh7XgB8zvMcWHfFPGFQWGVTBDPpM3zPW/L/_WHO1803-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/0/LDMxnf5H7LHb5cNVrkP29JjpCtzTBg5GBZSc4B5L9/XL/_WHO1803-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-mKKzXgK/0/L865nszHM4HRcfFvRsp6PTfHFNT8m9cL2rRSzLjnT/S/_WHO1803-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-qVp6kFw",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/0/K2XNrtMvXtcJhjSz7Snvm5N9mk2rQxPxnmh9f3mZp/S/_HF24420-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/0/NMMg3LcKQnDpsVn6dvTBkDcf8G5TDwg4TW3WjcGWw/M/_HF24420-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/0/KZ6HNM2PRwFftVkfZR6vHMhc5VsXGH7Kqq79kLh9C/L/_HF24420-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/0/MVjGWJfrsDVxjhBHGPXKrHgf999kHJQb79wDgPj8P/XL/_HF24420-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qVp6kFw/0/K2XNrtMvXtcJhjSz7Snvm5N9mk2rQxPxnmh9f3mZp/S/_HF24420-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-RmsxHdG",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/LG3bHTF6rQ8vF5HD9PnqvVrGMRh36MTNWZNg8Q74H/S/_WHO2454-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/Lhv3rWPf2vH2qbbnj9m9mbfxGkfcK5WghWNbwzHzX/M/_WHO2454-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/LDLj9k3HsK7tpB455x2FSbTCCcTDF9RDDxQ3L7FBZ/L/_WHO2454-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/K539tx3NdMJPSwB5Hc3x3Zt3QdLCwFcMjtgX9VJxp/XL/_WHO2454-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/LG3bHTF6rQ8vF5HD9PnqvVrGMRh36MTNWZNg8Q74H/S/_WHO2454-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-PdXB57m",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/KGLf2Bbx6PLszTxqRwF4Q2j5FP4dkXthn2NS3Ssr2/S/_HF24351-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/KzRMTzkztKtd3KXB9sBq2Zzrh64QQsDrpzxMvdH3w/M/_HF24351-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/MWtsdWq7DTtzr4P7wCHckrSjbL2vZXWSPNLH8zgZP/L/_HF24351-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/M5Z5RhvL9cjzv96hh5fCj2QGVgHTNmMrSn59SrZc4/XL/_HF24351-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/KGLf2Bbx6PLszTxqRwF4Q2j5FP4dkXthn2NS3Ssr2/S/_HF24351-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-WqfdZgm",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/K8rxccZtNT4NKpXC9FjD3V9FpJk4mk5WHvHCbjpcb/S/_WHO1580-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/KgFhFmcZnSSZ7G5rm789tvDS6zjxcVbD9VxjfzKr6/M/_WHO1580-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/M7bwThwRhFzj4cQ4tRMfsgwS3Jvd2BcpPXc5QXMXL/L/_WHO1580-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/M3GXVpTXwj4LNJ8KF828sdXK2WdFjtFvH8SvPtpFJ/XL/_WHO1580-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/K8rxccZtNT4NKpXC9FjD3V9FpJk4mk5WHvHCbjpcb/S/_WHO1580-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-qrgr2Sr",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/Ks5WHTLk2NtRbRh9WcH4jwMCtDjXZt9VKFjRRQLX9/S/_WHO1849-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/MVMzQZmPhMcGqrccS95rHw767RXGrRtb44TkjKRb9/M/_WHO1849-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/LML96fsPv5cPDBH3kjqhrbssMjQpKzfDjRXFfCxNT/L/_WHO1849-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/Khgs8R6cGKhVKjW5G7rdqzmnmx5MXwcVc8PCNPczk/XL/_WHO1849-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/Ks5WHTLk2NtRbRh9WcH4jwMCtDjXZt9VKFjRRQLX9/S/_WHO1849-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Hh389tf",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/0/LcJJMpbgHvVV7rjHMgnN7mwr9HGthTNV8k6B48SHX/S/_WHO1977-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/0/KRVK9gKFbqHqChcRHnN59qzKqkvVL8vZfj2c5tQgk/M/_WHO1977-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/0/NLr96NGsPjNLK5CxqqsWZ7GzJKWxNB4xW2HxCBQNs/L/_WHO1977-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/0/MC3JmKNtMQFP9NHR7dsHXg3TwmQ2Cc7kLzWHDcV6F/XL/_WHO1977-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Hh389tf/0/LcJJMpbgHvVV7rjHMgnN7mwr9HGthTNV8k6B48SHX/S/_WHO1977-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-nCx27XD",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/MbFDLTKhpRZgjcCfb6wCdd4S2DXLhqNZLKdgkKq8k/S/_WHO1200-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/NjB9TfJSwPPh9XdW9LxCJhsfdPLnVbKHLqSXRxz8p/M/_WHO1200-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/LDmDP7m96f5B54cDZCZRnDkdLLWKcwn9qdfvVBcnx/L/_WHO1200-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/NHTDFgvkkZqbB8LXPPwcNCHrSb8F9PmrV4KBVMcBs/XL/_WHO1200-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/MbFDLTKhpRZgjcCfb6wCdd4S2DXLhqNZLKdgkKq8k/S/_WHO1200-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-tt5Cp24",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/MTz8CcdQMdRkDDhpZD8p4tcLjMh57vjMjj2d7gv8K/S/_HF25036-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/NRqwdptf57NpLQN7SR46KDGLCVLqrLLd5FG6T4xPp/M/_HF25036-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/L4fKmzKXDwj2SKmFxSMvC2Jjkg85KpsjHQ9cwLmxT/L/_HF25036-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/Lp8zQVzkvQVqJQkVkFQ4G5JJbs78XhXVWvBsGRwNm/XL/_HF25036-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/MTz8CcdQMdRkDDhpZD8p4tcLjMh57vjMjj2d7gv8K/S/_HF25036-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-87mwd9t",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/NRgWS32LqJSCXJTGm8kpVFhtvH5rjQP2PJZqPSMNw/S/_WHO2047-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/Mgt84b6rDjMGvrbN5ftS2CJ93MPs8x6Vs5jwDPXBt/M/_WHO2047-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/NNCrcgjxdkMtrbqwxcWQqLnDTfxFwNw4rBrCqDDpM/L/_WHO2047-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/MwNVxP4GnJhzpzCLGzBbskLjcNkvRw77SvLHFwmnS/XL/_WHO2047-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/NRgWS32LqJSCXJTGm8kpVFhtvH5rjQP2PJZqPSMNw/S/_WHO2047-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-5fjB6Xt",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/1/MDf8prgg6kBW3S9BKWk4nD7pqmvxfQwj9mhPGWDBp/S/_WHO4312-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/1/NQkDQDsWgXtXQvz3bfcRv4mvskQL9ZvMCJ684M5t9/M/_WHO4312-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/1/NJMS2qtJrqJLqnBCdcBCNXgtdSHJSRjLnmvnZksHg/L/_WHO4312-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/1/MK6cVqmmGVfPLwGF4DZnzngZp4mgLnJ7TP7QxVD5h/XL/_WHO4312-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5fjB6Xt/1/MDf8prgg6kBW3S9BKWk4nD7pqmvxfQwj9mhPGWDBp/S/_WHO4312-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-WgjwjVs",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/NPDLWxRK4X72H85kvPJhNjmcVR7xSPcbXzLf5Hdp3/S/_WHO4137-Edit-Edit-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/NXgxx8582r3x6cHKJNfFTnsLnZtfj8HgWJhBXq8BC/M/_WHO4137-Edit-Edit-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/KsNq65hfG4FDChkRjxTSpqrSff4wHkMxSSwVJRSrB/L/_WHO4137-Edit-Edit-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/LKrJM2MMRBQKXZ2ZC5fLbBBt8kFvn8Cfxb4j3pD4h/XL/_WHO4137-Edit-Edit-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/NPDLWxRK4X72H85kvPJhNjmcVR7xSPcbXzLf5Hdp3/S/_WHO4137-Edit-Edit-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-H5RR9Fs",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/NdVS7NSJ2cqrVj25dDttHFsxKBTCVdtgW4qBt69HL/S/_WHO3964-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/LrVWJhwcjkbBmnWdgwXBfwvsbw8LM5TVjMpWXr3vS/M/_WHO3964-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/KXzjJqxBvPzvcHVSCMMDB9Q2S4tKzT4qvF9KgSXCb/L/_WHO3964-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/KdtbCgwdJbGNrmFgVMTML5P2FpZk2xrNGKmQd9K2T/XL/_WHO3964-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/NdVS7NSJ2cqrVj25dDttHFsxKBTCVdtgW4qBt69HL/S/_WHO3964-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-X96mCPq",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/3/NR6S6tLvGCxWCK2pcSbjS3fZpw5QKVCTBNMppMVVs/S/_WHO3067-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/3/KxsFxLNK3xcdbBzjzk9rDSN5qzKgXZgbq2vk9fzRN/M/_WHO3067-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/3/K6NfJXNX8mmTjVHT2krqTwqBbXHNJ773JcZVH5kCR/L/_WHO3067-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/3/LqRzv3cMGPnzHbL8XMvGw2p5vNvhGdT4Kd55bGRJD/XL/_WHO3067-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-X96mCPq/3/NR6S6tLvGCxWCK2pcSbjS3fZpw5QKVCTBNMppMVVs/S/_WHO3067-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-pG9NjFW",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/LbF6PKGWHCzXS4QdMfWzppqgcvj8hJPPPf4bRXNq6/S/_WHO2969-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/KKq3qjXspfSrfW5PhSZ6kN2D2HbzXVWVJmLV8TTsk/M/_WHO2969-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/KVtSm48bkMCkBRgKnGg4ThSxQzVsGJfHHkX6Bv8ZP/L/_WHO2969-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/Ktjh4ng3s3frgfG4dJBCmcHF3tW72jbCtp2qDhpmx/XL/_WHO2969-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/LbF6PKGWHCzXS4QdMfWzppqgcvj8hJPPPf4bRXNq6/S/_WHO2969-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-k4B5f5g",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/3/LH278xJWpvPGDHk9hfGgFDmLmKTzbSGtQX5Xgp5ph/S/_WHO2960-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/3/KXQSdkBJWVqWJHRJHcMW5bSTf6QW27nTHSZV5fkPk/M/_WHO2960-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/3/MbKpMpPfgRtsPfRDXhP2LMDW4cv9RJxFbLr9jPp4m/L/_WHO2960-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/3/NZF86JVXWWV6zPVQjTsmTCDTQgKKjKpvwP8zVLmJ4/XL/_WHO2960-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-k4B5f5g/3/LH278xJWpvPGDHk9hfGgFDmLmKTzbSGtQX5Xgp5ph/S/_WHO2960-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-zPPCs4s",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/Lv7rc9MMrBHp4TSbRmvwJNMGd675sKcfvt6LRDsPc/S/_WHO2790-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/M4r6CLCgMgPwvwWjHsvMbkgd2bKWrHbGBxszG67Nq/M/_WHO2790-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/MQGXkggFZDQsX6DcTKxxNr7cFZGjfxjsDXkDG58f6/L/_WHO2790-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/MDzm9Lz25BpJkTjGdKXQRt54H35RHN66fKhRQnSzF/XL/_WHO2790-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/Lv7rc9MMrBHp4TSbRmvwJNMGd675sKcfvt6LRDsPc/S/_WHO2790-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-NGJtWC2",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/LZ5QTPf6LTc7sxTMzrDMDfC8DQCbf3FPLTN88zHp4/S/_WHO4729-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/LnJD6p5pHRbVcCMWhGKmV3SxSKcxbsKnGb2K7wZD7/M/_WHO4729-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/LKxnjwPS45pT3fmrCQFj7gQ3CF9hV7wD95hLHKzw2/L/_WHO4729-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/MDckW4ZqNTk2NJL6H6cZhmm9fwjWzPr3T8wtLBNpX/XL/_WHO4729-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/LZ5QTPf6LTc7sxTMzrDMDfC8DQCbf3FPLTN88zHp4/S/_WHO4729-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-CdPF4Wx",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/3/MdkR2WHPNRbFjVmvmzqDNFdszNwx3GmfGQQFMZHVT/S/_WHO4729-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/3/KP3N7g78SQkvgPBxjShFnQpGs2qGxr69fvV29SRjW/M/_WHO4729-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/3/MZRS959JfdV4LMWdcfJVnZQDSknbF69Ngt7MtCMhK/L/_WHO4729-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/3/KwZjNVTLbrrgnpKD6pvxhCsmL9htJxjzTvvFrxJMX/XL/_WHO4729-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CdPF4Wx/3/MdkR2WHPNRbFjVmvmzqDNFdszNwx3GmfGQQFMZHVT/S/_WHO4729-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-GPGwrks",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/MZWD5pJhsbPwRzjzbsMnWW8JjnQ7hF4246tbg8sKt/S/_WHO4704-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/Kgc49c585JdJKqtmQHDhQMKqvqHbHhdQNbp2jvgbm/M/_WHO4704-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/MsR9WxqKWG6MrpbBp6XKXTnZfFkG8zqGQtBqGHXnt/L/_WHO4704-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/NX2fqfk6DG66t5Jm5TVjsh5SngFXKkFMvckVTD2Hr/XL/_WHO4704-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/MZWD5pJhsbPwRzjzbsMnWW8JjnQ7hF4246tbg8sKt/S/_WHO4704-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-HBFJHND",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/KHS3jDVzvVRf6qBZm4LmLPXddvpmTdphj5VdV95jM/S/_WHO4693-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/KW8th8SJs5pgKF9Nzdvrd4dBZNzSPVJz7GmBLbk2C/M/_WHO4693-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/KZqg38zPz64qpZMGmv7fsZHbRs8j4p4ggqnDtfCtg/L/_WHO4693-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/Lc9cGLbxdFSNVZD5TmzRwJ43pCThJdMXR8BpG2DL2/XL/_WHO4693-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/KHS3jDVzvVRf6qBZm4LmLPXddvpmTdphj5VdV95jM/S/_WHO4693-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-9BbQphG",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/NMtpv78sMDnpCB9fwFNXsh54dVXDhDJF8KtVV2s8S/S/_HF28558-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/NhwZ5qDHRTcPmsznr5rcXHHLMtLS53qcKJRTmB5R7/M/_HF28558-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/NWvtN8mxVfMJ6Vz8WTHCD6XRxK5Gdz5BR7xRTbN2g/L/_HF28558-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/KvD3GmcngszsnP4ZBqBKpQtwLdq39J6pzPHCNdQDc/XL/_HF28558-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/NMtpv78sMDnpCB9fwFNXsh54dVXDhDJF8KtVV2s8S/S/_HF28558-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-Qz68CtR",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/K955G2jgKHcQLttXdSG2v7K5GNspXSz4HShQj8855/S/_HF25792-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/Ndrq8DB7rXJhs6jgbfCrwrWJCH2rnsf2z9vTsZspv/M/_HF25792-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/MNDGgms8FvgX7gMfHPr74Dzpx3qjLB3ZdJDMZdhft/L/_HF25792-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/LCGp6fjKFvTjZDr3KSBRmNQ34LTXwm6gGdfCpfbgp/XL/_HF25792-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/K955G2jgKHcQLttXdSG2v7K5GNspXSz4HShQj8855/S/_HF25792-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
+    "id": "i-7XF2NrG",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/4/NfKKZmPsmF6MwsczCV7WbmHLRm5V8HHVTXXXkMqz6/S/_WHO2852-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/4/NKJKR5QTXjbJmjc7F6B7XKzZT7pHqLLWWkV6NWmnf/M/_WHO2852-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/4/MGcxXxxppzhFSNz5D5kfm9GTg2KbfPmbgkvD9Bzjk/L/_WHO2852-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/4/M4PQZC8RVdV4PWC56kgNJ3c9p8QfLdGB5Wjvzj9n2/XL/_WHO2852-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-7XF2NrG/4/NfKKZmPsmF6MwsczCV7WbmHLRm5V8HHVTXXXkMqz6/S/_WHO2852-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    ]
+  },
+  {
     "id": "i-mqQxwNn",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-mqQxwNn/0/Kwqqv4rb62p4JxjTpgWgfPWGWDFHhFsW3LRBHPznL/S/_HF23312-1246-S.jpg",
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-mqQxwNn/0/KTcXjGsf2sNKjwZrhJCG75DdcFRTZ4KhwtjW9MJG7/L/_HF23312-1246-L.jpg",
@@ -58601,6 +65881,708 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-vmMfszQ/0/L/_HF22771-1628-2-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-vmMfszQ/0/XL/_HF22771-1628-2-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-vmMfszQ/0/S/_HF22771-1628-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-kKcx52H",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/MPJgFjsP8DfkqMRcch82QfKqxKZzCgcDh9LkhWq8r/S/_HF20313-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/L9pLCC3m6LDpmrcrxZkJgs37LQfFhLqfRFTntJQDs/M/_HF20313-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/MqRnH643F9P92D45pCRT2bnPnVPWDj44WH7nQDj5q/L/_HF20313-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/NJJDXFxkr4DzgbmCt4NkNCsMZT8CRXBbc6nC3PDch/XL/_HF20313-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kKcx52H/4/MPJgFjsP8DfkqMRcch82QfKqxKZzCgcDh9LkhWq8r/S/_HF20313-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-7Z2rczf",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/KkmX8dVVZr89xvG69vMjcmjkvLZRNx3sdJHx9f8N5/S/_HF27908-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/Mj57bPmzrXCHTRC64PNwKKdtXzDMX39vQjNxzW2Qr/M/_HF27908-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/KdKdmWQK2h7cwFrM4pD73KcPcnDC2mtBhgc3QXZgZ/L/_HF27908-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/Kfxdcxzz9p8zDcqSMsCW82gpbT6gB89Tj9hD7sBgR/XL/_HF27908-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7Z2rczf/0/KkmX8dVVZr89xvG69vMjcmjkvLZRNx3sdJHx9f8N5/S/_HF27908-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-vDwX3B8",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/M7HktsFzv4k6G8K3VtSCg4GZRj7FPKkCQNJhdRB2j/S/_WHO3758-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/LpXtsgnVRMPh8LjRDq6fxtN7W8jZfsQsFDVpZBJq7/M/_WHO3758-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/KtVLdS68kcnfnqf9cLxbrwhGNrqd9rXbDFDK9P732/L/_WHO3758-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/MLTBpQMzFPK8jKmtpNwsbVnkW4phdT4P2tHBqhgDX/XL/_WHO3758-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/M7HktsFzv4k6G8K3VtSCg4GZRj7FPKkCQNJhdRB2j/S/_WHO3758-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-4NBJjDX",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/L3pBnCh2w53ggqRfqMvB9g9vczbRj4NMqXnPQJNWN/S/_HF27468-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/KhNHgHWcw4ZXzsfXDTRLv8wz8PsHfnT5RndJpPZpv/M/_HF27468-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/L6WjKbLbfXgBhSwF6XzRCtMr8hgTSKHhzDQX7c4HX/L/_HF27468-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/Kpp5qKh6pw5XSZFjhzR7KWpDmD9ZLZXGXsKtRDnQM/XL/_HF27468-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4NBJjDX/0/L3pBnCh2w53ggqRfqMvB9g9vczbRj4NMqXnPQJNWN/S/_HF27468-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-5csGp2n",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/MchVF5nD48TFBmJsT939n9fdLBkv9SmbMDLsGkcK8/S/_HF26044-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/KwBNmfLMZRN68NnNk5Jcp4ccdmcm2pwjsFp2xxJ7x/M/_HF26044-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/KJNpCB8x3hRgKfqDKDmNzcSnV8DQtrdCNGrSdRCrP/L/_HF26044-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/NQBbvPwJfsjBsPcDFtQBnhmQtRTxL6LHTCWrk8j7f/XL/_HF26044-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/MchVF5nD48TFBmJsT939n9fdLBkv9SmbMDLsGkcK8/S/_HF26044-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-wG2H7zm",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/K7TFb62RH7f3JknmGqSjH6GspmLGLRVgTpzGFwdw5/S/_HF25771-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/MDSnBS5KhK3NtFmJ98nQvFhWhsDsJhjv2Bzkfbn8X/M/_HF25771-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/KRC8KwswLxnVvhD9p5sPtQkGk5x6nNHdjfKpHQ8Xv/L/_HF25771-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/L58B6fVH9Cf2NZfLqVvj2rbVmLjMJMhmRNvGwd3hh/XL/_HF25771-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wG2H7zm/0/K7TFb62RH7f3JknmGqSjH6GspmLGLRVgTpzGFwdw5/S/_HF25771-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-j3RgBNG",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/LZsQTCVGhMkNRkcMGZr47GK5skxrxZBdgsXW34P3L/S/_HF28700-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/McNB9VhxPVGRTNp8nt6L98ZWRmmh22wQcz9JCxnWb/M/_HF28700-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/Mg9BWvJStSvr27knbMMVfhGFtvzdX3zGdBcKXnfZj/L/_HF28700-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/Kx5XB83wKZQWgGqf4L4GsXjxRnxDSjHQDMfKsD4KM/XL/_HF28700-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-j3RgBNG/0/LZsQTCVGhMkNRkcMGZr47GK5skxrxZBdgsXW34P3L/S/_HF28700-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-9xnQbpJ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/MvLVxmDT45Tf88TctbssNxbVnpvHvBLzddLjWBpQk/S/_HF26605-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/Mbz7RnHbwftmpPHXPVdHWh3FskzdLzt4pgdRSBStf/M/_HF26605-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/KK2c9zgnPb2tVQmzmBNJmBFJ6xXXdGkTSzL4VhWgm/L/_HF26605-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/MXZftQdp5GvP2j3wL4RLsTp5F5qHKwg5QP3XmFKPW/XL/_HF26605-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/MvLVxmDT45Tf88TctbssNxbVnpvHvBLzddLjWBpQk/S/_HF26605-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-wvg9ZKg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/LbPCqF4zdB53Dqcrt2VKbm8Cd9LsVphkzrg4DHG4d/S/_WHO2933-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/NCSghWgz7QnXBpfQBxbfq2JJtX8X2372xFgz7m8Ft/M/_WHO2933-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/NWtQkN6hT3QFgC7LvKDjR8mBqP36ZPjgW8Krm5g2D/L/_WHO2933-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/LXfmzx9ffzVrm2GbPfXXM8vXDsXqGBCHmfTc6pnd5/XL/_WHO2933-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/LbPCqF4zdB53Dqcrt2VKbm8Cd9LsVphkzrg4DHG4d/S/_WHO2933-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-KfBpfF6",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/LSdK6dCp4LtHHp8c3K3StGGgbNP5cGBKrfC6wzKDb/S/_WHO3802-Edit-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/K5TpccDdmChB5xQFqL9VsdpQNxgxg79hMhzdjPk2S/M/_WHO3802-Edit-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/MMWjF6nPTPkNrNqzqGzT8gNnXXtH9ngNWThz25fp4/L/_WHO3802-Edit-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/MJq3nbKPfcZf95RVPWzfDjNZggS35LxrD5MX6ZjtT/XL/_WHO3802-Edit-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/LSdK6dCp4LtHHp8c3K3StGGgbNP5cGBKrfC6wzKDb/S/_WHO3802-Edit-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-SbND2kk",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/NCnpQr9pdTZPGJ2Pw5CBvqDgg6Ptz2J6GbJxsmL2W/S/_WHO2327-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/MkXmDKT84NjZzzBQxtZBWRrHc5b73Bb9h7TZZg6z3/M/_WHO2327-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/M93RzxLMgGbgFKJ5cQr53QMmxBF2jNQbPFgLzspHD/L/_WHO2327-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/LNHsWLgDMRK78z7cGCLpCfVXzrnWTmdk7t47bk74f/XL/_WHO2327-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/NCnpQr9pdTZPGJ2Pw5CBvqDgg6Ptz2J6GbJxsmL2W/S/_WHO2327-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-b94MfwV",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/NJ5CvkFcSndzqrwrd4bBgrM3jkHBcBcQXSQ6NFpHv/S/_HF27227-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/LCbmvzGnrXM3H8JcdhPFzcvsvkgs9bcgchq8SPWc2/M/_HF27227-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/MPtv6ZcFbrz79Chn2vXxfJFjbwBQ89k24PDzgjB39/L/_HF27227-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/L7VbT538bt7xHs3h4jgKFFmXh5RjRCzqvqfqfFwnz/XL/_HF27227-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b94MfwV/1/NJ5CvkFcSndzqrwrd4bBgrM3jkHBcBcQXSQ6NFpHv/S/_HF27227-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-Mw2qHrj",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/NTJQtSH93HFLFDC3WDhSmN2TVkv29wZb7NFWdN7Cs/S/_WHO1882-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/NC65Zt8WvJfBjKgxqwBsrLB4tsSf5vMwXj9569bHn/M/_WHO1882-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/K7Dgb69SRStKPZcHtcfXF4zvWjjM8XkGZ8Z6gLgH8/L/_WHO1882-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/Lp87hhR8d95c23bzq2GKHrtjWTD3VTbWbfJVRb4Gd/XL/_WHO1882-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Mw2qHrj/0/NTJQtSH93HFLFDC3WDhSmN2TVkv29wZb7NFWdN7Cs/S/_WHO1882-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-SWgzjbr",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/NTSLR9FLw6sqdxR43QCVf4t4X9XCd44BZHvmP52KG/S/_WHO1900-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/Lt3GK5xxVDMZsHDJ5KqVwxCtxFbb3xvLwRxg8kSDX/M/_WHO1900-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/M98BqRV9nw4QwjWBWG96XC5BhLZxG4cMcwmKmFMM3/L/_WHO1900-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/KkkQGmvPg4vbFRr85HSkg3ZLxMCHDv8C4W2bJbB6q/XL/_WHO1900-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SWgzjbr/0/NTSLR9FLw6sqdxR43QCVf4t4X9XCd44BZHvmP52KG/S/_WHO1900-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-Wf6JT6Z",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/MQKXLWVGBWGFMtcjBs48ZGfprW624vL5hwXNpg7LH/S/_WHO1774-Edit-2-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/LwTZNbtbtmGJckqR2tVhmf5CKRfxMNLRDfXLBSZnG/M/_WHO1774-Edit-2-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/KDwTBgTWCZkfnbRvcg9XCCPVsSjhqT7WCfmvZ7BZt/L/_WHO1774-Edit-2-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/NDF4MgCM5VqXjs7f6grnM7MLzXcvKbRzRtxxKJfRM/XL/_WHO1774-Edit-2-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Wf6JT6Z/1/MQKXLWVGBWGFMtcjBs48ZGfprW624vL5hwXNpg7LH/S/_WHO1774-Edit-2-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-b2ctkGC",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/KKz4DFjrB7bnNqGhm8KqpbF6LGwbXMgt5GSr7FP6x/S/_WHO0305-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/Kz75bhKGzDRcFDH6tM3dsjQbtmfLPK38tcLsvKR28/M/_WHO0305-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/MhWXtfzPpZ3LNvSZcdnccPBGq86dg2bbB48XCjxGj/L/_WHO0305-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/LCZ3NNGBg6DngMLwtpm6bxzQHj7dzkMtGg4rvqdQS/XL/_WHO0305-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-b2ctkGC/0/KKz4DFjrB7bnNqGhm8KqpbF6LGwbXMgt5GSr7FP6x/S/_WHO0305-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-NK73FJ9",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/KTM8qtKjdkBkBgRs4Q6zbNGfjwhJB8xtNv85kMsGL/S/_WHO3286-Edit-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/L8tjSJjZpXJLMxnzvFDFGJwxvDPCpcScRdzjRXhBz/M/_WHO3286-Edit-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/MJnVXztgH7J5H7cjVp2st4crGB6sJrJ6LvF78sJ3T/L/_WHO3286-Edit-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/MJw4T7bSM7LpmhHcZtBNQxhtkkXSxTcWnJj5RxRkb/XL/_WHO3286-Edit-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NK73FJ9/2/KTM8qtKjdkBkBgRs4Q6zbNGfjwhJB8xtNv85kMsGL/S/_WHO3286-Edit-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-Pz3rfmR",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/LZH5hwKzfQXhfbLhnGJLm8CtK6nFrTgPTWjRvZNp8/S/_HF29509-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/M32XBWs4jhCx6NnvqSWnJn5RRzDgnjZXkhhHLqDch/M/_HF29509-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/NNXW4Tg6qbX9rHG928GL6NJHQJdQHgVPvp2pJmBB6/L/_HF29509-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/Lf9RDv9dGDXZ72Rjhp6J6H7FXHM5nd6qkXzFjF3PP/XL/_HF29509-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Pz3rfmR/0/LZH5hwKzfQXhfbLhnGJLm8CtK6nFrTgPTWjRvZNp8/S/_HF29509-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-BRh4835",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/M8zzwLG3KGbxhpSSFvdZZcXc2nDnGr4hCTVjzNmkQ/S/_HF29626-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/LzM9WcKsxHcDbVW67M7mLzphMpFwC3qJ5bFHKwk7d/M/_HF29626-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/NBTJTZH6TnX8QCXhBRvBgfnJjVhGjTWs3qXDXtKqd/L/_HF29626-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/NB469chLX3t94ZGDR89DtjVxQfMTsL5tBTbQVJVXJ/XL/_HF29626-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BRh4835/0/M8zzwLG3KGbxhpSSFvdZZcXc2nDnGr4hCTVjzNmkQ/S/_HF29626-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-R5K27Hv",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/LmnX2LwRkLGSkrkTfZ7XKq4zKGKtVT2W8pZfZm5jW/S/_HF25162-Edit-2-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/ML2HhJpcWcDPWpjxkcvH39KzrKzNbghp2ZJ7zVrG8/M/_HF25162-Edit-2-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/LFKkh4gTtSsf5pVG5kmtS28kzW3wsvz27WGbtvdpW/L/_HF25162-Edit-2-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/MCjwMsSqS8ftzzxpzM5pK2s2PfqdNjS9NpsX5vnTT/XL/_HF25162-Edit-2-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/LmnX2LwRkLGSkrkTfZ7XKq4zKGKtVT2W8pZfZm5jW/S/_HF25162-Edit-2-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-QzcBW9G",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/K3bRzddrKVdVx5Xzzg2vX53SptK94ZjrDsPV3NKbM/S/_HF25152-Edit-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/LnzrQX4Qk46n7V32DQ3DK3XMzWRH5TgfgK29q2P2R/M/_HF25152-Edit-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/NFvKstrSPdCRHb5vBB7GCs6rjjB4vNx5cdkWnpFm4/L/_HF25152-Edit-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/NgBVXdBQTXvFdsbkxQTBhwPwWQMGgsdRFSKKHKkTJ/XL/_HF25152-Edit-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QzcBW9G/2/K3bRzddrKVdVx5Xzzg2vX53SptK94ZjrDsPV3NKbM/S/_HF25152-Edit-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-dbK9xpf",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/MN5d3N53psdRCsnXRZskd2f2xmdzD3SWz5vLCvWHd/S/_HF29786-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/L7pct8ZT9SmCxnN2SZjwTMHHJ7D8N9cSfBg4DMmHN/M/_HF29786-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/MHFJ8Q9DpjJMNvCvvSW6T2gt2JW4ggVDzxbqKcBK7/L/_HF29786-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/MR9SMngp3tWrHHFcMf3978ZRqxxzShHvjwp65mg3B/XL/_HF29786-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dbK9xpf/0/MN5d3N53psdRCsnXRZskd2f2xmdzD3SWz5vLCvWHd/S/_HF29786-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-MQfFD3X",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/NHcxKDLb9d5mRzgsQc5tH5TtZdSHCS8gK8RcTBQMW/S/_WHO0531-Edit-2-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/NDFtkv2MF2j8mPjPzsFXfJ3dVG6B4ZSSR4SNXWtrs/M/_WHO0531-Edit-2-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/NV5mWf6XqcFLLsGTcS5kLsfVCzB4CXqzW5vF75vpg/L/_WHO0531-Edit-2-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/KP8gRt2pwQR2NJ696NMDjxLwq8jpcG72vPxmP5v4t/XL/_WHO0531-Edit-2-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/NHcxKDLb9d5mRzgsQc5tH5TtZdSHCS8gK8RcTBQMW/S/_WHO0531-Edit-2-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-QjxSGFd",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/Lgw633H526VtmBkZ6WRMcNBfR6Msc7RrxfrMLZvJz/S/_WHO3677-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/K5CTzdQZnbFFGWjxt39tccxF2NHFGMDqC7MLM9MX3/M/_WHO3677-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/NJ3gqgxqpHBHcJ4dT7qrkBwhRKK4HrVmz58gcbpVh/L/_WHO3677-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/Kf3TVKwpWBJsGPWSj5km6L53GLtdTQM3cR5wm3vzK/XL/_WHO3677-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/Lgw633H526VtmBkZ6WRMcNBfR6Msc7RrxfrMLZvJz/S/_WHO3677-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-gVpntH9",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/KTHxWpwT529LJssCqJN6D7Qhjf4WH8NR5jmv263pq/S/_WHO3448-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/LJBkvRdRN9xq8kmvsz3qqZ4PcwR7NwWNdQTjpWWSM/M/_WHO3448-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/K28S4zGNgCn525tdRMx2Vzsk4M39WBtDSGzZWD24x/L/_WHO3448-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/NfqsdrB4HfZkbDnMNsCKJ2whqLhBwSGxNGm4mTTpH/XL/_WHO3448-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/KTHxWpwT529LJssCqJN6D7Qhjf4WH8NR5jmv263pq/S/_WHO3448-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-4m4P5PB",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/NJ4JBC6fnpvmfLq9LXNFV5Rnc4dwSDSZWWsSp4fCf/S/_HF28460-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/LNrP38Z4tS7MLNKdN2WpBbb3xJQ2W8VXcfzpHPLQt/M/_HF28460-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/KsVmhpr8NLb9kxJcB8WTtdS3HZGDCJSNBqCjmMrvN/L/_HF28460-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/LrTnM4k3LXBfXmKVf8SrgNfxtcVK4MCMMGhsLL6Pd/XL/_HF28460-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/NJ4JBC6fnpvmfLq9LXNFV5Rnc4dwSDSZWWsSp4fCf/S/_HF28460-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-qpFsCT6",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/LHTJxrFpX8wPHJMSQD2GCjwc4DDMQB65H8BB7kGVP/S/_HF28242-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/KdJthcTJRmnKjDGvvVBxXvD5rWQPtrBWnmCj7Vj2w/M/_HF28242-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/LPNt7RKKSQmnh4xfsDfd4MNpN9zhWC3MzPHPgTTxc/L/_HF28242-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/MBJ3SJ46SWw8LfW3hhtpmcmQ7sC9kLk8nNKzDDxhC/XL/_HF28242-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/LHTJxrFpX8wPHJMSQD2GCjwc4DDMQB65H8BB7kGVP/S/_HF28242-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-cGN4m2x",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/NJZvkNW2PrMGWfswWKXbS8PLJkCMCVWPLF7fPCnrG/S/_HF27205-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/NXkp95tqSdbThZHSfZhcMRCWgjXfpJ37crTGV6kWC/M/_HF27205-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/KWhPVRfr57CnxmKT3hXVwRBVVRD2Xp7nZrGRp7QSX/L/_HF27205-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/KQhtkzkwfGr4Sk8gw2thJZFsHv2W5C5gTX8g4jQT9/XL/_HF27205-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cGN4m2x/0/NJZvkNW2PrMGWfswWKXbS8PLJkCMCVWPLF7fPCnrG/S/_HF27205-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-c8KvSxs",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/KHqtZzPtW8TjVw5SfGgWzfKHMTJcRBMGLFVzkxVX3/S/_HF27209-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/K3W32LCzFLfrgJmJ3CxRb6k3q5QpWc8XWFz8tWW7J/M/_HF27209-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/McVdwx7SgGWWPDGZ2C4nvCXt7chQb7KM2452mNHjB/L/_HF27209-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/Kgpvxnm7n78Hn5ZJxMBr5SxHLbh3BBwQsLhDQWVSM/XL/_HF27209-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-c8KvSxs/3/KHqtZzPtW8TjVw5SfGgWzfKHMTJcRBMGLFVzkxVX3/S/_HF27209-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-nTkWVjB",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/Mgg2F9GLt5cHdCSBVbqFMzcnKwFMVnbRhSZShVHLN/S/_HF27197-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/KkWGVkjptTqm5TCPr3nszTDBJTdxwpmJjf6KffQCN/M/_HF27197-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/MQZZnfNVTgRJmvNCZHN748gbTMjtR7cHwLnM9tLzj/L/_HF27197-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/Kzz8R2hqt5kJT3n4g7GV9m8CCq3CsjPZgZH4vcncx/XL/_HF27197-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/Mgg2F9GLt5cHdCSBVbqFMzcnKwFMVnbRhSZShVHLN/S/_HF27197-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-htQtDrk",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/K2DZ5ssF2dPtnHPWFzsdcL8FR55FFNcPS9RqqL5Mc/S/_WHO6737-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/MgZDVMWXvgJ88KWFkjHCqSQdhHZFRGS2MZh97kdnC/M/_WHO6737-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/Ngm3S5cJ85qjM6k3mJp7M6vGCN6LwBMGNb8B3Mt58/L/_WHO6737-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/Lb2pq3pWDRkGh4dVqLT9NvB7s2t34sb9VRMwBZv75/XL/_WHO6737-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/K2DZ5ssF2dPtnHPWFzsdcL8FR55FFNcPS9RqqL5Mc/S/_WHO6737-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-nDVf27H",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/KKx2H3qdNZz2LRF9z9hdGZG3T7DgRPLF4RnKgLRvj/S/_HF21956-Edit-Edit-3-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/NhT7vz22PV2qVptMfkgPntqTFV9qZXJZsvq8Z37Nb/M/_HF21956-Edit-Edit-3-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/LwnJcJXZmwPRmgXh8kQcpgwpnJTrjp7QsFvZ6XL4b/L/_HF21956-Edit-Edit-3-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/LZjsvfNjkPWG3JkjVKtKx5TZ4xVFSHSpC295zJxQF/XL/_HF21956-Edit-Edit-3-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nDVf27H/0/KKx2H3qdNZz2LRF9z9hdGZG3T7DgRPLF4RnKgLRvj/S/_HF21956-Edit-Edit-3-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-nzJgHZH",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/Kxz7zRwftJh8mQ3gJKkWfkKtsqM35ShnqZ8TMSxqJ/S/_WHO1449-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/MjD6Db2Pt8X7QF5JqGNGJV9C2dgtL39GMdqsqp5wW/M/_WHO1449-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/LmZtGDLszNXvPRkFHnGVXgWnhWhJ7Bfpm4TQB2P9G/L/_WHO1449-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/MJWksLQ6KXcBndT7s9ccVKGtdK6ZnfPh6wjpsTWgX/XL/_WHO1449-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-nzJgHZH/0/Kxz7zRwftJh8mQ3gJKkWfkKtsqM35ShnqZ8TMSxqJ/S/_WHO1449-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-HRVmWkS",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/L3x3KG4XPvchQQQBwsKNb5sKTkrgBw737JGkGLjDP/S/_HF20500-Edit-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/NGd7dHDmj7sZvrfq4j5V5xZRcJm4MZ99D6FF4Rz2C/M/_HF20500-Edit-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/KvdmXKHcZmHGHTPtZs7Ffqrsz53bR5kScLKHpVnNg/L/_HF20500-Edit-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/KKbcfNCxFMQVW5DKnt5cGXqBwfwPcTtr85SHqMqBh/XL/_HF20500-Edit-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-HRVmWkS/0/L3x3KG4XPvchQQQBwsKNb5sKTkrgBw737JGkGLjDP/S/_HF20500-Edit-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-tN2bchq",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/MZsw93bHXwW7Qg2Bp9q8xrMfcPV2rsJ2gf6WwtrQS/S/_HF20207-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/NPhvdhKvrg8xM8VbxDkcVsQm9xvXJ6WhVrQdfstcX/M/_HF20207-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/KKPP6zSmc35bw8KQLWzKbrGQKkLCL6ZcgcxXHb533/L/_HF20207-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/MjK9Z63xJw4qzcRdggVRr6Lf26qc5tDXPHtqSfL9b/XL/_HF20207-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/MZsw93bHXwW7Qg2Bp9q8xrMfcPV2rsJ2gf6WwtrQS/S/_HF20207-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-StGvkhK",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/LPzr2TNb7zMq8ZsThPPKPbtn5BBqtkmWDHKLzBFGW/S/_HF20811-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/MSmCmrXHD8RtPtrwbcvHkRttnX3SxCwn5bCwn6VBR/M/_HF20811-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/M7KXCHCHqfSJ5sqx2TCLWNZfr7wH6vrs868SfztqL/L/_HF20811-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/LgkbPsbCPvVgjnz89rxdRmXrBwz6Qh7SJ3swWm7FL/XL/_HF20811-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/LPzr2TNb7zMq8ZsThPPKPbtn5BBqtkmWDHKLzBFGW/S/_HF20811-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-p8t3Jrv",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/LP42R6zDMzZzX6bHfsKjNWNqkbWmc6nZ9PWdJ2PVS/S/_WHO0676-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/Lg6JvfxJbhGtj26h2wT6KMvFw4FxGrxGnxWRKWGkP/M/_WHO0676-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/MBrV5CtSb69kPkpmd8LJT9TjnM2KZSqz6xjj5ZTC3/L/_WHO0676-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/LkWpwhR3dF7NvCmVGHt3HFX9tfG8wP5XjZjcRGC52/XL/_WHO0676-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-p8t3Jrv/0/LP42R6zDMzZzX6bHfsKjNWNqkbWmc6nZ9PWdJ2PVS/S/_WHO0676-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-7LQJtqD",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/LMzBCJBBxhst8p2NcqLVzpHt7FbPxwWgm5XTSSjJq/S/_HF20935-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/KPM4Q9QMJN2vjWwrGMCrZX7ftTRqXzH3MSbGQLwLq/M/_HF20935-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/L6QnrqPWj3J8PKG4KnM5ckFLTBHqxQJsqh5ZqC8NR/L/_HF20935-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/KSbVnkDRTJTFB4DWxFzD9kLSXpt9DVJzFvX2Tc2Kk/XL/_HF20935-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-7LQJtqD/1/LMzBCJBBxhst8p2NcqLVzpHt7FbPxwWgm5XTSSjJq/S/_HF20935-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-zhz33Wx",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/Nb2C8cMrK99v83PqKLqkTTRfL7LgvzWzjSMsmGLLd/S/_HF22123-Edit-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/LPJMWjhmpFmwXpJQngKnTS8kTvWZjJ7X4CQgJtnSK/M/_HF22123-Edit-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/LdzSj9CTmH8WD7KXRFbLCRqDsq6Nj54M2FMdhFW99/L/_HF22123-Edit-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/L4QSvQT3LHhphJZ9jKpbwZTZvfbkJ4BMNzCw38rwJ/XL/_HF22123-Edit-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/Nb2C8cMrK99v83PqKLqkTTRfL7LgvzWzjSMsmGLLd/S/_HF22123-Edit-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-bmR6Cq9",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/LfjhBqX4vnVwSgHPjpvp4Qzbhp896dSQQqzFCjm95/S/_HF22077-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/NDWCpCdZT9KhRZ3NM8Gm2V5F3Tps2xFDMhHWMcG8N/M/_HF22077-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/Knnh3dNZrXTZSpB6qQ6gLfQsNm2BF93zFrn5zv2qJ/L/_HF22077-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/KmWtgWqSmzQfJLVC8pVWVVRkCHmLNpvrfRkFXrmj3/XL/_HF22077-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/LfjhBqX4vnVwSgHPjpvp4Qzbhp896dSQQqzFCjm95/S/_HF22077-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-zCk6kBX",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/McW7Vvs5vhsFbCwJqTw6CQf7HNfKbMcswHh9fR5wC/S/_HF21751-Edit-Edit-4-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/K3pjnNkSXdfXtr2zV5mbprs7Fs6z2dXBZFFWtskGr/M/_HF21751-Edit-Edit-4-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/MRGDgzVqzBGMLrb6CwQChTTDctd8JzKVdFvrgg265/L/_HF21751-Edit-Edit-4-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/LmjMGNZJTzmvP5wfSHXRz8QJbnQLv8TL4bGbLnb8b/XL/_HF21751-Edit-Edit-4-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zCk6kBX/0/McW7Vvs5vhsFbCwJqTw6CQf7HNfKbMcswHh9fR5wC/S/_HF21751-Edit-Edit-4-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-J5t9JbH",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/MKnwbVq34MVh9sZsMh3bkG26WgVF2j6gHzC5RMTdb/S/_HF21261-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/LWqkTdQMThQDFBLHtBNkfnJ4xD9R86vgpJ8CDgr98/M/_HF21261-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/LwvCMK56ShCz5wdbwdCmJ723w4hFvpBCJRnNsHwd9/L/_HF21261-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/MfxDnJ9vHw38XC5BmQ6SxdwwG3D4hqwnDbLkv7c5L/XL/_HF21261-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/MKnwbVq34MVh9sZsMh3bkG26WgVF2j6gHzC5RMTdb/S/_HF21261-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-XMNrMRs",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/Mx4rcmRqX6WcXnkmRSQcWds9g3ndzh7gfshR8rtdT/S/_HF26346-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/LjrjshLchLbqKH36jRFTvRvnJdjWcnvfdQFQ57wMN/M/_HF26346-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/LCNQhbDXs6SSsfW7WtHBX8mFMx4ssR7DfVCK753gF/L/_HF26346-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/NbSxcLGrzcwffT7Vc3dv9zPvjfznQQj2ZvvVt4JZ6/XL/_HF26346-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/Mx4rcmRqX6WcXnkmRSQcWds9g3ndzh7gfshR8rtdT/S/_HF26346-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-fCtJFdX",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/LMfhWPTPkRFrv8dS3GB6xfBkBt5j9TBLgHK4VcfKh/S/_HF28106-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/KdVgvTmZFRCVBPkRNsttGJ9j9ggXLRxFpDWrXRDcb/M/_HF28106-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/L9vmVKLrSq2FjKSmwGkCHhSJzWCbMg2kpVH6s53vk/L/_HF28106-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/KQfXszZ2JbSCfxrxHLRxq7xC3bHjNpksBtG7fTrrs/XL/_HF28106-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-fCtJFdX/0/LMfhWPTPkRFrv8dS3GB6xfBkBt5j9TBLgHK4VcfKh/S/_HF28106-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-pPwW7Tm",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/MNZ8TpfqrTj8XZZLj5Gvs3FwZkHGwTBfv9SqFqqRJ/S/_HF28320-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/NKWXVHPqMprr2xdqKjGSNpF9X6qP2MhhJRfFt7L4b/M/_HF28320-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/KxpbkVJR439qxdL6Q3btSTtwNW2wqwsT3D4sTX969/L/_HF28320-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/NW5h3bns2h4492T9vmZT276bjhzDfvXFFtHPZ4KhX/XL/_HF28320-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/MNZ8TpfqrTj8XZZLj5Gvs3FwZkHGwTBfv9SqFqqRJ/S/_HF28320-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-KdgTXhF",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/LnXjNWGbWqNGB2Bj7vh9wLtKfD5cSW7sCq3R3ZnzT/S/_WHO1384-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/KP5dXhkW7djVS4NGPK6Zw3CxmPXRGVxwDgBZVGgPR/M/_WHO1384-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MwBQMFRPJnRKHHGKxHhcKZBxBMRvw23HmLHP8VzBM/L/_WHO1384-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/MqtNdfvfcspDs8hqGgGR7WVLBDSckpMrnNRJZCqJG/XL/_WHO1384-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-KdgTXhF/0/LnXjNWGbWqNGB2Bj7vh9wLtKfD5cSW7sCq3R3ZnzT/S/_WHO1384-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-kmQBbfs",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/KxKb53L7VDGShFBnKFV532mcSrLcpVZhR8XhqLknL/S/_WHO1316-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/LjnX6G3Dr9G9b8tcPGQMQQpN6HTM6qKnQFF5JFWVf/M/_WHO1316-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/MKngcvkvHWBBfrjk7hms4xCxs8fMn3GrRXMmV7mNL/L/_WHO1316-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/NFcw7rgdVkzNwV2k4pFgCpcMRXHhLNDWg2K94rMTt/XL/_WHO1316-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kmQBbfs/1/KxKb53L7VDGShFBnKFV532mcSrLcpVZhR8XhqLknL/S/_WHO1316-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-qK9fkwj",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/MPGcW4qSbWj5QWfKG4BdqGpjdBfnr2gXFmSz92Bf6/S/_WHO0776-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/NBGR7495v6Tgst37TFkqCXhWbVhRtK9G4CZFnVw2z/M/_WHO0776-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/Mp9b9wn9ZHGZw6dhZj3C8CCLn3DM5HsqkqFH2Wgbn/L/_WHO0776-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/MHRSdCzNw5hs7Qv8K6jgRt6Xvfbh8cRhDSLWbRXKt/XL/_WHO0776-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qK9fkwj/0/MPGcW4qSbWj5QWfKG4BdqGpjdBfnr2gXFmSz92Bf6/S/_WHO0776-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-6hk4gXz",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/KPQ86NB7L8FF4czKkQcNLXqmw9MN6W533RjsvF74p/S/_HF22385-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/KwNQWQ35448bcc8WM2zm5cQfZF2TN35tf2n8rfmDR/M/_HF22385-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/LJ6tvjJH9BFzgf2qJk8z94bHQTwgQT8vBXD2Xmc7r/L/_HF22385-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/K3pz9KXSQZsBZxgbLRTJGNRV32mwNxDJGmpz5Xhnx/XL/_HF22385-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6hk4gXz/0/KPQ86NB7L8FF4czKkQcNLXqmw9MN6W533RjsvF74p/S/_HF22385-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-gn2RzqJ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/LHgdzcmSsTBBGgm2rQwjmw3gM9dH9Zbh8xbfn48vQ/S/_HF21485-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/KkCFsdNrv4sd8gDhLDTRmnvQgbdFCN2bKNJrXZ2sK/M/_HF21485-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/KXqGRqBW2JpnFRnHJ675XJ8MdFXX2nR9m45MLgr3C/L/_HF21485-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/K42fD6ZQNjkj559B3LrBK3SD5Q7QnNjDCWs5jR8qx/XL/_HF21485-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gn2RzqJ/0/LHgdzcmSsTBBGgm2rQwjmw3gM9dH9Zbh8xbfn48vQ/S/_HF21485-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-8DsWgJq",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NHKnn4S3w7GzsMSvJMrN4FRrSNgJtsX67XQ8kJ9ZL/S/_HF26564-Edit-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/Mt3NhCgm5K62DjDPhSN2S6Tf9nhJWCDRnSJxthc65/M/_HF26564-Edit-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NXfd9Rw94PWHPzrB6HPwBLhngLxrNHsb782p8HvfW/L/_HF26564-Edit-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NhMVLMdfz3qCSRCRHwQbjpTGprs4RnBDxwKPRvCSr/XL/_HF26564-Edit-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8DsWgJq/0/NHKnn4S3w7GzsMSvJMrN4FRrSNgJtsX67XQ8kJ9ZL/S/_HF26564-Edit-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-5QrNNHt",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/NDQjH24p97J727c4rsjxK2GvX8q9n6N6rSdfpFmF2/S/_HF24988-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/KSp3S7tqHZpk5zGZ4t32nbkrTTWLG8PbwLzFnQPrF/M/_HF24988-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/MvQ3mWXR3Ggnsb8GbkFpJQ4QKzjkzLr7bQT3m4TZP/L/_HF24988-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/MDvBft3pSjMJ79mGsw28Xbg7zngzHJj4ZMVJFCXSB/XL/_HF24988-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/NDQjH24p97J727c4rsjxK2GvX8q9n6N6rSdfpFmF2/S/_HF24988-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-LtrNcdT",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/NGf8DtMLn74ZjJZzVGGg666VwhN8vcn7LsLxgjVQM/S/_HF24420-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/MGBq44bjHVQrznFL9r24tQfBwVT9fFfpk48zcN2hP/M/_HF24420-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/LLGspcmR8gX8fL7gBCdDkshn5RQ4Jz32Gt64Mcqz8/L/_HF24420-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/MK3bbsWRDkXbMvkfnN5MxcG8XwJHfLcFqjCqvmzk7/XL/_HF24420-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-LtrNcdT/0/NGf8DtMLn74ZjJZzVGGg666VwhN8vcn7LsLxgjVQM/S/_HF24420-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+    ]
+  },
+  {
+    "id": "i-jhHLhDj",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/KGScctCvjBH5DbB777ZrTvHT8Gh3Hwh2WCrTKq8Bd/S/_WHO2969-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/LSCLZ5Fb6BJ4jV7ggpGBqvGzrbkzmW4k5tQ69DbCr/M/_WHO2969-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/Kjc7WQpBbMMhHG8HXTrTbQWfdRrJK3CDFzW97pq6H/L/_WHO2969-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/MtTQG4gKSMn8MtPWCCxB4M9ZrrPz9FFnbGJpGBt7r/XL/_WHO2969-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/KGScctCvjBH5DbB777ZrTvHT8Gh3Hwh2WCrTKq8Bd/S/_WHO2969-Edit-S.jpg",
     "rating": 4,
     "visibility": "show",
     "galleries": [
@@ -61468,6 +69450,1098 @@ export const allImages        = [
     ]
   },
   {
+    "id": "i-5SK7RDF",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/LQZ8G76qzGZdjntz5ccsZV4g2HwBNnXpXt8nS54fH/S/_HF20143-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/KJLCbCDb4QhT2Xk69svsgk9GK7Wfnb8zb5dcG2LMH/M/_HF20143-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/KnWjmdkTtkTMhz65vX9tqbpkM5B8SHQNfzsb8mQkr/L/_HF20143-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/KVz5mv6nTkvKzKCQR7JxFTGNNgdVZfrmQQg4Fbj9P/XL/_HF20143-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/LQZ8G76qzGZdjntz5ccsZV4g2HwBNnXpXt8nS54fH/S/_HF20143-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-fHHC5b7",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/MdFMBC4wxZNxBCbX6stXkCzmk6xCTGpRDGGPWRb4S/S/_WHO3924-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/MvxW4bsPp889mwHtWq4qkp7ppSKjbTkS4GB9s7Sn6/M/_WHO3924-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/LLDbxQb7RtMcNZcn86fNNwx8PxccZsxhKCnrNQ4sP/L/_WHO3924-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/KRBNMtqSWv42XzKbxmRGCC936hb99s6rTdsbfn4J4/XL/_WHO3924-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/MdFMBC4wxZNxBCbX6stXkCzmk6xCTGpRDGGPWRb4S/S/_WHO3924-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-jfcqxFP",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-jfcqxFP/0/KdXRgJxpzqwP5SJq5BZZxNLVC7G5nWzmMQcLx8cn2/S/_HF25005-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-jfcqxFP/0/Lbh3z2xrRq3XL6BXsvBcGvBrD8466jgGbWfBHtRQQ/M/_HF25005-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-jfcqxFP/0/KpNKfVpLgXPZ3QtnqG5zJNVMr9Bz8sZpTrdv9pbhB/L/_HF25005-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-jfcqxFP/0/KmK6fjF2mTxkvVNqWvxMVzVtmcFB898p3wNBWmf3S/XL/_HF25005-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-jfcqxFP/0/KdXRgJxpzqwP5SJq5BZZxNLVC7G5nWzmMQcLx8cn2/S/_HF25005-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-74QNFqc",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/NGkX6TZSHWgDnMpLB5hxLMXd3F8SMFfPxc82pkBbw/S/_HF26605-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/KnBnL4XmBW6JKSXK7gcW57kjNsbjP7WhKJJD4dH6m/M/_HF26605-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/MhVFkgC8Dc6NPzKSwwH87MS35ZQS9jGTZhQN3w7CC/L/_HF26605-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/LLLhWcvDfdnnkF5jLnvbDBfsLmShPZGP347pbqvKg/XL/_HF26605-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/NGkX6TZSHWgDnMpLB5hxLMXd3F8SMFfPxc82pkBbw/S/_HF26605-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-49n73fN",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/KT79pQfSvS37CnPpJdVg6TPwFxHH6dtPg6GZQ4vX9/S/_HF27295-Edit-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/NV3kHq9djvkLZmHCZsgSWG8bZZQqXtTQq7mfW6bMH/M/_HF27295-Edit-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/LWcVWCpHsNLhhDhXVRqWPGNM7N9hDt2GCHQGNTSVx/L/_HF27295-Edit-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/Mph38FFdVCgxKQXJ7N66dWSBGXCMJV4TSj3PdzVbq/XL/_HF27295-Edit-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/KT79pQfSvS37CnPpJdVg6TPwFxHH6dtPg6GZQ4vX9/S/_HF27295-Edit-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-cMx8dwr",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/NRNRZVcktcXhk4Xq5HQkd7kZ26PzdDX5KCTLVs32S/S/_WHO2933-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/K2RHGR5V9WbRtkPwTJNqkHTddrS9hfz6GBpzG4DSk/M/_WHO2933-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/MHXgHgXNhqwwJnCr3LMGDNG8LJ82JwsKhjvB5qgZc/L/_WHO2933-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/MC5zmzqSgWwntfRsKSxQJj4dX8BdL93WNrPvDGjdm/XL/_WHO2933-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/NRNRZVcktcXhk4Xq5HQkd7kZ26PzdDX5KCTLVs32S/S/_WHO2933-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-gx44F9F",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/LkscBtNv7GdP3tgC7mVp6NbQ2Sxzv8rDTqsPTCPFf/S/_WHO2088-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/ND9JjQJfHDqPtTMR3VqjWqk7mWpq3knzwdxxjN4xN/M/_WHO2088-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/KVdhfPSsBp9dNgMKLrjM5TNdkN7wzqFcjMrB7Rwc2/L/_WHO2088-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/Kf8T9HHwFHSHVhDzwJKdFhH2Nr3BbD46sCpmjxvzc/XL/_WHO2088-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/LkscBtNv7GdP3tgC7mVp6NbQ2Sxzv8rDTqsPTCPFf/S/_WHO2088-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-Kg4HCtT",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kg4HCtT/0/NHQV5VxzJWHjpzR6RqBFf8rN6RvDdbn74HJ3SbqDn/S/_WHO2060-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kg4HCtT/0/MHXSpBckL4xwmf7t4s4CcpTww737qHT7TnsfBzQ8r/M/_WHO2060-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kg4HCtT/0/Mw6J5NQ33PdDhQZfNXhQzrSkrHX7GRrvB6CZBFgtH/L/_WHO2060-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kg4HCtT/0/KTdfCN6vrTdfxn4rq7wtNWWD29QDDbM48LkCKP7s6/XL/_WHO2060-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Kg4HCtT/0/NHQV5VxzJWHjpzR6RqBFf8rN6RvDdbn74HJ3SbqDn/S/_WHO2060-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-f5dsHNq",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/LTMXGGgscx5wfjm9d8V5sVFjH3T58FkGFq6fJLDjm/S/_WHO3330-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/KmcWqcGVjTN6fnQQCTPTp3g7Qvtgn99R3gRfxpr7m/M/_WHO3330-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/MRm8BM4sNzwnW4bddR5Fd6WHB6KSzV2q7QfG8B8cr/L/_WHO3330-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/KsBwCcsHJwFwPCWvVCPh6FZRGBKSrBrCrJRHVL5Js/XL/_WHO3330-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/LTMXGGgscx5wfjm9d8V5sVFjH3T58FkGFq6fJLDjm/S/_WHO3330-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-QQSmgZx",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QQSmgZx/1/KG87mvZ6PqJP2gwqD4qRFqdkQg3SGTxTNmGDKzFsK/S/_WHO2448-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QQSmgZx/1/M94JPQZXqSSc7J8fh8LJfdbtqkCCGDtN7xFz5CDx3/M/_WHO2448-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QQSmgZx/1/LcsKb5zbvFZxLDbNQbJZwTvVRvTPpm9ZJ787BNLVf/L/_WHO2448-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QQSmgZx/1/Njm7QmT9kGnGXFRPd3zZqGjrz5GFSjjRFLwrKLTfT/XL/_WHO2448-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QQSmgZx/1/KG87mvZ6PqJP2gwqD4qRFqdkQg3SGTxTNmGDKzFsK/S/_WHO2448-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-LZWqqWP",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LZWqqWP/0/LqnDdSPGgXHMhHzMctcQzv96jt9kRz6zqsj9q2Ngw/S/_WHO1889-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LZWqqWP/0/NCV2dzdS4JrV3Wx4GkxTc7KVHSf6HG5CbjwpKBgxX/M/_WHO1889-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LZWqqWP/0/NHjwL7LrP3RKHGwvvXWgRmTFbCnv2X4VgS93Mv2Db/L/_WHO1889-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LZWqqWP/0/NbTJgVPbtKGb82n5JLBZpNm6s2bSbQqdvKzGW26Vj/XL/_WHO1889-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LZWqqWP/0/LqnDdSPGgXHMhHzMctcQzv96jt9kRz6zqsj9q2Ngw/S/_WHO1889-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-CzgNDds",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CzgNDds/1/M2bCrKLSwTBKW5XCDJ7pLMB55j8Lhg7jr5XJFDffB/S/_HF26879-Edit-2-b-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CzgNDds/1/LTtvx7fnGDgCkqzGsPZb5QjqZsZ8wcDNM5Vr7fVLK/M/_HF26879-Edit-2-b-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CzgNDds/1/LNkJC9M4BmHpBt5R4CcwLPBfQ3mf7v6JbsVq2V7Lp/L/_HF26879-Edit-2-b-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CzgNDds/1/MTtZG69LV2H4b6pxVkhvh4kgt4c8kFng2Xx3wfc26/XL/_HF26879-Edit-2-b-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CzgNDds/1/M2bCrKLSwTBKW5XCDJ7pLMB55j8Lhg7jr5XJFDffB/S/_HF26879-Edit-2-b-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-7dwkDgT",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7dwkDgT/0/NKSMCzxsDCFpjddpRzWnrzdRF3BM4LJN46Jj7CCsH/S/_HF25548-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7dwkDgT/0/NLfpDDCZmSmqg6GkjfKRMjc7qrqvBS4cssnfNccp6/M/_HF25548-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7dwkDgT/0/NZ25M5HGHZWqbBnmR49TKjBd5fnD9477Gns9wMvZC/L/_HF25548-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7dwkDgT/0/M7QQTmT9MfTD9dfN95VBVDjFRVLx8Hx5QkSPFBXPB/XL/_HF25548-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-7dwkDgT/0/NKSMCzxsDCFpjddpRzWnrzdRF3BM4LJN46Jj7CCsH/S/_HF25548-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-3Hq2CMD",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-3Hq2CMD/0/NdzjxPrMfBWwxm4dgNxHh29G8zzWjRLNwMPq5bCcQ/S/_WHO1882-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-3Hq2CMD/0/MtfpvC74xkfqXCGGL3z6SDQkrm9LDXsddnF8sfRqz/M/_WHO1882-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-3Hq2CMD/0/NN45wCmpJ498Sp24cHdP7rn8ccRHsJv5nJmJ5ZJmc/L/_WHO1882-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-3Hq2CMD/0/KvpPrGbftGjVF53MvJqzbLVV4hNVCPCqBqFB7fSkt/XL/_WHO1882-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-3Hq2CMD/0/NdzjxPrMfBWwxm4dgNxHh29G8zzWjRLNwMPq5bCcQ/S/_WHO1882-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-r992mSD",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-r992mSD/1/K4BpzkntPBKj9z7CJQQ9mWKNS6f46k4zJXB2QVRnh/S/_WHO1900-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-r992mSD/1/MhGL9N2CbcvXgmdKdg6GKjT5wcJvnRtsswqcpzBCq/M/_WHO1900-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-r992mSD/1/MGvpP7dw49rKD5cpb8HkNxHQJ7q5mqKKzw24jgxZR/L/_WHO1900-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-r992mSD/1/KNTtgSdsxFKFMRxKCJBKTf2rf9SDB6zHt5RqW2D4V/XL/_WHO1900-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-r992mSD/1/K4BpzkntPBKj9z7CJQQ9mWKNS6f46k4zJXB2QVRnh/S/_WHO1900-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-KpcJwCN",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/NRF2wVMMckdHPwHkvN49GMZLWLbR5XG8rDgWFqnhW/S/_WHO0116-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/MVBr826bsSM34qw5wtQ5rLFqQC4SJMcncTzgP29Xd/M/_WHO0116-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/KwxJ8mJCbQ6rDKHd8mbbkXvNvSKpnKDPMSwzq92pH/L/_WHO0116-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/KTgf6GXRMPdjXsv4z6zmFpzgCRK3Td4Xrj5jpZMB8/XL/_WHO0116-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/NRF2wVMMckdHPwHkvN49GMZLWLbR5XG8rDgWFqnhW/S/_WHO0116-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-GF8K2NQ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GF8K2NQ/2/MFhH8b3cGkft3BXB4gM4B7gxFFLD7KnCwk5WgJ9nw/S/_HF20010-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GF8K2NQ/2/LDGpT2DRnWLqwMNxfvv49sPZNRB97X2vqcHZ2mBCM/M/_HF20010-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GF8K2NQ/2/KH3Tw769pDjGQLkvk8H3S9rCVjhFc5VPgDnj6KL7K/L/_HF20010-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GF8K2NQ/2/KxLn92ckx8DbsWwtxBHR769V6xp7pC9WQgtfJGk77/XL/_HF20010-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GF8K2NQ/2/MFhH8b3cGkft3BXB4gM4B7gxFFLD7KnCwk5WgJ9nw/S/_HF20010-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-VhKPJF8",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/KTf7KztnVQQkF8fhpG6ZDHfGwZ3G65bv87J5W4RR8/S/_HF29915-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/KS9nTg4DkhzkQ7d9sWFW627H2Mc434fVZCKJtStFd/M/_HF29915-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/LSRg7sPGNF7cJQmGKKv4NMMc8TkWGwSDjhNvpwdhX/L/_HF29915-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/MvJjw8XQw86gpwPXCRr78h8bVK9fPz8B3rHQRmZZ7/XL/_HF29915-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/KTf7KztnVQQkF8fhpG6ZDHfGwZ3G65bv87J5W4RR8/S/_HF29915-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-C5Wf55X",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5Wf55X/0/MHxtWTwRMWR78xk2CVgqZLNh5Q9Df8DvmXwh6bN94/S/_HF26235-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5Wf55X/0/LqQT4Nqn8gPKr8wGVJvXbWqsfgZDWnhDkVXmkxdrt/M/_HF26235-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5Wf55X/0/MSnQj5m8bxDZ62pdJsFmjF4fxtvTtwWTJKfj58tJc/L/_HF26235-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5Wf55X/0/M4MRpSVknbNh9dL5SSRtxQ3jXQkGft3CX2RTHcB9b/XL/_HF26235-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5Wf55X/0/MHxtWTwRMWR78xk2CVgqZLNh5Q9Df8DvmXwh6bN94/S/_HF26235-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-RPrQXKL",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RPrQXKL/0/Mf3rKssMjqVSLWJFXq2pMv2tdBkmpztWx5Tw46GRZ/S/_WHO1058-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RPrQXKL/0/LNWdb5jjsJvv9vH5Sv3DGP29cLN9wqzFKzfNLXppT/M/_WHO1058-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RPrQXKL/0/LZmCwHWQbr9NtBX5JGrc3s8vNZfZqC5BndMWp2TjV/L/_WHO1058-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RPrQXKL/0/KM7XZpsBGWBwvJWXxCBJdmbntSfcBqb7TGDFxWj3C/XL/_WHO1058-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-RPrQXKL/0/Mf3rKssMjqVSLWJFXq2pMv2tdBkmpztWx5Tw46GRZ/S/_WHO1058-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-fzrsjDB",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fzrsjDB/2/K5gCC6J4L46RTHR3DQ58XNWMBsHpbBrHcGRLz7XC9/S/_HF24661-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fzrsjDB/2/LKrFBNkk4FVSh38FPTBbDvX5qZ3zcLWLsM9469KZx/M/_HF24661-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fzrsjDB/2/Lw5Wbfbbb8Dz8mMWbnQc3WC5zJgjqBHPdhcSsJpRB/L/_HF24661-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fzrsjDB/2/L2XN8DPccn25sKbJc7TnHCQ45bCfP4B5dFGvjLGCR/XL/_HF24661-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fzrsjDB/2/K5gCC6J4L46RTHR3DQ58XNWMBsHpbBrHcGRLz7XC9/S/_HF24661-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-K33zTT2",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/MS5dmM4SD9kM83wfzTCm83WVQRwS5xG5rtNLf88kd/S/_HF24824-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/NPkG6pSg64NvqGJjvKdw9q47wH95438CkgWx7tHtK/M/_HF24824-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/KrJQBc2QTRrLwtvWMHmFC5wpG9RncHF4QNSr55sWQ/L/_HF24824-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/KR2NFMSWLKtnw7MHZLLrkFJsMwQGV8LzWndKhfnqp/XL/_HF24824-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/MS5dmM4SD9kM83wfzTCm83WVQRwS5xG5rtNLf88kd/S/_HF24824-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-T6z8J3m",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/Kc5bDfZQcSf3ncxqngbkPBfk3rq22zB8Pvh8x4mnp/S/_HF25072-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/LSrTtJC2rDBQjrLHZGgGbj5bNMZ3KXsS5rrHBtVNn/M/_HF25072-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/NRNtHCg7JMRqDgv9VvmW588fV5Tmvsprt2m8kHkkK/L/_HF25072-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/L3hLc8m8XL6tg7kXLFZM2ZMvdSMR5F7WtB93HMz6N/XL/_HF25072-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/Kc5bDfZQcSf3ncxqngbkPBfk3rq22zB8Pvh8x4mnp/S/_HF25072-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-mZ8G94s",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mZ8G94s/3/MXXGV7kHvcVpqMq963BP5FRVG2WzjQkzCHk22hSTV/S/_HF25152-Edit-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mZ8G94s/3/L3zjXpV84HS363XFjxzjqfNP2XL6sMkDjq6szMcSQ/M/_HF25152-Edit-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mZ8G94s/3/Lhhw2gKvQ9fqVj82p82KMH6fFk7NkjPpbPLgnNmzn/L/_HF25152-Edit-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mZ8G94s/3/Mx767hk5jM92LGLrVDfHRNhsNQvtZkrGpZjkpPgGn/XL/_HF25152-Edit-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mZ8G94s/3/MXXGV7kHvcVpqMq963BP5FRVG2WzjQkzCHk22hSTV/S/_HF25152-Edit-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-TWPrPbv",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/MbK67tP5X6Fpwf5sDF7dzfZjJhtWmQgwznv6qqTMC/S/_HF25162-Edit-2-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/L7jRbFVBGt7dm7sks3NRFRnMf7L9fkttd9PCSMhH4/M/_HF25162-Edit-2-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/KfBsgc7VWkfCt8c3t9q5jbjBrQ5rgvgsbfMH6qSkC/L/_HF25162-Edit-2-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/MKHMhd6nBR3NTCj2gvpVbhbCZLQ3Rtf97c2zPCDsF/XL/_HF25162-Edit-2-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/MbK67tP5X6Fpwf5sDF7dzfZjJhtWmQgwznv6qqTMC/S/_HF25162-Edit-2-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-JxWgV2f",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JxWgV2f/1/KptdPpXFQbPvMC5NnmBwSzBKCwpwHWjVSbJV9wss4/S/_HF24608-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JxWgV2f/1/KWT2t32JCCqXX3TPF2ckwM5Mx7nx3f5KtXhbHSLGS/M/_HF24608-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JxWgV2f/1/MBHmkNgJVhPGJdszxqbhMqXVFQWMG2L26XmtxGCMP/L/_HF24608-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JxWgV2f/1/KsszqN4GsQ7sfZG6G95nHjsCR4KHw57bxMnjGzJQ5/XL/_HF24608-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-JxWgV2f/1/KptdPpXFQbPvMC5NnmBwSzBKCwpwHWjVSbJV9wss4/S/_HF24608-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-C5HrLkf",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/MgdZLCcSJXKSMLf6mjPWvfwhFg2TpDf5fqfvTs5sz/S/_HF28656-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/NTwqRhthnC8LgJNZtXJ5DRjvnTc3QtjkrGzqzDtVR/M/_HF28656-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/LDkvZgk6N87ZvHbLdVp3g3j6d7tVrV43fbsLjMkDQ/L/_HF28656-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/NdKNBCr7tmVkVT2k56dFwnGdkrKRjTC7QFbFpNjg5/XL/_HF28656-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/MgdZLCcSJXKSMLf6mjPWvfwhFg2TpDf5fqfvTs5sz/S/_HF28656-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-Np88MRH",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Np88MRH/1/LMZw9FBP9hg6jzGVkRZs7pBzMZxfvLvBdgfcB7PML/S/_HF29359-Edit-3-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Np88MRH/1/MdxZNfc54TM7zPtJ98Ndfx5V2RLnNjbDd5zV8ztSD/M/_HF29359-Edit-3-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Np88MRH/1/MM8HhXdZGnJvjVMfN4PM9ftbf3TjBCQdGP2Bt7ZC3/L/_HF29359-Edit-3-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Np88MRH/1/MRtw3gR69CnRKw6RJm26Mk38szZJPrGVkNkQTrwjn/XL/_HF29359-Edit-3-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Np88MRH/1/LMZw9FBP9hg6jzGVkRZs7pBzMZxfvLvBdgfcB7PML/S/_HF29359-Edit-3-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-TPNKMMJ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPNKMMJ/3/KgVx4LCKHbCd4BjSr2LXJfw5LGkNhmvhRf8skdDvC/S/_HF28726-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPNKMMJ/3/LMz4K23xhBNmFvphPvRWbLmCSSzDnd3DNpzcztS4T/M/_HF28726-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPNKMMJ/3/KMsr3v7ZCzwz3Tt8tCHXJK78J7BhThTcSJB2cbWfN/L/_HF28726-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPNKMMJ/3/L4MMXD3mrr8kDHS6TNTVZqtBXMGQQmxD29FHq74Zn/XL/_HF28726-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPNKMMJ/3/KgVx4LCKHbCd4BjSr2LXJfw5LGkNhmvhRf8skdDvC/S/_HF28726-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-xpz3DMq",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-xpz3DMq/0/MDNJsP9dN7jtFxRRNRZTsK3hWKZwk4GG6KwqjK7wh/S/_HF27292-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-xpz3DMq/0/NLsFNjKRbxStL8Fk4s2xg5nhjZPG596tPGvKG5JKx/M/_HF27292-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-xpz3DMq/0/Mqwd32LZ8cHDNNjfpX3Ms9dXGdMfhQ8cK4rCPjmxr/L/_HF27292-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-xpz3DMq/0/K9VzxJfTWS2rZQShkH7fDNHNNrKKwdbX4rBPXHTMc/XL/_HF27292-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-xpz3DMq/0/MDNJsP9dN7jtFxRRNRZTsK3hWKZwk4GG6KwqjK7wh/S/_HF27292-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-tRNTj7q",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/LFhn4BjQFjTL3pKDDk7p9X98n996NQZ4WTcCMH388/S/_WHO4139-Edit-2-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/LfJfM2sq2Xhq2PkkRVxfF4PzVJZgDgHnPQdrwnkZT/M/_WHO4139-Edit-2-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/LbwnwRKHVs5jGRKhbdVpjmSsNJCbgWQQKSvMX22Mk/L/_WHO4139-Edit-2-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/Kp6F27gLMsKqLwc6HW6BKjJGFsGnfQt4PLzKkZ2RH/XL/_WHO4139-Edit-2-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/LFhn4BjQFjTL3pKDDk7p9X98n996NQZ4WTcCMH388/S/_WHO4139-Edit-2-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-9bXDW8t",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/M9LT9LDwdxn4qXbDTbcrCGWhD57D6mmQ9G39P6hL4/S/_HF23461-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/KJFsx3zm3Bdc77Zfkj7PsBNsJKXsNmGbh4bNKfVDv/M/_HF23461-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/MqwKP7VtB8gnzGH4t7h57cpCF73L7mbNQzkhbVcFs/L/_HF23461-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/K4tBbfFvK7JTdWbCSNjPKnDHTHCHTQb5QSQs8ZNgs/XL/_HF23461-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/M9LT9LDwdxn4qXbDTbcrCGWhD57D6mmQ9G39P6hL4/S/_HF23461-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-ZDpsxMD",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/MmgbVMfbS4fbd65TZTWjwB2V5GpCSc3WMvgVqCbwq/S/_HF29039-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/M7BtNLGhWXSzNhmtbWMJGPJXC8Dz3Wh7v83qwTTsZ/M/_HF29039-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/KZRhMcGGSM8cv3n3RMLjsHMs96g3cGjKrjnZ8KzVg/L/_HF29039-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/MNbt3NSgrvkdFvtLdDpQBspPKsdvS4qPKghNw9kPk/XL/_HF29039-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/MmgbVMfbS4fbd65TZTWjwB2V5GpCSc3WMvgVqCbwq/S/_HF29039-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-2CL9vVL",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/Mn5gTDTXrhdxqqCw7fVRTtmH3vDNt7hBwWw26MLxd/S/_HF29032-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/NZqSFQ8Cc5JLRkxf2Mr5MQJn5Xb56n92Kf9Sphp6x/M/_HF29032-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/NDcw5rQ7pFmBvQP3gkzHv4BNpf2nqnjBtjKNvh2tF/L/_HF29032-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/NZGMDZHf5s7s45mPhnkP2J6g8mzCKgqF2DqLV7HfZ/XL/_HF29032-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/Mn5gTDTXrhdxqqCw7fVRTtmH3vDNt7hBwWw26MLxd/S/_HF29032-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-qN3R6n3",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/MrFSWr3QW3cxPHjsbqxjWJrq3ZmMTKxWL26XLVgJV/S/_WHO1800-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/MfDHsCm2LTNqCsfmZcKqmDkq26hmZMRB5PQ5bbdKc/M/_WHO1800-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/Ms9fgssfS6jgPVnGcNPRj9TKdtPLbkjbFQgcF47gk/L/_WHO1800-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/LCbxbVkWQRPHLSQRRt68wqDxHLVFd4gX7nTpxwdBz/XL/_WHO1800-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/MrFSWr3QW3cxPHjsbqxjWJrq3ZmMTKxWL26XLVgJV/S/_WHO1800-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-nrQv6QQ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/LRqv3XkgbvGhzDPxmtcPCxxW737sZm6r3tKZJK8z4/S/_HF24637-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/MB5mGpkPHGxNFVpkpvJCFB3PcKKwHRP7Bf86L5gCK/M/_HF24637-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/LrGgjSWvnTWzgq536qX8ZWSPX8XRmsFT8XdBvgwxH/L/_HF24637-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/MdxRLqkKzTGDFt53BqJD8ngjH7rqTLwzJPM46WMtf/XL/_HF24637-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/LRqv3XkgbvGhzDPxmtcPCxxW737sZm6r3tKZJK8z4/S/_HF24637-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-NGpmQGM",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/L7XtG3QPcF552X4Dc78JDK4ZpZZRzJMb7V3r8cbvh/S/_HF29900-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/NLtmXLdHPNwrTRwPfs3tbVtv9jthDT9L6gLHFgd3N/M/_HF29900-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/LqcpMqjXjZdRMNdkBDpKQMXQssSHTK2vKJmRJC8LF/L/_HF29900-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/KsjDp8GfqNqxLJQbtFqBNNZJZw2ZJSnJJZnwSQw3L/XL/_HF29900-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/L7XtG3QPcF552X4Dc78JDK4ZpZZRzJMb7V3r8cbvh/S/_HF29900-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-tGNNdWW",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tGNNdWW/0/NMr3Np5r7kG8fbQkCLZHDHTB8xGhDSQWkWwhGMvDT/S/_WHO3824-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tGNNdWW/0/K54GH9Kqnph92jmpqRDfwpk8R6RZ2rWBHjpxWPBtr/M/_WHO3824-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tGNNdWW/0/KTbfWpF6m7jVRrCtgRscMk6dH2gspDtXBWTBDmV2b/L/_WHO3824-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tGNNdWW/0/MDFbc7dqQk4CvH7MWFdbKsW5DVsLjm5DMJj48CzcZ/XL/_WHO3824-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tGNNdWW/0/NMr3Np5r7kG8fbQkCLZHDHTB8xGhDSQWkWwhGMvDT/S/_WHO3824-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-QSD8DFn",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/KqfRVpqbS2Kmkm7ZVxXCfqsnmHJTR6gNxG2Rx2mb2/S/_HF25528-Edit-Edit-Edit-3-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/NWfMs2hKTR54NgNwBXdk5vVbTjGHD3kN2BjJ8ZBxg/M/_HF25528-Edit-Edit-Edit-3-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/L97GwvFpXw3B5Q5CzzB8QHX3hcDbTPbWNR2rqqXrg/L/_HF25528-Edit-Edit-Edit-3-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/MTB52PDR8MqjfBhfrnrS3cm25r6mFmZZZ8TWGHLqh/XL/_HF25528-Edit-Edit-Edit-3-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/KqfRVpqbS2Kmkm7ZVxXCfqsnmHJTR6gNxG2Rx2mb2/S/_HF25528-Edit-Edit-Edit-3-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-9rhrBLc",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/L3T7mFKnT7BJ9FD9zs4s4bXrv8b2J7KtXD6sbbTPW/S/_HF26662-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/NFphjRHW5KH2RgzVTHzVkxttzScTcrMh2JW7pKxFQ/M/_HF26662-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/KZ3sdv2cHthfrGHzWsp6V8nQ8Sm4sKQwrQsxVKffh/L/_HF26662-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/MXt6x6X4Tdv9wwc68t652c3Tsf5M6299X2qzshzhJ/XL/_HF26662-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/L3T7mFKnT7BJ9FD9zs4s4bXrv8b2J7KtXD6sbbTPW/S/_HF26662-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-hzL3WfH",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hzL3WfH/1/NBGKSxxfhmpB896rNZXbjMvLKHTL9dxTTKVz43F7w/S/_HF27088-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hzL3WfH/1/KpvTfFq643sN8f7qJ8BSWDZkmt3hrx2hxCPWpqpdD/M/_HF27088-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hzL3WfH/1/LwbLhVrjprBhfggvH3HfCV7zm2HxXKJGmS9vfbmsK/L/_HF27088-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hzL3WfH/1/MPr4kVMH65ttRfL7Gsf5RSG6Q9VJ9Rwk7CS64Zx97/XL/_HF27088-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hzL3WfH/1/NBGKSxxfhmpB896rNZXbjMvLKHTL9dxTTKVz43F7w/S/_HF27088-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-J4WBBkT",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-J4WBBkT/1/M9pbqm6VVR3b4mck2GgtFKrhS3Ld83JJk5jZQ5GBb/S/_WHO6737-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-J4WBBkT/1/Lznfq8zNjSrZNMRJHDXt5zhnjpsJKQ37MvtMxGvdr/M/_WHO6737-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-J4WBBkT/1/KmktQ6Mk6jdTftKb9qjQRVzbCrQQkSSLmCbrLg9zV/L/_WHO6737-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-J4WBBkT/1/NQR7qmbM69Zt8bvN3xczSLmcVj5Kw7tM9mCrzp6Zv/XL/_WHO6737-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-J4WBBkT/1/M9pbqm6VVR3b4mck2GgtFKrhS3Ld83JJk5jZQ5GBb/S/_WHO6737-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-xvT3ks8",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xvT3ks8/0/LLWZwMzWms9C2qPk8TrLJ2LRGDTmwVfRz6sFkHC4m/S/_WHO4863-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xvT3ks8/0/MtdH2WXhgP8qMjz4ds9tg5jJTc8zQ83k8jJR8v6w8/M/_WHO4863-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xvT3ks8/0/LQc64j9SwD83ZDS2Qmcqm4tvmPmXJkrVWbcWjjtXr/L/_WHO4863-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xvT3ks8/0/KLRdZvv2v4pkbJGCJTfc2mhQNp6mh28w6mb6xCnCV/XL/_WHO4863-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xvT3ks8/0/LLWZwMzWms9C2qPk8TrLJ2LRGDTmwVfRz6sFkHC4m/S/_WHO4863-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-4LZwPRM",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-4LZwPRM/0/MTGTd8qKv8FFKBnRkJJwRHM59qsr3tPwCk5svVhbC/S/_WHO1449-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-4LZwPRM/0/Kkgpsvzvj4Gh7P8Q8JgqXCBfqvqBwjCF4qZ9svkVd/M/_WHO1449-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-4LZwPRM/0/KWpd6r3p4nM9TbZgLbPkr2zpkQRBBSdj4TmmL3k4J/L/_WHO1449-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-4LZwPRM/0/M7Tf5DHvZbg5vBPzf4SB7dsSQS64ppSRNDhmdxL4x/XL/_WHO1449-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-4LZwPRM/0/MTGTd8qKv8FFKBnRkJJwRHM59qsr3tPwCk5svVhbC/S/_WHO1449-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-SvMvqZg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-SvMvqZg/0/KrD7GQH4LxxnFpQ45SQrxWdSmk8wnfBx67cHxfgKV/S/_HF20829-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-SvMvqZg/0/NT5dBSn45p6zB2KnsZmFnCtJDsRsfGZkMmgX8K6Bg/M/_HF20829-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-SvMvqZg/0/NBv4ND8dgngsmZRg79gWCp2dspMHPBj9pJ3fj2c4k/L/_HF20829-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-SvMvqZg/0/MFPFLz2R2B2TwQKGW5Qk2wStWSQL4fGz2gnNSGNND/XL/_HF20829-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-SvMvqZg/0/KrD7GQH4LxxnFpQ45SQrxWdSmk8wnfBx67cHxfgKV/S/_HF20829-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-xftSz6m",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xftSz6m/0/MQ58CPswQ2L68kjxRPZpvNcdz3SwdPk8vDsC7pcBx/S/_WHO2368-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xftSz6m/0/NZK9VcfKsnWqGnH7L4T7LfG99qxRCTKD385FxcvzP/M/_WHO2368-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xftSz6m/0/LDM99kZHpvVMRR6Jr33S3wXF586tp6ws9pNdPjmnn/L/_WHO2368-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xftSz6m/0/K9BfbnPqMGXkFMPqQ7vDtxBXHLqGWHq3vsxrqtZFr/XL/_WHO2368-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-xftSz6m/0/MQ58CPswQ2L68kjxRPZpvNcdz3SwdPk8vDsC7pcBx/S/_WHO2368-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-83btwtJ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-83btwtJ/0/K35PhjGXBz85jp38WGJsB24pgBMpBq4mSnLv6H9DK/S/_HF20974-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-83btwtJ/0/L54RCcNLkqW4MGXVVBN8GqWC6bkrm88qbDrsG8nxR/M/_HF20974-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-83btwtJ/0/NHvKf5R9cwrjnWRjs3XFzDfcpvJ9XzgmsSsfMdMxJ/L/_HF20974-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-83btwtJ/0/Mnz2wK3GbXXPKdKmx8s4VTnzzGStD52Rr57qzH95P/XL/_HF20974-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-83btwtJ/0/K35PhjGXBz85jp38WGJsB24pgBMpBq4mSnLv6H9DK/S/_HF20974-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-Pxn5Tmc",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Pxn5Tmc/0/LTMn8NFFDgPDdfnMzjk7nkNVqt4r4FGhhbH2k2x6m/S/_HF20365-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Pxn5Tmc/0/L8G7Zr9F3wcqzWGm5p84N889PcSjv5z5Rf54ZQt5G/M/_HF20365-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Pxn5Tmc/0/Nd6sSMw35Bv3g8m4WhnkcR5L8RQKhFq6hXmQhG6Dz/L/_HF20365-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Pxn5Tmc/0/Kkn7RrD3pFzc38HPNMwZjwFkn8gT8fWHLwRVDLKm3/XL/_HF20365-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Pxn5Tmc/0/LTMn8NFFDgPDdfnMzjk7nkNVqt4r4FGhhbH2k2x6m/S/_HF20365-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-6rHLvWj",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6rHLvWj/1/KDgfzWpQbnMNG5jJVszgPMjZdtFfS7K2Fv2R8xMfs/S/_WHO0692-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6rHLvWj/1/L2TwwjRCbhS5Vtxrk5PDkqrtzZVFQkPKwXSRpRM8T/M/_WHO0692-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6rHLvWj/1/NgthvX7sxbGZ8GFgS2bK6BqJzF6nwrwmvkQLvnTX2/L/_WHO0692-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6rHLvWj/1/LFBGpbt3s3tbWm8TQFkvrkM3VdqsPLkg3Lpq8Dj5X/XL/_WHO0692-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-6rHLvWj/1/KDgfzWpQbnMNG5jJVszgPMjZdtFfS7K2Fv2R8xMfs/S/_WHO0692-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-BJSXZm2",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BJSXZm2/0/MkkDSNPVqTQ47mHhRhQVBPtxgWgrnxzRNG2Wqv3Z6/S/_WHO0657-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BJSXZm2/0/Ksmg3TMTbHffq6BTvLbvjKt6tRJVWc2bm8s6cF687/M/_WHO0657-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BJSXZm2/0/MzHgrGPTqXpbTZgJB6RSxCnvTs8LXSsdGsWBcHVVS/L/_WHO0657-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BJSXZm2/0/MBZHqvPrcSjfBknCBpnNVk2W7b4wKt96S5Jhfq4Zx/XL/_WHO0657-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BJSXZm2/0/MkkDSNPVqTQ47mHhRhQVBPtxgWgrnxzRNG2Wqv3Z6/S/_WHO0657-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-q5tPNKs",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-q5tPNKs/2/NjcrbPL3qbRw9TF5mwhL654WqzScL3pxcqpjFchdz/S/_HF29964-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-q5tPNKs/2/Lw7Mg3PzwDjGrwR8PMb3hqhxbXgm4wrRmCxLCBVTQ/M/_HF29964-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-q5tPNKs/2/MfTPLkLpQVg8k4JhGFJH9pVWH5w4FfmsWhz4SDbnd/L/_HF29964-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-q5tPNKs/2/M48524MzTNJncBVgrKBp25W3cNkSQNnLcHkqK2JDR/XL/_HF29964-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-q5tPNKs/2/NjcrbPL3qbRw9TF5mwhL654WqzScL3pxcqpjFchdz/S/_HF29964-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-tPMW8nM",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tPMW8nM/1/LPrHfvRLTQTzzgRzrb6cB2w3Fx5XvJZVZBmV4FNLq/S/_WHO0007-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tPMW8nM/1/M88z4bPsrNBVLrLbjKB7fDXdpDKgVVVQ8SrwgPSKL/M/_WHO0007-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tPMW8nM/1/KZBXsTRq3M763SC99DnhrfvBBZKHbMRg9nb8srdVQ/L/_WHO0007-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tPMW8nM/1/K2JgZxqzXXNWr52V2fcCRtk9ZzWZXdTWZdqcB7L8J/XL/_WHO0007-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tPMW8nM/1/LPrHfvRLTQTzzgRzrb6cB2w3Fx5XvJZVZBmV4FNLq/S/_WHO0007-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-8fktWwm",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-8fktWwm/0/LBBPQnc6WbB5gbnd9xBDjJxWQQdqC2jB462b7TcFc/S/_HF20971-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-8fktWwm/0/KTPwsg4ZJDf8t7CwwB5S3CgMsDgpGc22GP38c3Nfb/M/_HF20971-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-8fktWwm/0/KqWQzsvCf7sbSgWjLWBMXnS68jzm6Hq5Sp8mZzQsF/L/_HF20971-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-8fktWwm/0/NhXPDB4ChR7n4pdgsbCRsNvSnX8ZLMG7PZNp23wH6/XL/_HF20971-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-8fktWwm/0/LBBPQnc6WbB5gbnd9xBDjJxWQQdqC2jB462b7TcFc/S/_HF20971-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-Mmx4PKD",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Mmx4PKD/0/L5WzFMz9G6NvhqmxLTqGgffwd44z53n7h68htmWGT/S/_WHO3856-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Mmx4PKD/0/LCm5VVG86xsxQJ79BBk66WdJjnHcKvR5NmSVhT226/M/_WHO3856-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Mmx4PKD/0/LxVg9DLd6hXWGkN2G9fpQqwPSDkNXbpNLcHSNvd3v/L/_WHO3856-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Mmx4PKD/0/LgJ7rd9Q4V6WMV98SxKLbg6FNjCPckscn9LFbnDG6/XL/_WHO3856-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Mmx4PKD/0/L5WzFMz9G6NvhqmxLTqGgffwd44z53n7h68htmWGT/S/_WHO3856-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-JLL58mn",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JLL58mn/1/KbVH4NdPd3FkdmcgSCH29wL29kpj8Bhdxw3s3MpQD/S/_WHO0676-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JLL58mn/1/L5DC77z7RWHvsnbK4TH4wvL76LwQNP8BFFtthXqcR/M/_WHO0676-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JLL58mn/1/Mr9WqXqC6TtfsfngRhJVv6HjvMjpf7wQCDJmd3WPr/L/_WHO0676-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JLL58mn/1/K8WjSTc7zSJbDsq8xxNPsbFxTvsVz5M9RCmFcsXHx/XL/_WHO0676-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JLL58mn/1/KbVH4NdPd3FkdmcgSCH29wL29kpj8Bhdxw3s3MpQD/S/_WHO0676-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-r3Mt3c3",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/LGQ5NThwnHWSRt2wdSd7MhkrtsG2M9GPMPP25Qnzw/S/_HF20863-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/Mccz3phRVFXqbnCNb5Zp2WCSWFcNLCKpkHB2gNFCV/M/_HF20863-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/KsCsqjtCf9gXm6qdgcVBdRNrB7RHrw7cDhD4SLTkH/L/_HF20863-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/KnpSVwHzPF3HSXhNbJsPMwN6W9H88bHRZ42kQB22b/XL/_HF20863-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/LGQ5NThwnHWSRt2wdSd7MhkrtsG2M9GPMPP25Qnzw/S/_HF20863-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-FGnS8fd",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-FGnS8fd/2/L4gJQXpDhppdFLPVsbFwGqLp3PfvP9VRjbMKtdQVW/S/_HF20935-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-FGnS8fd/2/KcB3wZ4SCwD2BHGKV9Xjjkc9Jq2L5sJndmGrp6v95/M/_HF20935-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-FGnS8fd/2/MWT7Mb3kM9znC3PDwfpjcqG2WdL7NqC4bgqWt8SCP/L/_HF20935-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-FGnS8fd/2/LwMnMwXBDxWPLx5KMZMGSghKL6t6C4kgxx5gGC9g5/XL/_HF20935-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-FGnS8fd/2/L4gJQXpDhppdFLPVsbFwGqLp3PfvP9VRjbMKtdQVW/S/_HF20935-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-bqMPwdJ",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bqMPwdJ/1/MFQB4PfBd8Bt74cfgCfGMn5m5bVXLHptds8xs7ws7/S/_WHO0008-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bqMPwdJ/1/MqJs84ZKh2MdjrcLHNVsG49H9x38Gjckg96GcsrZz/M/_WHO0008-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bqMPwdJ/1/L8KWvPCMv3SCKtGzRh8cg5G6JvKLrgN7C5LqPCFMT/L/_WHO0008-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bqMPwdJ/1/NRnfXqmtQpLZDHWQRxqWZLcf9xTdMFw4PPgRvnNKC/XL/_WHO0008-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bqMPwdJ/1/MFQB4PfBd8Bt74cfgCfGMn5m5bVXLHptds8xs7ws7/S/_WHO0008-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-GLQNz3L",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-GLQNz3L/0/KL2MZ8XWVmcR8jHVJfffCHkSCvCnsFH3pNkZhSL8L/S/_HF22061-Edit-3-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-GLQNz3L/0/NhkDjHW55j3Cb322d93vKVj4TxCvPzxw2MNPLzmP3/M/_HF22061-Edit-3-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-GLQNz3L/0/LkjNwN446R79xKXfHmF78qRW5p6cNkrp7Hvff7Tqp/L/_HF22061-Edit-3-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-GLQNz3L/0/MfTHvtKb2m6BtQtnkKCC5cq4ZXZvw5SFksBDq7pLD/XL/_HF22061-Edit-3-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-GLQNz3L/0/KL2MZ8XWVmcR8jHVJfffCHkSCvCnsFH3pNkZhSL8L/S/_HF22061-Edit-3-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-3CxTJ8M",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-3CxTJ8M/0/LfVwh2QMfQfxv8NTm645FBsXNCsqdtNhfLTCjf8th/S/_WHO3560-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-3CxTJ8M/0/Kf6m9TsppqfTqkXvcVqddV6mzPHpz89TxxqMzPQGN/M/_WHO3560-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-3CxTJ8M/0/KVJkWZ2rwKx98qX33Z4sfmtqZkdjsxKdNCL58pfpP/L/_WHO3560-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-3CxTJ8M/0/NNHswDhzsrRXW6zXTHbX8xgsG3gNkTSkqVKbkB5pG/XL/_WHO3560-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-3CxTJ8M/0/LfVwh2QMfQfxv8NTm645FBsXNCsqdtNhfLTCjf8th/S/_WHO3560-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-jjkpM3B",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/0/L9Vn2HtBLBHsgth6FDchHpP6hMBJMtxTWZjK5CKPS/S/_HF25588-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/0/LjFQ67cw7wndVRwj6qcmkTRNpbwDwtqxwhjnNLXTq/M/_HF25588-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/0/L8DTvkqtfzpXnDVxpBQJvpm9hzNHGjm8mSW423mSW/L/_HF25588-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/0/NLbRF2TpBD4NNQgWxp4Cnp94VwvfRrftzh9pf2bkV/XL/_HF25588-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jjkpM3B/0/L9Vn2HtBLBHsgth6FDchHpP6hMBJMtxTWZjK5CKPS/S/_HF25588-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-5hf4MzH",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/0/LcwgqwBkrbwbWWsg8z3CdhpCF8vbTtrmvDvjhTd2B/S/_HF26747-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/0/MChSkkXFkK3TLbCBvsxmkVSN8PVSnf7LRLxLWzPjM/M/_HF26747-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/0/NctPPdFwb7T4bnZbxxHZSvMt2mJrCvV9c4PdhTx9B/L/_HF26747-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/0/LBxZgVSbmp9KcQvtHHcJDcRRzngnJpDP58q5FbxRj/XL/_HF26747-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5hf4MzH/0/LcwgqwBkrbwbWWsg8z3CdhpCF8vbTtrmvDvjhTd2B/S/_HF26747-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-dKHZnG8",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/MtPzD887v9pzktf8k7q9MHCB64pr45Wm3stRZ8Sqt/S/_HF26346-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/NbXtKG9Fq7wdzPs9mFh4tC3CmPGNXMzBs3TPj2FP5/M/_HF26346-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/M9qDqvm5LJBR2TD35jnnGrjmdBrGrpFPv5mj77Ng8/L/_HF26346-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/KK4T2H86J7Q7WrbqnVwdh6FngFqcRjvx6m4GcRjX9/XL/_HF26346-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/MtPzD887v9pzktf8k7q9MHCB64pr45Wm3stRZ8Sqt/S/_HF26346-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-tTsGM4D",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/1/M8QXsJrtNWfKtJDB9JnbBMVBHqcwWcVvTQwp5C2d9/S/_HF28477-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/1/LD4dW3gQgC77kbq8nVq5wz6hzngq4w4bskJ8pjBbS/M/_HF28477-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/1/LTJNJhq6R57D3mrbbx3d7xMVdRzKWpgRR4kmv2CPB/L/_HF28477-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/1/NTzjzRT84LHNMS99nPVxBXWRjcMHwWqVN4fqWQdMT/XL/_HF28477-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tTsGM4D/1/M8QXsJrtNWfKtJDB9JnbBMVBHqcwWcVvTQwp5C2d9/S/_HF28477-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-hvxrCcc",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/0/KXwW4GGqNDmZfS29nQMnBWH7mGq3SQGHfpPpJB8CB/S/_HF28403-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/0/MTxbC8nPKB2KQKb6sc6xSM7Vb4TfsfSRqX3zWXdLD/M/_HF28403-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/0/KHwhkvrbgt2Swb4cGpfMSWF2hk8zLHRGPPwZZMrHr/L/_HF28403-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/0/MM3TW32BV664PngsSVLgkv785TTDXS8TzddBxXrCF/XL/_HF28403-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-hvxrCcc/0/KXwW4GGqNDmZfS29nQMnBWH7mGq3SQGHfpPpJB8CB/S/_HF28403-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-8xDTQMC",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/NLg2vqmz3ZVV3vSfhW9RDzJT2DwzMXQSW48cP3WZq/S/_HF23905-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/Mt4XT5hQpqXFNrj7DXfhrZrMV2t4Q9mkMFhQffPT3/M/_HF23905-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/KwJxmdrK7dh7ZQ9TBNzFRs6gHp7JFx2zWxXc7WkhR/L/_HF23905-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/Kcv8xMWmK9qrm29dwNVG4qhqCJVW5Dg62pzhvqPXF/XL/_HF23905-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/NLg2vqmz3ZVV3vSfhW9RDzJT2DwzMXQSW48cP3WZq/S/_HF23905-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-9JC9K3k",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/0/MngXK7MFL4x2qZZJGhgSCTxqxw8LqhjQcbDbjQhJk/S/_HF28320-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/0/NhZpDML5K3NNP4C4qTCTQdpRb9KPTkWC2rHp6jxgb/M/_HF28320-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/0/MktjKDzfhLKxTFkBpSMBDwbbKTDXTBcnqP9vMj9CS/L/_HF28320-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/0/M7tvZmKPTXDcx5XVRBQDbsmX6gQJf9PvsMmnMXbMg/XL/_HF28320-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9JC9K3k/0/MngXK7MFL4x2qZZJGhgSCTxqxw8LqhjQcbDbjQhJk/S/_HF28320-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-XVhV6Jr",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/0/NKmGZqWHxFrSphNrXmXQx8P6RdZJXnJG8LDwVTB76/S/_HF22413-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/0/MdgHGCxPkWpFPSZwshQW4PqqHvzbv7CFG2VxrvBxn/M/_HF22413-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/0/NDZJ9qzNkqXmFGwVprfndx855vRnNC336bsPFRPsJ/L/_HF22413-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/0/Kk92SRfJVcwcDpVcBXSVHQ4Sh9mRPvKMKhKQx3D7F/XL/_HF22413-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XVhV6Jr/0/NKmGZqWHxFrSphNrXmXQx8P6RdZJXnJG8LDwVTB76/S/_HF22413-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-HpwP9Qt",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/0/MQstCQFpLCWktdvv5cqGSpGC64zTKrL7ZNPXXRqSD/S/_WHO2112-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/0/LbtRN3BzBK5kmDCZr5t7shdTbspWrZcsvnZTQmQPV/M/_WHO2112-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/0/K4kLDZSrmdQB2NcCKpFD8jjtnjrQDDB6F9M5tf7tL/L/_WHO2112-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/0/MdGRknbBB7vHB9D5SfmZdhbZXbCPMntnMB46KXSHf/XL/_WHO2112-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HpwP9Qt/0/MQstCQFpLCWktdvv5cqGSpGC64zTKrL7ZNPXXRqSD/S/_WHO2112-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-Lxjtx2V",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/0/KxzN6qPGfcn2QBQRkpQ6wWFZM7mzGvhSGbFPPB2gC/S/_WHO1661-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/0/MG653G4xWLpZsCfP46HVsMhmcfq954LBrkHHNr7XW/M/_WHO1661-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/0/KDQLf62jTFvz6QBx8x54M2sqBdfwMsbPXfVqv3HRH/L/_WHO1661-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/0/LXtVLwWdLg2L59qk4FPWLTfx6r6r5F5LNcQXqzmcb/XL/_WHO1661-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Lxjtx2V/0/KxzN6qPGfcn2QBQRkpQ6wWFZM7mzGvhSGbFPPB2gC/S/_WHO1661-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-PCKpb83",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/KnMkczD2Zt69CjXjzKqTXzpRcMPw85BdN9hXf3Kdm/S/_HF28022-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/KrmmLjzB3k88bbZLq3N32WxSdPMCbQXQM3wCbtrsp/M/_HF28022-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/LZTddxmkwmVVtLDXSS24RQVqgXFDdBzPQJzp9vhGr/L/_HF28022-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/M33ptZC7WnsZfQrt3f4dh2f7GQmZSdvjRBH8qpNL8/XL/_HF28022-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/KnMkczD2Zt69CjXjzKqTXzpRcMPw85BdN9hXf3Kdm/S/_HF28022-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-kVgHxsx",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/MnsPhHKnGK8gSVqkWfS3hk7bDNWVFGn9drBkBp6B9/S/_WHO1229-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/M9C27fnHTfcGrq3QGjfxxkqHcFpzc955psmTZ5r4H/M/_WHO1229-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/MdMtWZmfdQKchd39WCJ6t6f3wRRpTzWjjbL56dDqQ/L/_WHO1229-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/NSF6fjqCjSfGtRdHnt8KQqRkdfxPxQkP9QhtXzsft/XL/_WHO1229-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/MnsPhHKnGK8gSVqkWfS3hk7bDNWVFGn9drBkBp6B9/S/_WHO1229-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-NgZFtd5",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/KKP3Z9KPPrWfpFDFC7KZRVT9CcSZT7RkqbRr38cFf/S/_HF22390-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/KgVJRVmn75XLKzdTsJKLxhQwmjVZmLbFx8QzSqVj5/M/_HF22390-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/Mhg3fnLv5W9pSGw2b2qvBfbDXBZSPQzkNd8wZc9pP/L/_HF22390-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/MgVHz5dmJKFtqPZtfBNk5qxNR54mhpWkm8wTbNBRq/XL/_HF22390-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/KKP3Z9KPPrWfpFDFC7KZRVT9CcSZT7RkqbRr38cFf/S/_HF22390-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-vHgzTrB",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/LNCGZD5hTpsvrHGR5dGZZSsk3QN3rTgfpMWtQVQVX/S/_WHO0455-Edit-2-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/M9pHWn3qqRbBRLCVSNXs7bCS9W7qtv9gVdvLXC9Vm/M/_WHO0455-Edit-2-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/NHdPnVf88kB8BJk3TChtLXSsG45GPkLMGm6wjtC8J/L/_WHO0455-Edit-2-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/L7bSCwVk3ZVvsqTPkt8BVJpSM2cptcDrWjGPQ7NHr/XL/_WHO0455-Edit-2-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/LNCGZD5hTpsvrHGR5dGZZSsk3QN3rTgfpMWtQVQVX/S/_WHO0455-Edit-2-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-2Zb65RB",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/NFfsfWV6VLmm9n86WLjkmjGqnkFPSWXZKZswwDGH7/S/_WHO1797-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/K6mdzh9mwq8ws9Gs3JWWq9znkHWPVL6HJ3567zxKV/M/_WHO1797-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/MRvzw9PqLtCSZPXgdfQwh7tjZz8kfbz7mFBSkvFw6/L/_WHO1797-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/NLvvpQPmc8ZxZSv2bmRgmPMfXKrfVgFNpQr7w2XvX/XL/_WHO1797-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/NFfsfWV6VLmm9n86WLjkmjGqnkFPSWXZKZswwDGH7/S/_WHO1797-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-GTRWHk8",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/LbnqP6tw9xxsLXjCgqNZZFXTDzFg3GhkwbdbwK4Gw/S/_HF24988-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/K5799kmRFwrtMGFzLJhD4QJDJn6jL29ZLhCqcQGc8/M/_HF24988-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/MbnPDF2776hLX4dR3Z3qB4Bgcdnrg4kDQBkZPfVGN/L/_HF24988-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/MMfKzTJrsGWG7cFGQrXmZ3V6h3p6FfkvfvNZ4gSX6/XL/_HF24988-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/LbnqP6tw9xxsLXjCgqNZZFXTDzFg3GhkwbdbwK4Gw/S/_HF24988-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-nftNHC6",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/1/M8XZ8x2VjmsQ24pXxq5GkPCTznFh88dmhMcn9pfNP/S/_HF24974-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/1/LNwbMfQcmq4SJZnwR8MtcpPTzvXTbXvhzpjmmTkXH/M/_HF24974-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/1/LQkv34XcZs6X9V27n6wVj2Dzf4mkS8CqB2xzQrq6t/L/_HF24974-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/1/M6bT9S4DCJ9p76tZf7zRdskLzgs9RnQGv2nJQ424V/XL/_HF24974-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nftNHC6/1/M8XZ8x2VjmsQ24pXxq5GkPCTznFh88dmhMcn9pfNP/S/_HF24974-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-h67C7BC",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/0/MbfW5NSTbdVp3NBr5JgQfxQfSfhqVktt2NWKNnqWx/S/_HF21485-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/0/Kbqk5MdzKxQ99tTcF9kt8WMBQtsVr65DTcvJG2c98/M/_HF21485-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/0/KG7s8GPDxkh8QsdKRcV7M4hMr73xb4CfS6cjgXt2j/L/_HF21485-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/0/NWLDqSFZG6HGhRhTtzpnnMnsXfqfq53C6szqv85cZ/XL/_HF21485-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-h67C7BC/0/MbfW5NSTbdVp3NBr5JgQfxQfSfhqVktt2NWKNnqWx/S/_HF21485-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-NxMcXSf",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/2/NVmWXSbVdpmHPMmkW5K7rcP3scVF65qqnvC6Cw5jr/S/_HF23819-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/2/NP9Tz7tWkGXJZM5xGsX6qtDcdPxtttdP23WZ7wDnz/M/_HF23819-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/2/K4RBkGRQBZ9TvBg5HZD68vRKQTmPmGKbWQwwfjMNz/L/_HF23819-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/2/LDMpk24hsS5L4Qj8shgJBbShQxwW2P7HG9rGB52mG/XL/_HF23819-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NxMcXSf/2/NVmWXSbVdpmHPMmkW5K7rcP3scVF65qqnvC6Cw5jr/S/_HF23819-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-NXM7bSq",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/LpxHGPWCDgMCPjsh5cB7gT8px8KzSKJQMKJHRZztq/S/_HF25353-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/LMPP5VHVkJ7mcfFdZkTGjzTSGqsZGfhdrfg2TPM6B/M/_HF25353-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/M5VJTNVWt4rBKn7pzd5w6P7KtkHz2Ks3FDQDwVtdD/L/_HF25353-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/MMGg9VWJzQrK82XK2mjFpCXkW9vc77BwCgDfSVCXw/XL/_HF25353-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/LpxHGPWCDgMCPjsh5cB7gT8px8KzSKJQMKJHRZztq/S/_HF25353-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-JLcsMmx",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/2/NS89XXVJX5Gsd6TjKcx33qJtr5KZr3MnDPT4hcX5X/S/_WHO1474-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/2/Mdm2m2BrxFRbbHrfF3GBmsgStbkjKSxwfRx5QHcLP/M/_WHO1474-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/2/KFVkdGM5bwKkMX2PwC4fXfMW5ZqmXjvxS2mtDnz2L/L/_WHO1474-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/2/M5mswD4Phw4dX56vn44bG8NR3ZzsFJk7FLzcXrfKX/XL/_WHO1474-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JLcsMmx/2/NS89XXVJX5Gsd6TjKcx33qJtr5KZr3MnDPT4hcX5X/S/_WHO1474-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-qcvcxJ2",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/1/LcpsZVQBt75w42SCrnPtLNmtWMN6hnWp5nLFNCggW/S/_HF25977-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/1/Kc4pnQzjzZQqhjvGhtJC2KvkQcBgcH7zc4tSscfdV/M/_HF25977-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/1/MzPQnWr5wd73qrXKgVhjtXsH8S9CSj4hgxvbGZGwp/L/_HF25977-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/1/L5WFn7dGRZrqKdt9VsKkf8CKFzFQtL92q63MDchpK/XL/_HF25977-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qcvcxJ2/1/LcpsZVQBt75w42SCrnPtLNmtWMN6hnWp5nLFNCggW/S/_HF25977-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-dJ48mgz",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/LfLB2Sqhn9R6V9PPvjFF4mR6QT4rFNPwtXBmDqRBW/S/_HF23950-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/KQBPsgMTWwzVnmL5F8BgqGCTh43K95Q39rdpBv7BD/M/_HF23950-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/KPTDfcSH9hsbnZrPW3bWrscggdVqnfwsc8TMmCgPR/L/_HF23950-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/M9PsMtGp3D7XjBKqPRjLVCr8fHsNRNdSdq75s8cKk/XL/_HF23950-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/LfLB2Sqhn9R6V9PPvjFF4mR6QT4rFNPwtXBmDqRBW/S/_HF23950-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
+    "id": "i-JZcx2vs",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/3/NfdxhfPPt97g9Sk2jNv8xfWwkP5Qfc39sJDwS2bcF/S/_HF26719-Edit-Edit-2-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/3/NbWNRzMTwVzKZ478JhmpbzWptb2vbXwPBbXZfRVqR/M/_HF26719-Edit-Edit-2-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/3/MCL7mw6TWWtHHZgq3fkVBTR232z3nrMSr9Tf5Bkvd/L/_HF26719-Edit-Edit-2-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/3/L4QRn7qNJpBKF4CdzGKdDTB8JzpKsWQcQjvpNg9Ts/XL/_HF26719-Edit-Edit-2-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-JZcx2vs/3/NfdxhfPPt97g9Sk2jNv8xfWwkP5Qfc39sJDwS2bcF/S/_HF26719-Edit-Edit-2-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    ]
+  },
+  {
     "id": "i-DJMTZ8z",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-DJMTZ8z/0/LRn7m9XBTvgC2WHjhGMmKj9qBNThMpCLRqfBxvbdM/S/_HF29305-Edit-2-S.jpg",
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-DJMTZ8z/0/NdnBvrzz4bn7v3dkwFHQRfCQG6HchTtw8kg36pqLQ/M/_HF29305-Edit-2-M.jpg",
@@ -62787,6 +71861,32 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRw2Tfr/1/KphR2j8PbXDmSf3CQMP2P8ZmZv9GxGC4Rnwzc92D2/L/_WHO6275-934-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRw2Tfr/1/KQ4dV453DcJgz9GR4jX34vqXCDLh67Ld42TmSKv7m/XL/_WHO6275-934-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-RRw2Tfr/1/MzzcxHFTqmbttTRzHbhKkJ3StWdw5Zksmh5GWkv8Z/S/_WHO6275-934-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White"
+    ]
+  },
+  {
+    "id": "i-kWGVCXW",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/NBvHTDGCRMvBc9dVm6SP5BNpsL3rs5Rk2hbb4RxSs/S/_WHO3901-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/NcQnxr8Fz4Hk8PFSGxvP52tC7qWkq3cNPKt7VW42w/M/_WHO3901-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/M8pWcDVg4mKqjJQX5NkG96pWnRpRcnmTGgLR6WdRt/L/_WHO3901-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/Kfgcp8MffmpqRvGzdtZ4SST55Qsbcs4PdPP2dM7T9/XL/_WHO3901-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/NBvHTDGCRMvBc9dVm6SP5BNpsL3rs5Rk2hbb4RxSs/S/_WHO3901-Edit-Edit-S.jpg",
+    "rating": 4,
+    "visibility": "show",
+    "galleries": [
+      "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White"
+    ]
+  },
+  {
+    "id": "i-8CMjLL3",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8CMjLL3/0/MrFBk9WdGw3bTTKJ62HRQKC2KdxgzNNz3dmpqvZ35/S/_HF23370-Edit-Edit-S.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8CMjLL3/0/K4mNSNm7JZhqmx8jrbZvP8NSwXrVzkxs2HXm57qSf/M/_HF23370-Edit-Edit-M.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8CMjLL3/0/Kn2FdQx6hKJ92tZXdgBq7ppsV4C7KnRpN45f8vXjK/L/_HF23370-Edit-Edit-L.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8CMjLL3/0/M2N55VFSGQjpFSD7tVb3kZ9ZcTzkmKfjT6vhSn2kg/XL/_HF23370-Edit-Edit-XL.jpg",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8CMjLL3/0/MrFBk9WdGw3bTTKJ62HRQKC2KdxgzNNz3dmpqvZ35/S/_HF23370-Edit-Edit-S.jpg",
     "rating": 4,
     "visibility": "show",
     "galleries": [

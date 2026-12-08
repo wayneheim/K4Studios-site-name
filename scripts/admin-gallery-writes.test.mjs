@@ -68,6 +68,24 @@ function endpoint(file, initial, options = {}) {
 }
 const post = body => ({httpMethod:'POST',body:JSON.stringify(body)});
 
+test('Orderer reads current gallery data without writing or caching an imported snapshot', async () => {
+  const api = endpoint('netlify/functions/updateGalleryOrder.cjs', {[dataset]: codeFor([record])});
+  const first = await api.handler(post({action:'read',datasetPath:dataset}));
+  assert.equal(first.statusCode,200);
+  assert.equal(JSON.parse(first.body).galleryData[0].customFutureField,'keep me');
+  api.files.set(path.resolve(root,dataset),codeFor([{...record,title:'Latest saved title'}]));
+  const next = await api.handler(post({action:'read',datasetPath:dataset}));
+  assert.equal(JSON.parse(next.body).galleryData[0].title,'Latest saved title');
+  assert.equal(api.writes.length,0);
+});
+
+test('Orderer read refuses path traversal and malformed datasets without writes', async () => {
+  const api = endpoint('netlify/functions/updateGalleryOrder.cjs', {[dataset]:'broken source'});
+  assert.equal((await api.handler(post({action:'read',datasetPath:'src/data/Galleries/../private.mjs'}))).statusCode,400);
+  assert.equal((await api.handler(post({action:'read',datasetPath:dataset}))).statusCode,500);
+  assert.equal(api.writes.length,0);
+});
+
 test('each normalizer/export preserves the optional X2 URL without inventing it on old records', () => {
   const entries = [
     ['src/components/GalleryEditorPro.jsx',['escapeForTemplate','buildMjs'],'buildMjs'],
@@ -214,6 +232,7 @@ test('Fetch endpoint reads a dataset image and returns multiple URLs without any
 test('public direct-image and Engrained payloads omit captured X2/original URLs',()=>{
   const direct=extracted('src/utils/buildDirectImagePayload.js',['toDirectImage'],{
     getImageDimensions:()=>null,seriesRegistry:{},findSeriesId:()=>null,getConfiguredSeries:()=>[],
+    getSharedSelectionForChapter:()=>null,
     getSemanticImageUrl:()=>'/img/i-audit01/m.jpg',
   }).toDirectImage(record,'/Galleries/Test');
   assert.equal(Object.hasOwn(direct,'srcX2'),false);assert.equal(Object.hasOwn(direct,'srcOriginal'),false);

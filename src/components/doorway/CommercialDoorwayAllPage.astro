@@ -516,6 +516,11 @@ const getCardSeries = (image: any, galleryPath = contentBasePath) => {
 };
 
 const editionCatalog = buildEditionCatalog(filteredGalleryData, getCardSeries);
+// Share each limited, edition-ordered catalog between its cards and collection schema.
+const displayedGridSections = normalizedGridSections.map(section => ({
+  ...section,
+  displayCatalog: buildEditionCatalog(section.items.slice(0, section.limit), item => getCardSeries(item, section.galleryPath)),
+}));
 const orderedCatalogEntries = editionCatalog.orderedEntries;
 const hasEditionSplit = editionCatalog.hasSplit;
 const limitedEditionEntries = editionCatalog.entries.filter(entry => !entry.openEditionOnly);
@@ -556,7 +561,6 @@ const fallbackSocialImage = "/images/show-2t.webp";
 const socialImage = gatewayHeroSrc || (filteredGalleryData[0] ? getProxySrc(filteredGalleryData[0].id, 'l') : "") || fallbackSocialImage;
 const socialImageUrl = toAbsoluteK4Url(socialImage);
 const socialImageAlt = `${collectionName} Fine Art Prints by Wayne Heim`;
-const MAX_ITEM_LIST_SCHEMA_ITEMS = 48;
 
 // ✅ Pre-build per-image JSON-LD to avoid streaming issues
 const imageJsonLdMap = new Map();
@@ -585,35 +589,36 @@ filteredGalleryData.forEach((item: any) => {
 });
 
 const schemaListItems = hasSectionedCatalog
-  ? normalizedGridSections.flatMap((section) =>
-      section.items.map((image: any) => ({
+  ? displayedGridSections.flatMap((section) =>
+      section.displayCatalog.orderedEntries.map(({ item: image }) => ({
         image,
         galleryPath: section.galleryPath,
       }))
     )
-  : filteredGalleryData.map((image: any) => ({
+  : editionCatalog.orderedEntries.map(({ item: image }) => ({
       image,
       galleryPath: contentBasePath,
     }));
-const schemaListItemCount = schemaListItems.filter((entry: any) => entry.image?.id).length;
 
 const itemListElement = schemaListItems
   .filter((entry: any) => entry.image?.id)
-  .slice(0, MAX_ITEM_LIST_SCHEMA_ITEMS)
   .map((entry: any, index: number) => {
     const image = entry.image;
     const imageBaseUrl = `${siteOrigin}${entry.galleryPath || contentBasePath}`;
     const imagePageUrl = `${imageBaseUrl}/${image.id}`;
     const imageName = cleanForDisplay(image.title || image.id);
+    const imageDescription = truncateBookendExcerpt(image.description || "", 100, 300);
 
     return {
       "@type": "ListItem",
       "position": index + 1,
       "url": imagePageUrl,
       "name": imageName,
+      ...(imageDescription ? { description: imageDescription } : {}),
       "item": { "@id": imagePageUrl },
     };
   });
+const schemaListItemCount = itemListElement.length;
 const stripHtml = (value = "") =>
   String(value)
     .replace(/<[^>]+>/g, "")
@@ -1089,9 +1094,8 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
             {gridIntroCopy && <p>{gridIntroCopy}</p>}
           </section>
         )}
-        {normalizedGridSections.map((section, sectionIndex) => {
-          const visibleItems = section.items.slice(0, section.limit);
-          const sectionCatalog = buildEditionCatalog(visibleItems, item => getCardSeries(item, section.galleryPath));
+        {displayedGridSections.map((section, sectionIndex) => {
+          const sectionCatalog = section.displayCatalog;
           const sectionCount = section.items.length;
           const conceptBlock = isCinematicConceptLayout ? conceptBlocks[sectionIndex] : null;
           const sectionKicker = formatCopy(catalogSectionKickerTemplate)
