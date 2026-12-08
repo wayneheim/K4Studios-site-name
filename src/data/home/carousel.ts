@@ -30,7 +30,7 @@ for (const filePath of sortedFilePaths) {
   if (filePath.includes('Western-Cowboy-Portraits')) {
     const gallery = allModules[filePath].galleryData || allModules[filePath].default?.galleryData || [];
     for (const heroId of staticLcpIds) {
-      const heroImg = gallery.find(img => img.id === heroId);
+      const heroImg = gallery.find(img => img.id === heroId && isPublicVisibleImage(img));
       if (heroImg) heroCandidates.push({ img: heroImg, filePath });
     }
   }

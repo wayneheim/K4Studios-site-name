@@ -1137,12 +1137,12 @@ export const commercialIntentPages = {
     heroPath: sources.narrativeColor.galleryPath,
     leftDock: [
       supportDock("Learn What Is Western Art", "/Blog/what-is-western-art", blogThumbs.westernArt),
-      supportDock("Explore Art of the American West", "/Art-of-the-American-West", "/img/i-89qzJ6S/s.jpg"),
+      supportDock("Explore Art of the American West", "/Art-of-the-American-West", "/img/i-RCwBnQv/s.jpg"),
       supportDock("Learn What Is Cowboy Fine Art Photography", "/Blog/what-is-cowboy-fine-art-photography", blogThumbs.cowboy),
       supportDock("Learn What Is Narrative Photography", "/Blog/what-is-narrative-photography", "/img/i-HfQ5NVR/s.jpg"),
     ],
     rightDock: [
-      supportDock("Learn Narrative Western Art vs Traditional Western Art", "/Blog/narrative-western-art-vs-traditional", "/img/i-LmpRvHw/s.jpg"),
+      supportDock("Learn Narrative Western Art vs Traditional Western Art", "/Blog/narrative-western-art-vs-traditional", "/img/i-CDWDNGQ/s.jpg"),
       supportDock("Learn What Is Western Cowboy Art", "/Blog/what-is-western-cowboy-art", "/img/i-7Mzzbvp/s.jpg"),
       supportDock("Compare Decor Art and Fine Art", "/Blog/decor-art-vs-fine-art", blogThumbs.decor),
       supportDock("Learn What Makes a Fine Art Print Worth Owning", "/Blog/what-makes-a-fine-art-print-worth-owning", blogThumbs.finePrint),
@@ -1289,7 +1289,7 @@ export const commercialIntentPages = {
       supportDock("Explore Western Storytelling Photography", "/western-storytelling-photography", "/img/i-HfQ5NVR/s.jpg"),
       supportDock("Explore Western Photography Art", "/Western-Photography-Art", "/img/i-qMQf7b6/s.jpg"),
       supportDock("Explore Narrative Western Art", "/Narrative-Western-Art", "/img/i-B7ZSdfs/s.jpg"),
-      supportDock("Compare Narrative and Traditional Western Art", "/Blog/narrative-western-art-vs-traditional", "/img/i-LmpRvHw/s.jpg"),
+      supportDock("Compare Narrative and Traditional Western Art", "/Blog/narrative-western-art-vs-traditional", "/img/i-CDWDNGQ/s.jpg"),
     ],
     dockCoreCount: 6,
     layoutVariant: "cinematic-concept-series-top",
@@ -1417,7 +1417,7 @@ export const commercialIntentPages = {
     leftDock: [
       supportDock("What Makes an Image Feel Cinematic?", "/Blog/what-makes-an-image-feel-cinematic", blogThumbs.cinematic),
       supportDock("What Is Narrative Photography?", "/Blog/what-is-narrative-photography", "/img/i-HfQ5NVR/s.jpg"),
-      supportDock("Narrative Western Art vs Traditional Western Art", "/Blog/narrative-western-art-vs-traditional", "/img/i-LmpRvHw/s.jpg"),
+      supportDock("Narrative Western Art vs Traditional Western Art", "/Blog/narrative-western-art-vs-traditional", "/img/i-CDWDNGQ/s.jpg"),
     ],
     rightDock: [
       supportDock("Can Photography Be Narrative Western Art?", "/Blog/can-photography-be-narrative-western-art", "/img/i-7Mzzbvp/s.jpg"),
@@ -1516,7 +1516,7 @@ export const commercialIntentPages = {
     leftDock: [
       supportDock("What Makes an Image Feel Cinematic?", "/Blog/what-makes-an-image-feel-cinematic", blogThumbs.cinematic),
       supportDock("What Is Narrative Photography?", "/Blog/what-is-narrative-photography", "/img/i-HfQ5NVR/s.jpg"),
-      supportDock("Narrative Western Art vs Traditional Western Art", "/Blog/narrative-western-art-vs-traditional", "/img/i-LmpRvHw/s.jpg"),
+      supportDock("Narrative Western Art vs Traditional Western Art", "/Blog/narrative-western-art-vs-traditional", "/img/i-CDWDNGQ/s.jpg"),
     ],
     rightDock: [
       supportDock("Can Photography Be Narrative Western Art?", "/Blog/can-photography-be-narrative-western-art", "/img/i-7Mzzbvp/s.jpg"),
@@ -1604,7 +1604,7 @@ export const commercialIntentPages = {
     leftDock: [
       supportDock("What Makes an Image Feel Cinematic?", "/Blog/what-makes-an-image-feel-cinematic", blogThumbs.cinematic),
       supportDock("What Is Narrative Photography?", "/Blog/what-is-narrative-photography", "/img/i-HfQ5NVR/s.jpg"),
-      supportDock("Narrative Western Art vs Traditional Western Art", "/Blog/narrative-western-art-vs-traditional", "/img/i-LmpRvHw/s.jpg"),
+      supportDock("Narrative Western Art vs Traditional Western Art", "/Blog/narrative-western-art-vs-traditional", "/img/i-CDWDNGQ/s.jpg"),
     ],
     rightDock: [
       supportDock("Can Photography Be Narrative Western Art?", "/Blog/can-photography-be-narrative-western-art", "/img/i-7Mzzbvp/s.jpg"),
@@ -1692,8 +1692,8 @@ export const commercialIntentPages = {
     layoutVariant: "cinematic-concept",
     leftDock: [
       supportDock("What Is Western Art?", "/Blog/what-is-western-art", blogThumbs.westernArt),
-      supportDock("Art of the American West", "/Art-of-the-American-West", "/img/i-89qzJ6S/s.jpg"),
-      supportDock("Narrative Western Art vs Traditional Western Art", "/Blog/narrative-western-art-vs-traditional", "/img/i-LmpRvHw/s.jpg"),
+      supportDock("Art of the American West", "/Art-of-the-American-West", "/img/i-RCwBnQv/s.jpg"),
+      supportDock("Narrative Western Art vs Traditional Western Art", "/Blog/narrative-western-art-vs-traditional", "/img/i-CDWDNGQ/s.jpg"),
     ],
     rightDock: [
       supportDock("What Is Painterly Photography?", "/Blog/what-is-painterly-photography", blogThumbs.painterly),
@@ -1841,7 +1841,7 @@ The tradition that Russell and Remington established and that serious Western co
     rightDock: [
       supportDock("Explore Vintage Western Art", "/vintage-western-art", "/img/i-FnZ68h3/s.jpg"),
       supportDock("Explore Old Western Art", "/old-western-art", "/img/i-W73hxx4/s.jpg"),
-      supportDock("Explore Western Frontier Art", "/Western-Frontier-Art", "/img/i-89qzJ6S/s.jpg"),
+      supportDock("Explore Western Frontier Art", "/Western-Frontier-Art", "/img/i-RCwBnQv/s.jpg"),
       supportDock("Explore Women of the American West", "/women-of-the-wild-west", "/img/i-QWcX7JT/s.jpg"),
     ],
     dockCoreCount: 6,
@@ -3964,7 +3964,7 @@ The tradition that Russell and Remington established and that serious Western co
       supportDock("Learn What Is Painterly Photography", "/Blog/what-is-painterly-photography", blogThumbs.painterly),
     ],
     rightDock: [
-      supportDock("Explore Wild West Art", "/wild-west-art", "/img/i-89qzJ6S/s.jpg"),
+      supportDock("Explore Wild West Art", "/wild-west-art", "/img/i-RCwBnQv/s.jpg"),
       supportDock("Explore Western Frontier Art", "/Western-Frontier-Art", "/img/i-B7ZSdfs/s.jpg"),
       supportDock("Explore Women of the American West", "/women-of-the-wild-west", "/img/i-QWcX7JT/s.jpg"),
       supportDock("Compare Decor Art and Fine Art", "/Blog/decor-art-vs-fine-art", blogThumbs.decor),

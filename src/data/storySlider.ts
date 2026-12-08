@@ -12,7 +12,7 @@ export const storySliderImageIds: string[] = [
   "i-ncFcHDM",
   "i-44jcjTQ",
   "i-B7ZSdfs",
-  "i-wdF6Hw3",
+  "i-9BJr2pc",
   "i-7Mzzbvp",
   "i-Wx5scCf",
   "i-4zxZQQ2",

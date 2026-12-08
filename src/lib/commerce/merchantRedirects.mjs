@@ -5,7 +5,8 @@ export function legacyMerchantTarget(value,routing) {
   const sketch=url.pathname.match(/^(.*\/(i-[A-Za-z0-9]+))-sketch\/?$/i);
   if(!print&&!sketch)return null;
   const match=print||sketch,id=match[2];
-  const pathname=routing.canonicalById[id]||match[1];
+  if(Object.hasOwn(routing.retiredById||{},id)&&routing.retiredById[id]===null)return null;
+  const pathname=routing.canonicalById[id]||routing.retiredById?.[id]||match[1];
   url.pathname=pathname;
   url.protocol='https:';url.host='www.k4studios.com';
   let key='sketch-5x7-pearl';

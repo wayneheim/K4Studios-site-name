@@ -1,0 +1,327 @@
+{
+  "startedAt": "2026-12-08T16:47:58.427Z",
+  "jobs": 4,
+  "resources": {
+    "cpuLimit": 32,
+    "memoryLimitMiB": 97987,
+    "availableMiB": 51114,
+    "heapMiB": 8192,
+    "generatorJobs": 4,
+    "htmlWorkers": 4,
+    "astroConcurrency": 8,
+    "uvThreads": 16,
+    "heapExplicit": false
+  },
+  "logicalCpus": 32,
+  "steps": [
+    {
+      "id": "gen:master-data",
+      "dependencies": [],
+      "command": "node src/scripts/generateMasterGalleryData.cjs",
+      "startedSeconds": 0.002179099999999998,
+      "seconds": 1.1672320999999999,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:chapter-doorway-links",
+      "dependencies": [
+        "gen:master-data"
+      ],
+      "command": "node scripts/generate-chapter-doorway-assignments.mjs",
+      "startedSeconds": 1.1723895,
+      "seconds": 0.2434797000000001,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:prefetch-map",
+      "dependencies": [
+        "gen:master-data"
+      ],
+      "command": "node scripts/generate-gallery-prefetch-map.cjs",
+      "startedSeconds": 1.1819891,
+      "seconds": 0.09952110000000015,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:artwork-routes",
+      "dependencies": [
+        "gen:master-data"
+      ],
+      "command": "node scripts/generate-artwork-routes.mjs",
+      "startedSeconds": 1.1873428000000001,
+      "seconds": 0.16498979999999983,
+      "exitCode": 0
+    },
+    {
+      "id": "refresh:promotional-images",
+      "dependencies": [
+        "gen:artwork-routes"
+      ],
+      "command": "node scripts/refresh-promotional-images.mjs",
+      "startedSeconds": 1.354884,
+      "seconds": 0.3054424000000001,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:image-filename-slugs",
+      "dependencies": [
+        "gen:chapter-doorway-links"
+      ],
+      "command": "node scripts/generate-image-filename-slugs.cjs",
+      "startedSeconds": 1.4185406,
+      "seconds": 0.2644475,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:image-id-map",
+      "dependencies": [
+        "gen:image-filename-slugs"
+      ],
+      "command": "node scripts/generate-image-id-map.cjs",
+      "startedSeconds": 1.6855454,
+      "seconds": 0.1697237,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:merchant-products",
+      "dependencies": [
+        "gen:master-data",
+        "gen:image-filename-slugs",
+        "gen:artwork-routes"
+      ],
+      "command": "node scripts/generate-merchant-products.mjs",
+      "startedSeconds": 1.6906879000000001,
+      "seconds": 0.9014888000000001,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:story-slider",
+      "dependencies": [
+        "gen:image-filename-slugs"
+      ],
+      "command": "node scripts/generate-story-slider-data.cjs",
+      "startedSeconds": 1.6960036,
+      "seconds": 0.08564239999999995,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:commerce-collector-notes",
+      "dependencies": [
+        "gen:image-filename-slugs"
+      ],
+      "command": "node scripts/generate-commerce-collector-notes.mjs",
+      "startedSeconds": 1.7013604,
+      "seconds": 0.2546676,
+      "exitCode": 0
+    },
+    {
+      "id": "copy:pricing",
+      "dependencies": [
+        "gen:image-filename-slugs"
+      ],
+      "command": "npx cpx \"src/data/pricingConfig.json\" public/",
+      "startedSeconds": 1.7845579,
+      "seconds": 1.8655115,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:image-manifest",
+      "dependencies": [
+        "gen:image-filename-slugs",
+        "gen:image-id-map"
+      ],
+      "command": "node scripts/generate-image-manifest.cjs",
+      "startedSeconds": 1.8579994000000002,
+      "seconds": 0.4529954,
+      "exitCode": 0
+    },
+    {
+      "id": "copy:series-data",
+      "dependencies": [
+        "gen:image-filename-slugs"
+      ],
+      "command": "node scripts/generate-public-series-registry.mjs",
+      "startedSeconds": 1.9587862,
+      "seconds": 0.17620230000000014,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:engrained-data",
+      "dependencies": [
+        "gen:image-filename-slugs"
+      ],
+      "command": "node scripts/generate-engrained-data.mjs",
+      "startedSeconds": 2.1379395999999997,
+      "seconds": 0.08209310000000004,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:artwork-search",
+      "dependencies": [
+        "gen:master-data",
+        "gen:image-filename-slugs",
+        "gen:chapter-doorway-links"
+      ],
+      "command": "node scripts/generate-artwork-search-index.mjs",
+      "startedSeconds": 2.2230157,
+      "seconds": 1.0201601999999999,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:carousel-pools",
+      "dependencies": [
+        "gen:image-id-map",
+        "gen:image-manifest"
+      ],
+      "command": "node scripts/generate-carousel-pools.cjs && node scripts/audit-carousel-pools.mjs",
+      "startedSeconds": 2.3139675,
+      "seconds": 0.2917672000000002,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:image-sitemaps",
+      "dependencies": [
+        "gen:image-filename-slugs",
+        "gen:merchant-products"
+      ],
+      "command": "node scripts/generate-image-sitemaps.mjs",
+      "startedSeconds": 2.5952265,
+      "seconds": 3.8232233,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:commerce-fulfillment-links",
+      "dependencies": [
+        "gen:image-manifest"
+      ],
+      "command": "node scripts/generate-commerce-fulfillment-links.mjs",
+      "startedSeconds": 2.6085901,
+      "seconds": 0.10274879999999985,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:sitemap",
+      "dependencies": [
+        "gen:master-data",
+        "gen:chapter-doorway-links",
+        "gen:image-filename-slugs",
+        "gen:prefetch-map",
+        "gen:image-id-map",
+        "gen:artwork-routes",
+        "refresh:promotional-images",
+        "gen:image-sitemaps",
+        "gen:merchant-products",
+        "gen:story-slider",
+        "gen:image-manifest",
+        "gen:carousel-pools",
+        "gen:commerce-fulfillment-links",
+        "gen:commerce-collector-notes",
+        "copy:pricing",
+        "copy:series-data",
+        "gen:engrained-data",
+        "gen:artwork-search"
+      ],
+      "command": "node scripts/generate-sitemap-data.mjs",
+      "startedSeconds": 6.4213999,
+      "seconds": 3.066596699999999,
+      "exitCode": 0
+    },
+    {
+      "id": "gen:sitemap:matches",
+      "dependencies": [
+        "gen:sitemap"
+      ],
+      "command": "node scripts/generate-sitemap-matches.mjs",
+      "startedSeconds": 9.4910399,
+      "seconds": 0.14398649999999907,
+      "exitCode": 0
+    },
+    {
+      "id": "build:astro:fast",
+      "dependencies": [
+        "gen:master-data",
+        "gen:chapter-doorway-links",
+        "gen:image-filename-slugs",
+        "gen:prefetch-map",
+        "gen:image-id-map",
+        "gen:artwork-routes",
+        "refresh:promotional-images",
+        "gen:image-sitemaps",
+        "gen:merchant-products",
+        "gen:sitemap",
+        "gen:sitemap:matches",
+        "gen:story-slider",
+        "gen:image-manifest",
+        "gen:carousel-pools",
+        "gen:commerce-fulfillment-links",
+        "gen:commerce-collector-notes",
+        "copy:pricing",
+        "copy:series-data",
+        "gen:engrained-data",
+        "gen:artwork-search"
+      ],
+      "command": "node scripts/build-astro-fast.mjs",
+      "startedSeconds": 9.638063399999998,
+      "seconds": 92.810466,
+      "exitCode": 0
+    },
+    {
+      "id": "copy:redirects",
+      "dependencies": [
+        "build:astro:fast"
+      ],
+      "command": "npx cpx \"_redirects\" dist/",
+      "startedSeconds": 102.4521492,
+      "seconds": 1.767174199999994,
+      "exitCode": 0
+    },
+    {
+      "id": "sanitize:public-output",
+      "dependencies": [
+        "copy:redirects"
+      ],
+      "command": "node scripts/sanitize-public-output-fast.mjs --concurrency=16",
+      "startedSeconds": 104.2222941,
+      "seconds": 5.520724799999996,
+      "exitCode": 0
+    },
+    {
+      "id": "audit:canonical-host",
+      "dependencies": [
+        "sanitize:public-output"
+      ],
+      "command": "node scripts/audit-canonical-host.mjs",
+      "startedSeconds": 109.74688099999999,
+      "seconds": 6.1861301000000095,
+      "exitCode": 0
+    },
+    {
+      "id": "audit:public-smugmug-links",
+      "dependencies": [
+        "audit:canonical-host"
+      ],
+      "command": "node scripts/audit-public-smugmug-links.mjs",
+      "startedSeconds": 115.9363611,
+      "seconds": 5.580364300000001,
+      "exitCode": 0
+    },
+    {
+      "id": "guard:deploy:ssr",
+      "dependencies": [
+        "audit:canonical-host",
+        "audit:public-smugmug-links"
+      ],
+      "command": "node scripts/assert-ssr-deploy-artifact.mjs",
+      "startedSeconds": 121.51999799999999,
+      "seconds": 7.820133600000001,
+      "exitCode": 0
+    }
+  ],
+  "status": "passed",
+  "productionDeployed": false,
+  "completedAt": "2026-12-08T16:50:07.772Z",
+  "completedStages": 26,
+  "expectedStages": 26,
+  "feedSha256": "0b26b90987bf86df7f96fbd4d884f33f37ae1caff61531e9d8e5209cfd3c8cd1",
+  "seconds": 129.3512551
+}

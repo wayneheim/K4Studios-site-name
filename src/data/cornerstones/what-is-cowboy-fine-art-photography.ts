@@ -38,9 +38,9 @@ export const headerImage = {
 
 // Example images - cowboy fine art focused
 export const image1 = {
-  id: "i-mqDfN5z",
-  src: getProxySrc("i-mqDfN5z", "l"),
-  alt: "Cowboy fine art photography — painterly light and narrative restraint"
+  id: "i-2cQVpgH",
+  src: getProxySrc("i-2cQVpgH", "l"),
+  alt: "A smiling woman in a white blouse and checkered vest leans out of the open door of a red stagecoach in bright daylight, her hand gripping the door frame and a cameo brooch at her throat, while a second passenger sits silhouetted inside the coach; this painterly narrative Western photograph catches her between journey and arrival."
 };
 export const image2 = {
   id: "i-fJ9WQSS",

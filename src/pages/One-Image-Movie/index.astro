@@ -9,7 +9,7 @@ import TombstoneNav from '@/components/TombstoneNav.jsx';
 import { sanitizeCarouselForClient } from '@/components/utils/normalizeImage.ts';
 import { getSemanticImageUrl } from '@/utils/imageProxy.js';
 import { getBreadcrumbList, getStructuredData } from '@/components/utils/getStructuredData.ts';
-import { galleryData as westernNarratives } from '@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs';
+import { requireArtworkById } from '@/utils/artworkCatalog.server.js';
 import '@/styles/global.css';
 
 const canonicalUrl = 'https://www.k4studios.com/One-Image-Movie';
@@ -17,17 +17,13 @@ const pageTitle = 'One-Image Movies™ by Wayne Heim | K4 Studios Narrative Art'
 const pageDescription = 'Wayne Heim’s One-Image Movies™ are a K4 Studios narrative-art format where photographic image, title, authored poetic writing, unresolved implication, and viewer participation work together. The final unwritten movie is assembled in the viewer’s mind.';
 const galleryBasePath = '/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color';
 const getAbsoluteProxySrc = (id: string, size = 'xl') => getSemanticImageUrl(id, {}, size, { absolute: true });
-const requireArtwork = (id: string) => {
-  const artwork = westernNarratives.find((item: any) => item.id === id);
-  if (!artwork) throw new Error(`One-Image Movie doorway artwork not found: ${id}`);
-  return artwork;
-};
+const requireArtwork = requireArtworkById;
 
 const sampleSpecs = [
   { id: 'i-HBRmWg4' },
   { id: 'i-JKnW497' },
   { id: 'i-LL2Gp5r' },
-  { id: 'i-89qzJ6S' },
+  { id: 'i-RCwBnQv' },
 ];
 const carouselSlides = sanitizeCarouselForClient(sampleSpecs.map((spec) => {
   const artwork = requireArtwork(spec.id);
@@ -38,7 +34,7 @@ const carouselSlides = sanitizeCarouselForClient(sampleSpecs.map((spec) => {
   };
 }));
 
-// Every representative image currently comes from the Wild West source set too.
+// Resolve representative metadata from the current gallery after reorganizations.
 const collectionDoors = [
   { title: 'Western Narratives', id: 'i-trZrk2w', href: '/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives', subtitle: 'Stories held in a single Western frame.' },
   { title: 'Facing History', id: 'i-fCG2nm8', href: '/Galleries/Painterly-Fine-Art-Photography/Facing-History', subtitle: 'History encountered through lived moments.' },

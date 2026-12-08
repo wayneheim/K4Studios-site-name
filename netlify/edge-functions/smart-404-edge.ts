@@ -241,6 +241,10 @@ async function smart404Edge(request: Request, context: { next: () => Promise<Res
   }
 
   // The Merchant replacement is serving. Retire all legacy Sketch renderers.
+  const retiredMerchantId=pathname.match(/\/(i-[A-Za-z0-9]+)(?:-sketch|\/print\/[^/]+)$/i)?.[1];
+  if(retiredMerchantId&&Object.hasOwn(merchantRouting.retiredById||{},retiredMerchantId)&&merchantRouting.retiredById[retiredMerchantId]===null){
+    return new Response('Gone',{status:410,headers:{'X-Robots-Tag':'noindex','Cache-Control':'public, max-age=86400'}});
+  }
   if(merchantRouting.mode==='shared'&&/\/i-[A-Za-z0-9]+\/print\/[^/]+$/i.test(pathname)) {
     if(!['GET','HEAD'].includes(request.method))return new Response('Method Not Allowed',{status:405,headers:{Allow:'GET, HEAD'}});
     const target=legacyMerchantTarget(request.url,merchantRouting);

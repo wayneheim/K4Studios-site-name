@@ -1,3 +1,4 @@
+import {isPromotionalImage} from '../../utils/promotionalImages.mjs';
 import { siteNav } from '../../data/siteNav';
 
 type Image = {
@@ -62,7 +63,7 @@ function pullOnePerGallery(
       const filePath = '../../data' + gallery.href + '.mjs';
       const mod = allGalleryData[filePath];
       const allImages: Image[] = (mod?.galleryData || mod?.default || []).filter(
-        (img: Image) => img.id && img.id !== 'i-k4studios' && !excludeIds.has(img.id)
+        (img: Image) => isPromotionalImage(img) && !excludeIds.has(img.id)
       );
       if (allImages.length) {
         const highRated = allImages.filter(img => (img.rating ?? 0) >= 4);

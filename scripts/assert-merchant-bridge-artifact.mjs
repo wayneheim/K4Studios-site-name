@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { XMLParser } from 'fast-xml-parser';
 import {validateFullMerchant} from './validate-full-merchant.mjs';
+import {legacyMerchantTarget} from '../src/lib/commerce/merchantRedirects.mjs';
 
 export function assertMerchantBridgeArtifact(workspaceRoot = process.cwd()) {
   const manifestPath = path.join(workspaceRoot, 'src/data/commerce/legacySketchPaths.generated.json');
@@ -11,14 +12,21 @@ export function assertMerchantBridgeArtifact(workspaceRoot = process.cwd()) {
   const output = path.resolve(workspaceRoot, 'dist');
   if (!manifest.paths?.length || new Set(manifest.paths).size !== manifest.paths.length) throw Error('Invalid static Sketch manifest');
   const missing = [];
+  const routing=JSON.parse(fs.readFileSync(path.join(output,'merchant-canonical-paths.json')));
+  const redirects=fs.readFileSync(path.join(output,'_redirects'),'utf8');
   for (const pathname of manifest.paths) {
-    const filename = path.resolve(output, '.' + decodeURIComponent(pathname.replace(/-sketch$/i, '')), 'index.html');
+    const target=legacyMerchantTarget(pathname,routing);
+    if(!target){
+      if(!redirects.includes(pathname+' /410.html 410!'))missing.push(pathname);
+      continue;
+    }
+    const filename = path.resolve(output, '.' + decodeURIComponent(new URL(target).pathname), 'index.html');
     if (!filename.startsWith(output + path.sep) || !fs.existsSync(filename) || fs.statSync(filename).size === 0) missing.push(pathname);
   }
   if (missing.length) throw Error(`Missing ${missing.length} retired Sketch redirect destinations; first: ${missing[0]}`);
   const edgeSource = fs.readFileSync(path.join(workspaceRoot,'netlify/edge-functions/smart-404-edge.ts'),'utf8');
   if (edgeSource.includes('renderMerchantSketchVariant') || fs.existsSync(path.join(workspaceRoot,'src/pages/internal/merchant-sketch/[...artwork].astro'))) throw Error('Legacy Sketch SSR must remain retired');
-  console.log(`[deploy:merchant-guard] PASS: ${manifest.paths.length} retired Sketch URLs target static artwork HTML`);
+  console.log(`[deploy:merchant-guard] PASS: ${manifest.paths.length} retired Sketch URLs resolve to physical artwork HTML or explicit 410 rules`);
   const candidate = path.join(workspaceRoot, 'docs/merchant-feed-flip-2026-11-30/candidate/google-merchant-feed.xml');
   let variants = 0;
   const releasePath=path.join(output,'merchant-release.json');

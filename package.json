@@ -37,6 +37,8 @@
     "gen:engrained-data": "node scripts/generate-engrained-data.mjs",
     "gen:artwork-search": "node scripts/generate-artwork-search-index.mjs",
     "gen:master-data": "node src/scripts/generateMasterGalleryData.cjs",
+    "gen:artwork-routes": "node scripts/generate-artwork-routes.mjs",
+    "refresh:promotional-images": "node scripts/refresh-promotional-images.mjs",
     "gen:chapter-doorway-links": "node scripts/generate-chapter-doorway-assignments.mjs",
     "gen:image-filename-slugs": "node scripts/generate-image-filename-slugs.cjs",
     "gen:image-manifest": "node scripts/generate-image-manifest.cjs",

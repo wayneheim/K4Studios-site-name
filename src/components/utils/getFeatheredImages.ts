@@ -1,3 +1,4 @@
+import {isPromotionalImage} from '../../utils/promotionalImages.mjs';
 type Image = {
   id: string;
   rating?: number;
@@ -31,6 +32,7 @@ export function getFeatheredImages({
   const poolSize = headingCount * poolMultiplier;
   
   function filterAndSort(data: Image[], count: number): Image[] {
+    data = data.filter(image => isPromotionalImage(image));
     const strong = data.filter((img) => !excludeIds.has(img.id) && (img.rating ?? 0) >= minRating);
     const fallback = data.filter((img) => !excludeIds.has(img.id) && (img.rating ?? 0) >= fallbackMin);
     const all = data.filter((img) => !excludeIds.has(img.id));

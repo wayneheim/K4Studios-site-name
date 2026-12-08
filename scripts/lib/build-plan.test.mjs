@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';import fs f
 import {buildPlan} from './build-plan.mjs';
 test('optimized plan preserves every canonical stage and all producer dependencies',()=>{
  const prior=JSON.parse(execFileSync('git',['show','8097e879:package.json'],{encoding:'utf8'}));
- const names=[...prior.scripts.build.matchAll(/npm run ([a-z:-]+)/g)].map(match=>match[1]);names.push('copy:redirects');
+ const names=[...prior.scripts.build.matchAll(/npm run ([a-z:-]+)/g)].map(match=>match[1]);names.push('copy:redirects','gen:artwork-routes','refresh:promotional-images');
  assert.deepEqual(buildPlan.map(step=>step.id).toSorted(),names.toSorted());
  const remaining=new Map(buildPlan.map(step=>[step.id,step])),done=new Set();
  while(remaining.size){const ready=[...remaining.values()].filter(step=>step.dependencies.every(id=>done.has(id)));assert.ok(ready.length,'Acyclic dependencies');for(const step of ready){done.add(step.id);remaining.delete(step.id);}}

@@ -171,7 +171,7 @@ export function linkKeywordBodyHtml(html: string, pagePath: string): string {
     /<a\b([^>]*\bclass=(['"])[^'"]*\bkw-link\b[^'"]*\2[^>]*)>([\s\S]*?)<\/a>/gi,
     (anchor, attributes, _quote, label) => {
       if (ROTATING_TERMS.has(normalizeLabel(label))) return label;
-      if (/href=(['"])[^'"]*\/(?:i-3HM43Zv|i-nbvxtrR)\1/i.test(attributes)) {
+      if (/href=(['"])[^'"]*\/(?:i-GRPQRdL|i-SPd5h6X)\1/i.test(attributes)) {
         return anchor.replace(/href=(['"])[^'"]*\1/i, `href="${COWBOY_COLOR_COLLECTION}"`);
       }
       return anchor;

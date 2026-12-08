@@ -101,7 +101,9 @@ export function validateFullMerchant({root=process.cwd(),baselineFile=path.join(
   }
   const legacy=JSON.parse(fs.readFileSync(path.join(root,'src/data/commerce/legacySketchPaths.generated.json'))).paths;
   for(const old of legacy) {
-    const target=legacyMerchantTarget(old+'?utm_source=google',routing);assert.ok(target&&!new URL(target).pathname.endsWith('-sketch'));
+    const target=legacyMerchantTarget(old+'?utm_source=google',routing);
+    if(!target){assert.ok(fs.readFileSync(path.join(directory,'_redirects'),'utf8').includes(old+' /410.html 410!'),'Removed artwork must have an explicit 410 rule: '+old);continue;}
+    assert.ok(!new URL(target).pathname.endsWith('-sketch'));
     const file=path.join(directory,new URL(target).pathname,'index.html');assert.ok(fs.existsSync(file),'Legacy Sketch redirect target missing: '+old);
   }
   const sitemaps=fs.readdirSync(directory).filter(file=>/sitemap.*\.xml$/.test(file));

@@ -1,0 +1,182 @@
+{
+  "checkedAt": "2026-12-08T16:47:03.619Z",
+  "filesChecked": 660,
+  "reselectedImages": 11,
+  "changes": [
+    {
+      "file": "src/pages/authentic-cowboy-life.astro",
+      "from": "i-mqDfN5z",
+      "to": "i-2cQVpgH",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/pages/Blog/collecting-fine-art-photography-beginners-guide.astro",
+      "from": "i-89qzJ6S",
+      "to": "i-RCwBnQv",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/pages/Narrative-Western-Art/index.astro",
+      "from": "i-89qzJ6S",
+      "to": "i-RCwBnQv",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/pages/Narrative-Western-Art/index.astro",
+      "from": "i-LmpRvHw",
+      "to": "i-CDWDNGQ",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color"
+    },
+    {
+      "file": "src/pages/One-Image-Movie/index.astro",
+      "from": "i-89qzJ6S",
+      "to": "i-RCwBnQv",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/pages/Other/One-Image-Movie.astro",
+      "from": "i-89qzJ6S",
+      "to": "i-RCwBnQv",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/components/utils/autoLinkKeywordsInText.ts",
+      "from": "i-3HM43Zv",
+      "to": "i-GRPQRdL",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    },
+    {
+      "file": "src/components/utils/autoLinkKeywordsInText.ts",
+      "from": "i-4pVqPVw",
+      "to": "i-jDmnnrm",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    },
+    {
+      "file": "src/components/utils/autoLinkKeywordsInText.ts",
+      "from": "i-5XC2cj5",
+      "to": "i-9BbQphG",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    },
+    {
+      "file": "src/components/utils/autoLinkKeywordsInText.ts",
+      "from": "i-RrRPTZP",
+      "to": "i-7K9GG9z",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    },
+    {
+      "file": "src/components/utils/autoLinkKeywordsInText.ts",
+      "from": "i-fszvgmq",
+      "to": "i-VBm2bg7",
+      "gallery": "/Galleries/Fine-Art-Photography/Architecture/Gallery"
+    },
+    {
+      "file": "src/components/utils/autoLinkKeywordsInText.ts",
+      "from": "i-nbvxtrR",
+      "to": "i-SPd5h6X",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    },
+    {
+      "file": "src/components/utils/autoLinkKeywordsInText.ts",
+      "from": "i-ps4qwgF",
+      "to": "i-H8rkkrz",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/components/utils/linkKeywordBodyHtml.ts",
+      "from": "i-3HM43Zv",
+      "to": "i-GRPQRdL",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    },
+    {
+      "file": "src/components/utils/linkKeywordBodyHtml.ts",
+      "from": "i-nbvxtrR",
+      "to": "i-SPd5h6X",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+    },
+    {
+      "file": "src/data/cornerstones/essays/what-is-contemporary-western-art.astro",
+      "from": "i-89qzJ6S",
+      "to": "i-RCwBnQv",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/data/cornerstones/what-is-contemporary-western-art.json",
+      "from": "i-89qzJ6S",
+      "to": "i-RCwBnQv",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/data/cornerstones/what-is-cowboy-fine-art-photography.json",
+      "from": "i-mqDfN5z",
+      "to": "i-2cQVpgH",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/data/cornerstones/what-is-cowboy-fine-art-photography.ts",
+      "from": "i-mqDfN5z",
+      "to": "i-2cQVpgH",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/data/cornerstones/what-is-historical-western-photography.json",
+      "from": "i-89qzJ6S",
+      "to": "i-RCwBnQv",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/data/cornerstones/what-is-historical-western-photography.ts",
+      "from": "i-89qzJ6S",
+      "to": "i-RCwBnQv",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/data/cornerstones/what-is-the-wild-west.json",
+      "from": "i-89qzJ6S",
+      "to": "i-RCwBnQv",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/data/cornerstones/what-is-western-fine-art-photography.ts",
+      "from": "i-89qzJ6S",
+      "to": "i-RCwBnQv",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/data/doorway/commercialIntentPages.ts",
+      "from": "i-89qzJ6S",
+      "to": "i-RCwBnQv",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/data/doorway/commercialIntentPages.ts",
+      "from": "i-LmpRvHw",
+      "to": "i-CDWDNGQ",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color"
+    },
+    {
+      "file": "src/data/doorway/western-fine-art.ts",
+      "from": "i-LmpRvHw",
+      "to": "i-CDWDNGQ",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color"
+    },
+    {
+      "file": "src/data/exactMatchWesternPages.ts",
+      "from": "i-89qzJ6S",
+      "to": "i-RCwBnQv",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    },
+    {
+      "file": "src/data/exactMatchWesternPages.ts",
+      "from": "i-LmpRvHw",
+      "to": "i-CDWDNGQ",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color"
+    },
+    {
+      "file": "src/data/storySlider.ts",
+      "from": "i-wdF6Hw3",
+      "to": "i-9BJr2pc",
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+    }
+  ],
+  "policy": "Only invalid fixed promotional selections are refreshed, within their original collection, preferring rating 4+. Valid selections stay unchanged. No gallery/product/edition records are edited."
+}

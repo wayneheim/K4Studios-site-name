@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import {XMLParser,XMLBuilder} from 'fast-xml-parser';
 import {getSharedMerchantCatalog,excludedMerchantPath,sharedMerchantEnabled} from '../../src/data/commerce/sharedCatalog.server.js';
 import {legacyMerchantTarget} from '../../src/lib/commerce/merchantRedirects.mjs';
+import {artworkRedirectRules} from './artwork-routes.mjs';
 const parser=new XMLParser({ignoreAttributes:false,parseTagValue:false});
 const sha=value=>crypto.createHash('sha256').update(value).digest('hex');
 const START='# BEGIN SHARED MERCHANT REDIRECTS',END='# END SHARED MERCHANT REDIRECTS';
@@ -34,6 +35,10 @@ export function prepareMerchantReleaseInputs({root=process.cwd(),mode=sharedMerc
   feed.rss.channel.item=items.filter(item=>!retired.includes(item['g:id']));
   const output=new XMLBuilder({ignoreAttributes:false,format:true}).build(feed);
   const routing={mode,enabled:mode==='shared'||process.env.K4_MERCHANT_QUERY_COMPAT==='1',canonicalById:{},defaultPrintById:{}};
+  const artworkRoutes=JSON.parse(fs.readFileSync(path.join(root,'src/data/artworkRoutes.generated.json')));
+  routing.retiredById={};
+  for(const row of artworkRoutes.moved)if(row.archived)routing.retiredById[row.id]=row.to;
+  for(const row of artworkRoutes.gone)routing.retiredById[row.id]=null;
   for(const [id,group] of catalog.byImageId)routing.canonicalById[id]=new URL(group.canonicalUrl).pathname;
   for(const row of catalog.byOfferId.values())if(row.offer.seriesKey==='engrained'&&row.entry.image.id!==row.group.imageId)
     routing.defaultPrintById[row.entry.image.id]=row.offer.productKey;
@@ -49,8 +54,12 @@ export function prepareMerchantReleaseInputs({root=process.cwd(),mode=sharedMerc
   for(const gallery of [...galleries].sort())rules.push(`${gallery}/:imageId/print/:variant https://www.k4studios.com${gallery}/:imageId?print=:variant 301!`);
   const redirectFile=path.join(root,'public/_redirects');
   let redirects=fs.readFileSync(redirectFile,'utf8');
+  const moveStart='# BEGIN ARTWORK MOVE REDIRECTS',moveEnd='# END ARTWORK MOVE REDIRECTS';
+  const moveIndex=redirects.indexOf(moveStart);if(moveIndex>=0){const end=redirects.indexOf(moveEnd,moveIndex);assert.ok(end>=0);redirects=redirects.slice(0,moveIndex)+redirects.slice(end+moveEnd.length);}
   const previous=redirects.indexOf(START);if(previous>=0){const end=redirects.indexOf(END,previous);assert.ok(end>=0);redirects=redirects.slice(0,previous)+redirects.slice(end+END.length);}
   if(mode==='shared')redirects=START+'\n'+rules.join('\n')+'\n'+END+'\n'+redirects.trimStart();
+  const moveRules=artworkRedirectRules(artworkRoutes,routing);
+  redirects=moveStart+'\n'+moveRules.join('\n')+'\n'+moveEnd+'\n'+redirects.trimStart();
   const revisionsFile=path.join(root,'public/merchant-catalog-revisions.json');
   const previousRevisions=fs.existsSync(revisionsFile)?JSON.parse(fs.readFileSync(revisionsFile,'utf8')):{};
   const revisions={},now=new Date().toISOString();

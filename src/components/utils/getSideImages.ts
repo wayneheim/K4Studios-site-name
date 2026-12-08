@@ -1,3 +1,4 @@
+import {isPromotionalImage} from '../../utils/promotionalImages.mjs';
 import { siteNav } from '../../data/siteNav';
 
 type Image = {
@@ -84,7 +85,7 @@ function getSmartFeatheredImages({
       const nestedPath = '../../data' + child.href + '/' + lastSegment + '.mjs';
       const mod: any = allGalleryData[filePath] || allGalleryData[nestedPath];
       const allImages: Image[] = (mod?.galleryData || mod?.default || [])
-        .filter((img: Image) => img.id && img.id !== 'i-k4studios' && !excludeIds.has(img.id))
+        .filter((img: Image) => isPromotionalImage(img) && !excludeIds.has(img.id))
         .map((img: Image) => ({ ...img, __galleryHref: child.href }));
       const highRated = allImages.filter(img => (img.rating ?? 0) >= 4);
       const lowRated = allImages.filter(img => (img.rating ?? 0) < 4);
@@ -139,7 +140,7 @@ function getClassicFeatheredImages({
     const nestedPath = '../../data' + child.href + '/' + lastSegment + '.mjs';
     const mod: any = allGalleryData[filePath] || allGalleryData[nestedPath];
     const allImages: Image[] = (mod?.galleryData || mod?.default || [])
-      .filter((img: Image) => img.id && img.id !== 'i-k4studios' && !excludeIds.has(img.id))
+      .filter((img: Image) => isPromotionalImage(img) && !excludeIds.has(img.id))
       .map((img: Image) => ({ ...img, __galleryHref: child.href }));
     const highRated = allImages.filter(img => (img.rating ?? 0) >= 4);
     const lowRated = allImages.filter(img => (img.rating ?? 0) < 4);
@@ -202,7 +203,7 @@ export function getSideImages({
       const nestedPath = '../../data' + child.href + '/' + lastSegment + '.mjs';
       const mod: any = allGalleryData[filePath] || allGalleryData[nestedPath];
       return (mod?.galleryData || mod?.default || [])
-        .filter((img: Image) => img.id && img.id !== 'i-k4studios' && !excludeIds.has(img.id))
+        .filter((img: Image) => isPromotionalImage(img) && !excludeIds.has(img.id))
         .map((img: Image) => ({ ...img, __galleryHref: child.href }));
     });
     if (wcpImages.length) {

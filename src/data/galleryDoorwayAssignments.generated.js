@@ -266,7 +266,7 @@ export const galleryDoorwayCursors = {
 };
 
 export const galleryDoorwayAssignmentMeta = {
-  "generatedAt": "2026-12-07T17:22:27.070Z",
+  "generatedAt": "2026-12-08T16:47:59.820Z",
   "assignedCount": 50,
   "themeCounts": {
     "nativeAmerican": 2,

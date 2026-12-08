@@ -69,9 +69,9 @@ export const bodyImages = [
     alt: "Frontier scene with atmospheric depth"
   },
   {
-    id: "i-89qzJ6S",
-    src: getProxySrc("i-89qzJ6S", "l"),
-    alt: "Character study in warm directional light"
+    id: "i-RCwBnQv",
+    src: getProxySrc("i-RCwBnQv", "l"),
+    alt: "Two cowboys on a rocky outcrop under a stormy sky, one mounted on a pinto horse pointing forward and the other standing with a pistol in hand."
   },
   {
     id: "i-c5K798H",

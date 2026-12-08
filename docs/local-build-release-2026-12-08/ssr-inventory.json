@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-12-08T16:49:31.358Z",
+  "paths": [
+    "/admin/GalleryDataSwapper",
+    "/admin/gallerydataswapper",
+    "/admin/print/certificate/:certificateId",
+    "/admin/print/certificate/:certificateid",
+    "/api/cart/quote"
+  ],
+  "unusedSystemEndpointsRouted": false,
+  "unmatchedURLs": "CDN 404.html",
+  "patched": 1
+}

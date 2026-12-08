@@ -1,3 +1,4 @@
+import {isPromotionalImage} from '../../utils/promotionalImages.mjs';
 import { getOrderedWesternGalleryPaths } from '@/data/carousel/westernRouting.ts';
 
 import { galleryData as cowboyColorDataFull } from '@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs';
@@ -28,7 +29,7 @@ export const westernLandingGalleryDataMap: Record<string, any[]> = {
 export function findWesternLandingImage(id: string, preferredPath: string) {
   for (const galleryPath of getOrderedWesternGalleryPaths(preferredPath)) {
     const galleryData = westernLandingGalleryDataMap[galleryPath] || [];
-    const image = galleryData.find((entry: any) => entry.id === id);
+    const image = galleryData.find((entry: any) => entry.id === id && isPromotionalImage(entry, galleryPath));
     if (image) {
       return {
         img: image,

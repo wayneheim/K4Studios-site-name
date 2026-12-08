@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { assertMerchantBridgeArtifact } from './assert-merchant-bridge-artifact.mjs';
+import {auditPromotionalImages} from './audit-promotional-images.mjs';
 
 const workspaceRoot = process.cwd();
 const candidates = [
@@ -30,6 +31,7 @@ if (artifact.endsWith('.mjs') && /path:\s*['"]\/\*['"]/.test(fs.readFileSync(art
 }
 try {
   assertMerchantBridgeArtifact(workspaceRoot);
+  auditPromotionalImages(workspaceRoot);
 } catch (error) {
   console.error('[deploy:merchant-guard] REFUSING DEPLOY: ' + error.message);
   process.exit(1);

@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+import {buildArtworkRoutes} from './lib/artwork-routes.mjs';
+const historyFile='src/data/artworkRouteHistory.json';
+const history=JSON.parse(fs.readFileSync(historyFile));
+const {galleryDataMap}=await import(pathToFileURL(path.resolve('src/data/galleryMaps/MasterGalleryData.mjs')));
+const routes=buildArtworkRoutes(galleryDataMap,history);
+fs.writeFileSync(historyFile,JSON.stringify(routes.history,null,2)+'\n');
+const {history:_,...manifest}=routes;
+fs.writeFileSync('src/data/artworkRoutes.generated.json',JSON.stringify(manifest)+'\n');
+fs.mkdirSync('.netlify',{recursive:true});
+fs.writeFileSync('.netlify/artwork-route-audit.json',JSON.stringify({checkedAt:new Date().toISOString(),artworks:Object.keys(routes.byId).length,moved:routes.moved,gone:routes.gone,policy:'Compare authoritative current galleries against persisted route history before Astro rendering. Direct physical-target redirects; removed artworks return 410. No request-time lookup or new functions.'},null,2)+'\n');
+console.log('[artwork-routes] '+Object.keys(routes.byId).length+' artworks; '+routes.moved.length+' moved paths; '+routes.gone.length+' removed paths.');

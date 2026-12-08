@@ -1,3 +1,4 @@
+import {isPromotionalImage} from '../../utils/promotionalImages.mjs';
 import { siteNav } from '../../data/siteNav';
 import { normalizeImage } from './normalizeImage';
 

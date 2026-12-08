@@ -1,3 +1,4 @@
+import {isPromotionalImage} from '../../utils/promotionalImages.mjs';
 import { siteNav } from '../../data/siteNav';
 
 type Image = {
@@ -108,7 +109,7 @@ function getSmartFeatheredImages({
         return { high: [], low: [] };
       }
       const galleryImages: Image[] = (mod.galleryData || mod.default || [])
-        .filter((img: Image) => img.id && img.id !== 'i-k4studios' && !excludeIds.has(img.id))
+        .filter((img: Image) => isPromotionalImage(img) && !excludeIds.has(img.id))
         .map(img => ({ ...img, __galleryHref: child.href }));
       console.log(`📦 ${filePath} → ${galleryImages.length} images`);
       const highRated = galleryImages.filter(img => (img.rating ?? 0) >= 4);
@@ -166,7 +167,7 @@ function getClassicFeatheredImages({
       return { high: [], low: [] };
     }
     const galleryImages: Image[] = (mod.galleryData || mod.default || [])
-      .filter((img: Image) => img.id && img.id !== 'i-k4studios' && !excludeIds.has(img.id))
+      .filter((img: Image) => isPromotionalImage(img) && !excludeIds.has(img.id))
       .map(img => ({ ...img, __galleryHref: baseHref }));
     console.log(`📦 ${filePath} → ${galleryImages.length} images`);
     const highRated = galleryImages.filter(img => (img.rating ?? 0) >= 4);

@@ -1,3 +1,4 @@
+import {isPromotionalImage} from '../../utils/promotionalImages.mjs';
 import { siteNav } from '../../data/siteNav';
 import { WESTERN_POOL_PATHS, resolveCarouselGalleryHref } from '@/data/carousel/westernRouting.ts';
 import { normalizeImage } from './normalizeImage';
@@ -83,7 +84,7 @@ function pullImagesFromGalleries(
     const filePath = '../../data' + gallery.href + '.mjs';
     const mod: any = allGalleryData[filePath];
     let images: Image[] = (mod?.galleryData || mod?.default || []).filter(
-      (img: Image) => img.id && img.id !== 'i-k4studios' && !excludeIds.has(img.id)
+      (img: Image) => isPromotionalImage(img) && !excludeIds.has(img.id)
     );
     images.forEach(img => (img.galleryPath = gallery.href));
     allImages = allImages.concat(images);

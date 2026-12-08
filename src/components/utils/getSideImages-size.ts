@@ -1,3 +1,4 @@
+import {isPromotionalImage} from '../../utils/promotionalImages.mjs';
 import { siteNav } from '../../data/siteNav';
 
 type Image = {
@@ -83,7 +84,7 @@ function getSmartFeatheredImages({
       const filePath = '../../data' + child.href + '.mjs';
       const mod: any = allGalleryData[filePath];
       const allImages: Image[] = (mod?.galleryData || mod?.default || [])
-        .filter((img: Image) => img.id && img.id !== 'i-k4studios' && !excludeIds.has(img.id))
+        .filter((img: Image) => isPromotionalImage(img) && !excludeIds.has(img.id))
         .map((img: Image) => ({
           ...img,
           __galleryHref: child.href,
@@ -144,7 +145,7 @@ function getClassicFeatheredImages({
     const filePath = '../../data' + child.href + '.mjs';
     const mod: any = allGalleryData[filePath];
     const allImages: Image[] = (mod?.galleryData || mod?.default || [])
-      .filter((img: Image) => img.id && img.id !== 'i-k4studios' && !excludeIds.has(img.id))
+      .filter((img: Image) => isPromotionalImage(img) && !excludeIds.has(img.id))
       .map((img: Image) => ({
         ...img,
         __galleryHref: child.href,
@@ -204,7 +205,7 @@ export function getSideImages({
       const filePath = '../../data' + child.href + '.mjs';
       const mod: any = allGalleryData[filePath];
       return (mod?.galleryData || mod?.default || [])
-        .filter((img: Image) => img.id && img.id !== 'i-k4studios' && !excludeIds.has(img.id))
+        .filter((img: Image) => isPromotionalImage(img) && !excludeIds.has(img.id))
         .map((img: Image) => ({ ...img, __galleryHref: child.href }));
     });
     if (wcpImages.length) {

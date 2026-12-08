@@ -36,7 +36,7 @@ export const getAbsoluteProxySrc = (id: string, size: string = "l") => getSemant
 // Header bar: 5 unique images fading from edges to center (none reused in demo section)
 export const headerImages = [
   { id: "i-6Ffpw9t", alt: "Frontier scene with atmospheric depth" },
-  { id: "i-89qzJ6S", alt: "Character study in warm directional light" },
+  { id: "i-RCwBnQv", alt: "Two cowboys on a rocky outcrop under a stormy sky, one mounted on a pinto horse pointing forward and the other standing with a pistol in hand." },
   { id: "i-c5K798H", alt: "Defiant moment — tension composed rather than captured" },
   { id: "i-LCspRF4", alt: "Cowboy at dusk in quiet reflection" },
   { id: "i-4Hz6D7k", alt: "Native American subject with compositional dignity" },

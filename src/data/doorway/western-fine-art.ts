@@ -23,7 +23,7 @@ const titles = [
 export const heroPortraitIds = [
   'i-LCspRF4', // Day in Review — narrative color, image 2
   'i-ncFcHDM', // One Last Look — cowboy color, image 1
-  'i-LmpRvHw', // Watching the High Ground — Native American color, image 3
+  'i-CDWDNGQ', // Horned — Native American color, image 3
   'i-SNtZNVm', // The Long Bend — Western landscape, image 4
   'i-mqQxwNn', // Standing Watch — narrative black and white, image 1
   'i-2GsTkqf', // Standing His Ground — cowboy black and white, image 2
