@@ -1,0 +1,284 @@
+{
+  "checkedAt": "2026-12-11T02:47:05.086Z",
+  "releaseDate": "2026-12-10",
+  "status": "Published and ordinary public URLs verified",
+  "authorization": "Wayne approved publishing all completed repository work, requested a local build and upload, Git synchronization, and restart of dev on 8888.",
+  "git": {
+    "sourceCommit": "0535cedc5cb3dc267922475536e813a6c4788566",
+    "files": 422,
+    "branch": "main",
+    "remote": "origin/main",
+    "pushed": true,
+    "remoteShaVerified": true,
+    "hostedBuildSkipped": true
+  },
+  "deployment": {
+    "id": "6b1b6204733ab58a075bd087",
+    "state": "ready",
+    "publishedAt": "2026-12-11T02:40:40.291Z",
+    "url": "https://www.k4studios.com",
+    "deployUrl": "https://6b1b6204733ab58a075bd087--k4studios.netlify.app",
+    "builtLocally": true,
+    "uploadedPrebuilt": true
+  },
+  "build": {
+    "status": "passed",
+    "completedStages": 28,
+    "expectedStages": 28,
+    "seconds": 168.16181690000002,
+    "pricingSourceMatchesPublishedFile": true
+  },
+  "verification": {
+    "testsPassed": 149,
+    "merchant": {
+      "offers": 8158,
+      "variants": 9173,
+      "canonicalGroups": 3493,
+      "sitemaps": 26
+    },
+    "browser": {
+      "checkedAt": "2026-12-11T02:43:38.751Z",
+      "status": "passed",
+      "ordinaryUrls": true,
+      "rows": [
+        {
+          "route": "/",
+          "status": 200,
+          "canonical": "https://www.k4studios.com/",
+          "cacheControl": "public,max-age=3600,must-revalidate",
+          "photographs": 2,
+          "example": {
+            "url": "https://www.k4studios.com/img/i-7Mzzbvp/m/last-hand-wild-west.webp?__k4delivery=r2-20261129",
+            "width": 599,
+            "height": 415
+          },
+          "errors": []
+        },
+        {
+          "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+          "status": 200,
+          "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+          "cacheControl": "public,max-age=86400,must-revalidate",
+          "photographs": 3,
+          "example": {
+            "url": "https://www.k4studios.com/img/i-qLzRgbS/s/in-the-presence-of-time-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+            "width": 400,
+            "height": 300
+          },
+          "errors": []
+        },
+        {
+          "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all",
+          "status": 200,
+          "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all",
+          "cacheControl": "public,max-age=86400,must-revalidate",
+          "photographs": 10,
+          "example": {
+            "url": "https://www.k4studios.com/img/i-SDjNXTK/m/first-impressions-na-narratives-color.webp?__k4delivery=r2-20261129",
+            "width": 225,
+            "height": 300
+          },
+          "errors": []
+        },
+        {
+          "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White/all",
+          "status": 200,
+          "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White/all",
+          "cacheControl": "public,max-age=86400,must-revalidate",
+          "photographs": 9,
+          "example": {
+            "url": "https://www.k4studios.com/img/i-7vSccct/m/no-room-for-error-na-narratives-black-white.webp?__k4delivery=r2-20261129",
+            "width": 400,
+            "height": 283
+          },
+          "errors": []
+        },
+        {
+          "route": "/Other/Expeditions/echoes-of-the-west-2026",
+          "status": 200,
+          "canonical": "https://www.k4studios.com/Other/Expeditions/echoes-of-the-west-2026",
+          "cacheControl": "public,max-age=0,s-maxage=60,must-revalidate",
+          "photographs": 24,
+          "example": {
+            "url": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/2/LsM8RsHMh4tkjqBktJRgxPSwtrkTZv92m8HXCJZh5/M/_HF24220-Edit-Edit-M.jpg",
+            "width": 333,
+            "height": 450
+          },
+          "errors": []
+        },
+        {
+          "route": "/pricingConfig.json",
+          "status": 200,
+          "bytes": 5126,
+          "matchesLocalBuild": true,
+          "cacheControl": "public, max-age=86400, must-revalidate"
+        },
+        {
+          "route": "/sitemap.xml",
+          "status": 200,
+          "bytes": 58768,
+          "matchesLocalBuild": true,
+          "cacheControl": "public,max-age=3600,must-revalidate"
+        },
+        {
+          "route": "/product-sitemap.xml",
+          "status": 200,
+          "bytes": 628993,
+          "matchesLocalBuild": true,
+          "cacheControl": "public,max-age=3600,must-revalidate"
+        },
+        {
+          "route": "/google-merchant-feed.xml",
+          "status": 200,
+          "bytes": 11004727,
+          "matchesLocalBuild": true,
+          "cacheControl": "public,max-age=3600,must-revalidate"
+        }
+      ]
+    },
+    "commerceHealth": {
+      "checkedAt": "2026-12-11T02:46:13.322Z",
+      "status": "passed",
+      "rows": [
+        {
+          "worker": "k4-commerce-sandbox",
+          "health": 200,
+          "mode": "sandbox",
+          "configured": true,
+          "livePaymentsEnabled": false,
+          "quote": 200,
+          "totalCents": 53200,
+          "editionConfirmationActive": false,
+          "cacheControl": "no-store",
+          "ordersCreated": 0,
+          "paymentsInitiated": 0
+        },
+        {
+          "worker": "k4-commerce-live",
+          "health": 200,
+          "mode": "live",
+          "configured": true,
+          "livePaymentsEnabled": true,
+          "quote": 200,
+          "totalCents": 53000,
+          "editionConfirmationActive": false,
+          "cacheControl": "no-store",
+          "ordersCreated": 0,
+          "paymentsInitiated": 0
+        }
+      ]
+    }
+  },
+  "workers": {
+    "publishedCommerce": [
+      {
+        "worker": "k4-commerce-sandbox",
+        "httpStatus": 200,
+        "editionConfirmationCodePresent": true,
+        "editionConfirmationSandboxRestriction": true,
+        "createdOn": "2026-12-11T02:40:32.891165Z",
+        "versions": [
+          {
+            "versionId": "33c86155-8c1f-4627-bf09-98894dbd8d3a",
+            "percentage": 100
+          }
+        ]
+      },
+      {
+        "worker": "k4-commerce-live",
+        "httpStatus": 200,
+        "editionConfirmationCodePresent": true,
+        "editionConfirmationSandboxRestriction": true,
+        "createdOn": "2026-12-11T02:41:12.031826Z",
+        "versions": [
+          {
+            "versionId": "55ea652d-7f0e-4d03-b5a3-e23b4e483963",
+            "percentage": 100
+          }
+        ]
+      }
+    ],
+    "alreadyPublishedAndVersionVerified": {
+      "analytics": "10b1a1db-20c6-48cb-b1e9-820a0de2ffb6",
+      "imageProxy": "7a07a925-4eb1-4f3e-b1d9-7cb7f43194cb",
+      "imagePublisher": "f7c91e79-bc6a-4598-9410-c78bbb925c2d"
+    },
+    "existingVariablesPreserved": true
+  },
+  "editionConfirmation": {
+    "codePublished": true,
+    "activeInSandbox": false,
+    "activeInProduction": false,
+    "restriction": "Feature is hard-limited to PAYPAL_ENV=sandbox and requires an explicit enabled flag. This release does not enable the flag or reconcile edition inventory.",
+    "sandboxMigrationsApplied": [
+      "0009_order_processing.sql",
+      "0010_promotions.sql",
+      "0011_edition_confirmation.sql"
+    ],
+    "liveDatabaseChanged": false
+  },
+  "cache": {
+    "publicPageAndDataUrlsPurged": 9430,
+    "batches": 315,
+    "releaseDataUrlsPurgedSeparately": 17,
+    "purgeEverything": false,
+    "imagesPurged": false,
+    "ordinaryPublicVerificationPassed": true,
+    "supplementReason": "The product sitemap was unchanged versus the immediately previous Netlify artifact but an older ordinary Cloudflare copy remained. Purged modified source data URLs and documented affected theme variants, then verified the ordinary product sitemap matches dist."
+  },
+  "retainedPhysicalHashedAssets": 1367,
+  "dev": {
+    "url": "http://localhost:8888",
+    "restarted": true,
+    "httpStatus": 200,
+    "command": "npm run dev:netlify",
+    "background": true
+  },
+  "closingServingInventory": {
+    "publicPages": "Build-time physical HTML/data served without Netlify Functions for browsing. Existing Netlify Edge gallery/Expedition routing remains active; Edge invocations are not represented as zero.",
+    "remainingSSR": [
+      "/admin/GalleryDataSwapper",
+      "/admin/gallerydataswapper",
+      "/admin/print/certificate/:certificateId",
+      "/admin/print/certificate/:certificateid",
+      "/api/cart/quote"
+    ],
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "cachePolicy": "Existing live-data behavior retained. Data Swapper no-cache; certificate route has no explicit source cache override and its effective response policy was not re-probed.",
+      "expectedInvocationsPerDay": "Wayne-only, on demand. Prior partial 24h accounting observed 0 admin markers across 29 functions; this is not a complete current daily measurement or a hard budget.",
+      "priorMeasurement": "See docs/collection-filter-tracking-release-2026-12-10.json for the prior partial Dec 8 accounting."
+    },
+    "cartCompatibility": {
+      "route": "/api/cart/quote",
+      "cachePolicy": "no-store",
+      "expectedInvocationsPerDay": "0 from active checkout, which uses Cloudflare Commerce. One Netlify invocation per direct request; direct daily volume was not measured."
+    },
+    "expedition": {
+      "delivery": "Existing approved refresh remains active without a site publish. Real public SmugMug photographs decoded in the production browser.",
+      "observedPageCachePolicy": "public,max-age=0,s-maxage=60,must-revalidate",
+      "policyChanged": false
+    },
+    "netlify": {
+      "addedBrowsingInvocationsPerDay": 0,
+      "addedTransactionInvocationsPerDay": 0,
+      "newFunctions": 0,
+      "newSSR": 0,
+      "newSchedules": 0,
+      "existingFunctionCount": 29,
+      "existingEdgeFunctionCount": 3
+    },
+    "cloudflare": {
+      "newBrowsingInvocationsPerDay": 0,
+      "newTransactionInvocationsPerDay": 0,
+      "newSchedules": 0,
+      "existingCommerceSchedules": "Each existing */5 * * * * schedule: 60/5 x 24 = 288 executions/day. Sandbox + live = 2 x 288 = 576 Cloudflare scheduled executions/day before retries, unchanged. Netlify scheduled executions added: 0.",
+      "existingTracking": "One existing POST per committed collection control action. Prior approved example: 1000 visits/day x 10% control use x 8 actions = 800 Cloudflare browsing calls/day; unchanged by this release."
+    }
+  }
+}
