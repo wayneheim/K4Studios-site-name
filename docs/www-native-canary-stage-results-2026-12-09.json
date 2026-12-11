@@ -1,0 +1,487 @@
+{
+  "reviewDate": "2026-12-09",
+  "status": "PASS: native delivery correctness AND Worker bypass at existing www image URL; full restoration verified",
+  "deliveryCorrectnessPassed": true,
+  "workerBypassProven": true,
+  "bypassEvidenceMethod": "Provider retrospective HTTP analytics, exact test Ray IDs plus host/path/time and explicit edgeWorkerHandled predicates; unrelated traffic excluded",
+  "providerCounts": {
+    "nativeAll": 4,
+    "nativeWorker": 0,
+    "nativeNoWorker": 4,
+    "controlAll": 2,
+    "controlWorker": 2
+  },
+  "providerDataSampled": false,
+  "providerRayEvidence": {
+    "checkedAt": "2026-12-10T03:15:16.238Z",
+    "method": "Provider retrospective HTTP analytics, exact test Ray IDs plus host/path/time and explicit edgeWorkerHandled predicates; unrelated traffic excluded",
+    "httpStatus": 200,
+    "errors": null,
+    "window": {
+      "start": "2026-12-10T03:11:04.254Z",
+      "end": "2026-12-10T03:11:43.038Z"
+    },
+    "nativeRequests": [
+      {
+        "label": "after-first-connection",
+        "ray": "a6791032ff66cf5e",
+        "status": 200,
+        "startedAt": "2026-12-10T03:11:37.344Z"
+      },
+      {
+        "label": "after-repeat-connection",
+        "ray": "a6791034091fcf5e",
+        "status": 200,
+        "startedAt": "2026-12-10T03:11:37.574Z"
+      },
+      {
+        "label": "native-bare-path-head",
+        "ray": "a6791034a9f6bd4a",
+        "status": 200,
+        "startedAt": "2026-12-10T03:11:37.645Z"
+      },
+      {
+        "label": "native-existing-conditional",
+        "ray": "a6791035f89c3a24",
+        "status": 304,
+        "startedAt": "2026-12-10T03:11:37.852Z"
+      }
+    ],
+    "workerControls": [
+      {
+        "label": "worker-control-before",
+        "ray": "a6790f718ba590ce",
+        "status": 200,
+        "startedAt": "2026-12-10T03:11:06.254Z"
+      },
+      {
+        "label": "worker-control-after",
+        "ray": "a6791036db333a24",
+        "status": 200,
+        "startedAt": "2026-12-10T03:11:38.038Z"
+      }
+    ],
+    "counts": {
+      "nativeAll": 4,
+      "nativeWorker": 0,
+      "nativeNoWorker": 4,
+      "controlAll": 2,
+      "controlWorker": 2
+    },
+    "sampled": false,
+    "providerRows": {
+      "controlAll": [
+        {
+          "avg": {
+            "sampleInterval": 1
+          },
+          "count": 1,
+          "dimensions": {
+            "clientRequestPath": "/img/i-gJ9dPt9/s.webp",
+            "datetime": "2026-12-10T03:11:06Z",
+            "edgeResponseStatus": 200
+          }
+        },
+        {
+          "avg": {
+            "sampleInterval": 1
+          },
+          "count": 1,
+          "dimensions": {
+            "clientRequestPath": "/img/i-gJ9dPt9/s.webp",
+            "datetime": "2026-12-10T03:11:38Z",
+            "edgeResponseStatus": 200
+          }
+        }
+      ],
+      "controlWorker": [
+        {
+          "avg": {
+            "sampleInterval": 1
+          },
+          "count": 1,
+          "dimensions": {
+            "clientRequestPath": "/img/i-gJ9dPt9/s.webp",
+            "datetime": "2026-12-10T03:11:06Z",
+            "edgeResponseStatus": 200
+          }
+        },
+        {
+          "avg": {
+            "sampleInterval": 1
+          },
+          "count": 1,
+          "dimensions": {
+            "clientRequestPath": "/img/i-gJ9dPt9/s.webp",
+            "datetime": "2026-12-10T03:11:38Z",
+            "edgeResponseStatus": 200
+          }
+        }
+      ],
+      "nativeAll": [
+        {
+          "avg": {
+            "sampleInterval": 1
+          },
+          "count": 1,
+          "dimensions": {
+            "clientRequestPath": "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp",
+            "datetime": "2026-12-10T03:11:37Z",
+            "edgeResponseStatus": 304
+          }
+        },
+        {
+          "avg": {
+            "sampleInterval": 1
+          },
+          "count": 3,
+          "dimensions": {
+            "clientRequestPath": "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp",
+            "datetime": "2026-12-10T03:11:37Z",
+            "edgeResponseStatus": 200
+          }
+        }
+      ],
+      "nativeNoWorker": [
+        {
+          "avg": {
+            "sampleInterval": 1
+          },
+          "count": 1,
+          "dimensions": {
+            "clientRequestPath": "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp",
+            "datetime": "2026-12-10T03:11:37Z",
+            "edgeResponseStatus": 304
+          }
+        },
+        {
+          "avg": {
+            "sampleInterval": 1
+          },
+          "count": 3,
+          "dimensions": {
+            "clientRequestPath": "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp",
+            "datetime": "2026-12-10T03:11:37Z",
+            "edgeResponseStatus": 200
+          }
+        }
+      ],
+      "nativeWorker": []
+    },
+    "workerBypassProven": true,
+    "publicImageRequests": 0,
+    "workerMutations": 0
+  },
+  "publicImageRequestsUsed": 31,
+  "approvedMaximum": 31,
+  "thisRunPublicImageRequests": 10,
+  "nativeWindowMs": 33822,
+  "originalRoutesApiRestoredAt": "2026-12-10T03:11:41.143Z",
+  "servingEdgeRollbackVerifiedAt": "2026-12-10T03:12:11.715Z",
+  "createdExclusionId": "e6ecbab99d2345989f2927d1c5bdf73d",
+  "removedExclusionId": "e6ecbab99d2345989f2927d1c5bdf73d",
+  "traceSessionDeleted": true,
+  "liveTraceOnly": {
+    "observed": [
+      {
+        "url": "https://www.k4studios.com/img/i-gJ9dPt9/s.webp?__k4delivery=r2-20261129&__k4tracecontrol=REDACTED&phase=after",
+        "method": "GET",
+        "outcome": "ok"
+      }
+    ],
+    "knownControls": 1,
+    "canaryWorkerInvocations": 0,
+    "closedEarly": false,
+    "warning": false,
+    "bypassVerified": false
+  },
+  "cleanup": {
+    "confirmedAt": "2026-12-10T03:19:08.700Z",
+    "wafRulesetVersion": 63,
+    "allFiveWafRulesOriginal": true,
+    "temporaryWwwRuleCountRemoved": 4,
+    "zonePreCanaryStateRestored": true,
+    "verifiedBy": "Wayne/Scout read-back"
+  },
+  "performance": {
+    "measurement": "TTFB to response headers and total including body, one keep-alive pair per path",
+    "baseline": [
+      {
+        "label": "settled-before-first-connection",
+        "ttfbMs": 523.7,
+        "totalMs": 524.89,
+        "cache": "HIT",
+        "sampledAt": "2026-12-10T03:01:55.159Z"
+      },
+      {
+        "label": "settled-before-repeat-connection",
+        "ttfbMs": 111.06,
+        "totalMs": 111.66,
+        "cache": "HIT",
+        "sampledAt": "2026-12-10T03:01:55.697Z"
+      }
+    ],
+    "native": [
+      {
+        "label": "after-first-connection",
+        "ttfbMs": 211.92,
+        "totalMs": 212.85,
+        "cache": "MISS",
+        "sampledAt": "2026-12-10T03:11:37.344Z"
+      },
+      {
+        "label": "after-repeat-connection",
+        "ttfbMs": 51.88,
+        "totalMs": 52.57,
+        "cache": "HIT",
+        "sampledAt": "2026-12-10T03:11:37.574Z"
+      }
+    ],
+    "limits": [
+      "Worker baseline private image-body cache HIT, not cold R2",
+      "Native pair CDN MISS then HIT",
+      "Before pair recorded earlier in the same session, not simultaneous",
+      "One pair is directional, not a percentile benchmark"
+    ]
+  },
+  "checks": {
+    "sha256": "5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1",
+    "bytes": 13070,
+    "width": 400,
+    "height": 300,
+    "mime": "image/webp",
+    "samePublicPathAndQueryPreserved": true,
+    "successCacheControl": "public, max-age=86400, must-revalidate",
+    "head200": true,
+    "conditional304": true,
+    "guards403AndNoStore": true,
+    "noRedirectOrCookieLeak": true,
+    "noaiNoimageaiNosniff": true,
+    "publicIndexingEligibilityRetained": true
+  },
+  "requests": [
+    {
+      "label": "worker-control-before",
+      "url": "https://www.k4studios.com/img/i-gJ9dPt9/s.webp?__k4delivery=r2-20261129&__k4tracecontrol=b6bfcae5-cafb-407b-b680-504103a53102&phase=before",
+      "method": "GET",
+      "startedAt": "2026-12-10T03:11:06.254Z",
+      "ttfbMs": 479.07,
+      "totalMs": 479.97,
+      "status": 200,
+      "bytes": 13070,
+      "headers": {
+        "age": "23083",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6790f718ba590ce-CMH",
+        "content-type": "image/webp",
+        "date": "Thu, 10 Dec 2026 03:11:06 GMT",
+        "etag": "W/\"5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1\"",
+        "x-content-type-options": "nosniff",
+        "x-k4-r2-cache": "HIT",
+        "x-k4-revision": "c299696f90b6924ac128862027f33719-r5",
+        "x-robots-tag": "noai, noimageai"
+      },
+      "sha256": "5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1"
+    },
+    {
+      "label": "after-first-connection",
+      "url": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp?__k4delivery=r2-20261129&__k4canaryperf=3f212bba-b568-4195-84b5-a300cdce879b",
+      "method": "GET",
+      "startedAt": "2026-12-10T03:11:37.344Z",
+      "ttfbMs": 211.92,
+      "totalMs": 212.85,
+      "status": 200,
+      "bytes": 13070,
+      "headers": {
+        "cache-control": "public, max-age=86400, must-revalidate",
+        "cf-cache-status": "MISS",
+        "cf-ray": "a6791032ff66cf5e-CMH",
+        "content-type": "image/webp",
+        "date": "Thu, 10 Dec 2026 03:11:37 GMT",
+        "etag": "W/\"3c51ecae4e43156eb079b325841c645d\"",
+        "x-content-type-options": "nosniff",
+        "x-robots-tag": "noai, noimageai"
+      },
+      "sha256": "5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1"
+    },
+    {
+      "label": "after-repeat-connection",
+      "url": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp?__k4delivery=r2-20261129&__k4canaryperf=3f212bba-b568-4195-84b5-a300cdce879b",
+      "method": "GET",
+      "startedAt": "2026-12-10T03:11:37.574Z",
+      "ttfbMs": 51.88,
+      "totalMs": 52.57,
+      "status": 200,
+      "bytes": 13070,
+      "headers": {
+        "age": "0",
+        "cache-control": "public, max-age=86400, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6791034091fcf5e-CMH",
+        "content-type": "image/webp",
+        "date": "Thu, 10 Dec 2026 03:11:37 GMT",
+        "etag": "W/\"3c51ecae4e43156eb079b325841c645d\"",
+        "x-content-type-options": "nosniff",
+        "x-robots-tag": "noai, noimageai"
+      },
+      "sha256": "5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1"
+    },
+    {
+      "label": "native-bare-path-head",
+      "url": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp",
+      "method": "HEAD",
+      "startedAt": "2026-12-10T03:11:37.645Z",
+      "ttfbMs": 192.2,
+      "totalMs": 192.21,
+      "status": 200,
+      "bytes": 0,
+      "headers": {
+        "cache-control": "public, max-age=86400, must-revalidate",
+        "cf-cache-status": "MISS",
+        "cf-ray": "a6791034a9f6bd4a-CMH",
+        "content-type": "image/webp",
+        "date": "Thu, 10 Dec 2026 03:11:37 GMT",
+        "etag": "W/\"3c51ecae4e43156eb079b325841c645d\"",
+        "x-content-type-options": "nosniff",
+        "x-robots-tag": "noai, noimageai"
+      }
+    },
+    {
+      "label": "native-existing-conditional",
+      "url": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp?__k4delivery=r2-20261129",
+      "method": "GET",
+      "startedAt": "2026-12-10T03:11:37.852Z",
+      "ttfbMs": 86.67,
+      "totalMs": 86.68,
+      "status": 304,
+      "bytes": 0,
+      "headers": {
+        "age": "1015",
+        "cache-control": "public, max-age=86400, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6791035f89c3a24-CMH",
+        "date": "Thu, 10 Dec 2026 03:11:37 GMT",
+        "etag": "\"3c51ecae4e43156eb079b325841c645d\"",
+        "x-content-type-options": "nosniff",
+        "x-robots-tag": "noai, noimageai"
+      }
+    },
+    {
+      "label": "guard-invalid-suffix",
+      "url": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp-invalid",
+      "method": "GET",
+      "startedAt": "2026-12-10T03:11:37.948Z",
+      "ttfbMs": 44.24,
+      "totalMs": 44.56,
+      "status": 403,
+      "bytes": 5661,
+      "headers": {
+        "cache-control": "no-store",
+        "cf-ray": "a679103659ae3a24-CMH",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 03:11:37 GMT"
+      }
+    },
+    {
+      "label": "guard-unsupported-method",
+      "url": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp?__k4delivery=r2-20261129",
+      "method": "POST",
+      "startedAt": "2026-12-10T03:11:37.999Z",
+      "ttfbMs": 32.98,
+      "totalMs": 33.37,
+      "status": 403,
+      "bytes": 4547,
+      "headers": {
+        "cache-control": "no-store",
+        "cf-ray": "a67910369a803a24-CMH",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Thu, 10 Dec 2026 03:11:38 GMT",
+        "x-content-type-options": "nosniff",
+        "x-robots-tag": "noai, noimageai"
+      }
+    },
+    {
+      "label": "worker-control-after",
+      "url": "https://www.k4studios.com/img/i-gJ9dPt9/s.webp?__k4delivery=r2-20261129&__k4tracecontrol=b6bfcae5-cafb-407b-b680-504103a53102&phase=after",
+      "method": "GET",
+      "startedAt": "2026-12-10T03:11:38.038Z",
+      "ttfbMs": 342.88,
+      "totalMs": 343.83,
+      "status": 200,
+      "bytes": 13070,
+      "headers": {
+        "age": "23115",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6791036db333a24-CMH",
+        "content-type": "image/webp",
+        "date": "Thu, 10 Dec 2026 03:11:38 GMT",
+        "etag": "W/\"5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1\"",
+        "x-content-type-options": "nosniff",
+        "x-k4-r2-cache": "HIT",
+        "x-k4-revision": "c299696f90b6924ac128862027f33719-r5",
+        "x-robots-tag": "noai, noimageai"
+      },
+      "sha256": "5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1"
+    },
+    {
+      "label": "rollback-get",
+      "url": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp?__k4delivery=r2-20261129",
+      "method": "GET",
+      "startedAt": "2026-12-10T03:12:11.455Z",
+      "ttfbMs": 141.79,
+      "totalMs": 142.36,
+      "status": 200,
+      "bytes": 13070,
+      "headers": {
+        "age": "23148",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6791107f8bca87d-CMH",
+        "content-type": "image/webp",
+        "date": "Thu, 10 Dec 2026 03:12:11 GMT",
+        "etag": "W/\"5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1\"",
+        "x-content-type-options": "nosniff",
+        "x-k4-r2-cache": "HIT",
+        "x-k4-revision": "c299696f90b6924ac128862027f33719-r5",
+        "x-robots-tag": "noai, noimageai"
+      },
+      "sha256": "5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1"
+    },
+    {
+      "label": "rollback-head",
+      "url": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp?__k4delivery=r2-20261129",
+      "method": "HEAD",
+      "startedAt": "2026-12-10T03:12:11.607Z",
+      "ttfbMs": 98.06,
+      "totalMs": 98.08,
+      "status": 200,
+      "bytes": 0,
+      "headers": {
+        "age": "23148",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "a6791108aa38a87d-CMH",
+        "content-type": "image/webp",
+        "date": "Thu, 10 Dec 2026 03:12:11 GMT",
+        "etag": "W/\"5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1\"",
+        "x-content-type-options": "nosniff",
+        "x-k4-r2-cache": "HIT",
+        "x-k4-revision": "c299696f90b6924ac128862027f33719-r5",
+        "x-robots-tag": "noai, noimageai"
+      }
+    }
+  ],
+  "browser": "www browser reuse not repeated in simplified scope; isolated pilot browser reuse previously passed",
+  "allPriorAttemptsPreserved": "tmp/cloud-connector-proof/www-canary-results.json",
+  "next": "Read-only permanent alias namespace manifest and rollback-ready shared-namespace production cutover preparation; no broader deployment authorized",
+  "servingInventory": {
+    "newSSR": [],
+    "changedSSR": [],
+    "netlifyServingDeployments": 0,
+    "workerDeployments": 0,
+    "workerRoutes": "Original eight restored; exact temporary exclusion deleted",
+    "existingSSRAdminAndCartQuote": "Unchanged; no site build or serving deployment"
+  }
+}

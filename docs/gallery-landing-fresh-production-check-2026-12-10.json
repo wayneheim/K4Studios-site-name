@@ -1,0 +1,70 @@
+{
+  "checkedAt": "2026-12-11T01:43:01.682Z",
+  "deployId": "6b1b524988294e1b8a5bd415",
+  "checks": [
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits?header-release=6b1b524988294e1b8a5bd415",
+      "status": 200,
+      "header": {
+        "protected": true,
+        "background": "rgb(255, 255, 255)",
+        "top": "rgb(128, 143, 158)",
+        "bottom": "rgb(128, 143, 158)"
+      }
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives?header-release=6b1b524988294e1b8a5bd415",
+      "status": 200,
+      "header": {
+        "protected": true,
+        "background": "rgb(255, 255, 255)",
+        "top": "rgb(128, 143, 158)",
+        "bottom": "rgb(128, 143, 158)"
+      }
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans?header-release=6b1b524988294e1b8a5bd415",
+      "status": 200,
+      "header": {
+        "protected": true,
+        "background": "rgb(255, 255, 255)",
+        "top": "rgb(128, 143, 158)",
+        "bottom": "rgb(128, 143, 158)"
+      },
+      "links": [
+        {
+          "label": "ExploreNarrative WorksColor",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color"
+        },
+        {
+          "label": "ExploreNarrative WorksB/W",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
+        }
+      ],
+      "destinations": [
+        {
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+          "h1": [
+            "Native American Narratives — Color | Painterly Fine Art Photography by Wayne Heim"
+          ]
+        },
+        {
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+          "h1": [
+            "Native American Narratives — Black & White | Painterly Fine Art Photography by Wayne Heim"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/?header-release=6b1b524988294e1b8a5bd415",
+      "status": 200,
+      "header": {
+        "protected": true,
+        "background": "rgb(255, 255, 255)",
+        "top": "rgb(122, 102, 94)",
+        "bottom": "rgb(122, 102, 94)"
+      }
+    }
+  ]
+}

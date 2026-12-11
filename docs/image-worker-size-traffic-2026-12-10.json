@@ -1,0 +1,221 @@
+{
+  "measuredAt": "2026-12-10T05:42:14.003Z",
+  "source": "Cloudflare provider HTTP adaptive analytics; public www/apex /img/ network requests actually handled by a Worker",
+  "scope": {
+    "hosts": [
+      "www.k4studios.com",
+      "k4studios.com"
+    ],
+    "methods": [
+      "GET",
+      "HEAD"
+    ],
+    "edgeWorkerHandled": 1,
+    "requestSource": "eyeball"
+  },
+  "windows": [
+    {
+      "name": "baselineDec2to8",
+      "start": "2026-12-02T00:00:00Z",
+      "end": "2026-12-09T00:00:00Z",
+      "days": 7,
+      "counts": {
+        "all": 121262,
+        "l": 27194,
+        "m": 23597,
+        "s": 69749,
+        "src": 0,
+        "x2": 0,
+        "xl": 359
+      },
+      "classified": 120899,
+      "residualUnclassifiedOrSampling": 363,
+      "sharesOfAll": {
+        "s": 0.5751925582622751,
+        "m": 0.19459517408586366,
+        "l": 0.2242582177433986,
+        "xl": 0.002960531741188501,
+        "x2": 0,
+        "src": 0
+      },
+      "averagePerDay": {
+        "all": 17323.14285714286,
+        "l": 3884.8571428571427,
+        "m": 3371,
+        "s": 9964.142857142857,
+        "src": 0,
+        "x2": 0,
+        "xl": 51.285714285714285
+      },
+      "sampling": {
+        "all": [
+          1.0444796637323641
+        ],
+        "l": [
+          1.043154704821819
+        ],
+        "m": [
+          1.0371395921237694
+        ],
+        "s": [
+          1.047722766328186
+        ],
+        "src": [],
+        "x2": [],
+        "xl": [
+          1.0286532951289398
+        ]
+      },
+      "confidence95": {
+        "all": [
+          {
+            "estimate": 121262,
+            "lower": 120948.6385946314,
+            "sampleSize": 116098,
+            "upper": 121575.3614053686
+          }
+        ],
+        "l": [
+          {
+            "estimate": 27194,
+            "lower": 27048.196594299992,
+            "sampleSize": 26069,
+            "upper": 27339.803405700008
+          }
+        ],
+        "m": [
+          {
+            "estimate": 23597,
+            "lower": 23482.346294938125,
+            "sampleSize": 22752,
+            "upper": 23711.653705061875
+          }
+        ],
+        "s": [
+          {
+            "estimate": 69749,
+            "lower": 69497.23806772775,
+            "sampleSize": 66572,
+            "upper": 70000.76193227225
+          }
+        ],
+        "src": [],
+        "x2": [],
+        "xl": [
+          {
+            "estimate": 359,
+            "lower": 340.2006858767704,
+            "sampleSize": 349,
+            "upper": 377.7993141232296
+          }
+        ]
+      }
+    },
+    {
+      "name": "dec9",
+      "start": "2026-12-09T00:00:00Z",
+      "end": "2026-12-10T00:00:00Z",
+      "days": 1,
+      "counts": {
+        "all": 23295,
+        "l": 3945,
+        "m": 3583,
+        "s": 15691,
+        "src": 0,
+        "x2": 0,
+        "xl": 38
+      },
+      "classified": 23257,
+      "residualUnclassifiedOrSampling": 38,
+      "sharesOfAll": {
+        "s": 0.6735780210345568,
+        "m": 0.1538098304357158,
+        "l": 0.16934964584674822,
+        "xl": 0.00163125134148959,
+        "x2": 0,
+        "src": 0
+      },
+      "averagePerDay": {
+        "all": 23295,
+        "l": 3945,
+        "m": 3583,
+        "s": 15691,
+        "src": 0,
+        "x2": 0,
+        "xl": 38
+      },
+      "sampling": {
+        "all": [
+          1.0730078304928605
+        ],
+        "l": [
+          1.0348898216159497
+        ],
+        "m": [
+          1.0382497826716894
+        ],
+        "s": [
+          1.0916997147429208
+        ],
+        "src": [],
+        "x2": [],
+        "xl": [
+          1.0555555555555556
+        ]
+      },
+      "confidence95": {
+        "all": [
+          {
+            "estimate": 23295,
+            "lower": 23104.853187193756,
+            "sampleSize": 21710,
+            "upper": 23485.146812806244
+          }
+        ],
+        "l": [
+          {
+            "estimate": 3945,
+            "lower": 3902.148893639816,
+            "sampleSize": 3812,
+            "upper": 3987.851106360184
+          }
+        ],
+        "m": [
+          {
+            "estimate": 3583,
+            "lower": 3543.605211466992,
+            "sampleSize": 3451,
+            "upper": 3622.394788533008
+          }
+        ],
+        "s": [
+          {
+            "estimate": 15691,
+            "lower": 15510.024095788312,
+            "sampleSize": 14373,
+            "upper": 15871.975904211688
+          }
+        ],
+        "src": [],
+        "x2": [],
+        "xl": [
+          {
+            "estimate": 38,
+            "lower": 34.080072030919894,
+            "sampleSize": 36,
+            "upper": 41.919927969080106
+          }
+        ]
+      }
+    }
+  ],
+  "providerQueries": 2,
+  "d1Queries": 0,
+  "publicImageProbes": 0,
+  "limitations": [
+    "workers.dev traffic is outside this zone dataset; do not present this split as a complete breakdown of the earlier 21,455/day account-level image Worker average",
+    "All clients are included: humans, crawlers, development and warmers; this is network usage, not confirmed-human analytics",
+    "Adaptive sampling intervals are reported; provider counts may be estimates",
+    "src aliases use XL pixels and are shown separately before combining XL totals"
+  ]
+}

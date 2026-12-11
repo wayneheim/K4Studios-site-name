@@ -1,0 +1,269 @@
+{
+  "checkedAt": "2026-12-09T20:52:57.034Z",
+  "status": "repair completed and production image delivery verified",
+  "authorization": "Wayne authorized investigating the image preparation issue and completing the remaining images locally or online before the caching redesign.",
+  "scope": {
+    "images": [
+      "i-gJ9dPt9",
+      "i-CDWDNGQ",
+      "i-H9WnQws",
+      "i-gPdCB7R",
+      "i-JwPHbxK",
+      "i-kKcx52H",
+      "i-7Z2rczf",
+      "i-vDwX3B8",
+      "i-4NBJjDX",
+      "i-5csGp2n",
+      "i-wG2H7zm",
+      "i-j3RgBNG",
+      "i-9xnQbpJ",
+      "i-wvg9ZKg",
+      "i-KfBpfF6",
+      "i-SbND2kk",
+      "i-Mw2qHrj",
+      "i-SWgzjbr",
+      "i-Wf6JT6Z",
+      "i-b2ctkGC",
+      "i-NK73FJ9",
+      "i-Pz3rfmR",
+      "i-BRh4835",
+      "i-R5K27Hv",
+      "i-QzcBW9G",
+      "i-dbK9xpf",
+      "i-MQfFD3X",
+      "i-QjxSGFd",
+      "i-gVpntH9",
+      "i-4m4P5PB",
+      "i-qpFsCT6",
+      "i-cGN4m2x",
+      "i-c8KvSxs",
+      "i-nTkWVjB",
+      "i-htQtDrk",
+      "i-nDVf27H",
+      "i-nzJgHZH",
+      "i-HRVmWkS",
+      "i-tN2bchq",
+      "i-StGvkhK",
+      "i-p8t3Jrv",
+      "i-7LQJtqD",
+      "i-zhz33Wx",
+      "i-bmR6Cq9",
+      "i-zCk6kBX",
+      "i-J5t9JbH",
+      "i-XMNrMRs",
+      "i-fCtJFdX",
+      "i-pPwW7Tm",
+      "i-KdgTXhF",
+      "i-kmQBbfs",
+      "i-qK9fkwj",
+      "i-6hk4gXz",
+      "i-gn2RzqJ",
+      "i-8DsWgJq",
+      "i-5QrNNHt",
+      "i-LtrNcdT",
+      "i-jhHLhDj",
+      "i-jF6NGMV",
+      "i-t8L7vRk",
+      "i-KVG74h3",
+      "i-w5qVTLZ",
+      "i-4kjL5dN"
+    ],
+    "uniqueRepaired": 63,
+    "nonEngrainedCatalog": 3491,
+    "nonEngrainedReady": 3491,
+    "totalCatalogReady": 3538,
+    "includesEngrainedAlreadyReady": 47,
+    "existingPublicUrlsPreserved": true,
+    "editionPoliciesChanged": false,
+    "cachingRedesign": "Held; no cache-policy or architecture change"
+  },
+  "diagnosis": {
+    "confirmed": "The existing local encoder and publisher successfully generated/published the missing images; Scan intentionally skips never-prepared entries in both local and cloud code. Prepare/batch is the missing-image path.",
+    "previousOnlineAttempt": "Exact button/job has not been established. Production admin job history was not available with the saved local credentials. Do not claim that the earlier online attempt was fixed or that Scan is proven to have caused it.",
+    "onlineStatus": {
+      "enabled": true,
+      "ownerConnected": true,
+      "transformsBefore": 6,
+      "transformsAfter": 6
+    },
+    "localLedger": "53 missing records were queued; 10 were absent. The current catalog now reconciles to ready, including two earlier live-ready records absent from the saved snapshot."
+  },
+  "execution": {
+    "encoder": "local Sharp",
+    "profile": "webp-s60-m50-l75-v2",
+    "files": 315,
+    "registryRecordsPublished": 63,
+    "cloudTransformsAdded": 0,
+    "websiteBuilds": 0,
+    "workerDeployments": 0,
+    "globalPurges": 0,
+    "sourcePolicy": "Existing no-masters, source watermark and derivative-size validations retained",
+    "ledgerBackup": "tmp/r2-repair-20261209/registry-before.sqlite"
+  },
+  "verification": {
+    "checkedAt": "2026-12-09T20:51:39.032Z",
+    "repairedImages": 63,
+    "verifiedRegistryRecords": 65,
+    "verifiedDerivativeMetadata": 325,
+    "derivativeFilesForRepairedImages": 315,
+    "localReady": 3538,
+    "localOutstanding": [],
+    "liveManager": {
+      "total": 3538,
+      "ready": 3538,
+      "failed": 0,
+      "queued": 0,
+      "running": 0,
+      "largeWebpReady": 3538,
+      "largeWebpRemaining": 0,
+      "profile": "webp-s60-m50-l75-v2",
+      "encoder": "cloudflare-images",
+      "cloudflareTransformsUsed": 6
+    },
+    "runnerLastSeenAt": "2026-12-09T20:51:18.813Z",
+    "readinessSnapshotRefreshed": true,
+    "flagsPreserved": true,
+    "netlifyBuilds": 0,
+    "workerDeployments": 0,
+    "cloudTransformationsAdded": 0,
+    "note": "Every newly prepared derivative was read back and SHA256-verified by the existing publisher; this follow-up validates the registry metadata and manager totals.",
+    "tests": {
+      "generationAndManagerPassed": 12,
+      "deliveryLog": "tmp/r2-repair-20261209/readiness-tests.log",
+      "firstDeliveryRun": "Blocked by filesystem sandbox; retry with normal filesystem access passed.",
+      "deliveryPassed": 9,
+      "totalPassed": 21
+    },
+    "pilotBrowser": {
+      "checkedAt": "2026-12-09T20:46:23.258Z",
+      "passed": true,
+      "responses": [
+        {
+          "url": "https://www.k4studios.com/img/i-gJ9dPt9/s.webp?__k4delivery=r2-20261129",
+          "status": 200,
+          "source": "r2",
+          "type": "image/webp"
+        },
+        {
+          "url": "https://www.k4studios.com/img/i-gJ9dPt9/m.webp?__k4delivery=r2-20261129",
+          "status": 200,
+          "source": "r2",
+          "type": "image/webp"
+        },
+        {
+          "url": "https://www.k4studios.com/img/i-gJ9dPt9/l.webp?__k4delivery=r2-20261129",
+          "status": 200,
+          "source": "r2",
+          "type": "image/webp"
+        }
+      ],
+      "dimensions": [
+        {
+          "width": 400,
+          "height": 300
+        },
+        {
+          "width": 600,
+          "height": 450
+        },
+        {
+          "width": 800,
+          "height": 600
+        }
+      ]
+    },
+    "finalBrowser": {
+      "checkedAt": "2026-12-09T20:52:08.892Z",
+      "passed": true,
+      "responses": [
+        {
+          "url": "https://www.k4studios.com/img/i-kKcx52H/l.webp?__k4delivery=r2-20261129",
+          "status": 200,
+          "source": "r2",
+          "type": "image/webp"
+        },
+        {
+          "url": "https://www.k4studios.com/img/i-XMNrMRs/l.webp?__k4delivery=r2-20261129",
+          "status": 200,
+          "source": "r2",
+          "type": "image/webp"
+        }
+      ],
+      "dimensions": [
+        {
+          "width": 450,
+          "height": 600
+        },
+        {
+          "width": 416,
+          "height": 600
+        }
+      ]
+    },
+    "limitation": "Every repaired derivative was SHA256-verified during publication. This does not claim all pre-existing catalog assets were re-downloaded and re-hashed.",
+    "readinessEdit": "Preserved existing current-catalog metadata and ordering; added the verified missing records and removed obsolete catalog entries."
+  },
+  "servingInventory": {
+    "publicCollectionsAndArtwork": "Physical build-time HTML and data served from CDN; selection handoff uses browser sessionStorage and static gallery modules, with no new functions or runtime page APIs.",
+    "remainingSSR": [
+      {
+        "lane": "Admin: single standing live-data exception",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cachePolicy": "Existing live-data tools; no shared cache added. Recorded Data Swapper no-cache; certificate route has no explicit source override. Live read/write endpoints preserved.",
+        "expectedInvocationsPerDay": "Wayne-only administrative use; latest recorded 24h accounting sample observed 0 admin markers across 29 functions. SSR pagination was capped, so this is not a complete daily invocation count or a configured cap.",
+        "measuredLaneAccounting": {
+          "checkedAt": "2026-12-08T16:56:51.528Z",
+          "window": {
+            "from": "2026-12-07T16:56:48.959Z",
+            "to": "2026-12-08T16:56:48.959Z"
+          },
+          "adminLaneObservedInvocations": 0,
+          "budgetMarkers": 3,
+          "providerReportLines": 396,
+          "functionsChecked": 29,
+          "managementLogPages": 33,
+          "issues": [
+            "ssr: limited to five log pages"
+          ],
+          "scope": "Existing Netlify function logs only. Administrative markers aggregated as one lane; raw logs, request identifiers and customer data are never persisted. Marker counts are measured observations, not a hard budget or a completeness claim for uninstrumented history. No functions invoked for this read."
+        }
+      },
+      {
+        "lane": "Existing transactional compatibility endpoint",
+        "route": "/api/cart/quote",
+        "cachePolicy": "no-store",
+        "expectedInvocationsPerDay": "0 from active checkout, which uses the existing Cloudflare commerce worker. Any direct request admitted to this endpoint would invoke it once; direct daily volume is not measured by this release."
+      }
+    ],
+    "ssrRouting": [
+      "/admin/GalleryDataSwapper",
+      "/admin/gallerydataswapper",
+      "/admin/print/certificate/:certificateId",
+      "/admin/print/certificate/:certificateid",
+      "/api/cart/quote"
+    ],
+    "adminMeasurementNote": "The admin daily observation is the previous Dec 8 partial 24-hour sample documented in the referenced lane. It was not remeasured for this release; it is not a hard invocation cap.",
+    "expeditions": "Existing Cloudflare/R2 saved HTML/data and existing Netlify Edge delivery remain active. These saved live snapshots are not described as build-time static. New SmugMug photos continue to appear through the existing refresh flow without a site publish; original public SmugMug image URLs preserved.",
+    "netlify": {
+      "existingFunctions": 29,
+      "existingEdgeFunctions": 3,
+      "newFunctions": 0,
+      "newSsrRoutes": 0,
+      "addedOngoingInvocationsPerDay": 0
+    },
+    "cloudflare": {
+      "newWorkers": 0,
+      "addedOngoingInvocationsPerDay": 0,
+      "existingImageAndRefreshDeliveryUnchanged": true
+    },
+    "newOrChangedSchedules": 0,
+    "newOrChangedCachePolicies": 0,
+    "cloudflareDeployment": "None; existing image delivery and analytics Workers unchanged.",
+    "repairImpact": "No SSR route, function, schedule or cache policy changes. Existing image Worker used to deliver newly prepared derivatives. One-time conversion/upload/verification work only; no added ongoing Netlify invocations."
+  }
+}

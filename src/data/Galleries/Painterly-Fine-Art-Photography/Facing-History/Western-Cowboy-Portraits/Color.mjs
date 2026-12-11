@@ -7671,9 +7671,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 173,
-    "themes": {
-      "na-narrative-color-images": 29
-    }
+    "themes": {}
   },
   {
     "id": "i-V96Rgmj",
@@ -7708,9 +7706,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 174,
-    "themes": {
-      "na-narrative-color-images": 38
-    }
+    "themes": {}
   },
   {
     "id": "i-cNbW8wV",
@@ -7740,9 +7736,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 175,
-    "themes": {
-      "na-narrative-color-images": 45
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -7804,9 +7798,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 177,
-    "themes": {
-      "na-narrative-color-images": 54
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -7844,9 +7836,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 178,
-    "themes": {
-      "na-narrative-color-images": 55
-    }
+    "themes": {}
   },
   {
     "id": "i-Z8pZLnt",
@@ -7869,9 +7859,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 179,
-    "themes": {
-      "na-narrative-color-images": 57
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -7977,9 +7965,7 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 182,
-    "themes": {
-      "na-narrative-color-images": 58
-    },
+    "themes": {},
     "contentSource": "ai"
   },
   {
@@ -8198,9 +8184,7 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 189,
-    "themes": {
-      "na-narrative-color-images": 26
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -8240,9 +8224,7 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 190,
-    "themes": {
-      "na-narrative-color-images": 50
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -9629,7 +9611,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The cloak holds her where she sits, and the hill holds the rest. The rocks keep her seat, and the brush keeps the slope. Her face turns to the side, and the wind goes on past her. She does not look at the camera. The skirt stays where it pools, and the cloak stays where it falls. The hill keeps its silence, and she keeps hers.\n\n© Wayne Heim",
+    "story": "She sits on the rocks in a dark cloak with the whole hillside for company and her profile turned to whatever the wind is carrying. The skirt pools around her boots. Nothing is being waited for, exactly — but the sitting has the shape of listening, and the hill has not finished saying it.",
     "notes": "The first formal fact is the smallness: the seated figure is small against the hill, the rocks and the brush taking most of the frame. The second is the cloak, the single dark mass against the pale brush, which holds the eye at the center of the slope. The third is the profile turn, the face looking off to the side, which leaves the viewer outside the look. In the manner of the great solitary sitters — the lone figures of the frontier painters, the hillside portraits of the American West — the image trusts stillness to carry the scene, and it withholds why she sits there. The non-traditional choice is the turn: she does not face the camera, and the image refuses the viewer's gaze. The viewer climbs the hill to a woman who does not turn, waiting for a look that does not come back.",
     "rating": 4,
     "galleries": [
@@ -9642,9 +9624,9 @@ export const galleryData = [
   },
   {
     "id": "i-fHHC5b7",
-    "title": "What She Watches",
-    "description": "A blonde woman in a plaid dress embraces two young girls with braided hair, who lean against her under a tree. The small girl rests her head on the woman's chest, the older girl leans on her shoulder with her eyes closed, and the branches hold the light over all three of them. The tree holds the shade, and the grass holds the sun. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
-    "alt": "A blonde woman in a plaid dress embraces two young girls with braided hair, who lean against her under a tree.",
+    "title": "Promise of Tomorrow vs Weight of Today",
+    "description": "A color painterly photograph: a woman in a blue checked dress stands between two girls beneath tall trees, all three leaning into her — the younger girl resting her head on her shoulder with eyes open, the older girl's eyes closed against her hair. Soft gold light comes through the leaves. © Wayne Heim",
+    "alt": "Three females lean together beneath tall trees: a blonde woman in a blue checked dress with a long braid at the center, a young girl resting her head on the woman's shoulder with eyes open, and an older girl with a long braid leaning in with eyes closed, in soft golden light.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/KRBNMtqSWv42XzKbxmRGCC936hb99s6rTdsbfn4J4/XL/_WHO3924-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/KRBNMtqSWv42XzKbxmRGCC936hb99s6rTdsbfn4J4/XL/_WHO3924-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/LLDbxQb7RtMcNZcn86fNNwx8PxccZsxhKCnrNQ4sP/L/_WHO3924-Edit-L.jpg",
@@ -9654,30 +9636,19 @@ export const galleryData = [
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/0/C7Rrvvd8ctmzWZcGPtRcJKKh9ZB4nPSwGwMd23CV3-1796236240-O/i-fHHC5b7.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fHHC5b7/A",
     "keywords": [
-      "woman",
-      "girl",
-      "two girls",
-      "young girls",
-      "mother",
+      "woman and two girls",
+      "long braids",
+      "leaning together",
+      "resting heads",
+      "blue checked dress",
+      "tall trees",
+      "golden backlight",
+      "prairie dresses",
       "family",
-      "braids",
-      "braided hair",
-      "dress",
-      "plaid",
-      "plaid dress",
-      "blonde woman",
-      "tree",
-      "embracing",
-      "leaning against",
-      "outdoor",
-      "portrait",
-      "echoes of the west",
-      "medora",
-      "north dakota",
-      "painterly photography"
+      "quiet weariness"
     ],
-    "story": "Two small weights settle against her, and she does not move. The branches hold the light the way they always have. Whatever she is watching has not arrived yet - and whatever it is, it will find them like this: together, unhurried, and already decided.\n\n© Wayne Heim",
-    "notes": "The first formal fact is the embrace: the woman holds the two girls close, the small girl's head on her chest and the older girl's head on her shoulder, the three of them held together under the tree. The second is the light, the branches holding it the way they always have, dappling the plaid dress and the girls' hair. The third is the watching — the woman's gaze goes past the camera, and the frame holds what she is watching just out of sight. In the manner of the great mother-and-children portraits — the protective embraces of the frontier painters, the quiet vigils of American Western portraiture — the image trusts an embrace to carry the whole scene, and it withholds what is being watched for. The non-traditional choice is the stillness: nothing moves, nothing arrives, and the embrace is the whole of the moment. The viewer stands under the tree with them, waiting for whatever she is watching to arrive, and it has not arrived yet.",
+    "story": "Three heads, and only one pair of shoulders to hold them. The youngest still looks out at what is coming. The other two have stopped looking for now. Nothing has been lifted yet. The weight stays where it leans — and the shoulders stay under it.",
+    "notes": "The composition is a study in support: three figures arranged around a single vertical center, the two outer heads angled in until the group reads as one shape. Warm backlight through the trees softens every edge, and the painterly handling keeps the checked cotton, the braids, and the bark in the same quiet register — a lineage running back through Russell and Remington to the women who held the frontier's households together.",
     "rating": 4,
     "galleries": [
       "Other/Photo-Shoots/North-Dakota"
@@ -9731,7 +9702,7 @@ export const galleryData = [
   },
   {
     "id": "i-74QNFqc",
-    "title": "The Pipe Held High",
+    "title": "This way?",
     "description": "A mustached man in a wide-brimmed hat smokes a pipe, holding the pipe up near his face under a stormy sky. The smoke rises in a thin line, the clouds pile up behind him, and the golden light breaks through the dark. His finger points up beside the pipe, and his eyes look off to the side. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A mustached man in a wide-brimmed hat smokes a pipe, holding the pipe up near his face under a stormy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/LLLhWcvDfdnnkF5jLnvbDBfsLmShPZGP347pbqvKg/XL/_HF26605-Edit-Edit-XL.jpg",
@@ -9766,7 +9737,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The pipe goes up, and the storm goes on. The smoke rises in a thin line, and the clouds pile up behind it. The hat holds the light, and the mustache holds the smoke. He does not look at the camera. The pipe stays where it is held, and the sky stays where it was put. The storm waits, and the smoke keeps climbing.\n\n© Wayne Heim",
+    "story": "The pipe is up like a punctuation mark at the end of somebody else's sentence. Sun on one side of his face, storm stacking up on the other, and the mustache doing the smiling for both. He has heard the argument. The pipe says he is considering it. The eyes say the consideration is a formality.",
     "notes": "The first formal fact is the closeness: the face fills the frame, the wide brim across the top, and there is nowhere else to look. The second is the raised pipe and finger, the single vertical line in a frame of piled clouds. The third is the stormy sky, the dark clouds with the golden light breaking through, which holds the whole image open. In the manner of the great pipe-smoking portraits — the contemplative cowboys of the frontier painters, the storm-lit faces of the American West — the image trusts a single gesture to carry the scene, and it withholds what the finger points at. The non-traditional choice is the question: the finger points up, and the image asks without answering. The viewer stands under a storm that has not broken, watching smoke climb into clouds that have not yet given rain.",
     "rating": 4,
     "galleries": [
@@ -9818,7 +9789,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The reins stay in his hands, and the horse stays under him. The long hair goes back in the wind, and the clouds go on over them both. His face turns to the side, and the horse keeps its own counsel. The ride has not stopped yet. The reins hold, and the horse holds its pace. The clouds keep moving, and the horse keeps walking.\n\n© Wayne Heim",
+    "story": "The horse gets the blur and the man gets the focus — long hair blowing back, beard set, reins gathered in both hands like the ride is a conversation he is winning. The clouds do the drama behind him. Whatever he is riding toward, his face has already arrived and sent back a report: manageable.",
     "notes": "The first formal fact is the pairing: the rider and the horse fill the frame together, the horse's head large and soft in the left foreground, the rider upright behind it. The second is the long hair, the dominant line in the frame, going back in the wind. The third is the cloudy sky, dramatic and pale, which holds the whole image open. In the manner of the great riding portraits — the long-haired riders of the frontier painters, the horse-and-rider studies of the American West — the image trusts a ride to carry the scene, and it withholds where the ride is going. The non-traditional choice is the bare head: no hat, and the hair does the work the hat would do. The viewer rides alongside, watching a man who looks past them, waiting for the ride to stop — and it has not stopped yet.",
     "rating": 4,
     "galleries": [
@@ -9831,7 +9802,7 @@ export const galleryData = [
   },
   {
     "id": "i-cMx8dwr",
-    "title": "Tipping His Hat",
+    "title": "Lose Ends",
     "description": "A cowboy in a wide-brimmed hat rides a galloping horse through a grassy field. The dapple-grey takes the grass at full gallop, the rider tips his hat with one hand and holds the reins with the other, and the trees hold the hill behind them. The grass bends under the hooves, and the field keeps its green. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A cowboy in a wide-brimmed hat rides a galloping horse through a grassy field.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/MC5zmzqSgWwntfRsKSxQJj4dX8BdL93WNrPvDGjdm/XL/_WHO2933-Edit-Edit-XL.jpg",
@@ -9870,7 +9841,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The hat tips, and the gallop does not break. The grey horse takes the grass, and the grass takes the hooves. The trees hold the hill, and the field holds the ride. The reins stay in one hand, and the hat stays in the other. The field keeps its green, and the grey keeps its run.\n\n© Wayne Heim",
+    "story": "He tips the hat without breaking stride — the grey at a full gallop, one hand for the reins, one for the courtesy. Manners at speed: the whole frontier in one gesture. Who the tip is for is out of frame and out of luck if they blinked. The ride does not slow down for etiquette. It carries the etiquette with it.",
     "notes": "The first formal fact is the diagonal: the horse and rider cut across the frame, the grey horse leaning into the gallop and the grass bending under the hooves. The second is the hat-tip, the single gesture in a frame of pure motion, the rider's hand leaving the reins for a moment. The third is the contrast — the grey horse against the green field, the single cool color in a warm green landscape. In the manner of the great gallop paintings — Frederic Remington's charging riders, the field-crossing frames of the Western tradition — the image trusts speed to carry the scene, and it withholds where the ride is going. The non-traditional choice is the tip: a greeting in the middle of a gallop, and the image is a salute, not a chase. The viewer stands in the grass as the grey comes on, receiving a tip of the hat that was not meant for them.",
     "rating": 4,
     "galleries": [
@@ -9883,7 +9854,7 @@ export const galleryData = [
   },
   {
     "id": "i-gx44F9F",
-    "title": "The Rifle Points Forward",
+    "title": "Deciding Factors",
     "description": "A cowboy in a black wide-brimmed hat rides a gray horse and aims a long rifle forward, with a grassy field and trees behind him. The rifle holds the line ahead, the grey horse holds its pace, and the field holds the grass. The rider's cheek stays on the stock, and the trees hold the distance behind. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A cowboy in a black wide-brimmed hat rides a gray horse and aims a long rifle forward, with a grassy field and trees behind him.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/Kf8T9HHwFHSHVhDzwJKdFhH2Nr3BbD46sCpmjxvzc/XL/_WHO2088-Edit-Edit-2-XL.jpg",
@@ -9927,7 +9898,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The rifle goes forward, and the horse goes with it. The barrel holds the line, and the grey holds the pace. The field holds the grass, and the trees hold the distance. The rider's cheek stays on the stock, and the horse's ears stay forward. The barrel does not move, and the horse does not slow. The grey keeps its run, and the field keeps its green.\n\n© Wayne Heim",
+    "story": "Cheek to the stock, eye down the barrel, and the grey horse underneath him doing the holding still. The top hat stays on through all of it — a gentleman's aim. What the barrel is pointed at is beyond the frame's jurisdiction. The finger has not decided. The horse's ears say the deciding will be soon.",
     "notes": "The first formal fact is the forward line: the rifle and the horse both face left, the barrel a straight horizontal that carries the eye out of the frame. The second is the grey horse against the green field, the single cool color in a warm landscape. The third is the haze, the trees soft behind the rider, which leaves the whole image to the aim. In the manner of the great mounted riflemen — the aiming riders of the frontier painters, the horse-and-rifle studies of the American West — the image trusts an aim to carry the scene, and it withholds what is being aimed at. The non-traditional choice is the unity: the horse and the rider are a single weapon pointed forward, and the image is all aim and no target. The viewer stands in the rifle's line, waiting for a shot that has not been fired.",
     "rating": 4,
     "galleries": [
@@ -9983,7 +9954,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The barrel climbs, and the clouds do not move. The grey horse stands under it, and the sky stands over it all. The rider's cheek stays on the stock, and the horse's ears stay forward. The aim goes up, and the field falls away below. The clouds hold their light, and the barrel holds its line. The shot waits in the sky, and the sky does not answer.\n\n© Wayne Heim",
+    "story": "From below, he is mostly sky — top hat, rifle climbing past vertical, face set like the clouds owe him money. The grey's head dips out of the bottom of the frame; the man and the barrel take the rest. Whatever is up there, it is being addressed at an angle of pure confidence. The trigger keeps its own counsel.",
     "notes": "The first formal fact is the upward diagonal: the barrel climbs from lower right to upper left, the dominant line in a frame of piled clouds. The second is the sky itself, taking most of the frame — blue-gray clouds with white puffs and golden light — which leaves the rider and horse small beneath it. The third is the grey horse's head at the lower left, facing the camera, the anchor that holds the image down. In the manner of the great sky-aiming frames — the upward shots of the frontier painters, the cloud studies of the American West — the image trusts the sky to carry the scene, and it withholds what is being aimed at. The non-traditional choice is the target: the sky itself, and the image aims at nothing the earth holds. The viewer looks up with the rider, waiting for a shot that waits in the sky — and the sky does not answer.",
     "rating": 4,
     "galleries": [
@@ -10037,7 +10008,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "One eye shuts, and the revolver does the looking. The barrel comes out straight, and the hat tilts with it. The red neckerchief holds his throat, and the rocks hold the ground behind him. The finger rests on the trigger, and the trees stand behind the rocks. The squint stays shut, and the revolver stays out.\n\n© Wayne Heim",
+    "story": "One eye shuts, and the revolver does the looking. The barrel comes out straight, and the hat tilts with it. The red neckerchief holds his throat, and the rocks hold the ground behind him. The finger rests on the trigger, and the trees stand behind the rocks. The squint stays shut, and the revolver stays out.",
     "notes": "The first formal fact is the direct aim: the revolver points out of the frame at the viewer, the barrel a straight line that carries the eye to the lens. The second is the squint, one eye shut and the other on the sights, which gives the face its whole character. The third is the tilted black hat and the red neckerchief, the single strong color against the white shirt and the green trees. In the manner of the great confrontational portraits — the gunfighter staring down the lens, the daguerreotype portraits that met the viewer's eye — the image trusts a single look to carry the scene, and it withholds what happens after the look. The non-traditional choice is the squint: the image winks at the viewer even as it aims. The viewer stands where the bullet would go, waiting for a shot that has not been fired — and the eye stays shut.",
     "rating": 4,
     "galleries": [
@@ -10083,7 +10054,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The brow furrows first, and the rest of the face follows. The beads hold her throat, the feather holds the light, and the braids hold the line down her shoulders. The look goes off to the side and stays there, and the frame holds her in it. Nothing is said. The brow does not smooth, and the beads do not move. The look stays where it went.\n\n© Wayne Heim",
+    "story": "One feather, two braids, and a brow that furrows like the thought arrived with weather. The bone breastplate catches the light; the red medallion keeps the color. She is young, and the expression is not — it has the look of a verdict being formed. Whatever she is hearing, it is being weighed at full strength.",
     "notes": "The light falls warm across her face, and the composition keeps it there — the face fills the frame, the braids draw two dark lines down the shoulders, and the pale rows of the beaded breastplate answer them across the chest. The feather rises at the upper edge like a single stroke against the soft background, and the red medallion anchors the whole lower half. It sits in the lineage of the great close-up portraiture of the Western tradition, where the face carries the entire narrative and nothing else is allowed to speak. The non-traditional choice is the furrow — the image refuses to smooth the young woman's brow, and so the portrait keeps its worry instead of trading it for beauty. The viewer is left studying a face that looks past them, and the look stays off to the side long after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10128,7 +10099,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The blanket holds her, and the look holds the distance. The cream cloth wraps her shoulders, and the braid falls over it down her front. She stands where the light put her, and the background goes soft behind her. The wrap does not slip. The braid does not stir, and the cloth does not loosen. The look stays where it went, and the wrap stays where it was put.\n\n© Wayne Heim",
+    "story": "Wrapped to the chin in cream wool and fur, arms crossed inside the blanket like the cold is a negotiation she is winning. The face turns three-quarters to the light and gives it nothing back but calm. Some portraits stand. This one endures — beautifully, and on purpose.",
     "notes": "The light falls soft across the cream blanket, and the composition is the blanket itself — a single pale mass fills the lower frame, the dark braid draws one line down its front, and the face sits at the upper third like a quiet note above it. The muted background fades to nothing behind her, and the small round earrings catch the last of the light. It sits in the lineage of the great blanket portraits of the Western tradition, where the cloth carries the composition and the figure inside it carries the meaning. The non-traditional choice is the turn — the image refuses the direct gaze and keeps her looking off to the side, so the portrait holds its distance instead of offering itself. The viewer feels the warmth kept inside the wrap, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10141,7 +10112,7 @@ export const galleryData = [
   },
   {
     "id": "i-CzgNDds",
-    "title": "Out of the Smoke",
+    "title": "Last Wishes.",
     "description": "A bearded cowboy in a wide-brimmed hat and orange neckerchief aims a pistol toward the camera in a close portrait, with a dusty, smoky background. The pistol comes forward out of the smoke, his face sharp behind it, the orange neckerchief bright against the dust. Billowing clouds of smoke fill the frame around him, and his look stays fixed on the lens. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A bearded cowboy in a wide-brimmed hat and orange neckerchief aims a pistol toward the camera in a close portrait, with a dusty, smoky background.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-CzgNDds/1/MTtZG69LV2H4b6pxVkhvh4kgt4c8kFng2Xx3wfc26/XL/_HF26879-Edit-2-b-Edit-XL.jpg",
@@ -10174,7 +10145,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "Out of the smoke, the barrel comes first. The face stays behind it, the beard holds its line, and the orange neckerchief burns against the dust. The pistol points at the camera, and the camera does not move. The smoke hangs in the air, and the hand does not waver. The look stays on the lens, and the barrel stays where it was put.\n\n© Wayne Heim",
+    "story": "You rode all this way to find me. Better make them count.",
     "notes": "The pistol fills the foreground out of focus, and the face holds sharp behind it — the composition puts the viewer at the muzzle and lets the man come second. The orange neckerchief anchors the color against the pale smoke, and the teal sky at the upper right keeps the frame from going all dust. It sits in the lineage of the confrontational close-up portraits of the Western tradition, where the gun points at the viewer and the face behind it does the talking. The non-traditional choice is the blur — the pistol stays soft and the beard stays sharp, so the threat is the haze and the man is the clear part. The viewer feels the barrel before the face, and the look holds them where they are long after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10219,7 +10190,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The fur holds the crown, and the beads hold the band. The head goes down, and the gold tassels hang still. The braids fall down his shoulders, and the eye stays on the ground. Nothing is said. The fur does not move, and the beads do not shift. The look stays low, and the head stays where it went.\n\n© Wayne Heim",
+    "story": "The head bows under the fur headdress and the beaded band, tassels hanging still, one eye lifted just enough to register the camera — and dismiss it. The braid comes over his shoulder like it has somewhere to be. Reverence and impatience in the same tilted face. The ceremony goes on around him either way.",
     "notes": "The fur fills the upper frame in a dark, textured mass, and the beaded headband draws a single bright line across the forehead — red, yellow, and black bands, a round medallion, and gold tassels hanging down beside the braided hair. The eye stays low, and the mottled background holds the whole portrait in its grain. It sits in the lineage of the great close-up Native American portraits of the Western tradition, where the adornment carries the composition and the face inside it carries the meaning. The non-traditional choice is the bow — the image refuses the direct gaze and keeps the head down, so the portrait holds its weight instead of offering itself. The viewer feels the fur before the face, and the lowered look stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10264,7 +10235,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The word comes out, and the rest of it stays in. The feather stands upright, the fur holds his shoulders, and the beads hold his throat. The mouth stays open, and the look stays off to the side. The word is not finished. The feather does not lean, and the beads do not move. The word hangs where it was let go, and the frame holds it there.\n\n© Wayne Heim",
+    "story": "Caught mid-word, eyes shut, the song doing what songs do — going through him. One feather upright, fur at his shoulders, beads and bone across his chest, a drum at the frame's edge keeping the time his face is keeping. The word is not finished. Neither is he. The singing is the whole weather here.",
     "notes": "The single feather rises upright against the muted background — white with a dark tip, the one straight line in the whole frame — and the fur lies heavy over his bare shoulders below it. The beaded necklaces cross his chest in dark and bright rows, a silver medallion at the center, and the weathered face holds three-quarter view with the mouth open mid-word. It sits in the lineage of the great elder portraits of the Western tradition, where a single face carries the whole of a history and nothing else is asked to speak. The non-traditional choice is the open mouth — the image refuses the composed, closed portrait and keeps the word half spoken, so the portrait holds its sound instead of its silence. The viewer hears a word that never finishes, and the frame holds it there long after the eye has left the picture.",
     "rating": 4,
     "galleries": [
@@ -10308,7 +10279,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The sky holds the blue, and the blanket holds her. The plaid wraps her shoulders, and the braid stays where it was put. She looks off to the side, and the blue goes on behind her. The blanket does not slip. The earrings catch the light, and the look stays where it went. The blue stays where it is, and she stays where she is.\n\n© Wayne Heim",
+    "story": "Wrapped in the plaid blanket with the white earrings catching the sun, she gives the camera exactly one calm look and keeps the rest for herself. The blue behind her goes on forever. Whatever she is looking at has earned a level gaze and a closed mouth — the face of someone who has already decided what it is worth.",
     "notes": "The blue sky fills most of the frame — a single clear expanse with nothing in it — and the plaid blanket holds the lower half in gray and tan, the face sitting at its upper edge in warm light. The large round earrings catch the light like two pale moons, and the braid stays where it was put behind her. It sits in the lineage of the great elder portraits of the Western tradition, where a single face against an empty sky carries the whole of a history and nothing else is asked to speak. The non-traditional choice is the sky itself — the image gives the woman no land, no context, only blue, so the portrait holds its openness instead of its place. The viewer feels the blue go on behind her, and the steadiness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10352,7 +10323,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The rifle stands upright, and the beard holds its line. The barrel rises beside his face, and the wide brim holds the light above it. He looks off to the side, and the warm background holds him in its texture. The neckerchief stays where it was tied, and the beard stays where it grew. The barrel stays upright, and the look stays where it went.\n\n© Wayne Heim",
+    "story": "The rifle stands taller than the man holding it, and he lets it — one hand loose on the barrel, red kerchief at his throat, gray beard set like a fence line. The look he gives the distance is not friendly and not worried. It is inventory. Whatever is out there is being counted, and the count is not finished.",
     "notes": "The long rifle rises vertically beside his face — a single dark line that leaves the frame at the top — and the wide brim draws its horizontal line below it. The gray beard holds the lower half, the reddish-brown neckerchief anchors the color, and the warm mottled background holds the whole portrait in its grain. It sits in the lineage of the great elder portraits of the Western tradition, where a single face carries the whole of a history and the rifle beside it is the staff of the composition. The non-traditional choice is the vertical — the rifle stands upright instead of pointing, so the portrait holds its stillness instead of its aim. The viewer feels the upright line before the face, and the steadiness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10395,7 +10366,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The shawl holds her shoulders, and the apron holds the rest. The dark cloth wraps her, the light-blue apron falls below it, and the graying hair stays where it was put. She stands in the open, and the mottled background holds her in its grain. The shawl does not slip. The apron does not stir, and the look stays where it went. The cloth stays where it was put, and she stays where she stands.\n\n© Wayne Heim",
+    "story": "A dark cape over a light-blue apron, one hand on her hip, and a face that has heard the whole proposal and is still standing. The painted sky does its pretty best behind her. She is not buying. Whatever was offered, the answer is being delivered at the speed of a held stare.",
     "notes": "The dark shawl fills the lower frame in a heavy mass, and the light-blue apron falls below it like a pale line against the dark. The face sits at the upper third in warm light, and the mottled background holds the whole portrait in its blue and gold. It sits in the lineage of the great elder portraits of the Western tradition, where a single face carries the whole of a life and nothing else is asked to speak. The non-traditional choice is the layering — the image lets the shawl and the apron do the talking and keeps the face plain and unadorned, so the portrait holds its work instead of its beauty. The viewer feels the weight of the cloth before the face, and the steadiness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10408,7 +10379,7 @@ export const galleryData = [
   },
   {
     "id": "i-VhKPJF8",
-    "title": "The Feather in the Hat",
+    "title": "Echoes of the Past",
     "description": "A Native American man with braided hair and a feather in his wide-brimmed hat looks down with his eyes closed in a close portrait against a warm golden background. The wide-brimmed hat holds the light above him, the feather lies pale in its band, and the braids fall down his shoulders. His eyes stay closed, and the warm golden background holds him in its grain. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A Native American man with braided hair and a feather in his wide-brimmed hat looks down with his eyes closed in a close portrait against a warm golden background.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/MvJjw8XQw86gpwPXCRr78h8bVK9fPz8B3rHQRmZZ7/XL/_HF29915-Edit-Edit-XL.jpg",
@@ -10440,7 +10411,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The eyes close, and the hat holds the rest. The feather lies in the band, and the braids fall down his shoulders. The face goes down, and the warm gold holds him in its grain. The eyes do not open. The feather does not stir, and the braids do not move. The look stays shut, and the head stays where it went.\n\n© Wayne Heim",
+    "story": "Eyes shut under the wide brim, feather lying quiet in the band, mouth open on a note or a word the gold light swallowed. The braids fall straight. The whole portrait hums at the frequency of whatever he is hearing with his eyes closed. It is not sleep. Sleep never looked this deliberate.",
     "notes": "The wide-brimmed hat fills the upper frame in a dark, textured mass, and the feather lies pale across its band like a single light line. The braids fall down his shoulders, and the closed eyes hold the center of the portrait — the one place the viewer expects a look and finds none. The warm golden background holds the whole frame in its grain. It sits in the lineage of the great close-up portraits of the Western tradition, where a single face carries the whole of a story and nothing else is asked to speak. The non-traditional choice is the shut — the image refuses the gaze altogether and keeps the eyes closed, so the portrait holds its stillness instead of its look. The viewer studies a face that will not meet them, and the quiet stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10487,7 +10458,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The knee comes up, and the ground holds the rest. The wide brim holds the light above him, and the cream shirt holds the warmth below it. He sits on the ground, and the warm gold holds him in its grain. The knee does not drop. The vest stays where it was buttoned, and the look stays where it went. The ground stays where it is, and he stays where he sits.\n\n© Wayne Heim",
+    "story": "One knee up, arm resting on it, he sits in the gold grass like the day set him there to think. The beard is young, the look is not — it goes past the camera to wherever the decision lives. Getting up will settle something. So he sits a while longer, letting the light do the settling first.",
     "notes": "The wide brim fills the upper frame in a pale circle, and the dark vest holds the middle below it, the cream shirt bright between them. The raised knee draws a diagonal through the lower frame, the striped pants showing where it comes up, and the warm golden background holds the whole portrait in its grain. It sits in the lineage of the great seated portraits of the Western tradition, where a man on the ground lets the land hold him and nothing else is asked to speak. The non-traditional choice is the low seat — the image puts the cowboy on the ground instead of on a horse or standing, so the portrait holds its rest instead of its ride. The viewer feels the ground before the man, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10540,7 +10511,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The stick holds the ground, and the horse holds the back. The tall grass comes up to his knees, and the trees hold the bank behind him. He walks toward the camera, and the saddled horse follows. The stick does not leave his hand. The horse does not pull, and the grass does not hurry. The walk goes on, and the horse goes with it.\n\n© Wayne Heim",
+    "story": "He walks out of the grass with a stick in one hand and the horse's reins in the other, white beard first, eyes down like the path owes him an apology. The saddled horse follows at grazing distance, in no hurry to be ridden. Two old travelers, one pace. The bluffs can wait. They are good at it.",
     "notes": "The tall grass comes up to his knees in the foreground, its blades crossing the lower frame, and the man stands at the center in a dark vest and white shirt under a wide brim. The saddled horse holds the space behind him, tan with a dark mane, and the green trees and sandy bluff hold the background. It sits in the lineage of the great walking portraits of the Western tradition, where a man beside his horse carries the whole of a journey and nothing else is asked to speak. The non-traditional choice is the stick — the image gives the cowboy a walking stick instead of a rein, so the portrait holds its age instead of its ride. The viewer feels the slow walk before the man, and the grass stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10583,7 +10554,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The face turns up, and the gold holds the rest. The wide brim holds the light above him, and the orange neckerchief holds the color below it. The eyes go up, and the mouth stays open. The face does not come down. The neckerchief stays where it was tied, and the beard stays where it grew. The look stays where it went, and the face stays where it turned.\n\n© Wayne Heim",
+    "story": "The face tips up into the light like it is drinking weather — mouth open, eyes lifted, orange kerchief bright at his throat. Wonder, or warning, or the first fat drops of rain: the expression covers all three and commits to none. The hat brim holds the sky off. The face lets it in.",
     "notes": "The wide brim fills the upper frame in a dark circle, and the upturned face holds below it — the eyes looking up, the mouth slightly open, the beard holding the lower half. The orange neckerchief anchors the color against the warm golden background, and the gold holds the whole portrait in its grain. It sits in the lineage of the great upturned portraits of the Western tradition, where a face turned to the sky carries the whole of a story and nothing else is asked to speak. The non-traditional choice is the upward look — the image refuses the direct gaze and keeps the face turned to the gold, so the portrait holds its sky instead of its subject. The viewer follows the look up and finds only gold, and the face stays turned long after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10596,7 +10567,7 @@ export const galleryData = [
   },
   {
     "id": "i-K33zTT2",
-    "title": "Under the Clouds",
+    "title": "Remembrance",
     "description": "A Native American man with long dark hair, a feather in his hair, and a beaded breastplate necklace looks upward in a close portrait against a cloudy sky. The feather rises above his hair, the long dark hair falls down his shoulders, and the beaded breastplate crosses his chest. His face turns up to the clouds, and the cloudy sky holds him in its blue and white. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A Native American man with long dark hair, a feather in his hair, and a beaded breastplate necklace looks upward in a close portrait against a cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/KR2NFMSWLKtnw7MHZLLrkFJsMwQGV8LzWndKhfnqp/XL/_HF24824-Edit-Edit-XL.jpg",
@@ -10630,7 +10601,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The clouds hold the sky, and the feather holds the light. The long hair falls down his shoulders, and the face turns up to the clouds. The eyes go up, and the mouth stays closed. The feather does not lean, and the hair does not move. The look stays where it went, and the clouds stay where they drift.\n\n© Wayne Heim",
+    "story": "Against a sky full of weather, his face turns up with the calm of a man reading something written large. Beads, bone, and fur at his chest; two feathers rising behind like the thought continues past the frame. The mouth stays closed. Whatever the clouds are saying, he is not translating for anybody.",
     "notes": "The cloudy sky fills most of the frame — blue with white clouds drifting — and the feather rises pale at the upper right like a single light stroke. The face holds at the lower center in warm light, the long dark hair framing it, and the earrings catching the last of the light. It sits in the lineage of the great upturned portraits of the Western tradition, where a face turned to the sky carries the whole of a story and nothing else is asked to speak. The non-traditional choice is the sky itself — the image gives the man no land, no context, only clouds, so the portrait holds its openness instead of its place. The viewer follows the look up and finds only clouds, and the face stays turned long after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10643,7 +10614,7 @@ export const galleryData = [
   },
   {
     "id": "i-T6z8J3m",
-    "title": "The Tall Staff",
+    "title": "Measured in Silence",
     "description": "A Native American man in a fur headdress with long beaded ear ornaments holds a tall staff, looking off to the side against a textured green background. The fur headdress crowns his head, the long beaded ear ornaments hang beside his face in red, yellow, and black, and the tall staff rises at the edge of the frame. His look holds steady off to the side, and the textured green background holds him in its grain. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A Native American man in a fur headdress with long beaded ear ornaments holds a tall staff, looking off to the side against a textured green background.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/L3hLc8m8XL6tg7kXLFZM2ZMvdSMR5F7WtB93HMz6N/XL/_HF25072-Edit-XL.jpg",
@@ -10677,7 +10648,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The staff stands tall, and the fur holds the crown. The long ear ornaments hang beside his face, and the green holds the rest behind him. He looks off to the side, and the staff stays where it was set. The fur does not move, and the beads do not shift. The look stays where it went, and the staff stays where it stands.\n\n© Wayne Heim",
+    "story": "The staff is taller than he is, wrapped and furred, and he stands beside it like the two of them are one sentence. Beaded band, long tassels, gaze level and off to the side — a portrait of a man and the thing he carries, each holding the other up. The green behind them keeps its counsel.",
     "notes": "The tall staff rises at the edge of the frame — a wooden pole wrapped with a spiral binding, dark fur at its base, leaving the frame at the top — and the fur headdress holds the crown in a light, textured mass. The long beaded ear ornaments hang beside his face in red, yellow, and black, and the textured green background holds the whole portrait in its grain. It sits in the lineage of the great staff-bearing portraits of the Western tradition, where a man with a staff carries the whole of an authority and nothing else is asked to speak. The non-traditional choice is the edge — the image puts the staff at the frame's margin instead of its center, so the portrait holds its quiet instead of its monument. The viewer feels the upright line before the face, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10723,7 +10694,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The earrings catch the light, and the feather holds the sky. The long dark hair falls down her shoulders, and the face turns up to the clouds. The look goes up, and the lips stay closed. The earrings do not swing. The feather stays where it was set, and the hair stays where it falls. The look stays where it went, and the clouds stay where they drift.\n\n© Wayne Heim",
+    "story": "One hand at her ear, holding the big round earring like she is listening through it. The feather rides behind her hair; the face is young and entirely unhurried, turned up to a sky going soft at the edges. Whatever she hears — through the earring, through the air — it has her whole attention, and it is not finished.",
     "notes": "The cloudy sky fills most of the frame — blue with white clouds drifting — and the feather rises pale at the upper right like a single light stroke. The face holds at the lower center in warm light, the long dark hair framing it, and the large round earrings catching the light at the edge of the frame. It sits in the lineage of the great close-up portraits of the Western tradition, where a single face carries the whole of a story and nothing else is asked to speak. The non-traditional choice is the sky itself — the image gives the young woman no land, no context, only clouds, so the portrait holds its openness instead of its place. The viewer follows the look up and finds only clouds, and the face stays turned long after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10736,7 +10707,7 @@ export const galleryData = [
   },
   {
     "id": "i-TWPrPbv",
-    "title": "The Rider in the Iris",
+    "title": "One Eye On The Past",
     "description": "An extreme close-up of a human eye, its iris reflecting a tiny scene of a rider on horseback, with bloodshot veins and long dark eyelashes. The eye fills the whole frame, the long lashes holding its edges, and the bloodshot veins running red through the white. Inside the iris, a tiny rider on horseback keeps riding through a landscape of trees. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "An extreme close-up of a human eye, its iris reflecting a tiny scene of a rider on horseback, with bloodshot veins and long dark eyelashes.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/MKHMhd6nBR3NTCj2gvpVbhbCZLQ3Rtf97c2zPCDsF/XL/_HF25162-Edit-2-Edit-Edit-XL.jpg",
@@ -10767,7 +10738,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The rider is small, and the eye is big. The iris holds a whole horseback scene, and the lashes hold the frame around it. The bloodshot veins run red through the white, and the tiny rider keeps riding. The rider does not get bigger. The lashes do not blink, and the veins do not fade. The rider stays where the iris put him, and the eye holds him there.\n\n© Wayne Heim",
+    "story": "The rider is small, and the eye is big. The iris holds a whole horseback scene, and the lashes hold the frame around it. The bloodshot veins run red through the white, and the tiny rider keeps riding. The rider does not get bigger. The lashes do not blink, and the veins do not fade. The rider stays where the iris put him, and the eye holds him there.",
     "notes": "The eye fills the whole frame — the iris at the center, the long lashes holding its edges like dark lines, and the bloodshot veins running red through the white. Inside the iris, a tiny rider on horseback keeps riding through a landscape of trees, a whole Western scene held in a single reflection. It sits in the lineage of the great extreme close-ups of the Western tradition, where a single detail carries the whole of a story and nothing else is asked to speak. The non-traditional choice is the reflection — the image puts the whole Western scene inside the eye instead of in front of it, so the portrait holds its world inside instead of outside. The viewer looks into the eye and finds a rider there, and the smallness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10811,7 +10782,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The hands go to the hips, and the buckskin holds the rest. The wide brim holds the light above him, and the red neckerchief holds the color below it. The stance holds him, and the mottled background holds him in its grain. The hands do not move. The fringe does not stir, and the look stays where it went. The stance stays where it was set, and he stays where he stands.\n\n© Wayne Heim",
+    "story": "Hands on his hips, fringe down his arms, mustache set like a punctuation mark — he stands in the haze like a man the weather reports to. One hand rests near the pistol. The look goes up and out, past the camera, to whatever is riding in. It is not here yet. He is ready early. It runs in the posture.",
     "notes": "The wide brim fills the upper frame in a pale circle, and the fringed buckskin jacket holds the middle below it, its long fringe hanging from the sleeves. The red neckerchief anchors the color, and the hands on the hips draw the stance in two clean lines. The mottled background holds the whole portrait in its gold and green. It sits in the lineage of the great standing portraits of the Western tradition, where a man with his hands on his hips lets the stance do the talking and nothing else is asked to speak. The non-traditional choice is the stance itself — the image gives the cowboy no weapon and no horse, only the posture, so the portrait holds its confidence instead of its action. The viewer feels the stance before the face, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10824,7 +10795,7 @@ export const galleryData = [
   },
   {
     "id": "i-C5HrLkf",
-    "title": "The Rusty-Red Skirt",
+    "title": "Steady Hand",
     "description": "A woman with long dark hair in a white blouse and long rusty-red skirt stands in a field holding a long rifle, looking off to the side. The white blouse holds the light above her, the long rusty-red skirt holds the color below it, and the long rifle lies diagonally across her body. Her look holds steady off to the side, and the green field holds her in its grass and trees. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A woman with long dark hair in a white blouse and long rusty-red skirt stands in a field holding a long rifle, looking off to the side.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/NdKNBCr7tmVkVT2k56dFwnGdkrKRjTC7QFbFpNjg5/XL/_HF28656-Edit-XL.jpg",
@@ -10857,7 +10828,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The rifle lies across her, and the skirt holds the rest. The white blouse holds the light above it, and the rusty-red skirt holds the color below it. The field holds her where she stands, and the trees hold the bank behind her. The rifle does not move. The skirt does not stir, and the look stays where it went. The rifle stays where it was set, and she stays where she stands.\n\n© Wayne Heim",
+    "story": "She carries the long rifle across her body like it weighs nothing yet — white blouse, rust-red skirt, hair blowing across a profile that is all business. The fence and the field fall soft behind her. Whatever she is walking toward, the rifle is not the heaviest thing she is carrying. The face says so.",
     "notes": "The long rifle crosses her body on a diagonal — from her hip to the upper right — and the white blouse holds the bright mass above it, the rusty-red skirt anchoring the color below. The long dark hair falls in dark lines, and the green field and trees hold the background. It sits in the lineage of the great women-with-rifles portraits of the Western tradition, where a woman holding a long gun carries the whole of a story and nothing else is asked to speak. The non-traditional choice is the diagonal — the image lets the rifle cross her body instead of pointing, so the portrait holds its readiness instead of its aim. The viewer feels the rifle before the woman, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10905,7 +10876,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The horse walks, and the reins hold the line. The white blouse holds the light above her, and the rusty-red skirt holds the color below it. The cloudy sky holds them both, and the hill holds the ground below. The reins do not slip. The hair blows in the wind, and the look stays where it went. The horse stays where it was led, and she stays where she sits.\n\n© Wayne Heim",
+    "story": "She sits the brown horse sideways to the sky — chin up, hair streaming, red skirt down the horse's flank like a banner that declined to wave. The clouds do the towering; she does the regarding. The reins are loose in her hands. Loose reins, tight composure: the whole portrait is that arithmetic.",
     "notes": "The cloudy sky fills most of the frame — blue with white clouds drifting — and the woman holds the center in a white blouse, her long dark hair blowing in the wind. The brown horse holds the lower half, and the hill and badlands hold the background. It sits in the lineage of the great women-riding portraits of the Western tradition, where a woman on a horse carries the whole of a journey and nothing else is asked to speak. The non-traditional choice is the sky itself — the image gives the rider no land to look at, only clouds, so the portrait holds its openness instead of its place. The viewer feels the ride before the rider, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10951,7 +10922,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The door stands open, and the red car holds the rest. The dark teal coat wraps her, and the bowler holds the feather above it. She leans out, and the train car holds her where she is. The lean does not straighten. The coat does not slip, and the feather does not stir. The door stays open, and she stays where she leans.\n\n© Wayne Heim",
+    "story": "She leans out of the red train car in a bowler with a feather and a face composed for arrival. The door frames her like a proscenium; the car does the traveling; she does the appearing. Whoever is on the platform, the first look belongs to her. The train has not finished stopping. She has.",
     "notes": "The red wooden train car fills the frame in a big mass — its roof, railing, and rolled canvas at the top, its open door at the center — and the dark teal coat holds the doorway below it. The bowler hat draws a dark circle, and the feather lies light across it. It sits in the lineage of the great doorway portraits of the Western tradition, where a woman leaning out of a door carries the whole of a story and nothing else is asked to speak. The non-traditional choice is the lean — the image keeps her half in and half out of the car, so the portrait holds its threshold instead of its place. The viewer feels the lean before the woman, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -10997,7 +10968,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The gallop comes on, and the sky holds the rest. The brown horse runs toward the camera, and the cowboy holds the reins. The clouds hang low, and the hills hold the ground behind them. The gallop does not slow. The reins stay in his hands, and the horse stays where it was led. The gallop comes on, and the camera does not move.\n\n© Wayne Heim",
+    "story": "The brown horse comes straight at the camera with the rider's hair flying and both of them lit like the clouds opened for it. His grin is buried in the effort; the horse's ears are up. This is not a charge and not a race — it is a man and a horse agreeing loudly about speed. The ground is losing.",
     "notes": "The brown horse holds the center foreground, coming straight toward the viewer with its legs in motion, and the cowboy holds the reins above it in a dark vest, his long hair blowing back. The dramatic cloudy sky hangs low in pale gold and gray, and the hills and grass hold the ground behind them. It sits in the lineage of the great gallop portraits of the Western tradition, where a rider coming toward the viewer carries the whole of a journey and nothing else is asked to speak. The non-traditional choice is the head-on approach — the image lets the horse come straight at the viewer instead of across the frame, so the portrait holds its approach instead of its passage. The viewer feels the gallop before the rider, and the motion stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11010,7 +10981,7 @@ export const galleryData = [
   },
   {
     "id": "i-tRNTj7q",
-    "title": "Arms Outstretched",
+    "title": "Lord, let it be true!",
     "description": "A woman in a patterned blouse and long dark skirt walks away from the camera across a grassy field toward a golden sunset, her arms outstretched. The patterned blouse holds the light above her, the long dark skirt holds the color below it, and her arms stretch out to the sides as she walks. The grassy field holds her in its green and gold, and the golden sunset holds the horizon. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A woman in a patterned blouse and long dark skirt walks away from the camera across a grassy field toward a golden sunset, her arms outstretched.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/Kp6F27gLMsKqLwc6HW6BKjJGFsGnfQt4PLzKkZ2RH/XL/_WHO4139-Edit-2-Edit-XL.jpg",
@@ -11047,7 +11018,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The arms go out, and the field holds the rest. The patterned blouse holds the light above her, and the long dark skirt holds the color below it. She walks away from the camera, and the golden sunset holds the horizon. The arms do not come down. The skirt does not still, and the walk does not stop. The arms stay where they were put, and she stays where she walks.\n\n© Wayne Heim",
+    "story": "From behind, arms out, skirt gathered in one hand, she walks into the sunset like the light is a door left open for her. The blouse is patterned, the stride is unhurried, the hills go dark in layers. Nothing is chasing her and nothing is waiting — the walking itself is the celebration, and the sun is the only witness invited.",
     "notes": "The golden sunset fills the upper frame in a warm light, the hills silhouetted against it, and the woman holds the center with her back to the camera — a patterned blouse, a long dark skirt, and arms outstretched to the sides. The grassy field holds the foreground in green and gold, and the tree at the right anchors the frame. It sits in the lineage of the great walking-away portraits of the Western tradition, where a figure walking away from the viewer carries the whole of a journey and nothing else is asked to speak. The non-traditional choice is the back — the image refuses the face altogether and keeps her turned away, so the portrait holds its departure instead of its subject. The viewer follows the walk and finds only gold, and the departure stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11060,7 +11031,7 @@ export const galleryData = [
   },
   {
     "id": "i-9bXDW8t",
-    "title": "The Sling",
+    "title": "Recovery Plan",
     "description": "A bearded man in a wide-brimmed hat with his left arm in a sling leans on a wooden fence holding a pipe, with a dusty landscape behind him. The wide-brimmed hat holds the light above him, the cream sling holds his left arm across his chest, and the pipe stays in his right hand. He leans on the wooden fence, and the dusty landscape holds the ground behind him. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A bearded man in a wide-brimmed hat with his left arm in a sling leans on a wooden fence holding a pipe, with a dusty landscape behind him.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/K4tBbfFvK7JTdWbCSNjPKnDHTHCHTQb5QSQs8ZNgs/XL/_HF23461-Edit-XL.jpg",
@@ -11095,7 +11066,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The sling holds the arm, and the fence holds the rest. The wide brim holds the light above him, and the cream shirt holds the warmth below it. He leans on the fence, and the dusty landscape holds the ground behind him. The sling does not slip. The pipe stays in his hand, and the look stays where it went. The fence stays where it was set, and he stays where he leans.\n\n© Wayne Heim",
+    "story": "One arm in a sling and a pistol in the other hand — the arithmetic of a man negotiating with an injury. He leans on the fence and grins through the squint like the pain is a joke he is telling on himself. The fence holds him up. The grin holds the rest. Work resumes when the arm does. Maybe sooner.",
     "notes": "The cream sling holds the center of the frame — a big cloth holding his left arm across his chest — and the wide brim draws a dark circle above it. The pipe stays small in his right hand, and the wooden fence draws a horizontal line below him, the dusty landscape holding the ground behind. It sits in the lineage of the great wounded portraits of the Western tradition, where a man leaning on a fence lets the injury do the talking and nothing else is asked to speak. The non-traditional choice is the sling itself — the image puts the injury at the center instead of hiding it, so the portrait holds its hurt instead of its heroics. The viewer feels the sling before the man, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11108,7 +11079,7 @@ export const galleryData = [
   },
   {
     "id": "i-ZDpsxMD",
-    "title": "The Dark Leather Reins",
+    "title": "To Medora by Sundown",
     "description": "A mustached man in a wide-brimmed hat and vest holds dark leather reins, looking off to the side against a textured backdrop. The wide-brimmed hat holds the light above him, the vest holds the middle of the frame, and the dark leather reins stay in his hands as he sits with his knees up. His look holds steady off to the side, and the textured backdrop holds him in its blue and gold. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A mustached man in a wide-brimmed hat and vest holds dark leather reins, looking off to the side against a textured backdrop.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/MNbt3NSgrvkdFvtLdDpQBspPKsdvS4qPKghNw9kPk/XL/_HF29039-Edit-XL.jpg",
@@ -11140,7 +11111,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The leather stays dark, and the hands stay closed. The wide brim holds the light above him, and the vest holds the middle of the frame. He looks off to the side, and the textured backdrop holds him in its grain. The reins do not slip. The hands do not open, and the look stays where it went. The reins stay where they were put, and he stays where he sits.\n\n© Wayne Heim",
+    "story": "He sits a wagon seat with the reins gathered and a rifle standing guard beside him, boots crossed, beard pointed, eyes fixed on something past the frame's edge. The reins are dark, the hands are patient. Waiting is a skill. His whole posture is the certificate. Whatever is late, it is not him.",
     "notes": "The wide brim fills the upper frame in a pale circle, and the checked vest holds the middle below it in its texture. The dark leather reins run through his hands in the foreground, and the textured backdrop holds the whole portrait in its blue and gold. It sits in the lineage of the great close-up portraits of the Western tradition, where a single face carries the whole of a story and nothing else is asked to speak. The non-traditional choice is the reins without the horse — the image gives the man the leather and keeps the horse out of the frame, so the portrait holds its grip instead of its ride. The viewer feels the leather before the man, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11153,7 +11124,7 @@ export const galleryData = [
   },
   {
     "id": "i-2CL9vVL",
-    "title": "The Top Hat and the Vest",
+    "title": "In good time.",
     "description": "A woman in a tall top hat with a feather and a woman in a checkered vest stand side by side in a grassy field, smiling. The tall top hat holds the feather above the woman on the left, the checkered vest holds the color on the woman on the right, and the two stand side by side in the grass. Their smiles hold steady, and the grassy field holds them in its green and gold. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A woman in a tall top hat with a feather and a woman in a checkered vest stand side by side in a grassy field, smiling.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/NZGMDZHf5s7s45mPhnkP2J6g8mzCKgqF2DqLV7HfZ/XL/_HF29032-Edit-XL.jpg",
@@ -11187,7 +11158,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The top hat holds the left, and the vest holds the right. The feather lies on the hat, and the checkered vest holds the color below it. The two stand side by side, and the grassy field holds them where they are. The smiles do not fade. The hat stays where it was set, and the vest stays where it was buttoned. The two stay where they stand, and the smiles stay where they are.\n\n© Wayne Heim",
+    "story": "Two women in a field, one in a top hat with a feather and a stare that could strip paint, one in a checked vest with a smile doing the diplomacy for both. They stand like a delegation: one to negotiate, one to enforce. Whatever is being decided out in that grass, it will be decided their way or explained at length.",
     "notes": "The tall top hat fills the upper left in a dark cylinder, and the checkered vest holds the right in its brown-and-white pattern. The two faces hold the center — one looking off to the side, one smiling at the camera — and the grassy field and trees hold the background. It sits in the lineage of the great paired portraits of the Western tradition, where two figures standing side by side carry the whole of a story and nothing else is asked to speak. The non-traditional choice is the pair itself — the image lets two women share the frame instead of one, so the portrait holds its company instead of its solitude. The viewer feels the pair before the individuals, and the smiles stay with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11200,7 +11171,7 @@ export const galleryData = [
   },
   {
     "id": "i-qN3R6n3",
-    "title": "The Profile",
+    "title": "With Weathered Resolve",
     "description": "A young Native American woman in profile with a feather in her long dark hair, wrapped in a cream blanket, looks off to the side. The feather rises behind her long dark hair, the cream blanket wraps her shoulders, and her profile holds the line of the frame. Her look holds steady off to the side, and the soft background holds her in its pale gold and gray. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A young Native American woman in profile with a feather in her long dark hair, wrapped in a cream blanket, looks off to the side.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/LCbxbVkWQRPHLSQRRt68wqDxHLVFd4gX7nTpxwdBz/XL/_WHO1800-Edit-Edit-2-XL.jpg",
@@ -11234,7 +11205,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The profile holds the line, and the blanket holds the rest. The feather rises behind her hair, and the cream cloth wraps her shoulders. She looks off to the side, and the soft background holds her in its grain. The profile does not turn. The feather does not stir, and the blanket does not slip. The look stays where it went, and the profile stays where it was set.\n\n© Wayne Heim",
+    "story": "Profile only, wrapped in cream wool, one feather laid back along her hair like a signature. The face is calm the way deep water is calm — everything happening below the surface. She gives the camera her profile and keeps her thoughts in full. Some portraits answer. This one declines, beautifully.",
     "notes": "The profile draws a single line through the frame — her face in left-facing profile, the nose and lips holding the line — and the feather rises pale behind her long dark hair like a second stroke. The cream blanket wraps her shoulders in a soft, fur-like mass, and the soft background holds the whole portrait in its pale gold and gray. It sits in the lineage of the great profile portraits of the Western tradition, where a face shown in profile lets the line do the talking and nothing else is asked to speak. The non-traditional choice is the profile itself — the image refuses the three-quarter view and keeps her in strict profile, so the portrait holds its line instead of its look. The viewer follows the line of the profile and finds only the feather, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11247,7 +11218,7 @@ export const galleryData = [
   },
   {
     "id": "i-nrQv6QQ",
-    "title": "The Nearness",
+    "title": "Maybe so.",
     "description": "A bearded man in a wide-brimmed hat leans in close to a smiling woman with dark hair in a bun, their foreheads nearly touching. His face comes close to hers in profile, her eyes closed in a quiet smile, and the warm light holds them both against a soft mottled backdrop. The hat shades his face, the patterned blouse catches the light at her collar, and the nearness of the two holds the whole frame. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A bearded man in a wide-brimmed hat leans in close to a smiling woman with dark hair in a bun, their foreheads nearly touching.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/MdxRLqkKzTGDFt53BqJD8ngjH7rqTLwzJPM46WMtf/XL/_HF24637-Edit-XL.jpg",
@@ -11279,7 +11250,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The hat leans in, and the smile stays where it is. His beard comes close to her hair, and her eyes stay closed. The foreheads nearly touch, and the light holds them both. Nothing is said. The hat does not move, and the smile does not fade. The nearness stays where it is, and the light does not hurry.\n\n© Wayne Heim",
+    "story": "The hat leans in, and the smile stays where it is. His beard comes close to her hair, and her eyes stay closed. The foreheads nearly touch, and the light holds them both. Nothing is said. The hat does not move, and the smile does not fade. The nearness stays where it is, and the light does not hurry.",
     "notes": "The two heads hold the left of the frame as a single mass — his hat brim cutting a dark diagonal across the top, her closed-eye smile catching the light below it — and the warm gold of their skin holds against the soft teal and gold of the mottled ground. It sits in the lineage of the tender close portraits of the Western tradition, where two people are told in a single lean and the rest of the world is left outside the frame. The non-traditional choice is the closeness itself — the image crops tight on the two heads and refuses the wider scene, so the nearness is the whole subject and nothing else is asked to hold it. The viewer stands as close as the man does, and the quiet stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11292,7 +11263,7 @@ export const galleryData = [
   },
   {
     "id": "i-NGpmQGM",
-    "title": "The Tree Holds Her",
+    "title": "Morning Light",
     "description": "A blonde woman with a long braid in a blue plaid blouse and long blue skirt leans against a tree in a sunlit forest, looking off to the side. Her hand rests on the trunk, the braid falls long down her front, and the dappled sunlight comes down in pieces through the leaves. Her look holds off to the side, and the soft green and gold of the forest holds her in its light. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A blonde woman with a long braid in a blue plaid blouse and long blue skirt leans against a tree in a sunlit forest, looking off to the side.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/KsjDp8GfqNqxLJQbtFqBNNZJZw2ZJSnJJZnwSQw3L/XL/_HF29900-Edit-XL.jpg",
@@ -11326,7 +11297,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The braid falls long, and the tree holds the rest. The plaid blouse catches the light, and the sun comes down in pieces through the leaves. She looks off to the side, and the forest holds its breath. The hand rests on the trunk, and the braid stays where it fell. The light does not hurry, and the tree does not move.\n\n© Wayne Heim",
+    "story": "She leans her hand on the great trunk and lets the light come down through the leaves in pieces. Plaid blouse, long braid, face lifted — not posing, pausing. The forest does the cathedral work around her. Whatever she walked in here carrying, the trees are holding part of it now. She is in no hurry to take it back.",
     "notes": "The tree trunk cuts a dark diagonal down the left of the frame, and her hand rests on it as the anchor of the whole portrait — the braid falling long down her front as the second vertical, the dappled sunlight breaking across the frame in pieces. The soft green and gold of the forest holds her in its bokeh, and the warm light on her face holds the eye where the tree put it. It sits in the lineage of the sunlit forest portraits of the Western tradition, where a woman leans on a tree and lets the light do the talking. The non-traditional choice is the lean itself — the image puts the tree in the frame as a companion rather than a backdrop, so the woman and the tree hold each other and neither one stands alone. The viewer stands in the dappled light with her, and the stillness of the forest stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11375,7 +11346,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The rifle lies across him, and the tipi holds the rest. The painted horses run behind him on the canvas, and the white feather hangs at his chest. He looks off to the side, and the braids stay where they fell. The rifle does not move. The feather does not stir, and the tipi does not speak. The look stays where it went, and the painted horses keep running.\n\n© Wayne Heim",
+    "story": "He stands before the painted tipi with the rifle loose across his hands and the white feather at his chest, braids down, profile turned to something outside the frame. Behind him, painted horses run forever in place. His stillness is the real one. The rifle is not raised. It does not need to be, yet.",
     "notes": "The painted tipi canvas fills the whole ground of the frame — the horses and figures running across it in earthy tones — and the man stands against it as the dark vertical, the rifle cutting a diagonal across his body and the white feather hanging pale at his chest. The two long braids fall as the second pair of verticals, and the warm light holds him where the canvas put him. It sits in the lineage of the tipi portraits of the Western tradition, where a man stands before his painted lodge and lets the canvas tell the story. The non-traditional choice is the tipi itself — the image gives the painted canvas as much room as the man, so the lodge speaks as loudly as its owner and the portrait holds two subjects at once. The viewer reads the painted horses first and finds the man second, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11388,7 +11359,7 @@ export const galleryData = [
   },
   {
     "id": "i-QSD8DFn",
-    "title": "Against the Sunset",
+    "title": "Fire Within",
     "description": "A Native American man in a fur headdress with long beaded ear ornaments looks off to the side against a dramatic sunset sky. The fur holds the crown, the beaded headband carries its red, yellow, and black bands, and the long gold tassels hang at his ears. His look holds off to the side, and the orange and gold of the sunset burns across the clouds behind him. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A Native American man in a fur headdress with long beaded ear ornaments looks off to the side against a dramatic sunset sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/MTB52PDR8MqjfBhfrnrS3cm25r6mFmZZZ8TWGHLqh/XL/_HF25528-Edit-Edit-Edit-3-XL.jpg",
@@ -11425,7 +11396,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The sky burns behind him, and the fur holds the crown. The sunset runs orange and gold across the clouds, and the beads hang long at his ears. He looks off to the side, and the tassels stay where they fell. The sky does not dim. The fur does not move, and the beads do not stir. The look stays where it went, and the sunset keeps burning.\n\n© Wayne Heim",
+    "story": "The sunset does the shouting; he just stands in front of it wearing fur and beads and a face that declines to compete. The tassels hang still. The sky runs orange to gold behind his head like a rumor about him. Whatever the day did, his expression is the reply: noted, and survived.",
     "notes": "The sunset sky fills the whole upper half of the frame — the orange and gold burning across the clouds against the deep blue — and the man's face holds the lower half as the dark mass, the fur headdress crowning it and the long gold tassels falling as the two pale verticals. The beaded headband carries its red, yellow, and black bands as the single band of color across his brow, and the warm light holds him where the sky put him. It sits in the lineage of the sunset portraits of the Western tradition, where a man is shown against a burning sky and the light is left to do the talking. The non-traditional choice is the sky itself — the image gives the sunset as much room as the man, so the sky is the subject and the portrait is its frame. The viewer looks at the sky first and finds the man second, and the burning stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11438,7 +11409,7 @@ export const galleryData = [
   },
   {
     "id": "i-9rhrBLc",
-    "title": "The Bowler in His Hands",
+    "title": "Past Due",
     "description": "A mustached man in a white shirt and suspenders holds a dark hat in front of him, standing by a window in a dark room. The bowler sits dark in both hands, the light from the window falls across his face and shirt, and the dark room holds the rest of the frame. His look holds off to the side, and the pale light of the window holds him in its glow. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A mustached man in a white shirt and suspenders holds a dark hat in front of him, standing by a window in a dark room.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/MXt6x6X4Tdv9wwc68t652c3Tsf5M6299X2qzshzhJ/XL/_HF26662-Edit-XL.jpg",
@@ -11470,7 +11441,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The window gives the light, and the hat holds the rest. The bowler sits dark in both hands, and the suspenders hold the shirt. He looks off to the side, and the dark room holds the rest. The hat does not move. The light does not dim, and the window does not close. The look stays where it went, and the bowler stays where it is.\n\n© Wayne Heim",
+    "story": "He holds the bowler in both hands by the window light like it is the question and he is still forming the answer. Suspenders, mustache, eyes up — a man dressed for a decision, photographed in the middle of not making it. The hat will go on when the answer does. The light waits with him.",
     "notes": "The window stands as the great pale rectangle at the right, the light streaming in as the diagonal across his face and shirt, and the bowler holds the foreground as the dark round mass in both hands. The suspenders cut two dark verticals down his chest, and the dark mottled wall holds the rest of the frame in its shadow. It sits in the lineage of the window-lit interior portraits of the Western tradition, where a man is shown in the light of a single window and the dark is left to do the talking. The non-traditional choice is the hat held, not worn — the image takes the bowler off his head and puts it in his hands, so the portrait holds the hat instead of the man wearing it. The viewer stands in the dark room with him, and the light stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11483,7 +11454,7 @@ export const galleryData = [
   },
   {
     "id": "i-hzL3WfH",
-    "title": "The Teacup",
+    "title": "Risky Business",
     "description": "A bearded man in a patterned green vest and white shirt holds a delicate teacup, sitting at a table with a large silver teapot against patterned wallpaper. The tiny cup sits in his hand against the beard, the silver teapot gleams on the table beside him, and the ornate wallpaper holds the room behind him. His look holds off to the side, and the warm light holds him in its glow. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A bearded man in a patterned green vest and white shirt holds a delicate teacup, sitting at a table with a large silver teapot against patterned wallpaper.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-hzL3WfH/1/MPr4kVMH65ttRfL7Gsf5RSG6Q9VJ9Rwk7CS64Zx97/XL/_HF27088-Edit-XL.jpg",
@@ -11518,7 +11489,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The cup is small, and the beard is big. The delicate teacup sits in his hand, and the silver teapot gleams on the table beside him. He looks off to the side, and the wallpaper holds the rest. The cup does not spill. The beard does not move, and the teapot does not steam. The look stays where it went, and the cup stays where it is.\n\n© Wayne Heim",
+    "story": "The cup is small, and the beard is big. The delicate teacup sits in his hand, and the silver teapot gleams on the table beside him. He looks off to the side, and the wallpaper holds the rest. The cup does not spill. The beard does not move, and the teapot does not steam. The look stays where it went, and the cup stays where it is.",
     "notes": "The teacup holds the frame as the small pale point in his hand — the delicate white cup with its blue pattern set against the dark mass of the beard — and the patterned green vest spreads as the textured field across his chest. The large silver teapot gleams at the left of the table, the ornate wallpaper holds the room behind him, and the warm light holds him where the table put him. It sits in the lineage of the table portraits of the Western tradition, where a man is shown at table with a single small object and the object is left to do the talking. The non-traditional choice is the teacup itself — the image puts a delicate teacup in a bearded man's hand and refuses the revolver or the rifle, so the portrait holds its delicacy instead of its danger. The viewer watches the cup and waits for it to spill, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11531,7 +11502,7 @@ export const galleryData = [
   },
   {
     "id": "i-J4WBBkT",
-    "title": "The Muzzle Flash",
+    "title": "No More Running",
     "description": "A long-haired man in a wide-brimmed hat and long duster coat fires a revolver to the side, muzzle flashing, a rifle in his other hand, while another man crouches in the dust behind him. His arm extends to the side, the orange flash bursts from the muzzle against the dust, and the rifle hangs in his other hand. The duster holds his frame, and the hazy yard holds the rest behind him. This painterly narrative Western photograph, made at Old Bedford Village, Pennsylvania, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A long-haired man in a wide-brimmed hat and long duster coat fires a revolver to the side, muzzle flashing, a rifle in his other hand, while another man crouches in the dust behind him.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-J4WBBkT/1/NQR7qmbM69Zt8bvN3xczSLmcVj5Kw7tM9mCrzp6Zv/XL/_WHO6737-Edit-Edit-XL.jpg",
@@ -11569,7 +11540,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The flash goes first, and the arm follows. The revolver fires to the side, and the muzzle flashes orange against the dust. The rifle stays in his other hand, and the duster holds the rest. The flash does not last. The arm does not drop, and the rifle does not rise. The look stays where it went, and the flash stays where it was.\n\n© Wayne Heim",
+    "story": "The revolver barks orange out of the dust — arm straight, duster flying, a rifle still in his other hand and a second man going down in the smoke behind him like punctuation. His face is not in the fight; it is above it, counting. One shot is an event. The counting is the story, and it is not finished.",
     "notes": "The extended arm cuts the strong diagonal across the frame, and the orange muzzle flash bursts as the bright point at its end — the duster falling as the long pale vertical below it, the rifle hanging as the second diagonal in his other hand. The blurred figure behind him holds the second presence in the frame, and the dusty haze holds the yard in its soft ground. It sits in the lineage of the firing portraits of the Western tradition, where a man is shown in the act of firing and the flash is left to do the talking. The non-traditional choice is the flash itself — the image catches the muzzle flash mid-burst and refuses the posed aim, so the portrait holds the instant of fire instead of the man holding the gun. The viewer flinches at the flash and then finds the man, and the burst stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11695,7 +11666,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The eyes stay out, and the bandana holds the rest. The red-and-white cloth covers his lower face, and the wide brim shades the top. The rifle stands upright at his side, and the mottled wall holds the rest. The eyes do not look away. The bandana does not slip, and the rifle does not move. The look stays where it went, and the eyes stay where they are.\n\n© Wayne Heim",
+    "story": "Only the eyes are out — everything below the brim is red-and-white bandana and intention. The rifle stands at his side like a held breath. Eyes over a mask do all the talking, and these are not saying much. Whatever he is waiting for will have to introduce itself first.",
     "notes": "The eyes hold the frame as the single point of light — dark and steady above the red-and-white bandana, looking straight at the camera — and the patterned cloth spreads below them as the great masked mass. The wide brim cuts its dark diagonal across the top, the rifle stands as the upright vertical at the left, and the warm mottled wall holds the rest of the frame in its aged tones. It sits in the lineage of the masked portraits of the Western tradition, where a man is shown with his face covered and the eyes are left to do the talking. The non-traditional choice is the concealment itself — the image covers the whole lower face and refuses the portrait's usual subject, so the eyes carry the entire portrait and nothing else is asked to speak. The viewer meets the eyes first and finds nothing else, and the stare stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11747,7 +11718,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The hands hold it together, and the smoke holds the rest. The revolver fires to the side in both hands, and the white smoke billows out across the grass. The cartridge belt holds the waist, and the black hat holds the top. The smoke does not clear. The hands do not drop, and the hat does not move. The look stays where it went, and the smoke stays where it is.\n\n© Wayne Heim",
+    "story": "Both hands on the revolver, white smoke blooming out of the muzzle across the grass — he fires like a man signing his name: deliberate, two-handed, no flourish wasted. The cartridge belt is full. The stance is planted. One shot is spent; the smoke is still deciding where to go. So is everybody watching.",
     "notes": "The two extended arms cut the strong diagonal across the frame, and the white smoke cloud rolls out as the great pale mass at its end — the black hat crowning the top, the cartridge belt holding its band of brass at his waist. The green field and the trees hold the rest of the frame in their soft ground, and the light holds him where the grass put him. It sits in the lineage of the firing portraits of the Western tradition, where a man is shown in the act of firing and the smoke is left to do the talking. The non-traditional choice is the smoke itself — the image lets the white cloud take as much room as the man, so the smoke is the subject and the portrait is its frame. The viewer watches the smoke roll and then finds the hands, and the cloud stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11794,7 +11765,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The chair creaks under him, and the hands stay clasped. The goatee grays at the chin, and the red neckerchief catches what light there is. He sits, and the blurred man behind him sits too. The holster hangs at his hip. The hands do not open. The chair does not move, and the clasped hands keep their own counsel.\n\n© Wayne Heim",
+    "story": "The chair creaks under him, and the hands stay clasped. The goatee grays at the chin, and the red neckerchief catches what light there is. He sits, and the blurred man behind him sits too. The holster hangs at his hip. The hands do not open. The chair does not move, and the clasped hands keep their own counsel.",
     "notes": "The seated man holds the center of the frame as the dark mass — the wide brim cutting its diagonal across the top, the red neckerchief carrying the single band of color at his throat, the clasped hands catching the light as the pale point below. The blurred man behind him holds the second presence in the dark of the room, and the white tablecloth stands as the pale mass at the right. It sits in the lineage of the seated portraits of the Western tradition, where a man is shown sitting and the stillness is left to do the talking. The non-traditional choice is the chair itself — the image puts a wooden folding chair in the frame and refuses the saddle or the porch, so the portrait holds its waiting instead of its work. The viewer sits across from him and waits for the hands to open, and the waiting stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11839,7 +11810,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The rifle lies across him, and the look meets the camera. The red checkers catch the light under the light coat, and the wide brim shades the top. He stands, and the mottled background stands behind him. The rifle does not move. The look does not drop, and the red checkers keep their pattern.\n\n© Wayne Heim",
+    "story": "The rifle lies across him, and the look meets the camera. The red checkers catch the light under the light coat, and the wide brim shades the top. He stands, and the mottled background stands behind him. The rifle does not move. The look does not drop, and the red checkers keep their pattern.",
     "notes": "The rifle cuts the strong diagonal across the lower frame, and the red checkered shirt spreads as the patterned field at the center — the wide brim crowning the top in its dark arc, the light coat falling as the pale mass around it. His look meets the camera straight on as the single point of contact, and the pale mottled background holds him in its soft ground. It sits in the lineage of the direct-look portraits of the Western tradition, where a man faces the camera and the look is left to do the talking. The non-traditional choice is the rifle held across, not aimed — the image carries the rifle as a bar across the body and refuses the aim, so the portrait holds its weight instead of its threat. The viewer meets the look and then finds the rifle, and the weight stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11935,7 +11906,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The white hair falls long, and the tree takes the weight. The tan hat shades the top, and the red neckerchief burns at his throat. He leans, and the star sits quiet on the vest. The hair does not move. The star does not shine, and the lean keeps the tree close.\n\n© Wayne Heim",
+    "story": "The white hair falls long, and the tree takes the weight. The tan hat shades the top, and the red neckerchief burns at his throat. He leans, and the star sits quiet on the vest. The hair does not move. The star does not shine, and the lean keeps the tree close.",
     "notes": "The tree trunk stands as the dark vertical at the left, and the man leans against it as the pale mass — the white hair falling long past his shoulders, the tan hat crowning the top in its wide arc, the red neckerchief burning as the band of color at his throat. The star badge sits as the small silver point on the vest, and the soft green of the foliage holds the rest of the frame in its light. It sits in the lineage of the lawman portraits of the Western tradition, where an older man is shown with a star and the badge is left to do the talking. The non-traditional choice is the lean itself — the image puts the man against a tree and refuses the office or the street, so the portrait holds its waiting instead of its authority. The viewer stands by the tree with him, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -11983,7 +11954,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The child frowns, and the three stand close. The red outfit catches the light, and the orange neckerchief answers it. The woman stands at the left, and the man holds the middle. Nobody moves. The glasses do not glint, and the frown keeps its own small weight.\n\n© Wayne Heim",
+    "story": "The child frowns, and the three stand close. The red outfit catches the light, and the orange neckerchief answers it. The woman stands at the left, and the man holds the middle. Nobody moves. The glasses do not glint, and the frown keeps its own small weight.",
     "notes": "The three stand as a single mass — the man at the center holding the child in front, the woman at the left in her checkered blouse — and the child's red outfit burns as the bright point of the frame, the orange neckerchief answering it as the second band of color. The checkered shirts and blouse spread as the patterned field, and the building wall holds the rest of the frame in its muted tones. It sits in the lineage of the family portraits of the Western tradition, where a family is shown standing close and the closeness is left to do the talking. The non-traditional choice is the child in front — the image puts the smallest figure at the center and refuses the parents' pose, so the portrait holds the child's frown instead of the family's smile. The viewer meets the child's frown first and finds the parents second, and the closeness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12032,7 +12003,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The arm rests on the rail, and the rifle stays at his side. The straw hat shades the blonde hair, and the brown coat buttons up to the collar. He stands on the porch, and the log wall stands behind him. The rifle does not rise. The arm does not move, and the rifle keeps its place at his side.\n\n© Wayne Heim",
+    "story": "The arm rests on the rail, and the rifle stays at his side. The straw hat shades the blonde hair, and the brown coat buttons up to the collar. He stands on the porch, and the log wall stands behind him. The rifle does not rise. The arm does not move, and the rifle keeps its place at his side.",
     "notes": "The boy stands as the small upright mass at the center — the straw hat crowning the top in its wide pale arc, the brown coat falling as the dark field below it, the blonde hair curling at the collar. His arm extends as the horizontal line to the porch rail, the rifle stands as the vertical at his side, and the log wall holds the rest of the frame in its warm textured tones. It sits in the lineage of the boy portraits of the Western tradition, where a young one is shown standing tall and the smallness is left to do the talking. The non-traditional choice is the rail itself — the image puts the boy's arm on a porch rail and refuses the horse or the field, so the portrait holds its waiting instead of its work. The viewer stands on the porch with him, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12080,7 +12051,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The hat goes up, and the smile stays put. The tall black top hat rises in his right hand, and the blue neckerchief catches the sky. He smiles, and the clouds keep their place. The hat does not come down. The smile does not fade, and the tip keeps its lift.\n\n© Wayne Heim",
+    "story": "The hat goes up, and the smile stays put. The tall black top hat rises in his right hand, and the blue neckerchief catches the sky. He smiles, and the clouds keep their place. The hat does not come down. The smile does not fade, and the tip keeps its lift.",
     "notes": "The raised hat holds the upper left of the frame as the dark mass — the tall black top hat lifted high in his right hand — and the smile catches the light as the bright point below it. The blue neckerchief carries the band of color at his throat, the gray vest spreads as the textured field across his chest, and the checkered shirt shows its pattern at the sleeves. The blue sky holds the rest of the frame in its bright ground, the clouds keeping their place behind him. It sits in the lineage of the tipping-hat portraits of the Western tradition, where a man is shown in greeting and the gesture is left to do the talking. The non-traditional choice is the hat off, not on — the image takes the top hat off his head and holds it high, so the portrait holds the tip instead of the wearer. The viewer returns the greeting, and the smile stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12126,7 +12097,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The wall takes his weight, and the chain takes the light. The dark blue vest buttons up to the tie, and the sideburns frame the mustache. He leans, and the arm goes out to the side. The chain does not swing. The wall does not move, and the chain keeps its gold.\n\n© Wayne Heim",
+    "story": "The wall takes his weight, and the chain takes the light. The dark blue vest buttons up to the tie, and the sideburns frame the mustache. He leans, and the arm goes out to the side. The chain does not swing. The wall does not move, and the chain keeps its gold.",
     "notes": "The man stands as the dark mass against the wooden wall — the dark blue vest spreading as the textured field across his chest, the light shirt showing pale at the collar, the tie cutting its dark vertical down the center. The pocket watch chain crosses the vest as the thin gold line, the extended arm reaches as the horizontal out to the side, and the wooden planks stand as the vertical ground behind him. It sits in the lineage of the leaning portraits of the Western tradition, where a man is shown against a wall and the lean is left to do the talking. The non-traditional choice is the tie itself — the image puts a necktie on a working man and refuses the neckerchief, so the portrait holds its formality instead of its roughness. The viewer stands by the wall with him, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12174,7 +12145,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The finger comes at you, and the mustache stays put. The red vest burns under the black hat, and the star sits quiet on the chest. He points, and the mottled background points with him. The finger does not waver. The star does not shine, and the point keeps its aim.\n\n© Wayne Heim",
+    "story": "The finger comes at you, and the mustache stays put. The red vest burns under the black hat, and the star sits quiet on the chest. He points, and the mottled background points with him. The finger does not waver. The star does not shine, and the point keeps its aim.",
     "notes": "The pointing finger cuts the strong diagonal across the foreground — his right index finger aimed straight at the viewer — and the red vest spreads as the patterned field below it, the black hat crowning the top in its dark arc. The white mustache holds the pale mass at the center of his face, the star badge sits as the small silver point on his chest, and the pale mottled background holds him in its soft ground. It sits in the lineage of the pointing portraits of the Western tradition, where a lawman is shown pointing and the gesture is left to do the talking. The non-traditional choice is the point itself — the image points the finger straight at the viewer and refuses the profile or the distance, so the portrait holds its accusation instead of its pose. The viewer is the one being pointed at, and the point stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12187,7 +12158,7 @@ export const galleryData = [
   },
   {
     "id": "i-r3Mt3c3",
-    "title": "The Bottle Held High",
+    "title": "I say my friend it's good for whatever ails you!",
     "description": "A long-haired bearded man in a tall black top hat, blue neckerchief, and gray vest holds up a glass bottle, smiling at the camera. The glass bottle rises at his side, the blue neckerchief catches the sky at his throat, and the tall black top hat keeps its height. His smile meets the camera, and the warm mottled background holds him in its light. This painterly narrative Western photograph, made at Old Bedford Village, Pennsylvania, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A long-haired bearded man in a tall black top hat, blue neckerchief, and gray vest holds up a glass bottle, smiling at the camera.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/KnpSVwHzPF3HSXhNbJsPMwN6W9H88bHRZ42kQB22b/XL/_HF20863-Edit-Edit-XL.jpg",
@@ -12222,7 +12193,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The bottle goes up, and the smile stays put. The glass catches the light at his side, and the blue neckerchief catches the sky. He smiles, and the tall hat keeps its height. The bottle does not spill. The smile does not fade, and the glass keeps the light.\n\n© Wayne Heim",
+    "story": "The bottle goes up, and the smile stays put. The glass catches the light at his side, and the blue neckerchief catches the sky. He smiles, and the tall hat keeps its height. The bottle does not spill. The smile does not fade, and the glass keeps the light.",
     "notes": "The smile catches the light as the bright point of the frame — the long-haired bearded man grinning at the camera — and the tall black top hat crowns the top in its dark arc. The blue neckerchief carries the band of color at his throat, the gray vest spreads as the textured field across his chest, and the checkered shirt shows its pattern at the shoulders. The glass bottle rises as the pale point at his side, and the warm mottled background holds him in its golden ground. It sits in the lineage of the smiling portraits of the Western tradition, where a man is shown in good humor and the smile is left to do the talking. The non-traditional choice is the bottle itself — the image puts a glass bottle in the frame and refuses the revolver or the rifle, so the portrait holds its toast instead of its threat. The viewer returns the smile, and the warmth stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12310,7 +12281,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The doorway holds her, and the light comes in low. The dark dress buttons up to the collar, and the wood frames the left. She stands, and the window gives its light. The dress does not move. The light does not dim, and the stillness keeps its place.\n\n© Wayne Heim",
+    "story": "The doorway holds her, and the light comes in low. The dark dress buttons up to the collar, and the wood frames the left. She stands, and the window gives its light. The dress does not move. The light does not dim, and the stillness keeps its place.",
     "notes": "The woman stands as the dark mass at the center — the dark dress buttoning up to the collar, the wooden doorway framing the left in its vertical, the window light coming in as the pale diagonal at her side. Her face turns up to the side as the pale point above the collar, the buttons running down the front as the small points of the dress, and the dim interior holds the rest of the frame in its shadow. It sits in the lineage of the doorway portraits of the Western tradition, where a woman is shown standing by a door and the stillness is left to do the talking. The non-traditional choice is the upturned face itself — the image turns her face up and away and refuses the direct look, so the portrait holds its stillness instead of its subject. The viewer stands in the doorway with her, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12356,7 +12327,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The beard falls white, and the revolver stays low. The plaid coat buttons up to the red trim, and the dark hat shades the top. He holds the gun in both hands, and the dark stands behind him. The beard does not move. The revolver does not rise, and the white beard keeps its fall.\n\n© Wayne Heim",
+    "story": "The beard falls white, and the revolver stays low. The plaid coat buttons up to the red trim, and the dark hat shades the top. He holds the gun in both hands, and the dark stands behind him. The beard does not move. The revolver does not rise, and the white beard keeps its fall.",
     "notes": "The white beard falls as the great pale mass down the center of the frame — the long white beard and mustache catching the light — and the dark hat crowns the top in its wide arc. The plaid coat spreads as the patterned field across his chest, the red trim carrying the band of color at the collar, and the revolver sits as the dark point in both hands below. The dark background stands behind him in its shadow. It sits in the lineage of the bearded portraits of the Western tradition, where an older man is shown with a gun and the beard is left to do the talking. The non-traditional choice is the two-handed hold itself — the image holds the revolver in both hands and refuses the one-handed aim, so the portrait holds its weight instead of its threat. The viewer meets the beard first and finds the gun second, and the weight stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12403,7 +12374,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The profile cuts the frame, and the glasses catch the light. The light hat shades the top, and the paisley neckerchief burns at his throat. He turns, and the dark stands behind him. The profile does not turn back. The glasses do not glint, and the line of the nose keeps its edge.\n\n© Wayne Heim",
+    "story": "The profile cuts the frame, and the glasses catch the light. The light hat shades the top, and the paisley neckerchief burns at his throat. He turns, and the dark stands behind him. The profile does not turn back. The glasses do not glint, and the line of the nose keeps its edge.",
     "notes": "The profile draws a single line through the frame — his face in left-facing profile, the nose and mustache holding the line — and the light hat crowns the top in its wide pale arc. The paisley neckerchief burns as the band of color at his throat, the glasses catch the light as the small round point at his eye, and the vest spreads as the textured field below. The dark mottled background holds him in its shadow. It sits in the lineage of the profile portraits of the Western tradition, where a face shown in profile lets the line do the talking and nothing else is asked to speak. The non-traditional choice is the profile itself — the image refuses the three-quarter view and keeps him in strict profile, so the portrait holds its line instead of its look. The viewer follows the line of the profile and finds only the glasses, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12449,7 +12420,7 @@ export const galleryData = [
       "south dakota",
       "painterly photography"
     ],
-    "story": "The red wall takes her weight, and the hair takes the wind. The white lace catches the light, and the weathered planks keep their peel. She leans, and the wall leans with her. The hair does not settle. The wall does not move, and the lace keeps its white.\n\n© Wayne Heim",
+    "story": "The red wall takes her weight, and the hair takes the wind. The white lace catches the light, and the weathered planks keep their peel. She leans, and the wall leans with her. The hair does not settle. The wall does not move, and the lace keeps its white.",
     "notes": "The weathered red wall fills the whole ground of the frame — the vertical planks in their peeling red, the paint worn to the wood — and the woman leans against it as the pale mass, the white lace blouse catching the light as the bright point. Her long wavy hair blows across her face as the dark diagonal, the long light skirt falling as the pale field below, and the soft light holds her in its warmth. It sits in the lineage of the wall portraits of the Western tradition, where a woman is shown leaning on a wall and the color is left to do the talking. The non-traditional choice is the red itself — the image puts a vivid red wall behind a white blouse and refuses the muted backdrop, so the portrait holds its color instead of its subject. The viewer stands by the red wall with her, and the warmth stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12497,7 +12468,7 @@ export const galleryData = [
       "south dakota",
       "painterly photography"
     ],
-    "story": "The sky runs blue behind him, and the vest keeps its checks. The wide brim shades the top, and the paisley neckerchief burns at his throat. He stands, and the clouds keep their place. The vest does not wrinkle. The sky does not dim, and the lasso stays coiled at his side.\n\n© Wayne Heim",
+    "story": "The sky runs blue behind him, and the vest keeps its checks. The wide brim shades the top, and the paisley neckerchief burns at his throat. He stands, and the clouds keep their place. The vest does not wrinkle. The sky does not dim, and the lasso stays coiled at his side.",
     "notes": "The blue sky fills the whole ground of the frame — the bright blue with its white puffy clouds — and the man stands against it as the dark mass, the wide brim crowning the top in its tan arc. The paisley neckerchief burns as the band of color at his throat, the checkered vest spreads as the patterned field across his chest, and the concho sits as the round point at its center. The coiled lasso hangs at his side, and the light holds him where the sky put him. It sits in the lineage of the sky portraits of the Western tradition, where a cowboy is shown against a blue sky and the light is left to do the talking. The non-traditional choice is the sky itself — the image gives the blue sky as much room as the man, so the sky is the subject and the portrait is its frame. The viewer looks at the sky first and finds the man second, and the blue stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12510,7 +12481,7 @@ export const galleryData = [
   },
   {
     "id": "i-dKHZnG8",
-    "title": "Spear and Shield",
+    "title": "Valor of Vigilance",
     "description": "A Native American warrior in profile stands at Fiddlers Green, South Dakota, a red headband and feathered headdress in his hair, a beaded breastplate across his bare chest, a long spear in one hand and a round shield at his side, a tipi rising pale behind him against a bright blue sky. The feathers trail down his back, the spear stands upright beside him, and the white clouds gather overhead in the wide sky. The wide frame holds the warrior against the open sky, the spear and shield the only upright lines in a landscape of cloud. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A Native American warrior in a feathered headdress and beaded breastplate stands in profile holding a long spear, a round shield at his side and a tipi behind him, beneath a bright blue sky with white clouds.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/KK4T2H86J7Q7WrbqnVwdh6FngFqcRjvx6m4GcRjX9/XL/_HF26346-Edit-Edit-2-XL.jpg",
@@ -12539,7 +12510,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "Under a sky that has already made up its mind, the spear stands upright. The shield rests at his side, the tipi rises behind him, and the wind moves through the feathers. He does not turn toward the camera. The clouds keep moving, and the spear does not.\n\n© Wayne Heim",
+    "story": "Under a sky that has already made up its mind, the spear stands upright. The shield rests at his side, the tipi rises behind him, and the wind moves through the feathers. He does not turn toward the camera. The clouds keep moving, and the spear does not.",
     "notes": "The light is bright and open, the sun catching the feathers and the beaded breastplate against a deep blue sky scattered with white cloud. The composition is a wide horizontal, the warrior placed at the center with the spear rising vertically on one side and the shield's round shape balancing it on the other, the tipi low behind him and the vast sky filling the upper half. In the lineage of the Pictorialist portrait, the image lets color and atmosphere carry the subject rather than detail. The non-traditional choice is the profile: no front-facing portrait, no still pose - a warrior turned away, the story held in the spear and the shield. The effect is bold and open; the viewer stands below the warrior looking up at the profile, and the upright spear stays with them after the clouds have moved on.",
     "rating": 4,
     "galleries": [
@@ -12635,7 +12606,7 @@ export const galleryData = [
   },
   {
     "id": "i-8xDTQMC",
-    "title": "The White Beard in the Grass",
+    "title": "Guardian",
     "description": "An elderly bearded man with a long white beard and wide-brimmed hat stands in tall prairie grass holding a long rifle, wearing a striped shirt, suspenders, and a cartridge belt. The long white beard falls to his chest, the rifle stands beside his head, and the tall grass comes up around his knees. The striped shirt catches the light, and the mottled sky spreads behind him. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
     "alt": "An elderly bearded man with a long white beard and wide-brimmed hat stands in tall prairie grass holding a long rifle, wearing a striped shirt, suspenders, and a cartridge belt.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/Kcv8xMWmK9qrm29dwNVG4qhqCJVW5Dg62pzhvqPXF/XL/_HF23905-Edit-XL.jpg",
@@ -12707,7 +12678,7 @@ export const galleryData = [
       "south dakota",
       "painterly photography"
     ],
-    "story": "She turns, and the shoulder does the turning. The long hair falls past her back, and the patterned neckerchief holds the throat. Her eyes meet the camera, and the soft background holds its warmth. She does not turn back. The hair does not move, and the look does not drop — the moment holds itself, and the camera keeps it.",
+    "story": "She turns at the shoulder and gives the camera the whole of a young face that has not learned to hide anything yet. Long hair down her back, kerchief at her throat, light everywhere soft. A look back is a small thing. Hers carries the weight of whoever called her name — and she has not decided whether to answer.",
     "notes": "The turned shoulder cuts the frame as the diagonal mass — the long hair falling as the dark fall past her back, the patterned neckerchief sitting as the band of color at her throat — and the light blouse spreads as the pale field below. Her dark eyes hold the still point, and the soft warm background holds its warmth around her. It sits in the lineage of the look-back portraits of the Western tradition, where a girl is shown turning over her shoulder and the look is left to do the talking. The non-traditional choice is the back turned to the camera — the portrait shows her back and lets the turned head carry the whole of it, so the look is the only thing that faces us. The viewer feels caught in the look, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12751,7 +12722,7 @@ export const galleryData = [
       "south dakota",
       "painterly photography"
     ],
-    "story": "The pole goes up, and the lantern goes with it. The striped apron holds her shoulders, and the warm golden light holds the sky. She gazes up, and the lantern answers with its glow. The pole does not waver. The light does not dim — and the dusk keeps its distance.",
+    "story": "She raises the lantern on its pole beside the wagon like a small moon she is responsible for. Striped apron, chin up, face turned to whatever the light is for. The lantern is lit; the dark is not here yet. She is early, the way the reliable ones always are. The camp will find its way by that light or not at all.",
     "notes": "The tall pole rises as the vertical line through the frame — the lantern hanging as the bright point at its hook, the warm golden light spilling across the sky — and her upturned face holds the still point below it. The striped apron falls as the vertical stripes over her shoulders, the long dress spreads as the pale field below, and the covered wagon canvas sits as the dark mass at the left edge. It sits in the lineage of the lantern-bearers of the Western tradition, where a woman is shown raising a light and the glow is left to do the talking. The non-traditional choice is the pole itself — the lantern is held aloft on a tall pole rather than carried in the hand, so the light stands above her rather than beside her, and the portrait reads as a signal rather than a task. The viewer looks up with her, and the glow stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -12835,7 +12806,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "One feather stands taller than the rest. The boy stands his ground. The breastplate hangs to his waist, the bow rests in his hand, and the prairie goes on behind him in every direction. He does not smile. The hills hold still. So does the boy.\n\n© Wayne Heim",
+    "story": "One feather stands taller than the rest. The boy stands his ground. The breastplate hangs to his waist, the bow rests in his hand, and the prairie goes on behind him in every direction. He does not smile. The hills hold still. So does the boy.",
     "notes": "The light is soft and pale, washing the boy's headdress and breastplate in a muted gold while the prairie dissolves into a hazy, painterly expanse. The composition is a wide horizontal, the boy placed at the center with the rolling hills stretching behind him and the pale sky filling the upper half, the tall feather giving a vertical line that carries the eye up into the open sky. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the youth: no grown warrior, no rider, no weapon raised - a boy with a bow, standing small in a wide land, the story held in how young he is. The effect is quiet and weighty; the viewer stands on the prairie with the boy, small against the hills, and the boy's steady look stays with them.",
     "rating": 4,
     "galleries": [
@@ -12848,7 +12819,7 @@ export const galleryData = [
   },
   {
     "id": "i-PCKpb83",
-    "title": "The Braid and the Rifle",
+    "title": "Face to Face",
     "description": "A pioneer woman with a long braid stands in tall grass under a wide cloudy sky, holding a rifle upright, wearing a checkered blouse and a long light blue skirt. The braid hangs down her shoulder, the rifle stands up in her hand, and the grass rises tall around her. The sky goes wide over it all. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A pioneer woman with a long braid stands in tall grass under a wide cloudy sky, holding a rifle upright, wearing a checkered blouse and a long light blue skirt.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/M33ptZC7WnsZfQrt3f4dh2f7GQmZSdvjRBH8qpNL8/XL/_HF28022-Edit-Edit-2-XL.jpg",
@@ -12884,7 +12855,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The braid hangs down her shoulder, and the rifle stands up in her hand. The sky goes wide over her, and the grass goes tall around her. The blouse holds the check, and the skirt holds the blue. Her face turns to the side, and the clouds keep moving. The rifle has not been raised yet. The grass bends, and the sky does not hurry. The braid stays where it falls, and the rifle stays where it stands.\n\n© Wayne Heim",
+    "story": "The rifle rides low in her hand, more carried than aimed. She stands in the tall grass with the whole summer sky behind her and looks at it level — chin up, braid down, apron clean. Whatever is out there gets her face first. The rifle is just punctuation.",
     "notes": "The first formal fact is the vertical: the woman stands tall in the center of the frame, the rifle upright in her hand, the grass rising around her and the sky going wide over it all. The second is the braid, the single dark line against the checkered blouse, which carries the eye down to the skirt. The third is the light blue skirt against the green grass, the one cool color in a warm field. In the manner of the great pioneer women — the standing women of the frontier painters, the daguerreotype portraits of women who held rifles — the image trusts readiness to carry the scene, and it withholds the reason to raise the rifle. The non-traditional choice is the rest: the rifle is held upright, not aimed, and the image is about readiness, not violence. The viewer stands in the grass with her, under a sky that goes on forever, waiting for a reason to raise the rifle that has not come.",
     "rating": 4,
     "galleries": [
@@ -12897,7 +12868,7 @@ export const galleryData = [
   },
   {
     "id": "i-kVgHxsx",
-    "title": "Turned Away",
+    "title": "Home of the Brave",
     "description": "A Native American warrior stands in profile at Fiddlers Green, South Dakota, his face turned away from the camera beneath a full feathered war bonnet, white feathers tipped with red trailing down his back. A beaded breastplate of white strands and a round medallion crosses his bare chest, a round shield rests at his left side, and a spear stands at his right. Behind him a dramatic cloudy sky fills the frame, the hazy prairie stretching out below it. The frame holds him in a single steady gaze toward the left, the whole figure turned toward something beyond the edge. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A Native American warrior in a full feathered war bonnet stands in profile, a beaded breastplate across his bare chest, a round shield at his side and a spear at his right, beneath a dramatic cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/NSF6fjqCjSfGtRdHnt8KQqRkdfxPxQkP9QhtXzsft/XL/_WHO1229-Edit-Edit-XL.jpg",
@@ -12927,7 +12898,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The face turns away before the camera can ask its question. The feathers trail down like a held breath, and the breastplate keeps its own counsel. The sky does the talking now, and it has not finished.\n\n© Wayne Heim",
+    "story": "The face turns away before the camera can ask its question. The feathers trail down like a held breath, and the breastplate keeps its own counsel. The sky does the talking now, and it has not finished.",
     "notes": "The light is soft and diffused, the cloud scattering it so that the white feathers and the breastplate read bright against the warm haze of the prairie. The composition is a strict profile, the warrior's face and bonnet making a strong vertical at the left while the spear gives a second vertical at the right, the round shield grounding the lower frame and the wide sky filling everything between. The breastplate's white strands draw the eye down the chest, and the medallion sits at the center of the frame like a full stop. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the turned face: no direct gaze, no confrontation - the portrait withholds the sitter's eyes and asks the viewer to read him from the line of his profile and the set of his shoulders. The effect is reserved and watchful; the viewer stands beside the warrior rather than before him, sharing the direction of his gaze without knowing its object.",
     "rating": 4,
     "galleries": [
@@ -12940,7 +12911,7 @@ export const galleryData = [
   },
   {
     "id": "i-NgZFtd5",
-    "title": "The Wagon and the Lantern",
+    "title": "Lost & Found",
     "description": "A pioneer woman in a striped apron and long dress holds a lantern aloft on a tall pole beside a covered wagon, gazing upward in warm golden light. The striped apron holds her shoulders, the tall pole rises in her raised hand, and the lantern glows at the hook. The covered wagon stands beside her, its great wheel still, and the warm golden light holds the sky. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
     "alt": "A pioneer woman in a striped apron and long dress holds a lantern aloft on a tall pole beside a covered wagon, gazing upward in warm golden light.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NgZFtd5/0/MgVHz5dmJKFtqPZtfBNk5qxNR54mhpWkm8wTbNBRq/XL/_HF22390-Edit-Edit-XL.jpg",
@@ -12987,7 +12958,7 @@ export const galleryData = [
   },
   {
     "id": "i-vHgzTrB",
-    "title": "Two Braids",
+    "title": "No Regrets",
     "description": "A close-up portrait of a young blonde woman in a wide-brimmed straw hat with two long braids and a patterned neckerchief, looking off to the side against a soft pale background. The straw hat shades the eyes, the braids frame the face, and the neckerchief holds the throat. Her gaze goes past the frame, and the frame holds her still. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A close-up portrait of a young blonde woman in a wide-brimmed straw hat with two long braids and a patterned neckerchief, looking off to the side against a soft pale background.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/L7bSCwVk3ZVvsqTPkt8BVJpSM2cptcDrWjGPQ7NHr/XL/_WHO0455-Edit-2-Edit-XL.jpg",
@@ -13021,7 +12992,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The straw hat shades the eyes, and the braids frame the face. The neckerchief holds the throat, and the pale light holds the rest. She looks off to the side, and the background goes soft behind her. The braids do not move. The hat stays where it was put, and the look stays where it went. The face does not turn back, and the look does not come home.\n\n© Wayne Heim",
+    "story": "Two braids, a broad hat, and a look that has finished apologizing — if it ever started. Her arm is raised against the light, holding something up or holding something off; the face does not explain which. The kerchief is bright. The eyes are not. What she did, she would do again, and the picture knows it.",
     "notes": "The first formal fact is the closeness: the face fills the frame, the straw hat's wide brim across the top, and there is nowhere else to look. The second is the two braids, parallel lines framing the face, which carry the eye down to the neckerchief. The third is the patterned neckerchief, the single color accent against the pale blouse and the soft background. In the manner of the great close-up portraits — the young women of the frontier painters, the daguerreotype portraits that held their sitters still — the image trusts a single face to carry the scene, and it withholds what she is looking at. The non-traditional choice is the gaze: it goes elsewhere, and the viewer is left outside the look. The viewer studies a face that will not meet their eye, waiting for a look that does not come back.",
     "rating": 4,
     "galleries": [
@@ -13060,7 +13031,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "One finger carries the whole story. The headdress trails behind him, the fringe catches the wind, and the prairie holds still for a man already halfway to wherever he is pointing. Whatever waits out there has not answered yet - and he is not waiting for it to.\n\n© Wayne Heim",
+    "story": "One finger carries the whole story. The headdress trails behind him, the fringe catches the wind, and the prairie holds still for a man already halfway to wherever he is pointing. Whatever waits out there has not answered yet - and he is not waiting for it to.",
     "notes": "The light is warm and low, washing the figure and the feathers in a pale gold while the background dissolves into a soft, dusty haze. The composition is a wide horizontal, the warrior placed left of center with his extended arm drawing a strong diagonal across the frame and the empty prairie opening to the right, the gesture itself becoming the leading line. In the lineage of the Pictorialist portrait, the image lets movement and atmosphere carry the subject rather than stillness. The non-traditional choice is the direction: no face to the camera, no confrontation - a figure in profile, already turned away, pointing at something the viewer cannot see. The effect is urgent and open-ended; the viewer follows the arm out past the frame, held in the moment before whatever is out there answers.",
     "rating": 4,
     "galleries": [
@@ -13073,7 +13044,7 @@ export const galleryData = [
   },
   {
     "id": "i-GTRWHk8",
-    "title": "Drawn Up",
+    "title": "Head of the Household",
     "description": "A young Native American girl with braided hair sits with her knees drawn up and her arms wrapped around them, wearing a fringed buckskin dress and a purple neckerchief, looking directly at the camera. The braids frame her face, the fringe frames her shoulders, and the purple neckerchief holds her throat. Her gaze meets the lens, and the frame holds her still. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A young Native American girl with braided hair sits with her knees drawn up and her arms wrapped around them, wearing a fringed buckskin dress and a purple neckerchief, looking directly at the camera.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/MMfKzTJrsGWG7cFGQrXmZ3V6h3p6FfkvfvNZ4gSX6/XL/_HF24988-Edit-Edit-XL.jpg",
@@ -13109,7 +13080,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The knees come up, and the arms come around them. The braids frame her face, and the fringe frames her shoulders. The purple neckerchief holds her throat, and the pale light holds the rest. She does not smile. The knees stay where they are drawn, and the arms stay where they are wrapped. The eyes meet the camera, and the camera does not look away.\n\n© Wayne Heim",
+    "story": "Drawn up small, knees to chest, arms locked around them like the whole arrangement is hers to hold together. Dirt on the knees. Fringe on the sleeves. Eyes up and wet and absolutely not looking away. Grown-ups make the decisions out here. She does the enduring, and she does it at full size.",
     "notes": "The first formal fact is the pose: the girl sits with her knees drawn up and her arms wrapped around them, the compact shape held at the center of the frame. The second is the gaze, direct and solemn, which meets the lens and does not turn away. The third is the fringe, the dominant texture in the image, with the purple neckerchief as the single color accent against the mustard dress and the pale background. In the manner of the great child portraits — the young sitters of the frontier painters, the daguerreotype portraits that held their subjects still — the image trusts stillness to carry the scene, and it withholds what she is waiting for. The non-traditional choice is the gaze: it comes straight at the viewer, and the viewer must meet it. The viewer meets a solemn young gaze that does not flinch, waiting for a look that does not turn away.",
     "rating": 4,
     "galleries": [
@@ -13160,7 +13131,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "She leans on the tree, and the tree does not move. The straw hat shades her eyes, the long hair falls over her shoulders, and her arms fold in front of her. The grass goes on behind her, green and soft, and the sky holds its clouds. The bark is rough against her back, and the light is warm on the straw hat. Whatever comes next has not arrived yet - and the tree does not hurry it.\n\n© Wayne Heim",
+    "story": "She leans on the tree, and the tree does not move. The straw hat shades her eyes, the long hair falls over her shoulders, and her arms fold in front of her. The grass goes on behind her, green and soft, and the sky holds its clouds. The bark is rough against her back, and the light is warm on the straw hat. Whatever comes next has not arrived yet - and the tree does not hurry it.",
     "notes": "The light is the warm light of a field at midday, pale gold on the straw hat and the white blouse, the light blue dress bright against the tree's rough bark and the green grass soft behind her. The composition is tall and narrow, the young girl leaning at the center, the tree trunk rising at her right and the grass going on behind her, the pale sky taking the upper half. In the lineage of the Pictorialist portrait, the image lets a single lean hold a whole field. The non-traditional choice is the tree itself: a trunk, not a backdrop, holding the portrait up. The effect is still and held; the viewer stands in the grass as the light holds, and the lean does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -13266,7 +13237,7 @@ export const galleryData = [
   },
   {
     "id": "i-NXM7bSq",
-    "title": "Looking Back",
+    "title": "Second Thoughts",
     "description": "A young woman in a wide-brimmed straw hat, blouse, and apron looks back over her shoulder at Fiddlers Green, South Dakota, a bucket in her hand at her side, her long hair moving in the wind. She stands in a pale, hazy field under a soft sky, the light warm on the straw hat and the rust-brown skirt. The tall frame holds the whole turn in a single glance - hat, hair, and bucket, the field going on behind her. This painterly narrative Western photograph is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A young woman in a wide-brimmed straw hat, blouse, and apron looks back over her shoulder, a bucket in her hand at her side, her long hair moving in the wind in a pale, hazy field.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/MMGg9VWJzQrK82XK2mjFpCXkW9vc77BwCgDfSVCXw/XL/_HF25353-Edit-XL.jpg",
@@ -13302,7 +13273,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "She turns back. The straw hat holds its shade, the long hair moves in the wind, and the bucket stays in her hand at her side. The field goes on behind her, pale and hazy, and the light holds where it is. She does not turn all the way around. The turn is enough. Whatever comes next has not arrived yet - and the bucket does not leave her hand.\n\n© Wayne Heim",
+    "story": "She turns back. The straw hat holds its shade, the long hair moves in the wind, and the bucket stays in her hand at her side. The field goes on behind her, pale and hazy, and the light holds where it is. She does not turn all the way around. The turn is enough. Whatever comes next has not arrived yet - and the bucket does not leave her hand.",
     "notes": "The light is the warm light of a hazy field, pale gold on the straw hat and the cream blouse, the rust-brown skirt dark against the soft grass. The composition is tall and narrow, the young woman standing at the center, her body turned away and her face turned back, the bucket low at her side and the field going on behind her. In the lineage of the Pictorialist portrait, the image lets a single turn carry a whole field. The non-traditional choice is the bucket: an everyday weight in a portrait of looking back. The effect is quiet and held; the viewer stands where the turn lands, and the field does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -13400,7 +13371,7 @@ export const galleryData = [
   },
   {
     "id": "i-dJ48mgz",
-    "title": "The Upward Look",
+    "title": "Winds of Change",
     "description": "A close portrait of an elderly bearded man with a long white beard and wide-brimmed dark hat, wearing a striped shirt, looking upward against a cloudy sky. The long white beard falls to his chest, the wide-brimmed dark hat crowns the top, and the striped shirt holds the bottom. His face turns to the sky, and the clouds hold their place. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
     "alt": "A close portrait of an elderly bearded man with a long white beard and wide-brimmed dark hat, wearing a striped shirt, looking upward against a cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/M9PsMtGp3D7XjBKqPRjLVCr8fHsNRNdSdq75s8cKk/XL/_HF23950-Edit-XL.jpg",
@@ -13480,7 +13451,7 @@ export const galleryData = [
       "south dakota",
       "painterly photography"
     ],
-    "story": "The lasso hangs coiled, and the clouds pile above. The checkered vest holds the shirt, and the patterned neckerchief holds the throat. His eyes stay off to the side, and the cartridge belt keeps its weight. He does not move. The lasso does not unwind — and the field keeps its dust.",
+    "story": "The lasso hangs coiled in his hand, ready and unhurried, and the clouds pile up behind him like an audience. Checked vest, cartridge belt, chin lifted — a man photographed in the middle of competence. The rope will go when it goes. Until then it hangs there, perfectly round, like the idea of the throw.",
     "notes": "The checkered vest spreads as the pale field with its checks — the brown and white squares catching the light — and the patterned neckerchief burns as the band of color at his throat. The wide-brimmed hat sits as the pale circle above, the coiled lasso hangs as the loop at his side, and the cartridge belt sits as the dark band with its brass at his hip. The revolver holster rests as the dark shape beside it, the dramatic clouds pile as the ground above, and the dusty field spreads as the ground at his boots. It sits in the lineage of the lasso portraits of the Western tradition, where a cowboy is shown with his rope coiled and the tool is left to do the talking. The non-traditional choice is the coiled lasso itself — the rope is coiled and still rather than thrown, so the portrait reads as readiness rather than action, and the stillness carries the whole of it. The viewer waits for the throw, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -13493,7 +13464,7 @@ export const galleryData = [
   },
   {
     "id": "i-zbzV9Vs",
-    "title": "Laughing in the Rain",
+    "title": "Testing the Waters",
     "description": "A young blonde girl in a blue floral dress with white lace trim laughs joyfully with her head tilted back and her tongue out, standing by a wooden post in the rain. The blue floral dress holds the wet, the white lace holds the neckline, and her long wet hair falls down her back. Her head tilts back, her tongue comes out, and her hand rests on the wooden post. The rain falls, and she laughs. This painterly narrative Western photograph, made at Old Bedford Village, Pennsylvania, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
     "alt": "A young blonde girl in a blue floral dress with white lace trim laughs joyfully with her head tilted back and her tongue out, standing by a wooden post in the rain.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/MvtRsN5cHWVqQTzfCdQRcNRg2nw7Tdrgcz2CD29DJ/XL/_HF23850-Edit-Edit-XL.jpg",
@@ -13542,7 +13513,7 @@ export const galleryData = [
   },
   {
     "id": "i-t8L7vRk",
-    "title": "Chin on Her Hand",
+    "title": "A Texas Ranger you say?",
     "description": "A young woman with long blonde braids, wearing a wide-brimmed tan hat, a striped blouse, and a patterned neckerchief, leans forward with her chin resting on her hand, looking off to the side against a soft pale background. The two braids fall past her shoulders, the striped blouse holds the light, and the patterned neckerchief burns at her throat. Her chin rests on her hand, and her eyes lift off to the side. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
     "alt": "A young woman with long blonde braids, wearing a wide-brimmed tan hat, a striped blouse, and a patterned neckerchief, leans forward with her chin resting on her hand, looking off to the side against a soft pale background.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-t8L7vRk/0/Kr9PX8gFxBj39ZkzPKJRCmCPr3JgRCZ7JTXqzqMXS/XL/_WHO0379-Edit-2-Edit-XL.jpg",
@@ -13586,7 +13557,7 @@ export const galleryData = [
   },
   {
     "id": "i-9BbQphG",
-    "title": "One Knee Raised",
+    "title": "This is my good side!",
     "description": "A cowboy in a wide-brimmed hat, checkered vest, and patterned neckerchief sits with one knee raised, holding a long rifle upright as he gazes off to the side against a dark background. The checkered vest holds the shirt, the patterned neckerchief holds the throat, and the long rifle stands beside his head. His knee stays raised, and the dark background closes behind him. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
     "alt": "A cowboy in a wide-brimmed hat, checkered vest, and patterned neckerchief sits with one knee raised, holding a long rifle upright as he gazes off to the side against a dark background.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/KvD3GmcngszsnP4ZBqBKpQtwLdq39J6pzPHCNdQDc/XL/_HF28558-Edit-XL.jpg",
@@ -13617,7 +13588,7 @@ export const galleryData = [
       "south dakota",
       "painterly photography"
     ],
-    "story": "He sits, and the knee comes up. The checkered vest holds the shirt, and the patterned neckerchief holds the throat. The long rifle stands beside his head, and the dark background closes behind him. His eyes stay off to the side. The knee does not drop — and the rifle keeps its line.",
+    "story": "He sits in the dark with one knee up and the long rifle standing beside his head like a second, quieter sitter. Checked vest, kerchief, face lit from the side and giving nothing away cheap. The rifle is taller than the seated man. Both of them are waiting at the same patience, and neither plans to explain for what.",
     "notes": "The raised knee cuts the frame as the diagonal — the arm resting on it, the hand hanging down — and the long rifle stands as the vertical line beside his head. The checkered vest spreads as the pale field with its checks, the patterned neckerchief burns as the band of color at his throat, and the wide-brimmed hat sits as the pale circle above. The dark background spreads as the ground behind him. It sits in the lineage of the sitting portraits of the Western tradition, where a cowboy is shown seated with his rifle and the stillness is left to do the talking. The non-traditional choice is the sitting pose itself — the portrait seats him rather than standing him, so the rifle is read as a companion rather than a tool, and the stillness carries the whole of it. The viewer sits with him, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -13660,7 +13631,7 @@ export const galleryData = [
       "south dakota",
       "painterly photography"
     ],
-    "story": "The eyes meet the camera, and the rifle meets the ground. The checkered vest holds the shirt, and the patterned neckerchief holds the throat. He sits, and the dark textured backdrop holds the room behind him. The look does not drop. The rifle does not rise — and the moment keeps its look.",
+    "story": "The rifle stands between his knees and his eyes come straight out of the dark to meet the camera's — no squint, no performance, a direct look with the weather of years in it. Checked vest, worn hands resting on the gun like it is furniture. Whatever the question was, this face is the end of it. The asking can stop here.",
     "notes": "The direct gaze holds the still point of the frame — the eyes meeting the camera, the face turned toward us — and the checkered vest spreads as the pale field with its checks below. The patterned neckerchief burns as the band of color at his throat, the wide-brimmed hat sits as the pale circle above, and the rifle stands as the vertical line at his side. The crossed leg cuts as the diagonal, and the dark textured backdrop spreads as the ground behind him. It sits in the lineage of the direct-gaze portraits of the Western tradition, where a cowboy is shown looking at the camera and the look is left to do the talking. The non-traditional choice is the direct gaze itself — the portrait turns his eyes to the camera and refuses the averted look, so the portrait reads as a confrontation rather than a pose, and the look carries the whole of it. The viewer meets the look, and the stillness stays with them after the eye has left the frame.",
     "rating": 4,
     "galleries": [
@@ -13673,7 +13644,7 @@ export const galleryData = [
   },
   {
     "id": "i-ZpMZkMC",
-    "title": "Slung Across His Shoulders",
+    "title": "Blaze of Glory",
     "description": "A man in a bowler hat and dark coat carries a long rifle slung across his shoulders, looking down against a warm textured background. The long rifle rides across his shoulders behind his neck, the dark coat holds his frame, and the bowler rides low over his eyes. His head bows down, and the warm textured background holds the light. This painterly narrative Western photograph, made at Echoes of the West, Medora, North Dakota, is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
     "alt": "A man in a bowler hat and dark coat carries a long rifle slung across his shoulders, looking down against a warm textured background.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZpMZkMC/2/LGrBNffwPjSrGqhNC4PWZTbKfWMD8cGLF2V465X3Z/XL/_WHO1258-Edit-Edit-XL.jpg",

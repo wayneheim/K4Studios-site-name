@@ -1,0 +1,63 @@
+WORKING DIRECTION: FREE-PLAN BUILD-TIME IMAGE RECONCILIATION
+December 9, 2026. Scope agreed in conversation; no architecture implementation,
+production routing change or automatic conversion enabled by this document.
+
+Inventory every required artwork derivative, including URLs produced by hydrated
+navigation, zoom and slideshow. Identify expected files by ImageKey, size, format,
+published revision and exact storage key. Exclude site graphics and deliberate
+system placeholders; preserve Expedition SmugMug delivery and freshness.
+
+Read existing R2 publication/readiness records directly at build time and compare
+against actual R2 object inventory. A recorded ready flag is not physical proof.
+Track prepared private source and usable native public destination separately;
+their keys differ today. Emit a precise missing/mismatched derivative repair plan.
+No missing required files -> no conversion. Existing verified WebP bytes can be
+copied/published where needed without recompression. No parallel JPEG catalog.
+
+Reuse the existing authenticated preparation/repair machinery and its storage,
+watermark, revision, transform and concurrency safeguards. Repair only the named
+missing derivatives; verify completion before permitting publication. A failed
+repair prevents the affected new release; the current live release remains served.
+
+CODE GAP TO FIX BEFORE AUTOMATIC BUILD REPAIR
+currentImageReady checks recorded source/active metadata. handleImageView and
+prepareCloudImage(kind=acquire) can short-circuit on that flag even if a physical
+object has disappeared. Verified missing-file repair needs a derivative-specific
+path that does not take the already-ready shortcut. An image GET is read-only;
+the qualified chapter-view POST is the existing acquisition trigger. Preserve it.
+
+The manifest is a build validation/publication record, not a visitor fetch or a
+browser freshness mechanism. Ordinary native image requests read browser/CDN/R2
+bytes without routine Worker registry decisions. Keep existing JPEG compatibility
+and protected-size enforcement on the Worker. L is currently protected alongside
+XL/src; do not silently classify it as unprotected because it is rendered publicly.
+
+Legacy JPEG resolution may reuse an existing equivalent R2 WebP for compatible
+clients, with truthful MIME and format-aware caching/redirect behavior. Preserve
+actual JPEG bytes when required. Do not mechanically rename WebP bytes as JPEG or
+make a Worker recursively fetch its own public image route. No new JPEG catalog.
+
+Ordinary replacements still use image-management publication, not a site rebuild:
+verify replacement derivatives, safely update stable public keys, retain published
+aliases, update publication records and perform targeted edge purges. Current
+private keys include checksum/profile/filename; a stable public mapping still
+needs deliberate publishing. Never delete retained public URLs merely because a
+new build or title generates different URLs.
+
+Unexpected native misses after publication and protected larger-image requests
+remain explicit exceptions. A build snapshot cannot provide automatic server-side
+Worker fallback after a future R2 404. Preserve browser JPEG recovery and a precise
+authenticated repair path; account explicitly for non-JavaScript crawler behavior.
+Free redirect/prefix routing is still subject to the approved exact URL/SEO policy.
+
+The prior 49864-path all-format materialization plan and its broad route-switch
+draft are retired as rollout requirements. Their inventory remains useful for
+URL coverage and legacy-compatibility analysis. No paid plan or Snippets proposal
+is active. Do not expose private R2 management/source records.
+
+NEXT SAFE STAGE
+Read-only reconciliation report and bounded derivative repair plan first. Before
+enabling build-time writes/conversions or changing serving, provide the exact
+implementation and resource budget for approval. R2 inventory/API operations and
+build minutes are consumption even when no Worker or Netlify function is invoked.
+No new cron, database deletion/schema change or analytics deployment is included.

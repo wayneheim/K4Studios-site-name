@@ -241,11 +241,11 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
                     />
                     <img class="expedition-watermark" src="/images/26water.png" width="315" height="150" alt="" aria-hidden="true" draggable="false" />
                   </span>
-                  <span class="image-meta">
-                    <span class="preview-label">Image {reverseImageNumber(index)}</span>
-                    <span class="image-id" aria-label={`Image ID i-${image.key}`}>i-{image.key}</span>
-                  </span>
                 </button>
+                <div class="image-meta">
+                  <span class="preview-label">Image {reverseImageNumber(index)}</span>
+                  <span class="image-id" aria-label={`Image ID i-${image.key}`}>i-{image.key}</span>
+                </div>
               </article>
             ))}
           </section>
@@ -647,15 +647,15 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
       };
       photo?.addEventListener('load', updateAspect);
       updateAspect();
-      card.addEventListener("pointerenter", (event) => {
+      frame?.addEventListener("pointerenter", (event) => {
         if (event.pointerType !== "mouse") return;
         window.clearTimeout(hoverExpandTimer);
         if (expandedCard === card) window.clearTimeout(collapseTimer);
         hoverExpandTimer = window.setTimeout(() => {
-          if (card instanceof HTMLElement && card.matches(":hover")) expandPreview(card);
+          if (frame instanceof HTMLElement && frame.matches(":hover")) expandPreview(card);
         }, HOVER_EXPAND_DELAY);
       });
-      card.addEventListener("pointerleave", (event) => {
+      frame?.addEventListener("pointerleave", (event) => {
         if (event.pointerType !== "mouse") return;
         window.clearTimeout(hoverExpandTimer);
         if (expandedCard === card) scheduleCollapse();
@@ -897,6 +897,9 @@ const breadcrumbHtml = `<a href='/Other' style='color: inherit; text-decoration:
       gap: 12px;
       padding-top: 10px;
       font-size: 0.78rem;
+      cursor: text;
+      -webkit-user-select: text;
+      user-select: text;
     }
 
     .preview-label {

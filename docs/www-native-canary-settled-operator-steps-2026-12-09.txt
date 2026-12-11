@@ -1,0 +1,90 @@
+APPROVED SETTLED WWW CANARY: OPERATOR RESTAGING
+December 9, 2026. Wayne approved 31 cumulative public image requests, one settled
+retest, same exact image/guard/configuration; 16 requests are already spent.
+
+OPERATOR: RESTAGE THESE FIVE ITEMS, THEN REPORT READY
+DO NOT create a Worker exclusion. Hank creates/removes only the exact exclusion
+using saved Wrangler OAuth, with 30-second settling delays and bounded tracing.
+No manual image loads, warmers or parallel image probes; preserve the request cap.
+
+0. Save/read the CURRENT full five-rule WAF ruleset, including exact expression
+bytes and all fields. Expected restored state is v59. On unexpected changes,
+report them before editing. Do not reuse the withdrawn flattened-chat candidate.
+Keep original eight Worker routes, DNS, pilot rules/domains and private k4-images
+bucket unchanged. No new bucket, Worker, Netlify deploy or TLS work.
+
+1. WAF: edit ONLY "bot blockz + rotating IPv6 crawler" expression to:
+   (EXACT CURRENT LIVE ORIGINAL) or (EXACT APPROVED CANARY GUARD)
+Use the prior operator-generated rule2-combined-expression.txt ONLY if its first
+branch equals the current live original byte-for-byte and the guard equals:
+   tmp/cloud-connector-proof/www-canary-guard-private.txt
+Otherwise regenerate from the saved live string, preserving its line breaks.
+The prior live original was 1104 characters; combined expression was 3235.
+Those counts are checks, not substitutes for comparing exact strings. Preserve
+all five IDs, actions, enabled states, order, descriptions and other properties.
+The other four rules must read back byte-identical. No sixth rule or rule merge.
+Keep admin block/unblock and runtime security switches unchanged during the test.
+
+2. RESPONSE HEADER TRANSFORM: K4 www native canary protection 2026-12-09
+Filter:
+(http.host eq "www.k4studios.com") and
+(http.request.uri.path eq "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp")
+Set STATIC X-Robots-Tag = noai, noimageai
+Set STATIC X-Content-Type-Options = nosniff
+Order after other matching header rules; no noindex/noimageindex, no successful
+Cache-Control override. Preserve the isolated pilot protection rule.
+
+3. RESPONSE HEADER TRANSFORM: K4 www native canary error policy 2026-12-09
+Filter:
+(http.host eq "www.k4studios.com") and
+starts_with(http.request.uri.path, "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp") and
+(http.response.code ge 400)
+Set STATIC Cache-Control = no-store
+Order last among matching response-header rules. This exact error-status field
+and approved error-only exception were accepted in the previous configuration.
+Successful image responses retain their object's 24-hour policy. Edge error
+bypass is tested separately; a response-header transform alone does not prove it.
+
+4. CACHE RULE: K4 www native canary cache 2026-12-09
+Same exact host/path filter as step 2. Eligible for cache; Edge TTL: use cache-
+control if present, bypass cache if not. Browser TTL: respect origin/existing
+headers. Stale serving while updating disabled. Place last among matching cache
+rules. No custom key, query ignoring, forced TTL, wider path or stale extension.
+
+5. CLOUD CONNECTOR: K4 www single-image native canary 2026-12-09
+Provider Cloudflare R2; bucket k4-native-delivery-pilot-20261209;
+custom domain native-origin-pilot.k4studios.com. Filter:
+(http.host eq "www.k4studios.com") and
+(http.request.uri.path eq "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp") and
+(http.request.method in {"GET" "HEAD"})
+Preserve path/query; preserve the existing isolated pilot rule; no DNS changes.
+
+READ BACK, THEN TELL HANK
+"Five preparation items deployed and verified. Guard built from current exact
+live original plus unchanged canary guard. Four other WAF rules byte-identical.
+Worker exclusion absent. No manual image probes performed. Ready for Hank."
+Hank also checks the guard against a fresh bounded snapshot before execution.
+If that snapshot differs, report/refresh the guard before test activation.
+
+HANK'S EXECUTION
+At most 15 additional public image requests; cumulative ceiling 31. Fresh before-
+timing pair, unique filtered trace with observed control, exact no-script exclusion
+created by harness, 30-second finite wait before first native probe, protocol/
+byte/browser/guard/timing checks, ending observed control. Trace <=2 minutes,
+route window <=10 minutes; stop on first failure, no automatic extra attempt.
+Delete exact exclusion FIRST in finally, verify original route API configuration,
+close/delete trace, wait 30 seconds, then actual rollback GET/HEAD checks.
+
+OPERATOR CLEANUP AFTER HANK CONFIRMS ROUTING RESTORED
+Restore rule 2 expression from this attempt's exact saved CURRENT original.
+Verify all five WAF rules and metadata against backup (version stamps may advance).
+Remove/disable ONLY the four temporary www rules from steps 2-5. Preserve pilot
+rules and original cache rules. Read back WAF, transforms, cache and Connector.
+Hank's exact exclusion must be absent. Report complete restoration.
+
+MANUAL EMERGENCY ROLLBACK
+Delete ONLY this no-script route FIRST, never the original broad image routes:
+www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp*
+Original broad routes k4studios.com/img/* and www.k4studios.com/img/* remain
+attached to k4-image-proxy. Then restore rule 2 and remove the four temporary rules
+as above. No additional image probes outside the shared persisted budget.

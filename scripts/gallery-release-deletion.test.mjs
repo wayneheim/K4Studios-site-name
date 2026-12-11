@@ -55,6 +55,15 @@ test('deleting the last gallery copy removes only its graduation date and preser
   assert.equal(releasedImage(index,image.id),null);assert.ok(releasedImage(index,sibling.id));
 });
 
+test('gallery deletion preserves prepared ImageKeys for future reuse and does not prune image-import state',async t=>{
+  const f=fixture(t),inventory='src/data/image-asset-inventory.json',pending='src/data/image-import-pending.json';
+  const trusted=JSON.stringify({version:1,profile:'test-profile',preparedIds:[image.id]});
+  const log=JSON.stringify({version:1,entries:[]});
+  f.write(inventory,trusted);f.write(pending,log);
+  await f.remove();
+  assert.equal(f.read(inventory),trusted);assert.equal(f.read(pending),log);
+});
+
 test('a copy in another named gallery keeps the original release date, including hidden copies',async t=>{
   for(const visibility of ['show','hidden']){
     const f=fixture(t);f.write(other,code([{...image,visibility}]));const dates=f.read(tracking);

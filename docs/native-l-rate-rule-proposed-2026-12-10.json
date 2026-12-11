@@ -1,0 +1,16 @@
+{
+  "description": "K4 public L WebP burst protection — proposed, not deployed",
+  "expression": "(not cf.client.bot and (http.request.uri.path wildcard r\"/img/i-*/*.webp\" and not http.request.uri.path wildcard r\"/img/i-*/*/*.webp\") and not http.request.uri.path wildcard r\"/img/i-*/s.webp\" and not http.request.uri.path wildcard r\"/img/i-*/m.webp\" and not http.request.uri.path wildcard r\"/img/i-*/xl.webp\" and not http.request.uri.path wildcard r\"/img/i-*/x2.webp\" and not http.request.uri.path wildcard r\"/img/i-*/src.webp\")",
+  "action": "block",
+  "enabled": false,
+  "ratelimit": {
+    "characteristics": [
+      "cf.colo.id",
+      "ip.src"
+    ],
+    "period": 10,
+    "requests_per_period": 60,
+    "mitigation_timeout": 10,
+    "requests_to_origin": false
+  }
+}

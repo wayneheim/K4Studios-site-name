@@ -1,0 +1,32 @@
+{
+  "testedAt": "2026-12-10T05:47:47.471Z",
+  "scope": "Actual local Worker + Chromium HTTP cache; retained-image exception only",
+  "passed": true,
+  "results": [
+    {
+      "cache24h": false,
+      "pageVisits": 3,
+      "imageNetworkRequests": 3,
+      "workerCalls": 3,
+      "registryReads": 3,
+      "statuses": [
+        200,
+        304,
+        304
+      ]
+    },
+    {
+      "cache24h": true,
+      "pageVisits": 3,
+      "imageNetworkRequests": 1,
+      "workerCalls": 1,
+      "registryReads": 1,
+      "statuses": [
+        200
+      ]
+    }
+  ],
+  "publicImageRequests": 0,
+  "providerWorkerRequests": 0,
+  "serviceWorkerAdded": false
+}

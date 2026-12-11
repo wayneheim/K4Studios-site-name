@@ -1,3 +1,10 @@
+# Native American landing and new physical narrative galleries: one full day.
+/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans
+  Cache-Control: public, max-age=86400, must-revalidate
+
+/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-*
+  Cache-Control: public, max-age=86400, must-revalidate
+
 /expedition-graduations/*
   Cache-Control: public, max-age=86400
 

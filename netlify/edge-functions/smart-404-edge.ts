@@ -1,9 +1,11 @@
-type ImageIdMap = Record<string, string[] | string>;
+import builtImageIdMap from '../../src/data/imageIdMap.json' with {type:'json'};
 import collectionViews from './_shared/collectionStaticViews.generated.js';
+import { legacyNativeNarrativeTarget } from '../../src/utils/nativeNarrativeRoutes.mjs';
 import expeditionPages from './_shared/expeditionStaticPages.generated.js';
 import merchantRouting from './_shared/merchantRouting.generated.js';
 import {legacyMerchantTarget} from '../../src/lib/commerce/merchantRedirects.mjs';
 import expeditionRegistry from '../../src/data/Other/Expeditions/registry.json' with {type:'json'};
+const imageIdMap: Record<string, string[] | string> = builtImageIdMap;
 const buildOnlyExpeditions=new Set(expeditionRegistry.filter(expedition=>expedition.refreshIntegration==='pending').map(expedition=>expedition.slug));
 
 type ExpeditionRevision = {revision:string;pages:Record<string,number>;galleries?:Record<string,string>};
@@ -40,34 +42,6 @@ async function getExpeditionRevision(): Promise<ExpeditionRevision|null> {
     return expeditionRevision;
   })().finally(()=>{expeditionRevisionLoading=null;});
   return expeditionRevisionLoading;
-}
-
-let imageIdMapCache: ImageIdMap | null = null;
-let imageIdMapPromise: Promise<ImageIdMap> | null = null;
-
-async function getImageIdMap(request: Request): Promise<ImageIdMap> {
-  if (imageIdMapCache) return imageIdMapCache;
-
-  if (!imageIdMapPromise) {
-    const mapUrl = new URL('/imageIdMap.json', request.url);
-    imageIdMapPromise = fetch(mapUrl.toString(), {
-      headers: { Accept: 'application/json' }
-    })
-      .then(async (response) => {
-        if (!response.ok) {
-          throw new Error(`imageIdMap fetch failed: ${response.status}`);
-        }
-        const data = await response.json() as ImageIdMap;
-        imageIdMapCache = data;
-        return data;
-      })
-      .catch((_error) => {
-        imageIdMapPromise = null;
-        return {};
-      });
-  }
-
-  return imageIdMapPromise;
 }
 
 function normalizePath(pathname: string): string {
@@ -240,6 +214,17 @@ async function smart404Edge(request: Request, context: { next: () => Promise<Res
     return context.next();
   }
 
+  // Retired theme entrances now have physical Native American collections.
+  // This only returns a redirect; it performs no lookup or serverless render.
+  const nativeNarrativeTarget = legacyNativeNarrativeTarget(url.href);
+  if (nativeNarrativeTarget) {
+    const target = new URL(url.href);
+    target.pathname = nativeNarrativeTarget;
+    target.searchParams.delete('theme');
+    target.searchParams.delete('view');
+    return new Response(null, {status:301, headers:{Location:target.href, 'Cache-Control':'public, max-age=86400'}});
+  }
+
   // The Merchant replacement is serving. Retire all legacy Sketch renderers.
   const retiredMerchantId=pathname.match(/\/(i-[A-Za-z0-9]+)(?:-sketch|\/print\/[^/]+)$/i)?.[1];
   if(retiredMerchantId&&Object.hasOwn(merchantRouting.retiredById||{},retiredMerchantId)&&merchantRouting.retiredById[retiredMerchantId]===null){
@@ -301,6 +286,12 @@ async function smart404Edge(request: Request, context: { next: () => Promise<Res
   // Preserve existing query links using saved HTML, with no serverless render.
   const collection = collectionViews.routes[pathname as keyof typeof collectionViews.routes];
   const theme = url.searchParams.get('theme');
+  // The retired Narrative Chase selection clears to the physical /all page.
+  if (collection && theme === 'the-chase' && pathname === '/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all') {
+    const target = new URL(request.url);
+    target.searchParams.delete('theme');
+    return target;
+  }
   if (collection && theme) {
     const target = new URL(request.url);
     target.pathname = pathname + '/themes/' + (collection.themes.includes(theme) ? theme : '__empty');
@@ -330,7 +321,6 @@ async function smart404Edge(request: Request, context: { next: () => Promise<Res
   }
 
   try {
-    const imageIdMap = await getImageIdMap(request);
     const rawPaths = imageIdMap[imageId];
     if (!rawPaths) {
       const response = await context.next();

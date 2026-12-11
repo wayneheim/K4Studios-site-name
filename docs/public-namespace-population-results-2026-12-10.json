@@ -1,0 +1,154 @@
+{
+  "completedAt": "2026-12-10T06:10:33.985Z",
+  "status": "Approved S/M population and independent verification complete; destination still private; production image routing unchanged",
+  "scope": {
+    "eligibleCollectionArtworks": 3538,
+    "historicalCompatibilityArtworks": 1,
+    "artworkIds": 3539,
+    "webpObjects": 7078,
+    "bytes": 134262028,
+    "sizes": [
+      "s",
+      "m"
+    ],
+    "expeditionImages": 0,
+    "protectedSizesCopied": 0,
+    "jpegCatalogObjects": 0,
+    "compatibility": [
+      {
+        "imageKey": "i-LmpRvHw",
+        "reason": "Existing rendered public S/M WebP URL; already prepared; preserve without acquisition enrollment",
+        "paths": [
+          "/img/i-LmpRvHw/m/watching-the-high-ground-archive.webp",
+          "/img/i-LmpRvHw/s/watching-the-high-ground-archive.webp"
+        ],
+        "galleries": [
+          "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+        ]
+      }
+    ]
+  },
+  "verification": {
+    "fullByteSha256AndDimensionPasses": 2,
+    "sourceHashMatch": true,
+    "sourceWatermarkPolicyPreserved": true,
+    "mime": "image/webp",
+    "cacheControl": "public, max-age=86400, must-revalidate",
+    "customMetadata": [
+      "sha256",
+      "revision",
+      "width",
+      "height"
+    ],
+    "fullDestinationInventoryCount": 7078,
+    "unexpectedDestinationObjects": 0,
+    "sourceBaselineObjects": 21856,
+    "sourceMissing": 0,
+    "sourceChanged": 0,
+    "sourceUnexpectedAdded": 0,
+    "managerOutsideBaseline": {
+      "count": 53,
+      "explanation": "The earlier inventory covered registry/, webp/ and display/. Whole-bucket readback also sees manager/ records; these were not written by the transfer."
+    },
+    "privacy": {
+      "k4-images": {
+        "customDomains": [],
+        "publicDevelopmentEnabled": false
+      },
+      "k4-public-display": {
+        "customDomains": [],
+        "publicDevelopmentEnabled": false
+      }
+    }
+  },
+  "helperRestoration": {
+    "restoredAt": "2026-12-10T06:07:23.651Z",
+    "worker": "k4-image-stage",
+    "originalVersion": "7404afca-d98c-4a7e-8c35-74a9a3d5fce3",
+    "bindingsExactlyRestored": true,
+    "sourceRestorationProof": "Original immutable version ID is active at 100%; its bindings match the pre-transfer snapshot",
+    "originalSourceSha256": "9ba1d6ff0f3e6e1c7c8b831fd5755fda64345d2867d1ef1624f16c8fba1d27b3",
+    "publicRoutesChanged": false,
+    "authenticatedTemporaryEndpointAfterRestore": 404
+  },
+  "consumption": {
+    "smugMugRetrievals": 0,
+    "conversions": 0,
+    "d1Queries": 0,
+    "netlifyFunctionInvocations": 0,
+    "newSchedules": 0,
+    "detail": "One-time authenticated copy/verify requests and R2 operations were used under the explicit temporary-helper approval; ordinary native delivery will execute none of them.",
+    "resumedCopy": {
+      "mode": "copy",
+      "completedAt": "2026-12-10T06:00:40.950Z",
+      "verified": 7078,
+      "required": 7078,
+      "requests": 598,
+      "seconds": 434.68,
+      "failed": null
+    },
+    "independentVerify": {
+      "mode": "verify",
+      "completedAt": "2026-12-10T06:07:22.011Z",
+      "verified": 7078,
+      "required": 7078,
+      "requests": 1770,
+      "seconds": 400.986,
+      "failed": null
+    },
+    "finalInventoryListRequests": 30
+  },
+  "permanentStoragePolicy": {
+    "duplication": "Transition and rollback only; not the intended permanent S/M architecture",
+    "target": "After delivery, independent replacement/promotion, fallback and authenticated repair are verified, let the Worker reuse authoritative public S/M bytes while retaining registry/revision metadata. L/XL/X2 stay private wherever protection requires.",
+    "deletionsPerformed": 0,
+    "retirementGate": "No existing derivative deletion until those workflows and rollback are proven. The retirement change requires its own concrete inventory."
+  },
+  "runtimePolicy": "No per-request registry, revision or freshness check on the native path. Build reconciliation and independent publishing establish readiness. Browser/CDN/R2 serves native bytes directly.",
+  "currentPublicBehavior": "Unchanged. No new domain, DNS record, Cloud Connector, WAF/cache rule or public Worker route was activated by this transfer. No analytics Worker deployed.",
+  "remainingBoundedWork": [
+    "Independent publisher bucket binding/scoped purge identity and safe replacement/repair integration before public activation",
+    "Exact production rule staging and rollback-ready cutover approval; reuse successful native canary evidence",
+    "Native-L protection delta and proposed unused-slot rule are recorded in docs/native-l-protection-evaluation-2026-12-10.json; not activated."
+  ],
+  "tests": {
+    "targetedRegressionTestsPassed": 58,
+    "targetedRegressionTestsFailed": 0,
+    "jsxSyntax": "ChapterGalleryBase passed esbuild JSX transform after warming-window edit",
+    "retainedBrowserCache": "docs/image-retained-browser-cache-validation-2026-12-10.json"
+  },
+  "ssrClosingInventory": {
+    "newPublicSSR": 0,
+    "newPublicNetlifyInvocationsPerDay": 0,
+    "physicalPublicHtml": "Collections, theme views, artwork/Merchant pages and Expedition pagination remain physical build output; unmatched URLs use CDN 404.html.",
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "cachePolicy": "Unchanged. These page sources do not explicitly set Cache-Control; deployed platform headers were not re-probed. Live admin save/data endpoints retain their existing policies.",
+      "dailyBudget": "Existing Wayne-only admin lane; separately measured daily volume unavailable in this run; zero added invocations/day from this work."
+    },
+    "transactionLane": {
+      "route": "/api/cart/quote",
+      "rendering": "Existing SSR POST endpoint",
+      "cachePolicy": "no-store",
+      "dailyBudget": "Existing transactional volume; per-route measured daily total unavailable; zero added invocations/day."
+    }
+  },
+  "evidence": {
+    "privateCopyResults": "tmp/public-namespace-20261210/copy-results.json",
+    "privateIndependentResults": "tmp/public-namespace-20261210/verify-results.json",
+    "privateFinalInventory": "tmp/public-namespace-20261210/destination-inventory.json",
+    "privateAudit": "tmp/public-namespace-20261210/final-audit.json",
+    "previousSourceReconciliation": "docs/image-reconciliation-results-2026-12-10.json",
+    "trafficBySize": "docs/image-worker-size-traffic-2026-12-10.json"
+  },
+  "preloading": {
+    "chapter": "Local source now warms current plus two ahead and one behind; JSX syntax passed; not deployed",
+    "grid": "Already lazy-mounted on grid open; unchanged",
+    "legitimateViewer": "100 consecutive Next clicks completed in the built viewer; all remote images/tracking blocked, 17 L-request intents maximum in 10 seconds. The old built warming window was measured, not the new source edit."
+  }
+}

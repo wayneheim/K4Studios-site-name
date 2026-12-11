@@ -13,6 +13,11 @@ import {
   savePaymentAndQueueEmail,
 } from "./database.js";
 import { flushEmailOutbox } from "./emailOutbox.js";
+import {
+  claimEditionCheckoutHold, editionConfirmationEnabled, getEditionCheckoutHold,
+  holdConfirmedEditions, proposeEditionConfirmation, setEditionCheckoutHoldStatus,
+  shouldConfirmEdition, verifyEditionProposal, withConfirmedEditionNumbers,
+} from './editionConfirmation.js';
 import { handleCheckoutErrorAlert } from './checkoutErrorAlerts.js';
 import { emailOrderTracking, getOrderProcessingSummary, listTrackedOrders, markOrderProcessed } from "./orderProcessing.js";
 import { listPromotions, savePromotion, resolvePromotion, reservePromotionUse, commitPromotionUse, releasePromotionUse } from "./promotionStore.js";
@@ -150,8 +155,13 @@ function assertCaptureMatches(capture, order) {
 
 async function handleQuote(request, env) {
   const payload = await request.json();
-  const { shippingAddress, buyerEmail } = validateCheckoutContact(payload);
+  const contact = validateCheckoutContact(payload);
+  const { shippingAddress, buyerEmail } = contact;
   const quote = await calculateServerQuote(payload.items, shippingAddress, env, { couponCode: payload.couponCode, buyerEmail });
+  if (editionConfirmationEnabled(env) && quote.items.some(shouldConfirmEdition)) {
+    const editionConfirmation = await proposeEditionConfirmation(env, quote, contact);
+    return json(request, env, { ...quote, editionConfirmation });
+  }
   return json(request, env, quote);
 }
 
@@ -161,12 +171,16 @@ async function handleCreateOrder(request, env) {
     return json(request, env, { error: `PayPal ${mode} checkout is not configured.` }, 503);
   }
   const payload = await request.json();
-  const { buyerName, buyerEmail, buyerPhone, shippingAddress } = validateCheckoutContact(payload);
+  const contact = validateCheckoutContact(payload);
+  const { buyerName, buyerEmail, buyerPhone, shippingAddress } = contact;
   const quote = await calculateServerQuote(payload.items, shippingAddress, env, { couponCode: payload.couponCode, buyerEmail });
-  const id = crypto.randomUUID();
+  const proposal = editionConfirmationEnabled(env) && quote.items.some(shouldConfirmEdition)
+    ? await verifyEditionProposal(env, payload.editionConfirmationToken, quote, contact)
+    : null;
+  const id = proposal?.id || crypto.randomUUID();
   const order = {
     id,
-    orderNumber: `${mode === "sandbox" ? "K4-SBX" : "K4"}-${Date.now().toString(36).toUpperCase()}-${id.slice(0, 6).toUpperCase()}`,
+    orderNumber: `${mode === "sandbox" ? "K4-SBX" : "K4"}-${(proposal ? Date.parse(proposal.expiresAt) : Date.now()).toString(36).toUpperCase()}-${id.slice(0, 6).toUpperCase()}`,
     mode,
     buyerName,
     buyerEmail,
@@ -174,26 +188,57 @@ async function handleCreateOrder(request, env) {
   };
 
   // The K4 order exists durably before PayPal is called or any email is attempted.
-  await insertPendingOrder(env.DB, {
+  const details = {
     order,
     rawCart: payload.items,
-    verifiedItems: quote.items,
-    quote,
+    verifiedItems: proposal ? withConfirmedEditionNumbers(quote.items, proposal) : quote.items,
+    quote: proposal ? { ...quote, editionGate: true } : quote,
     shippingAddress,
-  });
+  };
+  let holdExpiresAt;
+  if (proposal) {
+    let hold = await getEditionCheckoutHold(env.DB, id);
+    if (!hold) {
+      try {
+        holdExpiresAt = await holdConfirmedEditions(env.DB, proposal, details);
+      } catch (error) {
+        hold = await getEditionCheckoutHold(env.DB, id);
+        if (!hold) throw error;
+      }
+    }
+    if (hold) {
+      if (hold.status !== 'held' || hold.expires_at <= new Date().toISOString()) {
+        return json(request, env, { error: 'This edition hold is no longer available for payment.' }, 409);
+      }
+      holdExpiresAt = hold.expires_at;
+      const existing = await env.DB.prepare('SELECT paypal_order_id FROM orders WHERE id = ?').bind(id).first();
+      if (existing?.paypal_order_id) return json(request, env, {
+        orderId: existing.paypal_order_id, localOrderId: id, orderNumber: order.orderNumber, mode, quote,
+        holdExpiresAt, confirmedItems: details.verifiedItems,
+      }, 201);
+    }
+  } else {
+    await insertPendingOrder(env.DB, details);
+  }
 
   try {
     const { body, debugId } = await createPayPalOrder(env, order, quote, shippingAddress);
     await markPayPalOrderCreated(env.DB, id, body.id, body.status, debugId);
+    if (proposal && holdExpiresAt <= new Date().toISOString()) {
+      return json(request, env, { error: 'This edition hold expired. Refresh the quote before paying.' }, 409);
+    }
     return json(request, env, {
       orderId: body.id,
       localOrderId: id,
       orderNumber: order.orderNumber,
       mode,
       quote,
+      ...(proposal ? { holdExpiresAt, confirmedItems: details.verifiedItems } : {}),
     }, 201);
   } catch (error) {
-    await markOrderCreationFailed(env.DB, id, error?.debugId || error?.message);
+    // A failed response can still mean PayPal created the order. A confirmed
+    // checkout retries with the same provider request id until the hold expires.
+    if (!proposal) await markOrderCreationFailed(env.DB, id, error?.debugId || error?.message);
     throw error;
   }
 }
@@ -208,6 +253,7 @@ async function handleCapture(request, env, paypalOrderId, ctx) {
     imageTitle: item.imageTitle,
     artworkUrl: String(item.artworkUrl || "").replace(/-sketch$/, ""),
     collectorNotes: item.collectorNotes || "",
+    ...(item.editionNumbers?.length ? { editionNumbers: item.editionNumbers, editionLimit: item.editionLimit, size: item.size } : {}),
   }));
   if (order.status === "paid") return json(request, env, {
     orderNumber: order.order_number,
@@ -224,6 +270,7 @@ async function handleCapture(request, env, paypalOrderId, ctx) {
 
   // Recalculate from the authoritative catalog/rules immediately before capture.
   const savedQuote = JSON.parse(order.quote_json);
+  const editionGate = savedQuote.editionGate === true;
   const freshQuote = await calculateServerQuote(JSON.parse(order.raw_cart_json), JSON.parse(order.shipping_address_json), env, {
     couponCode: savedQuote.promotion?.code || "", buyerEmail: order.buyer_email, orderId: order.id,
   });
@@ -235,7 +282,9 @@ async function handleCapture(request, env, paypalOrderId, ctx) {
 
   // Reserve scarce editions immediately before capture. The D1 constraint and
   // transactional batch make concurrent checkout attempts fail before money moves.
-  if (freshQuote.promotion) {
+  if (editionGate) {
+    await claimEditionCheckoutHold(env.DB, order.id);
+  } else if (freshQuote.promotion) {
     const lock = await env.DB.prepare("UPDATE orders SET status='capturing',updated_at=? WHERE id=? AND status='pending_approval'")
       .bind(new Date().toISOString(),order.id).run();
     if (!Number(lock.meta?.changes)) {
@@ -246,10 +295,13 @@ async function handleCapture(request, env, paypalOrderId, ctx) {
   }
   try {
     await reservePromotionUse(env.DB, order, freshQuote);
-    await reserveEditionInventory(env.DB, order.id, freshQuote.items);
+    const itemsToReserve = editionGate ? freshQuote.items.filter(item => !shouldConfirmEdition(item)) : freshQuote.items;
+    await reserveEditionInventory(env.DB, order.id, itemsToReserve, { otherAllocations: editionGate });
   } catch (error) {
-    if (freshQuote.promotion) {
-      await releasePromotionUse(env.DB, order.id);
+    if (freshQuote.promotion) await releasePromotionUse(env.DB, order.id);
+    if (editionGate) {
+      await setEditionCheckoutHoldStatus(env.DB, order.id, 'held', 'capturing');
+    } else if (freshQuote.promotion) {
       await env.DB.prepare("UPDATE orders SET status='pending_approval',updated_at=? WHERE id=? AND status='capturing'")
         .bind(new Date().toISOString(),order.id).run();
     }
@@ -263,6 +315,8 @@ async function handleCapture(request, env, paypalOrderId, ctx) {
   if (capture.status === "COMPLETED") await commitPromotionUse(env.DB, order.id);
   if (capture.status === "DENIED") await releasePromotionUse(env.DB, order.id);
   const saved = await savePaymentAndQueueEmail(env.DB, order, capture, captureResult);
+  if (editionGate && capture.status === 'COMPLETED') await setEditionCheckoutHoldStatus(env.DB, order.id, 'sold', 'capturing');
+  if (editionGate && capture.status === 'DENIED') await setEditionCheckoutHoldStatus(env.DB, order.id, 'released', 'capturing');
   if (saved.outboxIds?.length) {
     ctx.waitUntil(Promise.all(saved.outboxIds.map((outboxId) => flushEmailOutbox(env, outboxId))));
   }
@@ -272,7 +326,7 @@ async function handleCapture(request, env, paypalOrderId, ctx) {
     status: capture.status,
     captureId: capture.id,
     mode,
-    confirmationItems: confirmationItems(freshQuote.items),
+    confirmationItems: confirmationItems(editionGate ? JSON.parse(order.verified_items_json) : freshQuote.items),
   });
 }
 
@@ -295,8 +349,19 @@ async function handleWebhook(request, env, ctx) {
       if (order) {
         assertCaptureMatches(event.resource, order);
         const verifiedItems = JSON.parse(order.verified_items_json);
+        const editionGate = JSON.parse(order.quote_json).editionGate === true;
+        if (editionGate) {
+          const hold = await getEditionCheckoutHold(env.DB, order.id);
+          if (['sold', 'released'].includes(hold?.status) && event.event_type === 'PAYMENT.CAPTURE.PENDING') {
+            await markWebhookProcessed(env.DB, event.id);
+            return json(request, env, { received: true, ignored: true });
+          }
+          const alreadySettled = hold?.status === 'sold' && event.event_type === 'PAYMENT.CAPTURE.COMPLETED'
+            || hold?.status === 'released' && event.event_type === 'PAYMENT.CAPTURE.DENIED';
+          if (hold?.status !== 'capturing' && !alreadySettled) throw new Error('The PayPal event does not match a claimed edition hold.');
+        }
         if (event.event_type === "PAYMENT.CAPTURE.COMPLETED") {
-          await reserveEditionInventory(env.DB, order.id, verifiedItems);
+          if (!editionGate) await reserveEditionInventory(env.DB, order.id, verifiedItems);
           await commitEditionReservations(env.DB, order.id);
           await commitPromotionUse(env.DB, order.id);
         }
@@ -305,6 +370,8 @@ async function handleWebhook(request, env, ctx) {
           await releasePromotionUse(env.DB, order.id);
         }
         const saved = await savePaymentAndQueueEmail(env.DB, order, event.resource, event);
+        if (editionGate && event.event_type === 'PAYMENT.CAPTURE.COMPLETED') await setEditionCheckoutHoldStatus(env.DB, order.id, 'sold', 'capturing');
+        if (editionGate && event.event_type === 'PAYMENT.CAPTURE.DENIED') await setEditionCheckoutHoldStatus(env.DB, order.id, 'released', 'capturing');
         if (event.event_type === "PAYMENT.CAPTURE.COMPLETED" && saved.outboxIds?.length) {
           ctx.waitUntil(Promise.all(saved.outboxIds.map((outboxId) => flushEmailOutbox(env, outboxId))));
         }
@@ -319,9 +386,13 @@ async function handleWebhook(request, env, ctx) {
       );
       const order = paypalOrderId ? await getOrderByPayPalId(env.DB, paypalOrderId) : null;
       if (order) {
-        await releaseEditionReservations(env.DB, order.id);
-        await releasePromotionUse(env.DB, order.id);
-        await markApprovalReversed(env.DB, order);
+        const editionGate = JSON.parse(order.quote_json).editionGate === true;
+        const canceled = !editionGate || await setEditionCheckoutHoldStatus(env.DB, order.id, 'expired', 'held');
+        if (canceled) {
+          await releaseEditionReservations(env.DB, order.id);
+          await releasePromotionUse(env.DB, order.id);
+          await markApprovalReversed(env.DB, order);
+        }
       }
     }
     if (event.event_type === "PAYMENT.CAPTURE.REFUNDED") {

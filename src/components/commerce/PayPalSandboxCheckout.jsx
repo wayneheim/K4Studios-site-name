@@ -64,6 +64,7 @@ export default function PayPalSandboxCheckout({ cart, onQuote }) {
   const [expanded, setExpanded] = useState(false);
   const [form, setForm] = useState(EMPTY_FORM);
   const [quote, setQuote] = useState(null);
+  const [confirmedOrder, setConfirmedOrder] = useState(null);
   const [config, setConfig] = useState(null);
   const [status, setStatus] = useState("idle");
   const [message, setMessage] = useState("");
@@ -72,9 +73,13 @@ export default function PayPalSandboxCheckout({ cart, onQuote }) {
   const guestCardHostRef = useRef(null);
   const [guestCardEligible, setGuestCardEligible] = useState(false);
   const payload = useMemo(() => checkoutPayload(cart, form), [cart, form]);
+  const payloadRef = useRef(payload);
+  payloadRef.current = payload;
   const isSandbox = config?.mode !== "live";
+  const editionConfirmation = quote?.editionConfirmation;
+  const paymentReady = Boolean(quote && (!editionConfirmation || confirmedOrder?.payload === payload));
 
-  useEffect(() => { setQuote(null); onQuote?.(null); }, [cart.updatedAt]);
+  useEffect(() => { setQuote(null); setConfirmedOrder(null); onQuote?.(null); }, [cart.updatedAt]);
 
   useEffect(() => {
     let active = true;
@@ -88,7 +93,9 @@ export default function PayPalSandboxCheckout({ cart, onQuote }) {
     const { name, value } = event.target;
     setForm((current) => ({ ...current, [name]: value }));
     setQuote(null);
+    setConfirmedOrder(null);
     onQuote?.(null);
+    if (status === 'confirming') setStatus('idle');
   };
 
   const calculate = async (event) => {
@@ -96,12 +103,14 @@ export default function PayPalSandboxCheckout({ cart, onQuote }) {
     setStatus("loading");
     setMessage("");
     setQuote(null);
+    setConfirmedOrder(null);
     onQuote?.(null);
     try {
       const [nextConfig, nextQuote] = await Promise.all([
         commerceRequest("/config"),
         commerceRequest("/quote", { method: "POST", body: JSON.stringify(payload) }),
       ]);
+      if (payloadRef.current !== payload) { setStatus('idle'); return; }
       if (!nextConfig.configured) throw new Error(`PayPal ${nextConfig.mode || "checkout"} credentials have not been added yet.`);
       setConfig(nextConfig);
       setQuote(nextQuote);
@@ -115,10 +124,41 @@ export default function PayPalSandboxCheckout({ cart, onQuote }) {
     }
   };
 
+  const confirmEdition = async () => {
+    if (!editionConfirmation || status === 'confirming' || confirmedOrder) return;
+    setStatus('confirming');
+    setMessage('Holding the selected edition…');
+    try {
+      const order = await commerceRequest('/orders', { method: 'POST', body: JSON.stringify({
+        ...payload, editionConfirmationToken: editionConfirmation.token,
+      }) });
+      if (payloadRef.current !== payload) return;
+      setConfirmedOrder({ ...order, payload });
+      setStatus('ready');
+      setMessage('');
+    } catch (error) {
+      if (payloadRef.current !== payload) return;
+      reportCheckoutIssue('edition_confirmation');
+      setStatus('error');
+      setMessage(error.message);
+    }
+  };
+
   useEffect(() => {
-    if (!quote || !config?.configured || !buttonHostRef.current || !guestCardHostRef.current) return undefined;
+    if (!paymentReady || !config?.configured || !buttonHostRef.current || !guestCardHostRef.current) return undefined;
     let cancelled = false;
     const cleanupTasks = [];
+    const paymentOrder = () => {
+      if (payloadRef.current !== payload) throw new Error('Your checkout changed. Calculate the total again before paying.');
+      if (confirmedOrder) {
+        if (Date.parse(confirmedOrder.holdExpiresAt) <= Date.now()) {
+          throw new Error('Your edition hold expired. Calculate the total again and confirm a new hold.');
+        }
+        return Promise.resolve({ orderId: confirmedOrder.orderId });
+      }
+      return commerceRequest('/orders', { method: 'POST', body: JSON.stringify(payload) })
+        .then(result => ({ orderId: result.orderId }));
+    };
 
     (async () => {
       try {
@@ -180,8 +220,7 @@ export default function PayPalSandboxCheckout({ cart, onQuote }) {
           try {
             await session.start(
               { presentationMode: "auto" },
-              commerceRequest("/orders", { method: "POST", body: JSON.stringify(payload) })
-                .then((result) => {
+              paymentOrder().then((result) => {
                   setStatus("ready");
                   setMessage("");
                   return { orderId: result.orderId };
@@ -257,8 +296,7 @@ export default function PayPalSandboxCheckout({ cart, onQuote }) {
             try {
               await guestSession.start(
                 { presentationMode: "auto", targetElement: guestButton },
-                commerceRequest("/orders", { method: "POST", body: JSON.stringify(payload) })
-                  .then((result) => {
+                paymentOrder().then((result) => {
                     setStatus("ready");
                     setMessage("");
                     return { orderId: result.orderId };
@@ -286,7 +324,7 @@ export default function PayPalSandboxCheckout({ cart, onQuote }) {
     })();
 
     return () => { cancelled = true; cleanupTasks.forEach((cleanup) => cleanup()); };
-  }, [config, quote, payload]);
+  }, [config, confirmedOrder, paymentReady, payload]);
 
   if (completed) {
     return (
@@ -328,7 +366,7 @@ export default function PayPalSandboxCheckout({ cart, onQuote }) {
           <input required name="postalCode" value={form.postalCode} onChange={setField} placeholder="ZIP" autoComplete="postal-code" inputMode="numeric" className="min-w-0 rounded-md border border-stone-300 px-3 py-2 text-sm" />
         </div>
         <label className="block text-sm text-stone-600">Coupon code (optional)<input name="couponCode" value={form.couponCode} onChange={setField} maxLength={40} autoComplete="off" placeholder="Enter coupon code" className="mt-1 w-full rounded-md border border-stone-300 px-3 py-2 text-sm" /></label>
-        <button type="submit" disabled={status === "loading" || status === "creating" || status === "capturing"} className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md bg-[#63776a] px-4 text-sm font-semibold text-white disabled:opacity-50">
+        <button type="submit" disabled={status === "loading" || status === "confirming" || status === "creating" || status === "capturing"} className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md bg-[#63776a] px-4 text-sm font-semibold text-white disabled:opacity-50">
           {status === "loading" ? <LoaderCircle className="h-4 w-4 animate-spin" /> : <BadgeDollarSign className="h-4 w-4" />}
           Calculate Shipping & Tax
         </button>
@@ -347,16 +385,38 @@ export default function PayPalSandboxCheckout({ cart, onQuote }) {
         </div>
       )}
 
-      {quote && <div ref={buttonHostRef} className="mt-4 min-h-12" />}
-      {quote && guestCardEligible && (
+      {editionConfirmation && (
+        <div className="mt-4 rounded-md border border-stone-300 p-3 text-sm" aria-label="Edition confirmation">
+          <p className="font-semibold">{confirmedOrder ? 'Edition confirmed' : 'Confirm edition'}</p>
+          <ul className="mt-2 space-y-2">
+            {editionConfirmation.items.map(item => (
+              <li key={item.inventoryKey}>
+                <p>{item.title} · {item.size} · Quantity {item.quantity}</p>
+                <p className="text-xs text-stone-600">{item.sold} sold · {item.available} available · {item.readyToShip} ready to ship at quote</p>
+                <p className="text-xs">{item.numbers.length
+                  ? `Edition ${item.numbers.map(number => `#${number}`).join(', ')} of ${item.editionLimit}`
+                  : 'Edition numbers assigned at fulfillment'}</p>
+              </li>
+            ))}
+          </ul>
+          {confirmedOrder ? <p className="mt-2 text-xs text-stone-600">Held for 10 minutes from confirmation.</p> : (
+            <button type="button" disabled={status === 'confirming'} onClick={confirmEdition}
+              className="mt-3 inline-flex min-h-11 items-center rounded-md bg-[#8a3d2b] px-4 text-sm font-semibold text-white disabled:opacity-50">
+              {status === 'confirming' ? 'Confirming…' : 'Confirm edition'}
+            </button>
+          )}
+        </div>
+      )}
+      {paymentReady && <div ref={buttonHostRef} className="mt-4 min-h-12" />}
+      {paymentReady && guestCardEligible && (
         <div className="my-3 flex items-center gap-3 text-center text-[10px] font-semibold uppercase tracking-[0.14em] text-stone-400">
           <span className="h-px flex-1 bg-stone-200" />
           <span>Or pay without a PayPal account</span>
           <span className="h-px flex-1 bg-stone-200" />
         </div>
       )}
-      {quote && <div ref={guestCardHostRef} className={guestCardEligible ? "min-h-12" : "hidden"} />}
-      {quote && (
+      {paymentReady && <div ref={guestCardHostRef} className={guestCardEligible ? "min-h-12" : "hidden"} />}
+      {paymentReady && (
         <p className="mt-3 text-center text-[10px] leading-relaxed text-stone-500">
           By completing payment, you acknowledge that K4 Studios prints are made to order and sales are final. Review the{" "}
           <a href="/Returns-and-Refunds" target="_blank" rel="noreferrer" className="font-semibold text-[#6f351f] underline underline-offset-2">return and refund policy</a>

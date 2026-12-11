@@ -2,6 +2,7 @@ name = "k4-image-cloud-test"
 main = "src/images/cloud/worker.js"
 compatibility_date = "2026-11-30"
 workers_dev = true
+keep_vars = true
 
 [vars]
 # Retain the existing private converter and encrypted owner connection.
@@ -14,6 +15,10 @@ binding = "IMAGES"
 [[r2_buckets]]
 binding = "IMAGE_REGISTRY"
 bucket_name = "k4-images"
+
+[[r2_buckets]]
+binding = "IMAGE_PUBLIC_DISPLAY"
+bucket_name = "k4-public-display"
 
 [[r2_buckets]]
 binding = "AUDIO_ARCHIVE"

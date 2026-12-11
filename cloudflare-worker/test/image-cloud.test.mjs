@@ -78,12 +78,43 @@ test('new watermark holds use no quota; failed byte verification never promotes 
  const f=await fixture();f.setWatermark(true);await assert.rejects(f.generation(),/watermarked/);assert.equal(f.encoded.length,0);assert.equal(await f.bucket.json('manager/cloud/budget/'+new Date().toISOString().slice(0,7)+'.json'),undefined);
  f.setWatermark(false);f.bucket.corrupt=`webp/${f.id}/${'1'.repeat(32)}/webp-s60-m50-l75-v2/l/test.webp`;await assert.rejects(f.generation(),/R2 verification failed/);assert.equal(await f.bucket.json('registry/'+f.id+'.json'),undefined);
 });
-test('unchanged source URLs still invalidate cached old pixels before an exhausted budget defers regeneration',async()=>{
+test('a deferred replacement retains the last verified source and generation together',async()=>{
  const f=await fixture();await f.generation();const pointer=await f.bucket.json('registry/'+f.id+'.json'),oldHash=pointer.active.assets.l.sha256;
  f.setSerial(2);const cycle=new Date().toISOString().slice(0,7);await f.bucket.put('manager/cloud/budget/'+cycle+'.json',JSON.stringify({cycle,limit:4500,used:4500}));
- const result=await f.generation('scan');assert.equal(result.state,'deferred');const pending=await f.bucket.json('registry/'+f.id+'.json');assert.equal(pending.source.serial,2);assert.equal(pending.active.serial,1);
- const served=await resolveR2Delivery(new Request('https://test.invalid/img/i-fixture/l.webp'),{canonicalImageId:f.id,size:'l',format:'webp'},{IMAGE_R2_ENABLED:'true',IMAGE_REGISTRY:f.bucket},{},null);assert.equal(served.response.status,404);assert.equal(f.encoded.length,3);
+ const result=await f.generation('scan');assert.equal(result.state,'deferred');const pending=await f.bucket.json('registry/'+f.id+'.json');assert.equal(pending.source.serial,1);assert.equal(pending.active.serial,1);
+ const served=await resolveR2Delivery(new Request('https://test.invalid/img/i-fixture/l.webp'),{canonicalImageId:f.id,size:'l',format:'webp'},{IMAGE_R2_ENABLED:'true',IMAGE_REGISTRY:f.bucket},{},null);assert.equal(served.response.status,200);await served.response.body.cancel();assert.equal(f.encoded.length,3);
  await f.bucket.put('manager/cloud/budget/'+cycle+'.json',JSON.stringify({cycle,limit:4500,used:0}));assert.equal((await f.generation('scan')).state,'ready');assert.notEqual((await f.bucket.json('registry/'+f.id+'.json')).active.assets.l.sha256,oldHash);
+});
+test('ready metadata cannot hide a physically missing derivative; repair converts only that slot',async()=>{
+ const f=await fixture();await f.generation();const key='registry/'+f.id+'.json',previous=await f.bucket.json(key),before=f.encoded.length;
+ await f.bucket.delete(previous.active.assets.m.key);
+ assert.equal(currentImageReady(await f.bucket.json(key)),true,'metadata alone still looks ready');
+ const downloads=[];const result=await prepareCloudImage(f.env,f.item,'acquire',policy,{api:f.api,fetcher:async url=>{downloads.push(url);return f.fetcher(url);},storage:async()=>{}});
+ assert.equal(result.changed,true);assert.equal(f.encoded.length,before+1);assert.equal(downloads.length,1);assert.match(String(downloads[0]),/\/M\//);
+ const repaired=await f.bucket.json(key);for(const slot of ['s','l','xl','x2'])assert.deepEqual(repaired.active.assets[slot],previous.active.assets[slot]);
+ assert.ok(await f.bucket.get(repaired.active.assets.m.key));
+ const calls=f.calls.length;await f.generation();assert.equal(f.calls.length,calls,'a complete inventory needs no SmugMug metadata or bytes');
+});
+
+test('a failed native promotion resumes the verified replacement instead of reverting or converting again',async()=>{
+ const f=await fixture();await f.generation();f.setSerial(2);
+ const options={api:f.api,fetcher:f.fetcher,storage:async()=>{},publish:async()=>{throw Error('Native targeted purge failed; repair remains pending');}};
+ await assert.rejects(prepareCloudImage(f.env,f.item,'scan',policy,options),/purge failed/);
+ assert.equal((await f.bucket.json('registry/'+f.id+'.json')).source.serial,1);
+ assert.equal(f.encoded.length,6);
+ let promoted;
+ const result=await prepareCloudImage(f.env,f.item,'acquire',policy,{...options,publish:async(_env,pointer)=>{promoted=pointer.source.serial;}});
+ assert.equal(result.changed,true);assert.equal(result.conversions,0);assert.equal(promoted,2);
+ assert.equal((await f.bucket.json('registry/'+f.id+'.json')).source.serial,2);
+ assert.equal(f.encoded.length,6,'retry reuses prepared bytes');
+ assert.equal((await f.bucket.json('manager/native/prepared/'+f.id+'.json')).state,'complete');
+});
+test('missing protected JPEG repair uses zero WebP transformations',async()=>{
+ const f=await fixture();await f.generation();const pointer=await f.bucket.json('registry/'+f.id+'.json');await f.bucket.delete(pointer.active.assets.xl.key);
+ await f.generation();assert.equal(f.encoded.length,3);assert.ok(await f.bucket.get(pointer.active.assets.xl.key));
+});
+test('Expedition preparation is rejected before storage, owner API or conversion work',async()=>{
+ const f=await fixture();f.item.galleries=['Other/Expeditions/Test'];await assert.rejects(f.generation(),/Expedition images must remain on SmugMug/);assert.equal(f.bucket.data.size,0);assert.equal(f.calls.length,0);assert.equal(f.encoded.length,0);
 });
 test('disabled processor does not fetch owner metadata, consume jobs, or enqueue work',async()=>{
  const bucket=new Bucket(),env={IMAGE_REGISTRY:bucket,IMAGE_WORK:{send(){throw Error('Must not enqueue');}}};const job={id:'aaaaaaaa-1111-1111-1111-111111111111',kind:'acquire',imageId:'i-fixture',state:'queued',freeOnly:true};await bucket.put('manager/pending/'+job.id+'.json',JSON.stringify(job));

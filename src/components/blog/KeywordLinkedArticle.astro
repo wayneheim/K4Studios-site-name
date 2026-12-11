@@ -5,6 +5,7 @@ import { semantic as k4Semantic } from "@/data/semantic/K4-Sem.ts";
 import { standardizeCornerstone } from './standardizeCornerstone.mjs';
 import '@/styles/cornerstone-standard.css';
 import { cornerstoneFaqs } from '@/data/cornerstoneFaqs.js';
+import { normalizeImageDeliveryUrl } from '@/utils/imageDelivery.js';
 
 const { pagePath = Astro.url.pathname, reservedImageIds = [], essaySamples = [], artworkLinks = {}, imageOverrides = {}, galleryCrops = {} } = Astro.props;
 const source = await Astro.slots.render("default");
@@ -36,7 +37,15 @@ const withoutSelfLinks = linked.replace(
   (anchor, href, label) => String(href).replace(/\/+$/, "").toLowerCase() === normalizedPagePath ? label : anchor,
 );
 const restored = restoreProtectedFragments(withoutSelfLinks, protectedFragments, /\uE000(\d+)\uE001/g);
-const formatted = standardizeCornerstone(restored, reservedImageIds, cornerstoneFaqs[pagePath], pagePath, essaySamples, artworkLinks, imageOverrides, galleryCrops);
+const withDisplaySrc = (image: { src?: string }) => ({ ...image, src: normalizeImageDeliveryUrl(image.src) });
+const displaySamples = essaySamples.map((sample: { items: { src?: string }[] }) => ({
+  ...sample,
+  items: sample.items?.map(withDisplaySrc),
+}));
+const displayOverrides = Object.fromEntries(
+  Object.entries(imageOverrides as Record<string, { src?: string }>).map(([id, image]) => [id, withDisplaySrc(image)]),
+);
+const formatted = standardizeCornerstone(restored, reservedImageIds, cornerstoneFaqs[pagePath], pagePath, displaySamples, artworkLinks, displayOverrides, galleryCrops);
 ---
 
 <Fragment set:html={formatted} />

@@ -28,7 +28,7 @@ test('rechecking a held image queues only that image and deduplicates pending re
  const duplicate=await(await f.call('retry',{imageId:'i-held'})).json();assert.equal(duplicate.alreadyQueued,true);assert.equal(duplicate.job.id,job.id);
  assert.equal((await f.call('retry',{imageId:'i-archive'})).status,409);
  assert.equal((await f.call('retry',{imageId:'not-an-image'})).status,400);
- f.data.set('manager/cloud/state.json',{readyIds:['i-held'],failed:{}});assert.equal((await(await f.call('retry',{imageId:'i-held'})).json()).alreadyReady,true);
+ f.data.set('manager/cloud/state.json',{readyIds:['i-held'],failed:{}});assert.equal((await(await f.call('retry',{imageId:'i-held'})).json()).alreadyQueued,true,'a ready flag without physical assets must not hide the repair');
 });
 function setup() {
   const data = new Map([

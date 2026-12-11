@@ -38,6 +38,11 @@ const meta = {
           <p>K4 Studios will review the order details and provide production or shipping updates as the print moves forward.</p>
         </div>
 
+        <section class="mt-8 hidden border-t border-stone-200 pt-7" data-edition-confirmation>
+          <h2 class="text-lg font-semibold text-stone-900">Your numbered prints</h2>
+          <ul class="mt-2 space-y-2 text-sm text-stone-700" data-edition-confirmation-list></ul>
+        </section>
+
         <section class="mt-8 hidden border-t border-stone-200 pt-7" data-collector-notes-section>
           <div class="text-center">
             <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[#8a3d2b]">The story behind the work</p>
@@ -67,7 +72,18 @@ const meta = {
 
       try {
         const saved = JSON.parse(window.sessionStorage.getItem(`k4-order-confirmation:${orderNumber}`) || "{}");
-        const items = Array.isArray(saved.items) ? saved.items.filter((item) => String(item?.collectorNotes || "").trim()) : [];
+        const allItems = Array.isArray(saved.items) ? saved.items : [];
+        const editionList = document.querySelector('[data-edition-confirmation-list]');
+        for (const item of allItems) {
+          const numbers = Array.isArray(item?.editionNumbers) ? item.editionNumbers.filter(number => Number.isInteger(number) && number > 0 && number <= item.editionLimit) : [];
+          if (!numbers.length || !editionList) continue;
+          const line = document.createElement('li');
+          line.textContent = `${item.imageTitle || 'K4 Studios artwork'} · ${item.size} · ${numbers.map(number => `#${number}`).join(', ')} of ${item.editionLimit}`;
+          editionList.append(line);
+        }
+        if (editionList?.children.length) document.querySelector('[data-edition-confirmation]')?.classList.remove('hidden');
+
+        const items = allItems.filter((item) => String(item?.collectorNotes || "").trim());
         const section = document.querySelector("[data-collector-notes-section]");
         const list = document.querySelector("[data-collector-notes-list]");
         if (section && list && items.length) {

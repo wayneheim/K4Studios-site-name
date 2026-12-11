@@ -14,16 +14,17 @@ export async function update(bucket,key,change){
  throw Error('Ledger contention; retry later');
 }
 export function verifiedPolicy(policy){return policy?.enabled===true&&policy.imagesPlan==='free'&&policy.verifiedBy&&/^\d{4}-\d{2}$/.test(policy.verifiedCycle||'')&&Number.isInteger(policy.baselineUsed)&&policy.baselineUsed>=0&&Number.isInteger(policy.monthlyLimit)&&policy.monthlyLimit>0&&policy.monthlyLimit<=4500;}
-export async function reserveTransforms(bucket,policy,now=Date.now()){
+export async function reserveTransforms(bucket,policy,now=Date.now(),count=3){
+ if(!Number.isInteger(count)||count<1||count>3)throw Error('Invalid transform reservation');
  if(!verifiedPolicy(policy))return {allowed:false,reason:'Cloud usage verification required',retryAt:null};
  const cycle=cycleOf(now);if(cycle<policy.verifiedCycle)return {allowed:false,reason:'Cloud cycle is not verified',retryAt:null};
  const budget=await update(bucket,'manager/cloud/budget/'+cycle+'.json',old=>{
   const state=old||{cycle,used:cycle===policy.verifiedCycle?policy.baselineUsed:0,limit:policy.monthlyLimit};
   if(state.cycle!==cycle||!Number.isInteger(state.used)||state.used<0||!Number.isInteger(state.limit)||state.limit<1||state.limit>4500)throw Error('Invalid budget record; conversion blocked');
-  if(state.used+3>Math.min(state.limit,policy.monthlyLimit)||state.providerExhausted)return null;
-  return {...state,used:state.used+3,updatedAt:new Date(now).toISOString()};
+  if(state.used+count>Math.min(state.limit,policy.monthlyLimit)||state.providerExhausted)return null;
+  return {...state,used:state.used+count,updatedAt:new Date(now).toISOString()};
  });
- return budget?{allowed:true,reserved:3,cycle,remaining:Math.max(0,budget.limit-budget.used)}:{allowed:false,reason:'Monthly conversion allowance reached',retryAt:nextMonth(now)};
+ return budget?{allowed:true,reserved:count,cycle,remaining:Math.max(0,budget.limit-budget.used)}:{allowed:false,reason:'Monthly conversion allowance reached',retryAt:nextMonth(now)};
 }
 export async function reserveWake(bucket,now=Date.now()){
  return !!await update(bucket,'manager/cloud/daily/'+dayOf(now)+'.json',old=>{

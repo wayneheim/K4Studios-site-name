@@ -1,5 +1,9 @@
 import { createImageJob, recentImageJobIds, pendingImageJobKey, imageJobKey } from '../../images/job-store.js';
-import { acquisitionJobId } from '../../images/acquisition.js';
+import { acquisitionJobId, currentImageReady } from '../../images/acquisition.js';
+import { inspectPhysicalAssets } from '../../images/physical-assets.js';
+import { publicDisplayReady } from '../../images/public-display.js';
+import { auditNativeDisplay,NATIVE_AUDIT_KEY } from '../../images/native-audit.js';
+import { syncNativeWaf } from '../../images/native-waf-sync.js';
 const prefix = "/__k4stats/images";
 const response = (body, status = 200) =>
   Response.json(body, {
@@ -45,6 +49,18 @@ export async function handleImageManagerRequest(request, env) {
     const catalog = await read(store, "manager/catalog.json");
     if (!catalog?.galleries)
       return response({ error: "Image Manager catalog is not ready." }, 503);
+    if(path==='/delivery'&&request.method==='GET'){
+      if(!env.IMAGE_PUBLIC_DISPLAY)return response({enabled:false});
+      const sources=await read(store,'manager/cloud/catalog.json');
+      const audit=await auditNativeDisplay(env.IMAGE_PUBLIC_DISPLAY,sources);
+      await store.put(NATIVE_AUDIT_KEY,JSON.stringify(audit),{httpMetadata:{contentType:'application/json'}});
+      let protection;
+      try{protection=await syncNativeWaf(env);}catch(error){
+        const detail=/^Native (?:WAF|emergency)/.test(error.message)?error.message:'Protection synchronization did not complete';
+        return response({error:'Delivery files checked: '+audit.present+' of '+audit.expected+' present. '+detail+'. Gallery scans remain available.',delivery:{checkedAt:audit.checkedAt,expected:audit.expected,present:audit.present,missingImages:audit.missingImages}},503);
+      }
+      return response({enabled:true,...audit,protection});
+    }
     if (path === "/summary" && request.method === "GET") {
       const [status, review] = await Promise.all([
         read(store, "manager/status.json"),
@@ -73,6 +89,10 @@ export async function handleImageManagerRequest(request, env) {
               imageUrl: galleryId ? `https://www.k4studios.com/${galleryId}/${imageId}` : null };
           });
       }
+      const delivery=env.IMAGE_PUBLIC_DISPLAY?await read(store,NATIVE_AUDIT_KEY):null;
+      const nativeMissing=delivery?.missing||[];
+      const overlap=nativeMissing.filter(item=>attention.some(old=>old.imageId===item.imageId)).length;
+      attention=[...nativeMissing.map(item=>({...item,galleryLabel:catalog.galleries.find(g=>g.id===item.gallery)?.label||item.gallery})),...attention.filter(item=>!nativeMissing.some(n=>n.imageId===item.imageId))].slice(0,50);
       const ids=await recentImageJobIds(store);
       const records=(await Promise.all(ids.map(async id=>{const [history,pending]=await Promise.all([read(store,imageJobKey(id)),read(store,pendingImageJobKey(id))]);return pending||history;}))).filter(Boolean);
       // Pending is authoritative, including a terminal state whose history
@@ -80,7 +100,8 @@ export async function handleImageManagerRequest(request, env) {
       const jobs = [...new Map(records.filter(Boolean).map(job=>[job.id,job])).values()];
       return response({
         catalog,
-        progress: status?.progress || null,
+        progress: status?.progress?{...status.progress,failed:(status.progress.failed||0)+nativeMissing.length-overlap}:null,
+        delivery:delivery?{checkedAt:delivery.checkedAt,expected:delivery.expected,present:delivery.present,missingImages:delivery.missingImages}:null,
         attention,
         galleries: status?.galleries || catalog.galleries,
         review: {
@@ -146,8 +167,15 @@ export async function handleImageManagerRequest(request, env) {
     if (path === '/retry') {
       if (!/^i-[A-Za-z0-9]+$/.test(body.imageId || '')) return response({error:'Choose a held image.'},400);
       const [state, sources] = await Promise.all([read(store,'manager/cloud/state.json'),read(store,'manager/cloud/catalog.json')]);
-      if (state?.readyIds?.includes(body.imageId)) return response({alreadyReady:true});
-      if (!state?.failed?.[body.imageId] || !sources?.images?.[body.imageId]) return response({error:'This image is no longer on hold. Refresh status.'},409);
+      const wasReady=state?.readyIds?.includes(body.imageId);
+      if (wasReady) {
+        const pointer=await read(store,'registry/'+body.imageId+'.json');
+        if(currentImageReady(pointer)&&(await inspectPhysicalAssets(store,pointer)).complete&&await publicDisplayReady(pointer,env.IMAGE_PUBLIC_DISPLAY)){
+          const purge=await read(store,'manager/native/purge/'+body.imageId+'.json');
+          if(purge?.state!=='pending')return response({alreadyReady:true});
+        }
+      }
+      if ((!wasReady&&!state?.failed?.[body.imageId]) || !sources?.images?.[body.imageId]) return response({error:'This image is no longer on hold. Refresh status.'},409);
       const gallery = sources.images[body.imageId].map(index=>sources.galleries[index]).find(id=>catalog.galleries.some(gallery=>gallery.id===id));
       if (!gallery) return response({error:'Image is outside the named galleries.'},400);
       const id = await acquisitionJobId(body.imageId), pending = await store.get(pendingImageJobKey(id));

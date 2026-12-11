@@ -4,7 +4,6 @@ export const prerender = true;
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { getSemanticImageUrl, normalizeImageSrc } from "@/utils/imageProxy.js";
 import LandingHeader from '@/components/Landing-Header.jsx';
-import ZoneH1Text from '@/components/ZoneH1Text.astro';
 import ImageBar2 from '@/components/ImageBar2.jsx';
 import TombstoneNav from '@/components/TombstoneNav.jsx';
 import LandingRightImages from '@/components/LandingRightImages.jsx';
@@ -12,6 +11,8 @@ import FAQAccordion from '@/components/FAQAccordion.jsx';
 import SiteFooter from '@/components/Footer.astro';
 import MobileStoryImages from '@/components/MobileStoryImages-size.jsx';
 import { sanitizeForClient } from '@/components/utils/normalizeImage.ts';
+import { galleryData as narrativeColorData } from '@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs';
+import { galleryData as narrativeBWData } from '@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White.mjs';
 import { galleryData as cowboyNADataFull } from '@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs';
 import {
   getFAQPageStructuredData,
@@ -58,18 +59,20 @@ function fixMojibake(str) {
 
 const galleryPaths = [
   nativeAmericanColorPath,
+  `${nativeAmericansPath}/NA-Narratives-Color`,
+  `${nativeAmericansPath}/NA-Narratives-Black-White`,
 ];
 
-const galleryDatas = [cowboyNADataFull];
+const galleryDatas = [cowboyNADataFull, narrativeColorData, narrativeBWData];
 
 const nativeAmericanCarouselBasePath = nativeAmericanColorPath;
-const nativeAmericanCarouselSlides = cowboyNADataFull
+const nativeAmericanCarouselSlides = [...new Map([...narrativeColorData, ...cowboyNADataFull].map(image => [image.id, image])).values()]
   .filter((img: any) => img.id !== 'i-k4studios' && !['hidden', 'hide', 'ghost', 'non', 'none', ''].includes(String(img.visibility ?? 'show').trim().toLowerCase()))
   .sort((a: any, b: any) => (b.rating ?? 0) - (a.rating ?? 0))
   .slice(0, 12)
   .map((img: any) => ({
     id: img.id,
-    href: `${nativeAmericanCarouselBasePath}/${img.id}`,
+    href: `${narrativeColorData.some(image => image.id === img.id) ? "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color" : nativeAmericanCarouselBasePath}/${img.id}`,
     alt: img.alt || img.title || '',
     description: img.description || '',
   }));
@@ -97,7 +100,7 @@ const structuredData = getStructuredData({
   type: "gallery",
   data: {
     title: landingWestern.title,
-    description: landingWestern.subtitle,
+    description: "Native American fine art photography by Wayne Heim — painterly portraits and narrative moments in color and black and white, created with living historians.",
     url: `https://www.k4studios.com${nativeAmericansPath}`,
     keywords: landingWestern.keywords || [],
     genre: "Native American Fine Art Photography",
@@ -114,7 +117,11 @@ const structuredData = getStructuredData({
     creatorUrl: "https://www.k4studios.com/"
   }
 });
-const faqStructuredData = getFAQPageStructuredData(westernFAQ, `https://www.k4studios.com${nativeAmericansPath}`);
+const faqItems = westernFAQ.map(item => ({
+  ...item,
+  a: item.a.map(answer => `<p>${answer}</p>`),
+}));
+const faqStructuredData = getFAQPageStructuredData(faqItems, `https://www.k4studios.com${nativeAmericansPath}`);
 
 // ----------------------
 // NEW: dynamic OG/Twitter image
@@ -137,12 +144,13 @@ const landingImgUrl = landingImg?.id ? makeAbsoluteUrl(getProxySrc(landingImg.id
 
 // Use landing meta with dynamic override
 const landingMeta = getLandingMeta(nativeAmericansPath, landingImgUrl);
+landingMeta.completeDescription = "Native American fine art photography by Wayne Heim — painterly portraits and narrative moments in color and black and white, created with living historians.";
 if (!landingMeta.ogUrl) landingMeta.ogUrl = `https://www.k4studios.com${nativeAmericansPath}`;
 if (!landingMeta.twitterUrl) landingMeta.twitterUrl = `https://www.k4studios.com${nativeAmericansPath}`;
 ---
 
 <BaseLayout
-  title={landingWestern.title}
+  title={landingMeta.title}
   meta={landingMeta}
   structuredDataJSON={structuredData}
   extraStructuredDataJSON={faqStructuredData}
@@ -174,10 +182,10 @@ if (!landingMeta.twitterUrl) landingMeta.twitterUrl = `https://www.k4studios.com
 
     <section class="section-heading-wrap">
       <div class="section-heading">
-        <h1 class="page-title fade-in reveal-on-scroll"><ZoneH1Text title={landingWestern.title} /></h1>
-        <h2 class="page-subtitle fade-in reveal-on-scroll">
-          {landingWestern.subtitle}
-        </h2>
+        <h1 class="page-title fade-in reveal-on-scroll">{landingWestern.title}</h1>
+        <h2 class="page-subtitle fade-in reveal-on-scroll">Native American Portraits — Painterly Fine Art Photography</h2>
+        <h3 class="page-context reveal-on-scroll">{landingWestern.subtitle}</h3>
+        <h4 class="page-hook reveal-on-scroll">Stories that were here before the West had a name.</h4>
       </div>
     </section>
 
@@ -237,7 +245,7 @@ if (!landingMeta.twitterUrl) landingMeta.twitterUrl = `https://www.k4studios.com
       <input type="checkbox" id="faq-toggle" class="more-toggle" />
       <div class="truncate-container">
         <div class="truncate-text">
-          <FAQAccordion items={westernFAQ} />
+          <FAQAccordion items={faqItems} />
         </div>
       </div>
       <label for="faq-toggle" class="more-toggle-label"></label>
@@ -280,6 +288,8 @@ if (!landingMeta.twitterUrl) landingMeta.twitterUrl = `https://www.k4studios.com
 
 
   <style>
+    .section-heading .page-context { margin: .5rem 0; font-size: 1rem; font-weight: 400; color: #6d5b4a; }
+    .section-heading .page-hook { margin: .5rem 0; font-size: 1rem; font-weight: 400; font-style: italic; color: #7a6250; }
 
   ul {
   list-style-type: disc;

@@ -1,0 +1,200 @@
+APPROVED WWW CANARY: DASHBOARD EXECUTION ORDER
+December 9, 2026, America/New_York. One existing image only.
+Approved by Wayne/Quill; no additional architectural review is required.
+
+OPERATOR UPDATE: PAUSED AT GUARD CAPACITY, DECEMBER 9
+Wayne's operator reports steps 2-5 deployed and read back, including the accepted
+error-status expression. Step 1 was rejected: all five Free-plan custom-rule
+slots are already occupied. Existing five rules were verified unchanged; the
+Worker exclusion was NOT created. Do not retry creating a sixth rule or activate
+the exclusion. A proposed in-place guard amendment is being prepared from the
+existing exact ruleset export. Editing existing security expressions is outside
+the originally documented preconditions and needs explicit approval of that diff.
+The remaining instructions below are retained as the approved configuration
+record; step 1's original add-rule procedure is currently blocked, not satisfied.
+
+EXACT SMALLER ALTERNATIVE PREPARED FROM WAYNE'S FIVE-RULE INVENTORY
+Review: tmp/cloud-connector-proof/www-canary-single-rule-amendment-private.txt
+Temporarily change ONLY rule 2 "bot blockz + rotating IPv6 crawler" expression to
+(exact LIVE original expression) OR (exact canary guard). The operator reports
+the live expression is 1104 characters, including 24 line breaks, and its faithful
+combined expression is 3235 characters, within the 4096-character maximum. The
+earlier 3179-character flattened-chat candidate is WITHDRAWN; do not deploy it.
+Use the operator's rule2-combined-expression.txt regenerated from the saved live
+ruleset JSON, with that JSON's exact rule 2 expression as the rollback target.
+These operator artifacts are not present in Hank's workspace, so their byte-exact
+comparison is operator-reported, not independently verified by Hank.
+Keep all five rule IDs,
+actions, enabled states and execution order. No online Admin remains separate.
+Rule 1 Skip requires /Galleries/ or /Other/, so it does not overlap this /img/
+guard and needs no amendment. No other rule is edited, merged, deleted or moved.
+Operator must compare the original rule 2 expression with its byte-exact backup
+and read back the five-rule configuration after the approved edit. Restore the
+original rule 2 expression after original image Worker routing is restored.
+Status: review package prepared; no existing rule edit authorized or performed.
+
+Wayne performs the rules dashboard operations because saved Wrangler OAuth does
+not have Cloud Connector/cache/WAF permissions. Hank uses the saved OAuth only
+for the approved image tests, filtered Worker trace, route verification and
+removal of the exact temporary no-script exclusion after testing.
+No new bucket, domain, DNS record, Worker deployment or site build is needed.
+Leave temporary pilot TLS configuration as it stands.
+
+TARGET (do not manually open/reload images during this bounded test)
+https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp?__k4delivery=r2-20261129
+
+BEFORE STARTING
+Keep the existing apex and www image Worker routes unchanged. Keep all existing
+zone WAF/hotlink protections enabled. Do not change Image Manager block/unblock
+or runtime security switches until the canary has ended. The current guard has
+15 active IPs and matches the existing small-S protection/bot-bypass policy.
+If its expression is rejected or a rule slot is unavailable, report the exact
+message; do not remove another security rule or widen the exclusion.
+Do NOT create the no-script route in step 6 until Hank explicitly says TRACE_READY.
+The ten-minute limit is a ceiling; the actual native test should finish in seconds.
+
+1. SECURITY -> WAF / SECURITY RULES -> CUSTOM RULES -> CREATE RULE
+Name: K4 www native canary guard 2026-12-09
+Custom expression: copy the COMPLETE refreshed expression from:
+  tmp/cloud-connector-proof/www-canary-guard-private.txt
+The private operator copy of these instructions includes the expression at end.
+Action: Block. Order before applicable Skip rules. Deploy this rule.
+It combines exact path/method containment AND the 15 current emergency IP blocks
+with their existing verified-discovery/Bing bypass. Do not substitute the smaller
+path-only illustration from the approval document. No log/delete/schema changes.
+
+2. RULES -> OVERVIEW -> CREATE RULE -> RESPONSE HEADER TRANSFORM RULE
+Name: K4 www native canary protection 2026-12-09
+Expression:
+  (http.host eq "www.k4studios.com") and
+  (http.request.uri.path eq "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp")
+Actions, both SET STATIC (not Add):
+  X-Robots-Tag = noai, noimageai
+  X-Content-Type-Options = nosniff
+Order after any other response rule that could change these headers; deploy.
+Do NOT add noindex or noimageindex to this public production image.
+Do not change Cache-Control for successful responses in this rule.
+
+3. RULES -> OVERVIEW -> CREATE RULE -> RESPONSE HEADER TRANSFORM RULE
+Name: K4 www native canary error policy 2026-12-09
+Expression:
+  (http.host eq "www.k4studios.com") and
+  starts_with(http.request.uri.path, "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp") and
+  (http.response.code ge 400)
+Action SET STATIC:
+  Cache-Control = no-store
+Order last among matching response-header rules; deploy.
+This is the explicitly approved error-only short-TTL exception. Successful image
+responses retain public, max-age=86400, must-revalidate. If the dashboard rejects
+the response-status field, STOP before the exclusion and send Hank the error.
+Do not apply no-store to every successful image as a workaround.
+This response-header operation sets browser policy; it does not alone disable
+earlier CDN caching. Native error bypass is a separate test condition.
+
+4. RULES -> CACHE RULES -> CREATE RULE
+Name: K4 www native canary cache 2026-12-09
+Expression:
+  (http.host eq "www.k4studios.com") and
+  (http.request.uri.path eq "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp")
+Cache eligibility: Eligible for cache.
+Edge TTL: Use cache-control header if present, bypass cache if not.
+Browser TTL: Respect origin / existing response headers.
+Serve stale content while updating: Disabled.
+Do not force a fixed Edge/Browser TTL, add stale extensions, ignore the query
+string, use a custom cache key or enable cache-everything for a larger path.
+Place last among matching Cache Rules, as with the accepted pilot cache rule.
+Deploy. Existing Worker routing remains in place throughout this preparation.
+
+5. RULES -> CLOUD CONNECTOR -> ADD RULE
+Name: K4 www single-image native canary 2026-12-09
+Provider: Cloudflare R2
+Bucket: k4-native-delivery-pilot-20261209 (reuse existing verified bucket)
+Custom domain: native-origin-pilot.k4studios.com
+Expression:
+  (http.host eq "www.k4studios.com") and
+  (http.request.uri.path eq "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp") and
+  (http.request.method in {"GET" "HEAD"})
+Preserve URI path and query. Deploy; do not replace the isolated pilot rule.
+Do not change DNS, public-development URL, or private k4-images bucket access.
+Tell Hank: steps 1-5 deployed, guard accepted, error-status rule accepted,
+original Worker routes intact, and the exclusion has NOT been created.
+
+PAUSE HERE FOR BASELINE + TRACE READINESS
+Hank has a persisted 20-request budget, including before/after timing, Worker
+controls, protocol/browser/guard checks and rollback verification. No manual
+image probes in parallel. Hank verifies baseline and the original eight routes,
+refreshes/checks the guard snapshot, connects the filtered provider trace and
+observes a known unaffected image Worker control BEFORE giving the readiness
+signal. Readiness expires after 75 seconds; if it expires, do not create a route.
+
+6. ONLY AFTER HANK SAYS TRACE_READY: ZONE -> WORKERS ROUTES -> ADD ROUTE
+(Some dashboard versions expose the zone's route list under Workers & Pages.)
+Route pattern, including the final asterisk:
+  www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp*
+Worker / Script: None (no script), not k4-image-proxy.
+Save. Tell Hank immediately that it is active.
+Do NOT edit/delete these existing routes:
+  k4studios.com/img/*          -> k4-image-proxy
+  www.k4studios.com/img/*      -> k4-image-proxy
+Do not use a broader artwork or /img/* exclusion. If None is not available,
+stop and report that; do not attach a new Worker.
+
+7. HANK RUNS THE BOUNDED TEST AND RESTORES ROUTING IMMEDIATELY
+The local harness detects only the exact no-script pattern and automatically
+deletes that one exclusion in its finally block whether assertions pass or fail.
+The eight original route IDs/patterns/scripts are checked against the snapshot.
+No other route is changed. After removal Hank verifies target GET/HEAD through
+the original image Worker and deletes the filtered trace session.
+
+MANUAL ROLLBACK IF HANK OR THE HARNESS IS UNAVAILABLE
+Delete ONLY this temporary no-script route FIRST:
+  www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp*
+Confirm the original www.k4studios.com/img/* -> k4-image-proxy remains present.
+Do this immediately on failure and no later than ten minutes after activation.
+Do not remove the broad original route. The saved original route IDs are:
+  apex: c47935d256214f5e8e84d0bbc4b30a78
+  www:  9b6d48abf49f4c6fbdd8084384426a03
+
+8. AFTER HANK CONFIRMS ORIGINAL_ROUTING_RESTORED
+Disable/delete only the five temporary rules from steps 1-5 (Connector, cache,
+error header, protection header, guard). Preserve all pre-existing rules.
+Do not delete pilot objects or change source-bucket protection.
+Tell Hank when those five temporary rules are removed/disabled.
+
+PERFORMANCE AND REQUEST ACCOUNTING
+4 baseline requests: fresh-query first GET and repeat GET, existing-URL GET/HEAD.
+2 unaffected image Worker controls, one before and one after native checks.
+10 native requests/reservations: first/repeat fresh-query GET, existing GET/repeat,
+HEAD, conditional 304, bare path GET, and worst-case three browser image visits.
+2 invalid suffix/method guard probes. 2 rollback GET/HEAD checks.
+Total upper bound: 4+2+10+2+2 = 20 public image requests. Persisted across retries.
+Actual browser cache hits reduce wire requests; unused reservations are not spent
+on extra probes. No automatic test retries. Separate control-plane API operations
+are recorded separately; they are not browsing function calls.
+TTFB is measured from request start to response headers; total includes reading
+the image body. Separate keep-alive transport pairs before/after compare a fresh
+client connection with a reused connection. Record actual cache headers and POP.
+A unique query can make the native CDN request cold, but does NOT make the old
+Worker's private image-body cache cold. That cache keys by asset hash, not public
+query. Therefore report first-connection vs warm-connection timings separately
+from CDN MISS/HIT and private image-cache HIT/MISS. Do not claim a cold R2-read
+baseline unless the Worker actually reports MISS. No broad purge is proposed.
+One pair is a bounded directional comparison, not a percentile benchmark.
+
+PASS AND NEXT STEP
+Exact same public URL/bytes/dimensions/MIME; public indexing + AI opt-outs;
+24-hour success policy with honest Age/Date; HEAD/304/browser reuse; guard403s;
+healthy provider trace observes both known controls and zero canary invocations;
+original routing verified restored. Results include before/after TTFB and total.
+On success proceed directly to permanent public alias inventory/preparation and
+a rollback-ready cutover diff. Permanent routing uses a shared public namespace,
+not permanent per-image Worker exclusions or readiness exceptions. Private and
+restricted assets/Expeditions remain separate; ordinary replacements retain old
+published bytes until prepared/verified aliases are ready and targeted purge runs.
+No full production cutover is authorized by this single-image canary.
+
+Sources for dashboard operations:
+https://developers.cloudflare.com/rules/cloud-connector/create-dashboard/
+https://developers.cloudflare.com/rules/transform/response-header-modification/create-dashboard/
+https://developers.cloudflare.com/cache/how-to/cache-rules/settings/
+https://developers.cloudflare.com/workers/configuration/routing/routes/

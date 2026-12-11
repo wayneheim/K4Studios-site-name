@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-09T18:59:15.693Z",
+  "zonePlan": "Free Website",
+  "workerBillingPlan": "Free planning baseline confirmed by Wayne; not independently verified through billing API",
+  "cacheRuleReads": "Not attempted; missing permission respected",
+  "workerRoutes": [
+    {
+      "pattern": "k4studios.com/img/*",
+      "script": "k4-image-proxy"
+    },
+    {
+      "pattern": "www.k4studios.com/img/*",
+      "script": "k4-image-proxy"
+    },
+    {
+      "pattern": "edge.k4studios.com/__k4track/event*",
+      "script": "k4-analytics"
+    },
+    {
+      "pattern": "edge.k4studios.com/edge-event*",
+      "script": "k4-analytics"
+    },
+    {
+      "pattern": "edge.k4studios.com/__k4stats*",
+      "script": "k4-analytics"
+    },
+    {
+      "pattern": "edge.k4studios.com/_state*",
+      "script": "k4-analytics"
+    },
+    {
+      "pattern": "edge.k4studios.com/__k4e*",
+      "script": "k4-analytics"
+    },
+    {
+      "pattern": "edge.k4studios.com/track*",
+      "script": "k4-analytics"
+    }
+  ],
+  "publicDomains": {
+    "domains": []
+  },
+  "managedDomain": {
+    "enabled": false,
+    "bucketId": "38b0f2f7c2d64c91840f64262444a342",
+    "domain": "pub-38b0f2f7c2d64c91840f64262444a342.r2.dev"
+  },
+  "planConfirmation": {
+    "plan": "Free",
+    "source": "Wayne confirmed the Cloudflare account is Free in this conversation",
+    "recordedAt": "2026-12-09T20:28:04.515Z",
+    "providerBillingSubscriptionRead": "Previously unavailable; no new subscription API read performed"
+  }
+}

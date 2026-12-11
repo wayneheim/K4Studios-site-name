@@ -424,12 +424,12 @@ function editionRestorationStatements(db, allocations, now) {
     statements.push(db.prepare(`
       UPDATE edition_inventory
       SET ${counter} = MAX(0, ${counter} - ?), updated_at = ?
-      WHERE inventory_key = ?
-    `).bind(quantity, now, allocation.inventory_key));
+      WHERE inventory_key = ? AND EXISTS (SELECT 1 FROM edition_allocations WHERE id = ? AND status = ?)
+    `).bind(quantity, now, allocation.inventory_key, allocation.id, allocation.status));
     statements.push(db.prepare(`
       UPDATE edition_allocations
       SET status = 'released', updated_at = ?
-      WHERE id = ? AND status = ?
+      WHERE id = ? AND status = ? AND changes() = 1
     `).bind(now, allocation.id, allocation.status));
   }
   return statements;

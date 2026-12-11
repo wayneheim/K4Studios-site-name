@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-10",
+  "status": "Production published and verified. Ordinary Cloudflare HTML/XML cache purge remains pending owner permissions.",
+  "productionDeployed": false,
+  "htmlCachePurged": false,
+  "implementation": {
+    "galleries": [
+      {
+        "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+        "all": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all",
+        "works": 30,
+        "sourceTheme": "na-narrative-color-images",
+        "idsInChapterOrder": [
+          "i-SDjNXTK",
+          "i-KSjhpnn",
+          "i-JVgpDGC",
+          "i-CDWDNGQ",
+          "i-BxK562q",
+          "i-Vhv8w9H",
+          "i-Qz68CtR",
+          "i-5j2Knmb",
+          "i-jRxNbgX",
+          "i-nCx27XD",
+          "i-FkPcsBV",
+          "i-WXNSQzk",
+          "i-5LbHbKg",
+          "i-bFKhSX6",
+          "i-RCdV4qG",
+          "i-cKQWBTh",
+          "i-rkvTsCG",
+          "i-GTRWHk8",
+          "i-CGgQbpL",
+          "i-gdmkLfh",
+          "i-RSJ5xX8",
+          "i-4kjL5dN",
+          "i-ckkf2x2",
+          "i-Ns73cwK",
+          "i-6NQ6hQZ",
+          "i-dzbLJ9N",
+          "i-jWFcDHr",
+          "i-h679dhn",
+          "i-7hD9CCh",
+          "i-rRdrQBg"
+        ],
+        "favorites": 5
+      },
+      {
+        "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+        "all": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White/all",
+        "works": 15,
+        "sourceTheme": "na-narrative-b-w-images",
+        "idsInChapterOrder": [
+          "i-7vSccct",
+          "i-tMGHpqv",
+          "i-m3DqTjX",
+          "i-phBP9Mt",
+          "i-8NsWqJQ",
+          "i-nZbDC9C",
+          "i-KG7ZwXT",
+          "i-6vszqTK",
+          "i-BJWt4zd",
+          "i-5xcvjQJ",
+          "i-stm5tCK",
+          "i-rR76nKr",
+          "i-7zpT5Hs",
+          "i-tfZTHXq",
+          "i-FJWqP6b"
+        ],
+        "favorites": 5
+      }
+    ],
+    "parentLanding": {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+      "decision": "Expanded existing parent to four galleries",
+      "title": "Native American Fine Art Photography | Painterly Portraits by Wayne Heim",
+      "copy": "Latest copy-tune packet applied with eight sections and seven story subheads. Twelve FAQs per Wayne; original nine retained. All four tombstones unchanged.",
+      "metadata": "Exact supplied description in meta, Open Graph, Twitter, and JSON-LD.",
+      "featuredDoors": "Removed at Wayne's review: this section has no curated themes yet. No replacement theme widget was added."
+    },
+    "template": "Existing Native American .mjs, prerendered index and chapter routes, GalleryShellCore and ChapterGalleryBase; shared CommercialCollectionAllPage browser.",
+    "controls": {
+      "favorites": "Wayne’s Favorites retained as the label; five rated-five works in each gallery. Final theme button, including when later curation adds themes.",
+      "blankSlots": "Remaining cells in the normal responsive button row are blank, noninteractive, aria-hidden: five on desktop, three on tablet, one on mobile.",
+      "curatedThemesAdded": 0,
+      "descriptions": "Real DOM tooltip text, referenced with aria-describedby.",
+      "oim": "Bottom-row badge, label, and live count. Color has 6 marked works; B/W currently has 0 and retains a working zero-count toggle. No classification was invented.",
+      "stacking": "OIM, Favorites, orientation, editions, and title search; Clear all restores collection."
+    },
+    "navigation": "Both siteNav registries now expose Portraits Color/B/W and Narratives Color/B/W. Native American and Western Narrative tombstones point to real gallery entrances; Explore Other Collections uses the new /all#collection-browser URLs.",
+    "compatibility": "301 in the existing Edge router for legacy gallery entrance theme URLs and Native American Portrait theme aliases, including saved /all/themes aliases. Attribution parameters survive; theme/view are removed. No new function or request-time lookup.",
+    "westernGuestTheme": "Native Americans theme remains in Western Narratives Color with the same 30 works and order. ThemeBlock links to the Western /all selection; tooltip description and a real DOM link point onward to the full Native American Narratives color collection.",
+    "canonicalPolicy": "All 45 narrative image IDs use the new Native American narrative chapter as canonical, even if also present in NA Portraits or Western Narratives. Guest chapter URLs remain accessible with the same canonical product family. Merchant feed, canonical route map, initial HTML/schema, normalized links, and sitemap generators agree.",
+    "sitemap": "New gallery and /all doors occur once in sitemap.xml. The 45 chapter canonicals occur once in product-sitemap.xml, and once in their owning image sitemap. Guest image entries are suppressed in current and legacy supplemental image sitemaps.",
+    "doorways": "Existing Western narrative sections retain their broader Western collection CTAs; Native American portrait sections retain their portrait CTAs. No Native American narrative-specific doorway full-collection theme URL was found. Same-ID artwork links normalize to their new canonical chapters; no doorway source selection was removed."
+  },
+  "cache": {
+    "htmlPolicy": "public, max-age=86400, must-revalidate",
+    "scope": "Native American parent and both new narrative galleries, /all, saved theme views, and artwork chapters, through explicit public/_headers rules.",
+    "staleBehavior": "No stale-while-revalidate or stale-if-error was added. Expired HTML revalidates; physical CDN files remain the serving source, with no SSR fallback.",
+    "failureBehavior": "No request-time external API dependency or dynamic regeneration. Existing CDN delivery/error behavior applies.",
+    "freshness": "Source gallery or copy edits require build and publish. After publishing, affected CDN HTML needs the standing cache purge. A previously loaded browser copy can remain for up to the configured 24 hours; purging the CDN cannot evict a browser cache.",
+    "documentation": [
+      "https://docs.netlify.com/manage/routing/headers/",
+      "https://www.netlify.com/knowledge-base/how-to-configure-netlifytoml-redirects-headers-and-env-vars/"
+    ]
+  },
+  "validation": {
+    "build": {
+      "status": "passed",
+      "stages": 28,
+      "expectedStages": 28,
+      "seconds": 159.26084960000003
+    },
+    "unitAndCatalogTests": 42,
+    "existingBrowserControlTests": 9,
+    "browser": {
+      "checkedAt": "2026-12-10T23:58:07.185Z",
+      "status": "passed",
+      "origin": "local physical dist HTML",
+      "checks": [
+        {
+          "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+          "works": 30,
+          "favorites": 5,
+          "oimWithFavorites": 1,
+          "photosDecoded": 2,
+          "chapterNext": "i-KSjhpnn",
+          "legacyRedirect": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all",
+          "mobileOverflow": false
+        },
+        {
+          "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+          "works": 15,
+          "favorites": 5,
+          "oimWithFavorites": 0,
+          "photosDecoded": 2,
+          "chapterNext": "i-tMGHpqv",
+          "legacyRedirect": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White/all",
+          "mobileOverflow": false
+        }
+      ],
+      "landing": {
+        "fourGalleryLinks": true,
+        "featuredDoors": 2,
+        "verbatimCopy": true,
+        "descriptionAllLayers": true
+      },
+      "canonicalChapters": 45,
+      "netlifyFunctionRequests": [],
+      "browserErrors": [],
+      "screenshots": [
+        "black-white-browser.png",
+        "black-white-mobile-browser.png",
+        "color-browser.png",
+        "color-mobile-browser.png",
+        "landing-desktop.png",
+        "landing-mobile.png"
+      ]
+    },
+    "ssrPaths": [
+      "/admin/GalleryDataSwapper",
+      "/admin/gallerydataswapper",
+      "/admin/print/certificate/:certificateId",
+      "/admin/print/certificate/:certificateid",
+      "/api/cart/quote"
+    ],
+    "guestAndOwnerChapterCanonicalsChecked": 109,
+    "finalBuild": {
+      "status": "passed",
+      "completedStages": 28,
+      "expectedStages": 28,
+      "seconds": 165.4402542
+    },
+    "finalArtifactAudit": "docs/native-narratives-final-build-2026-12-10.json"
+  },
+  "release": {
+    "pending": [
+      "Owner purge of affected ordinary Cloudflare HTML, legacy theme-query responses, and sitemap XML cache entries."
+    ],
+    "preparedPurgeUrls": "docs/native-american-narratives-cache-urls-2026-12-10.json",
+    "purgeNote": "Prepared core affected HTML, including guest chapters and saved theme views. Shared navbar changes appear across the site; include any additional retained HTML pages in release cache handling. No purge performed.",
+    "productionDeployed": true,
+    "deploymentId": "6b1b524988294e1b8a5bd415",
+    "productionReport": "docs/native-narratives-production-release-2026-12-10.json"
+  },
+  "closingServingInventory": {
+    "newPublicServing": "Physical build-time HTML and existing static browser assets; 0 new Netlify Functions calls per visit, V visits/day × 0 = 0/day.",
+    "netlify": {
+      "functions": {
+        "newBrowsingPerDay": 0,
+        "newTransactionsPerDay": 0
+      },
+      "edge": "Existing /Galleries/* Edge router still handles gallery requests. No new Edge function, match rule, scheduled job, API lookup, or SSR render was added."
+    },
+    "cloudflare": {
+      "newHtmlWorkerInvocationsPerDay": 0,
+      "newTransactionsPerDay": 0,
+      "newScheduledExecutionsPerDay": 0,
+      "note": "Existing image delivery and analytics remain in place; their request totals are not represented as zero or blended with Netlify."
+    },
+    "remainingSSR": [
+      {
+        "lane": "Admin — one standing live-data exception",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cachePolicy": "Existing live-data behavior; Data Swapper no-cache, certificate route has no explicit source cache override. Save/write endpoints remain live.",
+        "expectedInvocationsPerDay": "Wayne-only, on demand. Latest recorded partial 24h sample observed 0 admin markers; this is not a complete current daily measurement or a hard daily cap.",
+        "measurement": {
+          "source": "docs/narrative-grid-production-release-2026-12-10.json",
+          "checkedAt": "2026-12-08T16:56:51.528Z",
+          "observedMarkers": 0,
+          "functionsChecked": 29,
+          "limitation": "SSR log pagination limited to five pages; not remeasured for this local implementation."
+        }
+      },
+      {
+        "lane": "Existing transaction compatibility endpoint",
+        "routes": [
+          "/api/cart/quote"
+        ],
+        "cachePolicy": "no-store",
+        "expectedInvocationsPerDay": "0 from active checkout, which uses the existing Cloudflare commerce worker. Direct requests invoke this endpoint once each; direct daily volume was not measured."
+      }
+    ]
+  },
+  "reviewUpdate": {
+    "status": "Production published and verified. Ordinary Cloudflare HTML/XML cache purge remains pending owner permissions.",
+    "nativeGalleryToggles": "Both siteNav registries define portrait and narrative toggleGroup pairs with C/B labels. GalleryToggleButton derives its two links automatically from the current path and those settings.",
+    "breadcrumbs": "All four gallery entrances use the existing linked breadcrumb styling and pointer/hover handling. Native A. stays short; full parent name remains available to assistive technology. Portrait /all labels also shortened.",
+    "checks": "Four Native American galleries: two C/B circles each, active marker, correct companion navigation, and three working breadcrumb links. Actual parent-link click passed. Western Narrative C/B and mobile Native American C/B passed. Native American landing has no Featured Themes block.",
+    "needsRebuildBeforeDeploy": false
+  }
+}

@@ -7,7 +7,7 @@
  */
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import GalleryHeader from "@/components/Gallery-LandingHeader.jsx";
-import GalleryInfo from "@/components/GalleryInfo.jsx";
+import GalleryInfo, { pickGalleryIntroImages } from "@/components/GalleryInfo.jsx";
 import Footer from "@/components/Footer.astro";
 import { getImagePageSeoMeta } from "@/utils/imagePageSeoMeta";
 import "@/styles/gallery-shell-core.css";
@@ -225,7 +225,7 @@ const imageStructuredData = currentImage
       type: "gallery",
       data: {
         title: fixMojibake(usedEntranceData.title),
-        description: fixMojibake(usedEntranceData.description) || fixMojibake(usedEntranceData.subtitle),
+        description: fixMojibake(usedEntranceData.schemaDescription || usedEntranceData.description) || fixMojibake(usedEntranceData.subtitle),
         url: galleryAbsUrl,
         genre: usedEntranceData.genre,
         schemaAbout: usedEntranceData.schemaAbout,
@@ -440,8 +440,9 @@ const meta = {
         {usedEntranceData.subtitle && (
           <h2 class="gallery-landing-subtitle">{fixMojibake(usedEntranceData.subtitle)}</h2>
         )}
-        <GalleryInfo 
+        <GalleryInfo
           client:load
+          introImages={pickGalleryIntroImages(allImages)}
           galleryKey={galleryPath}
           entranceData={{
             ...usedEntranceData,

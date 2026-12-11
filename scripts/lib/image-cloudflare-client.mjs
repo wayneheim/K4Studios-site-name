@@ -6,43 +6,45 @@ const exec = promisify(execFile);
 const ACCOUNT = "c5ae1f4fcace74d8a47cae50fc60a198";
 let refreshing;
 
-export function createImageCloudflareClient(root) {
+export function createImageCloudflareClient(root, {apiToken} = {}) {
   const authFile = path.join(
-    process.env.APPDATA,
+    process.env.APPDATA || '',
     "xdg.config/.wrangler/config/default.toml",
   );
-  const token = () =>
+  const token = () => apiToken ||
     fs
       .readFileSync(authFile, "utf8")
       .match(/^oauth_token\s*=\s*"([^"]+)"/m)?.[1];
   async function refresh() {
-    if (!refreshing)
+    if (!refreshing) {
+      const refreshEnv={...process.env};delete refreshEnv.CLOUDFLARE_API_TOKEN;
       refreshing = exec(
         process.execPath,
         [path.join(root, "node_modules/wrangler/bin/wrangler.js"), "whoami"],
         {
           cwd: root,
-          env: { ...process.env, CLOUDFLARE_API_TOKEN: "" },
+          env: refreshEnv,
           windowsHide: true,
           timeout: 60000,
         },
       ).finally(() => {
         refreshing = null;
       });
+    }
     await refreshing;
   }
-  async function request(suffix, options = {}) {
+  async function request(suffix, options = {}, scope = `accounts/${ACCOUNT}`) {
     let refreshed = false;
     for (let attempt = 0; attempt < 4; attempt++) {
       const r = await fetch(
-        `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT}/${suffix}`,
+        `https://api.cloudflare.com/client/v4/${scope ? scope+'/' : ''}${suffix}`,
         {
           ...options,
           headers: { Authorization: `Bearer ${token()}`, ...options.headers },
           signal: AbortSignal.timeout(45000),
         },
       );
-      if (r.status === 401 && !refreshed) {
+      if (r.status === 401 && !refreshed && !apiToken) {
         await r.body?.cancel();
         await refresh();
         refreshed = true;
@@ -153,5 +155,13 @@ export function createImageCloudflareClient(root) {
       },
     };
   }
-  return { request, json, objects };
+  const zoneRequest=(zone,suffix,options={})=>{
+    if(!/^[a-f0-9]{32}$/.test(zone))throw Error('Invalid zone');
+    return request(suffix,options,`zones/${zone}`);
+  };
+  const graphql=async query=>{
+    const r=await request('graphql',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query})},'');
+    return r.json();
+  };
+  return { request, json, objects, zoneRequest, graphql };
 }

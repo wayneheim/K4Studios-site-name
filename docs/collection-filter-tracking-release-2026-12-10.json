@@ -1,0 +1,860 @@
+{
+  "checkedAt": "2026-12-11T02:28:24.195Z",
+  "status": "Published, ordinary URLs refreshed and live checks passed",
+  "deployment": {
+    "checkedAt": "2026-12-11T02:24:33.474Z",
+    "id": "6b1b5e0781d5f67f0f9334f4",
+    "state": "ready",
+    "publishedAt": "2026-12-11T02:22:05.509Z",
+    "url": "https://www.k4studios.com",
+    "deployUrl": "https://6b1b5e0781d5f67f0f9334f4--k4studios.netlify.app",
+    "title": "Collection filter usage tracking and stats integration"
+  },
+  "worker": {
+    "name": "k4-analytics",
+    "version": "10b1a1db-20c6-48cb-b1e9-820a0de2ffb6",
+    "config": "wrangler.analytics.toml",
+    "savedWranglerOAuth": true,
+    "imageProxyDeployed": false
+  },
+  "approval": {
+    "status": "Approved by Wayne: approve, following the stated impact and explicit site/Worker deployment question",
+    "routes": [
+      "Existing POST https://edge.k4studios.com/__k4e",
+      "Existing authenticated GET /__k4stats-v3",
+      "Existing authenticated POST /__k4stats-v3/update"
+    ],
+    "publicPages": "All 55 gallery /all routes remain physical build-time HTML with zero added Netlify calls.",
+    "tracking": "At most one simple POST per committed control action. No initial-load, restore, hover, per-keystroke, polling or scheduled events. No raw title search text.",
+    "cachePolicy": "Existing uncached collector writes retained. No public HTML/data cache changes. A failed analytics request is not retried and never blocks filtering. Admin stats retain their existing private no-store live-data policy.",
+    "dailyInvocationExample": {
+      "netlifyBrowsing": "1000 visits/day * 0 additional Netlify calls = 0/day",
+      "cloudflareBrowsing": "1000 visits/day * 10% filter use * 8 committed actions = 800 additional Cloudflare POSTs/day. Simple text/plain POSTs avoid additional CORS preflight requests. This is a planning scenario, not a hard daily cap.",
+      "netlifyTransactions": "0 added/day",
+      "cloudflareTransactions": "0 added/day",
+      "admin": "Existing Wayne-only stats requests and explicit update flow retained; one cell adds no request endpoint or timer."
+    },
+    "freshness": "Tracking starts once the site hooks and collector update are published and loaded. V3 cell reflects the existing compact rollup snapshot until Wayne explicitly uses Update with new rows. Historical untracked actions cannot be recovered.",
+    "storagePlan": "Bounded versioned collection selection metadata in existing raw event fields and new dimension labels in existing V3 compact tables; no new column or table.",
+    "staticAlternative": "Static files can serve the controls and initial counts, but cannot record visitor actions or aggregate events that occurred after the build.",
+    "approvalSource": "AGENTS.md stop-and-ask gate for direct public function calls: No statement, no approval, no build.",
+    "approval": "User approved implementation and deployment on this basis in this conversation."
+  },
+  "behavior": {
+    "event": "collection_control",
+    "actions": [
+      "favorites",
+      "clear",
+      "theme",
+      "oim",
+      "orientation",
+      "series",
+      "search_submit",
+      "search_clear",
+      "jump_submit"
+    ],
+    "oncePerCommittedAction": true,
+    "noInitialRestoreHoverOrKeystrokeEvents": true,
+    "fullFilterStateAndResultCount": true,
+    "searchPrivacy": "No raw title search text; query/hash also stripped from referrer fields for these events.",
+    "rapidDistinctActions": "Unique IDs and existing session order preserved; no burst suppression of distinct filter actions.",
+    "transport": "One simple text/plain POST to existing collector; real cross-origin browser test confirmed no OPTIONS preflight.",
+    "failures": "No retry; never blocks filtering.",
+    "storage": "Versioned bounded collection selection target in existing raw_events fields. Existing V3 daily dimensions; no new table or column."
+  },
+  "stats": {
+    "cell": "Collection Filters",
+    "liveCellConfirmedByWayne": true,
+    "userConfirmation": "The cell is visible",
+    "total": "Recorded uses, not unique visitors",
+    "breakdowns": [
+      "Control",
+      "Themes selected",
+      "Series selected",
+      "Galleries"
+    ],
+    "freshness": "Uses the existing Update with new rows flow and selected date window. Historical untracked actions cannot be recovered.",
+    "exclusions": "Existing owner/test, bot, proxy and core-market exclusions retained."
+  },
+  "verification": {
+    "automatedTests": 67,
+    "built": {
+      "checkedAt": "2026-12-11T02:19:26.731Z",
+      "origin": "http://127.0.0.1:4331",
+      "label": "built-final",
+      "galleries": [
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Sunsets",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Canada-Western",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/The-Faroe-Islands",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Sunsets",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Portraits/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Portraits/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Portraits/Reenactors",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Transportation/Boats",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Transportation/Cars",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Transportation/Military",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Transportation/Planes",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Transportation/Trains",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Architecture/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Miscellaneous/Pets",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Miscellaneous/Wildlife",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Other/K4-Select-Series/Engrained/Engrained-Series",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Other/Archive",
+          "events": 2,
+          "passed": true
+        }
+      ],
+      "productionAnalyticsWrites": 0,
+      "passed": true,
+      "actions": [
+        "favorites",
+        "clear",
+        "theme",
+        "oim",
+        "orientation",
+        "series",
+        "search_submit",
+        "search_clear",
+        "jump_submit"
+      ],
+      "controlRequests": 122,
+      "errors": []
+    },
+    "live": {
+      "checkedAt": "2026-12-11T02:26:00.443Z",
+      "origin": "https://www.k4studios.com",
+      "label": "live",
+      "galleries": [
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Sunsets",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Canada-Western",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/The-Faroe-Islands",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Sunsets",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Portraits/Color",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Portraits/Black-White",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Portraits/Reenactors",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Transportation/Boats",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Transportation/Cars",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Transportation/Military",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Transportation/Planes",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Transportation/Trains",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Architecture/Gallery",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Miscellaneous/Pets",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Galleries/Fine-Art-Photography/Miscellaneous/Wildlife",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Other/K4-Select-Series/Engrained/Engrained-Series",
+          "events": 2,
+          "passed": true
+        },
+        {
+          "path": "/Other/Archive",
+          "events": 2,
+          "passed": true
+        }
+      ],
+      "productionAnalyticsWrites": 0,
+      "queryEntries": [
+        {
+          "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all?theme=humor&view=grid",
+          "passed": true
+        },
+        {
+          "url": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all?theme=na-narrative-color-images&view=grid",
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "actions": [
+        "favorites",
+        "clear",
+        "theme",
+        "oim",
+        "orientation",
+        "series",
+        "search_submit",
+        "search_clear",
+        "jump_submit"
+      ],
+      "controlRequests": 124,
+      "errors": []
+    },
+    "photos": {
+      "checkedAt": "2026-12-11T02:26:01.726Z",
+      "origin": "https://www.k4studios.com",
+      "label": "filter-tracking-live",
+      "checks": [
+        "All 18 controls; Humor 50; Favorites 70 / OIM intersection 41; OIM 155 / Humor intersection 34; series 272 / 254 / 22; empty section removal; other filters survive ALL; one font; unboxed OIM; loose tracking",
+        "Real gallery photograph and OIM badge decode; desktop/mobile layout; black-and-white gallery also has the shared controls",
+        "Real Expedition thumbnail and lightbox photographs decode via their preserved SmugMug URLs"
+      ],
+      "errors": [],
+      "photoResponses": [
+        {
+          "url": "https://www.k4studios.com/img/i-CGgQbpL/s/the-wire-between-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "status": 200,
+          "type": "image/webp"
+        },
+        {
+          "url": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/2/LsM8RsHMh4tkjqBktJRgxPSwtrkTZv92m8HXCJZh5/M/_HF24220-Edit-Edit-M.jpg",
+          "status": 200,
+          "type": "image/jpeg"
+        },
+        {
+          "url": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fBk56hh/1/NSCV2mqSrgBqs69HnBdcc8GWcjZ7Zxx7XxSfTcRZJ/L/_HF21792-Edit-L.jpg",
+          "status": 200,
+          "type": "image/jpeg"
+        }
+      ],
+      "photograph": {
+        "src": "https://www.k4studios.com/img/i-CGgQbpL/s/the-wire-between-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "width": 250,
+        "height": 182
+      },
+      "expeditionThumbnail": {
+        "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/2/LsM8RsHMh4tkjqBktJRgxPSwtrkTZv92m8HXCJZh5/M/_HF24220-Edit-Edit-M.jpg",
+        "width": 333,
+        "height": 450
+      },
+      "expeditionLightbox": {
+        "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fBk56hh/1/NSCV2mqSrgBqs69HnBdcc8GWcjZ7Zxx7XxSfTcRZJ/L/_HF21792-Edit-L.jpg",
+        "width": 425,
+        "height": 600
+      },
+      "passed": true
+    },
+    "checkout": {
+      "origin": "https://www.k4studios.com",
+      "release": "6b1b5e0781d5f67f0f9334f4",
+      "chapterWebpDecoded": true,
+      "legacyQuoteOpensPayment": true,
+      "editionQuoteRequiresConfirm": true,
+      "receiptDisplaysAssignedNumber": true,
+      "quoteRequestsIntercepted": 2,
+      "orderRequests": 0,
+      "errors": []
+    },
+    "workerValidation": {
+      "checkedAt": "2026-12-11T02:08:53.717Z",
+      "workerVersion": "0a81d814-d84d-4d18-afe8-d7cc3fe7cbc9",
+      "databaseWritesRequested": 0,
+      "invalidEventStatus": 400,
+      "cors": "https://www.k4studios.com",
+      "statsCellPresent": "Protected; no local admin credential available",
+      "passed": true
+    },
+    "protectedLiveVerification": "Automated fallback-login attempt was rejected before execution, then removed. Wayne verified the live cell through the normal stats login.",
+    "syntheticProductionAnalyticsRows": 0
+  },
+  "build": {
+    "stages": 28,
+    "seconds": 164.5830987,
+    "log": "tmp/themes-production-20261210/tmp/filter-tracking-final-build.log"
+  },
+  "preservation": {
+    "baseline": "6b1b524988294e1b8a5bd415",
+    "copied": 4549,
+    "verifiedAgainstNetlify": true
+  },
+  "cache": {
+    "pageUrlsPurged": 928,
+    "batches": 31,
+    "report": "tmp/filter-tracking-page-purge.json",
+    "dedicatedDpapiCredential": true,
+    "credentialCopiedOrPublished": false,
+    "standardReleaseDataUrlsPurged": 17,
+    "cachePoliciesChanged": 0,
+    "queryValidation": "Only existing gallery /all theme=<slug> and view=grid parameters allowed. Protected endpoints, other origins, arbitrary queries, duplicates and traversal remain blocked; ValidateOnly reads no credential."
+  },
+  "servingInventory": {
+    "publicPages": "57 current collection routes and their saved theme HTML are physical build-time files. Collection tracking uses the existing Cloudflare collector. No Netlify functions added to browsing.",
+    "newFunctions": 0,
+    "newSchedules": 0,
+    "cachePolicyChanges": 0,
+    "addedNetlifyFunctionInvocationsPerDay": 0,
+    "addedCloudflareWorkerInvocationsPerDay": 0,
+    "remainingSSR": [
+      {
+        "lane": "Admin: single standing live-data exception",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cachePolicy": "Existing live-data tools; no shared cache added. Recorded Data Swapper no-cache; certificate route has no explicit source override. Live read/write endpoints preserved.",
+        "expectedInvocationsPerDay": "Wayne-only administrative use; latest recorded 24h accounting sample observed 0 admin markers across 29 functions. SSR pagination was capped, so this is not a complete daily invocation count or a configured cap.",
+        "measuredLaneAccounting": {
+          "checkedAt": "2026-12-08T16:56:51.528Z",
+          "window": {
+            "from": "2026-12-07T16:56:48.959Z",
+            "to": "2026-12-08T16:56:48.959Z"
+          },
+          "adminLaneObservedInvocations": 0,
+          "budgetMarkers": 3,
+          "providerReportLines": 396,
+          "functionsChecked": 29,
+          "managementLogPages": 33,
+          "issues": [
+            "ssr: limited to five log pages"
+          ],
+          "scope": "Existing Netlify function logs only. Administrative markers aggregated as one lane; raw logs, request identifiers and customer data are never persisted. Marker counts are measured observations, not a hard budget or a completeness claim for uninstrumented history. No functions invoked for this read."
+        }
+      },
+      {
+        "lane": "Existing transactional compatibility endpoint",
+        "route": "/api/cart/quote",
+        "cachePolicy": "no-store",
+        "expectedInvocationsPerDay": "0 from active checkout, which uses the existing Cloudflare commerce worker. Any direct request admitted to this endpoint would invoke it once; direct daily volume is not measured by this release."
+      }
+    ],
+    "inventoryNote": "Existing SSR routes and cache policies unchanged. Prior partial administrative accounting retained as evidence, not a current daily measurement. Public collection filtering uses physical HTML plus browser DOM operations.",
+    "ssrRouting": [
+      "/admin/GalleryDataSwapper",
+      "/admin/gallerydataswapper",
+      "/admin/print/certificate/:certificateId",
+      "/admin/print/certificate/:certificateid",
+      "/api/cart/quote"
+    ],
+    "netlify": {
+      "functions": 29,
+      "edgeFunctions": 3,
+      "newFunctions": 0,
+      "newSSR": 0,
+      "addedBrowsingInvocationsPerDay": 0,
+      "addedTransactionInvocationsPerDay": 0
+    },
+    "cloudflare": {
+      "workerDeployments": 1,
+      "newSchedules": 0,
+      "addedOngoingInvocationsPerDay": "One POST per committed filter action; example: 1000 visits * 10% filter usage * 8 actions = 800 Cloudflare browsing requests/day. No extra transaction requests. This is an example, not a hard cap.",
+      "existingExpeditionDelivery": "Saved live HTML/data and existing refresh remain active without site publish; SmugMug photos preserved and decoded in browser"
+    },
+    "newOrChangedCachePolicies": 0,
+    "newOrChangedSchedules": 0,
+    "adminMeasurement": "Prior Dec 8 partial 24h sample observed zero admin markers; not remeasured for this release and not a complete daily rate or hard cap."
+  }
+}

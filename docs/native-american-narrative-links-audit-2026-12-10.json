@@ -1,0 +1,81 @@
+{
+  "checkedAt": "2026-12-11T01:42:10.900Z",
+  "rows": [
+    {
+      "kind": "published",
+      "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+      "status": 200,
+      "links": [
+        {
+          "label": "ExplorePortraitsColor",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color"
+        },
+        {
+          "label": "ExplorePortraitsB/W",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White"
+        },
+        {
+          "label": "ExploreNarrative WorksColor",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color"
+        },
+        {
+          "label": "ExploreNarrative WorksB/W",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
+        }
+      ],
+      "storyLinks": [
+        {
+          "label": "Native American Narratives - Color",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color"
+        },
+        {
+          "label": "Native American Narratives - Black & White",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
+        }
+      ]
+    },
+    {
+      "kind": "public",
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+      "status": 200,
+      "cache": "HIT",
+      "links": [
+        {
+          "label": "ExplorePortraitsColor",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color"
+        },
+        {
+          "label": "ExplorePortraitsB/W",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White"
+        },
+        {
+          "label": "ExploreNarrative WorksColor",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color?theme=na-narrative-color-images&view=grid"
+        },
+        {
+          "label": "ExploreNarrative WorksB/W",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White?theme=na-narrative-b-w-images&view=grid"
+        }
+      ],
+      "storyLinks": []
+    }
+  ],
+  "destinations": [
+    {
+      "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+      "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+      "title": "Native American Narratives - Color | Painterly Fine Art Photography by Wayne Heim",
+      "h1": [
+        "Native American Narratives — Color | Painterly Fine Art Photography by Wayne Heim"
+      ]
+    },
+    {
+      "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+      "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+      "title": "Native American Narratives - Black & White | Painterly Fine Art Photography by Wayne Heim",
+      "h1": [
+        "Native American Narratives — Black & White | Painterly Fine Art Photography by Wayne Heim"
+      ]
+    }
+  ]
+}

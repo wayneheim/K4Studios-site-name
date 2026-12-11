@@ -1,6 +1,7 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const crypto = require('node:crypto');
+const imageImports = require('./image-import-state.cjs');
 
 class ImportWriteError extends Error {
   constructor(message, status = 500) {super(message); this.status = status;}
@@ -89,7 +90,9 @@ async function commitGalleryImport({root=process.cwd(), source, destination, bef
     } catch(error) {if(error.code!=='ENOENT')throw error;}
   }
   const reviewFile=path.join(root,'src/data/contentClassificationRegistry.json');
-  const release=await lockFiles([destination+'.import.lock',...(file?[file+'.lock']:[]),...(addedIds.length?[reviewFile+'.import.lock']:[])],io);
+  const pendingFile=path.join(root,imageImports.PENDING);
+  const logImports=addedIds.length>0&&imageImports.isPreparedGallery(posix(path.relative(root,destination)));
+  const release=await lockFiles([destination+'.import.lock',...(file?[file+'.lock']:[]),...(addedIds.length?[reviewFile+'.import.lock']:[]),...(logImports?[pendingFile+'.lock']:[])],io);
   try {
     if(await io.readFile(destination,'utf8')!==before)
       throw new ImportWriteError('The destination changed while importing. Reload it and try again; nothing was overwritten.',409);
@@ -114,6 +117,12 @@ async function commitGalleryImport({root=process.cwd(), source, destination, bef
       if(!reviews||!reviews.images||typeof reviews.images!=='object'||Array.isArray(reviews.images))throw new ImportWriteError('The content review registry is invalid. Import was not saved.',409);
     }
     const fromPath='/'+posix(path.relative(root,source)),toPath='/'+posix(path.relative(root,destination));
+    let pendingBefore=null,pendingAfter;
+    if(logImports){
+      try{pendingBefore=await io.readFile(pendingFile,'utf8');}catch(error){if(error.code!=='ENOENT')throw error;}
+      const log=await imageImports.readPending(root,io);
+      pendingAfter=JSON.stringify(imageImports.appendImports(log,{addedIds,source:fromPath,destination:toPath,now}),null,2)+'\n';
+    }
     for(const id of new Set(addedIds)){
       const from=reviews.images[`${id}:${fromPath}`],key=`${id}:${toPath}`;
       if(from&&['oim','scout'].includes(from.classification)&&!Object.hasOwn(reviews.images,key)){
@@ -124,6 +133,12 @@ async function commitGalleryImport({root=process.cwd(), source, destination, bef
     await replaceFile(destination,contents,io);
     saved.push({filename:destination,before,after:contents});
     try {
+      // A successful gallery import must always have a durable build entry.
+      // Keep it in the same rollback transaction as graduation/review metadata.
+      if(logImports){
+        await replaceFile(pendingFile,pendingAfter,io);
+        saved.push({filename:pendingFile,before:pendingBefore,after:pendingAfter});
+      }
       if(file&&newDates){
         const after=JSON.stringify(tracking,null,2)+'\n';await replaceFile(file,after,io);
         saved.push({filename:file,before:existing,after});
@@ -145,7 +160,7 @@ async function commitGalleryImport({root=process.cwd(), source, destination, bef
       if(failed)throw new ImportWriteError('The import could not finish saving its metadata or restore all files. Check the destination and graduation list before retrying.');
       throw new ImportWriteError('Import metadata could not be saved. The destination was restored; retry the import.');
     }
-    return {graduation:file?{path:posix(path.relative(root,file)),added:newDates,total:Object.keys(tracking).length}:null,reviewCopied};
+    return {graduation:file?{path:posix(path.relative(root,file)),added:newDates,total:Object.keys(tracking).length}:null,reviewCopied,imageImports:logImports?addedIds.length:0};
   } finally {await release();}
 }
 

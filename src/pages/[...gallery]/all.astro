@@ -127,7 +127,7 @@ const imageCount = galleryData.length;
 const basePath = galleryHref;
 const legacyEditionCatalog = buildEditionCatalog(galleryData, (image: any) =>
   resolveImageCommerce({ image, galleryPath: basePath })?.tiers || []);
-const useUnifiedCurrentTemplate = basePath.startsWith('/Galleries/Fine-Art-Photography/');
+const useUnifiedCurrentTemplate = true;
 const CommercialCollectionAllPage = useUnifiedCurrentTemplate
   ? (await import('@/components/all-pages/CommercialCollectionAllPage.astro')).default
   : null;
@@ -640,6 +640,7 @@ const pageMetaOverride = {
 ---
 
 {useUnifiedCurrentTemplate ? (<CommercialCollectionAllPage
+  activeThemeSlug={Astro.props.collectionTheme || ''}
   rawGalleryData={rawGalleryData}
   entranceData={entranceRecord}
   basePath={basePath}

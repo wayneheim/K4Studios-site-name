@@ -1,0 +1,110 @@
+{
+  "reviewDateLocal": "2026-12-09",
+  "status": "Source-backed inventory; nothing retired or reconfigured",
+  "localRunnerProcessCheck": "No active node.exe process matched preview-image-manager.mjs or wild-west-image-batch.mjs at the bounded process inspection",
+  "items": [
+    {
+      "name": "One-minute cloud image publisher pump",
+      "source": "cloudflare-worker/wrangler.image-cloud-test.toml:38; src/images/cloud/worker.js:56,106",
+      "meter": "Cloudflare Worker + R2, not Netlify or D1",
+      "dailyMath": "60 per hour x 24 hours = 1,440 configured scheduled invocations/day before queue/admin activity. When initialized/enabled and normal status publication completes, 2 status PUTs/tick x 1,440 = 2,880 R2 object writes/day, plus catalog, lease, queue and ledger work.",
+      "candidate": "Retire idle polling once jobs are dispatched at creation and recovery/backoff remains reliable",
+      "mustPreserve": "Durable pending work, lost-wakeup recovery, lease expiry, provider/storage deferral, quota reset handling, progress and authenticated retry. The consumer acknowledges failed deliveries and relies on durable pending plus future pumps; max_retries=0 makes a blind cron removal unsafe.",
+      "gate": "Prove event dispatch and work-dependent delayed/recovery behavior under failures; approve any new timer separately. No deletion of pending jobs or conversion ledgers. Deployment registration should be reconfirmed before removal; source cron is configured, prior metrics confirm scheduled-worker usage."
+    },
+    {
+      "name": "Cloud catalog refresh and idle status publication",
+      "source": "cloudflare-worker/src/images/cloud/worker.js:9,34,60",
+      "meter": "R2 operations, Cloudflare Worker subrequests and static CDN fetches",
+      "dailyMath": "300-second freshness check is called by work/pump, not an independent cron. With the minute pump, up to approximately 288 ordinary catalog refresh opportunities/day, plus failures/retries. Do not count these as 288 additional cron executions.",
+      "candidate": "Publish catalog/status on catalog changes and actual job transitions rather than on idle minute ticks",
+      "mustPreserve": "Live Image Manager status, new collection membership, current preparation scope and durable results",
+      "gate": "Prove jobs use current catalog without requiring an extra manual image-publish step; keep source-gallery checks in management"
+    },
+    {
+      "name": "Visitor-visible chapter acquisition",
+      "source": "src/utils/imageAcquisition.js; src/components/ChapterGalleryBase.jsx:1263; cloudflare-worker/src/images/acquisition.js; netlify.toml:25",
+      "meter": "Cloudflare image Worker and R2 registry/job reads/writes; existing Netlify external redirect, no new Netlify function",
+      "dailyMath": "One one-second visibility timer and at most one successful request per distinct qualifying image per document/module lifetime; no periodic heartbeat. Calls/day depend on actual chapter navigation, not all /all thumbnails.",
+      "candidate": "Disable browser POST /__k4img/view, readiness checks and acquire-job enrollment for permanent collections",
+      "mustPreserve": "Independent chapter/session visitor analytics, Graduation preparation and authenticated repair",
+      "gate": "Before retirement, prove admission and incident repair. Current acquisition requires a successfully loaded image, so it is not a reliable missing-image detector in the first place. Keep old-client handling explicit during rollout."
+    },
+    {
+      "name": "Per-image generation selection and registry reads in delivery",
+      "source": "cloudflare-worker/src/images/r2-delivery.js:27; k4-image-proxy.js:1309; src/utils/imageDelivery.js",
+      "meter": "Cloudflare Worker request + R2 registry read even on internal byte-cache hit",
+      "dailyMath": "Current R2 delivery performs a registry GET per eligible network image request. Browser-cache hits avoid that network path entirely; native delivery would remove the routine lookup on CDN misses too.",
+      "candidate": "Remove from the proven public S/M/L namespace after native cutover; resolve mappings during publication",
+      "mustPreserve": "Management registry, published/pending generations, revision/concurrency checks, private/restricted delivery and current image protection policies",
+      "gate": "Public aliases, formats and protections fully verified. Do not delete readiness/admission metadata simply because visitor routing no longer consults it."
+    },
+    {
+      "name": "Legacy SmugMug binary fallback / manifest lookup",
+      "source": "cloudflare-worker/k4-image-proxy.js:1399; src/images/r2-delivery.js; public/image-manifest.json",
+      "meter": "Image Worker, cached manifest fetch, SmugMug image request on applicable miss",
+      "dailyMath": "Traffic/cache dependent, no standalone timer. MANIFEST_CACHE_TTL is a cache lifetime, not a recurring execution schedule.",
+      "candidate": "Retire for the entire proven permanent public namespace after JPEG and historical alias compatibility is complete",
+      "mustPreserve": "Expedition SmugMug delivery/freshness, management source checks, image-page canonical/410 policy, restricted variants and any still-required social/legacy forms",
+      "gate": "Inventory all consumers; current all-ready WebP status does not prove ready legacy JPEG aliases. No permanent missing-object acquisition fallback in target delivery."
+    },
+    {
+      "name": "Image GET attribution / operational diagnostics",
+      "source": "cloudflare-worker/k4-image-proxy.js:1333,1380; queueImageProxyFetchLog; logArtView",
+      "meter": "D1 reads/writes and Worker CPU; not R2 byte transfer",
+      "dailyMath": "Conditional request-driven activity, not a timer. Need independent provider/query attribution rather than guessing one D1 write per image.",
+      "candidate": "Retire redundant success-byte attribution and obsolete migration diagnostics as native delivery bypasses the image Worker",
+      "mustPreserve": "Useful chapter/session behavior, external/direct image intelligence if still required, bot/security controls, commerce events and exact missing-derivative incidents",
+      "gate": "Document deliberate metric changes and their replacement/limitations. Do not recreate a logger Worker on every CDN hit. No historical record deletion."
+    },
+    {
+      "name": "Local Image Manager background runner",
+      "source": "scripts/preview-image-manager.mjs:315-316,196-224",
+      "meter": "Local ticks; optional cloud-runner adds Cloudflare Worker and R2 traffic, no Netlify",
+      "dailyMath": "Two-second local polling = 43,200 local ticks/day if left running. Optional --cloud-runner 30-second sync = 2,880 syncs/day, with at least 2 metadata PUTs/sync = 5,760 R2 writes/day plus >=2,880 stage Worker job-list calls/day, before pagination/job updates. Job heartbeat is 60/hour only while a job runs.",
+      "candidate": "Retire legacy --cloud-runner bridge when cloud execution is authoritative; local manual preparation utility can remain owner-driven",
+      "mustPreserve": "Local preparation fallback, progress, ownership arbitration and intentional manual operations",
+      "gate": "Confirm no queued work depends on it. Current bounded process check found no active local preview/batch runner. Do not mistake configured loops for measured current traffic."
+    },
+    {
+      "name": "Local publisher lease heartbeat",
+      "source": "scripts/lib/image-cloud-local-publisher.mjs:13-17",
+      "meter": "Cloudflare management Worker + R2 lease writes during an active local job",
+      "dailyMath": "60/hour x active hours; 1,440/day only if actively held for 24h, plus explicit assertions/sync. This is not an always-on independent cron.",
+      "candidate": "Retain while local/cloud writers share publication ownership; eliminate only if that concurrency arrangement is retired",
+      "mustPreserve": "Mutual exclusion, lease expiry, explicit release and protection against stale publishers"
+    },
+    {
+      "name": "Image Manager five-second UI refresh and quarterly reminder",
+      "source": "cloudflare-worker/src/analytics/images/renderer.js:165; images/route.js:18",
+      "meter": "Existing Cloudflare admin lane + R2; browser reminder calculation, no quarterly cloud cron",
+      "dailyMath": "Visible open dialog: 12 refreshes/minute = 720/hour, plus initial/focus requests. Ten minutes roughly 120 polls. Closed/hidden dialog skips polling. Three-month reminder is date arithmetic, not a scheduled execution.",
+      "candidate": "Retain necessary live admin behavior; it is not a migration-only service to remove for savings",
+      "mustPreserve": "Owner tools load current live data and repair/job progress. Admin functionality takes precedence over invocation savings."
+    },
+    {
+      "name": "Post-release whole-front-door image warmer",
+      "source": "package.json release:prebuilt and warm-cache:force; scripts/warm-image-cache.mjs",
+      "meter": "Image Worker today; native CDN/R2 origin reads after cutover; no Netlify image function",
+      "dailyMath": "No recurring six-hour job. Six hours is a throttle checked only when the script is invoked; --force bypasses it. Cost is requested URLs per invocation x actual releases/runs.",
+      "candidate": "Remove mandatory blanket warming if native prepared delivery makes it unnecessary; retain narrowly measured optional warm-up only with demonstrated value",
+      "mustPreserve": "Actual release data invalidation; do not conflate homepage/catalog JSON purges with image-byte blanket purging"
+    },
+    {
+      "name": "Expedition refresh, analytics timers, diagnostic retention",
+      "source": "cloudflare-worker/wrangler.expedition-refresh.toml:11; src/utils/analytics.ts; scripts/purge-d1-retention.ps1",
+      "meter": "Independent workstreams; Expedition cron is Cloudflare, not Netlify",
+      "dailyMath": "Expedition existing five-minute trigger = 12/hour x 24 = 288 configured executions/day. Not a permanent-image migration timer. Analytics event timers are separate; no new D1 maintenance schedule created.",
+      "candidate": "Keep out of permanent-image retirement scope",
+      "mustPreserve": "Expedition images appear without site publish; useful visitor/commerce analytics; approved diagnostic retention boundaries. Existing commented-out SERP cron in wrangler.toml is disabled source configuration, not an active execution to claim as saved."
+    }
+  ],
+  "releaseGates": [
+    "Native CDN/R2 delivery and actual Worker bypass proven, including historical JPEG/alias compatibility",
+    "Protection policies preserved outside removed Worker path",
+    "Admission, safe generation promotion and per-derivative authenticated repair verified",
+    "Reliable work dispatch, deferral and recovery shown before minute trigger removal",
+    "Separate approval for any production deploy, route change, new schedule or database change"
+  ],
+  "savingsCaveat": "Configured-count arithmetic and source-derived operation opportunities, not a current provider invoice. Overlapping request savings must not be counted twice."
+}

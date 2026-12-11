@@ -1,27 +1,51 @@
 import {IMAGE_PROFILE,IMAGE_SLOTS,imageAssetLocation} from '../profiles.js';import {currentImageReady} from '../acquisition.js';
 import {confirmedNominalDisplaySize} from '../display-dimensions.js';
+import {inspectPhysicalAssets} from '../physical-assets.js';
+import {publishNativeImage} from '../native-publisher.js';
 import {createOwnerApi,imageSources,displayUrl,SIZE_FIELDS} from './smugmug.js';import {reserveTransforms,read} from './ledger.js';import {reserveStorage} from './storage.js';
 export const sha256=async bytes=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(n=>n.toString(16).padStart(2,'0')).join('');
 const stream=bytes=>new Response(bytes).body;
 const jsonBytes=value=>new TextEncoder().encode(JSON.stringify(value));
-export async function prepareCloudImage(env,item,kind,policy,{api=createOwnerApi(env),fetcher=fetch,storage=reserveStorage,assertLease=async()=>{}}={}){
+export async function prepareCloudImage(env,item,kind,policy,{api=createOwnerApi(env),fetcher=fetch,storage=reserveStorage,reserve=reserveTransforms,assertLease=async()=>{},publish=publishNativeImage}={}){
+ if(item?.galleries?.some(g=>/^\/?Other\/Expeditions(?:\/|$)/i.test(g)))throw Error('Expedition images must remain on SmugMug');
  const bucket=env.IMAGE_REGISTRY,key='registry/'+item.id+'.json';let {object:previousObject,value:previous}=await read(bucket,key);
- if(kind==='acquire'&&currentImageReady(previous))return {state:'ready',changed:false};
+ const preparedKey='manager/native/prepared/'+item.id+'.json';
+ const revision=p=>p?.active?`${p.active.checksum}:${p.active.serial}`:null;
+ const promote=async(pointer,conversions)=>{
+  await publish(env,pointer,{assertLease});
+  await assertLease();await storage(env,jsonBytes(pointer).length);
+  const saved=await bucket.put(key,JSON.stringify(pointer),{onlyIf:previousObject?{etagMatches:previousObject.etag}:{etagDoesNotMatch:'*'},httpMetadata:{contentType:'application/json'}});
+  if(!saved)throw Error('Registry changed during preparation');
+  const verified=(await read(bucket,key)).value;
+  if(!currentImageReady(verified)||!IMAGE_SLOTS.every(slot=>verified.active.assets[slot].sha256===pointer.active.assets[slot].sha256))throw Error('R2 verification failed');
+  await bucket.put(preparedKey,JSON.stringify({state:'complete',revision:revision(pointer),completedAt:new Date().toISOString()}),{httpMetadata:{contentType:'application/json'}});
+  return {state:'ready',changed:true,conversions};
+ };
+ // A failed projection/purge must not discard a fully verified replacement
+ // or let the already-ready shortcut republish the old generation on retry.
+ const prepared=(await read(bucket,preparedKey)).value;
+ if(prepared?.state==='prepared'&&currentImageReady(prepared.pointer)&&prepared.pointer.imageId===item.id&&
+    [prepared.baseRevision,revision(prepared.pointer)].includes(revision(previous))&&
+    (await inspectPhysicalAssets(bucket,prepared.pointer)).complete){
+  const latest=(await api('/api/v2/image/'+item.id.slice(2),{_filter:'ImageKey,ArchivedMD5,Serial,LastUpdated'})).Response.Image;
+  if(latest.ArchivedMD5===prepared.pointer.source.checksum&&latest.Serial===prepared.pointer.source.serial)return promote(prepared.pointer,0);
+ }
+ const physical=previous?.active?await inspectPhysicalAssets(bucket,previous):null;
+ if(kind==='acquire'&&prepared?.state!=='prepared'&&currentImageReady(previous)&&physical.complete){await publish(env,previous,{assertLease});return {state:'ready',changed:false};}
  if(kind==='scan'&&!previous?.active)return {state:'skipped',changed:false};
  const {image,sources}=await imageSources(item.id,item.sizes,api),checksum=image.ArchivedMD5,serial=image.Serial;
- if(currentImageReady(previous)&&previous.source.checksum===checksum&&previous.source.serial===serial)return {state:'ready',changed:false};
+ const sameRevision=currentImageReady(previous)&&previous.source.checksum===checksum&&previous.source.serial===serial;
+ if(sameRevision&&physical.complete){await publish(env,previous,{assertLease});return {state:'ready',changed:false};}
  const urls=Object.fromEntries(IMAGE_SLOTS.map(slot=>[slot,sources[slot].Url]));urls.src=urls.xl;
  const source={checksum,serial,lastUpdated:image.LastUpdated,urls};
- // Invalidate known old pixels before byte preparation, so JPEG fallback uses
- // the current owner-derived URLs even if the conversion budget is exhausted.
- if(previous){await assertLease();const invalidated={...previous,source,updatedAt:new Date().toISOString()};
-  const saved=await bucket.put(key,JSON.stringify(invalidated),{onlyIf:{etagMatches:previousObject.etag},httpMetadata:{contentType:'application/json'}});if(!saved)throw Error('Registry changed during preparation');
-  ({object:previousObject,value:previous}=await read(bucket,key));
- }
+ // Keep the published source and generation together until all new bytes are
+ // verified. A failed replacement must leave the last working revision live.
  if(Object.values(sources).some(size=>size.Watermarked!==false))throw Error(Object.values(sources).some(size=>size.Watermarked===true)?'Source derivative is watermarked':'Watermark status unavailable');
- const reservation=await reserveTransforms(bucket,policy);if(!reservation.allowed)return {state:'deferred',reason:reservation.reason,retryAt:reservation.retryAt};
+ const reusable=sameRevision?physical.present:{};
+ const transformations=['s','m','l'].filter(slot=>!reusable[slot]).length;
+ const reservation=transformations?await reserve(bucket,policy,Date.now(),transformations):{allowed:true};if(!reservation.allowed)return {state:'deferred',reason:reservation.reason,retryAt:reservation.retryAt};
  const assets={};
- for(const slot of IMAGE_SLOTS){let size=sources[slot];
+ for(const slot of IMAGE_SLOTS){if(reusable[slot]){assets[slot]=reusable[slot];continue;}let size=sources[slot];
   const download=async()=>{
    let url=displayUrl(size.Url,item.id);
    for(let redirect=0;redirect<5;redirect++){
@@ -60,8 +84,6 @@ export async function prepareCloudImage(env,item,kind,policy,{api=createOwnerApi
  if(current.ArchivedMD5!==checksum||current.Serial!==serial)throw Error('Source changed during preparation');
  await assertLease();const pointer={imageId:item.id,source,active:{checksum,serial,profile:IMAGE_PROFILE,assets},galleries:item.galleries,updatedAt:new Date().toISOString()};
  if(!currentImageReady(pointer))throw Error('Incomplete generation');
- await storage(env,jsonBytes(pointer).length);const saved=await bucket.put(key,JSON.stringify(pointer),{onlyIf:previousObject?{etagMatches:previousObject.etag}:{etagDoesNotMatch:'*'},httpMetadata:{contentType:'application/json'}});
- if(!saved)throw Error('Registry changed during preparation');
- const verified=(await read(bucket,key)).value;if(!currentImageReady(verified)||!IMAGE_SLOTS.every(slot=>verified.active.assets[slot].sha256===assets[slot].sha256))throw Error('R2 verification failed');
- return {state:'ready',changed:true};
+ await bucket.put(preparedKey,JSON.stringify({state:'prepared',baseRevision:revision(previous),pointer,verifiedAt:new Date().toISOString()}),{httpMetadata:{contentType:'application/json'}});
+ return promote(pointer,transformations);
 }

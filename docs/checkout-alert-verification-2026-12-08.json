@@ -1,0 +1,73 @@
+{
+  "checkedAt": "2026-12-08T16:35:59.850Z",
+  "status": "Checkout fix verified live; alert delivery test awaiting explicit credential-source approval",
+  "netlify": {
+    "deployId": "6b173a05735914380a820954",
+    "state": "ready",
+    "commit": "5d4a3d240c3747aa53d789a76a4dcca724a0c3ee",
+    "publishedAt": "2026-12-07T23:07:24.422Z"
+  },
+  "cloudflare": {
+    "analyticsVersion": "b98d2e39-025c-4ab6-9f2c-b2b76d9debcf",
+    "commerceVersion": "72ea5be0-ac70-44a8-9d5e-3fe0df2e188b"
+  },
+  "browser": {
+    "checkedAt": "2026-12-08T16:28:35.024Z",
+    "checkout": {
+      "configStatus": 200,
+      "configured": true,
+      "livePaymentsEnabled": true,
+      "formOpened": true,
+      "missingServiceError": false,
+      "sandboxWarning": false,
+      "orderOrPaymentSubmitted": false
+    },
+    "photographs": {
+      "expedition": {
+        "route": "/Other/Expeditions/fiddlers-green-2026",
+        "realPhotographLoaded": true
+      },
+      "pictureShow": {
+        "route": "/Other/Stories/Narrative-Western-Art-V1",
+        "realPhotographLoaded": true
+      }
+    },
+    "analyticsWritesBlocked": true
+  },
+  "quoteAndPaymentControls": {
+    "checkedAt": "2026-12-08T16:35:33.109Z",
+    "orderRequestsBlocked": 0,
+    "analyticsWritesBlocked": true,
+    "quoteStatus": 200,
+    "quote": {
+      "merchandiseCents": 2500,
+      "shippingCents": 700,
+      "taxCents": 216,
+      "totalCents": 3416
+    },
+    "paypalControlsLoaded": true,
+    "orderOrPaymentSubmitted": false
+  },
+  "tests": {
+    "passed": 30,
+    "failed": 0,
+    "includesCloudflareRuntime": true
+  },
+  "email": {
+    "deployed": true,
+    "deliveryVerified": false,
+    "ledger": "Only the pre-fix failed test from December 7 is recorded; no successful email is claimed.",
+    "pending": "Explicit approval to use the existing Stats login embedded in Worker source for one labeled test email"
+  },
+  "verificationCaveats": [
+    "No order or payment submitted.",
+    "Browser fixture local price differed from the server price; the quote correctly used the server's $25 merchandise price.",
+    "No product code changes, site build, or redeployment were needed during this verification."
+  ],
+  "alertLimits": {
+    "maxAttemptsPerEasternDay": 10,
+    "sameStageCooldownMinutes": 60,
+    "maxAttempts31DayMonth": 310,
+    "newScheduledWork": 0
+  }
+}

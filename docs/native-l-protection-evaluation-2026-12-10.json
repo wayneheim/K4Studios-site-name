@@ -1,0 +1,206 @@
+{
+  "preparedAt": "2026-12-10T06:14:49.829Z",
+  "status": "Evaluation complete; rate rule and native L public delivery not deployed",
+  "availability": {
+    "plan": "Free",
+    "allowedRateRules": 1,
+    "occupancy": "Unused",
+    "liveEvidence": "Scout reports authorized GET of http_ratelimit phase returned 404: no entrypoint ruleset exists. This is an operator read-back, not a successful read through Hank OAuth.",
+    "hankOAuthRead": "403; no token workaround attempted",
+    "fields": [
+      "URI path",
+      "Verified Bot"
+    ],
+    "counter": "Requests per IP, per Cloudflare data center; includes cached assets",
+    "periodSeconds": 10,
+    "mitigationSeconds": 10,
+    "distinctImageCounting": false,
+    "progressiveServerDelays": false
+  },
+  "traffic": {
+    "source": "docs/image-worker-size-traffic-2026-12-10.json",
+    "baseline": {
+      "name": "baselineDec2to8",
+      "start": "2026-12-02T00:00:00Z",
+      "end": "2026-12-09T00:00:00Z",
+      "days": 7,
+      "counts": {
+        "all": 121262,
+        "l": 27194,
+        "m": 23597,
+        "s": 69749,
+        "src": 0,
+        "x2": 0,
+        "xl": 359
+      },
+      "classified": 120899,
+      "residualUnclassifiedOrSampling": 363,
+      "sharesOfAll": {
+        "s": 0.5751925582622751,
+        "m": 0.19459517408586366,
+        "l": 0.2242582177433986,
+        "xl": 0.002960531741188501,
+        "x2": 0,
+        "src": 0
+      },
+      "averagePerDay": {
+        "all": 17323.14285714286,
+        "l": 3884.8571428571427,
+        "m": 3371,
+        "s": 9964.142857142857,
+        "src": 0,
+        "x2": 0,
+        "xl": 51.285714285714285
+      },
+      "sampling": {
+        "all": [
+          1.0444796637323641
+        ],
+        "l": [
+          1.043154704821819
+        ],
+        "m": [
+          1.0371395921237694
+        ],
+        "s": [
+          1.047722766328186
+        ],
+        "src": [],
+        "x2": [],
+        "xl": [
+          1.0286532951289398
+        ]
+      },
+      "confidence95": {
+        "all": [
+          {
+            "estimate": 121262,
+            "lower": 120948.6385946314,
+            "sampleSize": 116098,
+            "upper": 121575.3614053686
+          }
+        ],
+        "l": [
+          {
+            "estimate": 27194,
+            "lower": 27048.196594299992,
+            "sampleSize": 26069,
+            "upper": 27339.803405700008
+          }
+        ],
+        "m": [
+          {
+            "estimate": 23597,
+            "lower": 23482.346294938125,
+            "sampleSize": 22752,
+            "upper": 23711.653705061875
+          }
+        ],
+        "s": [
+          {
+            "estimate": 69749,
+            "lower": 69497.23806772775,
+            "sampleSize": 66572,
+            "upper": 70000.76193227225
+          }
+        ],
+        "src": [],
+        "x2": [],
+        "xl": [
+          {
+            "estimate": 359,
+            "lower": 340.2006858767704,
+            "sampleSize": 349,
+            "upper": 377.7993141232296
+          }
+        ]
+      }
+    },
+    "scopeLimit": "www/apex Worker-handled /img/ traffic only; adaptive provider estimates, all client types. workers.dev excluded."
+  },
+  "legitimateViewer": {
+    "scenario": "Existing chapter viewer: 100 consecutive Next actions at 800ms intervals",
+    "nextActions": 100,
+    "distinctObservedSelections": 100,
+    "elapsedNavigationSeconds": 171.167,
+    "initialLRequests": 5,
+    "totalLRequestIntents": 208,
+    "distinctLImageKeys": 106,
+    "maxLRequestsInAnyTenSeconds": 17,
+    "pageErrors": [],
+    "publicImageRequests": 0,
+    "measurementLimit": "All images are local SVG fixtures; tracking/acquisition/external requests blocked. Playwright routing disables HTTP cache: measures cold request intent, not real billed requests or latency.",
+    "builtCodeScope": "Measured previously built chapter viewer with its original up-to-three-ahead/three-behind warming. New local two-ahead/one-behind edit is syntax-checked, not claimed to be the code in this built-browser run."
+  },
+  "preloadFindings": {
+    "chapterLocalChange": "Current plus two ahead and one behind, reduced from current plus three ahead and three behind. No per-session viewing limit.",
+    "grid": "RebuiltScrollGrid is already lazy-mounted only when viewMode is grid. Its warming runs after that mount; chapter-only viewing does not mount the grid.",
+    "gridAfterOpen": "Current rebuilt grid preloads the next 6/8/9 M cards according to columns plus three compact M warms; previous batch also warmed. Public /all cards use native lazy loading.",
+    "duplicateUrlFinding": "The chapter warmer requests compact L URLs while visible images use semantic L URLs. The browser treats those as different URLs. In the cold-cache request-intent measurement, 100 Next actions generated 208 L requests for 106 distinct ImageKeys. Aligning warming with the displayed URL is a separate potential saving; not changed or deployed here."
+  },
+  "proposedLProtection": {
+    "rule": {
+      "description": "K4 public L WebP burst protection — proposed, not deployed",
+      "expression": "(not cf.client.bot and (http.request.uri.path wildcard r\"/img/i-*/*.webp\" and not http.request.uri.path wildcard r\"/img/i-*/*/*.webp\") and not http.request.uri.path wildcard r\"/img/i-*/s.webp\" and not http.request.uri.path wildcard r\"/img/i-*/m.webp\" and not http.request.uri.path wildcard r\"/img/i-*/xl.webp\" and not http.request.uri.path wildcard r\"/img/i-*/x2.webp\" and not http.request.uri.path wildcard r\"/img/i-*/src.webp\")",
+      "action": "block",
+      "enabled": false,
+      "ratelimit": {
+        "characteristics": [
+          "cf.colo.id",
+          "ip.src"
+        ],
+        "period": 10,
+        "requests_per_period": 60,
+        "mitigation_timeout": 10,
+        "requests_to_origin": false
+      }
+    },
+    "thresholdRationale": "60/10s is about 3.5 times the observed single-viewer peak of 17/10s and accommodates substantial preload and rapid-viewing headroom. It is a starting proposal, not a validated universal human/bot boundary. There is no lifetime or session-total image limit.",
+    "sharedIpLimit": "Several legitimate viewers behind one public IP share the counter. No finite IP-only cap guarantees exemption for every shared-network case.",
+    "searchAccess": "Exclude cf.client.bot, preserving all existing verified search-engine access and existing WAF behavior.",
+    "blockBehavior": "Short 10-second block; use block rather than an HTML challenge on image subrequests. Threshold enforcement is approximate and may lag at distributed edges.",
+    "matcherScope": "Native root L WebPs: semantic filenames and compact l.webp. Nested S/M semantic paths and compact s/m/xl/x2/src WebPs excluded. No original or Expedition URL is enrolled.",
+    "providerValidation": "Draft expression/API shape has not been staged or provider-validated; Scout owns that step after approval."
+  },
+  "protectionDelta": {
+    "nativeLBenefit": "Ordinary chapter L requests bypass the image Worker and its routine registry/byte-cache dependency, with 24-hour browser reuse and ordinary CDN/R2 delivery.",
+    "lostFromL": "Worker-only selective suspicion scoring, 650/1100/1600ms delays, 40-distinct-images/minute counter, and the L-only anonymous traversal guard are not equivalent to a 60-requests/10-second IP rule.",
+    "retained": "Existing WAF bot/geography/admin protections and verified-bot access remain. XL/X2 stay on existing Worker delivery. Existing protection behavior is retained, not silently extended or weakened.",
+    "slowHarvesting": "The proposed rule slows excessive bursts; a patient scraper under the cap can still fetch public L images. Navigation friction and page caps do not fix direct URL harvesting."
+  },
+  "otherLayers": {
+    "pageEnumeration": "Do not install a second independent page cap: Free has only one rate-rule slot. A combined L+HTML counter would share one budget and add legitimate-load coupling. Recommend reserving the slot for L; existing WAF blocks remain, and verified indexing is excluded.",
+    "browserNavigation": "Do not add progressive penalties based on how many images a real visitor enjoys. No new navigation delay is implemented. Browser-only friction is bypassable and is not a substitute for the image-path rule."
+  },
+  "decision": "Native L is technically practical with a deliberately coarser burst guard. It is not protection-equivalent to retaining L on the Worker. Proceed only after Wayne accepts this precise delta; S/M readiness is independent and complete.",
+  "remainingImplementation": "If native L is approved, copy and verify its already-prepared public L derivatives under a separately bounded scope, extend native path rules, and stage this rule through Scout. The S/M helper approval does not authorize another helper deployment for L.",
+  "retained24hBrowserPolicy": {
+    "implementedLocally": true,
+    "productionDeployed": false,
+    "flag": "IMAGE_BROWSER_CACHE_24H",
+    "policy": "public, max-age=86400, must-revalidate; remove inherited internal byte-cache Age; conditional GET/HEAD preserved; proof required for current prepared R2 bytes",
+    "browserEvidence": "docs/image-retained-browser-cache-validation-2026-12-10.json"
+  },
+  "productionChanges": 0,
+  "newWorkers": 0,
+  "newNetlifyFunctions": 0,
+  "newSchedules": 0,
+  "expeditionChanges": 0,
+  "sources": [
+    "https://developers.cloudflare.com/waf/rate-limiting-rules/",
+    "https://developers.cloudflare.com/waf/rate-limiting-rules/parameters/",
+    "https://developers.cloudflare.com/waf/rate-limiting-rules/request-rate/"
+  ],
+  "challengeClarification": {
+    "currentDraftAction": "block, mitigation_timeout=10; no Managed Challenge rule was prepared or deployed",
+    "imageCompatibility": "Cloudflare interstitial challenges return HTML. An img request cannot render/solve that challenge as an interactive page; switching an L image rule to challenge is not a tested visitor-friendly CAPTCHA flow.",
+    "pageLevelAlternative": "An explicit HTML/pre-clearance flow would require separate bounded design and compatibility testing; not implemented or authorized by the screenshot.",
+    "measurementCorrection": "17 requests/10s was observed in one controlled built-viewer run, not a maximum possible human rate. It used the old built warming window, not the new local 2-ahead/1-behind source edit.",
+    "planActionAvailability": "Official general rate parameters discuss challenge throttling on Free, while the newer official setup instructions say select Block on Free and Managed Challenge on Pro+. Do not assert account entitlement without read-back; the draft uses Block, which does not depend on resolving that documentation discrepancy.",
+    "sources": [
+      "https://developers.cloudflare.com/cloudflare-challenges/challenge-types/challenge-pages/",
+      "https://developers.cloudflare.com/waf/rate-limiting-rules/parameters/",
+      "https://developers.cloudflare.com/use-cases/solutions/stop-account-takeover-attacks/"
+    ]
+  }
+}

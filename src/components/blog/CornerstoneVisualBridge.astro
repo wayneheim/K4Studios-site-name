@@ -1,5 +1,6 @@
 ---
 import { getSemanticImageUrl } from "@/utils/imageProxy.js";
+import { normalizeImageDeliveryUrl } from "@/utils/imageDelivery.js";
 
 type BridgeItem = {
   id: string;
@@ -40,7 +41,7 @@ const {
         <figure>
           <a href={item.href || `${item.galleryPath}/${item.id}`}>
             <img
-              src={item.src || getSemanticImageUrl({ id: item.id }, { galleryPath: item.galleryPath }, "l")}
+              src={normalizeImageDeliveryUrl(item.src) || getSemanticImageUrl({ id: item.id }, { galleryPath: item.galleryPath }, "l")}
               alt={item.alt}
               style={`object-position:${item.objectPosition || 'top center'};--bridge-scale:${item.cropScale || 1};transform-origin:${item.cropOrigin || 'center'}`}
               loading={index === 0 ? "eager" : "lazy"}

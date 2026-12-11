@@ -1,0 +1,1697 @@
+{
+  "checkedAt": "2026-12-10T23:05:16.407Z",
+  "status": "Published and verified at fresh production URLs",
+  "deployment": {
+    "checkedAt": "2026-12-10T23:03:48.330Z",
+    "id": "6b1b2eea69e82b0a4c236113",
+    "state": "ready",
+    "publishedAt": "2026-12-10T23:02:51.815Z",
+    "url": "https://www.k4studios.com",
+    "deployUrl": "https://6b1b2eea69e82b0a4c236113--k4studios.netlify.app",
+    "title": "All gallery collections: shared filters and compact Favorites-first theme rows"
+  },
+  "baseline": {
+    "baselineDeploy": "6b1b28973a5f98d359306543",
+    "files": [
+      {
+        "file": "scripts/acknowledge-image-imports.mjs",
+        "sha256": "81376d301806ca0c1175884c7fc4e9d860a63030572af9636edd20561ac89531"
+      },
+      {
+        "file": "scripts/audit-image-imports.mjs",
+        "sha256": "abf0768629a1bfc58979b30a2cf757332859c8c9f1288a1398ac21986c267643"
+      },
+      {
+        "file": "scripts/build-pipeline.mjs",
+        "sha256": "20bce4c35968a5d3375fb4666a8b9a5ec625a62ce6ec63dcc85d8ab92161cb8b"
+      },
+      {
+        "file": "scripts/gallery-graduation.test.mjs",
+        "sha256": "4292f752fb289c251b8da5abbbb8a6a537de237c2af7c78565cac2435cc2c5a5"
+      },
+      {
+        "file": "scripts/gallery-release-deletion.test.mjs",
+        "sha256": "27deafd5ccc3f7a12809b93f9f8e698efc40b13f7b520441798927b3a4d58eab"
+      },
+      {
+        "file": "scripts/lib/build-plan.mjs",
+        "sha256": "1e9e064673894dce1c4d222aa43f87d596965a1c0de960f4370016e833110d06"
+      },
+      {
+        "file": "scripts/lib/build-plan.test.mjs",
+        "sha256": "c20afaefbf07b096c4c2e1cef64efd0f242efb69abf84e601fa8862e224968be"
+      },
+      {
+        "file": "scripts/lib/image-import-build.mjs",
+        "sha256": "e0b7bc5f1ead30e2a774c8ada421a8f38c28f461ee3526811277ac234e02e25f"
+      },
+      {
+        "file": "scripts/lib/image-import-build.test.mjs",
+        "sha256": "0fce6481c1c8a731b42395182db783688a001e00fe096092a471bb9178e10e76"
+      },
+      {
+        "file": "scripts/lib/prepare-imported-image.mjs",
+        "sha256": "ed038cc5167684368e99ed802846e2c5e7a2de8d1f16f91b3cb318a74535c840"
+      },
+      {
+        "file": "scripts/lib/prepare-imported-image.test.mjs",
+        "sha256": "567df1074256b528d91e80868cb9bb8c5308fb20de086e6eabd66f865240b568"
+      },
+      {
+        "file": "scripts/prepare-image-imports.mjs",
+        "sha256": "2394ed7c8eac28210bd710e2badc9c38ab17df285a518cb5f98ac4ef0cbf32c2"
+      },
+      {
+        "file": "package.json",
+        "sha256": "ea97f9619cbe2d46ea763fac6d6eb1189bd5144d2ef36bb817c954f2c49c1496"
+      },
+      {
+        "file": "src/components/commerce/PayPalSandboxCheckout.jsx",
+        "sha256": "623e4c9772b22c06d82b02b292dfffd824cfe685b3ed8afef6632ffe909ea97e"
+      },
+      {
+        "file": "src/pages/order-confirmation.astro",
+        "sha256": "30226f769adb3eb50ae4a79fb3a458218a6b15752603e7c1e928e9b4f91772a6"
+      },
+      {
+        "file": "netlify/functions/importGalleryItems.cjs",
+        "sha256": "f28f0bd6e551bcadfb1fff1d265362af3765361c2b8c11d31fd93e3f453d450c"
+      },
+      {
+        "file": "netlify/lib/gallery-graduation.cjs",
+        "sha256": "f9a9ea12bd32514abcb3af7f40f895cc6ad84843565ad99160dccc621be70c34"
+      },
+      {
+        "file": "netlify/lib/image-import-state.cjs",
+        "sha256": "b5f6b820fed26b5c21299fbef67d434bb446f1ec57250f6bc5d72fb6918b4ff9"
+      },
+      {
+        "file": "src/data/image-asset-inventory.json",
+        "sha256": "1246e8603df1f72ff5edef66192e7e2f642757bb396358a6ad9bc9ed82a83cff"
+      },
+      {
+        "file": "src/data/image-import-pending.json",
+        "sha256": "7c1051f6e2bc3943b7c1dbe4da229694455681b8875a346c99279e555edb733f"
+      }
+    ]
+  },
+  "scope": {
+    "galleries": 55,
+    "withThemes": 6,
+    "withoutThemes": 49,
+    "favorites": "First slot in every gallery; existing full and compact labels retained",
+    "emptyCells": "Decorative, aria-hidden cells finish the final occupied row; fully blank rows never appear. Six desktop, four tablet and two mobile columns.",
+    "filters": "Existing themes, dynamic Favorites, orientation, OIM-1, title search, and applicable print series filters shared across galleries.",
+    "oim": "Hidden only when the full gallery has no marked works",
+    "engrained": "Existing specialized series layout preserved",
+    "membershipsChanged": 0,
+    "galleryImagesMoved": 0
+  },
+  "build": {
+    "passed": true,
+    "stages": 28,
+    "seconds": 157.95076740000002,
+    "log": "tmp/themes-production-20261210/tmp/all-gallery-rollout-final-build.log"
+  },
+  "verification": {
+    "automatedTests": 54,
+    "built": {
+      "checkedAt": "2026-12-10T22:58:42.053Z",
+      "origin": "http://127.0.0.1:4331",
+      "label": "built",
+      "quick": false,
+      "galleries": [
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color",
+          "images": 63,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White",
+          "images": 30,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+          "images": 528,
+          "themes": 17,
+          "favorites": 70,
+          "oim": 155,
+          "rows": 3,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White",
+          "images": 203,
+          "themes": 1,
+          "favorites": 24,
+          "oim": 13,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+          "images": 304,
+          "themes": 10,
+          "favorites": 18,
+          "oim": 57,
+          "rows": 2,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White",
+          "images": 104,
+          "themes": 1,
+          "favorites": 8,
+          "oim": 16,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color",
+          "images": 71,
+          "themes": 0,
+          "favorites": 8,
+          "oim": 3,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White",
+          "images": 11,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color",
+          "images": 21,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White",
+          "images": 27,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color",
+          "images": 194,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+          "images": 115,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color",
+          "images": 52,
+          "themes": 1,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White",
+          "images": 52,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color",
+          "images": 145,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+          "images": 205,
+          "themes": 0,
+          "favorites": 3,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery",
+          "images": 19,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+          "images": 21,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+          "images": 16,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+          "images": 16,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+          "images": 63,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains",
+          "images": 12,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water",
+          "images": 24,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Sunsets",
+          "images": 12,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color",
+          "images": 45,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White",
+          "images": 30,
+          "themes": 0,
+          "favorites": 2,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars",
+          "images": 9,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits",
+          "images": 64,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Canada-Western",
+          "images": 38,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/The-Faroe-Islands",
+          "images": 123,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland",
+          "images": 89,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland",
+          "images": 30,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+          "images": 47,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+          "images": 58,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+          "images": 4,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+          "images": 78,
+          "themes": 0,
+          "favorites": 16,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains",
+          "images": 35,
+          "themes": 0,
+          "favorites": 5,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water",
+          "images": 234,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Sunsets",
+          "images": 29,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color",
+          "images": 47,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White",
+          "images": 45,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Portraits/Color",
+          "images": 43,
+          "themes": 0,
+          "favorites": 4,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Portraits/Black-White",
+          "images": 65,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Portraits/Reenactors",
+          "images": 170,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Transportation/Boats",
+          "images": 12,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Transportation/Cars",
+          "images": 48,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Transportation/Military",
+          "images": 10,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Transportation/Planes",
+          "images": 26,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Transportation/Trains",
+          "images": 20,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Architecture/Gallery",
+          "images": 86,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments",
+          "images": 179,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Miscellaneous/Pets",
+          "images": 21,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Miscellaneous/Wildlife",
+          "images": 13,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Other/K4-Select-Series/Engrained/Engrained-Series",
+          "images": 47,
+          "themes": 1,
+          "favorites": 5,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Other/Archive",
+          "images": 57,
+          "themes": 0,
+          "favorites": 11,
+          "oim": 8,
+          "rows": 1,
+          "passed": true
+        }
+      ],
+      "responsive": [
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+          "widths": 9,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+          "widths": 9,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White",
+          "widths": 9,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color",
+          "widths": 9,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+          "widths": 9,
+          "passed": true
+        },
+        {
+          "href": "/Other/K4-Select-Series/Engrained/Engrained-Series",
+          "widths": 9,
+          "passed": true
+        },
+        {
+          "href": "/Other/Archive",
+          "widths": 9,
+          "passed": true
+        }
+      ],
+      "errors": [],
+      "functionRequests": [],
+      "savedSelection": "Traditional collection Favorites survive reload",
+      "passed": true
+    },
+    "live": {
+      "checkedAt": "2026-12-10T23:03:54.826Z",
+      "origin": "https://www.k4studios.com",
+      "label": "live",
+      "quick": false,
+      "galleries": [
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color",
+          "images": 63,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White",
+          "images": 30,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+          "images": 528,
+          "themes": 17,
+          "favorites": 70,
+          "oim": 155,
+          "rows": 3,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White",
+          "images": 203,
+          "themes": 1,
+          "favorites": 24,
+          "oim": 13,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+          "images": 304,
+          "themes": 10,
+          "favorites": 18,
+          "oim": 57,
+          "rows": 2,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White",
+          "images": 104,
+          "themes": 1,
+          "favorites": 8,
+          "oim": 16,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color",
+          "images": 71,
+          "themes": 0,
+          "favorites": 8,
+          "oim": 3,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White",
+          "images": 11,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color",
+          "images": 21,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White",
+          "images": 27,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color",
+          "images": 194,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+          "images": 115,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color",
+          "images": 52,
+          "themes": 1,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White",
+          "images": 52,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color",
+          "images": 145,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+          "images": 205,
+          "themes": 0,
+          "favorites": 3,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery",
+          "images": 19,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+          "images": 21,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+          "images": 16,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+          "images": 16,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+          "images": 63,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains",
+          "images": 12,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water",
+          "images": 24,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Sunsets",
+          "images": 12,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color",
+          "images": 45,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White",
+          "images": 30,
+          "themes": 0,
+          "favorites": 2,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars",
+          "images": 9,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits",
+          "images": 64,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Canada-Western",
+          "images": 38,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/The-Faroe-Islands",
+          "images": 123,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland",
+          "images": 89,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland",
+          "images": 30,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+          "images": 47,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+          "images": 58,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+          "images": 4,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+          "images": 78,
+          "themes": 0,
+          "favorites": 16,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains",
+          "images": 35,
+          "themes": 0,
+          "favorites": 5,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water",
+          "images": 234,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Sunsets",
+          "images": 29,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color",
+          "images": 47,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White",
+          "images": 45,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Portraits/Color",
+          "images": 43,
+          "themes": 0,
+          "favorites": 4,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Portraits/Black-White",
+          "images": 65,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Portraits/Reenactors",
+          "images": 170,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Transportation/Boats",
+          "images": 12,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Transportation/Cars",
+          "images": 48,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Transportation/Military",
+          "images": 10,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Transportation/Planes",
+          "images": 26,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Transportation/Trains",
+          "images": 20,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Architecture/Gallery",
+          "images": 86,
+          "themes": 0,
+          "favorites": 1,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments",
+          "images": 179,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Miscellaneous/Pets",
+          "images": 21,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Miscellaneous/Wildlife",
+          "images": 13,
+          "themes": 0,
+          "favorites": 0,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Other/K4-Select-Series/Engrained/Engrained-Series",
+          "images": 47,
+          "themes": 1,
+          "favorites": 5,
+          "oim": 0,
+          "rows": 1,
+          "passed": true
+        },
+        {
+          "href": "/Other/Archive",
+          "images": 57,
+          "themes": 0,
+          "favorites": 11,
+          "oim": 8,
+          "rows": 1,
+          "passed": true
+        }
+      ],
+      "responsive": [
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+          "widths": 9,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+          "widths": 9,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White",
+          "widths": 9,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color",
+          "widths": 9,
+          "passed": true
+        },
+        {
+          "href": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+          "widths": 9,
+          "passed": true
+        },
+        {
+          "href": "/Other/K4-Select-Series/Engrained/Engrained-Series",
+          "widths": 9,
+          "passed": true
+        },
+        {
+          "href": "/Other/Archive",
+          "widths": 9,
+          "passed": true
+        }
+      ],
+      "errors": [],
+      "functionRequests": [],
+      "savedSelection": "Traditional collection Favorites survive reload",
+      "passed": true
+    },
+    "photographs": {
+      "checkedAt": "2026-12-10T23:03:53.856Z",
+      "origin": "https://www.k4studios.com",
+      "label": "all-rollout-live",
+      "checks": [
+        "All 18 controls; Humor 50; Favorites 70 / OIM intersection 41; OIM 155 / Humor intersection 34; series 272 / 254 / 22; empty section removal; other filters survive ALL; one font; unboxed OIM; loose tracking",
+        "Real gallery photograph and OIM badge decode; desktop/mobile layout; black-and-white gallery also has the shared controls",
+        "Real Expedition thumbnail and lightbox photographs decode via their preserved SmugMug URLs"
+      ],
+      "errors": [],
+      "photoResponses": [
+        {
+          "url": "https://www.k4studios.com/img/i-CGgQbpL/s/the-wire-between-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "status": 200,
+          "type": "image/webp"
+        },
+        {
+          "url": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/2/LsM8RsHMh4tkjqBktJRgxPSwtrkTZv92m8HXCJZh5/M/_HF24220-Edit-Edit-M.jpg",
+          "status": 200,
+          "type": "image/jpeg"
+        },
+        {
+          "url": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fBk56hh/1/NSCV2mqSrgBqs69HnBdcc8GWcjZ7Zxx7XxSfTcRZJ/L/_HF21792-Edit-L.jpg",
+          "status": 200,
+          "type": "image/jpeg"
+        }
+      ],
+      "photograph": {
+        "src": "https://www.k4studios.com/img/i-CGgQbpL/s/the-wire-between-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "width": 250,
+        "height": 182
+      },
+      "expeditionThumbnail": {
+        "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/2/LsM8RsHMh4tkjqBktJRgxPSwtrkTZv92m8HXCJZh5/M/_HF24220-Edit-Edit-M.jpg",
+        "width": 333,
+        "height": 450
+      },
+      "expeditionLightbox": {
+        "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fBk56hh/1/NSCV2mqSrgBqs69HnBdcc8GWcjZ7Zxx7XxSfTcRZJ/L/_HF21792-Edit-L.jpg",
+        "width": 425,
+        "height": 600
+      },
+      "passed": true
+    },
+    "checkout": {
+      "origin": "https://www.k4studios.com",
+      "release": "6b1b2eea69e82b0a4c236113",
+      "chapterWebpDecoded": true,
+      "legacyQuoteOpensPayment": true,
+      "editionQuoteRequiresConfirm": true,
+      "receiptDisplaysAssignedNumber": true,
+      "quoteRequestsIntercepted": 2,
+      "orderRequests": 0,
+      "errors": []
+    },
+    "config": {
+      "checkedAt": "2026-12-10T22:59:50.099Z",
+      "buildDir": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\themes-production-20261210",
+      "configPath": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\themes-production-20261210\\netlify.toml",
+      "functions": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\themes-production-20261210\\netlify\\functions",
+      "expected": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\themes-production-20261210"
+    }
+  },
+  "cache": {
+    "releaseDataPurge": "17 standard URLs cleared through the existing scoped publisher",
+    "ordinaryUrlProbes": [
+      {
+        "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+        "status": 200,
+        "cache": "HIT",
+        "hasPanel": true,
+        "favoritesFirst": false
+      },
+      {
+        "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all",
+        "status": 200,
+        "cache": "HIT",
+        "hasPanel": false,
+        "favoritesFirst": false
+      },
+      {
+        "path": "/Galleries/Fine-Art-Photography/Architecture/Gallery/all",
+        "status": 200,
+        "cache": "MISS",
+        "hasPanel": true,
+        "favoritesFirst": true
+      }
+    ],
+    "htmlPurge": "Not retried after prior automatic approval rejection; manual owner action or a newly scoped token is required. Fresh URLs verify the published build.",
+    "cachePolicyChanges": 0
+  },
+  "testLinks": [
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+      "themes": 17,
+      "favorites": 70,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White",
+      "themes": 1,
+      "favorites": 24,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "themes": 10,
+      "favorites": 18,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White",
+      "themes": 1,
+      "favorites": 8,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color",
+      "themes": 0,
+      "favorites": 8,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White",
+      "themes": 0,
+      "favorites": 1,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color",
+      "themes": 0,
+      "favorites": 1,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color",
+      "themes": 1,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+      "themes": 0,
+      "favorites": 3,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/South/Gallery/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Sunsets",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Sunsets/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color",
+      "themes": 0,
+      "favorites": 1,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White",
+      "themes": 0,
+      "favorites": 2,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Canada-Western",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Canada-Western/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/The-Faroe-Islands",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/The-Faroe-Islands/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Iceland/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/Newfoundland/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/South/Gallery/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+      "themes": 0,
+      "favorites": 16,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/West/Gallery/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains",
+      "themes": 0,
+      "favorites": 5,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Mountains/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water",
+      "themes": 0,
+      "favorites": 1,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Water/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Sunsets",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Sunsets/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Color/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme/Black-White/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Portraits/Color",
+      "themes": 0,
+      "favorites": 4,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits/Color/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Portraits/Black-White",
+      "themes": 0,
+      "favorites": 1,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits/Black-White/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Portraits/Reenactors",
+      "themes": 0,
+      "favorites": 1,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Transportation/Boats",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Boats/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Transportation/Cars",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Cars/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Transportation/Military",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Military/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Transportation/Planes",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Planes/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Transportation/Trains",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/Trains/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Architecture/Gallery",
+      "themes": 0,
+      "favorites": 1,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Architecture/Gallery/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Miscellaneous/Pets",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous/Pets/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Galleries/Fine-Art-Photography/Miscellaneous/Wildlife",
+      "themes": 0,
+      "favorites": 0,
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous/Wildlife/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Other/K4-Select-Series/Engrained/Engrained-Series",
+      "themes": 1,
+      "favorites": 5,
+      "url": "https://www.k4studios.com/Other/K4-Select-Series/Engrained/Engrained-Series/all?grid-release=6b1b2eea69e82b0a4c236113"
+    },
+    {
+      "gallery": "/Other/Archive",
+      "themes": 0,
+      "favorites": 11,
+      "url": "https://www.k4studios.com/Other/Archive/all?grid-release=6b1b2eea69e82b0a4c236113"
+    }
+  ],
+  "servingInventory": {
+    "publicPages": "All 55 gallery /all routes are physical build-time HTML, verified by browser. Dedicated saved theme views and artwork routes remain physical build-time HTML. Public gallery filters use existing static card metadata and add zero Netlify function invocations.",
+    "newFunctions": 0,
+    "newSchedules": 0,
+    "cachePolicyChanges": 0,
+    "addedNetlifyFunctionInvocationsPerDay": 0,
+    "addedCloudflareWorkerInvocationsPerDay": 0,
+    "remainingSSR": [
+      {
+        "lane": "Admin: single standing live-data exception",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cachePolicy": "Existing live-data tools; no shared cache added. Recorded Data Swapper no-cache; certificate route has no explicit source override. Live read/write endpoints preserved.",
+        "expectedInvocationsPerDay": "Wayne-only administrative use; latest recorded 24h accounting sample observed 0 admin markers across 29 functions. SSR pagination was capped, so this is not a complete daily invocation count or a configured cap.",
+        "measuredLaneAccounting": {
+          "checkedAt": "2026-12-08T16:56:51.528Z",
+          "window": {
+            "from": "2026-12-07T16:56:48.959Z",
+            "to": "2026-12-08T16:56:48.959Z"
+          },
+          "adminLaneObservedInvocations": 0,
+          "budgetMarkers": 3,
+          "providerReportLines": 396,
+          "functionsChecked": 29,
+          "managementLogPages": 33,
+          "issues": [
+            "ssr: limited to five log pages"
+          ],
+          "scope": "Existing Netlify function logs only. Administrative markers aggregated as one lane; raw logs, request identifiers and customer data are never persisted. Marker counts are measured observations, not a hard budget or a completeness claim for uninstrumented history. No functions invoked for this read."
+        }
+      },
+      {
+        "lane": "Existing transactional compatibility endpoint",
+        "route": "/api/cart/quote",
+        "cachePolicy": "no-store",
+        "expectedInvocationsPerDay": "0 from active checkout, which uses the existing Cloudflare commerce worker. Any direct request admitted to this endpoint would invoke it once; direct daily volume is not measured by this release."
+      }
+    ],
+    "inventoryNote": "Existing SSR routes and cache policies unchanged. Prior partial administrative accounting retained as evidence, not a current daily measurement. Public collection filtering uses physical HTML plus browser DOM operations.",
+    "ssrRouting": [
+      "/admin/GalleryDataSwapper",
+      "/admin/gallerydataswapper",
+      "/admin/print/certificate/:certificateId",
+      "/admin/print/certificate/:certificateid",
+      "/api/cart/quote"
+    ],
+    "netlify": {
+      "functions": 29,
+      "edgeFunctions": 3,
+      "newFunctions": 0,
+      "newSSR": 0,
+      "addedBrowsingInvocationsPerDay": 0,
+      "addedTransactionInvocationsPerDay": 0
+    },
+    "cloudflare": {
+      "workerDeployments": 0,
+      "newSchedules": 0,
+      "addedOngoingInvocationsPerDay": 0,
+      "existingExpeditionDelivery": "Saved live HTML/data and existing refresh remain active without site publish; SmugMug photos preserved and decoded in browser"
+    },
+    "newOrChangedCachePolicies": 0,
+    "newOrChangedSchedules": 0,
+    "adminMeasurement": "Prior Dec 8 partial 24h sample observed zero admin markers; not remeasured for this release and not a complete daily rate or hard cap."
+  }
+}

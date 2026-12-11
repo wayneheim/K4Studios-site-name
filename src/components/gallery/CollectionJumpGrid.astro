@@ -42,7 +42,7 @@ const forceImageSize = (src = "", size = "s") => {
 <section class="collection-dock" aria-labelledby="collection-dock-heading">
   <div class="dock-heading">
     <h2 id="collection-dock-heading">
-      <span data-dock-active-prefix></span><span data-dock-active-title>{currentTitle}</span>
+      <span data-dock-active-prefix></span><span data-dock-active-title>Explore Other Collections</span>
     </h2>
   </div>
   <div class="dock-shell">
@@ -133,7 +133,7 @@ const forceImageSize = (src = "", size = "s") => {
     min-width: 0;
     max-width: 100%;
     box-sizing: border-box;
-    margin-bottom: 10px;
+    margin-bottom:4px;
     text-align: center;
   }
   .dock-heading h2 {
@@ -144,7 +144,7 @@ const forceImageSize = (src = "", size = "s") => {
     color: #2f241b;
     font-size: 1.38rem;
     line-height: 1.35;
-    min-height: 1.9em;
+    min-height:1.5em;
   }
   [data-dock-active-title] { color: #6d4d34; }
   .dock-shell {
@@ -311,7 +311,8 @@ const forceImageSize = (src = "", size = "s") => {
     const identifyCard = (target: EventTarget | null) => {
       if (!(target instanceof Element)) return;
       const card = target.closest<HTMLElement>("[data-dock-title]");
-      if (!card || !dock.contains(card) || card.dataset.current === "true") return;
+      if (!card || !dock.contains(card)) return;
+      if (card.dataset.current === "true") { setDockTitle(fallbackTitle, ""); return; }
       setDockTitle(card.dataset.dockTitle || null);
     };
 

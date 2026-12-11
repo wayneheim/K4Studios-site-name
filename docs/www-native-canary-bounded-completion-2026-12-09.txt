@@ -1,0 +1,86 @@
+WWW CANARY: NARROW COMPLETION REQUEST
+December 9, 2026. Prepared for approval; expanded ceiling NOT authorized.
+
+CURRENT MEASURED STATE
+10 of the approved maximum 20 public image requests have been used, including
+baseline, Worker controls and two rounds of rollback GET/HEAD verification.
+No native canary image probes have run, and no native exclusion was created by
+Hank. The operator's activation confirmation arrived near the initial 75-second
+cutoff; route reads did not observe an exclusion during that window or afterward.
+The next trace connected but did not report its known control within the then
+seven-second readiness check. It stopped BEFORE route creation. Both provider
+trace sessions were deleted, and the original eight route IDs/patterns/scripts
+were verified. The test delivery proof is NOT complete or successful.
+
+HARNESS CORRECTION
+Match the installed Wrangler createTail implementation: ws/trace-v1 transport,
+explicit protocol/User-Agent, and unmasked/uncompressed debug frame. Use a unique
+trace header per session, distinct query tags for before/after controls, a bounded
+20-second control observation window, and save sanitized trace diagnostics even
+on failure. Terminate socket handles after deleting the provider session. The two
+completed old local harness processes were stopped after verified route/trace
+cleanup; the dev server was left running.
+This corrects an observed implementation difference, not a demonstrated root
+cause. A transport-only handshake check cannot substitute for observed controls.
+No new bucket, Worker, delivery service, website route or architecture is added.
+
+EXACT APPROVAL REQUEST
+Raise the persisted total request ceiling from 20 to 23: THREE additional maximum
+requests, not a reset. 10 already spent + at most 13 for ONE final synchronized
+attempt = 23 total maximum. Do not start that attempt without explicit approval.
+
+Remaining 13 reservations:
+  2 unaffected Worker controls, one before and one after native checks
+  2 native first/repeat performance GETs, with byte/hash/dimension checks
+  1 native bare-path HEAD
+  1 conditional GET on existing query-bearing URL, expected 304
+  3 worst-case browser visits to that existing query-bearing URL
+  2 invalid suffix/method edge guard probes
+  2 GET/HEAD checks after restoring original Worker routing
+Total = 2+2+1+1+3+2+2 = 13. Browser cache hits reduce actual wire requests; unused
+reservations are not used for extra probes. No automatic additional attempts.
+The browser's first response is hash-checked through CDP and decoded at 400x300;
+repeat visits must reuse cache without intercepting/routing network requests.
+
+EXECUTION AND ROLLBACK
+Retain the same operator-verified v58 guard amendment, exact image alias, bucket,
+Connector, success headers, approved error-only policy and cache settings.
+Hank's saved OAuth has Worker-route write access. Once a fresh filtered trace
+observes its known control, the harness creates the already-approved exact
+no-script exclusion itself; it does not depend on a manual click window.
+It deletes that exact exclusion FIRST in finally on success or failure, checks
+all eight original routes and verifies target GET/HEAD. A local bounded watchdog
+also attempts restoration within the approved ten-minute ceiling. Provider trace
+window remains <=2 minutes. First integrity/protection/budget/trace failure stops
+the attempt. No observed control -> no exclusion. No further attempt afterward.
+After original routing is verified, the dashboard operator restores bot blockz's
+exact saved LIVE original expression and removes/disables the four temporary
+Connector/cache/header rules, verifying the original complete security ruleset.
+
+FUNCTION IMPACT / BUDGET DELTA
+Same single public image alias and wildcard containment already approved; no new
+public page, endpoint, SSR, function-first loader, acquisition or scheduled work.
+Success: public, max-age=86400, must-revalidate, no stale extensions; approved
+error-only no-store exception unchanged, edge error bypass verified separately.
+Native valid/guard requests target zero image Worker invocations. The final
+attempt deliberately meters 2 controls + 2 rollback probes = 4 existing Worker
+calls. Worst case all 13 probe reservations reach a Worker if routing fails, with
+an early stop. Native CDN misses may read R2; hits/browser reuse avoid origin work.
+Control-plane trace/route operations and bounded read-only protection refreshes
+are separate from browsing Worker invocations. No D1 write/deletion/schema change.
+Netlify: zero new browsing, transactional or scheduled function invocations/day.
+No transforms, site build or Worker deployment. Freshness and urgent-correction
+policy remain unchanged. Leaving original delivery in place remains safe, but
+does not demonstrate native delivery at the existing www URL.
+
+RESULT REQUIREMENTS
+Report complete provenance: initial coordination cutoff, stopped control check,
+unchanged accumulated budget and final actual requests/reservations. Record
+TTFB/total for actual cache states and client-connection reuse. Baseline's image
+cache was HIT, not a cold R2 read, and was recorded earlier; do not present the
+comparison as a contemporaneous percentile benchmark or a cold-origin baseline.
+Native first query request must be labeled from its actual MISS/HIT header.
+Only a healthy trace containing both known controls and zero canary Worker events
+proves bypass. If successful, proceed directly to permanent alias manifest and
+rollback-ready shared-namespace cutover preparation; no permanent per-image route
+exception or production rollout is authorized by this canary.

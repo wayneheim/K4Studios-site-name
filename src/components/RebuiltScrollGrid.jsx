@@ -2,15 +2,13 @@ import { useState, useEffect, useRef, useMemo } from "react";
 import { motion } from "framer-motion";
 import { SERIES_DEFINITIONS, SERIES_ICONS, getEffectiveSeries, loadSeriesRegistry } from "../data/seriesDefinitions.js";
 import { getSemanticImageUrl } from "@/utils/imageProxy.js";
-import { warmImage } from "../utils/warmImage";
 import { trackEvent, emitActionPixel } from "../utils/analytics";
 import ChapterOimBadge from './ChapterOimBadge.jsx';
 import { isPublishedOimImage } from '../data/publishedClassification.mjs';
-import { mergeThemeImages } from '../utils/themeImages.mjs';
+import { getThemeDatasets, mergeThemeImages } from '../utils/themeImages.mjs';
 import { loadAdditionalThemeGalleries } from '../data/themes/themeGalleryLoaders.js';
 
 const BATCH_SIZES = { 1: 6, 2: 8, 3: 9 };
-const GRID_WARM_COUNT = 3;
 
 function getColCount() {
   if (typeof window !== "undefined") {
@@ -53,7 +51,7 @@ export default function RebuiltScrollGrid({
   themeImageCountLabel = null,
   themeImageCount = null,
 }) {
-  const hasAdditionalGalleries = Boolean(theme?.additionalDatasets?.length);
+  const hasAdditionalGalleries = getThemeDatasets(theme).length > 1;
   const [additionalGalleries, setAdditionalGalleries] = useState([]);
   const [themeLoading, setThemeLoading] = useState(hasAdditionalGalleries);
   const [themeLoadError, setThemeLoadError] = useState(false);
@@ -281,13 +279,6 @@ export default function RebuiltScrollGrid({
       }
     });
     
-    // Keep proxy warming small so the grid doesn't flood the worker while
-    // visible cards are still loading.
-    galleryData.slice(preloadStart, Math.min(preloadStart + GRID_WARM_COUNT, galleryData.length)).forEach((entry) => {
-      if (entry?.id) {
-        warmImage(entry.id, 'm'); // Grid cards use M size
-      }
-    });
   }, [end, colCount, galleryData]);
 
   useEffect(() => {

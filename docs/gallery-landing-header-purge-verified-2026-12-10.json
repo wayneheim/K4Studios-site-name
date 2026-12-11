@@ -1,0 +1,757 @@
+{
+  "checkedAt": "2026-12-11T01:53:42.626Z",
+  "purge": {
+    "startedAt": "2026-12-11T01:52:57.5896811Z",
+    "status": "passed",
+    "requestedUrls": 34,
+    "urls": [
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/",
+      "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes",
+      "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/",
+      "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location",
+      "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/",
+      "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International",
+      "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International/",
+      "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous",
+      "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous/",
+      "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits",
+      "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits/",
+      "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation",
+      "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation/",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation/"
+    ],
+    "batches": [
+      {
+        "urls": 30,
+        "success": true,
+        "completedAt": "2026-12-11T01:52:57.8833202Z"
+      },
+      {
+        "urls": 4,
+        "success": true,
+        "completedAt": "2026-12-11T01:52:57.9789361Z"
+      }
+    ],
+    "credentialStorage": "Windows DPAPI, current user; Git-ignored .netlify directory",
+    "plaintextImportRemoved": true,
+    "cachePolicyChanges": 0,
+    "newFunctions": 0,
+    "newSchedules": 0,
+    "completedAt": "2026-12-11T01:52:57.9804425Z"
+  },
+  "queryParameters": false,
+  "rows": [
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+      "status": 200,
+      "cache": "HIT",
+      "age": "7",
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography",
+      "status": 200,
+      "cache": "HIT",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Architecture",
+      "status": 200,
+      "cache": "HIT",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme",
+      "status": 200,
+      "cache": "HIT",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits/Portraits",
+      "status": 200,
+      "cache": "HIT",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+      "status": 200,
+      "cache": "HIT",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        }
+      ],
+      "narrativeLinks": [
+        {
+          "label": "ExploreNarrative WorksColor",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color"
+        },
+        {
+          "label": "ExploreNarrative WorksB/W",
+          "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
+        }
+      ],
+      "destinations": [
+        {
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+          "status": 200,
+          "h1": [
+            "Native American Narratives — Color | Painterly Fine Art Photography by Wayne Heim"
+          ]
+        },
+        {
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+          "status": 200,
+          "h1": [
+            "Native American Narratives — Black & White | Painterly Fine Art Photography by Wayne Heim"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines",
+      "status": 200,
+      "cache": "HIT",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(128, 143, 158)",
+          "bottom": "rgb(128, 143, 158)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation",
+      "status": 200,
+      "cache": "MISS",
+      "age": null,
+      "versions": [
+        {
+          "width": 1280,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        },
+        {
+          "width": 390,
+          "protected": true,
+          "background": "rgb(255, 255, 255)",
+          "top": "rgb(122, 102, 94)",
+          "bottom": "rgb(122, 102, 94)",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "newDeployment": false,
+  "featuredThemesUpdate": "Local only; not deployed in this purge operation.",
+  "summary": {
+    "pages": 27,
+    "viewportChecks": 54,
+    "failures": [],
+    "plaintextTokenRemoved": true,
+    "encryptedTokenSaved": true
+  },
+  "credentialReuse": {
+    "encrypted": true,
+    "protectedBy": "Windows DPAPI current user",
+    "freshProcessDecryptionVerified": true,
+    "plaintextFileRemoved": true,
+    "expiration": "No expiry configured, per Wayne",
+    "command": "npm run purge:pages -- -UrlListFile tmp/changed-public-pages.txt",
+    "instructions": "AGENTS.md"
+  }
+}

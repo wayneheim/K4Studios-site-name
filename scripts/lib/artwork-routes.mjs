@@ -1,3 +1,4 @@
+import {preferredNativeNarrativePath} from '../../src/utils/nativeNarrativeRoutes.mjs';
 const validId=/^i-[A-Za-z0-9]+$/;
 const publicGallery=path=>/^\/(?:Galleries|Other\/(?:Archive|K4-Select-Series))(?:\/|$)/.test(path);
 export function buildArtworkRoutes(galleries,history={routesById:{}}) {
@@ -13,7 +14,7 @@ export function buildArtworkRoutes(galleries,history={routesById:{}}) {
   // chapter before Archive. Merchant family canonicals remain authoritative.
   const active=paths.filter(p=>!p.startsWith('/Other/Archive/'));
   const candidates=active.length?active:paths;
-  const canonical=previous.find(p=>candidates.includes(p))||candidates[0]||null;
+  const canonical=preferredNativeNarrativePath(candidates)||previous.find(p=>candidates.includes(p))||candidates[0]||null;
   routesById[id]=[...new Set([...previous,...paths])].sort();
   if(paths.length)byId[id]={canonical,paths,archived:active.length===0};
   for(const from of previous)if(!paths.includes(from)){

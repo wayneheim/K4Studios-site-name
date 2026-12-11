@@ -24,6 +24,8 @@
 // ═══════════════════════════════════════════════════════════════════════════
 import { resolveR2Delivery } from './src/images/r2-delivery.js';
 import { handleImageView } from './src/images/acquisition.js';
+import { retainedImageRequest } from './src/images/retained-route.js';
+import { preparedBrowserResponse } from './src/images/browser-response.js';
 import {
   ALLOWED_BOTS,
   BLOCKED_BOTS,
@@ -65,7 +67,7 @@ import {
 
 // Cache-bust parameter to avoid waiting on Cloudflare's cached manifest after deploys.
 // Update this when you need the worker to pick up a newly deployed manifest immediately.
-const MANIFEST_URL = "https://www.k4studios.com/image-manifest.json?v=20261204-restored-677a1a59a032";
+const MANIFEST_URL = "https://www.k4studios.com/image-manifest.json?v=20261208-imports-de82cf7eeb44";
 const SMUGMUG_ORIGIN = "https://photos.smugmug.com";
 const IMAGE_ID_MAP_URL = "https://www.k4studios.com/imageIdMap.json?v=20260714-artist-ride-signed";
 const MANIFEST_CACHE_TTL = 3600; // seconds
@@ -654,7 +656,7 @@ async function proxyImage(smugMugUrl, request, size = null, options = {}) {
   };
 
   // XL assets should not be indexed directly by search engines.
-  if (size === 'xl') {
+  if (['xl','src','x2'].includes(size)) {
     headers["X-Robots-Tag"] = "noindex, noimageindex, noai, noimageai";
   }
 
@@ -666,7 +668,8 @@ async function proxyImage(smugMugUrl, request, size = null, options = {}) {
   };
 }
 
-function adaptImageResponseForRequestMethod(response, request) {
+function adaptImageResponseForRequestMethod(response, request, browserProof=null, browserCacheEnabled=false) {
+  if(browserCacheEnabled&&browserProof&&response.status===200)return preparedBrowserResponse(response,request,browserProof);
   if (response.headers.has('X-K4-Revision') || new URL(request.url).searchParams.has('__k4delivery')) {
     const headers = new Headers(response.headers);
     headers.set('Cache-Control', 'public, max-age=0, must-revalidate');
@@ -1221,7 +1224,7 @@ async function handleImageRequest(request, ctx, env) {
       const discoveryBypass = bypassImageControls;
       const effectiveAsn = frictionTest?.asn ?? request.cf?.asn;
       const flags = getSuspicionFlags({ request, asn: effectiveAsn, ua });
-      const protectSizes = new Set(['l', 'xl', 'src']);
+      const protectSizes = new Set(['l', 'xl', 'src', 'x2']);
       const shouldProtectSize = protectSizes.has(String(route.size || '').toLowerCase());
 
       frictionDebug.discoveryBypass = discoveryBypass;
@@ -1319,7 +1322,7 @@ async function handleImageRequest(request, ctx, env) {
   try {
     const cached = r2Delivery?.response || await caches.default.match(canonicalRequest);
     if (cached) {
-      let upgraded = ensureNoAIHeaders(cached, route.size === 'xl');
+      let upgraded = ensureNoAIHeaders(cached, ['xl','src','x2'].includes(route.size));
 
       // Refresh cache with upgraded headers so future hits are clean.
       try {
@@ -1385,7 +1388,7 @@ async function handleImageRequest(request, ctx, env) {
         finalStatus: upgraded?.status || cached?.status || 200,
       });
 
-      return withFrictionDebugHeaders(adaptImageResponseForRequestMethod(upgraded, request), frictionDebug);
+      return withFrictionDebugHeaders(adaptImageResponseForRequestMethod(upgraded, request,r2Delivery?.browserProof,env?.IMAGE_BROWSER_CACHE_24H==='true'), frictionDebug);
     }
   } catch (e) {
     // Fail open on cache API issues.
@@ -1496,7 +1499,7 @@ async function handleImageRequest(request, ctx, env) {
     }
 
     if (response?.status === 200) {
-      response = ensureNoAIHeaders(response, route.size === 'xl');
+      response = ensureNoAIHeaders(response, ['xl','src','x2'].includes(route.size));
     }
 
     // Cache successful responses under the canonical key.
@@ -1523,7 +1526,7 @@ async function handleImageRequest(request, ctx, env) {
 
     // If the request URL was prefixed, we still serve the canonical bytes.
     // The response headers are already long-lived, so clients + edge can cache as well.
-    return withFrictionDebugHeaders(adaptImageResponseForRequestMethod(response, request), frictionDebug);
+    return withFrictionDebugHeaders(adaptImageResponseForRequestMethod(response, request,r2Delivery?.browserProof,env?.IMAGE_BROWSER_CACHE_24H==='true'), frictionDebug);
   } catch (err) {
     console.error("Image proxy error:", err);
     queueImageProxyFetchLog(ctx, env, request, {
@@ -3645,6 +3648,9 @@ function renderSerpDashboard({ days, keywords, latestResults, previousMap, trend
 // --------------------
 export default {
   async fetch(request, env, ctx) {
+    const retained=retainedImageRequest(request,env);
+    if(retained instanceof Response)return retained;
+    request=retained;
     // Reject the confirmed rotating crawl before origin fetches, image work,
     // analytics delegation, or database access. Never cache this response.
     if (isRotatingProxyCrawlRequest(request)) {

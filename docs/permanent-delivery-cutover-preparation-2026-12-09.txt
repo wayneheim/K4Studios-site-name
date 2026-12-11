@@ -1,0 +1,148 @@
+PERMANENT DELIVERY: EXECUTION PREPARATION AFTER SUCCESSFUL WWW CANARY
+December 9, 2026. LOCAL PREPARATION ONLY. No rollout approval requested/applied.
+
+SUPERSEDED AS A ROLLOUT PLAN
+Wayne/Quill's current direction is Free-plan build-time validation and targeted
+repair, native prepared WebPs, and existing Worker JPEG/protected-size handling.
+Do not implement the all-format materialization or broad route-switch proposal
+below. The 49864-path inventory is retained as coverage evidence, not a requirement
+to create JPEG copies. No paid upgrade or browser freshness manifest is approved.
+Current scope: docs/free-build-time-image-reconciliation-direction-2026-12-09.txt.
+The historical preparation below remains an investigation/rollback reference.
+
+CANARY RESULT
+Delivery correctness PASS. Worker bypass PASS using retrospective provider data
+filtered to six exact test Ray IDs, host/path and the 39-second test window.
+All four native requests had edgeWorkerHandled=0; both controls had =1. Every
+matching group reported sampleInterval=1. Unrelated traffic is excluded by exact
+Ray IDs; this is not an inference from whole-site counters or missing live logs.
+31 public image requests total; no further image traffic. Original eight Worker
+routes restored, settled GET/HEAD verified, WAF restored to v63 and the four
+temporary www rules removed. Measured native total was 213 ms MISS / 53 ms HIT,
+versus Worker baseline 525 ms / 112 ms, both private-body HIT. Single-pair samples.
+
+PREPARED ARTIFACTS
+docs/permanent-delivery-namespace-preparation-2026-12-09.json: measured summary.
+tmp/permanent-image-delivery/namespace-manifest.json: exact paths, separate source
+and destination keys, ImageKey/slot/format/revision/hash or JPEG preparation task.
+tmp/permanent-image-delivery/compatibility-holds.json: exact auxiliary/protected
+references requiring resolution before broad routing. No arbitrary enrollment.
+tmp/permanent-image-delivery/route-cutover-and-rollback.json: exact reversible
+control-plane route operations, explicitly blocked until release gates pass.
+
+MEASURED INITIAL PUBLIC NAMESPACE
+3538 eligible images have local ready records: 3491 in ordinary collections and
+47 Engrained-only. Zero invalid/missing current S/M/L source aliases were found.
+This preserves the accepted complete source catalog; it does not claim the new
+public aliases or compatibility JPEGs are already physically prepared.
+49864 planned public paths: 23601 WebP + 26263 JPEG. Current URL-builder output and
+valid paths observed in 4628 physical dist HTML files are included. Existing
+compact/semantic/social-prefix paths remain outwardly unchanged, with queries.
+The generator uses the site's real bundled semantic URL helper, not a new slugger.
+It checks source/destination separation, S/M/L scope and the proven pilot hash.
+10614 unique WebP source objects; 346800218 unique source bytes. WebP alias copies
+project to about 0.767 GB. JPEG alias estimate is about 2.502 GB from conversion
+input-byte metadata; 10188 distinct JPEG source URLs require preparation/reuse and
+physical verification. No transforms or downloads have been run by this plan.
+Counts/byte estimates are pinned by the manifest hash in the summary JSON.
+
+COMPATIBILITY HOLDS, NOT MIGRATION FAILURES
+279 observed candidate paths are outside current eligible collections: 209 have
+existing auxiliary public source mappings; 70 have no corresponding mapping and
+need candidate/placeholder review, not automatic acquisition. The manifest lists
+their exact ImageKeys/paths. Historical URL coverage still needs prior publication
+or access-history reconciliation; current built HTML is not all historical URLs.
+16 observed larger-size paths are separately listed. Existing L/XL/src/X2 bulk-
+access protections must not disappear when image Worker delivery is removed.
+The S canary deliberately did not prove large-image friction policy equivalence.
+Do not activate the broad route change while these items are unresolved.
+
+XL SCOPE CLARIFICATION FROM DEPLOYED-WORKER SOURCE REVIEW
+The 16 references are static-HTML observations, not an allowlist of 16 artworks.
+Zoom/slideshow are a small shared implementation surface, but can request XL for
+any selected catalog artwork. They do not mint a click authorization token.
+The deployed Worker does not require a signed token or authenticated visitor
+session for XL. It does apply emergency IP blocking and, for suspicious GETs,
+Referer/cookie/UA/ASN heuristics with progressive 650/1100/1600ms delays and a
+40-distinct-images/minute per-IP 429 threshold before cache lookup. Referer and
+cookie presence are suspicion signals, not strict permission checks. Crawler
+exemptions and runtime switches apply. The same selective friction covers L and
+src, so preserving only XL handling would not preserve all current protection.
+Full finding: docs/xl-worker-protection-finding-2026-12-09.json.
+
+PERMANENT PREPARATION / PUBLISH SEQUENCE
+1. Keep k4-images private. Use one permanent public-display-only R2 namespace,
+   proposed bucket k4-public-display and origin image-origin.k4studios.com, subject
+   to availability checks. This replaces pilot staging; no further test buckets.
+   Do not create/expose anything under this preparation authorization.
+2. Resolve the compatibility-hold list and retain append-only published aliases
+   through title/gallery/revision changes. Add only approved public display bytes.
+   Keep Expedition SmugMug URLs/freshness entirely separate; never enroll them via
+   visitor traffic. Never copy registry/manager/master/restricted source objects.
+3. Prepare each unique source once, fan out verified bytes to exact public keys,
+   and write a resumable per-alias publication journal. Existing WebP projections
+   need no recompression; JPEGs remain real JPEGs. Record actual reads/writes and
+   source downloads against an approved finite batch budget before execution.
+4. Physically verify every required alias: key, SHA, dimensions, MIME, watermark
+   policy, Cache-Control and revision. Do not substitute a ready flag for a GET.
+   Static HTML/data and outward image URLs remain unchanged.
+5. Complete existing Graduation/independent-replacement/repair adapters: Graduation
+   blocks until all required public aliases pass; replacement prepares pending
+   bytes while old published bytes remain served; safe promotion uses a durable
+   per-alias journal, revision checks, rollback and targeted edge purges. No Astro
+   rebuild or second manual publish for ordinary replacement. Urgent server-side
+   replacement/restriction plus edge purge remains the approved rare policy.
+6. Surface a missing ImageKey + exact derivative automatically in Image Manager,
+   with authenticated diagnosis/repair and public verification before resolution.
+   Wire the existing incident/analytics lane deliberately; no per-success-image
+   logging Worker or new recurring visitor/network freshness dependency. Missing
+   permanent derivatives fail closed and become repair incidents, not acquisition.
+   Deployment/schema/retention changes remain separately authorized workstreams.
+7. Finish protection parity, including management-time emergency-block syncing,
+   crawler exceptions, invalid methods/paths, missing-object behavior and larger-
+   image protections. A 15-IP canary snapshot is not a permanent synchronization
+   mechanism. Free-plan WAF capacity is five; use a reviewed bounded expression
+   amendment, not an assumed sixth slot or silent merging of unrelated rules.
+
+CONTROLLED CUTOVER DIFF AND ROLLBACK
+The route bundle retains all eight original route IDs and six analytics routes.
+Its draft target updates only the two existing apex/www image patterns from
+k4-image-proxy to no script, after one shared namespace has full coverage and
+protection parity. It is BLOCKED, not an executable rollout instruction yet.
+No per-image routes, readiness checks or exception lists become permanent.
+The remaining mixed larger-size behavior must be resolved in the concrete shared
+route design before applying that draft: Worker routes do not support arbitrary
+infix wildcards, so do not invent /img/*/xl exclusions or bypass protections.
+The public namespace plan must account for every currently supported size or
+retain its protection via a proved shared path policy before the broad switch.
+
+Before activation: save current zone configuration; stage permanent protection,
+24h success policy/error policy, cache and Connector rules; preserve original
+image Worker deployment and management infrastructure for rollback. Verify rules
+and all namespace admission gates. Approval names the exact final diff/budget.
+Activate only that reviewed shared diff, allow 30 seconds for settling before
+first probes (a conservative margin, not a propagation SLA), then run a separately
+bounded release check including JPEG, public cache/indexing, protected sizes and
+real browser photographs. Confirm bypass by exact-Ray provider evidence; live
+tail is optional and never a delivery veto.
+On any failure restore original image Worker route bindings FIRST. Allow settling
+before actual GET/HEAD checks, then restore only changed permanent rules from the
+saved config. Do not delete source bytes or prior alias generations. Previously
+downloaded browser bytes cannot be recalled; retain approved urgent policy.
+
+FUNCTION / SERVING IMPACT OF THIS PREPARATION
+Zero public requests beyond the completed 31; no Cloudflare writes, site build,
+Worker deployment, Netlify invocation, scheduled work, schema change or deletion.
+Existing public HTML/data SSR/cache behavior, live admin lane and cart quote are
+unchanged. Permanent activation will be CDN/object routing with success policy
+public, max-age=86400, must-revalidate and no stale extension; native browsing
+targets 0 image Worker calls/day (0 x P image requests). Admin publishing/repair
+work is separately metered by actual bounded jobs, not visitor requests.
+Do not claim that zero for unconverted/protected routes while release gates are
+open. No new Netlify browsing/transaction/scheduled function is planned.
+
+Do not remove the one-minute publisher trigger, acquisition/repair machinery or
+other migration components until the replacement management paths are proven.
+Retirement inventory remains the explicit checklist after cutover, not permission
+to disable required infrastructure now. Analytics batching and D1 retention stay
+independent; no analytics Worker/schema deploy or record deletion is authorized.

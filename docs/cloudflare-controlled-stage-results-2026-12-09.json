@@ -1,0 +1,297 @@
+{
+  "checkedAt": "2026-12-10T01:46:57.971Z",
+  "reviewDateLocal": "2026-12-09",
+  "status": "Isolated WebP/JPEG and missing-object recovery proven; origin TLS 1.2 enforced; one-URL www canary prepared for approval",
+  "authorization": {
+    "localCache": "accepted by Wayne",
+    "isolatedNativeProof": "approved, one artwork, maximum 12 public display aliases",
+    "normalWranglerOAuthRefresh": "explicitly approved and completed",
+    "urgentCorrections": "server-side replacement/restriction plus targeted edge purge; browser recall limitations accepted",
+    "existingProductionUrlCanary": false,
+    "analyticsWorkerDeploy": false,
+    "databaseMigration": false,
+    "recordDeletion": false,
+    "newScheduledMaintenance": false
+  },
+  "nativePilot": {
+    "imageKey": "i-gJ9dPt9",
+    "checksum": "c299696f90b6924ac128862027f33719",
+    "serial": 5,
+    "bucket": "k4-native-delivery-pilot-20261209",
+    "bucketCreated": true,
+    "privateVerified": false,
+    "originalBucket": "k4-images unchanged and private",
+    "aliases": [
+      {
+        "key": "img/i-gJ9dPt9/s.webp",
+        "publicPath": "/img/i-gJ9dPt9/s.webp",
+        "slot": "s",
+        "sha256": "5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1",
+        "bytes": 13070,
+        "width": 400,
+        "height": 300,
+        "mime": "image/webp",
+        "cacheControl": "public, max-age=86400, must-revalidate"
+      },
+      {
+        "key": "img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp",
+        "publicPath": "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp",
+        "slot": "s",
+        "sha256": "5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1",
+        "bytes": 13070,
+        "width": 400,
+        "height": 300,
+        "mime": "image/webp",
+        "cacheControl": "public, max-age=86400, must-revalidate"
+      },
+      {
+        "key": "img/i-gJ9dPt9/m.webp",
+        "publicPath": "/img/i-gJ9dPt9/m.webp",
+        "slot": "m",
+        "sha256": "d5730a6a67f5281f0ea1e7545bebc88e336f368836817d0d87dec607a44fd724",
+        "bytes": 23032,
+        "width": 600,
+        "height": 450,
+        "mime": "image/webp",
+        "cacheControl": "public, max-age=86400, must-revalidate"
+      },
+      {
+        "key": "img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.webp",
+        "publicPath": "/img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.webp",
+        "slot": "m",
+        "sha256": "d5730a6a67f5281f0ea1e7545bebc88e336f368836817d0d87dec607a44fd724",
+        "bytes": 23032,
+        "width": 600,
+        "height": 450,
+        "mime": "image/webp",
+        "cacheControl": "public, max-age=86400, must-revalidate"
+      },
+      {
+        "key": "img/i-gJ9dPt9/l.webp",
+        "publicPath": "/img/i-gJ9dPt9/l.webp",
+        "slot": "l",
+        "sha256": "19b4a6e2b3948b3ecc17e05c364c59ce9c022c1cfaf48024bc9b3b9692b0e9cb",
+        "bytes": 54978,
+        "width": 800,
+        "height": 600,
+        "mime": "image/webp",
+        "cacheControl": "public, max-age=86400, must-revalidate"
+      },
+      {
+        "key": "img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.webp",
+        "publicPath": "/img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.webp",
+        "slot": "l",
+        "sha256": "19b4a6e2b3948b3ecc17e05c364c59ce9c022c1cfaf48024bc9b3b9692b0e9cb",
+        "bytes": 54978,
+        "width": 800,
+        "height": 600,
+        "mime": "image/webp",
+        "cacheControl": "public, max-age=86400, must-revalidate"
+      },
+      {
+        "key": "img/i-gJ9dPt9/s.jpg",
+        "slot": "s",
+        "bytes": 46079,
+        "sha256": "47ac1caf3090ec3f7f6615983e3aec42dddff32e30bfece139d545975c08d092",
+        "width": 400,
+        "height": 300,
+        "mime": "image/jpeg",
+        "publicPath": "/img/i-gJ9dPt9/s.jpg"
+      },
+      {
+        "key": "img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.jpg",
+        "slot": "s",
+        "bytes": 46079,
+        "sha256": "47ac1caf3090ec3f7f6615983e3aec42dddff32e30bfece139d545975c08d092",
+        "width": 400,
+        "height": 300,
+        "mime": "image/jpeg",
+        "publicPath": "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.jpg"
+      },
+      {
+        "key": "img/i-gJ9dPt9/m.jpg",
+        "slot": "m",
+        "bytes": 92487,
+        "sha256": "ae1eef22af52c75dbcaeccd716779877905c09adc6c071ef142643ba351d20aa",
+        "width": 600,
+        "height": 450,
+        "mime": "image/jpeg",
+        "publicPath": "/img/i-gJ9dPt9/m.jpg"
+      },
+      {
+        "key": "img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.jpg",
+        "slot": "m",
+        "bytes": 92487,
+        "sha256": "ae1eef22af52c75dbcaeccd716779877905c09adc6c071ef142643ba351d20aa",
+        "width": 600,
+        "height": 450,
+        "mime": "image/jpeg",
+        "publicPath": "/img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.jpg"
+      },
+      {
+        "key": "img/i-gJ9dPt9/l.jpg",
+        "slot": "l",
+        "bytes": 155070,
+        "sha256": "a92ff165b720e58e8d172b2af07f75cd359e4dc5b00029eb206ff2ddafb396ce",
+        "width": 800,
+        "height": 600,
+        "mime": "image/jpeg",
+        "publicPath": "/img/i-gJ9dPt9/l.jpg"
+      },
+      {
+        "key": "img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.jpg",
+        "slot": "l",
+        "bytes": 155070,
+        "sha256": "a92ff165b720e58e8d172b2af07f75cd359e4dc5b00029eb206ff2ddafb396ce",
+        "width": 800,
+        "height": 600,
+        "mime": "image/jpeg",
+        "publicPath": "/img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.jpg"
+      }
+    ],
+    "storedAliasBytes": 769432,
+    "r2SourceObjectReads": 4,
+    "r2DestinationObjectWrites": 12,
+    "r2DestinationVerificationReads": 12,
+    "totalControlledR2ObjectReads": 19,
+    "metadataManagementCalls": "Separate from image-object operation counts; preflight/creation/domain/privacy checks and OAuth refresh",
+    "imageConversions": 0,
+    "publicPilotImageProbes": 34,
+    "websiteRoutesChanged": 0,
+    "publicDomainsEnabled": 1,
+    "imageWorkerBypass": "DEMONSTRATED for all six aliases in cold/warm traced samples: two known Worker controls, zero pilot Worker events",
+    "cdnHeadersAndCache": "VERIFIED in isolated pilot: six MISS->HIT pairs, 24h cache headers, six HEAD and six 304, browser three visits/one image download",
+    "jpegCompatibility": "VERIFIED six JPEG aliases on origin and connector, exact bytes/MIME/dimensions, six repeat HITs; HEAD/304/range passed",
+    "watermarkEvidence": "Recorded source status false; exact prepared byte hashes unchanged; L image visually inspected locally",
+    "blocker": {
+      "remaining": "Front pilot TLS enforcement, production canary approval and verified canary WAF guard; live Graduation/replacement/repair integration before full cutover"
+    },
+    "setup": "docs/native-delivery-pilot-dashboard-setup-2026-12-09.txt",
+    "keyCorrection": {
+      "report": "docs/native-delivery-pilot-key-correction-2026-12-09.json",
+      "originalPhysicalObjects": 3,
+      "originalPayloadBytes": 91080,
+      "wrongPilotCopiesRemoved": 3,
+      "correctPhysicalObjects": 6,
+      "verifiedExactKeys": true,
+      "regressionTests": 2
+    },
+    "erroneousCopyVerificationReads": 3,
+    "erroneousPilotCopyDeletes": 3,
+    "visibility": "Pilot publicly served through the explicitly approved native-origin custom domain; r2.dev disabled; original k4-images remains private",
+    "knownWorkerControls": 2,
+    "proofReport": "docs/cloudflare-native-delivery-pilot-results-2026-12-09.json",
+    "compatibilityReport": "docs/cloudflare-native-compatibility-results-2026-12-09.json",
+    "missingRecovery": "VERIFIED same URL recovers after authenticated pilot-object restore; no edge purge, site build or browser cache clear; actual Image Manager adapter not deployed",
+    "tls": {
+      "origin": "1.2 applied and enforced; old handshakes rejected",
+      "front": "Still accepts/serves TLS1.0/1.1; isolated dashboard HTTP-block instructions provided",
+      "zoneWideChanged": false
+    },
+    "canaryApprovalPackage": "docs/www-native-image-canary-approval-2026-12-09.txt"
+  },
+  "ttlAge": {
+    "status": "isolated prototype tested, not integrated or deployed",
+    "policy": "public, max-age=86400, must-revalidate after trusted current-generation validation",
+    "policyTests": 5,
+    "actualChromiumExperiment": [
+      {
+        "policy": "inherited",
+        "visits": 3,
+        "imageNetworkRequests": 3,
+        "statuses": [
+          200,
+          200,
+          200
+        ],
+        "generationChecks": 0,
+        "internalBodiesUsed": 1
+      },
+      {
+        "policy": "validated",
+        "visits": 3,
+        "imageNetworkRequests": 1,
+        "statuses": [
+          200
+        ],
+        "generationChecks": 1,
+        "internalBodiesUsed": 1
+      }
+    ],
+    "productionSourceFilesChanged": [],
+    "approval": "docs/image-ttl-age-approval-2026-12-09.txt",
+    "integrationCaveat": "Full Worker two-setter integration and end-to-end validation still required after approval"
+  },
+  "permanentWorkflow": {
+    "status": "isolated contracts prepared/tested; no production adapters",
+    "tests": 7,
+    "preciseIncidentFields": [
+      "imageKey",
+      "slot",
+      "format",
+      "generation",
+      "path",
+      "status",
+      "observedAt"
+    ],
+    "physicalMissingDespiteReadyFlagTest": true,
+    "pendingPreservesPublishedTest": true,
+    "authenticationContractTest": true,
+    "limitations": [
+      "Authentication contract uses an injected trusted administrator flag; production must use the existing real server auth/CSRF gate",
+      "Durable per-alias publication journal, real storage/routing diagnosis, targeted repair execution and live UI are not implemented",
+      "Provider missing-image feed and non-JavaScript coverage still require proof"
+    ],
+    "preparation": "docs/permanent-image-workflow-preparation-2026-12-09.txt"
+  },
+  "analytics": {
+    "status": "isolated buffer and sorting event contracts tested, production unchanged",
+    "bufferTests": 8,
+    "sortingContractTests": 4,
+    "burst": {
+      "individualEvents": 10,
+      "transportCalls": 1,
+      "eventFieldsPreserved": true
+    },
+    "remaining": [
+      "production ingestion idempotence",
+      "schema decision and separate approval if needed",
+      "persistent/offline/browser navigation behavior",
+      "ingestion and dashboard parity",
+      "browser CORS/preflight measurement"
+    ],
+    "schemaChanges": 0,
+    "workerDeployments": 0
+  },
+  "retirement": {
+    "inventory": "docs/migration-retirement-inventory-2026-12-09.json",
+    "actionsTaken": 0,
+    "oneMinuteTriggerConfiguredDaily": 1440,
+    "sourceDerivedOrdinaryIdleStatusWritesDaily": 2880,
+    "note": "Configured/source-derived counts, not a fresh billing measurement. Queue recovery must be proven before trigger removal.",
+    "activeLocalPreviewOrBatchProcessesObserved": 0
+  },
+  "d1": {
+    "remoteSqlQueries": 0,
+    "recordsDeleted": 0,
+    "schemaChanges": 0,
+    "newSchedules": 0,
+    "status": "Independent evaluation; historical forensics/usage retained, no new cleanup or table scan"
+  },
+  "tests": {
+    "totalIsolatedContracts": 26,
+    "passed": 26,
+    "failed": 0,
+    "actualBrowserExperimentPassed": true,
+    "log": "tmp/cloud-connector-proof/isolated-contract-tests.log",
+    "keyRegressionTests": 2
+  },
+  "deployments": {
+    "netlify": 0,
+    "imageWorker": 0,
+    "analyticsWorker": 0,
+    "productionCanaryRouteChanges": 0
+  },
+  "sourcePrototypeDirectory": "scripts/poc/image-delivery",
+  "consolidatedReviewPackage": "docs/cloudflare-consolidated-next-proposal-2026-12-09.txt"
+}

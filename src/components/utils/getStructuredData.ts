@@ -1,7 +1,7 @@
 // src/components/utils/getStructuredData.ts
 import { getSemanticImageUrl, USE_SEMANTIC_IMAGE_URLS } from "../../utils/imageProxy.js";
 import { themes } from "../../data/themes/themes.mjs";
-import { getThemeGalleryPath, themeMatchesGallery } from "../../utils/themeLinks.mjs";
+import { getThemeWidgetThemes, getThemeWidgetUrl } from "../../utils/themeLinks.mjs";
 import { getK4MerchantReturnPolicy, getSketchOfferShippingDetails, resolveImageCommerce } from "../../data/commerceResolver.js";
 import { buildSelectedMerchantProduct } from "../../utils/merchantVariantSchema.js";
 import { siteNav } from "../../data/siteNav.ts";
@@ -1050,10 +1050,10 @@ export function getFAQPageStructuredData(items: FAQItem[] = [], pageUrl?: string
   });
 }
 
-export function getThemeItemListStructuredData(galleryKey: string, name = "Gallery Themes", pageUrl = galleryKey): string {
+export function getThemeItemListStructuredData(galleryKey: string, name = "Gallery Themes", pageUrl = galleryKey, options: { galleryPaths?: string[] } = {}): string {
   if (!galleryKey) return "";
 
-  const galleryThemes = themes.filter((theme: any) => themeMatchesGallery(theme, galleryKey));
+  const galleryThemes = getThemeWidgetThemes(themes, galleryKey, options);
 
   if (!galleryThemes.length) return "";
 
@@ -1065,13 +1065,12 @@ export function getThemeItemListStructuredData(galleryKey: string, name = "Galle
     description: "Curated visual themes available in this One-Image Movie gallery.",
     numberOfItems: galleryThemes.length,
     itemListElement: galleryThemes.map((theme: any, index: number) => {
-      const datasetPath = getThemeGalleryPath(theme);
       return {
         "@type": "ListItem",
         position: index + 1,
         name: theme.name,
         description: theme.description || `Explore the ${theme.name} theme.`,
-        url: normalizeK4Url(`${datasetPath}?theme=${theme.slug}&view=grid`),
+        url: normalizeK4Url(getThemeWidgetUrl(theme, { ...options, galleryKey })),
       };
     }),
   });

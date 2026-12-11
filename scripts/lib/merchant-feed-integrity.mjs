@@ -1,9 +1,15 @@
 import assert from 'node:assert/strict';
 // The migration freezes historical fields. Routine builds must instead accept
 // only price/availability/group values verified against current source data.
-export function assertMerchantFeedIntegrity(items,original,byOfferId,{migration=false}={}) {
+export function assertMerchantFeedIntegrity(items,original,byOfferId,{migration=false,approvedAdditions=[]}={}) {
  const previous=new Map(original.map(item=>[item['g:id'],item]));
- const expected=migration?original:original.filter(item=>byOfferId.has(item['g:id']));
+ const additions=migration?[]:approvedAdditions;
+ for(const item of additions) {
+  assert.ok(item['g:id']&&!previous.has(item['g:id']),'Approved additions cannot duplicate or replace historical feed IDs');
+  previous.set(item['g:id'],item);
+ }
+ const baseline=[...original,...additions];
+ const expected=migration?original:baseline.filter(item=>byOfferId.has(item['g:id']));
  assert.equal(items.length,expected.length,'No unexplained feed offer additions or deletions');
  assert.equal(new Set(items.map(item=>item['g:id'])).size,items.length,'Duplicate feed ID');
  let commercialChanges=0;
@@ -16,6 +22,7 @@ export function assertMerchantFeedIntegrity(items,original,byOfferId,{migration=
   assert.equal(item['g:availability'],row.offer.availability);assert.equal(item['g:item_group_id'],row.offer.groupId);
   if(['g:price','g:availability','g:item_group_id'].some(field=>item[field]!==before[field]))commercialChanges++;
  }
- return {policy:migration?'strict-migration':'current-authoritative-catalog',commercialChanges,retiredRemoved:original.length-expected.length,
+ return {policy:migration?'strict-migration':'current-authoritative-catalog',commercialChanges,approvedAdditions:additions.filter(item=>byOfferId.has(item['g:id'])).length,
+  retiredRemoved:original.filter(item=>!byOfferId.has(item['g:id'])).length,
   feedIdsAndAllOtherFieldsPreserved:items.length===original.length&&commercialChanges===0};
 }

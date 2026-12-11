@@ -31,7 +31,9 @@ function findSiblingGalleries(pathname) {
         for (const child of galleryChildren) {
           if (child.href && isWithinGalleryPath(pathname, child.href)) {
             bestMatch = pickBetterMatch(bestMatch, {
-              siblings: galleryChildren,
+              siblings: child.toggleGroup
+                ? galleryChildren.filter(sibling => sibling.toggleGroup === child.toggleGroup)
+                : galleryChildren,
               matchLength: normalize(child.href).length,
             });
           }
@@ -74,12 +76,13 @@ export default function GalleryToggleButton({ currentPath }) {
     <div className="gallery-toggle">
       {siblings.map(sibling => {
         const isActive = isWithinGalleryPath(currentPath, sibling.href);
-        const labelChar = sibling.label?.[0]?.toUpperCase() ?? "?";
+        const labelChar = sibling.toggleLabel ?? sibling.label?.[0]?.toUpperCase() ?? "?";
         return (
           <a
             key={sibling.href}
             href={sibling.href}
             className={`toggle-pill${isActive ? " active" : ""}${isActive && hoveringOther ? " active-fade" : ""}`}
+            aria-current={isActive ? "page" : undefined}
             title={`View ${sibling.label} Gallery`}
             onMouseEnter={() => { if (!isActive) setHoveringOther(true); }}
             onMouseLeave={() => { if (!isActive) setHoveringOther(false); }}

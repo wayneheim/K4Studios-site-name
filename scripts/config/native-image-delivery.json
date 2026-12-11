@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "namespaceVerified": true,
+  "bucket": "k4-public-display",
+  "sizes": ["s", "m", "l"],
+  "release": "2026-12-10",
+  "objectsVerified": 10617,
+  "note": "Production S/M/L cutover verified 2026-12-10. Physical reconciliation is mandatory before publication; unattended CI fails closed without credentials. This build-only configuration does not change routing and is never fetched by visitors. See docs/native-delivery-production-release-2026-12-10.json."
+}

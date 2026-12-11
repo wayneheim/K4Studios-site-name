@@ -3934,24 +3934,22 @@ export const galleryData = [
       "painterly photography"
     ],
 
-    "story": "Nothing here is in a hurry. The years sit where the light cannot smooth them, and the road behind runs longer than the road ahead. What was carried this far is still being carried. The mark on the hat is the only signature it needs.\n\n© Wayne Heim",
+    "story": "Nothing here is in a hurry. The years sit where the light cannot smooth them, and the road behind runs longer than the road ahead. What was carried this far is still being carried. The mark on the hat is the only signature it needs.",
     "notes": "The light is soft and diffused, falling evenly across the sitter's face so that every line of weathering reads without harsh shadow. The composition is a tight head-and-shoulders crop, the brim of the hat forming a strong horizontal that anchors the frame while the upright rifle gives a quiet vertical counterweight at the edge. The backdrop dissolves into mist, removing all context so the portrait carries nothing but the man. In the lineage of Remington's character studies, the image trusts a single face to carry the whole West. The non-traditional choice is the closeness itself: no horse, no range, no action - the portrait refuses the wide open spaces the genre usually demands and asks the viewer to stand this close instead. The effect is intimate and unflinching; the sitter does not perform for the camera, and the viewer feels met rather than shown.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 101,
 
-    "themes": {
-      "sketches-of-legends": 109
-    },
+    "themes": {},
 
     contentSource: "human"
   },
   {
     "id": "i-kWGVCXW",
-    "title": "What She Watches",
-    "description": "A blonde woman in a plaid dress stands beneath a tree, her arms around two young girls with braided hair who lean their heads against her. The girl on one side looks toward the camera while the other rests with her eyes nearly closed, and the woman's own gaze travels past the frame. Dappled light filters through the branches above them, softening the black-and-white tones into something quiet and unhurried. This painterly narrative Western photograph, made in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
-    "alt": "A blonde woman in a plaid dress embraces two young girls with braided hair, who lean against her under a tree, in a black-and-white portrait.",
+    "title": "Promise of Tomorrow vs Weight of Today",
+    "description": "A black-and-white painterly photograph: a woman stands between two girls beneath tall trees, all three leaning into her — the younger girl resting her head on her shoulder with eyes open, the older girl's eyes closed against her hair. Without color, the picture is all weight and rest: braids, checked cotton, and soft light through the leaves. © Wayne Heim",
+    "alt": "In black and white, three females lean together beneath tall trees: a woman with a long braid at the center in a checked dress, a young girl resting her head on the woman's shoulder with eyes open, and an older girl with a long braid leaning in with eyes closed.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/Kfgcp8MffmpqRvGzdtZ4SST55Qsbcs4PdPP2dM7T9/XL/_WHO3901-Edit-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/Kfgcp8MffmpqRvGzdtZ4SST55Qsbcs4PdPP2dM7T9/XL/_WHO3901-Edit-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/M8pWcDVg4mKqjJQX5NkG96pWnRpRcnmTGgLR6WdRt/L/_WHO3901-Edit-Edit-L.jpg",
@@ -3961,28 +3959,19 @@ export const galleryData = [
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/CS4P9RVLxkqSXfBf3cC36JRC7jnh5Vx6cz8dn668x-1796236241-O/i-kWGVCXW.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/A",
     "keywords": [
-      "woman",
-      "girl",
-      "mother",
-      "family",
-      "braids",
-      "dress",
-      "plaid",
-      "tree",
-      "embracing",
-      "outdoor",
-      "portrait",
+      "woman and two girls",
+      "long braids",
+      "leaning together",
+      "resting heads",
+      "checked dress",
+      "tall trees",
       "black and white",
-      "echoes of the west",
-      "medora",
-      "north dakota",
-      "blonde woman",
-      "daughters",
-      "mother and daughters",
-      "painterly photography"
+      "prairie dresses",
+      "family",
+      "quiet weariness"
     ],
-    "story": "Two small weights settle against her, and she does not move. The branches hold the light the way they always have. Whatever she is watching has not arrived yet - and whatever it is, it will find them like this: together, unhurried, and already decided.\n\n© Wayne Heim",
-    "notes": "The light is dappled and soft, filtering through the branches above so that the three figures are lit in gentle patches rather than a single hard source. The composition is a tight triangular grouping, the mother's head at the apex and the two girls leaning in from either side, the tree trunk at the left giving a strong vertical that steadies the frame. The background dissolves into soft foliage, keeping all attention on the closeness of the group. In the lineage of the Pictorialist family portrait, the image trusts tenderness over grandeur to carry the West. The non-traditional choice is the subject itself: no rider, no range, no solitary figure against the sky - a mother and her daughters, held close under a tree, carry the frontier as surely as any cowboy. The effect is quiet and disarming; the viewer is not shown a story so much as allowed to stand beside it.",
+    "story": "All the color gone, and the leaning stays. The middle one takes the weight from both sides. One rests with her eyes shut. One still watches. Nothing has been set down yet.",
+    "notes": "Stripped of color, the piece becomes a tonal study — three heads, two of them surrendered to rest, carried on one standing figure. The checked pattern of the central dress anchors the mid-tones while the braids draw matching diagonals on either side. It is the Russell and Remington lineage turned inward: not the charge or the parley, but the household weight that made both necessary.",
     "rating": 4,
     "galleries": [
       "Other/Photo-Shoots/North-Dakota"

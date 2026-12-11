@@ -1,3 +1,5 @@
+import { normalizeCollectionControl } from './collectionControlEvent.mjs';
+
 /**
  * K4 Analytics - Client-side tracking helper
  * 
@@ -453,6 +455,7 @@ function getAttributionPayload() {
 }
 
 interface TrackContext {
+  collectionControl?: Record<string, unknown>;
   cartImageIds?: string[];
   galleryId?: string | null;
   imageId?: string | null;
@@ -659,7 +662,7 @@ function sendTrackingPayload(payloadJson: string, debugLabel?: string): void {
   const sendViaFetch = () => fetch(TRACK_ENDPOINT, {
     method: 'POST',
     body: payloadJson,
-    headers: { 'Content-Type': 'application/json' },
+    headers: { 'Content-Type': debugLabel === 'collection_control' ? 'text/plain;charset=UTF-8' : 'application/json' },
     keepalive: true,
     cache: 'no-store',
     mode: 'cors',
@@ -761,6 +764,18 @@ export function trackEvent(event: string, context: TrackContext = {}): void {
   const pagePath = window.location.pathname;
   const sessionId = getSessionId();
   const attribution = getAttributionPayload();
+  if (event === 'collection_control') {
+    // A prior /all URL can contain a title query. Keep attribution without it.
+    for (const key of ['referrer', 'entry_referrer', 'document_referrer', 'previous_page'] as const) {
+      const value = attribution[key];
+      if (!value) continue;
+      try {
+        const url = new URL(value, window.location.origin);
+        url.search = ''; url.hash = '';
+        attribution[key] = value.startsWith('/') ? url.pathname : url.href;
+      } catch { attribution[key] = null; }
+    }
+  }
 
   // Robust defaults: infer context from URL if caller didn't pass it.
   const inferredImageId = context.imageId ?? getImageIdFromPath(pagePath);
@@ -800,13 +815,18 @@ export function trackEvent(event: string, context: TrackContext = {}): void {
     pagePath
   ].join('|');
 
-  if (shouldDropBurstDuplicate(recentTrackEventTs, burstKey, TRACK_EVENT_DEDUPE_WINDOW_MS)) {
+  if (event !== 'collection_control' && shouldDropBurstDuplicate(recentTrackEventTs, burstKey, TRACK_EVENT_DEDUPE_WINDOW_MS)) {
     return;
   }
 
   const cartImageIds = Array.isArray(context.cartImageIds)
     ? [...new Set(context.cartImageIds.filter(id => typeof id === 'string' && /^i-[a-zA-Z0-9_-]{1,80}$/.test(id)))].slice(0, 50)
     : [];
+  const eventTsMs = Date.now();
+  const eventOrder = getNextEventOrder();
+  const collectionControl = event === 'collection_control'
+    ? normalizeCollectionControl({ ...context.collectionControl, eventTsMs, eventOrder }) : null;
+  if (event === 'collection_control' && !collectionControl) return;
   const payload = JSON.stringify({
     session_id: sessionId,
     visitor_id: getVisitorId() || null,
@@ -823,8 +843,9 @@ export function trackEvent(event: string, context: TrackContext = {}): void {
     page_path: pagePath,
     host: (typeof window !== 'undefined') ? window.location.host : null,
     build: getBuildId(),
-    event_ts_ms: Date.now(),        // Client timestamp for timing analysis
-    event_order: getNextEventOrder() // Event sequence within session
+    event_ts_ms: eventTsMs,
+    event_order: eventOrder,
+    ...(collectionControl ? { collection_control: collectionControl } : {})
   });
 
   sendTrackingPayload(payload, event);

@@ -1,5 +1,15 @@
 # K4 Commerce - PayPal checkout
 
+## Numbered edition confirmation in Sandbox
+
+Enable `EDITION_CONFIRMATION_ENABLED=true` in the local sandbox environment and supply an `EDITION_CONFIRMATION_SECRET` of at least 32 characters. The flag is only accepted when `PAYPAL_ENV=sandbox`. Apply migration `0011_edition_confirmation.sql` to a local sandbox database before enabling the flag.
+
+Each test pool needs a row in `edition_confirm_baselines` keyed by the same inventory key checkout uses. `baseline_sold` is the historical balance and `printed_quantity` is the total printed count. To test exact numbers, set `numbers_verified=1` and seed a corresponding `sold` assignment for each historical number with a null `order_id`. For a quantity-only pool use `numbers_verified=0`. The gate rejects a pool without a verified baseline. Seed only disposable test data in local D1 for this stage.
+
+The quote shows the proposal. **Confirm edition** creates the existing PayPal order and holds the selected paper editions for ten minutes. Both payment buttons reuse the prepared order. After capture, the assigned numbers appear on the buyer's confirmation page and remain on the saved order items. A lost reply can be retried with the same proposal. An unused hold expires automatically when the next order for that pool is confirmed. In-flight payments require a definite provider outcome before releasing the inventory.
+
+Test the Worker with `node --test cloudflare-commerce/test/edition-confirmation.test.mjs` and the checkout controls with `node --test cloudflare-commerce/test/edition-confirmation-ui.test.mjs`. Both suites use fixtures, including simulated provider responses. The local migration and live rollout requirements are in [the impact statement](../docs/confirm-edition-function-impact-2026-12-10.md).
+
 This service owns server-side cart verification, shipping/tax calculation,
 PayPal Orders API create/capture, a dedicated D1 order database, verified PayPal
 webhooks, and the durable email outbox. The deployed development service remains

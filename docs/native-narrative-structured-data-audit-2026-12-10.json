@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-10",
+  "scope": "Raw server-rendered localhost HTML for both new Native American narrative entrances and /all pages",
+  "status": "passed",
+  "checks": [
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+      "status": "passed",
+      "jsonldDocuments": 4,
+      "collectionPages": 1,
+      "descriptionPlainAndMatchesHead": true,
+      "breadcrumbs": 7,
+      "enumeratedWorks": 6,
+      "totalGalleryWorks": 30,
+      "enumeration": "visible hero plus preview thumbnails",
+      "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+      "internalReferencesResolved": true,
+      "noRawSmugMugOrProtectedImageUrls": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all",
+      "status": "passed",
+      "jsonldDocuments": 2,
+      "collectionPages": 1,
+      "descriptionPlainAndMatchesHead": true,
+      "breadcrumbs": 8,
+      "enumeratedWorks": 30,
+      "totalGalleryWorks": 30,
+      "enumeration": "complete collection in display order",
+      "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all",
+      "internalReferencesResolved": true,
+      "noRawSmugMugOrProtectedImageUrls": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+      "status": "passed",
+      "jsonldDocuments": 4,
+      "collectionPages": 1,
+      "descriptionPlainAndMatchesHead": true,
+      "breadcrumbs": 7,
+      "enumeratedWorks": 6,
+      "totalGalleryWorks": 15,
+      "enumeration": "visible hero plus preview thumbnails",
+      "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+      "internalReferencesResolved": true,
+      "noRawSmugMugOrProtectedImageUrls": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White/all",
+      "status": "passed",
+      "jsonldDocuments": 2,
+      "collectionPages": 1,
+      "descriptionPlainAndMatchesHead": true,
+      "breadcrumbs": 8,
+      "enumeratedWorks": 15,
+      "totalGalleryWorks": 15,
+      "enumeration": "complete collection in display order",
+      "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White/all",
+      "internalReferencesResolved": true,
+      "noRawSmugMugOrProtectedImageUrls": true
+    }
+  ],
+  "fixes": [
+    "New entrance metadata and CollectionPage/ImageGallery descriptions use explicit plain text while visible intro links remain intact.",
+    "Collection identity is explicitly Native American Narratives with its Color or Black & White variant.",
+    "The collection ItemList now follows the actual rendered catalog order."
+  ],
+  "externalValidatorUsed": false,
+  "productionDeployed": false,
+  "needsBuildBeforeDeploy": true,
+  "regression": {
+    "focusedTestsPassed": 10,
+    "existingWesternNarrativesColor": {
+      "works": 528,
+      "allSchemaEntriesMatchRenderedOrder": true
+    }
+  }
+}

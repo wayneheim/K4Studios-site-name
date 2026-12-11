@@ -1,0 +1,114 @@
+ISOLATED NATIVE DELIVERY PILOT: DASHBOARD SETUP NEEDED
+December 9, 2026 (America/New_York). Approved pilot; existing website canary NOT approved.
+
+CURRENT STATUS: Wayne completed the isolated dashboard setup. Read-only delivery
+tests passed December 9, approximately 8:12-8:15 PM EST. Native origin/connector
+integrity, policy headers, cold/warm CDN caching, validators, JavaScript-disabled
+browser reuse and provider-traced Worker bypass were demonstrated. Existing www
+routes were not changed. Both pilot hosts currently accept TLS 1.0 and 1.1; no TLS
+change was made. See docs/cloudflare-native-delivery-pilot-results-2026-12-09.json.
+The historical setup/correction instructions below are retained as the exact
+configuration record; their earlier permission blocker is no longer blocking the
+pilot because Wayne performed the dashboard operations.
+
+CORRECTION VERIFIED DECEMBER 9, 7:55 PM EST
+The initial upload mistakenly used three checksum/profile source paths. That was
+an uploader defect, and the initial six-alias verification claim was incorrect.
+The defect is fixed. All six literal img/ keys listed below were independently
+fetched and verified, and a full bucket listing now contains exactly those six
+objects (182,160 bytes). The three mistaken pilot copies were removed only after
+the intended replacements passed verification. Original k4-images is unchanged.
+Evidence: docs/native-delivery-pilot-key-correction-2026-12-09.json.
+Wayne has created pilot response-header/cache rules; both DNS names were absent.
+Custom domains and the Cloud Connector rule have not yet been created. The bucket
+remains private. The six public paths in this setup remain the intended paths.
+
+Prepared bucket: k4-native-delivery-pilot-20261209
+Artwork: i-gJ9dPt9 (The Pack Horse), published serial 5.
+Six exact public-display WebP aliases are already uploaded, byte-verified, and
+PRIVATE. Total stored payload: 182,160 bytes. Source k4-images remains private.
+No JPEG, XL, src, x2, original, registry, or management data is in this pilot bucket.
+
+BLOCKER
+Saved Wrangler OAuth was refreshed normally with Wayne's explicit approval. R2
+and zone metadata reads succeed. Cloud Connector and DNS reads return HTTP 403 /
+Cloudflare error 10000. This is a permission boundary, not proof that the Free plan
+lacks Cloud Connector. No production token was read; no alternate token is sought.
+Existing missing cache-rule permission is respected. A dashboard operator must
+apply the isolated settings below; Hank can then run the bounded delivery checks.
+
+1. Select k4-native-delivery-pilot-20261209 in R2. Leave r2.dev disabled. Prepare
+   custom domain native-origin-pilot.k4studios.com in the k4studios.com zone.
+   Before enabling public access, stage the response policies below for BOTH
+   native-origin-pilot.k4studios.com and native-pilot.k4studios.com. Do not connect
+   any custom domain to k4-images. Do not alter apex, www, Expeditions or Netlify.
+
+2. For just those two pilot hostnames, apply response headers:
+     X-Robots-Tag: noindex, noimageindex, noai, noimageai
+     X-Content-Type-Options: nosniff
+   The noindex/noimageindex additions are pilot-only, keeping this temporary origin
+   out of search. Permanent public S/M/L images must retain their existing indexing
+   eligibility and AI opt-outs; do not carry pilot noindex into a later cutover.
+   Cache-Control is already stored per object as:
+     public, max-age=86400, must-revalidate
+   Check that browser/edge rules do not override this upward or add stale serving.
+   If rules cannot be staged before exposure, keep public access disabled until
+   they can be applied; object custom metadata is not a substitute for headers.
+
+3. In Rules -> Cloud Connector, ADD one rule; do not replace existing rules.
+   Name: K4 isolated native delivery proof 2026-12-09
+   Provider: Cloudflare R2
+   Bucket: k4-native-delivery-pilot-20261209
+   Origin/custom domain: native-origin-pilot.k4studios.com
+   Custom expression (all six paths are exact bucket keys prefixed by /):
+
+   (http.host eq "native-pilot.k4studios.com") and
+   (http.request.method in {"GET" "HEAD"}) and
+   (http.request.uri.path in {
+     "/img/i-gJ9dPt9/s.webp"
+     "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp"
+     "/img/i-gJ9dPt9/m.webp"
+     "/img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.webp"
+     "/img/i-gJ9dPt9/l.webp"
+     "/img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.webp"
+   })
+
+   Preserve URI path and query string. No checksum rewrite, Worker, per-image
+   readiness lookup, transform-on-request, redirect or Netlify function is needed.
+   Use the dashboard's proxied-DNS prompt for the NEW native-pilot hostname; do
+   not repoint an existing hostname. If either proposed name already exists,
+   stop and report the conflict rather than repurpose it.
+
+4. Review Worker routes for both pilot hosts. Existing apex/www /img/* routes stay
+   untouched. Do not attach a Worker to either pilot host. Existing website image
+   URLs are not tested on their production hostname yet: that remains a separate
+   approved canary. Matching public paths on a pilot host is only a partial proof.
+
+5. Tell Hank when the isolated hostnames and rule are ready. Hank will run <=36
+   controlled image probes plus two known Worker controls with a <=2-minute tail.
+   No full gallery warm-up. Tests compare hashes, decoded dimensions, WebP MIME,
+   policy headers, validators, Age, actual browser reuse, cold/warm CDN behavior,
+   no-JavaScript access, query preservation and absence from complete Worker logs.
+   A successful request + no Worker event is accepted only if the tail shows its
+   known controls and reports no sampling/drop condition. HIT alone proves nothing
+   about metered Worker requests. Any unverifiable condition remains unproven.
+
+6. Rollback only the newly added pilot rule/domains/DNS if the test fails or ends.
+   Keep the source bucket and its assets unchanged. Leave the six pilot objects
+   private rather than deleting them without a separate cleanup decision. Do not
+   install an existing-URL route exclusion or broader production cutover.
+
+JPEG COMPATIBILITY
+This first stage deliberately uses six already-prepared WebP aliases. Legacy JPEG
+compatibility is still an explicit unresolved cutover test. Do not relabel WebP
+as JPEG, expose XL as a shortcut, or claim all historical URL forms are covered.
+Six further JPEG aliases fit within the approved maximum only after approved
+source bytes and their current source watermark metadata are verified.
+
+Measured evidence: tmp/cloud-connector-proof/staged-pilot.json and
+tmp/cloud-connector-proof/r2-verification.json. Durable summary is linked from
+docs/cloudflare-controlled-stage-results-2026-12-09.json.
+
+Reference: https://developers.cloudflare.com/rules/cloud-connector/create-dashboard/
+R2 requires a public custom domain in the same zone; r2.dev is unsupported:
+https://developers.cloudflare.com/rules/cloud-connector/providers/

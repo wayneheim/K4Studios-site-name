@@ -1,0 +1,720 @@
+{
+  "checkedAt": "2026-12-10T01:45:39.385Z",
+  "reviewDateLocal": "2026-12-09",
+  "status": "Legacy JPEG and controlled missing-derivative compatibility passed; origin TLS 1.2 enforced; www canary prepared, not authorized or performed",
+  "scope": {
+    "imageKey": "i-gJ9dPt9",
+    "totalPublicAliases": 12,
+    "webpAliases": 6,
+    "jpegAliases": 6,
+    "storedBytes": 769432,
+    "onlyPilotBucketChanged": true,
+    "productionWebsiteRoutesChanged": 0,
+    "productionWebsiteImageRequests": 0
+  },
+  "jpeg": {
+    "sourceIdentity": {
+      "checksum": "c299696f90b6924ac128862027f33719",
+      "serial": 5,
+      "sourceStableBeforeAndAfter": true,
+      "currentOwnerWatermarkMetadata": false
+    },
+    "reencoded": false,
+    "cloudflareTransforms": 0,
+    "metadataHttpRequestsIncludingInitialRedirect": 5,
+    "smugMugJpegDownloads": 3,
+    "prepared": [
+      {
+        "key": "img/i-gJ9dPt9/s.jpg",
+        "slot": "s",
+        "bytes": 46079,
+        "sha256": "47ac1caf3090ec3f7f6615983e3aec42dddff32e30bfece139d545975c08d092",
+        "width": 400,
+        "height": 300,
+        "mime": "image/jpeg"
+      },
+      {
+        "key": "img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.jpg",
+        "slot": "s",
+        "bytes": 46079,
+        "sha256": "47ac1caf3090ec3f7f6615983e3aec42dddff32e30bfece139d545975c08d092",
+        "width": 400,
+        "height": 300,
+        "mime": "image/jpeg"
+      },
+      {
+        "key": "img/i-gJ9dPt9/m.jpg",
+        "slot": "m",
+        "bytes": 92487,
+        "sha256": "ae1eef22af52c75dbcaeccd716779877905c09adc6c071ef142643ba351d20aa",
+        "width": 600,
+        "height": 450,
+        "mime": "image/jpeg"
+      },
+      {
+        "key": "img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.jpg",
+        "slot": "m",
+        "bytes": 92487,
+        "sha256": "ae1eef22af52c75dbcaeccd716779877905c09adc6c071ef142643ba351d20aa",
+        "width": 600,
+        "height": 450,
+        "mime": "image/jpeg"
+      },
+      {
+        "key": "img/i-gJ9dPt9/l.jpg",
+        "slot": "l",
+        "bytes": 155070,
+        "sha256": "a92ff165b720e58e8d172b2af07f75cd359e4dc5b00029eb206ff2ddafb396ce",
+        "width": 800,
+        "height": 600,
+        "mime": "image/jpeg"
+      },
+      {
+        "key": "img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.jpg",
+        "slot": "l",
+        "bytes": 155070,
+        "sha256": "a92ff165b720e58e8d172b2af07f75cd359e4dc5b00029eb206ff2ddafb396ce",
+        "width": 800,
+        "height": 600,
+        "mime": "image/jpeg"
+      }
+    ],
+    "originIntegrity": [
+      {
+        "path": "/img/i-gJ9dPt9/s.jpg",
+        "status": 200,
+        "bytes": 46079,
+        "sha256": "47ac1caf3090ec3f7f6615983e3aec42dddff32e30bfece139d545975c08d092",
+        "width": 400,
+        "height": 300,
+        "mime": "image/jpeg",
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "cacheStatus": "MISS",
+        "robots": "noindex, noimageindex, noai, noimageai",
+        "nosniff": "nosniff"
+      },
+      {
+        "path": "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.jpg",
+        "status": 200,
+        "bytes": 46079,
+        "sha256": "47ac1caf3090ec3f7f6615983e3aec42dddff32e30bfece139d545975c08d092",
+        "width": 400,
+        "height": 300,
+        "mime": "image/jpeg",
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "cacheStatus": "MISS",
+        "robots": "noindex, noimageindex, noai, noimageai",
+        "nosniff": "nosniff"
+      },
+      {
+        "path": "/img/i-gJ9dPt9/m.jpg",
+        "status": 200,
+        "bytes": 92487,
+        "sha256": "ae1eef22af52c75dbcaeccd716779877905c09adc6c071ef142643ba351d20aa",
+        "width": 600,
+        "height": 450,
+        "mime": "image/jpeg",
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "cacheStatus": "MISS",
+        "robots": "noindex, noimageindex, noai, noimageai",
+        "nosniff": "nosniff"
+      },
+      {
+        "path": "/img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.jpg",
+        "status": 200,
+        "bytes": 92487,
+        "sha256": "ae1eef22af52c75dbcaeccd716779877905c09adc6c071ef142643ba351d20aa",
+        "width": 600,
+        "height": 450,
+        "mime": "image/jpeg",
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "cacheStatus": "MISS",
+        "robots": "noindex, noimageindex, noai, noimageai",
+        "nosniff": "nosniff"
+      },
+      {
+        "path": "/img/i-gJ9dPt9/l.jpg",
+        "status": 200,
+        "bytes": 155070,
+        "sha256": "a92ff165b720e58e8d172b2af07f75cd359e4dc5b00029eb206ff2ddafb396ce",
+        "width": 800,
+        "height": 600,
+        "mime": "image/jpeg",
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "cacheStatus": "MISS",
+        "robots": "noindex, noimageindex, noai, noimageai",
+        "nosniff": "nosniff"
+      },
+      {
+        "path": "/img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.jpg",
+        "status": 200,
+        "bytes": 155070,
+        "sha256": "a92ff165b720e58e8d172b2af07f75cd359e4dc5b00029eb206ff2ddafb396ce",
+        "width": 800,
+        "height": 600,
+        "mime": "image/jpeg",
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "cacheStatus": "MISS",
+        "robots": "noindex, noimageindex, noai, noimageai",
+        "nosniff": "nosniff"
+      }
+    ],
+    "connectorIntegrityAndCaching": {
+      "startedAt": "2026-12-10T01:37:19.431Z",
+      "pilotHttpRequests": 12,
+      "rows": [
+        {
+          "phase": "connector-jpeg",
+          "path": "/img/i-gJ9dPt9/s.jpg",
+          "query": "",
+          "status": 200,
+          "bytes": 46079,
+          "sha256": "47ac1caf3090ec3f7f6615983e3aec42dddff32e30bfece139d545975c08d092",
+          "width": 400,
+          "height": 300,
+          "mime": "image/jpeg",
+          "cacheControl": "public, max-age=86400, must-revalidate",
+          "cacheStatus": "MISS",
+          "robots": "noindex, noimageindex, noai, noimageai",
+          "nosniff": "nosniff",
+          "age": null
+        },
+        {
+          "phase": "connector-jpeg",
+          "path": "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.jpg",
+          "query": "?__k4delivery=r2-20261129",
+          "status": 200,
+          "bytes": 46079,
+          "sha256": "47ac1caf3090ec3f7f6615983e3aec42dddff32e30bfece139d545975c08d092",
+          "width": 400,
+          "height": 300,
+          "mime": "image/jpeg",
+          "cacheControl": "public, max-age=86400, must-revalidate",
+          "cacheStatus": "MISS",
+          "robots": "noindex, noimageindex, noai, noimageai",
+          "nosniff": "nosniff",
+          "age": null
+        },
+        {
+          "phase": "connector-jpeg",
+          "path": "/img/i-gJ9dPt9/m.jpg",
+          "query": "",
+          "status": 200,
+          "bytes": 92487,
+          "sha256": "ae1eef22af52c75dbcaeccd716779877905c09adc6c071ef142643ba351d20aa",
+          "width": 600,
+          "height": 450,
+          "mime": "image/jpeg",
+          "cacheControl": "public, max-age=86400, must-revalidate",
+          "cacheStatus": "MISS",
+          "robots": "noindex, noimageindex, noai, noimageai",
+          "nosniff": "nosniff",
+          "age": null
+        },
+        {
+          "phase": "connector-jpeg",
+          "path": "/img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.jpg",
+          "query": "?__k4delivery=r2-20261129",
+          "status": 200,
+          "bytes": 92487,
+          "sha256": "ae1eef22af52c75dbcaeccd716779877905c09adc6c071ef142643ba351d20aa",
+          "width": 600,
+          "height": 450,
+          "mime": "image/jpeg",
+          "cacheControl": "public, max-age=86400, must-revalidate",
+          "cacheStatus": "MISS",
+          "robots": "noindex, noimageindex, noai, noimageai",
+          "nosniff": "nosniff",
+          "age": null
+        },
+        {
+          "phase": "connector-jpeg",
+          "path": "/img/i-gJ9dPt9/l.jpg",
+          "query": "",
+          "status": 200,
+          "bytes": 155070,
+          "sha256": "a92ff165b720e58e8d172b2af07f75cd359e4dc5b00029eb206ff2ddafb396ce",
+          "width": 800,
+          "height": 600,
+          "mime": "image/jpeg",
+          "cacheControl": "public, max-age=86400, must-revalidate",
+          "cacheStatus": "MISS",
+          "robots": "noindex, noimageindex, noai, noimageai",
+          "nosniff": "nosniff",
+          "age": null
+        },
+        {
+          "phase": "connector-jpeg",
+          "path": "/img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.jpg",
+          "query": "?__k4delivery=r2-20261129",
+          "status": 200,
+          "bytes": 155070,
+          "sha256": "a92ff165b720e58e8d172b2af07f75cd359e4dc5b00029eb206ff2ddafb396ce",
+          "width": 800,
+          "height": 600,
+          "mime": "image/jpeg",
+          "cacheControl": "public, max-age=86400, must-revalidate",
+          "cacheStatus": "MISS",
+          "robots": "noindex, noimageindex, noai, noimageai",
+          "nosniff": "nosniff",
+          "age": null
+        },
+        {
+          "phase": "connector-jpeg-repeat",
+          "path": "/img/i-gJ9dPt9/s.jpg",
+          "query": "",
+          "status": 200,
+          "bytes": 46079,
+          "sha256": "47ac1caf3090ec3f7f6615983e3aec42dddff32e30bfece139d545975c08d092",
+          "width": 400,
+          "height": 300,
+          "mime": "image/jpeg",
+          "cacheControl": "public, max-age=86400, must-revalidate",
+          "cacheStatus": "HIT",
+          "robots": "noindex, noimageindex, noai, noimageai",
+          "nosniff": "nosniff",
+          "age": "1"
+        },
+        {
+          "phase": "connector-jpeg-repeat",
+          "path": "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.jpg",
+          "query": "?__k4delivery=r2-20261129",
+          "status": 200,
+          "bytes": 46079,
+          "sha256": "47ac1caf3090ec3f7f6615983e3aec42dddff32e30bfece139d545975c08d092",
+          "width": 400,
+          "height": 300,
+          "mime": "image/jpeg",
+          "cacheControl": "public, max-age=86400, must-revalidate",
+          "cacheStatus": "HIT",
+          "robots": "noindex, noimageindex, noai, noimageai",
+          "nosniff": "nosniff",
+          "age": "1"
+        },
+        {
+          "phase": "connector-jpeg-repeat",
+          "path": "/img/i-gJ9dPt9/m.jpg",
+          "query": "",
+          "status": 200,
+          "bytes": 92487,
+          "sha256": "ae1eef22af52c75dbcaeccd716779877905c09adc6c071ef142643ba351d20aa",
+          "width": 600,
+          "height": 450,
+          "mime": "image/jpeg",
+          "cacheControl": "public, max-age=86400, must-revalidate",
+          "cacheStatus": "HIT",
+          "robots": "noindex, noimageindex, noai, noimageai",
+          "nosniff": "nosniff",
+          "age": "1"
+        },
+        {
+          "phase": "connector-jpeg-repeat",
+          "path": "/img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.jpg",
+          "query": "?__k4delivery=r2-20261129",
+          "status": 200,
+          "bytes": 92487,
+          "sha256": "ae1eef22af52c75dbcaeccd716779877905c09adc6c071ef142643ba351d20aa",
+          "width": 600,
+          "height": 450,
+          "mime": "image/jpeg",
+          "cacheControl": "public, max-age=86400, must-revalidate",
+          "cacheStatus": "HIT",
+          "robots": "noindex, noimageindex, noai, noimageai",
+          "nosniff": "nosniff",
+          "age": "0"
+        },
+        {
+          "phase": "connector-jpeg-repeat",
+          "path": "/img/i-gJ9dPt9/l.jpg",
+          "query": "",
+          "status": 200,
+          "bytes": 155070,
+          "sha256": "a92ff165b720e58e8d172b2af07f75cd359e4dc5b00029eb206ff2ddafb396ce",
+          "width": 800,
+          "height": 600,
+          "mime": "image/jpeg",
+          "cacheControl": "public, max-age=86400, must-revalidate",
+          "cacheStatus": "HIT",
+          "robots": "noindex, noimageindex, noai, noimageai",
+          "nosniff": "nosniff",
+          "age": "0"
+        },
+        {
+          "phase": "connector-jpeg-repeat",
+          "path": "/img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.jpg",
+          "query": "?__k4delivery=r2-20261129",
+          "status": 200,
+          "bytes": 155070,
+          "sha256": "a92ff165b720e58e8d172b2af07f75cd359e4dc5b00029eb206ff2ddafb396ce",
+          "width": 800,
+          "height": 600,
+          "mime": "image/jpeg",
+          "cacheControl": "public, max-age=86400, must-revalidate",
+          "cacheStatus": "HIT",
+          "robots": "noindex, noimageindex, noai, noimageai",
+          "nosniff": "nosniff",
+          "age": "0"
+        }
+      ],
+      "failures": [],
+      "productionWebsiteRequests": 0,
+      "completedAt": "2026-12-10T01:37:21.760Z",
+      "passed": true
+    },
+    "protocolChecks": {
+      "checkedAt": "2026-12-10T01:34:16.147Z",
+      "passed": true,
+      "pilotHttpRequests": 3,
+      "rows": [
+        {
+          "path": "/img/i-gJ9dPt9/s.jpg",
+          "method": "HEAD",
+          "status": 200,
+          "bytes": 0,
+          "headers": {
+            "cache-control": "public, max-age=86400, must-revalidate",
+            "cf-cache-status": "DYNAMIC",
+            "content-type": "image/jpeg",
+            "etag": "W/\"eaa8cca846bd8fa7a6076df49f9c8363\"",
+            "x-content-type-options": "nosniff",
+            "x-robots-tag": "noindex, noimageindex, noai, noimageai"
+          }
+        },
+        {
+          "path": "/img/i-gJ9dPt9/s.jpg",
+          "method": "GET",
+          "status": 304,
+          "bytes": 0,
+          "headers": {
+            "cache-control": "public, max-age=86400, must-revalidate",
+            "cf-cache-status": "HIT",
+            "etag": "\"eaa8cca846bd8fa7a6076df49f9c8363\"",
+            "x-content-type-options": "nosniff",
+            "x-robots-tag": "noindex, noimageindex, noai, noimageai"
+          }
+        },
+        {
+          "path": "/img/i-gJ9dPt9/l.jpg",
+          "method": "GET",
+          "status": 206,
+          "bytes": 32,
+          "headers": {
+            "cache-control": "public, max-age=86400, must-revalidate",
+            "cf-cache-status": "HIT",
+            "content-length": "32",
+            "content-range": "bytes 0-31/155070",
+            "content-type": "image/jpeg",
+            "etag": "\"80ccc99e92ead3a1245d43b66fb9cf64\"",
+            "x-content-type-options": "nosniff",
+            "x-robots-tag": "noindex, noimageindex, noai, noimageai"
+          }
+        }
+      ]
+    }
+  },
+  "missingRecovery": {
+    "startedAt": "2026-12-10T01:32:08.419Z",
+    "imageKey": "i-gJ9dPt9",
+    "derivative": "m.jpg",
+    "publicPath": "/img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.jpg",
+    "tag": "139c66fb-9af6-4ada-8f00-76a9017a8c42",
+    "correctSiteReferrer": true,
+    "nodeProbes": [
+      {
+        "status": 404,
+        "bytes": 27150,
+        "sha256": "62c1c0b235e26952857139537b65f8272026cd1c385c1bf6dba20481ee8a6619",
+        "mime": "text/html",
+        "cacheStatus": "BYPASS",
+        "cacheControl": null
+      },
+      {
+        "status": 200,
+        "bytes": 92487,
+        "sha256": "ae1eef22af52c75dbcaeccd716779877905c09adc6c071ef142643ba351d20aa",
+        "mime": "image/jpeg",
+        "cacheStatus": "MISS",
+        "cacheControl": "public, max-age=86400, must-revalidate"
+      }
+    ],
+    "browserRequests": [
+      {
+        "visit": 1,
+        "id": "42812.2",
+        "fromCache": false
+      },
+      {
+        "visit": 2,
+        "id": "42812.5",
+        "fromCache": false
+      },
+      {
+        "visit": 3,
+        "id": "42812.8",
+        "fromCache": true
+      }
+    ],
+    "browserResponses": [
+      {
+        "visit": 2,
+        "id": "42812.5",
+        "status": 200,
+        "fromDiskCache": false,
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "cacheStatus": "HIT"
+      },
+      {
+        "visit": 3,
+        "id": "42812.8",
+        "status": 200,
+        "fromDiskCache": false,
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "cacheStatus": "HIT"
+      }
+    ],
+    "browserFailures": [
+      {
+        "visit": 1,
+        "id": "42812.2",
+        "error": "net::ERR_BLOCKED_BY_ORB"
+      }
+    ],
+    "dimensions": [
+      {
+        "visit": 1,
+        "width": 0
+      },
+      {
+        "visit": 2,
+        "width": 600
+      },
+      {
+        "visit": 3,
+        "width": 600
+      }
+    ],
+    "puts": 1,
+    "gets": 2,
+    "deletes": 1,
+    "failures": [],
+    "recoveryPassed": true,
+    "siteBuilds": 0,
+    "edgePurges": 0,
+    "browserCacheClears": 0,
+    "sameExactUrl": true,
+    "authenticatedRepair": "Restored only the deliberately removed pilot JPEG using authenticated R2 management; public verification before completion. This is not a deployed Image Manager UI adapter.",
+    "httpRequestCount": 4,
+    "completedAt": "2026-12-10T01:32:14.928Z",
+    "passed": true,
+    "initialFixtureCorrection": "The earlier apparent browser recovery failure was a localhost foreign-referrer hotlink block, not a JPEG encoding or stale-miss defect. The corrected fixture uses the legitimate K4 referrer and captures failed requests as well as responses.",
+    "hotlinkEvidence": {
+      "startedAt": "2026-12-10T01:30:38.157Z",
+      "node": [
+        {
+          "referer": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+          "status": 200,
+          "mime": "image/jpeg",
+          "cacheStatus": "HIT",
+          "bytes": 92487
+        },
+        {
+          "referer": "https://outside.example/",
+          "status": 403,
+          "mime": "text/html; charset=UTF-8",
+          "cacheStatus": null,
+          "bytes": 7187
+        }
+      ],
+      "browser": [
+        {
+          "correctReferrer": false,
+          "responses": [],
+          "requestFailures": [
+            {
+              "url": "https://native-origin-pilot.k4studios.com/img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.jpg",
+              "error": "net::ERR_BLOCKED_BY_ORB"
+            }
+          ],
+          "width": 0
+        },
+        {
+          "correctReferrer": true,
+          "responses": [
+            {
+              "status": 200,
+              "headers": {
+                "cache-control": "public, max-age=86400, must-revalidate",
+                "content-encoding": "zstd",
+                "cf-cache-status": "HIT",
+                "cf-ray": "a6787c47cd34a9c0-CMH",
+                "content-type": "image/jpeg"
+              }
+            }
+          ],
+          "requestFailures": [],
+          "width": 600
+        }
+      ],
+      "httpRequests": 4,
+      "completedAt": "2026-12-10T01:30:38.815Z"
+    },
+    "conclusion": "Same exact URL recovered 404 -> 200 after authenticated restoration, then browser cache reused it. No edge purge, website build or browser-cache clearing. This validates pilot object repair behavior, not a shipped Image Manager UI/executor.",
+    "errorPolicyLimit": "404 response was BYPASS with no explicit Cache-Control. This browser sample recovered correctly; an explicit browser error policy is still proposed in the canary impact statement, not silently deployed."
+  },
+  "tls": {
+    "approvedChange": "Only R2 pilot origin minTLS to 1.2",
+    "afterPropagation": {
+      "checkedAt": "2026-12-10T01:37:36.081Z",
+      "domains": [
+        {
+          "domain": "native-origin-pilot.k4studios.com",
+          "status": {
+            "ssl": "active",
+            "ownership": "active"
+          },
+          "zoneId": "bb6ab9b09eedd5be046ef4940b4ffe20",
+          "zoneName": "k4studios.com",
+          "minTLS": "1.2",
+          "enabled": true
+        }
+      ],
+      "handshakes": [
+        {
+          "host": "native-origin-pilot.k4studios.com",
+          "requested": "TLSv1",
+          "error": "ERR_SSL_TLSV1_ALERT_PROTOCOL_VERSION"
+        },
+        {
+          "host": "native-origin-pilot.k4studios.com",
+          "requested": "TLSv1.1",
+          "error": "ERR_SSL_TLSV1_ALERT_PROTOCOL_VERSION"
+        },
+        {
+          "host": "native-origin-pilot.k4studios.com",
+          "requested": "TLSv1.2",
+          "negotiated": "TLSv1.2",
+          "authorized": true
+        },
+        {
+          "host": "native-origin-pilot.k4studios.com",
+          "requested": "TLSv1.3",
+          "negotiated": "TLSv1.3",
+          "authorized": true
+        },
+        {
+          "host": "native-pilot.k4studios.com",
+          "requested": "TLSv1",
+          "negotiated": "TLSv1",
+          "authorized": true
+        },
+        {
+          "host": "native-pilot.k4studios.com",
+          "requested": "TLSv1.1",
+          "negotiated": "TLSv1.1",
+          "authorized": true
+        },
+        {
+          "host": "native-pilot.k4studios.com",
+          "requested": "TLSv1.2",
+          "negotiated": "TLSv1.2",
+          "authorized": true
+        },
+        {
+          "host": "native-pilot.k4studios.com",
+          "requested": "TLSv1.3",
+          "negotiated": "TLSv1.3",
+          "authorized": true
+        }
+      ]
+    },
+    "frontLegacyHttp": {
+      "checkedAt": "2026-12-10T01:37:59.595Z",
+      "host": "native-pilot.k4studios.com",
+      "headRequests": 2,
+      "rows": [
+        {
+          "requested": "TLSv1",
+          "statusLine": "HTTP/1.1 200 OK"
+        },
+        {
+          "requested": "TLSv1.1",
+          "statusLine": "HTTP/1.1 200 OK"
+        }
+      ]
+    },
+    "remaining": "Front hostname is an ordinary proxied host and still serves legacy TLS; exact pilot-only HTTP-block dashboard rule is provided. True per-host handshake control needs ACM or separately approved zone setting; no zone-wide change or subscription authorized."
+  },
+  "requestBudget": {
+    "maximumPilotHttpRequestsThisCompatibilityStage": 36,
+    "knownRequests": 34,
+    "earlierUninstrumentedBrowserRequestsUpperBound": 2,
+    "combinedUpperBound": 36,
+    "note": "Initial invalid-referrer fixture navigated at most twice before stopping; its precise browser wire count was not recorded. Upper bound is reported rather than inventing an exact total. No additional www Worker controls in this phase."
+  },
+  "management": {
+    "jpegPilotObjectPuts": 8,
+    "jpegPilotObjectGets": 9,
+    "temporaryPilotCopyDeletes": 2,
+    "allRemovedPilotCopiesRestoredAndVerified": true,
+    "originalK4ImagesMutations": 0,
+    "originTlsSettingUpdates": 1,
+    "d1ProtectionReadRows": 81,
+    "d1Writes": 0,
+    "d1RecordDeletions": 0,
+    "newSchedules": 0,
+    "workerDeployments": 0,
+    "netlifyBuildsOrDeploys": 0
+  },
+  "canary": {
+    "approvalPackage": "docs/www-native-image-canary-approval-2026-12-09.txt",
+    "target": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp?__k4delivery=r2-20261129",
+    "maximumControlledRequestsProposed": 20,
+    "maximumWindowMinutes": 10,
+    "configuredOrRun": false,
+    "guardReadiness": {
+      "preparedAt": "2026-12-10T01:44:00.480Z",
+      "scope": "One small-S canary only; no deployment",
+      "liveImageVerifiedBotBypass": "true",
+      "completeIpSnapshot": true,
+      "activeIpRecords": 15,
+      "validIpsIncluded": 15,
+      "invalidLegacyValuesExcluded": 0,
+      "expressionBytes": 2123,
+      "privateExpressionFile": "tmp/cloud-connector-proof/www-canary-guard-private.txt",
+      "sourceProtectionD1Meter": [
+        {
+          "rowsRead": 1,
+          "rowsWritten": 0
+        },
+        {
+          "rowsRead": 6,
+          "rowsWritten": 0
+        },
+        {
+          "rowsRead": 74,
+          "rowsWritten": 0
+        }
+      ],
+      "reads": 81,
+      "writes": 0,
+      "largeImageFriction": "Not applied to size s by existing code; large images stay on Worker",
+      "runtimeFlags": {
+        "bot_block_enabled": "1",
+        "bot_friction_enabled": "1",
+        "bot_intel_enabled": "1"
+      },
+      "operatorRequirements": [
+        "Deploy the private exact guard before route exclusion",
+        "Verify emergency-block and existing bypass semantics against the live rules",
+        "Freeze owner block/unblock/flag changes for the short canary or refresh/abort if they change",
+        "Keep existing zone WAF and hotlink rules enabled",
+        "Do not extend this frozen snapshot into a full production cutover without management-time blocklist synchronization"
+      ]
+    },
+    "requiresApproval": true
+  },
+  "instructions": "docs/pilot-tls12-and-jpeg-dashboard-steps-2026-12-09.txt",
+  "workerBypassNote": "The prior accepted WebP proof established native-host bypass with controlled provider trace. This JPEG phase adds byte/format/protocol and cache compatibility; it did not open another trace or claim an independent Worker-invoice measurement.",
+  "next": "Review the one-URL canary; after approved success, prepare the full permanent namespace and controlled cutover diff without changing public URLs or adding migration-era fallback.",
+  "sourceReadinessGate": "Permanent publication and replacement still require derivative readiness and live authenticated management adapters; isolated repair tests are not a claim that those production integrations are deployed."
+}

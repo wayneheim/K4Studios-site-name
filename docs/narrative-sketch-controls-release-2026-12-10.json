@@ -1,0 +1,201 @@
+{
+  "checkedAt": "2026-12-10T21:18:07.153Z",
+  "status": "Published and verified at a fresh production URL; ordinary HTML cache still has the previous version",
+  "deployment": {
+    "checkedAt": "2026-12-10T21:17:29.717Z",
+    "id": "6b1b169956504848240dc53c",
+    "state": "ready",
+    "publishedAt": "2026-12-10T21:17:11.901Z",
+    "url": "https://www.k4studios.com",
+    "deployUrl": "https://6b1b169956504848240dc53c--k4studios.netlify.app",
+    "title": "Narratives Color: Sketch filter, live counts and delayed descriptions"
+  },
+  "baselineDeploy": "6b1b1202a4304b92edef77fb",
+  "changes": {
+    "scope": "Narratives Color only; other /all panels remain off",
+    "sketch": {
+      "symbol": "✽",
+      "count": 274,
+      "behavior": "Only open-edition cards offering Sketch. Legacy limited-card Sketch flags do not qualify. URL and stored chapter/return selections restore Sketch."
+    },
+    "counts": {
+      "behavior": "Every theme and Favorites button previews choosing that curation under current orientation, OIM, series and title search. Current theme/Favorites are excluded from preview counts because they replace one another.",
+      "zeroCounts": "Selectable with honest empty results; Clear all resets every filter",
+      "favoritesAccessibleLabel": "Updated with the visible live count"
+    },
+    "tooltips": {
+      "hoverDelayMilliseconds": 350,
+      "entranceDurationMilliseconds": 180,
+      "downwardMovementPixels": 8,
+      "finalOffsetPixels": 4,
+      "keyboard": "Immediate visibility",
+      "dismissal": "Immediate",
+      "reducedMotion": "No movement",
+      "touch": "Single tap filters with no hover trap"
+    }
+  },
+  "build": {
+    "passed": true,
+    "stages": 28,
+    "seconds": 264.60647570000003,
+    "log": "tmp/themes-production-20261210/tmp/sketch-grid-build.log"
+  },
+  "verification": {
+    "automatedTests": 51,
+    "built": {
+      "origin": "http://127.0.0.1:4331",
+      "checkedAt": "2026-12-10T21:14:32.898Z",
+      "checks": [
+        "Sketch 274 open editions; excludes all limited works; selection survives reload; all 18 curation counts match prospective intersections of orientation, OIM, series and search; 350ms hover delay; animated downward entrance; immediate dismissal; immediate keyboard description; reduced-motion support",
+        "Five series buttons fit eight desktop/mobile widths; tooltip stays within viewport; touch tap filters immediately without a hover trap"
+      ],
+      "errors": [],
+      "sketchCount": 274,
+      "passed": true
+    },
+    "live": {
+      "origin": "https://www.k4studios.com",
+      "checkedAt": "2026-12-10T21:17:37.388Z",
+      "checks": [
+        "Sketch 274 open editions; excludes all limited works; selection survives reload; all 18 curation counts match prospective intersections of orientation, OIM, series and search; 350ms hover delay; animated downward entrance; immediate dismissal; immediate keyboard description; reduced-motion support",
+        "Five series buttons fit eight desktop/mobile widths; tooltip stays within viewport; touch tap filters immediately without a hover trap"
+      ],
+      "errors": [],
+      "sketchCount": 274,
+      "passed": true
+    },
+    "photographs": {
+      "checkedAt": "2026-12-10T21:17:35.864Z",
+      "origin": "https://www.k4studios.com",
+      "label": "sketch-live",
+      "checks": [
+        "All 18 controls; Humor 50; Favorites 70 / OIM intersection 41; OIM 155 / Humor intersection 34; series 272 / 254 / 22; empty section removal; other filters survive ALL; one font; unboxed OIM; loose tracking",
+        "Real gallery photograph and OIM badge decode; desktop/mobile layout; another /all page has no new panel",
+        "Real Expedition thumbnail and lightbox photographs decode via their preserved SmugMug URLs"
+      ],
+      "errors": [],
+      "photoResponses": [
+        {
+          "url": "https://www.k4studios.com/img/i-CGgQbpL/s/the-wire-between-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "status": 200,
+          "type": "image/webp"
+        },
+        {
+          "url": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/2/LsM8RsHMh4tkjqBktJRgxPSwtrkTZv92m8HXCJZh5/M/_HF24220-Edit-Edit-M.jpg",
+          "status": 200,
+          "type": "image/jpeg"
+        },
+        {
+          "url": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fBk56hh/1/NSCV2mqSrgBqs69HnBdcc8GWcjZ7Zxx7XxSfTcRZJ/L/_HF21792-Edit-L.jpg",
+          "status": 200,
+          "type": "image/jpeg"
+        }
+      ],
+      "photograph": {
+        "src": "https://www.k4studios.com/img/i-CGgQbpL/s/the-wire-between-western-cowboy-art.webp?__k4delivery=r2-20261129",
+        "width": 250,
+        "height": 182
+      },
+      "expeditionThumbnail": {
+        "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/2/LsM8RsHMh4tkjqBktJRgxPSwtrkTZv92m8HXCJZh5/M/_HF24220-Edit-Edit-M.jpg",
+        "width": 333,
+        "height": 450
+      },
+      "expeditionLightbox": {
+        "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fBk56hh/1/NSCV2mqSrgBqs69HnBdcc8GWcjZ7Zxx7XxSfTcRZJ/L/_HF21792-Edit-L.jpg",
+        "width": 425,
+        "height": 600
+      },
+      "passed": true
+    },
+    "config": {
+      "checkedAt": "2026-12-10T21:16:06.560Z",
+      "buildDir": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\themes-production-20261210",
+      "configPath": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\themes-production-20261210\\netlify.toml",
+      "functions": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\themes-production-20261210\\netlify\\functions",
+      "expected": "C:\\Users\\Wayne\\Documents\\GitHub\\K4-Studios\\tmp\\themes-production-20261210"
+    }
+  },
+  "cache": {
+    "releaseDataPurge": "17 standard URLs cleared with existing scoped publisher; no production Netlify credentials read",
+    "ordinaryUrl": {
+      "checkedAt": "2026-12-10T21:17:36.850Z",
+      "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+      "status": 200,
+      "hasSketchFilter": false,
+      "cloudflareCacheStatus": "HIT",
+      "age": null,
+      "cacheControl": "public,max-age=3600,must-revalidate"
+    },
+    "htmlPurge": "Not attempted again after prior automatic review rejection; owner action or a newly scoped token required",
+    "testUrl": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all?grid-release=6b1b169956504848240dc53c"
+  },
+  "servingInventory": {
+    "publicPages": "Physical build-time HTML/data. All 29 collections, saved theme views, artwork routes, and Expedition build fallback pages passed artifact checks. Public gallery browsing adds zero Netlify function invocations.",
+    "newFunctions": 0,
+    "newSchedules": 0,
+    "cachePolicyChanges": 0,
+    "addedNetlifyFunctionInvocationsPerDay": 0,
+    "addedCloudflareWorkerInvocationsPerDay": 0,
+    "remainingSSR": [
+      {
+        "lane": "Admin: single standing live-data exception",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cachePolicy": "Existing live-data tools; no shared cache added. Recorded Data Swapper no-cache; certificate route has no explicit source override. Live read/write endpoints preserved.",
+        "expectedInvocationsPerDay": "Wayne-only administrative use; latest recorded 24h accounting sample observed 0 admin markers across 29 functions. SSR pagination was capped, so this is not a complete daily invocation count or a configured cap.",
+        "measuredLaneAccounting": {
+          "checkedAt": "2026-12-08T16:56:51.528Z",
+          "window": {
+            "from": "2026-12-07T16:56:48.959Z",
+            "to": "2026-12-08T16:56:48.959Z"
+          },
+          "adminLaneObservedInvocations": 0,
+          "budgetMarkers": 3,
+          "providerReportLines": 396,
+          "functionsChecked": 29,
+          "managementLogPages": 33,
+          "issues": [
+            "ssr: limited to five log pages"
+          ],
+          "scope": "Existing Netlify function logs only. Administrative markers aggregated as one lane; raw logs, request identifiers and customer data are never persisted. Marker counts are measured observations, not a hard budget or a completeness claim for uninstrumented history. No functions invoked for this read."
+        }
+      },
+      {
+        "lane": "Existing transactional compatibility endpoint",
+        "route": "/api/cart/quote",
+        "cachePolicy": "no-store",
+        "expectedInvocationsPerDay": "0 from active checkout, which uses the existing Cloudflare commerce worker. Any direct request admitted to this endpoint would invoke it once; direct daily volume is not measured by this release."
+      }
+    ],
+    "inventoryNote": "Existing SSR routes and cache policies unchanged. Prior partial administrative accounting retained as evidence, not a current daily measurement. Public collection filtering uses physical HTML plus browser DOM operations.",
+    "ssrRouting": [
+      "/admin/GalleryDataSwapper",
+      "/admin/gallerydataswapper",
+      "/admin/print/certificate/:certificateId",
+      "/admin/print/certificate/:certificateid",
+      "/api/cart/quote"
+    ],
+    "netlify": {
+      "functions": 29,
+      "edgeFunctions": 3,
+      "newFunctions": 0,
+      "newSSR": 0,
+      "addedBrowsingInvocationsPerDay": 0,
+      "addedTransactionInvocationsPerDay": 0
+    },
+    "cloudflare": {
+      "workerDeployments": 0,
+      "newSchedules": 0,
+      "addedOngoingInvocationsPerDay": 0,
+      "existingExpeditionDelivery": "Saved live HTML/data and existing refresh remain active without site publish; SmugMug photos preserved and decoded in browser"
+    },
+    "newOrChangedCachePolicies": 0,
+    "newOrChangedSchedules": 0,
+    "adminMeasurement": "Prior Dec 8 partial 24h sample observed zero admin markers; not remeasured for this release and not a complete daily rate or hard cap."
+  }
+}

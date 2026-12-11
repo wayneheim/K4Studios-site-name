@@ -1,0 +1,167 @@
+EXISTING WWW IMAGE URL CANARY: APPROVAL PACKAGE
+December 9, 2026. PREPARED ONLY. No www route/header/routing change performed.
+
+EXACT SCOPE
+One existing 400x300 S WebP public image URL, one artwork:
+https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp?__k4delivery=r2-20261129
+Underlying R2 key:
+img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp
+Expected SHA-256:
+5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1
+Size 13,070 bytes, WebP, 400x300; same approved pixels and source generation.
+Preserve path, query, image identity, MIME and same bytes. No redirect to a pilot
+hostname or SmugMug. Other sizes, formats, artworks, HTML and Expeditions stay on
+their existing routes. This is a temporary validation exception, not a rollout
+strategy involving thousands of per-image routes.
+
+PRECONDITIONS BEFORE ENABLING
+1. Twelve-alias pilot compatibility and controlled repair/recovery results reviewed.
+   JPEG sources are real JPEGs, not renamed/re-encoded WebPs or restricted files.
+2. Ensure exact object/header/privacy state and identify native protection settings
+   that apply to this www URL. Existing zone WAF/hotlink rules must remain active.
+   Pilot noindex/noimageindex must NOT be applied to an indexable www image.
+3. Relevant emergency-block protection has been prepared from a bounded snapshot:
+   15 active IPs, complete block table range, live bypass setting verified true,
+   and active runtime flags. Three read-only D1 statements read 81 rows and wrote
+   zero. The current size-S path does not apply the large-image traversal/friction
+   checks (those target L/XL/src). Keep those other sizes on the Worker.
+   The combined path/method/emergency-block guard is ready privately at:
+     tmp/cloud-connector-proof/www-canary-guard-private.txt
+   It preserves existing verified-discovery/Bing bypass logic instead of silently
+   changing crawler policy. Raw IP values stay in ignored private files. Refresh
+   the snapshot immediately before the canary; install/verify the exact combined
+   guard before exclusion. During the <=10-minute window, do not change owner
+   block/unblock/runtime flags without refreshing the edge snapshot or aborting.
+   No visitor-time D1 read or new Worker is introduced. A permanent rollout needs
+   management-time synchronization for subsequent block changes, not a forever
+   frozen snapshot. Gate status: expression prepared; not yet deployed/validated.
+4. Saved original route/config IDs and rollback operation are ready. Existing
+   Cloud Connector/cache/header permissions still require Wayne's dashboard lane;
+   do not read a production Netlify token or bypass that permission boundary.
+
+EXACT TEMPORARY CONFIGURATION (ONLY AFTER APPROVAL)
+A. Add one Cloud Connector rule. Provider Cloudflare R2; existing separate pilot
+   bucket k4-native-delivery-pilot-20261209; origin native-origin-pilot.k4studios.com.
+   Filter:
+     (http.host eq "www.k4studios.com") and
+     (http.request.uri.path eq "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp") and
+     (http.request.method in {"GET" "HEAD"})
+   Preserve path/query. Do not replace the existing pilot rule or change DNS.
+
+B. Exact www response-header rule, matching only that hostname/path:
+     X-Robots-Tag: noai, noimageai
+     X-Content-Type-Options: nosniff
+   Set/overwrite X-Robots-Tag so pilot noindex does not leak into www responses.
+   Successful object Cache-Control is already:
+     public, max-age=86400, must-revalidate
+   Respect origin browser/edge TTL, no stale serving. Do not rewrite ETag to fake
+   the old Worker's hash; validators may legitimately change while bytes match.
+
+C. A no-script Worker route exclusion must be MORE specific than the existing
+   www.k4studios.com/img/* Worker route. Proposed pattern:
+     www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp*
+   Script: none. Keep both original apex/www image Worker routes intact.
+   The trailing * is REQUIRED to match the existing delivery query. An exact
+   non-wildcard exclusion would silently leave query-bearing images on the Worker.
+   That * also matches malformed path suffixes. Pair it with a narrowly scoped
+   edge guard that allows only the exact path and GET/HEAD, rejecting suffixes
+   and unsupported methods before origin fallback. Do not send those requests
+   into Netlify rendering/functions. If that guard cannot be installed, stop
+   before adding the exclusion. Never use /img/i-gJ9dPt9/* as a broader shortcut.
+
+   The path-only component below explains wildcard containment. For actual
+   deployment, use the PRIVATE COMBINED GUARD FILE above, which additionally
+   preserves the 15 emergency blocks and their existing bypass semantics.
+   Action Block, ordered before Skip rules. Do not deploy the path-only illustration
+   as if it also preserved emergency blocks:
+     (http.host eq "www.k4studios.com") and
+     starts_with(http.request.uri.path, "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp") and
+     not (
+       (http.request.uri.path eq "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp") and
+       (http.request.method in {"GET" "HEAD"})
+     )
+   Malformed suffixes/unsupported methods return a deliberate edge 403 under this
+   proposal; this small invalid-request behavior change is part of the review.
+
+D. Proposed browser error policy for this exact canary response: no-store for
+   errors (status >=400); success stays 24 hours. This is a separately identified
+   gated public short/error-TTL exception included in the impact statement below.
+   Verify the dashboard supports the response-status condition before relying on
+   it. A response-header rule changes browser policy, not Cloudflare's earlier
+   edge-cache decision. Keep/verify native error responses bypass edge cache;
+   do not claim a header rewrite itself disables edge error caching.
+
+SEQUENCE AND BOUNDS
+Prepare everything disabled where possible. Verify native object/protection rules.
+Take baseline GET/HEAD of the unchanged www URL. Begin a filtered provider trace
+with known unaffected Worker controls, then enable native matching and the specific
+exclusion last. Finite manual test window: no more than ten minutes, no recurring
+monitoring job or scheduled service. Stop immediately on the first integrity,
+protection, public-indexing, routing or budget failure.
+
+Controlled request cap: 20 total HTTP image probes:
+  2 baseline target GET/HEAD + 2 unaffected Worker controls + up to 12 native target
+  GET/HEAD/304/query/browser probes + 2 invalid-suffix/method guard probes + 2 target
+  GET/HEAD after rollback. Browser fixture uses no application JS/analytics or
+  acquisition. Trace window <=2 minutes for the cold/warm core and controls.
+All probes count against one persisted budget; retrying a harness does not reset it.
+
+Pass: unchanged public URL returns exact approved bytes; proper 200/HEAD/304;
+24-hour browser policy, honest Age/Date and repeat reuse; public image indexing
+eligibility/noai/nosniff retained; no cookies/origin leak; native policy rejects
+guard probes; trace sees known controls but no canary image Worker invocations.
+A HIT response by itself is not Worker-bypass evidence. Test existing query and
+bare path. Confirm website HTML still references the same URL. No site build.
+
+ROLLBACK
+Remove the no-script exclusion FIRST, restoring the old image Worker path. Verify
+the URL, then disable/remove only the temporary canary Connector/header/guard
+rules. Keep pilot images and source bucket unchanged. Roll back after the bounded
+test even if successful; a persistent production cutover needs its own approved
+release. Already cached browser pixels cannot be recalled; the approved urgent
+restriction/replacement and targeted edge-purge policy applies if needed.
+
+FUNCTION IMPACT STATEMENT
+Affected: only the www hostname/path above, its unavoidable wildcard suffix scope
+and query forms, and named temporary native edge rules. No new page/data route.
+Why not static: image bytes are already prepared R2 objects. No new rendering or
+public function is required. This is CDN/object routing, not SSR behind a cache.
+Cache success: public, max-age=86400, must-revalidate; edge freshness <=86400,
+no stale extensions. Proposed error exception: browser no-store for this canary's
+errors; edge bypass verified separately. Failure returns an error, never visitor
+acquisition or restricted/master substitution.
+Cloudflare controlled calls: native target/guard probes target 0 image Worker
+invocations; baseline 2 + unaffected controls 2 + rollback 2 = 6 deliberately
+metered existing Worker calls. Worst case all 20 if routing fails; stop early.
+Real visitors: let P be requests for this exact alias during the <=10-minute
+window. Current path costs P image Worker calls; native target is 0 for valid
+requests. P is measured, not guessed from whole-site daily traffic. Unrelated
+requests unchanged. Temporary route/config operations are control-plane calls.
+No transformations; prepared objects unchanged. Cold native requests may read R2;
+CDN HIT/browser HIT avoids those origin reads. No new D1 query/write mechanism,
+no new schedule or recurring cloud invocation. Existing control Worker behavior
+may perform its ordinary security/diagnostic operations.
+Netlify: 0 new browsing, transaction or scheduled function calls/day. Native match
+and suffix guard must prevent fallback into Netlify. Existing SSR/admin lane and
+/api/cart/quote remain unchanged; no site build or serving deploy proposed.
+Freshness: ordinary replacements <=24-hour browser freshness after verified
+publication and edge purge; preserve Date/Age so layers do not add windows. No
+second manual image-publish step. Urgent policy remains separately acknowledged.
+Alternative: leave this URL on the current Worker; it preserves current behavior
+but cannot prove the existing-hostname native route. Pilot hostname proof alone
+does not substitute for this canary.
+
+NEXT ACTION AFTER A SUCCESSFUL APPROVED CANARY
+Proceed directly to permanent-namespace preparation: inventory current/historical
+public aliases; prepare required JPEG/WebP projections; verify every published
+alias before admission; preserve previous published generation while replacements
+prepare; retain alias history, targeted purge and authenticated derivative repair.
+Reuse the demonstrated compact/semantic mapping; no browser stamp/Service Worker,
+visitor-driven acquisition or per-image readiness routing. No blanket image purge
+on an Astro build. Keep private/restricted assets and Expeditions separate. Return
+the concrete namespace manifest and rollback-ready cutover diff for approval;
+the canary does not itself authorize catalog-wide route changes.
+
+References:
+https://developers.cloudflare.com/workers/configuration/routing/routes/#matching-behavior
+https://developers.cloudflare.com/rules/transform/response-header-modification/

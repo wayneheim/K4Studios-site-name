@@ -1,0 +1,73 @@
+---
+export const prerender = true;
+// Experiment only: retain the production canonical and artwork links.
+const activeThemeSlug = "";
+
+import CowboyNarrativeColorAllTest from "@/components/experiments/CowboyNarrativeColorAllTest.astro";
+import { galleryData as rawGalleryData } from "@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs";
+import { entranceData } from "@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/ColorEntranceData.ts";
+import { buildWildWestAllPageDock } from "@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/dock/buildWildWestAllPageDock.ts";
+import { getFormattedLowestStandardPrintPrice } from "@/data/pricing/printSeries.js";
+
+const basePath = "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color";
+const canonicalPath = `${basePath}/all`;
+
+const breadcrumbHtml = [
+  '<a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West">Wild West</a>',
+  '<a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives">Western Narratives</a>',
+  `<a href="${basePath}">Color</a>`,
+  'Collection',
+].join(' | ');
+
+const breadcrumbStructuredItems = [
+  { href: "/Galleries", name: "Galleries" },
+  { href: "/Galleries/Painterly-Fine-Art-Photography", name: "Painterly Fine Art Photography" },
+  { href: "/Galleries/Painterly-Fine-Art-Photography/Facing-History", name: "Facing History" },
+  { href: "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West", name: "Wild West" },
+  { href: "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives", name: "Western Narratives" },
+  { href: basePath, name: "Color" },
+];
+
+const { sectionDockItems, dockCenterIndex } = buildWildWestAllPageDock({
+  currentKey: "western-narrative-color",
+  currentHref: canonicalPath,
+});
+
+const copy = {
+  seoTitle: "Color Western Narrative Art Prints | Wild West Cowboy Photography - Wayne Heim",
+  seoDescription:
+    "Browse {imageCount} color Wild West narrative art prints by Wayne Heim — cowboy pictures, frontier scenes, and western storytelling photography as signed and numbered limited edition prints, with open-edition small works from $25. Collector notes on every image.",
+  indexDefinition:
+    "This page presents the complete color archive of Western Narratives by Wayne Heim. The collection gathers story-driven frontier images built around implication, silence, and the emotional pressure of what lies just outside the frame.",
+  indexLinkNote: "All {imageCount} images link to individual image pages with full stories, metadata, and collector information.",
+  printAvailabilityNote: `All works are available as fine art prints from the small-works \"Sketch Series\" at ${getFormattedLowestStandardPrintPrice()} through ultra-limited signed collector editions. Select images are also available in the Engrained Series - printed on Baltic Birch using a five-layer UV process - with pricing specific to each image.`,
+  commercialH1: "Color Western Narrative Photography Collection",
+  commercialDeck: "{imageCount} cinematic Wild West cowboy pictures and frontier scenes by Wayne Heim.",
+  catalogEntranceTitle: "Story-Driven Fine Art Prints by Wayne Heim",
+  catalogEntranceCopy: "Browse cinematic, painterly photography built as single-frame stories - artwork created for collectors who want more than decoration.",
+  collectionIntro:
+    "Browse the complete collection of color western narrative art — cowboy portraits, frontier action, saloon scenes, open country, and the quiet moments between. Each image is shaped by atmosphere, gesture, and the tension of what happens next. Every artwork opens to its full story, collector notes, image metadata, and available print details.",
+  gatewayCollectionName: "Western Narratives",
+  gatewayIntroCopy:
+    "{imageCount} pieces of Western narrative art in color by Wayne Heim — painterly fine art photography, presented first as signed and numbered limited editions in our Chronicle and Legend series, with select pieces reserved for beginner collectors as open-edition Foundation and small-works \"Sketch\" prints from $25. Cowboy pictures, frontier scenes, action, consequence, and quiet — every image a complete western story in a single frame. To see our ultra-limited collection of work printed into Baltic Birch wood panels, visit our signature Engrained Series.",
+  gatewaySupportingCopy: "Click any work to read the full narrative, explore collector notes, and view print details.",
+};
+---
+
+<CowboyNarrativeColorAllTest activeThemeSlug={activeThemeSlug}
+  pageMetaOverride={{ robots: "noindex, follow" }}
+  rawGalleryData={rawGalleryData}
+  entranceData={entranceData}
+  basePath={basePath}
+  canonicalPath={canonicalPath}
+  breadcrumbHtml={breadcrumbHtml}
+  breadcrumbStructuredItems={breadcrumbStructuredItems}
+  sectionDockItems={sectionDockItems}
+  dockCenterIndex={dockCenterIndex}
+  currentDockTitle="The Wild West Color Narrative Stories"
+  archiveContext={{
+    categoryUrl: "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+    categoryName: "Western Narratives",
+  }}
+  copy={copy}
+/>

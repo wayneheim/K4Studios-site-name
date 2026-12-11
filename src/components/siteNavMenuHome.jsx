@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { ChevronRight } from "lucide-react";
 import { siteNav } from "../data/siteNav.ts";
-import { handleGalleryNavClick } from "../utils/prefetchGallery.ts";
 import "../styles/siteNavMenu.css";
 
 export default function SiteNavMenuHome({ forceMobile = false }) {
@@ -139,10 +138,7 @@ export default function SiteNavMenuHome({ forceMobile = false }) {
             title={!hasKids ? getLeafLabel() : node.label}
             aria-label={!hasKids ? getLeafLabel() : node.label}
             {...(node.external ? { target: "_blank", rel: "nofollow noopener noreferrer" } : {})}
-            onClick={isMobileView() && hasKids ? handleClick : (node.type === "gallery-source" ? (e) => {
-              e.preventDefault();
-              handleGalleryNavClick(node.href);
-            } : undefined)}
+            onClick={isMobileView() && hasKids ? handleClick : undefined}
           >
             {!hasKids ? getLeafLabel() : node.label}
           </a>
@@ -152,10 +148,6 @@ export default function SiteNavMenuHome({ forceMobile = false }) {
               href={node.href || "#"}
               className="mobile-nav-arrow"
               aria-label={`Go to ${node.label}`}
-              onClick={node.type === "gallery-source" ? (e) => {
-                e.preventDefault();
-                handleGalleryNavClick(node.href);
-              } : undefined}
               style={{
                 marginLeft: "auto",
                 padding: "0.25rem 0.5rem",

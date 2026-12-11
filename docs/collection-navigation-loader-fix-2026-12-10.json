@@ -1,0 +1,139 @@
+{
+  "completedAt": "2026-12-10T08:42:45.820Z",
+  "status": "Loader fix LIVE; separately reported slow chapter first-visit remains under investigation",
+  "deployId": "6b1a64f8d48d32f402e0c1e4",
+  "productionUrl": "https://www.k4studios.com",
+  "change": {
+    "file": "src/layouts/BaseLayout.astro",
+    "cause": "A link to the current /all URL with an identical fragment opened the navigation overlay. Assigning the same fragment does not load a new document, so pageshow never dismissed it. Narrative Color normally adds a browse query, which changes the document URL and concealed the defect there.",
+    "fix": "Do not show or intercept the collection navigation loader when destination pathname and search match the current document, regardless of fragment.",
+    "newFunctions": 0,
+    "newSSR": 0,
+    "newNetworkRequests": 0,
+    "newTimers": 0,
+    "workerDeployments": 0,
+    "d1Changes": 0
+  },
+  "validation": {
+    "build": {
+      "passed": true,
+      "stages": 28,
+      "seconds": 256.69,
+      "privateMissing": 0,
+      "publicMissing": 0,
+      "conversions": 0,
+      "smugMugRetrievals": 0
+    },
+    "builtBrowser": {
+      "checkedAt": "2026-12-10T08:37:18.466Z",
+      "origin": "http://127.0.0.1:58254",
+      "before": {
+        "url": "http://127.0.0.1:58254/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all#collection-browser",
+        "href": "http://127.0.0.1:58254/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all#collection-browser",
+        "active": false,
+        "navigation": [
+          {
+            "responseStart": 1.7999999821186066,
+            "domContentLoaded": 114.69999998807907,
+            "load": 117,
+            "encodedBytes": 844859,
+            "transferBytes": 845159
+          }
+        ]
+      },
+      "after": {
+        "url": "http://127.0.0.1:58254/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all#collection-browser",
+        "active": false
+      },
+      "stuck": false,
+      "errors": [],
+      "navigation": [
+        {
+          "url": "http://127.0.0.1:58254/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:58254/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all",
+          "status": 200
+        }
+      ]
+    },
+    "productionBrowser": {
+      "checkedAt": "2026-12-10T08:41:19.763Z",
+      "origin": "https://www.k4studios.com",
+      "before": {
+        "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all#collection-browser",
+        "href": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all#collection-browser",
+        "active": false,
+        "navigation": [
+          {
+            "responseStart": 322.09999999403954,
+            "domContentLoaded": 480.90000000596046,
+            "load": 481.5,
+            "encodedBytes": 52412,
+            "transferBytes": 52712
+          }
+        ]
+      },
+      "after": {
+        "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all#collection-browser",
+        "active": false
+      },
+      "stuck": false,
+      "errors": [],
+      "navigation": [
+        {
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all",
+          "status": 200,
+          "cache": "DYNAMIC"
+        }
+      ]
+    },
+    "releaseDataUrlsPurged": 17
+  },
+  "performance": {
+    "collectionMeasurements": "tmp/native-release-20261210/collection-load-timings.json",
+    "exactChapter": "tmp/native-release-20261210/exact-chapter-click.json",
+    "providerOrigin": "tmp/native-release-20261210/chapter-provider-timing.json",
+    "observedChapterClickToPhotoMs": 221.900146484375,
+    "userReportedDelay": "5–6 seconds on a first /all-to-chapter click, faster for subsequent chapter visits",
+    "status": "Not reproduced by precise click-timestamp measurement on this workstation; user-browser Navigation Timing requested. No claim that the chapter latency issue is fixed.",
+    "caution": "Earlier preview measurements included Playwright waiting for animated thumbnails to become stable. Their 1.7–2.3s action-call timings must not be treated as actual browser click-to-photo time.",
+    "warming": "Existing bounded client/command-line warming preserved. No blanket warming run or new background job introduced.",
+    "normalTransportTest": {
+      "actualClickToPhotoMs": 253.5,
+      "htmlTTFBMs": 190.7999999821186,
+      "fullPageLoadMs": 365,
+      "physicalMouseClick": true,
+      "existingAnalyticsUnblocked": true,
+      "sourcePageSettledSeconds": 5,
+      "errors": []
+    },
+    "legacyWarmCommand": "scripts/warm-image-cache.mjs still targets compact JPEG URLs through the retained Worker. It was not run; it does not directly warm the native WebP display URLs. Any replacement warm plan must use actual native display URLs and a bounded request budget."
+  },
+  "tracking": "User approved proceeding with bounded filter-usage tracking; implementation/deployment remains separate from this bug fix and requires the repository Function Impact Statement and any applicable schema/deployment approval.",
+  "ssrClosingInventory": {
+    "newPublicSSR": 0,
+    "newPublicNetlifyInvocationsPerDay": 0,
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "cachePolicy": "Unchanged page policies; existing live authenticated admin APIs remain no-store.",
+      "dailyBudget": "Existing owner-only lane, measured daily total unavailable; 0 added invocations/day."
+    },
+    "transactionLane": {
+      "route": "/api/cart/quote",
+      "cachePolicy": "no-store",
+      "dailyBudget": "Existing transaction volume, measured daily total unavailable; 0 added invocations/day."
+    }
+  }
+}

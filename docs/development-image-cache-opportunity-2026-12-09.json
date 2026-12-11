@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-09T19:00:02.015Z",
+  "perFile": [
+    {
+      "file": "tmp/narrative-color-dev-restart.log",
+      "total": 5369
+    },
+    {
+      "file": "tmp/narrative-local-badge-dev.log",
+      "total": 12529
+    },
+    {
+      "file": "tmp/shared-collection-rollout-dev.log",
+      "total": 835
+    }
+  ],
+  "totalAttempts": 18733,
+  "distinctExactUrls": 600,
+  "repeatedExactUrlAttempts": 18133,
+  "potentialRepeatReductionPercent": 96.8,
+  "qualification": "Upper-bound replay opportunity from these three logs only, assuming one successful fill per exact URL, no edits, refreshes, failed fills or eviction. Not measured savings; attempts are not confirmed billed invocations. Production visitor savings cannot be inferred from this."
+}

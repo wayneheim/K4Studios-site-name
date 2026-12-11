@@ -6,6 +6,8 @@ import {pathToFileURL, fileURLToPath} from 'node:url';
 // Query filters are rendered once at build time, including the NA aliases.
 export async function generateCollectionStaticViews(root = process.cwd()) {
   const routes = {};
+  const registryPath = path.join(root, 'src/data/themes/themes.mjs');
+  const registry = fs.existsSync(registryPath) ? (await import(pathToFileURL(registryPath).href)).themes : [];
   async function walk(directory) {
     for (const entry of fs.readdirSync(directory, {withFileTypes:true})) {
       const file = path.join(directory, entry.name);
@@ -16,8 +18,12 @@ export async function generateCollectionStaticViews(root = process.cwd()) {
       const themes = new Set();
       for (const match of source.matchAll(/import\s*\{\s*galleryData(?:\s+as\s+\w+)?\s*\}\s*from\s*["'](@\/data\/[^"']+\.mjs)["']/g)) {
         const data = await import(pathToFileURL(path.join(root, 'src', match[1].slice(2))).href);
+        const dataset = 'src/' + match[1].slice(2);
+        for (const theme of registry.filter(theme => theme.dataset === dataset)) {
+          for (const alias of theme.aliases || []) themes.add(alias);
+        }
         for (const image of data.galleryData || []) for (const [key, value] of Object.entries(image.themes || {})) {
-          if (value && /^[a-z0-9-]+$/i.test(key)) themes.add(key);
+          if (value != null && /^[a-z0-9-]+$/i.test(key)) themes.add(key);
         }
       }
       const route = '/' + path.relative(path.join(root,'src/pages'), file).replaceAll('\\','/').replace(/\.astro$/, '');

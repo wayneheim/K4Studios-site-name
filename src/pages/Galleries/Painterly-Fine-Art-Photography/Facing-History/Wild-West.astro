@@ -139,7 +139,7 @@ const structuredData = getStructuredData({
   }
 });
 const faqStructuredData = getFAQPageStructuredData(westernFAQ, `https://www.k4studios.com${sectionPath}`);
-const themeStructuredData = getThemeItemListStructuredData(themeGalleryKey, "Gallery Themes", sectionPath);
+const themeStructuredData = getThemeItemListStructuredData(sectionPath, "Gallery Themes", sectionPath);
 
 // ----------------------
 // NEW: dynamic OG/Twitter image
@@ -228,7 +228,7 @@ if (!landingMeta.twitterUrl) landingMeta.twitterUrl = `https://www.k4studios.com
                 <details class="mobile-themes-accordion responsive-theme-block" data-theme-block>
                   <summary>Featured Themes</summary>
                   <div class="themes-content">
-                    <ThemeBlock client:only="react" galleryKey={themeGalleryKey} />
+                    <ThemeBlock client:only="react" galleryKey={sectionPath} />
                   </div>
                 </details>
                 </>

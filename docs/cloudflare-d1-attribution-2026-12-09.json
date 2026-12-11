@@ -1,0 +1,3530 @@
+{
+  "checkedAt": "2026-12-09T18:58:07.346Z",
+  "source": "Cloudflare D1 sampled per-statement Insights; only aggregates and statement fingerprints retained; no raw events or parameters",
+  "windows": {
+    "peak": "December 5 UTC",
+    "week": "December 2�8 UTC"
+  },
+  "groups": {
+    "peak": [
+      {
+        "fingerprint": "39daaa4d83d668e3",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 1593,
+        "queryDurationMs": 1502.8376000000005,
+        "rowsRead": 2902,
+        "rowsWritten": 13059
+      },
+      {
+        "fingerprint": "b78ea5284d573adc",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 131.2178,
+        "rowsRead": 10001,
+        "rowsWritten": 10000
+      },
+      {
+        "fingerprint": "a038811e2c97ffa9",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 108.79,
+        "rowsRead": 10001,
+        "rowsWritten": 10000
+      },
+      {
+        "fingerprint": "609af2327002b864",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 143.7585,
+        "rowsRead": 10001,
+        "rowsWritten": 10000
+      },
+      {
+        "fingerprint": "996dc6f8824e5730",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 66.4174,
+        "rowsRead": 10001,
+        "rowsWritten": 10000
+      },
+      {
+        "fingerprint": "4f54778187ae17c9",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 193.7402,
+        "rowsRead": 9001,
+        "rowsWritten": 9000
+      },
+      {
+        "fingerprint": "33c8cf139822a28f",
+        "operation": "INSERT",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 330,
+        "queryDurationMs": 237.5812,
+        "rowsRead": 2448,
+        "rowsWritten": 1360
+      },
+      {
+        "fingerprint": "49b117aa6c764acc",
+        "operation": "INSERT",
+        "tables": [
+          "canonical_events"
+        ],
+        "executions": 137,
+        "queryDurationMs": 143.6928,
+        "rowsRead": 959,
+        "rowsWritten": 1096
+      },
+      {
+        "fingerprint": "c076e7b4557c28b7",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 120,
+        "queryDurationMs": 58.223499999999994,
+        "rowsRead": 240,
+        "rowsWritten": 1080
+      },
+      {
+        "fingerprint": "29c1b010fb06517c",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 96.062,
+        "rowsRead": 1001,
+        "rowsWritten": 1000
+      },
+      {
+        "fingerprint": "83ab6241d44676d8",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 132,
+        "queryDurationMs": 88.48159999999997,
+        "rowsRead": 214,
+        "rowsWritten": 963
+      },
+      {
+        "fingerprint": "708ea5de72e4068e",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 51,
+        "queryDurationMs": 23.896300000000004,
+        "rowsRead": 94,
+        "rowsWritten": 423
+      },
+      {
+        "fingerprint": "73bf46d2ad0bcf7f",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 52,
+        "queryDurationMs": 24.3298,
+        "rowsRead": 92,
+        "rowsWritten": 414
+      },
+      {
+        "fingerprint": "70d64247887f9bcc",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 49,
+        "queryDurationMs": 60.368300000000005,
+        "rowsRead": 72,
+        "rowsWritten": 324
+      },
+      {
+        "fingerprint": "de1a55c80bc7a034",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 29,
+        "queryDurationMs": 28.5596,
+        "rowsRead": 58,
+        "rowsWritten": 261
+      },
+      {
+        "fingerprint": "a108a1acfae44205",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_images",
+          "json_each"
+        ],
+        "executions": 33,
+        "queryDurationMs": 15.047699999999999,
+        "rowsRead": 0,
+        "rowsWritten": 198
+      },
+      {
+        "fingerprint": "f9191ac9d18374ad",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 22,
+        "queryDurationMs": 17.394499999999997,
+        "rowsRead": 44,
+        "rowsWritten": 198
+      },
+      {
+        "fingerprint": "132741fb35388a6e",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 11,
+        "queryDurationMs": 19.019499999999997,
+        "rowsRead": 20,
+        "rowsWritten": 90
+      },
+      {
+        "fingerprint": "6ca5ca857a85115a",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_dimensions"
+        ],
+        "executions": 15,
+        "queryDurationMs": 2.0820000000000003,
+        "rowsRead": 0,
+        "rowsWritten": 75
+      },
+      {
+        "fingerprint": "a21705bca3092d9f",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 8,
+        "queryDurationMs": 5.696,
+        "rowsRead": 16,
+        "rowsWritten": 72
+      },
+      {
+        "fingerprint": "70c8fca4fface3e9",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 9,
+        "queryDurationMs": 11.2851,
+        "rowsRead": 16,
+        "rowsWritten": 72
+      },
+      {
+        "fingerprint": "f8b18fd8a24e1be2",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_dimensions"
+        ],
+        "executions": 10,
+        "queryDurationMs": 2.565,
+        "rowsRead": 0,
+        "rowsWritten": 60
+      },
+      {
+        "fingerprint": "c46898a412e02eb3",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 6,
+        "queryDurationMs": 12.216000000000001,
+        "rowsRead": 12,
+        "rowsWritten": 54
+      },
+      {
+        "fingerprint": "03db516354418c79",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 6,
+        "queryDurationMs": 10.0384,
+        "rowsRead": 12,
+        "rowsWritten": 54
+      },
+      {
+        "fingerprint": "934c40889c0d6b99",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 10,
+        "queryDurationMs": 8.767,
+        "rowsRead": 0,
+        "rowsWritten": 40
+      },
+      {
+        "fingerprint": "f55fe2fcd8593662",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 4,
+        "queryDurationMs": 1.9178,
+        "rowsRead": 8,
+        "rowsWritten": 36
+      },
+      {
+        "fingerprint": "3769740db4bbf6d5",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 4,
+        "queryDurationMs": 4.3530999999999995,
+        "rowsRead": 8,
+        "rowsWritten": 36
+      },
+      {
+        "fingerprint": "b52547b8d422f192",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_images",
+          "json_each"
+        ],
+        "executions": 10,
+        "queryDurationMs": 8.753,
+        "rowsRead": 0,
+        "rowsWritten": 30
+      },
+      {
+        "fingerprint": "c93ec5663ed0ab3d",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 3,
+        "queryDurationMs": 3.5723000000000003,
+        "rowsRead": 6,
+        "rowsWritten": 27
+      },
+      {
+        "fingerprint": "b01fcf43f35b1b80",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_dimensions"
+        ],
+        "executions": 8,
+        "queryDurationMs": 1.792,
+        "rowsRead": 0,
+        "rowsWritten": 24
+      },
+      {
+        "fingerprint": "b88c0162c20b6e75",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_visitors"
+        ],
+        "executions": 8,
+        "queryDurationMs": 1.912,
+        "rowsRead": 0,
+        "rowsWritten": 24
+      },
+      {
+        "fingerprint": "5b938afb4eee5ffe",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 2,
+        "queryDurationMs": 3.8444,
+        "rowsRead": 4,
+        "rowsWritten": 18
+      },
+      {
+        "fingerprint": "a6723ffb3f3ee75a",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 2,
+        "queryDurationMs": 5.4856,
+        "rowsRead": 4,
+        "rowsWritten": 18
+      },
+      {
+        "fingerprint": "41e219e9e1986320",
+        "operation": "UPDATE",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 13,
+        "queryDurationMs": 2.2254,
+        "rowsRead": 13,
+        "rowsWritten": 13
+      },
+      {
+        "fingerprint": "6c1d1f160d86c19d",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_metrics"
+        ],
+        "executions": 11,
+        "queryDurationMs": 3.2798,
+        "rowsRead": 0,
+        "rowsWritten": 11
+      },
+      {
+        "fingerprint": "0ee8e5d28a0b6a34",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_image_geography"
+        ],
+        "executions": 10,
+        "queryDurationMs": 7.043,
+        "rowsRead": 0,
+        "rowsWritten": 10
+      },
+      {
+        "fingerprint": "9495fd33bbf593d3",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 1.9418,
+        "rowsRead": 2,
+        "rowsWritten": 9
+      },
+      {
+        "fingerprint": "f923a936d9848269",
+        "operation": "UPDATE",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 8,
+        "queryDurationMs": 0.5344,
+        "rowsRead": 8,
+        "rowsWritten": 8
+      },
+      {
+        "fingerprint": "6a78ead6d4037bca",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_visitors"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.1288,
+        "rowsRead": 0,
+        "rowsWritten": 1
+      },
+      {
+        "fingerprint": "880bdc45bcaf5c96",
+        "operation": "SELECT",
+        "tables": [
+          "classified_events"
+        ],
+        "executions": 8,
+        "queryDurationMs": 3.3128,
+        "rowsRead": 8,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "2642f272d17c790e",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions",
+          "analytics_v3_daily_metrics"
+        ],
+        "executions": 18,
+        "queryDurationMs": 12.188799999999999,
+        "rowsRead": 296,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "0aa0b7ebee8998c6",
+        "operation": "CREATE",
+        "tables": [],
+        "executions": 245,
+        "queryDurationMs": 46.40529999999999,
+        "rowsRead": 0,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "356c13b2e8d52940",
+        "operation": "SELECT",
+        "tables": [
+          "blocked_ips"
+        ],
+        "executions": 9815,
+        "queryDurationMs": 2424.0265,
+        "rowsRead": 726310,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "c7865749d4b7d746",
+        "operation": "SELECT",
+        "tables": [
+          "runtime_flags"
+        ],
+        "executions": 8104,
+        "queryDurationMs": 1717.1759000000002,
+        "rowsRead": 8104,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "5eb98974137c97dc",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 10,
+        "queryDurationMs": 2.7558,
+        "rowsRead": 10,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "cb3ad1d504573978",
+        "operation": "SELECT",
+        "tables": [
+          "sqlite_schema"
+        ],
+        "executions": 2,
+        "queryDurationMs": 1.0256,
+        "rowsRead": 266,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "28faa53f674441b8",
+        "operation": "SELECT",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 25.862,
+        "rowsRead": 135162,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "4b508b3a27df3a43",
+        "operation": "CREATE",
+        "tables": [],
+        "executions": 252,
+        "queryDurationMs": 43.6084,
+        "rowsRead": 0,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "9715100ad3c50218",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events",
+          "canonical_events",
+          "canonical_events_v2",
+          "image_proxy_fetch_log",
+          "edge_events",
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.3649,
+        "rowsRead": 0,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "66b5b7c1c2687291",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 3,
+        "queryDurationMs": 0.5823,
+        "rowsRead": 162,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "8d2f9710196d3d65",
+        "operation": "CREATE",
+        "tables": [],
+        "executions": 268,
+        "queryDurationMs": 51.90090000000001,
+        "rowsRead": 0,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "3f86f69ada0d9b7c",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 5,
+        "queryDurationMs": 1.802,
+        "rowsRead": 35,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "f28307f2c00d97c3",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 4,
+        "queryDurationMs": 18.216,
+        "rowsRead": 4260,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "725dce769b9dbbaf",
+        "operation": "WITH",
+        "tables": [
+          "analytics_v3_daily_sessions",
+          "per_day",
+          "period",
+          "combined"
+        ],
+        "executions": 18,
+        "queryDurationMs": 5.497199999999999,
+        "rowsRead": 444,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "e55c6058bded84b1",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 3,
+        "queryDurationMs": 0.4989,
+        "rowsRead": 3,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "5f849b04cb1d0b42",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 38,
+        "queryDurationMs": 125.84440000000001,
+        "rowsRead": 6188,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "f86f91563224dc04",
+        "operation": "WITH",
+        "tables": [
+          "analytics_v3_daily_dimensions",
+          "analytics_v3_daily_sessions",
+          "compact",
+          "fallback_pages",
+          "combined"
+        ],
+        "executions": 14,
+        "queryDurationMs": 26.877400000000005,
+        "rowsRead": 3420,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "2d40f64b857a3ec3",
+        "operation": "WITH",
+        "tables": [
+          "analytics_v3_daily_images",
+          "image_sessions",
+          "analytics_v3_daily_sessions",
+          "grouped",
+          "analytics_v3_daily_image_geography",
+          "image_geo_grouped",
+          "image_ge"
+        ],
+        "executions": 10,
+        "queryDurationMs": 8.587,
+        "rowsRead": 40,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "35e72831ee588aa9",
+        "operation": "WITH",
+        "tables": [
+          "analytics_v3_daily_sessions",
+          "scoped",
+          "geo_members",
+          "geo_visitors",
+          "visitor_statuses"
+        ],
+        "executions": 14,
+        "queryDurationMs": 20.686799999999998,
+        "rowsRead": 3602,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "e3820d7258982e87",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_visitors",
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 20,
+        "queryDurationMs": 6.468,
+        "rowsRead": 1524,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "9b8761a8ed69f495",
+        "operation": "SELECT",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 2,
+        "queryDurationMs": 19.3284,
+        "rowsRead": 170324,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "44a612320149e0e4",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 433.3657,
+        "rowsRead": 335034,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "a8064b5aaca803a9",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 26,
+        "queryDurationMs": 3.0753999999999997,
+        "rowsRead": 26,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "b15a0669d7c49166",
+        "operation": "CREATE",
+        "tables": [],
+        "executions": 279,
+        "queryDurationMs": 51.47630000000001,
+        "rowsRead": 0,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "489da8ee59e21d89",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 4,
+        "queryDurationMs": 13.9152,
+        "rowsRead": 16476,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "b82ff21206b4d12a",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 10,
+        "queryDurationMs": 2.7904,
+        "rowsRead": 340,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "8983b058d55bcd1e",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 3,
+        "queryDurationMs": 0.6906,
+        "rowsRead": 3,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "7d877b03e3eb637f",
+        "operation": "SELECT",
+        "tables": [
+          "canonical_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 112.4474,
+        "rowsRead": 68387,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "20e083be7cb0df74",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events",
+          "analytics_v3_state"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.434,
+        "rowsRead": 3,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "aa81289244c94810",
+        "operation": "SELECT",
+        "tables": [
+          "runtime_flags"
+        ],
+        "executions": 17876,
+        "queryDurationMs": 3926.9715,
+        "rowsRead": 17876,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "b3ace946a7a77ff9",
+        "operation": "SELECT",
+        "tables": [
+          "sqlite_master"
+        ],
+        "executions": 2,
+        "queryDurationMs": 1.0726,
+        "rowsRead": 266,
+        "rowsWritten": 0
+      }
+    ],
+    "reads": [
+      {
+        "fingerprint": "356c13b2e8d52940",
+        "operation": "SELECT",
+        "tables": [
+          "blocked_ips"
+        ],
+        "executions": 49255,
+        "queryDurationMs": 13361.627899999998,
+        "rowsRead": 3644870,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "c5a830a85636ce32",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 3244.8229,
+        "rowsRead": 338818,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "44a612320149e0e4",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 433.3657,
+        "rowsRead": 335034,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "9b8761a8ed69f495",
+        "operation": "SELECT",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 2,
+        "queryDurationMs": 19.3284,
+        "rowsRead": 170324,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "28faa53f674441b8",
+        "operation": "SELECT",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 25.862,
+        "rowsRead": 135162,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "aa81289244c94810",
+        "operation": "SELECT",
+        "tables": [
+          "runtime_flags"
+        ],
+        "executions": 90606,
+        "queryDurationMs": 21547.012999999995,
+        "rowsRead": 90606,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "7d877b03e3eb637f",
+        "operation": "SELECT",
+        "tables": [
+          "canonical_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 112.4474,
+        "rowsRead": 68387,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "2d40f64b857a3ec3",
+        "operation": "WITH",
+        "tables": [
+          "analytics_v3_daily_images",
+          "image_sessions",
+          "analytics_v3_daily_sessions",
+          "grouped",
+          "analytics_v3_daily_image_geography",
+          "image_geo_grouped",
+          "image_ge"
+        ],
+        "executions": 124,
+        "queryDurationMs": 306.9508000000001,
+        "rowsRead": 59081,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "f86f91563224dc04",
+        "operation": "WITH",
+        "tables": [
+          "analytics_v3_daily_dimensions",
+          "analytics_v3_daily_sessions",
+          "compact",
+          "fallback_pages",
+          "combined"
+        ],
+        "executions": 133,
+        "queryDurationMs": 132.7176,
+        "rowsRead": 45545,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "35e72831ee588aa9",
+        "operation": "WITH",
+        "tables": [
+          "analytics_v3_daily_sessions",
+          "scoped",
+          "geo_members",
+          "geo_visitors",
+          "visitor_statuses"
+        ],
+        "executions": 160,
+        "queryDurationMs": 335.9224,
+        "rowsRead": 43655,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "c7865749d4b7d746",
+        "operation": "SELECT",
+        "tables": [
+          "runtime_flags"
+        ],
+        "executions": 42480,
+        "queryDurationMs": 10103.629599999998,
+        "rowsRead": 42480,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "33c8cf139822a28f",
+        "operation": "INSERT",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 2872,
+        "queryDurationMs": 2276.0113,
+        "rowsRead": 25326,
+        "rowsWritten": 14070
+      },
+      {
+        "fingerprint": "725dce769b9dbbaf",
+        "operation": "WITH",
+        "tables": [
+          "analytics_v3_daily_sessions",
+          "per_day",
+          "period",
+          "combined"
+        ],
+        "executions": 126,
+        "queryDurationMs": 55.805800000000005,
+        "rowsRead": 18000,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "39daaa4d83d668e3",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 8406,
+        "queryDurationMs": 8297.137499999999,
+        "rowsRead": 16528,
+        "rowsWritten": 74376
+      },
+      {
+        "fingerprint": "489da8ee59e21d89",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 4,
+        "queryDurationMs": 13.9152,
+        "rowsRead": 16476,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "49b117aa6c764acc",
+        "operation": "INSERT",
+        "tables": [
+          "canonical_events"
+        ],
+        "executions": 2252,
+        "queryDurationMs": 3004.387400000001,
+        "rowsRead": 15779,
+        "rowsWritten": 17956
+      },
+      {
+        "fingerprint": "5f849b04cb1d0b42",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 102,
+        "queryDurationMs": 301.79019999999997,
+        "rowsRead": 15740,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "b78ea5284d573adc",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 131.2178,
+        "rowsRead": 10001,
+        "rowsWritten": 10000
+      },
+      {
+        "fingerprint": "996dc6f8824e5730",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 66.4174,
+        "rowsRead": 10001,
+        "rowsWritten": 10000
+      },
+      {
+        "fingerprint": "609af2327002b864",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 143.7585,
+        "rowsRead": 10001,
+        "rowsWritten": 10000
+      },
+      {
+        "fingerprint": "a038811e2c97ffa9",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 108.79,
+        "rowsRead": 10001,
+        "rowsWritten": 10000
+      },
+      {
+        "fingerprint": "4f54778187ae17c9",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 193.7402,
+        "rowsRead": 9001,
+        "rowsWritten": 9000
+      },
+      {
+        "fingerprint": "66b5b7c1c2687291",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 119,
+        "queryDurationMs": 28.228500000000004,
+        "rowsRead": 8427,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "e3820d7258982e87",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_visitors",
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 87,
+        "queryDurationMs": 27.1813,
+        "rowsRead": 5532,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "f28307f2c00d97c3",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 4,
+        "queryDurationMs": 18.216,
+        "rowsRead": 4260,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "b82ff21206b4d12a",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 121,
+        "queryDurationMs": 22.852800000000002,
+        "rowsRead": 2697,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "2642f272d17c790e",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions",
+          "analytics_v3_daily_metrics"
+        ],
+        "executions": 141,
+        "queryDurationMs": 85.58759999999998,
+        "rowsRead": 2185,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "83ab6241d44676d8",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 761,
+        "queryDurationMs": 593.377,
+        "rowsRead": 1472,
+        "rowsWritten": 6624
+      },
+      {
+        "fingerprint": "73671ebb8d0ce044",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 658,
+        "queryDurationMs": 374.49010000000004,
+        "rowsRead": 1316,
+        "rowsWritten": 5922
+      },
+      {
+        "fingerprint": "708ea5de72e4068e",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 604,
+        "queryDurationMs": 401.3498000000001,
+        "rowsRead": 1200,
+        "rowsWritten": 5400
+      },
+      {
+        "fingerprint": "29c1b010fb06517c",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 96.062,
+        "rowsRead": 1001,
+        "rowsWritten": 1000
+      },
+      {
+        "fingerprint": "73bf46d2ad0bcf7f",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 473,
+        "queryDurationMs": 274.54519999999997,
+        "rowsRead": 934,
+        "rowsWritten": 4203
+      },
+      {
+        "fingerprint": "70d64247887f9bcc",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 480,
+        "queryDurationMs": 463.927,
+        "rowsRead": 934,
+        "rowsWritten": 4203
+      },
+      {
+        "fingerprint": "090e120b4dbe35cf",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 450,
+        "queryDurationMs": 332.46650000000005,
+        "rowsRead": 900,
+        "rowsWritten": 4050
+      },
+      {
+        "fingerprint": "b00427767153af07",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 437,
+        "queryDurationMs": 289.4893,
+        "rowsRead": 874,
+        "rowsWritten": 3933
+      },
+      {
+        "fingerprint": "c076e7b4557c28b7",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 288,
+        "queryDurationMs": 173.6119,
+        "rowsRead": 576,
+        "rowsWritten": 2592
+      },
+      {
+        "fingerprint": "de1a55c80bc7a034",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 159,
+        "queryDurationMs": 115.14150000000001,
+        "rowsRead": 318,
+        "rowsWritten": 1431
+      },
+      {
+        "fingerprint": "f9191ac9d18374ad",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 141,
+        "queryDurationMs": 101.82660000000001,
+        "rowsRead": 282,
+        "rowsWritten": 1269
+      },
+      {
+        "fingerprint": "cb3ad1d504573978",
+        "operation": "SELECT",
+        "tables": [
+          "sqlite_schema"
+        ],
+        "executions": 2,
+        "queryDurationMs": 1.0256,
+        "rowsRead": 266,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "b3ace946a7a77ff9",
+        "operation": "SELECT",
+        "tables": [
+          "sqlite_master"
+        ],
+        "executions": 2,
+        "queryDurationMs": 1.0726,
+        "rowsRead": 266,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "70c8fca4fface3e9",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 113,
+        "queryDurationMs": 157.5795,
+        "rowsRead": 224,
+        "rowsWritten": 1008
+      },
+      {
+        "fingerprint": "d3cb0abc3365e75c",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 110,
+        "queryDurationMs": 73.6404,
+        "rowsRead": 220,
+        "rowsWritten": 990
+      },
+      {
+        "fingerprint": "132741fb35388a6e",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 109,
+        "queryDurationMs": 206.25940000000006,
+        "rowsRead": 216,
+        "rowsWritten": 972
+      },
+      {
+        "fingerprint": "08d65b2d547edfa4",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 83,
+        "queryDurationMs": 87.4275,
+        "rowsRead": 166,
+        "rowsWritten": 747
+      },
+      {
+        "fingerprint": "03db516354418c79",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 62,
+        "queryDurationMs": 112.40809999999998,
+        "rowsRead": 124,
+        "rowsWritten": 558
+      },
+      {
+        "fingerprint": "a8064b5aaca803a9",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 111,
+        "queryDurationMs": 12.729299999999999,
+        "rowsRead": 111,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "8172458968594238",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 55,
+        "queryDurationMs": 53.9581,
+        "rowsRead": 110,
+        "rowsWritten": 495
+      },
+      {
+        "fingerprint": "3769740db4bbf6d5",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 53,
+        "queryDurationMs": 54.52830000000001,
+        "rowsRead": 106,
+        "rowsWritten": 477
+      },
+      {
+        "fingerprint": "4eff84b36946d9ad",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 48,
+        "queryDurationMs": 27.6661,
+        "rowsRead": 96,
+        "rowsWritten": 432
+      },
+      {
+        "fingerprint": "2b2ee1a7ff955748",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 47,
+        "queryDurationMs": 34.2853,
+        "rowsRead": 94,
+        "rowsWritten": 423
+      },
+      {
+        "fingerprint": "9c44d3b8c9f00ed5",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 12,
+        "queryDurationMs": 10.0596,
+        "rowsRead": 72,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "a6723ffb3f3ee75a",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 33,
+        "queryDurationMs": 47.4584,
+        "rowsRead": 66,
+        "rowsWritten": 297
+      },
+      {
+        "fingerprint": "b6832aa8a8f5cf73",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 33,
+        "queryDurationMs": 11.8725,
+        "rowsRead": 66,
+        "rowsWritten": 297
+      },
+      {
+        "fingerprint": "c6ecd8991daa322a",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 31,
+        "queryDurationMs": 10.8827,
+        "rowsRead": 62,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "9495fd33bbf593d3",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 30,
+        "queryDurationMs": 61.409,
+        "rowsRead": 60,
+        "rowsWritten": 270
+      },
+      {
+        "fingerprint": "5eb98974137c97dc",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 60,
+        "queryDurationMs": 12.720500000000001,
+        "rowsRead": 60,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "41e219e9e1986320",
+        "operation": "UPDATE",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 53,
+        "queryDurationMs": 13.591799999999997,
+        "rowsRead": 53,
+        "rowsWritten": 53
+      },
+      {
+        "fingerprint": "4aa976bce6b1833d",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 26,
+        "queryDurationMs": 14.035,
+        "rowsRead": 52,
+        "rowsWritten": 234
+      },
+      {
+        "fingerprint": "1e0ad5ccc10bcdb9",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 21,
+        "queryDurationMs": 8.5829,
+        "rowsRead": 42,
+        "rowsWritten": 189
+      },
+      {
+        "fingerprint": "8983b058d55bcd1e",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 39,
+        "queryDurationMs": 11.9651,
+        "rowsRead": 39,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "3f86f69ada0d9b7c",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 5,
+        "queryDurationMs": 1.802,
+        "rowsRead": 35,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "f55fe2fcd8593662",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 16,
+        "queryDurationMs": 10.5152,
+        "rowsRead": 32,
+        "rowsWritten": 144
+      },
+      {
+        "fingerprint": "f923a936d9848269",
+        "operation": "UPDATE",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 31,
+        "queryDurationMs": 3.8287,
+        "rowsRead": 31,
+        "rowsWritten": 31
+      },
+      {
+        "fingerprint": "c73c0f99bf3bf9f6",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 14,
+        "queryDurationMs": 8.2066,
+        "rowsRead": 28,
+        "rowsWritten": 126
+      },
+      {
+        "fingerprint": "f7d74a322694d0ec",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 13,
+        "queryDurationMs": 5.597099999999999,
+        "rowsRead": 26,
+        "rowsWritten": 117
+      },
+      {
+        "fingerprint": "c46898a412e02eb3",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 13,
+        "queryDurationMs": 24.3667,
+        "rowsRead": 26,
+        "rowsWritten": 117
+      },
+      {
+        "fingerprint": "19d7aaf71221e37e",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 12,
+        "queryDurationMs": 9.276,
+        "rowsRead": 24,
+        "rowsWritten": 108
+      },
+      {
+        "fingerprint": "e06b71e32c8c0a15",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 12,
+        "queryDurationMs": 13.3369,
+        "rowsRead": 24,
+        "rowsWritten": 108
+      },
+      {
+        "fingerprint": "44a60d6a520d03a9",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 11,
+        "queryDurationMs": 18.954400000000003,
+        "rowsRead": 22,
+        "rowsWritten": 99
+      },
+      {
+        "fingerprint": "c93ec5663ed0ab3d",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 11,
+        "queryDurationMs": 13.539,
+        "rowsRead": 22,
+        "rowsWritten": 99
+      },
+      {
+        "fingerprint": "a3c74a5204991858",
+        "operation": "UPDATE",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 22,
+        "queryDurationMs": 7.159000000000001,
+        "rowsRead": 22,
+        "rowsWritten": 22
+      },
+      {
+        "fingerprint": "89f67debfffd83c7",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 10,
+        "queryDurationMs": 4.175,
+        "rowsRead": 20,
+        "rowsWritten": 90
+      },
+      {
+        "fingerprint": "af3ba89e559b87fa",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 9,
+        "queryDurationMs": 7.879300000000001,
+        "rowsRead": 18,
+        "rowsWritten": 81
+      },
+      {
+        "fingerprint": "880bdc45bcaf5c96",
+        "operation": "SELECT",
+        "tables": [
+          "classified_events"
+        ],
+        "executions": 17,
+        "queryDurationMs": 7.0595,
+        "rowsRead": 17,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "f8296869aecc5766",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 8,
+        "queryDurationMs": 7.997300000000001,
+        "rowsRead": 16,
+        "rowsWritten": 72
+      },
+      {
+        "fingerprint": "a21705bca3092d9f",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 8,
+        "queryDurationMs": 5.696,
+        "rowsRead": 16,
+        "rowsWritten": 72
+      },
+      {
+        "fingerprint": "55ed7977a681ffca",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 6,
+        "queryDurationMs": 3.2634000000000003,
+        "rowsRead": 12,
+        "rowsWritten": 54
+      },
+      {
+        "fingerprint": "518c965d0724dcb4",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 6,
+        "queryDurationMs": 13.965599999999998,
+        "rowsRead": 12,
+        "rowsWritten": 54
+      },
+      {
+        "fingerprint": "38631faa335f840c",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 6,
+        "queryDurationMs": 7.9482,
+        "rowsRead": 12,
+        "rowsWritten": 54
+      },
+      {
+        "fingerprint": "9afd274ad06742f9",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 6,
+        "queryDurationMs": 2.8458,
+        "rowsRead": 12,
+        "rowsWritten": 54
+      },
+      {
+        "fingerprint": "5f8350702f803d8e",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 5,
+        "queryDurationMs": 4.3985,
+        "rowsRead": 10,
+        "rowsWritten": 45
+      },
+      {
+        "fingerprint": "5b938afb4eee5ffe",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 5,
+        "queryDurationMs": 8.813600000000001,
+        "rowsRead": 10,
+        "rowsWritten": 45
+      },
+      {
+        "fingerprint": "6883b09879327eef",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 5,
+        "queryDurationMs": 5.819,
+        "rowsRead": 10,
+        "rowsWritten": 45
+      },
+      {
+        "fingerprint": "93105b27115d38b4",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 3,
+        "queryDurationMs": 2.0852,
+        "rowsRead": 6,
+        "rowsWritten": 27
+      },
+      {
+        "fingerprint": "cf5ff3f48a671ac8",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 3,
+        "queryDurationMs": 2.0472,
+        "rowsRead": 6,
+        "rowsWritten": 27
+      },
+      {
+        "fingerprint": "6e1c4aa06a056ddc",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 2,
+        "queryDurationMs": 0.5308,
+        "rowsRead": 6,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "39f4a2fbe021f898",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 3,
+        "queryDurationMs": 6.609,
+        "rowsRead": 6,
+        "rowsWritten": 27
+      },
+      {
+        "fingerprint": "395f66c23bd8ca3d",
+        "operation": "SELECT",
+        "tables": [
+          "checkout_alert_attempts"
+        ],
+        "executions": 2,
+        "queryDurationMs": 0.988,
+        "rowsRead": 4,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "b36f9ccaba4c1586",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 2,
+        "queryDurationMs": 0.899,
+        "rowsRead": 4,
+        "rowsWritten": 18
+      },
+      {
+        "fingerprint": "59e5faeb2664fd4c",
+        "operation": "INSERT",
+        "tables": [
+          "checkout_alert_attempts",
+          "checkout_alert_state"
+        ],
+        "executions": 2,
+        "queryDurationMs": 0.5428,
+        "rowsRead": 4,
+        "rowsWritten": 6
+      },
+      {
+        "fingerprint": "ee2924a5a195598f",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 2,
+        "queryDurationMs": 4.1102,
+        "rowsRead": 4,
+        "rowsWritten": 18
+      },
+      {
+        "fingerprint": "fb808890ffb5bc83",
+        "operation": "SELECT",
+        "tables": [
+          "checkout_alert_state"
+        ],
+        "executions": 3,
+        "queryDurationMs": 1.0997,
+        "rowsRead": 3,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "e55c6058bded84b1",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 3,
+        "queryDurationMs": 0.4989,
+        "rowsRead": 3,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "20e083be7cb0df74",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events",
+          "analytics_v3_state"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.434,
+        "rowsRead": 3,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "da4f1edc0aeab111",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 1.2355,
+        "rowsRead": 2,
+        "rowsWritten": 9
+      },
+      {
+        "fingerprint": "3e155d2f8d1837cd",
+        "operation": "SELECT",
+        "tables": [
+          "checkout_alert_attempts"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.5229,
+        "rowsRead": 2,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "625b9b40c5970b7d",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.3013,
+        "rowsRead": 2,
+        "rowsWritten": 9
+      },
+      {
+        "fingerprint": "8d39aecb2fc6c41b",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.7162,
+        "rowsRead": 2,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "d6432386d845c4e3",
+        "operation": "UPDATE",
+        "tables": [
+          "checkout_alert_state",
+          "checkout_alert_attempts"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.4216,
+        "rowsRead": 1,
+        "rowsWritten": 1
+      },
+      {
+        "fingerprint": "6c1d1f160d86c19d",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_metrics"
+        ],
+        "executions": 105,
+        "queryDurationMs": 47.14659999999999,
+        "rowsRead": 0,
+        "rowsWritten": 105
+      }
+    ],
+    "week": [
+      {
+        "fingerprint": "39daaa4d83d668e3",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 8406,
+        "queryDurationMs": 8297.1375,
+        "rowsRead": 16528,
+        "rowsWritten": 74376
+      },
+      {
+        "fingerprint": "49b117aa6c764acc",
+        "operation": "INSERT",
+        "tables": [
+          "canonical_events"
+        ],
+        "executions": 2252,
+        "queryDurationMs": 3004.387400000001,
+        "rowsRead": 15779,
+        "rowsWritten": 17956
+      },
+      {
+        "fingerprint": "33c8cf139822a28f",
+        "operation": "INSERT",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 2872,
+        "queryDurationMs": 2276.011299999999,
+        "rowsRead": 25326,
+        "rowsWritten": 14070
+      },
+      {
+        "fingerprint": "996dc6f8824e5730",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 66.4174,
+        "rowsRead": 10001,
+        "rowsWritten": 10000
+      },
+      {
+        "fingerprint": "a038811e2c97ffa9",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 108.79,
+        "rowsRead": 10001,
+        "rowsWritten": 10000
+      },
+      {
+        "fingerprint": "609af2327002b864",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 143.7585,
+        "rowsRead": 10001,
+        "rowsWritten": 10000
+      },
+      {
+        "fingerprint": "b78ea5284d573adc",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 131.2178,
+        "rowsRead": 10001,
+        "rowsWritten": 10000
+      },
+      {
+        "fingerprint": "4f54778187ae17c9",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 193.7402,
+        "rowsRead": 9001,
+        "rowsWritten": 9000
+      },
+      {
+        "fingerprint": "83ab6241d44676d8",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 761,
+        "queryDurationMs": 593.377,
+        "rowsRead": 1472,
+        "rowsWritten": 6624
+      },
+      {
+        "fingerprint": "73671ebb8d0ce044",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 658,
+        "queryDurationMs": 374.4901000000001,
+        "rowsRead": 1316,
+        "rowsWritten": 5922
+      },
+      {
+        "fingerprint": "708ea5de72e4068e",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 604,
+        "queryDurationMs": 401.3498000000001,
+        "rowsRead": 1200,
+        "rowsWritten": 5400
+      },
+      {
+        "fingerprint": "73bf46d2ad0bcf7f",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 473,
+        "queryDurationMs": 274.54519999999997,
+        "rowsRead": 934,
+        "rowsWritten": 4203
+      },
+      {
+        "fingerprint": "70d64247887f9bcc",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 480,
+        "queryDurationMs": 463.927,
+        "rowsRead": 934,
+        "rowsWritten": 4203
+      },
+      {
+        "fingerprint": "090e120b4dbe35cf",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 450,
+        "queryDurationMs": 332.46650000000005,
+        "rowsRead": 900,
+        "rowsWritten": 4050
+      },
+      {
+        "fingerprint": "b00427767153af07",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 437,
+        "queryDurationMs": 289.48929999999996,
+        "rowsRead": 874,
+        "rowsWritten": 3933
+      },
+      {
+        "fingerprint": "c076e7b4557c28b7",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 288,
+        "queryDurationMs": 173.6119,
+        "rowsRead": 576,
+        "rowsWritten": 2592
+      },
+      {
+        "fingerprint": "de1a55c80bc7a034",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 159,
+        "queryDurationMs": 115.14150000000001,
+        "rowsRead": 318,
+        "rowsWritten": 1431
+      },
+      {
+        "fingerprint": "f9191ac9d18374ad",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 141,
+        "queryDurationMs": 101.82660000000001,
+        "rowsRead": 282,
+        "rowsWritten": 1269
+      },
+      {
+        "fingerprint": "70c8fca4fface3e9",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 113,
+        "queryDurationMs": 157.5795,
+        "rowsRead": 224,
+        "rowsWritten": 1008
+      },
+      {
+        "fingerprint": "29c1b010fb06517c",
+        "operation": "DELETE",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 96.062,
+        "rowsRead": 1001,
+        "rowsWritten": 1000
+      },
+      {
+        "fingerprint": "d3cb0abc3365e75c",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 110,
+        "queryDurationMs": 73.6404,
+        "rowsRead": 220,
+        "rowsWritten": 990
+      },
+      {
+        "fingerprint": "132741fb35388a6e",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 109,
+        "queryDurationMs": 206.25940000000006,
+        "rowsRead": 216,
+        "rowsWritten": 972
+      },
+      {
+        "fingerprint": "08d65b2d547edfa4",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 83,
+        "queryDurationMs": 87.4275,
+        "rowsRead": 166,
+        "rowsWritten": 747
+      },
+      {
+        "fingerprint": "f8b18fd8a24e1be2",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_dimensions"
+        ],
+        "executions": 124,
+        "queryDurationMs": 33.55749999999999,
+        "rowsRead": 0,
+        "rowsWritten": 744
+      },
+      {
+        "fingerprint": "03db516354418c79",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 62,
+        "queryDurationMs": 112.40809999999998,
+        "rowsRead": 124,
+        "rowsWritten": 558
+      },
+      {
+        "fingerprint": "8172458968594238",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 55,
+        "queryDurationMs": 53.958100000000016,
+        "rowsRead": 110,
+        "rowsWritten": 495
+      },
+      {
+        "fingerprint": "3769740db4bbf6d5",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 53,
+        "queryDurationMs": 54.52830000000001,
+        "rowsRead": 106,
+        "rowsWritten": 477
+      },
+      {
+        "fingerprint": "4eff84b36946d9ad",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 48,
+        "queryDurationMs": 27.6661,
+        "rowsRead": 96,
+        "rowsWritten": 432
+      },
+      {
+        "fingerprint": "2b2ee1a7ff955748",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 47,
+        "queryDurationMs": 34.28529999999999,
+        "rowsRead": 94,
+        "rowsWritten": 423
+      },
+      {
+        "fingerprint": "a6723ffb3f3ee75a",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 33,
+        "queryDurationMs": 47.458400000000005,
+        "rowsRead": 66,
+        "rowsWritten": 297
+      },
+      {
+        "fingerprint": "b6832aa8a8f5cf73",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 33,
+        "queryDurationMs": 11.8725,
+        "rowsRead": 66,
+        "rowsWritten": 297
+      },
+      {
+        "fingerprint": "3b3904df09eddb26",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 23,
+        "queryDurationMs": 21.100099999999998,
+        "rowsRead": 0,
+        "rowsWritten": 276
+      },
+      {
+        "fingerprint": "a108a1acfae44205",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_images",
+          "json_each"
+        ],
+        "executions": 45,
+        "queryDurationMs": 16.1469,
+        "rowsRead": 0,
+        "rowsWritten": 270
+      },
+      {
+        "fingerprint": "9495fd33bbf593d3",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 30,
+        "queryDurationMs": 61.409,
+        "rowsRead": 60,
+        "rowsWritten": 270
+      },
+      {
+        "fingerprint": "4aa976bce6b1833d",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 26,
+        "queryDurationMs": 14.035,
+        "rowsRead": 52,
+        "rowsWritten": 234
+      },
+      {
+        "fingerprint": "035ac801700ab41b",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_visitors"
+        ],
+        "executions": 32,
+        "queryDurationMs": 12.3396,
+        "rowsRead": 0,
+        "rowsWritten": 192
+      },
+      {
+        "fingerprint": "1e0ad5ccc10bcdb9",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 21,
+        "queryDurationMs": 8.5829,
+        "rowsRead": 42,
+        "rowsWritten": 189
+      },
+      {
+        "fingerprint": "1764b093a6db8c20",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_image_geography"
+        ],
+        "executions": 26,
+        "queryDurationMs": 12.7166,
+        "rowsRead": 0,
+        "rowsWritten": 156
+      },
+      {
+        "fingerprint": "f55fe2fcd8593662",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 16,
+        "queryDurationMs": 10.5152,
+        "rowsRead": 32,
+        "rowsWritten": 144
+      },
+      {
+        "fingerprint": "b6e03ec774c57abd",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 18,
+        "queryDurationMs": 17.658,
+        "rowsRead": 0,
+        "rowsWritten": 144
+      },
+      {
+        "fingerprint": "1ca24cbaa528f93a",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_image_geography"
+        ],
+        "executions": 32,
+        "queryDurationMs": 5.1056,
+        "rowsRead": 0,
+        "rowsWritten": 128
+      },
+      {
+        "fingerprint": "c73c0f99bf3bf9f6",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 14,
+        "queryDurationMs": 8.2066,
+        "rowsRead": 28,
+        "rowsWritten": 126
+      },
+      {
+        "fingerprint": "934c40889c0d6b99",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 30,
+        "queryDurationMs": 27.392,
+        "rowsRead": 0,
+        "rowsWritten": 120
+      },
+      {
+        "fingerprint": "c46898a412e02eb3",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 13,
+        "queryDurationMs": 24.3667,
+        "rowsRead": 26,
+        "rowsWritten": 117
+      },
+      {
+        "fingerprint": "f7d74a322694d0ec",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 13,
+        "queryDurationMs": 5.597099999999999,
+        "rowsRead": 26,
+        "rowsWritten": 117
+      },
+      {
+        "fingerprint": "6ca5ca857a85115a",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_dimensions"
+        ],
+        "executions": 23,
+        "queryDurationMs": 3.0316,
+        "rowsRead": 0,
+        "rowsWritten": 115
+      },
+      {
+        "fingerprint": "4a023d80aee19517",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 57,
+        "queryDurationMs": 38.220200000000006,
+        "rowsRead": 0,
+        "rowsWritten": 114
+      },
+      {
+        "fingerprint": "e06b71e32c8c0a15",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 12,
+        "queryDurationMs": 13.3369,
+        "rowsRead": 24,
+        "rowsWritten": 108
+      },
+      {
+        "fingerprint": "19d7aaf71221e37e",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 12,
+        "queryDurationMs": 9.276,
+        "rowsRead": 24,
+        "rowsWritten": 108
+      },
+      {
+        "fingerprint": "6c1d1f160d86c19d",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_metrics"
+        ],
+        "executions": 105,
+        "queryDurationMs": 47.14660000000001,
+        "rowsRead": 0,
+        "rowsWritten": 105
+      },
+      {
+        "fingerprint": "c93ec5663ed0ab3d",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 11,
+        "queryDurationMs": 13.539,
+        "rowsRead": 22,
+        "rowsWritten": 99
+      },
+      {
+        "fingerprint": "44a60d6a520d03a9",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 11,
+        "queryDurationMs": 18.954400000000003,
+        "rowsRead": 22,
+        "rowsWritten": 99
+      },
+      {
+        "fingerprint": "89f67debfffd83c7",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 10,
+        "queryDurationMs": 4.175,
+        "rowsRead": 20,
+        "rowsWritten": 90
+      },
+      {
+        "fingerprint": "af3ba89e559b87fa",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 9,
+        "queryDurationMs": 7.879300000000001,
+        "rowsRead": 18,
+        "rowsWritten": 81
+      },
+      {
+        "fingerprint": "a21705bca3092d9f",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 8,
+        "queryDurationMs": 5.696,
+        "rowsRead": 16,
+        "rowsWritten": 72
+      },
+      {
+        "fingerprint": "f8296869aecc5766",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 8,
+        "queryDurationMs": 7.997300000000001,
+        "rowsRead": 16,
+        "rowsWritten": 72
+      },
+      {
+        "fingerprint": "b01fcf43f35b1b80",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_dimensions"
+        ],
+        "executions": 19,
+        "queryDurationMs": 3.0383,
+        "rowsRead": 0,
+        "rowsWritten": 57
+      },
+      {
+        "fingerprint": "9afd274ad06742f9",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 6,
+        "queryDurationMs": 2.8458,
+        "rowsRead": 12,
+        "rowsWritten": 54
+      },
+      {
+        "fingerprint": "38631faa335f840c",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 6,
+        "queryDurationMs": 7.9482,
+        "rowsRead": 12,
+        "rowsWritten": 54
+      },
+      {
+        "fingerprint": "518c965d0724dcb4",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 6,
+        "queryDurationMs": 13.965599999999998,
+        "rowsRead": 12,
+        "rowsWritten": 54
+      },
+      {
+        "fingerprint": "55ed7977a681ffca",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 6,
+        "queryDurationMs": 3.2634000000000003,
+        "rowsRead": 12,
+        "rowsWritten": 54
+      },
+      {
+        "fingerprint": "41e219e9e1986320",
+        "operation": "UPDATE",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 53,
+        "queryDurationMs": 13.591800000000001,
+        "rowsRead": 53,
+        "rowsWritten": 53
+      },
+      {
+        "fingerprint": "0ee8e5d28a0b6a34",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_image_geography"
+        ],
+        "executions": 48,
+        "queryDurationMs": 12.974200000000002,
+        "rowsRead": 0,
+        "rowsWritten": 48
+      },
+      {
+        "fingerprint": "5f8350702f803d8e",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 5,
+        "queryDurationMs": 4.3985,
+        "rowsRead": 10,
+        "rowsWritten": 45
+      },
+      {
+        "fingerprint": "5b938afb4eee5ffe",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 5,
+        "queryDurationMs": 8.813600000000001,
+        "rowsRead": 10,
+        "rowsWritten": 45
+      },
+      {
+        "fingerprint": "6883b09879327eef",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 5,
+        "queryDurationMs": 5.819,
+        "rowsRead": 10,
+        "rowsWritten": 45
+      },
+      {
+        "fingerprint": "f923a936d9848269",
+        "operation": "UPDATE",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 31,
+        "queryDurationMs": 3.8287,
+        "rowsRead": 31,
+        "rowsWritten": 31
+      },
+      {
+        "fingerprint": "b52547b8d422f192",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_images",
+          "json_each"
+        ],
+        "executions": 10,
+        "queryDurationMs": 8.753,
+        "rowsRead": 0,
+        "rowsWritten": 30
+      },
+      {
+        "fingerprint": "39f4a2fbe021f898",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 3,
+        "queryDurationMs": 6.609,
+        "rowsRead": 6,
+        "rowsWritten": 27
+      },
+      {
+        "fingerprint": "cf5ff3f48a671ac8",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 3,
+        "queryDurationMs": 2.0472,
+        "rowsRead": 6,
+        "rowsWritten": 27
+      },
+      {
+        "fingerprint": "93105b27115d38b4",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 3,
+        "queryDurationMs": 2.0852,
+        "rowsRead": 6,
+        "rowsWritten": 27
+      },
+      {
+        "fingerprint": "b88c0162c20b6e75",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_visitors"
+        ],
+        "executions": 8,
+        "queryDurationMs": 1.912,
+        "rowsRead": 0,
+        "rowsWritten": 24
+      },
+      {
+        "fingerprint": "853b304dccd0fd8f",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_images",
+          "json_each"
+        ],
+        "executions": 22,
+        "queryDurationMs": 6.737,
+        "rowsRead": 0,
+        "rowsWritten": 22
+      },
+      {
+        "fingerprint": "a3c74a5204991858",
+        "operation": "UPDATE",
+        "tables": [
+          "analytics_v3_state"
+        ],
+        "executions": 22,
+        "queryDurationMs": 7.159,
+        "rowsRead": 22,
+        "rowsWritten": 22
+      },
+      {
+        "fingerprint": "ee2924a5a195598f",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 2,
+        "queryDurationMs": 4.1102,
+        "rowsRead": 4,
+        "rowsWritten": 18
+      },
+      {
+        "fingerprint": "b36f9ccaba4c1586",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 2,
+        "queryDurationMs": 0.899,
+        "rowsRead": 4,
+        "rowsWritten": 18
+      },
+      {
+        "fingerprint": "6a78ead6d4037bca",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_visitors"
+        ],
+        "executions": 15,
+        "queryDurationMs": 1.5596,
+        "rowsRead": 0,
+        "rowsWritten": 15
+      },
+      {
+        "fingerprint": "a4466ace0ea09e23",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_visitors"
+        ],
+        "executions": 5,
+        "queryDurationMs": 1.225,
+        "rowsRead": 0,
+        "rowsWritten": 10
+      },
+      {
+        "fingerprint": "da4f1edc0aeab111",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 1.2355,
+        "rowsRead": 2,
+        "rowsWritten": 9
+      },
+      {
+        "fingerprint": "625b9b40c5970b7d",
+        "operation": "INSERT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.3013,
+        "rowsRead": 2,
+        "rowsWritten": 9
+      },
+      {
+        "fingerprint": "c8b202b14a955fa4",
+        "operation": "INSERT",
+        "tables": [
+          "analytics_v3_daily_images",
+          "json_each"
+        ],
+        "executions": 3,
+        "queryDurationMs": 1.4151,
+        "rowsRead": 0,
+        "rowsWritten": 6
+      },
+      {
+        "fingerprint": "59e5faeb2664fd4c",
+        "operation": "INSERT",
+        "tables": [
+          "checkout_alert_attempts",
+          "checkout_alert_state"
+        ],
+        "executions": 2,
+        "queryDurationMs": 0.5428,
+        "rowsRead": 4,
+        "rowsWritten": 6
+      },
+      {
+        "fingerprint": "d6432386d845c4e3",
+        "operation": "UPDATE",
+        "tables": [
+          "checkout_alert_state",
+          "checkout_alert_attempts"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.4216,
+        "rowsRead": 1,
+        "rowsWritten": 1
+      },
+      {
+        "fingerprint": "f86f91563224dc04",
+        "operation": "WITH",
+        "tables": [
+          "analytics_v3_daily_dimensions",
+          "analytics_v3_daily_sessions",
+          "compact",
+          "fallback_pages",
+          "combined"
+        ],
+        "executions": 133,
+        "queryDurationMs": 132.71759999999998,
+        "rowsRead": 45545,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "880bdc45bcaf5c96",
+        "operation": "SELECT",
+        "tables": [
+          "classified_events"
+        ],
+        "executions": 17,
+        "queryDurationMs": 7.0595,
+        "rowsRead": 17,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "28faa53f674441b8",
+        "operation": "SELECT",
+        "tables": [
+          "image_proxy_fetch_log"
+        ],
+        "executions": 1,
+        "queryDurationMs": 25.862,
+        "rowsRead": 135162,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "e3820d7258982e87",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_visitors",
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 87,
+        "queryDurationMs": 27.1813,
+        "rowsRead": 5532,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "5f849b04cb1d0b42",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 102,
+        "queryDurationMs": 301.7902,
+        "rowsRead": 15740,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "35e72831ee588aa9",
+        "operation": "WITH",
+        "tables": [
+          "analytics_v3_daily_sessions",
+          "scoped",
+          "geo_members",
+          "geo_visitors",
+          "visitor_statuses"
+        ],
+        "executions": 160,
+        "queryDurationMs": 335.9224,
+        "rowsRead": 43655,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "9715100ad3c50218",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events",
+          "canonical_events",
+          "canonical_events_v2",
+          "image_proxy_fetch_log",
+          "edge_events",
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.3649,
+        "rowsRead": 0,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "6e1c4aa06a056ddc",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 2,
+        "queryDurationMs": 0.5308,
+        "rowsRead": 6,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "2d40f64b857a3ec3",
+        "operation": "WITH",
+        "tables": [
+          "analytics_v3_daily_images",
+          "image_sessions",
+          "analytics_v3_daily_sessions",
+          "grouped",
+          "analytics_v3_daily_image_geography",
+          "image_geo_grouped",
+          "image_ge"
+        ],
+        "executions": 124,
+        "queryDurationMs": 306.9508000000001,
+        "rowsRead": 59081,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "44f4da0ee02c7fa4",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 2,
+        "queryDurationMs": 0.4452,
+        "rowsRead": 0,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "44a612320149e0e4",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 433.3657,
+        "rowsRead": 335034,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "3e155d2f8d1837cd",
+        "operation": "SELECT",
+        "tables": [
+          "checkout_alert_attempts"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.5229,
+        "rowsRead": 2,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "9c44d3b8c9f00ed5",
+        "operation": "SELECT",
+        "tables": [
+          "analytics_v3_daily_sessions"
+        ],
+        "executions": 12,
+        "queryDurationMs": 10.0596,
+        "rowsRead": 72,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "725dce769b9dbbaf",
+        "operation": "WITH",
+        "tables": [
+          "analytics_v3_daily_sessions",
+          "per_day",
+          "period",
+          "combined"
+        ],
+        "executions": 126,
+        "queryDurationMs": 55.8058,
+        "rowsRead": 18000,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "7d877b03e3eb637f",
+        "operation": "SELECT",
+        "tables": [
+          "canonical_events"
+        ],
+        "executions": 1,
+        "queryDurationMs": 112.4474,
+        "rowsRead": 68387,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "20e083be7cb0df74",
+        "operation": "SELECT",
+        "tables": [
+          "raw_events",
+          "analytics_v3_state"
+        ],
+        "executions": 1,
+        "queryDurationMs": 0.434,
+        "rowsRead": 3,
+        "rowsWritten": 0
+      },
+      {
+        "fingerprint": "4b508b3a27df3a43",
+        "operation": "CREATE",
+        "tables": [],
+        "executions": 1717,
+        "queryDurationMs": 348.44019999999995,
+        "rowsRead": 0,
+        "rowsWritten": 0
+      }
+    ]
+  },
+  "summary": {
+    "peak": [
+      {
+        "operation": "DELETE image_proxy_fetch_log",
+        "executions": 6,
+        "rowsRead": 50006,
+        "rowsWritten": 50000
+      },
+      {
+        "operation": "INSERT raw_events",
+        "executions": 2104,
+        "rowsRead": 3824,
+        "rowsWritten": 17208
+      },
+      {
+        "operation": "INSERT image_proxy_fetch_log",
+        "executions": 330,
+        "rowsRead": 2448,
+        "rowsWritten": 1360
+      },
+      {
+        "operation": "INSERT canonical_events",
+        "executions": 137,
+        "rowsRead": 959,
+        "rowsWritten": 1096
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_images",
+        "executions": 43,
+        "rowsRead": 0,
+        "rowsWritten": 228
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_dimensions",
+        "executions": 33,
+        "rowsRead": 0,
+        "rowsWritten": 159
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_sessions",
+        "executions": 10,
+        "rowsRead": 0,
+        "rowsWritten": 40
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_visitors",
+        "executions": 9,
+        "rowsRead": 0,
+        "rowsWritten": 25
+      },
+      {
+        "operation": "UPDATE analytics_v3_state",
+        "executions": 21,
+        "rowsRead": 21,
+        "rowsWritten": 21
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_metrics",
+        "executions": 11,
+        "rowsRead": 0,
+        "rowsWritten": 11
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_image_geography",
+        "executions": 10,
+        "rowsRead": 0,
+        "rowsWritten": 10
+      },
+      {
+        "operation": "SELECT classified_events",
+        "executions": 8,
+        "rowsRead": 8,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT analytics_v3_daily_sessions",
+        "executions": 40,
+        "rowsRead": 17309,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "CREATE schema",
+        "executions": 1044,
+        "rowsRead": 0,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT blocked_ips",
+        "executions": 9815,
+        "rowsRead": 726310,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT runtime_flags",
+        "executions": 25980,
+        "rowsRead": 25980,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT analytics_v3_state",
+        "executions": 39,
+        "rowsRead": 39,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT sqlite_schema",
+        "executions": 2,
+        "rowsRead": 266,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT image_proxy_fetch_log",
+        "executions": 3,
+        "rowsRead": 305486,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT raw_events",
+        "executions": 48,
+        "rowsRead": 345488,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "WITH analytics_v3_daily_sessions",
+        "executions": 32,
+        "rowsRead": 4046,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "WITH analytics_v3_daily_dimensions",
+        "executions": 14,
+        "rowsRead": 3420,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "WITH analytics_v3_daily_images",
+        "executions": 10,
+        "rowsRead": 40,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT analytics_v3_daily_visitors",
+        "executions": 20,
+        "rowsRead": 1524,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT canonical_events",
+        "executions": 1,
+        "rowsRead": 68387,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT sqlite_master",
+        "executions": 2,
+        "rowsRead": 266,
+        "rowsWritten": 0
+      }
+    ],
+    "reads": [
+      {
+        "operation": "SELECT blocked_ips",
+        "executions": 49255,
+        "rowsRead": 3644870,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT raw_events",
+        "executions": 149,
+        "rowsRead": 693896,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT image_proxy_fetch_log",
+        "executions": 3,
+        "rowsRead": 305486,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT runtime_flags",
+        "executions": 133086,
+        "rowsRead": 133086,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT canonical_events",
+        "executions": 1,
+        "rowsRead": 68387,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "WITH analytics_v3_daily_sessions",
+        "executions": 286,
+        "rowsRead": 61655,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "WITH analytics_v3_daily_images",
+        "executions": 124,
+        "rowsRead": 59081,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "DELETE image_proxy_fetch_log",
+        "executions": 6,
+        "rowsRead": 50006,
+        "rowsWritten": 50000
+      },
+      {
+        "operation": "WITH analytics_v3_daily_dimensions",
+        "executions": 133,
+        "rowsRead": 45545,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT analytics_v3_daily_sessions",
+        "executions": 435,
+        "rowsRead": 29960,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "INSERT raw_events",
+        "executions": 13871,
+        "rowsRead": 27358,
+        "rowsWritten": 123111
+      },
+      {
+        "operation": "INSERT image_proxy_fetch_log",
+        "executions": 2872,
+        "rowsRead": 25326,
+        "rowsWritten": 14070
+      },
+      {
+        "operation": "INSERT canonical_events",
+        "executions": 2252,
+        "rowsRead": 15779,
+        "rowsWritten": 17956
+      },
+      {
+        "operation": "SELECT analytics_v3_daily_visitors",
+        "executions": 87,
+        "rowsRead": 5532,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT sqlite_schema",
+        "executions": 2,
+        "rowsRead": 266,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT sqlite_master",
+        "executions": 2,
+        "rowsRead": 266,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT analytics_v3_state",
+        "executions": 174,
+        "rowsRead": 174,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "UPDATE analytics_v3_state",
+        "executions": 106,
+        "rowsRead": 106,
+        "rowsWritten": 106
+      },
+      {
+        "operation": "SELECT classified_events",
+        "executions": 17,
+        "rowsRead": 17,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT checkout_alert_attempts",
+        "executions": 3,
+        "rowsRead": 6,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "INSERT checkout_alert_attempts",
+        "executions": 2,
+        "rowsRead": 4,
+        "rowsWritten": 6
+      },
+      {
+        "operation": "SELECT checkout_alert_state",
+        "executions": 3,
+        "rowsRead": 3,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "UPDATE checkout_alert_state",
+        "executions": 1,
+        "rowsRead": 1,
+        "rowsWritten": 1
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_metrics",
+        "executions": 105,
+        "rowsRead": 0,
+        "rowsWritten": 105
+      }
+    ],
+    "week": [
+      {
+        "operation": "INSERT raw_events",
+        "executions": 13871,
+        "rowsRead": 27358,
+        "rowsWritten": 123111
+      },
+      {
+        "operation": "DELETE image_proxy_fetch_log",
+        "executions": 6,
+        "rowsRead": 50006,
+        "rowsWritten": 50000
+      },
+      {
+        "operation": "INSERT canonical_events",
+        "executions": 2252,
+        "rowsRead": 15779,
+        "rowsWritten": 17956
+      },
+      {
+        "operation": "INSERT image_proxy_fetch_log",
+        "executions": 2872,
+        "rowsRead": 25326,
+        "rowsWritten": 14070
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_dimensions",
+        "executions": 166,
+        "rowsRead": 0,
+        "rowsWritten": 916
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_sessions",
+        "executions": 128,
+        "rowsRead": 0,
+        "rowsWritten": 654
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_image_geography",
+        "executions": 106,
+        "rowsRead": 0,
+        "rowsWritten": 332
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_images",
+        "executions": 80,
+        "rowsRead": 0,
+        "rowsWritten": 328
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_visitors",
+        "executions": 60,
+        "rowsRead": 0,
+        "rowsWritten": 241
+      },
+      {
+        "operation": "UPDATE analytics_v3_state",
+        "executions": 106,
+        "rowsRead": 106,
+        "rowsWritten": 106
+      },
+      {
+        "operation": "INSERT analytics_v3_daily_metrics",
+        "executions": 105,
+        "rowsRead": 0,
+        "rowsWritten": 105
+      },
+      {
+        "operation": "INSERT checkout_alert_attempts",
+        "executions": 2,
+        "rowsRead": 4,
+        "rowsWritten": 6
+      },
+      {
+        "operation": "UPDATE checkout_alert_state",
+        "executions": 1,
+        "rowsRead": 1,
+        "rowsWritten": 1
+      },
+      {
+        "operation": "WITH analytics_v3_daily_dimensions",
+        "executions": 133,
+        "rowsRead": 45545,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT classified_events",
+        "executions": 17,
+        "rowsRead": 17,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT image_proxy_fetch_log",
+        "executions": 1,
+        "rowsRead": 135162,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT analytics_v3_daily_visitors",
+        "executions": 87,
+        "rowsRead": 5532,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT raw_events",
+        "executions": 105,
+        "rowsRead": 350777,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "WITH analytics_v3_daily_sessions",
+        "executions": 286,
+        "rowsRead": 61655,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT analytics_v3_daily_sessions",
+        "executions": 16,
+        "rowsRead": 78,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "WITH analytics_v3_daily_images",
+        "executions": 124,
+        "rowsRead": 59081,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT checkout_alert_attempts",
+        "executions": 1,
+        "rowsRead": 2,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "SELECT canonical_events",
+        "executions": 1,
+        "rowsRead": 68387,
+        "rowsWritten": 0
+      },
+      {
+        "operation": "CREATE schema",
+        "executions": 1717,
+        "rowsRead": 0,
+        "rowsWritten": 0
+      }
+    ]
+  },
+  "limitations": [
+    "Per-statement Insights uses adaptive sampling; do not treat these estimates as exact billing totals.",
+    "The peak query window returned 71 groups; the two weekly windows reached their 100-group limit and are not exhaustive.",
+    "Shared database metrics do not establish the Worker, endpoint, IP, person, or job that executed a statement. Source matches are candidate attribution.",
+    "No production SQL, schema migrations, new instrumentation, cleanup, or data modifications were performed."
+  ],
+  "deletionTriggerResolved": {
+    "cause": "Analytics database was reported at 499,998,720 bytes, effectively its 500 MB Free per-database limit; V3 updates were failing.",
+    "executor": "Codex assistant in the K4-Studios project session, using normal Wrangler D1 remote SQL commands",
+    "approvalAt": "2026-12-05T05:04:15.078Z",
+    "details": "d1-diagnostic-deletion-review-2026-12-09.json"
+  }
+}

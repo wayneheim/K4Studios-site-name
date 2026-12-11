@@ -1,0 +1,32 @@
+{
+  "scope": "Maintenance-only update to existing k4-analytics Image Manager; existing image publisher and image proxy deployments are part of the approved delivery cutover",
+  "affected": [
+    "/__k4stats/images/delivery",
+    "/__k4stats/images/summary",
+    "/__k4stats/images/retry",
+    "existing Image Manager popup"
+  ],
+  "implementation": "The popup audits physical public S/M/L files once when opened. The existing Stats administrator gate protects every action. Missing ImageKey and size are shown with the existing authenticated Recheck action; the existing queue/publisher repairs only missing derivatives. Summary reads the saved audit; its existing refresh interval does not run another physical scan.",
+  "whyLive": "An administrator must see current missing storage objects and be able to repair them independently of a site rebuild.",
+  "cachePolicy": "Existing authenticated administrative no-store responses, Vary: Authorization; no public cache policy changed by this admin work.",
+  "dailyImpact": {
+    "netlifyBrowsing": "0 x 1 = 0 new invocations/day",
+    "netlifyAdminAdded": "0 new endpoints or invocations/day",
+    "cloudflareBrowsing": "0 new calls per visitor image/page",
+    "cloudflareAdminAdded": "Image Manager opens/day x 1 additional existing-Worker invocation. At an illustrative 2 opens/day: 2 x 1 = 2 calls/day. Actual Wayne-only daily opening count is not measured.",
+    "r2Admin": "At 10,617 public objects: 11 List operations per open, plus existing catalog read and one saved audit write; 2 opens/day x 11 = 22 List operations/day. No image byte downloads for a healthy audit.",
+    "existingAdminRefresh": "Existing 5-second popup status refresh remains unchanged and does not invoke the physical audit.",
+    "newSchedules": "0 intervals x 24h = 0 executions/day on either platform",
+    "d1": "At the measured snapshot, flags SELECT reads 6 rows plus active-block SELECT reads 74. Example 2 opens/day x 80 = 160 added D1 rows read/day; 2 manual protection actions/day x 74 = 148 additional rows read/day. No visitor-time WAF synchronization or new D1 schema/retention work."
+  },
+  "freshness": "A current physical inventory is read when Image Manager opens. A successful repair resolves its saved incident. There is no background missing-file monitor; pre-publication reconciliation remains mandatory.",
+  "staticAlternative": "A build snapshot cannot detect a file lost after publication. The live administrator audit is a standing budgeted admin exception.",
+  "tests": "46 final targeted tests passed; live authenticated audit, WAF write/read-back, targeted purge and native cutover also passed.",
+  "deploymentBoundary": "Wayne separately approved the maintenance-only analytics deployment. Image Manager and preserving management-time native protections only; batching and D1 retention remain excluded.",
+  "rollback": "Restore the saved analytics Worker version and binding snapshot; retain the private audit record. No D1 rollback or deletion is needed.",
+  "managementSecuritySync": "After an existing authenticated block/unblock/flag action, update only the saved WAF managed branch and verify read-back. No image-request polling or schedule. Uses its new zone-scoped runtime secret.",
+  "liveRelease": {
+    "version": "202b4c6a-5ebc-498a-8d70-0a8ab142ee2b",
+    "report": "docs/native-delivery-production-release-2026-12-10.json"
+  }
+}

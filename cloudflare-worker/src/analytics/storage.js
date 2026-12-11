@@ -74,6 +74,7 @@ function isLevel4BlockCandidate({
 }
 
 const CANONICAL_TRACKED_EVENTS = new Set([
+  'collection_control',
   'zone_h1_click',
   'xl_zoom',
   'browse_all_click',

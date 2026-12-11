@@ -1,8 +1,9 @@
 ---
+import { normalizeImageDeliveryUrl } from '@/utils/imageDelivery.js';
 const { image } = Astro.props;
 ---
 <section class="hero-image-wrap">
-  <a href={image.href}><img class="hero-image" src={image.src} alt={image.alt} loading="eager" style={`object-position:${image.objectPosition || 'center 15%'}`} /></a>
+  <a href={image.href}><img class="hero-image" src={normalizeImageDeliveryUrl(image.src)} alt={image.alt} loading="eager" style={`object-position:${image.objectPosition || 'center 15%'}`} /></a>
 </section>
 <style>
   .hero-image-wrap { width:80%; height:clamp(480px,48vw,640px); margin:1.5rem auto; overflow:hidden; border-radius:18px; background:#241c17; }

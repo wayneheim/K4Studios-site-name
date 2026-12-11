@@ -1,0 +1,671 @@
+{
+  "reviewDate": "2026-12-09",
+  "generatedAt": "2026-12-10T03:22:18.558Z",
+  "status": "Read-only permanent namespace preparation; NOT an activation-ready publication",
+  "currentEligibleImages": 3538,
+  "eligibleLocalReadyRecords": 3538,
+  "allLocalReadyRecords": 3540,
+  "readyRecordsOutsideCurrentEligiblePlan": 2,
+  "currentNonEngrainedCollectionImages": 3491,
+  "engrainedOnlyImages": 47,
+  "observedDistinctPublishedImgPaths": 20684,
+  "plannedPublicAliases": 49864,
+  "webpAliases": 23601,
+  "jpegAliases": 26263,
+  "webpUniqueSourceObjects": 10614,
+  "webpUniqueSourceBytes": 346800218,
+  "webpProjectedAliasBytes": 766842842,
+  "jpegProjectedAliasBytesEstimate": 2501868122,
+  "jpegAliasesWithoutByteEstimate": 0,
+  "unresolvedObservedPaths": 279,
+  "invalidOrMissingSourceAliases": 0,
+  "largerProtectedObservedReferences": 16,
+  "unresolvedImageKeys": [
+    "i-k4studios",
+    "i-k4studios-closing",
+    "i-LmpRvHw",
+    "i-r9xCmwz",
+    "i-wdF6Hw3",
+    "i-wZ8Zn9p",
+    "i-vhGcpWV",
+    "i-mqDfN5z",
+    "i-g9mC35L",
+    "i-cHBczG6",
+    "i-q3f95K3",
+    "i-xNB7ZSk",
+    "i-zsjbqS8",
+    "i-Z6TkHwJ",
+    "i-HfWwLLf",
+    "i-ZDGhLps",
+    "i-j24GFVH",
+    "i-k4video-intro",
+    "i-k4video-outro",
+    "i-9LC3ZrM",
+    "i-z4mTWBb",
+    "i-qFwnr64",
+    "i-gL3Nnth",
+    "i-R3CqrBr",
+    "i-xhZhRpL",
+    "i-6QFpvwm",
+    "i-xgqQnWv",
+    "i-s3f9DST",
+    "i-VVwZ7gM",
+    "i-BVwQDrM",
+    "i-TNm6hQ3",
+    "i-hXdn5Z8",
+    "i-9g57QXd",
+    "i-sSHtMSC",
+    "i-hKcrxwf",
+    "i-48G2HVM",
+    "i-r9dGJJx",
+    "i-rcb3ZfN",
+    "i-bnJtpBX",
+    "i-hHVb4vC",
+    "i-NTfST2B",
+    "i-g2x5F67",
+    "i-4dnFJRg",
+    "i-kvNsMGB",
+    "i-8X7hMPk",
+    "i-7Gh7Gq5",
+    "i-DK8t88F",
+    "i-b2k3Wd5",
+    "i-89qzJ6S",
+    "i-r55b7nc",
+    "i-gkmPx9g",
+    "i-327k6C2",
+    "i-CZrXGr9",
+    "i-C5Zh8Ld",
+    "i-7F5KJzC",
+    "i-k7QLhp7",
+    "i-hBdhx6Q",
+    "i-fszvgmq"
+  ],
+  "manifest": "tmp/permanent-image-delivery/namespace-manifest.json",
+  "manifestSha256": "177d7fa4aecbc6ee24c5f9ceede5c21ceb2c44e4e3bfc2d22d1cd52e6e2f1b04",
+  "manifestBytes": 42776680,
+  "physicalNamespaceObjectsVerified": 0,
+  "cloudObjectWrites": 0,
+  "newPublicExposure": 0,
+  "newImageHttpRequests": 0,
+  "knownLimits": [
+    "Inventory uses current eligible leaf datasets, existing local ready snapshot and physical dist HTML; not a live provider rescan",
+    "Observed existing aliases retained; complete historical URL coverage requires prior publication/access history reconciliation before activation",
+    "JPEG projections are planned from existing source URLs; not yet acquired or hash/dimension verified",
+    "Large/restricted references are explicit holds; do not bypass their existing controls",
+    "No public bucket created and no source bucket exposed; no route/rules/Worker/site changes",
+    "Source catalog readiness does not mean public alias namespace is already populated"
+  ],
+  "cutoverReady": false,
+  "unresolvedGroups": [
+    {
+      "imageId": "i-k4studios",
+      "paths": 55,
+      "hasExistingPublicSource": false,
+      "memberships": [],
+      "hasLocalReadyRecord": false,
+      "classification": "No matching source record; review candidate/placeholder, do not enroll automatically"
+    },
+    {
+      "imageId": "i-k4studios-closing",
+      "paths": 4,
+      "hasExistingPublicSource": false,
+      "memberships": [],
+      "hasLocalReadyRecord": false,
+      "classification": "No matching source record; review candidate/placeholder, do not enroll automatically"
+    },
+    {
+      "imageId": "i-LmpRvHw",
+      "paths": 5,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": true,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-r9xCmwz",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-wdF6Hw3",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-wZ8Zn9p",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-vhGcpWV",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-mqDfN5z",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-g9mC35L",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-cHBczG6",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-q3f95K3",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-xNB7ZSk",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-zsjbqS8",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-Z6TkHwJ",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-HfWwLLf",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-ZDGhLps",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-j24GFVH",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-k4video-intro",
+      "paths": 3,
+      "hasExistingPublicSource": false,
+      "memberships": [],
+      "hasLocalReadyRecord": false,
+      "classification": "No matching source record; review candidate/placeholder, do not enroll automatically"
+    },
+    {
+      "imageId": "i-k4video-outro",
+      "paths": 3,
+      "hasExistingPublicSource": false,
+      "memberships": [],
+      "hasLocalReadyRecord": false,
+      "classification": "No matching source record; review candidate/placeholder, do not enroll automatically"
+    },
+    {
+      "imageId": "i-9LC3ZrM",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-z4mTWBb",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-qFwnr64",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-gL3Nnth",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-R3CqrBr",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-xhZhRpL",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-6QFpvwm",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-xgqQnWv",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-s3f9DST",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-VVwZ7gM",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-BVwQDrM",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-TNm6hQ3",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-hXdn5Z8",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-9g57QXd",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-sSHtMSC",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-hKcrxwf",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-48G2HVM",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-r9dGJJx",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-rcb3ZfN",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-bnJtpBX",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-hHVb4vC",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-NTfST2B",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-g2x5F67",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-4dnFJRg",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-kvNsMGB",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-8X7hMPk",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-7Gh7Gq5",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-DK8t88F",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-b2k3Wd5",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-89qzJ6S",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-r55b7nc",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-gkmPx9g",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-327k6C2",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-CZrXGr9",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-C5Zh8Ld",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-7F5KJzC",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-k7QLhp7",
+      "paths": 4,
+      "hasExistingPublicSource": true,
+      "memberships": [
+        "/Other/Archive"
+      ],
+      "hasLocalReadyRecord": false,
+      "classification": "Existing auxiliary public source, outside current eligible collection plan"
+    },
+    {
+      "imageId": "i-hBdhx6Q",
+      "paths": 4,
+      "hasExistingPublicSource": false,
+      "memberships": [],
+      "hasLocalReadyRecord": false,
+      "classification": "No matching source record; review candidate/placeholder, do not enroll automatically"
+    },
+    {
+      "imageId": "i-fszvgmq",
+      "paths": 1,
+      "hasExistingPublicSource": false,
+      "memberships": [],
+      "hasLocalReadyRecord": false,
+      "classification": "No matching source record; review candidate/placeholder, do not enroll automatically"
+    }
+  ],
+  "ignoredNonRouteCandidates": 2,
+  "uniqueJpegSourceUrls": 10188
+}

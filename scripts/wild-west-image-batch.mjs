@@ -22,6 +22,16 @@ const cf = createImageCloudflareClient(root),
   bucket = "k4-images",
   store = cf.objects(bucket);
 const sha = (b) => crypto.createHash("sha256").update(b).digest("hex");
+async function physicalRegisteredAssets(pointer) {
+  if(!currentImageReady(pointer))return {};
+  const present={};
+  for(const slot of ['s','m','l','xl','x2']){
+    const asset=pointer.active.assets[slot],bytes=await store.get(asset.key);
+    if(bytes&&bytes.length===asset.bytes&&sha(bytes)===asset.sha256)present[slot]=asset;
+  }
+  return present;
+}
+const physicallyReady=async pointer=>Object.keys(await physicalRegisteredAssets(pointer)).length===5;
 const sizeNames = {
   S: "ImageSizeSmall",
   M: "ImageSizeMedium",
@@ -338,8 +348,13 @@ async function prepare(item, plan) {
     .prepare("SELECT * FROM migration_images WHERE image_id=?")
     .get(item.id);
   try {
+  const registeredBytes=existing.checksum?await store.get('registry/'+item.id+'.json'):null;
+  const registered=registeredBytes?JSON.parse(registeredBytes.toString()):null;
+  const reusable=await physicalRegisteredAssets(registered);
   if (existing.state === "ready") {
-    if (JSON.parse(existing.assets || '{}').l?.quality === 75) return;
+    if (JSON.parse(existing.assets || '{}').l?.quality === 75) {
+      if(Object.keys(reusable).length===5)return;
+    }
     if (await upgradeLarge(item, existing)) return;
   }
   db.prepare(
@@ -356,6 +371,9 @@ async function prepare(item, plan) {
       let source = sources[slot];
       if (source.Watermarked === true) throw new Error('Source derivative is watermarked');
       urls[slot] = source.Url;
+      if(reusable[slot]&&registered.source.checksum===checksum&&registered.source.serial===image.Serial){
+        assets[slot]=reusable[slot];continue;
+      }
       const id = `${item.id}:${checksum}:${slot}:${BATCH_PROFILE}:r${image.Serial}`;
       const cached = db
         .prepare("SELECT * FROM migration_conversions WHERE id=?")
@@ -658,27 +676,14 @@ export async function runGalleryImageJob(gallery, kind = "scan", imageId = null,
         if (image.ArchivedMD5 === row.checksum && image.Serial === row.serial)
           return;
         result.changed++;
-        const latest = await metadata(item.id);
-        const latestSources = await displaySources(item, latest.image, latest.details);
-        const key = "registry/" + item.id + ".json";
-        const previous = JSON.parse((await store.get(key)).toString());
-        if (previous.active && previous.active.serial === undefined)
-          previous.active.serial = row.serial;
-        previous.source = {
-          ...previous.source,
-          checksum: latest.image.ArchivedMD5,
-          serial: latest.image.Serial,
-          lastUpdated: latest.image.LastUpdated,
-          urls: Object.fromEntries([...slots.map(slot => [slot,latestSources[slot].Url]),['src',latestSources.xl.Url]]),
-        };
-        await store.put(key, Buffer.from(JSON.stringify(previous)));
+        // Preserve the published source/active pair until prepare verifies and
+        // promotes the complete replacement. A failed scan keeps old pixels.
         db.prepare(
           "UPDATE migration_images SET state='queued' WHERE image_id=?",
         ).run(item.id);
       } else if (row.state === "ready") {
-        if (kind !== 'acquire' && JSON.parse(row.assets || '{}').l?.quality === 75) return;
         const pointer = await store.get('registry/' + item.id + '.json');
-        if (pointer && currentImageReady(JSON.parse(pointer.toString()))) return;
+        if (pointer && await physicallyReady(JSON.parse(pointer.toString()))) return;
         // A missing/invalid remote registry must not be hidden by an old local
         // ready checkpoint. Verified local files can repopulate the generation.
         db.prepare("UPDATE migration_images SET state='queued' WHERE image_id=?").run(item.id);

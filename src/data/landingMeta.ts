@@ -384,25 +384,64 @@ export const landingMetaDB: Record<string, LandingMetaEntry> = {
   },
 
   "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans": {
-    title: "Native American Fine Art Photography | Painterly Portraits by Wayne Heim",
-    seoTitle: "Native American Fine Art Photography | Painterly Portraits by Wayne Heim",
-    ogTitle:
-      "Native American Fine Art Photography | Painterly Portraits by Wayne Heim",
-    ogDescription:
-      "Native American fine art photography by Wayne Heim — painterly portraits in color and black and white, shaped by presence and lived identity.",
-    ogImage: "/img/i-qLzRgbS/l.jpg",
-    ogType: "website",
-    twitterCard: "summary_large_image",
-    twitterTitle:
-      "Native American Fine Art Photography | Painterly Portraits by Wayne Heim",
-    twitterDescription:
-      "Native American fine art photography by Wayne Heim — painterly portraits in color and black and white, shaped by presence and lived identity.",
-    twitterImage: "/img/i-qLzRgbS/l.jpg",
-    keywords: "Native American fine art photography, Native American portraits, Indigenous portrait photography, painterly Native American portraits, Native American black and white photography, Native American color portrait photography, Indigenous fine art photography, Wayne Heim",
-    descriptionMaxLength: 155,
-    preserveDescriptionDashes: true,
-    preserveDescriptionExact: true,
-  },
+  "title": "Native American Fine Art Photography | Painterly Portraits by Wayne Heim",
+  "seoTitle": "Native American Fine Art Photography | Painterly Portraits by Wayne Heim",
+  "ogTitle": "Native American Fine Art Photography | Painterly Portraits by Wayne Heim",
+  "ogDescription": "Native American fine art photography by Wayne Heim — painterly portraits and narrative moments in color and black and white, created with living historians.",
+  "seoDescription": "Native American fine art photography by Wayne Heim — painterly portraits and narrative moments in color and black and white, created with living historians.",
+  "ogImage": "/img/i-SDjNXTK/l.jpg",
+  "ogType": "website",
+  "twitterCard": "summary_large_image",
+  "twitterTitle": "Native American Fine Art Photography | Painterly Portraits by Wayne Heim",
+  "twitterDescription": "Native American fine art photography by Wayne Heim — painterly portraits and narrative moments in color and black and white, created with living historians.",
+  "twitterImage": "/img/i-SDjNXTK/l.jpg",
+  "keywords": "Native American narrative art, painterly fine art photography, One-Image Movies, living historians, Wayne Heim",
+  "descriptionMaxLength": 156,
+  "preserveDescriptionDashes": true,
+  "preserveDescriptionExact": true,
+  "preserveTitleExact": true,
+  "preserveTitleDashes": true
+},
+
+  "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color": {
+  "title": "Native American Narratives — Color | Wayne Heim",
+  "seoTitle": "Native American Narratives — Color | Wayne Heim",
+  "ogTitle": "Native American Narratives — Color | Wayne Heim",
+  "ogDescription": "Explore Native American narrative art in color by Wayne Heim — painterly fine art photographs of interrupted frontier moments created with living historians.",
+  "seoDescription": "Explore Native American narrative art in color by Wayne Heim — painterly fine art photographs of interrupted frontier moments created with living historians.",
+  "ogImage": "/img/i-SDjNXTK/l.jpg",
+  "ogType": "website",
+  "twitterCard": "summary_large_image",
+  "twitterTitle": "Native American Narratives — Color | Wayne Heim",
+  "twitterDescription": "Explore Native American narrative art in color by Wayne Heim — painterly fine art photographs of interrupted frontier moments created with living historians.",
+  "twitterImage": "/img/i-SDjNXTK/l.jpg",
+  "keywords": "Native American narrative art, painterly fine art photography, One-Image Movies, living historians, Wayne Heim",
+  "descriptionMaxLength": 157,
+  "preserveDescriptionDashes": true,
+  "preserveDescriptionExact": true,
+  "preserveTitleExact": true,
+  "preserveTitleDashes": true
+},
+
+  "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White": {
+  "title": "Native American Narratives — Black & White | Wayne Heim",
+  "seoTitle": "Native American Narratives — Black & White | Wayne Heim",
+  "ogTitle": "Native American Narratives — Black & White | Wayne Heim",
+  "ogDescription": "Explore Native American narrative art in black and white by Wayne Heim — painterly fine art photographs of interrupted frontier moments created with living historians.",
+  "seoDescription": "Explore Native American narrative art in black and white by Wayne Heim — painterly fine art photographs of interrupted frontier moments created with living historians.",
+  "ogImage": "/img/i-7vSccct/l.jpg",
+  "ogType": "website",
+  "twitterCard": "summary_large_image",
+  "twitterTitle": "Native American Narratives — Black & White | Wayne Heim",
+  "twitterDescription": "Explore Native American narrative art in black and white by Wayne Heim — painterly fine art photographs of interrupted frontier moments created with living historians.",
+  "twitterImage": "/img/i-7vSccct/l.jpg",
+  "keywords": "Native American narrative art, painterly fine art photography, One-Image Movies, living historians, Wayne Heim",
+  "descriptionMaxLength": 167,
+  "preserveDescriptionDashes": true,
+  "preserveDescriptionExact": true,
+  "preserveTitleExact": true,
+  "preserveTitleDashes": true
+},
 
   "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color": {
     title: "Native American Portraits - Color - Wayne Heim",

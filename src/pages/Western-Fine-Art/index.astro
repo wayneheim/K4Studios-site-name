@@ -837,7 +837,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
     <section class:list={["collection-dock", dockVariant === "wall-art" && "collection-dock--wall-art"]} aria-labelledby="collection-dock-heading">
       <div class="dock-heading">
         <div>
-          <h2 id="collection-dock-heading"><span id="dock-active-prefix"></span><span id="dock-active-title">{currentDockTitle}</span></h2>
+          <h2 id="collection-dock-heading"><span id="dock-active-prefix"></span><span id="dock-active-title">Explore Other Collections</span></h2>
         </div>
       </div>
       <div class="dock-shell">
@@ -1373,7 +1373,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
     <section class:list={["collection-dock", dockVariant === "wall-art" && "collection-dock--wall-art"]} aria-labelledby="collection-dock-heading">
       <div class="dock-heading">
         <div>
-          <h2 id="collection-dock-heading"><span id="dock-active-prefix"></span><span id="dock-active-title">{currentDockTitle}</span></h2>
+          <h2 id="collection-dock-heading"><span id="dock-active-prefix"></span><span id="dock-active-title">Explore Other Collections</span></h2>
         </div>
       </div>
       <div class="dock-shell">
@@ -1877,7 +1877,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
       display:flex;
       align-items:flex-start;
       justify-content:center;
-      margin-bottom:10px;
+      margin-bottom:4px;
       text-align:center;
     }
     .dock-heading p {
@@ -1892,7 +1892,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
       color:#2f241b;
       font-size:1.38rem;
       line-height:1.35;
-      min-height:1.9em;
+      min-height:1.5em;
     }
     #dock-active-title {
       color:#6d4d34;
@@ -2092,7 +2092,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
       padding-bottom:18px;
     }
     .cinematic-concept-series-top-page .dock-heading {
-      margin-bottom:10px;
+      margin-bottom:4px;
       padding-top:0;
     }
     .cinematic-concept-series-top-page .dock-heading h2 {
@@ -3888,7 +3888,11 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
       window.addEventListener('resize', centerCurrentCard);
 
       dockCards.forEach((card) => {
-        if (card.getAttribute('data-current') === 'true') return;
+        if (card.getAttribute('data-current') === 'true') {
+          card.addEventListener('mouseenter', () => setDockTitle(fallbackTitle, ''));
+          card.addEventListener('focus', () => setDockTitle(fallbackTitle, ''));
+          return;
+        }
         card.addEventListener('mouseenter', () => setDockTitle(card.getAttribute('data-dock-title'), card.getAttribute('data-dock-prefix') ?? 'Browse'));
         card.addEventListener('focus', () => setDockTitle(card.getAttribute('data-dock-title'), card.getAttribute('data-dock-prefix') ?? 'Browse'));
       });

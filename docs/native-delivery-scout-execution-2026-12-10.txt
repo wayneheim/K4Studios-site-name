@@ -1,0 +1,82 @@
+COMPLETED PRODUCTION REFERENCE — DO NOT RERUN.
+Production S/M/L cutover and exact-Ray bypass verified December 10.
+Pilot cleanup completed. Current results and rollback: docs/native-delivery-production-release-2026-12-10.json.
+
+SCOUT — APPROVED PRODUCTION DELIVERY STAGING, DECEMBER 10
+
+Wayne approved native S/M/L and the controlled cutover after read-back and release
+checks. He explicitly corrected the L action to BLOCK for 10 seconds. Threshold:
+60 requests / 10 seconds / IP; verified bots excluded; no session-total limit.
+
+NAMESPACE COMPLETE: 10,617 WebPs / 3,539 IDs / 346,881,990 bytes. Includes one
+historical compatibility artwork. Two byte-hash/dimension passes completed.
+No Expedition, JPEG, XL/src/X2 or original in the public destination. Both
+buckets still private. Helper original version restored:
+7404afca-d98c-4a7e-8c35-74a9a3d5fce3.
+
+ONE EXACT PACKAGE:
+  tmp/native-release-20261210/scout-package-private.json
+  docs/native-delivery-scout-package-2026-12-10.json (sanitized reference)
+
+1. Save exact live backups of all affected surfaces. Preserve the isolated pilot
+and every unrelated existing rule. Confirm the one rate-limiting slot is unused.
+Add Zone / Dynamic URL Redirects / Edit to your operator token for this zone.
+The retained-Worker redirect needs it; this release deliberately leaves JPEG
+format compatibility on the Worker and adds no JPEG-to-WebP format redirects.
+
+2. Configure two NEW zone-restricted runtime identities directly as Worker
+secrets. Do not return or print values:
+  k4-image-cloud-test: IMAGE_PUBLIC_PURGE_TOKEN — Cache Purge for k4studios.com.
+  k4-analytics: IMAGE_NATIVE_WAF_TOKEN — Zone WAF Edit for k4studios.com.
+Hank's approved deploy supplies the public bucket binding and synchronization
+flags. No analytics batching or D1 retention change is included.
+
+3. Wayne subsequently chose KEEP CI CREDENTIALS UNSET after Netlify rejected
+builds-only scoping on this plan. Do not create/upload either CI credential.
+Release builds run locally using saved OAuth and the existing private publisher
+connection. Unattended CI builds fail closed. Ordinary image replacement through
+Image Manager remains independent of a site build.
+
+4. Read the LIVE five-rule custom WAF entrypoint. Construct the amendment from
+those exact bytes, not the withdrawn flattened-chat expression. The package
+specifies the one /img/ term expansion plus the two appended native branches.
+If working in this checkout, save the live export to:
+  tmp/native-release-20261210/scout-waf-before.json
+then run:
+  node scripts/prepare-native-waf-amendment.mjs tmp/native-release-20261210/scout-waf-before.json
+Output: tmp/native-release-20261210/waf-amendment-private.json
+It contains the exact PATCH expression and the real target rule ID. The patch
+must remain <=4096 characters. Other four rules, all five IDs, actions, enabled
+states and order stay unchanged. Stage this WAF amendment ENABLED and read back.
+Return its real target rule ID and managedPolicyRecord. Hank stores that policy
+privately in R2 before enabling management-time synchronization.
+
+5. Once origin containment is read back, connect image-origin.k4studios.com to
+k4-public-display ONLY. Set that custom domain's minimum TLS to 1.2. Leave r2.dev
+disabled and k4-images private. No change to www/apex DNS or zone-wide TLS.
+
+6. Stage all package-owned rewrite/header/cache/Single Redirect/rate rules
+DISABLED. Append the DISABLED permanent Connector using the Cloud Connector API
+/zones/{zone}/cloud_connector/rules; preserve its entire existing pilot entry.
+The package gives exact expressions and parameter JSON. Validate all five phases
+and Connector by read-back. Do not substitute Managed Challenge, ignore query
+strings, broaden routing, or alter unrelated cache/security behavior.
+
+7. Return one readiness report: original backups, phase rule IDs/versions/refs,
+exact read-back JSON, actual WAF target rule ID, private managedPolicyRecord,
+origin status/TLS, two secret NAME confirmations, and CI identity confirmation.
+Leave all eight existing Worker route bindings unchanged.
+
+8. Wait for Hank's WORKER_ROUTES_READY. Then activate only the owned package
+rules and Connector, read back and confirm. Hank removes the two original /img/*
+bindings only after retained /img-worker/* routes work and the full build passes.
+
+ROLLBACK ON ANY FAILURE: Hank restores original www and apex /img/* Worker
+bindings FIRST, waits 30 seconds and confirms original delivery. Then disable
+the new redirects/rewrites/Connector and other owned rules. Disable native WAF
+sync or restore the old analytics version before restoring the original WAF
+expression. Preserve all objects, unrelated rules and the isolated pilot.
+
+No fresh canary/pilot is required: reuse the successful www native proof.
+Remaining release checks cover new aliases/purge/repair, real photos, chapter
+navigation, real JPEG fallback, XL/X2, Expeditions and exact-Ray Worker bypass.

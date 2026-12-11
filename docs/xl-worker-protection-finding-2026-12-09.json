@@ -1,0 +1,42 @@
+{
+  "reviewDate": "2026-12-09",
+  "checkedAt": "2026-12-10T03:32:14.114Z",
+  "source": "Authenticated GET of deployed k4-image-proxy Worker source, not inferred from local working-tree changes",
+  "sourceArtifact": "tmp/cloud-connector-proof/live-image-worker-xl-review.txt",
+  "sourceSha256": "4cf9c832df4a0010b8db79ded4b1c555fe0024d6c25e73dcd9c9886363f230b4",
+  "xlRequiresClickMintedToken": false,
+  "xlRequiresAuthenticatedVisitorSession": false,
+  "refererAndCookieUsage": "Presence is used as a suspicion signal; not a signed permission or mandatory same-site/valid-session authorization check",
+  "controlsBeforeImageByteCache": [
+    "Emergency IP block check, subject to runtime switches and crawler exemptions",
+    "For GET requests, conditional anti-harvesting based on user agent, Referer/cookie presence, browser-like headers and hosting ASN",
+    "For suspicious non-exempt clients when intel/friction flags enabled, count distinct ImageKeys per minute per IP using best-effort edge-cache counters"
+  ],
+  "suspectClientDelaysMs": {
+    "below10Unique": 650,
+    "atLeast10Unique": 1100,
+    "atLeast20Unique": 1600
+  },
+  "suspectClientBlock": {
+    "thresholdUniqueImagesPerMinute": 40,
+    "status": 429,
+    "retryAfterSeconds": 60
+  },
+  "appliesToSizes": [
+    "l",
+    "xl",
+    "src"
+  ],
+  "separateRapidTraversalGuard": "Applies to L only; not the XL permission mechanism",
+  "xlResponseRobots": "noindex, noimageindex plus noai/noimageai",
+  "failurePolicy": "Protection lookup/logic failures can fail open; this is anti-abuse friction, not strict authentication",
+  "clientFindings": {
+    "zoom": "On mount/preload, builds ordinary XL proxy URL; no token-minting request",
+    "slideshow": "Builds or uses ordinary selected-image XL URLs; no per-click XL permission token"
+  },
+  "scopeCorrection": "16 is the count of larger-size references observed in physical HTML inventory, not an image allowlist. Dynamic zoom/slideshow can request XL for whichever catalog image is selected.",
+  "designImplication": "A native WAF replacement must preserve these behaviors or a deliberate policy change must be approved. Merely leaving URLs unlisted does not preserve current stateful anti-harvesting. Shared XL handling is a small code surface, but L protection also needs accounting.",
+  "productionMutations": 0,
+  "publicImageProbes": 0,
+  "newDatabaseQueries": 0
+}

@@ -83,7 +83,7 @@ export function renderImageManagerControl() {
         <button class="im-counter im-hold" id="image-manager-hold" type="button" aria-controls="image-manager-attention" disabled>Images needing attention<strong id="image-manager-held">—</strong></button>
       </div>
       <section class="im-panel im-attention" id="image-manager-attention" aria-labelledby="image-manager-attention-title" tabindex="-1" hidden>
-        <h3 id="image-manager-attention-title">Images needing attention</h3><p class="im-muted">These images are on hold for WebP conversion. Existing JPEG delivery continues.</p><div id="image-manager-holds"></div>
+        <h3 id="image-manager-attention-title">Images needing attention</h3><p class="im-muted">Review preparation holds and missing delivery files here.</p><div id="image-manager-holds"></div>
       </section>
       <section class="im-panel im-task" aria-labelledby="image-manager-scan-title">
         <h3 id="image-manager-scan-title">Updated photos on SmugMug?</h3>
@@ -135,7 +135,7 @@ export function renderImageManagerControl() {
         const thumbnail=document.createElement('img');thumbnail.src='https://www.k4studios.com/img/'+encodeURIComponent(item.imageId)+'/s.jpg';thumbnail.alt='Image '+item.imageId;thumbnail.loading='lazy';article.append(thumbnail);
         const content=document.createElement('div'),name=document.createElement('strong');name.textContent='Image '+item.imageId;content.append(name);
         if(item.galleryLabel){const path=document.createElement('p');path.className='im-path';path.textContent=galleryName(item.galleryLabel);content.append(path);}
-        const reason=document.createElement('p'),watermark=/watermark/i.test(item.reason);reason.textContent=watermark?'SmugMug still reports a watermark. If you’ve cleared it, recheck this image.':'The WebP copy could not be prepared. Review the image, then recheck it.';content.append(reason);
+        const reason=document.createElement('p'),watermark=/watermark/i.test(item.reason);reason.textContent=item.deliveryIncident?'Missing delivery size'+(item.slots.length===1?'':'s')+': '+item.slots.map(s=>s.toUpperCase()).join(', ')+'. Recheck this image to repair the verified copies.':watermark?'SmugMug still reports a watermark. If you’ve cleared it, recheck this image.':'The WebP copy could not be prepared. Review the image, then recheck it.';content.append(reason);
         const links=document.createElement('div');links.className='im-links';
         if(item.gallery){const button=document.createElement('button');button.type='button';button.className='im-secondary';button.dataset.retryImage=item.imageId;button.textContent='Recheck this image';button.addEventListener('click',()=>action('retry',{imageId:item.imageId}));links.append(button);}
         if(item.imageUrl){const link=document.createElement('a');link.className='im-link';link.href=item.imageUrl;link.target='_blank';link.rel='noopener';link.textContent='View image ↗';links.append(link);}
@@ -160,7 +160,7 @@ export function renderImageManagerControl() {
       try{const result=await request(kind,body);notify(kind==='review'?'Review complete. Your next reminder is in three months. No galleries were scanned.':kind==='retry'?result.alreadyReady?'This image is already prepared. Status has been refreshed.':'Recheck queued for image '+body.imageId+'. Only this image will be checked.':kind==='scan'?'Scan queued for '+galleryName(selected()?.label)+'. Changed images will rebuild automatically.':'Preparation queued for '+galleryName(selected()?.label)+'. Work stays within the free allowance.');await refresh();}
       catch(error){notify(error.message,true);}finally{busy=false;byId('completed').disabled=false;estimate();}
     }
-    open.addEventListener('click',async()=>{dialog.showModal();await refresh();dialog.scrollTop=0;});byId('close').addEventListener('click',()=>dialog.close());byId('hold').addEventListener('click',()=>{byId('attention').scrollIntoView({block:'nearest',behavior:'smooth'});byId('attention').focus({preventScroll:true});});
+    open.addEventListener('click',async()=>{dialog.showModal();try{await request('delivery');}catch(error){notify('Delivery check failed: '+error.message,true);}await refresh();dialog.scrollTop=0;});byId('close').addEventListener('click',()=>dialog.close());byId('hold').addEventListener('click',()=>{byId('attention').scrollIntoView({block:'nearest',behavior:'smooth'});byId('attention').focus({preventScroll:true});});
     select.addEventListener('change',()=>{message.hidden=true;estimate();});byId('completed').addEventListener('click',()=>action('review',{completed:true}));byId('scan').addEventListener('click',()=>action('scan',{gallery:select.value}));byId('batch').addEventListener('click',()=>action('batch',{gallery:select.value,approved:true}));
     document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});window.addEventListener('focus',refresh);setInterval(()=>{runnerStatus();if(dialog.open&&!document.hidden)refresh();},5000);refresh();
   })();</script>`;

@@ -1,0 +1,186 @@
+{
+  "checkedAt": "2026-12-11T01:34:57.050Z",
+  "deployId": "6b1b524988294e1b8a5bd415",
+  "queryParameters": false,
+  "rows": [
+    {
+      "pathname": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+      "status": 200,
+      "cacheControl": "public,max-age=3600,must-revalidate",
+      "cfCacheStatus": "HIT",
+      "age": "20111",
+      "etag": null,
+      "servedSha256": "743554acc599c19b9f0d349eb2a250d7b9850ffbc7ff7f571d0a837f691bcfa1",
+      "builtSha256": "f40d371b5a8018260a0f0bd8ba4db92981e3c004e051a46167d56ebc2121b2a9",
+      "exactBuildMatch": false,
+      "appAssetReferencesMatch": false,
+      "firstDifference": {
+        "index": 348,
+        "served": "an fine art photography by Wayne Heim — painterly portraits in color and black and white, shaped by presence and lived identity.\"><meta name=\"author\" content=\"Wayne Heim\"><meta name=\"copyright\" content=\"Copyright Wayne H",
+        "built": "an fine art photography by Wayne Heim — painterly portraits and narrative moments in color and black and white, created with living historians.\"><meta name=\"author\" content=\"Wayne Heim\"><meta name=\"copyright\" content=\"Co"
+      }
+    },
+    {
+      "pathname": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+      "status": 200,
+      "cacheControl": "public,max-age=86400,must-revalidate",
+      "cfCacheStatus": "HIT",
+      "age": "62",
+      "etag": null,
+      "servedSha256": "b1292700860bc6e90c150c97793d39f601e02afe09ec3208516c7071f73c6d6f",
+      "builtSha256": "430dba15de7b86351ab312360089fe6d244388d32341f061bd1e113996399c61",
+      "exactBuildMatch": false,
+      "appAssetReferencesMatch": true,
+      "firstDifference": {
+        "index": 11542,
+        "served": "mericans/NA-Narratives-Color\"><!-- ✅ Fonts --><link rel=\"preload\" as=\"style\" href=\"https://fonts.googleapis.com/css2?family=Glegoo&display=swap\"><style type=\"text/css\">@font-face {font-family:'Glegoo';font-style:normal;f",
+        "built": "mericans/NA-Narratives-Color\"><!-- ✅ Fonts --><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" crossorigin><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link rel=\"preload\" as=\"style\" href"
+      }
+    },
+    {
+      "pathname": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all",
+      "status": 200,
+      "cacheControl": "public,max-age=86400,must-revalidate",
+      "cfCacheStatus": "HIT",
+      "age": "61",
+      "etag": null,
+      "servedSha256": "1e18d30bef151dc046fd490da224b1eb5ed52e927d2c372c698b4bbda36c41e7",
+      "builtSha256": "ebefa231f3516ebb40379e353943d8f662e90e173119a3a234ff9f7c4cb9faf0",
+      "exactBuildMatch": false,
+      "appAssetReferencesMatch": true,
+      "firstDifference": {
+        "index": 92141,
+        "served": "cans/NA-Narratives-Color/all\"><!-- ✅ Fonts --><link rel=\"preload\" as=\"style\" href=\"https://fonts.googleapis.com/css2?family=Glegoo&display=swap\"><style type=\"text/css\">@font-face {font-family:'Glegoo';font-style:normal;f",
+        "built": "cans/NA-Narratives-Color/all\"><!-- ✅ Fonts --><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" crossorigin><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link rel=\"preload\" as=\"style\" href"
+      }
+    },
+    {
+      "pathname": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+      "status": 200,
+      "cacheControl": "public,max-age=86400,must-revalidate",
+      "cfCacheStatus": "HIT",
+      "age": "61",
+      "etag": null,
+      "servedSha256": "6ba0ed754599a569324ed147802804f217200e69d9407b6c92274bd60ec8447e",
+      "builtSha256": "d2d31b9c23f42c70c091ec7a2f958fcdfa7738ef5263786468b290a21d0690bc",
+      "exactBuildMatch": false,
+      "appAssetReferencesMatch": true,
+      "firstDifference": {
+        "index": 10792,
+        "served": "ns/NA-Narratives-Black-White\"><!-- ✅ Fonts --><link rel=\"preload\" as=\"style\" href=\"https://fonts.googleapis.com/css2?family=Glegoo&display=swap\"><style type=\"text/css\">@font-face {font-family:'Glegoo';font-style:normal;f",
+        "built": "ns/NA-Narratives-Black-White\"><!-- ✅ Fonts --><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" crossorigin><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link rel=\"preload\" as=\"style\" href"
+      }
+    },
+    {
+      "pathname": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White/all",
+      "status": 200,
+      "cacheControl": "public,max-age=86400,must-revalidate",
+      "cfCacheStatus": "HIT",
+      "age": "61",
+      "etag": null,
+      "servedSha256": "802dd5c0f6726d8a631631053cb4841aa72d607e504fc7fc2d62ea0032761cde",
+      "builtSha256": "367746f857f8a4049f01907c4078301c33b738027a52cd7d3515afe802a7c9b5",
+      "exactBuildMatch": false,
+      "appAssetReferencesMatch": true,
+      "firstDifference": {
+        "index": 45862,
+        "served": "A-Narratives-Black-White/all\"><!-- ✅ Fonts --><link rel=\"preload\" as=\"style\" href=\"https://fonts.googleapis.com/css2?family=Glegoo&display=swap\"><style type=\"text/css\">@font-face {font-family:'Glegoo';font-style:normal;f",
+        "built": "A-Narratives-Black-White/all\"><!-- ✅ Fonts --><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" crossorigin><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link rel=\"preload\" as=\"style\" href"
+      }
+    },
+    {
+      "pathname": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color",
+      "status": 200,
+      "cacheControl": "public,max-age=3600,must-revalidate",
+      "cfCacheStatus": "HIT",
+      "age": "19790",
+      "etag": null,
+      "servedSha256": "35e97a600dd0646da4ed564ac61d2eea95b8bb0ab7804f37b8be66dadd6ce7ca",
+      "builtSha256": "e49d8c5385313dbd7cc18afb961334cb69e8c333659063af778163a093f0d7cb",
+      "exactBuildMatch": false,
+      "appAssetReferencesMatch": false,
+      "firstDifference": {
+        "index": 2487,
+        "served": "\"ImageObject\",\"contentUrl\":\"https://www.k4studios.com/img/i-WfRwfpM/l/standing-into-tomorrow-native-american-portrait-art.jpg\",\"caption\":\"Native American woman standing in soft light, wearing traditional dress with braid",
+        "built": "\"ImageObject\",\"contentUrl\":\"https://www.k4studios.com/img/i-4Hz6D7k/l/carried-forward-native-american-portrait-art.jpg\",\"caption\":\"Elder Native American man wearing feathered headdress and breastplate, looking ahead in a"
+      }
+    },
+    {
+      "pathname": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White",
+      "status": 200,
+      "cacheControl": "public,max-age=3600,must-revalidate",
+      "cfCacheStatus": "HIT",
+      "age": "61",
+      "etag": null,
+      "servedSha256": "3dd3fc1d9120d80053d7bfd1143b7512043ea0a23919279cacbc8d8a67275e37",
+      "builtSha256": "bcc3f2f525ec403f6a4f4f4bde6f14379579649bef2a411b66e88697ab08a4bf",
+      "exactBuildMatch": false,
+      "appAssetReferencesMatch": true,
+      "firstDifference": {
+        "index": 14811,
+        "served": "ive-Americans/NA-Black-White\"><!-- ✅ Fonts --><link rel=\"preload\" as=\"style\" href=\"https://fonts.googleapis.com/css2?family=Glegoo&display=swap\"><style type=\"text/css\">@font-face {font-family:'Glegoo';font-style:normal;f",
+        "built": "ive-Americans/NA-Black-White\"><!-- ✅ Fonts --><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" crossorigin><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link rel=\"preload\" as=\"style\" href"
+      }
+    },
+    {
+      "pathname": "/sitemap.xml",
+      "status": 200,
+      "cacheControl": "public,max-age=3600,must-revalidate",
+      "cfCacheStatus": "HIT",
+      "age": "45500",
+      "etag": "W/\"da048c54a9339a91fc8e9072a30988b5-ssl\"",
+      "servedSha256": "d87186f1964128187aad3209ca57957d0e6554fda0015f1474fc387d1604ef48",
+      "builtSha256": "50a47af9231caa90456c10501ca821af84d2d958f6da28b53c396b53c003ac44",
+      "exactBuildMatch": false,
+      "appAssetReferencesMatch": true,
+      "firstDifference": {
+        "index": 360,
+        "served": "w.k4studios.com/1800s-cowboy-art</loc>\n    <lastmod>2026-12-09T02:59:35.278Z</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://www.k4studios.com/American-Wester",
+        "built": "w.k4studios.com/1800s-cowboy-art</loc>\n    <lastmod>2026-12-10T20:19:24.290Z</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://www.k4studios.com/American-Wester"
+      }
+    },
+    {
+      "pathname": "/product-sitemap.xml",
+      "status": 200,
+      "cacheControl": "public,max-age=3600,must-revalidate",
+      "cfCacheStatus": "HIT",
+      "age": "45501",
+      "etag": "W/\"b740fda5b53946a7cead37c1b6818f46-ssl\"",
+      "servedSha256": "e68b27b93f4451769062245f93d8f294498e7008aaf7a091519de2dbcd5ac013",
+      "builtSha256": "69de76b816d7f969beeac1b962def9701fb78ab71169cfae354a3dec5556c60f",
+      "exactBuildMatch": false,
+      "appAssetReferencesMatch": true,
+      "firstDifference": {
+        "index": 23412,
+        "served": "ies/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-SDjNXTK</loc><lastmod>2026-12-07T18:45:59.846Z</lastmod></url>\n  <url><loc>https://www.k4studios.com/Galleries/Painterly-Fine-Art-Pho",
+        "built": "ies/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/i-SDjNXTK</loc><lastmod>2026-12-10T23:41:34.380Z</lastmod></url>\n  <url><loc>https://www.k4studios.com/Galleries/Painterly-"
+      }
+    },
+    {
+      "pathname": "/google-merchant-feed.xml",
+      "status": 200,
+      "cacheControl": "public,max-age=3600,must-revalidate",
+      "cfCacheStatus": "HIT",
+      "age": "60",
+      "etag": "W/\"63f81bbf030ea992db0c83bb0b5e1135-ssl\"",
+      "servedSha256": "93e747d00118fe48ee7248a76c3794c7c4bd4285014eb73a9154a8d928cea73c",
+      "builtSha256": "93e747d00118fe48ee7248a76c3794c7c4bd4285014eb73a9154a8d928cea73c",
+      "exactBuildMatch": true,
+      "appAssetReferencesMatch": true,
+      "firstDifference": null
+    }
+  ],
+  "allMatchCurrentBuild": false,
+  "galleryHtmlPurgePerformed": false,
+  "interpretation": {
+    "newNarrativeHtml": "The four new narrative pages have matching built application assets. HTML byte differences reflect existing Cloudflare font optimization.",
+    "confirmedStaleOrdinaryPaths": [
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color",
+      "/sitemap.xml",
+      "/product-sitemap.xml"
+    ],
+    "merchantFeed": "Ordinary URL exactly matches the published build; 8158 offers.",
+    "legacyThemeRedirects": "Fresh production URLs return the expected 301. Previously cached theme entrances can still return older 200 responses until owner purge."
+  }
+}

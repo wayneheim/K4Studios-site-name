@@ -1,0 +1,46 @@
+{
+  "status": "Wayne approved implementation and local tests on December 10; adapter implemented and tested, disabled by default; no production route created or Worker deployed",
+  "affected": [
+    "www.k4studios.com/img-worker/*",
+    "k4studios.com/img-worker/*",
+    "Single Redirect for non-native /img/ requests"
+  ],
+  "purpose": "Retain the existing image Worker for JPEG, protected L/XL/src/X2 and verified exceptional fallbacks while native S/M WebPs bypass it. Existing /img/ URLs remain usable; non-native requests redirect to the new same-origin Worker prefix. HTML does not gain a separate fallback prefix.",
+  "whyNotStatic": "Protected sizes retain the existing request-time scraper delay and traversal enforcement. Legacy JPEG consumers retain actual JPEG bytes and existing source fallback. A static public R2 object cannot execute these protections.",
+  "cachePolicy": {
+    "workerSuccess": "Preserve existing image Worker policies: current revision/delivery-namespace responses use public, max-age=0, must-revalidate; older non-namespace responses may use public, max-age=31536000, immutable. Internal revision/hash-keyed image bytes retain their existing cache.",
+    "workerErrors": "Preserve existing no-store error responses and protected-size 429/Retry-After enforcement.",
+    "nativeSuccess": "public, max-age=86400, must-revalidate; no stale-while-revalidate or stale-if-error extension; respect origin browser TTL and CDN Age.",
+    "nativeErrors": "Do not retain image 404/403/5xx responses in the CDN; permit authenticated repair to become effective immediately.",
+    "redirect": "Use temporary 307 during the bounded routing compatibility check; preserve query strings. Do not create a permanent cached redirect before compatibility is proven.",
+    "preparedRetainedWorker24h": "Additional authorized local implementation: IMAGE_BROWSER_CACHE_24H=true grants public, max-age=86400, must-revalidate only to verified current prepared R2 responses, with Age correction and GET/HEAD validators. Actual Chromium repeat-view proof passed; production flag/deployment unchanged."
+  },
+  "dailyImpact": {
+    "netlifyBrowsingFunctions": "0 requests/day x 1 = 0",
+    "netlifyTransactionFunctionsAdded": "0",
+    "cloudflareNativeImageWorkers": "native S/M requests/day x 0 = 0",
+    "cloudflareRetainedImageWorkers": "(JPEG + protected + exceptional fallback requests/day) x 1. Historical average for ALL image Worker traffic was 21,455/day, so <=21,455/day at that same traffic mix/volume is a conservative bound; retained-size traffic alone has not been independently measured.",
+    "cloudflareNetAddedImageWorkers": "0 additional Worker calls per retained image request: one current /img/ Worker invocation becomes one /img-worker/ invocation. The redirect itself is a Rules product operation, not another Worker invocation.",
+    "newSchedules": "0 intervals x 24h = 0 executions/day on both platforms",
+    "reconciliation": "Per build: approximately 24 R2 object-list calls plus changed-registry GETs (3,538 on the first uncached snapshot, normally only changed records thereafter). Zero SmugMug retrievals and zero conversions when physical inventory is complete. This is build-time work, not a public function call.",
+    "measuredSizeTraffic": "Independent provider measurement: public www/apex /img/ Worker-handled requests Dec 2–8 averaged 17,323/day; S/M 76.98%, L 22.43% (3,885/day), XL 51/day. All clients, adaptive estimates; workers.dev excluded. Size shares are not a guaranteed savings forecast because true JPEG and exceptional requests remain on the Worker."
+  },
+  "freshness": "Native ordinary artistic replacements may be browser-cached up to 24 hours. Independent authenticated publishing overwrites stable S/M keys and purges only the affected artwork directory. Existing Worker revision selection stays independent of Astro builds. Urgent server-side replacement/restriction and edge purge do not recall downloaded browser bytes.",
+  "staticAlternative": "A public JPEG duplicate catalog was rejected by Wayne. Static protected-size delivery would remove existing Worker enforcement. Free Worker Routes cannot select an infix size or file extension within the shared /img/ prefix, so a single shared retained-Worker prefix avoids thousands of per-image routes.",
+  "expeditions": "No Expedition image is enrolled, converted, copied to R2, redirected through this prefix or made dependent on a site build. Existing SmugMug delivery and freshness remain unchanged.",
+  "preconditions": [
+    "Permanent S/M namespace population and byte verification completed: 7,078 objects including two historical compatibility aliases. Both buckets remain private and original image routes remain intact; see docs/public-namespace-population-results-2026-12-10.json.",
+    "Keep the private k4-images bucket private; public bucket contains only verified S/M WebPs.",
+    "Deploy/test the small Worker prefix adapter only after this approval; verify unchanged protected-size enforcement and genuine JPEG payloads.",
+    "Extend applicable existing WAF /img/ checks to the retained Worker prefix without changing their actions or unrelated branches.",
+    "Have a dashboard operator stage the exact rewrite/Connector/cache rules; saved OAuth currently returns 403 for these rule phases.",
+    "Do not change analytics Worker deployment, database schema, retention, Expedition refresh, pricing publication or existing scheduled jobs."
+  ],
+  "evidenceReused": "docs/www-native-canary-stage-results-2026-12-09.json",
+  "remainingBoundedChecks": [
+    "Semantic S/M internal rewrite to compact R2 object",
+    "JPEG/protected redirect through retained Worker prefix",
+    "Targeted prefix purge after rewrite",
+    "Missing native file and verified JPEG fallback"
+  ]
+}

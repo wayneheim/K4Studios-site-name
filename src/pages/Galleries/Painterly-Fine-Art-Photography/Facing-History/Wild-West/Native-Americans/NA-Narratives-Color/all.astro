@@ -1,0 +1,74 @@
+---
+export const prerender = true;
+const activeThemeSlug = Astro.props.collectionTheme || "";
+
+import { galleryData as rawGalleryData } from "@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs";
+import { entranceData } from "@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NarrativesColorEntranceData.ts";
+import { buildWildWestAllPageDock } from "@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/dock/buildWildWestAllPageDock.ts";
+
+// Shared gallery controls are enabled on every /all page.
+const showCollectionSearch = true;
+const CollectionPage = (await import("@/components/all-pages/CommercialCollectionAllPage.astro")).default;
+
+const basePath = "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color";
+const canonicalPath = `${basePath}/all`;
+
+const breadcrumbHtml = [
+  '<a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West">Wild West</a>',
+  '<a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans" title="Native Americans" aria-label="Native Americans">Native A.</a>',
+  `<a href="${basePath}">Narratives — Color</a>`,
+  'Collection',
+].join(' | ');
+
+const breadcrumbStructuredItems = [
+  { href: "/Galleries", name: "Galleries" },
+  { href: "/Galleries/Painterly-Fine-Art-Photography", name: "Painterly Fine Art Photography" },
+  { href: "/Galleries/Painterly-Fine-Art-Photography/Facing-History", name: "Facing History" },
+  { href: "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West", name: "Wild West" },
+  { href: "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans", name: "Native Americans" },
+  { href: basePath, name: "Narratives — Color" },
+];
+
+const { sectionDockItems, dockCenterIndex } = buildWildWestAllPageDock({
+  currentKey: "na-narrative-color",
+  currentHref: canonicalPath,
+});
+
+const copy = {
+  "seoTitle": "Native American Narrative Art — Color Fine Art Prints | Wayne Heim",
+  "seoDescription": "Browse {imageCount} color Native American narrative fine art photographs by Wayne Heim. One-Image Movies created with living historians, available as fine art prints.",
+  "indexDefinition": "This page presents the complete color Native American Narratives gallery by Wayne Heim, in its curated chapter order. These painterly photographs hold interrupted frontier moments and leave the story unfinished on purpose.",
+  "indexLinkNote": "All {imageCount} works open to their Native American narrative chapters, with stories, collector notes, and print details.",
+  "commercialH1": "Native American Narratives — Color Photography Collection",
+  "commercialDeck": "{imageCount} color Native American narrative fine art photographs by Wayne Heim.",
+  "catalogEntranceTitle": "Stories that were here before the West had a name.",
+  "catalogEntranceCopy": "Painterly fine art photography built as One-Image Movies — interrupted moments created with living historians, with room for you to finish the story.",
+  "collectionIntro": "Browse color Native American narrative art: hunts, crossings, introductions, ceremonies, and departures. These are moments where something is about to change and the people inside the frame know it. Open any work for its full story, collector notes, and available print editions.",
+  "gatewayCollectionName": "Native American Narratives",
+  "gatewayIntroCopy": "{imageCount} color Native American narrative works by Wayne Heim — painterly fine art photographs created with living historians and tradition-bearers. Explore the curated chapters or use the collection browser to find the work that pulls you into its story.",
+  "gatewaySupportingCopy": "Click any work to read the full narrative, explore collector notes, and view print details."
+};
+---
+
+<CollectionPage activeThemeSlug={activeThemeSlug} showCollectionSearch={showCollectionSearch} favoritesLast showEmptyOimControl
+  rawGalleryData={rawGalleryData}
+  entranceData={entranceData}
+  basePath={basePath}
+  canonicalPath={canonicalPath}
+  breadcrumbHtml={breadcrumbHtml}
+  breadcrumbStructuredItems={breadcrumbStructuredItems}
+  sectionDockItems={sectionDockItems}
+  dockCenterIndex={dockCenterIndex}
+  currentDockTitle="Color Native American Narrative Works"
+  archiveContext={{
+    categoryUrl: "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+    categoryName: "Native Americans",
+  }}
+  identity={{
+    collectionName: "Native American Narratives",
+    variantName: "Color",
+    variantDescriptor: "color Native American narrative",
+    gatewayBrandLabel: "Native American Narrative Fine Art Prints - Color Collection",
+  }}
+  copy={copy}
+/>

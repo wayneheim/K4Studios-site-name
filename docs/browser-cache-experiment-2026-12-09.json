@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-09T18:59:43.530Z",
+  "scope": "Isolated localhost HTTP-cache experiment; synthetic SVG, zero production image/Worker/D1 requests; ordinary browser cache, no Playwright request routing",
+  "results": [
+    {
+      "policy": "revalidate",
+      "ttl": 0,
+      "age": 0,
+      "visits": 3,
+      "imageNetworkRequests": 3
+    },
+    {
+      "policy": "oneHour",
+      "ttl": 3600,
+      "age": 0,
+      "visits": 3,
+      "imageNetworkRequests": 1
+    },
+    {
+      "policy": "oneDay",
+      "ttl": 86400,
+      "age": 0,
+      "visits": 3,
+      "imageNetworkRequests": 1
+    },
+    {
+      "policy": "sevenDays",
+      "ttl": 604800,
+      "age": 0,
+      "visits": 3,
+      "imageNetworkRequests": 1
+    },
+    {
+      "policy": "thirtyDays",
+      "ttl": 2592000,
+      "age": 0,
+      "visits": 3,
+      "imageNetworkRequests": 1
+    },
+    {
+      "policy": "oneDayInheritedOldAge",
+      "ttl": 86400,
+      "age": 130259,
+      "visits": 3,
+      "imageNetworkRequests": 3
+    }
+  ]
+}

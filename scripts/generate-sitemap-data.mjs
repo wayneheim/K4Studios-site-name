@@ -12,6 +12,7 @@ import { applyPublishedLastmodFloor } from './lib/sitemap-lastmod-floors.mjs';
 import { expeditionSitemapRoutes } from './lib/expedition-sitemap-routes.mjs';
 import {getSharedMerchantCatalog,sharedMerchantEnabled,excludedMerchantPath} from '../src/data/commerce/sharedCatalog.server.js';
 import {canonicalArtworkSitemapLink} from '../src/utils/merchantCanonical.server.js';
+import {removeGuestNativeNarrativeImageEntries} from './lib/native-narrative-image-sitemaps.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -128,6 +129,7 @@ const EXCLUDE_PATTERNS = [
   /^\/Other\/Stories\/?$/i,
   /^\/Other\/Stories(?:\/|$)/i,
   // Exclude test/draft pages
+  /^\/Galleries\/Painterly-Fine-Art-Photography\/Facing-History\/Wild-West\/Western-Narratives\/Color\/all-test\/?$/i,
   /\/Builder-Test/i,
   /\/Test-Show/i,
   /\/Test-show/i,
@@ -631,10 +633,11 @@ export const sitemap: SitemapEntry[] = ${JSON.stringify(dedupedEntries, null, 2)
   // the files; image:loc delivery URLs and Expedition/archive entries stay intact.
   if(sharedMerchantEnabled())for(const filename of (await readdir(publicDir)).filter(name=>/sitemap.*\.xml$/.test(name))) {
     const file=path.join(publicDir,filename),original=await readFile(file,'utf8');
-    const normalized=original.replace(/<loc>([^<]+)<\/loc>/g,(match,value)=>{
+    const canonicalized=original.replace(/<loc>([^<]+)<\/loc>/g,(match,value)=>{
       const url=value.replaceAll('&amp;','&'),target=canonicalArtworkSitemapLink(url);
       return target===url?match:'<loc>'+target.replaceAll('&','&amp;')+'</loc>';
     });
+    const normalized=removeGuestNativeNarrativeImageEntries(canonicalized,filename);
     if(normalized!==original)await writeFile(file,normalized,'utf8');
   }
   console.log(`Wrote master sitemap index (${childSitemaps.length} sitemaps) to ${path.relative(path.resolve(__dirname, '..'), sitemapIndexPath)}`);

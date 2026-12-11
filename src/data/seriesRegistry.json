@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "2.0",
-    "lastUpdated": "2026-12-08T16:19:28.111Z",
+    "lastUpdated": "2026-12-09T02:36:30.065Z",
     "editionDataMigrated": "2025-12-27T01:58:37.244Z",
     "lastSyncFrom": "Engrained-Series.mjs",
     "oneImageMovieMarkedAt": "2026-06-05T16:24:54.142Z"
@@ -4678,7 +4678,18 @@
     "i-DctTrNG:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-nkQbC2z",
     "i-26JfdBG:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-tQknxwG",
     "i-vSZD9vJ:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-LA8Q2Ye",
-    "i-57W5f2r:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-XnD7tVE"
+    "i-57W5f2r:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-XnD7tVE",
+    "i-74QNFqc:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs": "s-QTy5fxu",
+    "i-KfBpfF6:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs": "s-6QasnFQ",
+    "i-dzbLJ9N:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs": "s-CkAGgeJ",
+    "i-5SK7RDF:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs": "s-NGLJxxc",
+    "i-f5dsHNq:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs": "s-UfBTvQr",
+    "i-KpcJwCN:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs": "s-5FY9cQD",
+    "i-2Zb65RB:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs": "s-ejXHZWQ",
+    "i-vDwX3B8:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs": "s-8FQRyhx",
+    "i-49n73fN:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs": "s-x3tUPjB",
+    "i-BzksKgR:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-PL6cNRe",
+    "i-DmX6WnR:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-dDwuhFB"
   },
   "series": {
     "s-BB65wHk": {
@@ -97519,7 +97530,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Hands Across the Bank",
+      "title": "High Level Negotiations",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/MfxDnJ9vHw38XC5BmQ6SxdwwG3D4hqwnDbLkv7c5L/XL/_HF21261-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -97531,7 +97542,7 @@
         {
           "imageId": "i-J5t9JbH",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "Hands Across the Bank",
+          "title": "High Level Negotiations",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-J5t9JbH/0/MfxDnJ9vHw38XC5BmQ6SxdwwG3D4hqwnDbLkv7c5L/XL/_HF21261-Edit-Edit-XL.jpg"
         }
       ],
@@ -97792,7 +97803,7 @@
         "foundation",
         "chronicle"
       ],
-      "title": "Spear and Shield",
+      "title": "Valor of Vigilance",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/KK4T2H86J7Q7WrbqnVwdh6FngFqcRjvx6m4GcRjX9/XL/_HF26346-Edit-Edit-2-XL.jpg",
       "occurrences": [
         {
@@ -97810,7 +97821,7 @@
         {
           "imageId": "i-dKHZnG8",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "Spear and Shield",
+          "title": "Valor of Vigilance",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dKHZnG8/3/KK4T2H86J7Q7WrbqnVwdh6FngFqcRjvx6m4GcRjX9/XL/_HF26346-Edit-Edit-2-XL.jpg"
         }
       ],
@@ -97858,7 +97869,7 @@
         "foundation",
         "chronicle"
       ],
-      "title": "In Black and White",
+      "title": "Valor of Vigilance",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/NbSxcLGrzcwffT7Vc3dv9zPvjfznQQj2ZvvVt4JZ6/XL/_HF26346-Edit-Edit-2-XL.jpg",
       "occurrences": [
         {
@@ -97876,7 +97887,7 @@
         {
           "imageId": "i-XMNrMRs",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "In Black and White",
+          "title": "Valor of Vigilance",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-XMNrMRs/1/NbSxcLGrzcwffT7Vc3dv9zPvjfznQQj2ZvvVt4JZ6/XL/_HF26346-Edit-Edit-2-XL.jpg"
         }
       ],
@@ -98109,7 +98120,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The White Beard in the Grass",
+      "title": "Guardian",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/Kcv8xMWmK9qrm29dwNVG4qhqCJVW5Dg62pzhvqPXF/XL/_HF23905-Edit-XL.jpg",
       "occurrences": [
         {
@@ -98121,7 +98132,7 @@
         {
           "imageId": "i-8xDTQMC",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The White Beard in the Grass",
+          "title": "Guardian",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-8xDTQMC/0/Kcv8xMWmK9qrm29dwNVG4qhqCJVW5Dg62pzhvqPXF/XL/_HF23905-Edit-XL.jpg"
         }
       ],
@@ -98362,7 +98373,7 @@
         "foundation",
         "chronicle"
       ],
-      "title": "The Wire Between",
+      "title": "Devil's in the Details",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/L9VXDrDHJN72BcbnDNVFPH3x5LfDrZ8MFFpvvJ7R4/XL/_WHO1617-Edit-Edit-2-XL.jpg",
       "occurrences": [
         {
@@ -98374,7 +98385,7 @@
         {
           "imageId": "i-CGgQbpL",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
-          "title": "The Wire Between",
+          "title": "Devil's in the Details",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/L9VXDrDHJN72BcbnDNVFPH3x5LfDrZ8MFFpvvJ7R4/XL/_WHO1617-Edit-Edit-2-XL.jpg"
         }
       ],
@@ -98799,7 +98810,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Turned Away",
+      "title": "Home of the Brave",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/NSF6fjqCjSfGtRdHnt8KQqRkdfxPxQkP9QhtXzsft/XL/_WHO1229-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -98817,7 +98828,7 @@
         {
           "imageId": "i-kVgHxsx",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "Turned Away",
+          "title": "Home of the Brave",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-kVgHxsx/0/NSF6fjqCjSfGtRdHnt8KQqRkdfxPxQkP9QhtXzsft/XL/_WHO1229-Edit-Edit-XL.jpg"
         }
       ],
@@ -98907,7 +98918,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "What the Dark Keeps",
+      "title": "From the Shadowed Edge of Dawn",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/K2nR7s9cRbRNtKsfV7bLdvG7Ld46FGn3X6H7LBHMK/XL/_HF26679-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -98919,7 +98930,7 @@
         {
           "imageId": "i-rkvTsCG",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
-          "title": "What the Dark Keeps",
+          "title": "From the Shadowed Edge of Dawn",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/K2nR7s9cRbRNtKsfV7bLdvG7Ld46FGn3X6H7LBHMK/XL/_HF26679-Edit-Edit-XL.jpg"
         }
       ],
@@ -99137,9 +99148,15 @@
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
           "title": "Where the Finger Lands",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/NLvvpQPmc8ZxZSv2bmRgmPMfXKrfVgFNpQr7w2XvX/XL/_WHO1797-Edit-XL.jpg"
+        },
+        {
+          "imageId": "i-2Zb65RB",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+          "title": "Where the Finger Lands",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-2Zb65RB/0/NLvvpQPmc8ZxZSv2bmRgmPMfXKrfVgFNpQr7w2XvX/XL/_WHO1797-Edit-XL.jpg"
         }
       ],
-      "linkedCount": 2,
+      "linkedCount": 3,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-01T22:02:03.816Z"
@@ -99225,7 +99242,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Drawn Up",
+      "title": "Head of the Household",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/MMfKzTJrsGWG7cFGQrXmZ3V6h3p6FfkvfvNZ4gSX6/XL/_HF24988-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -99237,7 +99254,7 @@
         {
           "imageId": "i-GTRWHk8",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "Drawn Up",
+          "title": "Head of the Household",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/MMfKzTJrsGWG7cFGQrXmZ3V6h3p6FfkvfvNZ4gSX6/XL/_HF24988-Edit-Edit-XL.jpg"
         }
       ],
@@ -99252,7 +99269,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Knees Up",
+      "title": "Head of the Household",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/MDvBft3pSjMJ79mGsw28Xbg7zngzHJj4ZMVJFCXSB/XL/_HF24988-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -99264,7 +99281,7 @@
         {
           "imageId": "i-5QrNNHt",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "Knees Up",
+          "title": "Head of the Household",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-5QrNNHt/0/MDvBft3pSjMJ79mGsw28Xbg7zngzHJj4ZMVJFCXSB/XL/_HF24988-Edit-Edit-XL.jpg"
         }
       ],
@@ -99523,7 +99540,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Two on the Ridge",
+      "title": "Signs",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/Khgs8R6cGKhVKjW5G7rdqzmnmx5MXwcVc8PCNPczk/XL/_WHO1849-Edit-XL.jpg",
       "occurrences": [
         {
@@ -99535,7 +99552,7 @@
         {
           "imageId": "i-qrgr2Sr",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
-          "title": "Two on the Ridge",
+          "title": "Signs",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/Khgs8R6cGKhVKjW5G7rdqzmnmx5MXwcVc8PCNPczk/XL/_WHO1849-Edit-XL.jpg"
         }
       ],
@@ -99577,7 +99594,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Parley",
+      "title": "Mule Trade",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/NHTDFgvkkZqbB8LXPPwcNCHrSb8F9PmrV4KBVMcBs/XL/_WHO1200-Edit-XL.jpg",
       "occurrences": [
         {
@@ -99589,7 +99606,7 @@
         {
           "imageId": "i-nCx27XD",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
-          "title": "The Parley",
+          "title": "Mule Trade",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/NHTDFgvkkZqbB8LXPPwcNCHrSb8F9PmrV4KBVMcBs/XL/_WHO1200-Edit-XL.jpg"
         }
       ],
@@ -99604,7 +99621,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Nose to Nose",
+      "title": "Greatings",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/0/Kz5RR6FpQbwSvT4jCX2dXkw566NrSGj5GrfzvbSJ8/XL/_WHO1138-Edit-XL.jpg",
       "occurrences": [
         {
@@ -99616,7 +99633,7 @@
         {
           "imageId": "i-4kjL5dN",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
-          "title": "Nose to Nose",
+          "title": "Greatings",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/0/Kz5RR6FpQbwSvT4jCX2dXkw566NrSGj5GrfzvbSJ8/XL/_WHO1138-Edit-XL.jpg"
         }
       ],
@@ -99652,7 +99669,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Looking Back",
+      "title": "Second Thoughts",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/MMGg9VWJzQrK82XK2mjFpCXkW9vc77BwCgDfSVCXw/XL/_HF25353-Edit-XL.jpg",
       "occurrences": [
         {
@@ -99670,7 +99687,7 @@
         {
           "imageId": "i-NXM7bSq",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "Looking Back",
+          "title": "Second Thoughts",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/MMGg9VWJzQrK82XK2mjFpCXkW9vc77BwCgDfSVCXw/XL/_HF25353-Edit-XL.jpg"
         }
       ],
@@ -99727,7 +99744,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Spear Across the Sky",
+      "title": "A Line Drawn",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/MwNVxP4GnJhzpzCLGzBbskLjcNkvRw77SvLHFwmnS/XL/_WHO2047-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -99739,7 +99756,7 @@
         {
           "imageId": "i-87mwd9t",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
-          "title": "The Spear Across the Sky",
+          "title": "A Line Drawn",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/MwNVxP4GnJhzpzCLGzBbskLjcNkvRw77SvLHFwmnS/XL/_WHO2047-Edit-Edit-XL.jpg"
         }
       ],
@@ -99961,7 +99978,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Gallop Points Forward",
+      "title": "Retribution",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/MtTQG4gKSMn8MtPWCCxB4M9ZrrPz9FFnbGJpGBt7r/XL/_WHO2969-Edit-XL.jpg",
       "occurrences": [
         {
@@ -99973,7 +99990,7 @@
         {
           "imageId": "i-jhHLhDj",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "The Gallop Points Forward",
+          "title": "Retribution",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-jhHLhDj/2/MtTQG4gKSMn8MtPWCCxB4M9ZrrPz9FFnbGJpGBt7r/XL/_WHO2969-Edit-XL.jpg"
         }
       ],
@@ -100051,7 +100068,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Upward Look",
+      "title": "Winds of Change",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/M9PsMtGp3D7XjBKqPRjLVCr8fHsNRNdSdq75s8cKk/XL/_HF23950-Edit-XL.jpg",
       "occurrences": [
         {
@@ -100063,7 +100080,7 @@
         {
           "imageId": "i-dJ48mgz",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Upward Look",
+          "title": "Winds of Change",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-dJ48mgz/3/M9PsMtGp3D7XjBKqPRjLVCr8fHsNRNdSdq75s8cKk/XL/_HF23950-Edit-XL.jpg"
         }
       ],
@@ -100233,7 +100250,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "One Knee Raised",
+      "title": "This is my good side!",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/KvD3GmcngszsnP4ZBqBKpQtwLdq39J6pzPHCNdQDc/XL/_HF28558-Edit-XL.jpg",
       "occurrences": [
         {
@@ -100245,7 +100262,7 @@
         {
           "imageId": "i-9BbQphG",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "One Knee Raised",
+          "title": "This is my good side!",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BbQphG/3/KvD3GmcngszsnP4ZBqBKpQtwLdq39J6pzPHCNdQDc/XL/_HF28558-Edit-XL.jpg"
         }
       ],
@@ -100957,7 +100974,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "The Cloak on the Hill",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/KVz5mv6nTkvKzKCQR7JxFTGNNgdVZfrmQQg4Fbj9P/XL/_HF20143-Edit-XL.jpg",
       "occurrences": [
         {
@@ -100965,9 +100982,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/KVz5mv6nTkvKzKCQR7JxFTGNNgdVZfrmQQg4Fbj9P/XL/_HF20143-Edit-XL.jpg"
+        },
+        {
+          "imageId": "i-5SK7RDF",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+          "title": "The Cloak on the Hill",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5SK7RDF/2/KVz5mv6nTkvKzKCQR7JxFTGNNgdVZfrmQQg4Fbj9P/XL/_HF20143-Edit-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-01T23:42:55.076Z"
@@ -101076,7 +101099,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "What She Watches",
+      "title": "Promise of Tomorrow vs Weight of Today",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/Kfgcp8MffmpqRvGzdtZ4SST55Qsbcs4PdPP2dM7T9/XL/_WHO3901-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -101088,7 +101111,7 @@
         {
           "imageId": "i-kWGVCXW",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs",
-          "title": "What She Watches",
+          "title": "Promise of Tomorrow vs Weight of Today",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-kWGVCXW/1/Kfgcp8MffmpqRvGzdtZ4SST55Qsbcs4PdPP2dM7T9/XL/_WHO3901-Edit-Edit-XL.jpg"
         }
       ],
@@ -101364,7 +101387,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "The Pistol Goes Up",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/MLTBpQMzFPK8jKmtpNwsbVnkW4phdT4P2tHBqhgDX/XL/_WHO3758-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -101372,9 +101395,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/MLTBpQMzFPK8jKmtpNwsbVnkW4phdT4P2tHBqhgDX/XL/_WHO3758-Edit-Edit-XL.jpg"
+        },
+        {
+          "imageId": "i-vDwX3B8",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+          "title": "The Pistol Goes Up",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-vDwX3B8/0/MLTBpQMzFPK8jKmtpNwsbVnkW4phdT4P2tHBqhgDX/XL/_WHO3758-Edit-Edit-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-01T23:51:04.932Z"
@@ -101935,7 +101964,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "Reins in Hand",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/Mph38FFdVCgxKQXJ7N66dWSBGXCMJV4TSj3PdzVbq/XL/_HF27295-Edit-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -101943,9 +101972,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/Mph38FFdVCgxKQXJ7N66dWSBGXCMJV4TSj3PdzVbq/XL/_HF27295-Edit-Edit-Edit-XL.jpg"
+        },
+        {
+          "imageId": "i-49n73fN",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+          "title": "Reins in Hand",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-49n73fN/0/Mph38FFdVCgxKQXJ7N66dWSBGXCMJV4TSj3PdzVbq/XL/_HF27295-Edit-Edit-Edit-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T00:00:34.268Z"
@@ -102067,7 +102102,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Smoke Against the Storm",
+      "title": "This way?",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/MXZftQdp5GvP2j3wL4RLsTp5F5qHKwg5QP3XmFKPW/XL/_HF26605-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -102079,7 +102114,7 @@
         {
           "imageId": "i-9xnQbpJ",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "Smoke Against the Storm",
+          "title": "This way?",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9xnQbpJ/0/MXZftQdp5GvP2j3wL4RLsTp5F5qHKwg5QP3XmFKPW/XL/_HF26605-Edit-Edit-XL.jpg"
         }
       ],
@@ -102094,7 +102129,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "This way?",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/LLLhWcvDfdnnkF5jLnvbDBfsLmShPZGP347pbqvKg/XL/_HF26605-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -102102,9 +102137,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/LLLhWcvDfdnnkF5jLnvbDBfsLmShPZGP347pbqvKg/XL/_HF26605-Edit-Edit-XL.jpg"
+        },
+        {
+          "imageId": "i-74QNFqc",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+          "title": "This way?",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-74QNFqc/1/LLLhWcvDfdnnkF5jLnvbDBfsLmShPZGP347pbqvKg/XL/_HF26605-Edit-Edit-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T00:06:19.508Z"
@@ -102226,7 +102267,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Over His Shoulder",
+      "title": "Lose Ends",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/LXfmzx9ffzVrm2GbPfXXM8vXDsXqGBCHmfTc6pnd5/XL/_WHO2933-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -102238,7 +102279,7 @@
         {
           "imageId": "i-wvg9ZKg",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "Over His Shoulder",
+          "title": "Lose Ends",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wvg9ZKg/1/LXfmzx9ffzVrm2GbPfXXM8vXDsXqGBCHmfTc6pnd5/XL/_WHO2933-Edit-Edit-XL.jpg"
         }
       ],
@@ -102253,7 +102294,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Tipping His Hat",
+      "title": "Lose Ends",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/MC5zmzqSgWwntfRsKSxQJj4dX8BdL93WNrPvDGjdm/XL/_WHO2933-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -102265,7 +102306,7 @@
         {
           "imageId": "i-cMx8dwr",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "Tipping His Hat",
+          "title": "Lose Ends",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cMx8dwr/2/MC5zmzqSgWwntfRsKSxQJj4dX8BdL93WNrPvDGjdm/XL/_WHO2933-Edit-Edit-XL.jpg"
         }
       ],
@@ -102475,7 +102516,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "Through the Breach",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/MJq3nbKPfcZf95RVPWzfDjNZggS35LxrD5MX6ZjtT/XL/_WHO3802-Edit-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -102483,9 +102524,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/MJq3nbKPfcZf95RVPWzfDjNZggS35LxrD5MX6ZjtT/XL/_WHO3802-Edit-Edit-Edit-XL.jpg"
+        },
+        {
+          "imageId": "i-KfBpfF6",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+          "title": "Through the Breach",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KfBpfF6/0/MJq3nbKPfcZf95RVPWzfDjNZggS35LxrD5MX6ZjtT/XL/_WHO3802-Edit-Edit-Edit-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T00:14:44.315Z"
@@ -102663,7 +102710,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Rifle Points Forward",
+      "title": "Deciding Factors",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/Kf8T9HHwFHSHVhDzwJKdFhH2Nr3BbD46sCpmjxvzc/XL/_WHO2088-Edit-Edit-2-XL.jpg",
       "occurrences": [
         {
@@ -102675,7 +102722,7 @@
         {
           "imageId": "i-gx44F9F",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Rifle Points Forward",
+          "title": "Deciding Factors",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gx44F9F/0/Kf8T9HHwFHSHVhDzwJKdFhH2Nr3BbD46sCpmjxvzc/XL/_WHO2088-Edit-Edit-2-XL.jpg"
         }
       ],
@@ -102765,7 +102812,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "One Eye Shut",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/KsBwCcsHJwFwPCWvVCPh6FZRGBKSrBrCrJRHVL5Js/XL/_WHO3330-Edit-XL.jpg",
       "occurrences": [
         {
@@ -102773,9 +102820,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/KsBwCcsHJwFwPCWvVCPh6FZRGBKSrBrCrJRHVL5Js/XL/_WHO3330-Edit-XL.jpg"
+        },
+        {
+          "imageId": "i-f5dsHNq",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+          "title": "One Eye Shut",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-f5dsHNq/2/KsBwCcsHJwFwPCWvVCPh6FZRGBKSrBrCrJRHVL5Js/XL/_WHO3330-Edit-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T00:23:04.731Z"
@@ -103038,7 +103091,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Horse Goes Up",
+      "title": "Jumping to Conclusions.",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/LNHsWLgDMRK78z7cGCLpCfVXzrnWTmdk7t47bk74f/XL/_WHO2327-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -103050,7 +103103,7 @@
         {
           "imageId": "i-SbND2kk",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "The Horse Goes Up",
+          "title": "Jumping to Conclusions.",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-SbND2kk/2/LNHsWLgDMRK78z7cGCLpCfVXzrnWTmdk7t47bk74f/XL/_WHO2327-Edit-Edit-XL.jpg"
         }
       ],
@@ -103587,7 +103640,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "The Rifle Stands",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/KTgf6GXRMPdjXsv4z6zmFpzgCRK3Td4Xrj5jpZMB8/XL/_WHO0116-Edit-XL.jpg",
       "occurrences": [
         {
@@ -103595,9 +103648,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/KTgf6GXRMPdjXsv4z6zmFpzgCRK3Td4Xrj5jpZMB8/XL/_WHO0116-Edit-XL.jpg"
+        },
+        {
+          "imageId": "i-KpcJwCN",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+          "title": "The Rifle Stands",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KpcJwCN/0/KTgf6GXRMPdjXsv4z6zmFpzgCRK3Td4Xrj5jpZMB8/XL/_WHO0116-Edit-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T00:44:29.676Z"
@@ -103608,7 +103667,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Feather in the Hat",
+      "title": "Echoes of the Past",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/MvJjw8XQw86gpwPXCRr78h8bVK9fPz8B3rHQRmZZ7/XL/_HF29915-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -103620,7 +103679,7 @@
         {
           "imageId": "i-VhKPJF8",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Feather in the Hat",
+          "title": "Echoes of the Past",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-VhKPJF8/2/MvJjw8XQw86gpwPXCRr78h8bVK9fPz8B3rHQRmZZ7/XL/_HF29915-Edit-Edit-XL.jpg"
         }
       ],
@@ -103941,7 +104000,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Rider in the Iris",
+      "title": "One Eye On The Past",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/MKHMhd6nBR3NTCj2gvpVbhbCZLQ3Rtf97c2zPCDsF/XL/_HF25162-Edit-2-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -103953,7 +104012,7 @@
         {
           "imageId": "i-TWPrPbv",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Rider in the Iris",
+          "title": "One Eye On The Past",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TWPrPbv/3/MKHMhd6nBR3NTCj2gvpVbhbCZLQ3Rtf97c2zPCDsF/XL/_HF25162-Edit-2-Edit-Edit-XL.jpg"
         }
       ],
@@ -103968,7 +104027,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Rider in the Gray",
+      "title": "One Eye On The Past",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/MCjwMsSqS8ftzzxpzM5pK2s2PfqdNjS9NpsX5vnTT/XL/_HF25162-Edit-2-Edit-Edit-2-XL.jpg",
       "occurrences": [
         {
@@ -103980,7 +104039,7 @@
         {
           "imageId": "i-R5K27Hv",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "The Rider in the Gray",
+          "title": "One Eye On The Past",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R5K27Hv/0/MCjwMsSqS8ftzzxpzM5pK2s2PfqdNjS9NpsX5vnTT/XL/_HF25162-Edit-2-Edit-Edit-2-XL.jpg"
         }
       ],
@@ -103995,7 +104054,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Tall Staff",
+      "title": "Measured in Silence",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/L3hLc8m8XL6tg7kXLFZM2ZMvdSMR5F7WtB93HMz6N/XL/_HF25072-Edit-XL.jpg",
       "occurrences": [
         {
@@ -104007,7 +104066,7 @@
         {
           "imageId": "i-T6z8J3m",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Tall Staff",
+          "title": "Measured in Silence",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T6z8J3m/1/L3hLc8m8XL6tg7kXLFZM2ZMvdSMR5F7WtB93HMz6N/XL/_HF25072-Edit-XL.jpg"
         }
       ],
@@ -104043,7 +104102,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Under the Clouds",
+      "title": "Remembrance",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/KR2NFMSWLKtnw7MHZLLrkFJsMwQGV8LzWndKhfnqp/XL/_HF24824-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -104055,7 +104114,7 @@
         {
           "imageId": "i-K33zTT2",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "Under the Clouds",
+          "title": "Remembrance",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-K33zTT2/1/KR2NFMSWLKtnw7MHZLLrkFJsMwQGV8LzWndKhfnqp/XL/_HF24824-Edit-Edit-XL.jpg"
         }
       ],
@@ -104070,7 +104129,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "Trust and Discovery",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg",
       "occurrences": [
         {
@@ -104078,9 +104137,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg"
+        },
+        {
+          "imageId": "i-dzbLJ9N",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
+          "title": "Trust and Discovery",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T00:58:38.174Z"
@@ -104348,7 +104413,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Rusty-Red Skirt",
+      "title": "Steady Hand",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/NdKNBCr7tmVkVT2k56dFwnGdkrKRjTC7QFbFpNjg5/XL/_HF28656-Edit-XL.jpg",
       "occurrences": [
         {
@@ -104360,7 +104425,7 @@
         {
           "imageId": "i-C5HrLkf",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Rusty-Red Skirt",
+          "title": "Steady Hand",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-C5HrLkf/0/NdKNBCr7tmVkVT2k56dFwnGdkrKRjTC7QFbFpNjg5/XL/_HF28656-Edit-XL.jpg"
         }
       ],
@@ -104693,7 +104758,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Arms Outstretched",
+      "title": "Lord, let it be true!",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/Kp6F27gLMsKqLwc6HW6BKjJGFsGnfQt4PLzKkZ2RH/XL/_WHO4139-Edit-2-Edit-XL.jpg",
       "occurrences": [
         {
@@ -104705,7 +104770,7 @@
         {
           "imageId": "i-tRNTj7q",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "Arms Outstretched",
+          "title": "Lord, let it be true!",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-tRNTj7q/2/Kp6F27gLMsKqLwc6HW6BKjJGFsGnfQt4PLzKkZ2RH/XL/_WHO4139-Edit-2-Edit-XL.jpg"
         }
       ],
@@ -104747,7 +104812,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "Lost and Found",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/M3N5FpzMRjPZHLgRxnNsDxLhbkn2CMZwQqRwsQ5pm/XL/_WHO3965-Edit-Edit-Edit-2-XL.jpg",
       "occurrences": [
         {
@@ -104755,9 +104820,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/M3N5FpzMRjPZHLgRxnNsDxLhbkn2CMZwQqRwsQ5pm/XL/_WHO3965-Edit-Edit-Edit-2-XL.jpg"
+        },
+        {
+          "imageId": "i-DmX6WnR",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "Lost and Found",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/M3N5FpzMRjPZHLgRxnNsDxLhbkn2CMZwQqRwsQ5pm/XL/_WHO3965-Edit-Edit-Edit-2-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T01:20:44.650Z"
@@ -104873,7 +104944,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Sling",
+      "title": "Recovery Plan",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/K4tBbfFvK7JTdWbCSNjPKnDHTHCHTQb5QSQs8ZNgs/XL/_HF23461-Edit-XL.jpg",
       "occurrences": [
         {
@@ -104885,7 +104956,7 @@
         {
           "imageId": "i-9bXDW8t",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Sling",
+          "title": "Recovery Plan",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9bXDW8t/3/K4tBbfFvK7JTdWbCSNjPKnDHTHCHTQb5QSQs8ZNgs/XL/_HF23461-Edit-XL.jpg"
         }
       ],
@@ -104942,7 +105013,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Dark Leather Reins",
+      "title": "To Medora by Sundown",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/MNbt3NSgrvkdFvtLdDpQBspPKsdvS4qPKghNw9kPk/XL/_HF29039-Edit-XL.jpg",
       "occurrences": [
         {
@@ -104954,7 +105025,7 @@
         {
           "imageId": "i-ZDpsxMD",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Dark Leather Reins",
+          "title": "To Medora by Sundown",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZDpsxMD/4/MNbt3NSgrvkdFvtLdDpQBspPKsdvS4qPKghNw9kPk/XL/_HF29039-Edit-XL.jpg"
         }
       ],
@@ -104969,7 +105040,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Top Hat and the Vest",
+      "title": "In good time.",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/NZGMDZHf5s7s45mPhnkP2J6g8mzCKgqF2DqLV7HfZ/XL/_HF29032-Edit-XL.jpg",
       "occurrences": [
         {
@@ -104981,7 +105052,7 @@
         {
           "imageId": "i-2CL9vVL",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Top Hat and the Vest",
+          "title": "In good time.",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-2CL9vVL/5/NZGMDZHf5s7s45mPhnkP2J6g8mzCKgqF2DqLV7HfZ/XL/_HF29032-Edit-XL.jpg"
         }
       ],
@@ -105256,7 +105327,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Nearness",
+      "title": "Maybe so.",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/MdxRLqkKzTGDFt53BqJD8ngjH7rqTLwzJPM46WMtf/XL/_HF24637-Edit-XL.jpg",
       "occurrences": [
         {
@@ -105268,7 +105339,7 @@
         {
           "imageId": "i-nrQv6QQ",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Nearness",
+          "title": "Maybe so.",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nrQv6QQ/2/MdxRLqkKzTGDFt53BqJD8ngjH7rqTLwzJPM46WMtf/XL/_HF24637-Edit-XL.jpg"
         }
       ],
@@ -105325,7 +105396,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Profile",
+      "title": "With Weathered Resolve",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/LCbxbVkWQRPHLSQRRt68wqDxHLVFd4gX7nTpxwdBz/XL/_WHO1800-Edit-Edit-2-XL.jpg",
       "occurrences": [
         {
@@ -105337,7 +105408,7 @@
         {
           "imageId": "i-qN3R6n3",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Profile",
+          "title": "With Weathered Resolve",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qN3R6n3/0/LCbxbVkWQRPHLSQRRt68wqDxHLVFd4gX7nTpxwdBz/XL/_WHO1800-Edit-Edit-2-XL.jpg"
         }
       ],
@@ -105538,7 +105609,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Sight Line",
+      "title": "An Act of Courage",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/KP8gRt2pwQR2NJ696NMDjxLwq8jpcG72vPxmP5v4t/XL/_WHO0531-Edit-2-Edit-2-XL.jpg",
       "occurrences": [
         {
@@ -105550,7 +105621,7 @@
         {
           "imageId": "i-MQfFD3X",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "The Sight Line",
+          "title": "An Act of Courage",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-MQfFD3X/3/KP8gRt2pwQR2NJ696NMDjxLwq8jpcG72vPxmP5v4t/XL/_WHO0531-Edit-2-Edit-2-XL.jpg"
         }
       ],
@@ -105634,7 +105705,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Tree Holds Her",
+      "title": "Morning Light",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/KsjDp8GfqNqxLJQbtFqBNNZJZw2ZJSnJJZnwSQw3L/XL/_HF29900-Edit-XL.jpg",
       "occurrences": [
         {
@@ -105646,7 +105717,7 @@
         {
           "imageId": "i-NGpmQGM",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Tree Holds Her",
+          "title": "Morning Light",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-NGpmQGM/2/KsjDp8GfqNqxLJQbtFqBNNZJZw2ZJSnJJZnwSQw3L/XL/_HF29900-Edit-XL.jpg"
         }
       ],
@@ -105745,7 +105816,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Peeking Out",
+      "title": "Night Moves",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/Kf3TVKwpWBJsGPWSj5km6L53GLtdTQM3cR5wm3vzK/XL/_WHO3677-Edit-XL.jpg",
       "occurrences": [
         {
@@ -105757,7 +105828,7 @@
         {
           "imageId": "i-QjxSGFd",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "Peeking Out",
+          "title": "Night Moves",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QjxSGFd/0/Kf3TVKwpWBJsGPWSj5km6L53GLtdTQM3cR5wm3vzK/XL/_WHO3677-Edit-XL.jpg"
         }
       ],
@@ -105772,7 +105843,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Reach Between Horses",
+      "title": "Introductions",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/NfqsdrB4HfZkbDnMNsCKJ2whqLhBwSGxNGm4mTTpH/XL/_WHO3448-Edit-Edit-2-XL.jpg",
       "occurrences": [
         {
@@ -105784,7 +105855,7 @@
         {
           "imageId": "i-gVpntH9",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "The Reach Between Horses",
+          "title": "Introductions",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gVpntH9/0/NfqsdrB4HfZkbDnMNsCKJ2whqLhBwSGxNGm4mTTpH/XL/_WHO3448-Edit-Edit-2-XL.jpg"
         }
       ],
@@ -105904,7 +105975,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Hands Over His Eyes",
+      "title": "Negotiations",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/LrTnM4k3LXBfXmKVf8SrgNfxtcVK4MCMMGhsLL6Pd/XL/_HF28460-Edit-XL.jpg",
       "occurrences": [
         {
@@ -105916,7 +105987,7 @@
         {
           "imageId": "i-4m4P5PB",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "Hands Over His Eyes",
+          "title": "Negotiations",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-4m4P5PB/0/LrTnM4k3LXBfXmKVf8SrgNfxtcVK4MCMMGhsLL6Pd/XL/_HF28460-Edit-XL.jpg"
         }
       ],
@@ -106000,7 +106071,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "What She Watches",
+      "title": "Held Close",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/MBJ3SJ46SWw8LfW3hhtpmcmQ7sC9kLk8nNKzDDxhC/XL/_HF28242-Edit-XL.jpg",
       "occurrences": [
         {
@@ -106012,7 +106083,7 @@
         {
           "imageId": "i-qpFsCT6",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "What She Watches",
+          "title": "Held Close",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-qpFsCT6/3/MBJ3SJ46SWw8LfW3hhtpmcmQ7sC9kLk8nNKzDDxhC/XL/_HF28242-Edit-XL.jpg"
         }
       ],
@@ -106237,7 +106308,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "White Through the Spray",
+      "title": "Double Cross",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/Kzz8R2hqt5kJT3n4g7GV9m8CCq3CsjPZgZH4vcncx/XL/_HF27197-Edit-2-XL.jpg",
       "occurrences": [
         {
@@ -106249,7 +106320,7 @@
         {
           "imageId": "i-nTkWVjB",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "White Through the Spray",
+          "title": "Double Cross",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-nTkWVjB/0/Kzz8R2hqt5kJT3n4g7GV9m8CCq3CsjPZgZH4vcncx/XL/_HF27197-Edit-2-XL.jpg"
         }
       ],
@@ -106381,7 +106452,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Against the Sunset",
+      "title": "Fire Within",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/MTB52PDR8MqjfBhfrnrS3cm25r6mFmZZZ8TWGHLqh/XL/_HF25528-Edit-Edit-Edit-3-XL.jpg",
       "occurrences": [
         {
@@ -106393,7 +106464,7 @@
         {
           "imageId": "i-QSD8DFn",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "Against the Sunset",
+          "title": "Fire Within",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-QSD8DFn/1/MTB52PDR8MqjfBhfrnrS3cm25r6mFmZZZ8TWGHLqh/XL/_HF25528-Edit-Edit-Edit-3-XL.jpg"
         }
       ],
@@ -106531,7 +106602,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Bowler in His Hands",
+      "title": "Past Due",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/MXt6x6X4Tdv9wwc68t652c3Tsf5M6299X2qzshzhJ/XL/_HF26662-Edit-XL.jpg",
       "occurrences": [
         {
@@ -106543,7 +106614,7 @@
         {
           "imageId": "i-9rhrBLc",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Bowler in His Hands",
+          "title": "Past Due",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-9rhrBLc/1/MXt6x6X4Tdv9wwc68t652c3Tsf5M6299X2qzshzhJ/XL/_HF26662-Edit-XL.jpg"
         }
       ],
@@ -106757,7 +106828,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "Negotiations",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/LhfxXWqZfqMBFRL37M9QrMG3cKdF7qXLwwCssVMtv/XL/_HF21956-Edit-Edit-3-2-XL.jpg",
       "occurrences": [
         {
@@ -106765,9 +106836,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/Pennsylvannia/OBV-Wild-West-2026-Expedition.mjs",
           "title": "",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/LhfxXWqZfqMBFRL37M9QrMG3cKdF7qXLwwCssVMtv/XL/_HF21956-Edit-Edit-3-2-XL.jpg"
+        },
+        {
+          "imageId": "i-BzksKgR",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "Negotiations",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/LhfxXWqZfqMBFRL37M9QrMG3cKdF7qXLwwCssVMtv/XL/_HF21956-Edit-Edit-3-2-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T05:03:22.509Z"
@@ -106853,7 +106930,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Firing to the Side",
+      "title": "No More Running",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/Lb2pq3pWDRkGh4dVqLT9NvB7s2t34sb9VRMwBZv75/XL/_WHO6737-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -106865,7 +106942,7 @@
         {
           "imageId": "i-htQtDrk",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "Firing to the Side",
+          "title": "No More Running",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-htQtDrk/0/Lb2pq3pWDRkGh4dVqLT9NvB7s2t34sb9VRMwBZv75/XL/_WHO6737-Edit-Edit-XL.jpg"
         }
       ],
@@ -107726,7 +107803,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Lasso's Arc",
+      "title": "Every loose end gets tied.",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/MjK9Z63xJw4qzcRdggVRr6Lf26qc5tDXPHtqSfL9b/XL/_HF20207-Edit-XL.jpg",
       "occurrences": [
         {
@@ -107738,7 +107815,7 @@
         {
           "imageId": "i-tN2bchq",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "The Lasso's Arc",
+          "title": "Every loose end gets tied.",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tN2bchq/0/MjK9Z63xJw4qzcRdggVRr6Lf26qc5tDXPHtqSfL9b/XL/_HF20207-Edit-XL.jpg"
         }
       ],
@@ -107882,7 +107959,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Embrace",
+      "title": "My Hero!",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/LgkbPsbCPvVgjnz89rxdRmXrBwz6Qh7SJ3swWm7FL/XL/_HF20811-Edit-XL.jpg",
       "occurrences": [
         {
@@ -107894,7 +107971,7 @@
         {
           "imageId": "i-StGvkhK",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "The Embrace",
+          "title": "My Hero!",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-StGvkhK/1/LgkbPsbCPvVgjnz89rxdRmXrBwz6Qh7SJ3swWm7FL/XL/_HF20811-Edit-XL.jpg"
         }
       ],
@@ -107999,7 +108076,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Bottle Held High",
+      "title": "I say my friend it's good for whatever ails you!",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/KnpSVwHzPF3HSXhNbJsPMwN6W9H88bHRZ42kQB22b/XL/_HF20863-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -108011,7 +108088,7 @@
         {
           "imageId": "i-r3Mt3c3",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Bottle Held High",
+          "title": "I say my friend it's good for whatever ails you!",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-r3Mt3c3/1/KnpSVwHzPF3HSXhNbJsPMwN6W9H88bHRZ42kQB22b/XL/_HF20863-Edit-Edit-XL.jpg"
         }
       ],
@@ -108464,7 +108541,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Revolver at His Chest",
+      "title": "You see, Matilda here,... disagrees.",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/KmWtgWqSmzQfJLVC8pVWVVRkCHmLNpvrfRkFXrmj3/XL/_HF22077-Edit-XL.jpg",
       "occurrences": [
         {
@@ -108476,7 +108553,7 @@
         {
           "imageId": "i-bmR6Cq9",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "The Revolver at His Chest",
+          "title": "You see, Matilda here,... disagrees.",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-bmR6Cq9/1/KmWtgWqSmzQfJLVC8pVWVVRkCHmLNpvrfRkFXrmj3/XL/_HF22077-Edit-XL.jpg"
         }
       ],
@@ -108951,7 +109028,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Laughing in the Rain",
+      "title": "Testing the Waters",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/MvtRsN5cHWVqQTzfCdQRcNRg2nw7Tdrgcz2CD29DJ/XL/_HF23850-Edit-Edit-XL.jpg",
       "occurrences": [
         {
@@ -108963,7 +109040,7 @@
         {
           "imageId": "i-zbzV9Vs",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "Laughing in the Rain",
+          "title": "Testing the Waters",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zbzV9Vs/0/MvtRsN5cHWVqQTzfCdQRcNRg2nw7Tdrgcz2CD29DJ/XL/_HF23850-Edit-Edit-XL.jpg"
         }
       ],

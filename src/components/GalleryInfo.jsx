@@ -1,27 +1,9 @@
-
-function getSisterGalleryPath(path) {
-  const normalizedPath = (path || '').replace(/\/+$/, '');
-  const swaps = [
-    ['/NA-Color', '/NA-Black-White'],
-    ['/NA-Black-White', '/NA-Color'],
-    ['/Color', '/Black-White'],
-    ['/Black-White', '/Color'],
-  ];
-
-  for (const [from, to] of swaps) {
-    if (normalizedPath.includes(from)) {
-      return normalizedPath.replace(from, to);
-    }
-  }
-
-  return null;
-}
-import { useState, useEffect, useMemo, useCallback, useRef } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { motion } from "framer-motion";
 import "../styles/galleryinfo.css";
 import ThemeBlock from "./ThemeBlock.jsx";
 import { themes } from "@/data/themes/themes.mjs";
-import { warmImage } from "../utils/warmImage";
+import { themeMatchesGallery } from "../utils/themeLinks.mjs";
 import { getSemanticImageUrl } from "../utils/imageProxy";
 import { trackEvent, emitActionPixel } from "../utils/analytics";
 import { getGalleryDoorwayLink } from "../data/galleryDoorwayLinks.js";
@@ -30,110 +12,32 @@ import { getGalleryDoorwayLink } from "../data/galleryDoorwayLinks.js";
    Check if gallery has matching themes
 --------------------------------------------------------- */
 function hasThemesForGallery(galleryKey) {
-  if (!galleryKey) return false;
-  return themes.some((t) => {
-    if (t.visible === false) return false;
-    if (!t.dataset) return false;
-    const normalizedDataset = t.dataset
-      .toLowerCase()
-      .replace(/\\/g, "/")
-      .replace(/^src\/data\/galleries\//i, "")
-      .replace(/\.mjs$/i, "");
-    const normalizedKey = galleryKey
-      .toLowerCase()
-      .replace(/\\/g, "/")
-      .replace(/^\/galleries\//i, "")
-      .replace(/\/$/, "");
-    return normalizedDataset.includes(normalizedKey) || normalizedKey.includes(normalizedDataset);
-  });
-}
-
-/* ---------------------------------------------------------
-   Glob all gallery data files
---------------------------------------------------------- */
-const dataModules = import.meta.glob(
-  "/src/data/Galleries/**/*.mjs",
-  { eager: true }
-);
-const dataModulesOther = import.meta.glob(
-  "/src/data/Other/**/*.mjs",
-  { eager: true }
-);
-const allModules = { ...dataModules, ...dataModulesOther };
-
-// Build a lowercase→original key map for case-insensitive lookup
-const moduleKeyMap = {};
-Object.keys(allModules).forEach(key => {
-  moduleKeyMap[key.toLowerCase()] = key;
-});
-
-/* ---------------------------------------------------------
-   Case-insensitive module lookup helper
---------------------------------------------------------- */
-function findModuleKey(possibleKey) {
-  // Try exact match first
-  if (allModules[possibleKey]) return possibleKey;
-  // Try case-insensitive match
-  const lowerKey = possibleKey.toLowerCase();
-  return moduleKeyMap[lowerKey] || null;
-}
-
-/* ---------------------------------------------------------
-   Loader with fallback (flat + nested)
---------------------------------------------------------- */
-function loadGalleryDataFor(baseHref) {
-  if (!baseHref) return [];
-
-  const normalized = baseHref.replace(/\/$/, "");
-  const last = normalized.split("/").pop();
-
-  let possibleKeys = [];
-
-  if (normalized.toLowerCase().includes("/engrained/")) {
-    // Engrained → direct file
-    possibleKeys.push(`/src/data${normalized}.mjs`);
-  } else if (last.toLowerCase() === "gallery") {
-    // By-Location → /Gallery.mjs
-    possibleKeys.push(`/src/data${normalized}.mjs`);
-  } else {
-    // Try flat file first (…/Color.mjs, …/Portraits.mjs, etc.)
-    possibleKeys.push(`/src/data${normalized}.mjs`);
-    // Then try nested file (…/Black-White/Black-White.mjs, …/Mountains/Mountains.mjs, etc.)
-    possibleKeys.push(`/src/data${normalized}/${last}.mjs`);
-    // Also try By-Location pattern: …/West → …/West/Gallery.mjs
-    possibleKeys.push(`/src/data${normalized}/Gallery.mjs`);
-  }
-
-  for (const key of possibleKeys) {
-    const actualKey = findModuleKey(key);
-    if (actualKey) {
-      console.log("✅ GalleryInfo loaded:", actualKey);
-      const mod = allModules[actualKey];
-      return mod.galleryData || mod.default || [];
-    }
-  }
-
-  console.warn("⚠️ GalleryInfo: no data module found for", possibleKeys);
-  return [];
+  return themes.some((theme) => themeMatchesGallery(theme, galleryKey));
 }
 
 /* ---------------------------------------------------------
    Pick first valid image
 --------------------------------------------------------- */
-function pickFirstRealImage(arr) {
-  return (arr || [])
+export function pickGalleryIntroImages(arr) {
+  const visible = (arr || [])
     .filter(
       (img) =>
         img &&
         img.id &&
         img.id !== "i-k4studios" &&
-        (img.sortOrder ?? 0) !== -1 &&
         ['show', 'normal'].includes(String(img.visibility ?? '').trim().toLowerCase())
-    )
+    );
+  const first = visible
+    .filter((img) => img.sortOrder !== -1)
     .sort(
       (a, b) =>
         (a.sortOrder ?? Infinity) - (b.sortOrder ?? Infinity)
     )[0];
+  const hero = first || visible[0];
+  return {
+    lowestSortImage: first ? { id: first.id, story: first.story } : null,
+    heroImage: hero ? { id: hero.id, title: hero.title, alt: hero.alt, filenameSlug: hero.filenameSlug } : null,
+  };
 }
 
 /* ---------------------------------------------------------
@@ -141,6 +45,7 @@ function pickFirstRealImage(arr) {
 --------------------------------------------------------- */
 export default function GalleryInfo({
   entranceData,
+  introImages,
   galleryKey = "",
   path = "",
   isLandingPage = false,
@@ -160,21 +65,7 @@ export default function GalleryInfo({
   const trimmedBase = baseHref.replace(/\/$/, "");
   const galleryDoorwayLink = getGalleryDoorwayLink(trimmedBase);
 
-  // Resolve gallery data from the key using allModules (client-safe)
-  // galleryKey is a string that survives Astro→React serialization
-  const galleryData = loadGalleryDataFor(trimmedBase);
-  const lowestSortImage = pickFirstRealImage(galleryData);
-
-  // Pick a random hero image from the gallery pool (excluding ghosts)
-  // Use a deterministic hero image so the landing page keeps a stable identity
-  const heroImage = useMemo(() => {
-    const pool = (galleryData || []).filter(
-      img => img?.id && img.id !== "i-k4studios" && ['show', 'normal'].includes(String(img.visibility ?? '').trim().toLowerCase())
-    );
-    if (!pool.length) return null;
-    return pickFirstRealImage(pool) || pool[0];
-  }, [galleryData]);
-
+  const { lowestSortImage, heroImage } = introImages || {};
   const heroCaption = heroImage?.title || entranceData?.image?.caption || "";
   const heroFallbackSrc = heroImage?.id ? getSemanticImageUrl(heroImage, { galleryPath: trimmedBase }) : "";
 
@@ -270,64 +161,6 @@ export default function GalleryInfo({
     if (!trimmedBase) return;
     const gallerySlug = trimmedBase.replace(/^\/Galleries\//, '').replace(/^\/Other\//, '');
     trackEvent('gallery_view', { galleryId: gallerySlug, pageType: 'gallery' });
-  }, [trimmedBase]);
-
-  // Warm clickable images on landing page at 'l' size
-  // - Hero image (random from pool)
-  // - First image (for "Explore the Gallery" click)
-  // - Preview strip images (first 6)
-  useEffect(() => {
-    // Warm the hero image
-    if (heroImage?.id) {
-      warmImage(heroImage.id, 'l');
-    }
-    
-    // Warm first image for "Explore the Gallery"
-    if (lowestSortImage?.id) {
-      warmImage(lowestSortImage.id, 'l');
-    }
-    
-    // Warm preview strip (first 6) at 'l' for direct clicks
-    if (galleryData?.length) {
-      galleryData.slice(0, 6).forEach(img => {
-        if (img?.id) warmImage(img.id, 'l');
-      });
-    }
-  }, [heroImage?.id, lowestSortImage?.id, galleryData?.length]);
-
-  // Background warm sister gallery (Color ↔ Black-White)
-  useEffect(() => {
-    if (typeof window === 'undefined' || !trimmedBase) return;
-    
-    const sisterPath = getSisterGalleryPath(trimmedBase);
-    
-    if (!sisterPath) return;
-    
-    const warmSisterGallery = async () => {
-      try {
-        const res = await fetch('/galleryPrefetchMap.json');
-        if (!res.ok) return;
-        const prefetchMap = await res.json();
-        const sisterImages = prefetchMap[sisterPath];
-        
-        if (sisterImages?.length) {
-          // Warm first 6 images at 'l' for seamless gallery switch
-          sisterImages.slice(0, 6).forEach(imgId => {
-            warmImage(imgId, 'l');
-          });
-        }
-      } catch {
-        // Silent fail - optimization only
-      }
-    };
-    
-    if ('requestIdleCallback' in window) {
-      const id = requestIdleCallback(warmSisterGallery, { timeout: 3000 });
-      return () => cancelIdleCallback(id);
-    } else {
-      const timer = setTimeout(warmSisterGallery, 500);
-      return () => clearTimeout(timer);
-    }
   }, [trimmedBase]);
 
   return (
@@ -463,7 +296,7 @@ export default function GalleryInfo({
                   <span className="accordion-arrow">▼</span> Featured Themes
                 </summary>
                 <div className="themes-content">
-                  <ThemeBlock galleryKey={trimmedBase} galleryData={galleryData} />
+                  <ThemeBlock galleryKey={trimmedBase} />
                 </div>
               </details>
             )}
@@ -547,7 +380,7 @@ export default function GalleryInfo({
 
           {/* Desktop: ThemeBlock below image */}
           <div className="theme-block-desktop">
-            <ThemeBlock galleryKey={trimmedBase} galleryData={galleryData} />
+            <ThemeBlock galleryKey={trimmedBase} />
           </div>
         </motion.div>
       </section>

@@ -1,0 +1,344 @@
+CONTROLLED-STAGE UPDATE (DECEMBER 9, 2026)
+The architecture below has now been reviewed and accepted. Wayne/Quill authorized
+the isolated one-artwork native proof, at most 12 public display aliases, and normal
+Wrangler OAuth refresh. The existing-URL production canary is NOT approved. The
+urgent watermark/access policy is now explicitly accepted: immediate server-side
+replacement/restriction and affected edge purge, with browser recall limitations;
+no Service Worker/manifest/recurring freshness dependency.
+
+Execution evidence: docs/cloudflare-controlled-stage-results-2026-12-09.json.
+Independent tested TTL approval: docs/image-ttl-age-approval-2026-12-09.txt.
+Missing-derivative and publication implementation preparation:
+  docs/permanent-image-workflow-preparation-2026-12-09.txt.
+Source-backed retirement inventory: docs/migration-retirement-inventory-2026-12-09.json.
+Analytics/D1 status: docs/analytics-retention-independent-stage-2026-12-09.txt.
+Native proof PASSED after Wayne applied the isolated dashboard configuration.
+See docs/cloudflare-native-delivery-pilot-results-2026-12-09.json. All six WebP
+aliases passed hashes/dimensions/headers on origin and connector; six cold MISS
+responses became six HITs. HEAD/304 and browser reuse passed. The filtered provider
+trace captured two known Worker controls and zero pilot events during the 19-probe
+cold/warm window. Total tests used 34 pilot requests + 2 controls, no www canary.
+The separate pilot bucket is now exposed only through its approved custom domain;
+r2.dev remains disabled and the original k4-images bucket remains private.
+Compatibility stage is now complete for six additional JPEG aliases: exact source
+bytes preserved, origin/connector integrity and six repeat HITs passed, HEAD/304/
+range passed, and a controlled missing JPEG recovered at the same URL without a
+build/purge/browser-cache clear. The initial localhost fixture was blocked by
+existing JPEG hotlink protection; a proper K4-referrer fixture passed without
+weakening that protection. The pilot now has 12 objects / 769,432 bytes.
+See docs/cloudflare-native-compatibility-results-2026-12-09.json.
+R2-origin TLS 1.2 was separately approved, applied and wire-verified after
+propagation. The front pilot still accepts legacy TLS; its isolated dashboard
+HTTP-block instructions distinguish application enforcement from a true handshake
+minimum. No zone-wide/www TLS change or paid plan was made.
+The existing-www S WebP canary is PREPARED ONLY at
+docs/www-native-image-canary-approval-2026-12-09.txt, with exact scope, rollback,
+20-request cap, impact statement and a private native guard for all 15 active
+emergency IP blocks. The bounded protection snapshot read 81 D1 rows, wrote zero.
+Canary approval/guard validation and live publishing/repair integration remain
+gates. Keep full namespace/cutover preparation directly behind successful canary
+validation, rather than reopening architectural alternatives.
+No serving configuration, Worker, database or site deployment was changed by these
+read-only delivery tests. Avoid duplicate legacy work while the proven native path
+is advanced, without treating the six-WebP result as approval for a broad cutover.
+
+Original team-review proposal follows. Its original authorization statements are
+historical and are superseded only by the scoped approvals stated above. The
+standalone TTL proposal supersedes the speculative blanket internal-cache reset;
+immutable verified bodies need not be discarded to validate the public alias.
+
+K4 CLOUDFLARE: NEXT PRODUCTION PROPOSAL (ORIGINAL REVIEW VERSION)
+December 9, 2026. PROPOSAL ONLY; no production configuration or code authorized.
+
+DECISION AND AUTHORIZATION
+
+Accept Quill's steady-state architecture and Scout's two additions. Priority A is
+implemented locally and tested separately. Priority B/C/D, retention, analytics,
+public access, routing, Worker deployment, schedules and deletion remain subject
+to their own review and approval. No stamp, Service Worker or change manifest in v1.
+No production change or subscription upgrade has been made by this workstream.
+
+Free is the planning baseline because Wayne explicitly confirmed it. The provider
+zone response says Free Website; the earlier billing subscription API returned
+403. A zone plan is not independent proof of Workers billing. When dashboard
+access is available, inspect Workers & Pages billing once; do not request broader
+credentials or change subscriptions just to establish this fact.
+
+PRIORITY B: BOUNDED NATIVE-DELIVERY PROOF
+
+1. Snapshot the existing Worker routes, redirects, response headers and selected
+   object's metadata. Inventory exact current S/M/L compact and semantic URLs in
+   JPEG/WebP, query strings, social aliases and old naming conventions. Classify
+   XL/src/x2 and any other restricted family before setting a scope. Readiness of
+   current WebPs does not mean historical JPEG aliases already exist in R2.
+
+2. Proposed pilot fixture: one existing public artwork, i-gJ9dPt9. Use at most 12
+   aliases for its S/M/L JPEG/WebP compact and semantic forms. Copy only verified,
+   approved display bytes to a NEW public-display-only bucket. Keep r2.dev off;
+   attach a dedicated same-zone delivery origin. Never expose k4-images. Supply
+   actual bytes, hashes, dimensions, MIME, watermark and index-policy comparisons
+   before enabling access. If JPEG preparation requires additional source fetches
+   or conversion, name the exact sources/costs and get that scope approved first;
+   do not use an XL/original as a convenient compatibility replacement.
+
+3. Stage Cloud Connector and native path/header/cache rules on an isolated pilot
+   hostname first. No ordinary website route changes in that first stage. Choose
+   exact materialized alias keys unless a small number of Free-supported pattern
+   rewrites can demonstrably preserve every selected public path. A registry or
+   checksum lookup during delivery is not an acceptable mapping solution.
+
+4. A separate brief, explicitly approved existing-URL canary must prove behavior
+   on www.k4studios.com before claiming public URL preservation. A pilot hostname
+   alone is insufficient. One temporary route exclusion for the pilot artwork,
+   immediately reversible, is an experimental option requiring explicit approval;
+   it must not become a per-image production rollout mechanism. If that exception
+   is unacceptable, defer the public canary until a complete namespace is prepared
+   for a whole-scope cutover. Neither option is authorized by this document.
+
+5. Cap controlled HTTP probes at 36 image requests plus two unaffected control
+   requests, including GET, HEAD, validators, warm/cold cache and no-JavaScript
+   access. Pause unrelated automated tests. Correlate request IDs/test tags with
+   bounded provider request logs (two minutes maximum), proving a known Worker
+   control is visible and the successful native canary never reaches that Worker.
+   Confirm the available provider feed is complete enough for this claim; absent
+   such evidence, mark Worker bypass UNPROVEN. HIT headers alone are insufficient.
+   Check both apex/www routes, Netlify rewrite behavior, alternate-origin exposure,
+   SEO/noai headers, status codes and rollback. Do not invent a zero-request result
+   from aggregate counts dominated by unrelated site traffic.
+
+6. Restore the canary route/configuration after the proof, retain evidence and
+   return actual storage/operation/header/log results before broad rollout. Do not
+   delete source derivatives during pilot cleanup. Rollback reinstates the prior
+   Worker delivery; no site rebuild or second manual image publication is needed.
+
+Pilot Function Impact Statement (approval required before configuration/build):
+  Affected: proposed new pilot origin; up to 12 aliases for one artwork; any later
+    existing-URL canary exclusion is a separately identified production change.
+  Why not static: the image bytes ARE pre-existing/prepared objects, served by CDN
+    and R2. No new HTML/data render or public function is required. Management
+    publication is authenticated change-time work, not visitor rendering.
+  Cache for initial successful native objects: public, max-age=86400,
+    must-revalidate. CDN freshness also 86400; no stale-while-revalidate or
+    stale-if-error. Valid ETag/Date/Age; never reset Age on unverified stale bytes.
+    A proposed missing-object exception: no-store for 404/5xx, no acquisition;
+    this is a gated public error-cache exception and needs explicit approval.
+  Cloudflare controlled probes: at most 38 network requests total; at worst 38
+    existing Worker invocations if routing fails, target zero for native images
+    plus the two deliberate Worker controls. R2 <=12 publication writes, <=12
+    source reads, <=12 destination verification reads and <=38 origin reads for
+    probes: <=62 reads total, before approved compatibility preparation. Domain/
+    bucket configuration and provider logging are additional management operations,
+    not included as image-object reads/writes in those counts.
+    No D1 queries/writes required for successful native delivery. No new schedules.
+    Origin-host exposure will be narrow and temporary; unsolicited public requests
+    are measured separately and cannot be promised a hard cap merely by this test
+    budget. Stage protections and obtain approval before making the bucket public.
+  Netlify: zero new browsing functions, transaction functions or scheduled calls.
+    Native image traffic must terminate at Cloudflare/R2 rather than Netlify.
+  Freshness: unchanged aliases; ordinary replacement is prepared/verified first,
+    promoted and all affected edge aliases purged. Already cached browser bytes
+    may persist for the accepted 24-hour window. No independent additive 24-hour
+    pointer cache; promotion/purge completion must be verified, not assumed.
+  Failure: stop, restore old route, preserve verified source generation. Do not
+    trigger visitor acquisition or expose protected bytes on a native miss.
+  Alternative: retain existing image Worker until native mapping and protections
+    are proven. It preserves current behavior but retains metered image requests.
+
+Storage: the verified ledger's 3,538 S/M/L WebP payloads total 346,800,218 bytes,
+about 0.347 GB for ONE projection. Actual pilot/full-rollout copy counts, JPEG
+bytes, alias duplication, metadata and retained generations must be measured.
+Do not quote 0.347 GB as the full rollout cost. Longer term, make public approved
+derivatives authoritative in their delivery bucket where safe, while keeping
+management/fulfillment/private data separate. Do not delete originals or historical
+generations merely to recover duplicate derivative storage.
+
+INDEPENDENT TTL/AGE STAGE: DO NOT WAIT FOR CLOUD CONNECTOR
+
+Write one response policy and test it against both architectures. Initial simple
+policy: 24-hour browser AND CDN freshness, validators, no stale extensions. Longer
+edge retention is a later measured option, not a prerequisite for the browser win.
+Age legitimately reduces remaining browser freshness; a smaller remainder is safe.
+An inherited Age above 24 hours defeats reuse and must not be silently relabelled
+fresh. Move away from the legacy immutable one-year internal response policy where
+it leaks old Age/Date into this policy. Keep immutable private generations distinct
+from stable public aliases. An internal cache namespace change may discard legacy
+response metadata without changing public image URLs; test cold-fill impact first.
+
+If the native proof cannot proceed promptly, propose a narrowly scoped legacy TTL
+patch separately. Both src/images/r2-delivery.js and adaptImageResponseForRequestMethod
+in k4-image-proxy.js currently reset browser freshness to zero; fixing one setter
+does not complete the work. Include GET/HEAD/304, old cached objects, pointer changes
+and replacement purge in tests. Do not do registry micro-optimization as a detour.
+
+TTL Function Impact Statement (separate approval before implementation/deployment):
+  Scope: existing successful permanent-collection S/M/L image responses in both
+    header setters and any relevant internal cache response metadata. Expeditions
+    and restricted variants retain their separately approved policy.
+  Why dynamic: no new dynamic route. Existing Worker still serves these requests;
+    this is a transitional response-policy fix, not a claim of native delivery.
+  Policy: public, max-age=86400, must-revalidate; shared successful freshness 86400;
+    no stale extensions. Errors retain their existing behavior unless separately
+    approved; no new public error-TTL exception silently bundled into this patch.
+  Cloudflare: zero NEW per-browse invocations or scheduled invocations; existing
+    Worker cost remains for browser misses. Historical image Worker average was
+    21,455/day, not a forecast after this change. A one-time internal cache reset
+    can cause at most one additional R2 read per distinct derivative per active
+    edge cache location; actual fills/locations must be bounded and observed.
+    It adds no D1 diagnostics or Netlify image path. No blanket R2 regeneration.
+  Netlify: 0 new browsing/transaction/scheduled function calls per day.
+  Freshness/failure: verified targeted promotion/purge plus <=24-hour cached browser
+    freshness for ordinary replacements, with no extra independent pointer TTL.
+    No new stale-on-error behavior. Policy tests must reject stale-generation Age
+    resets and verify current validators; leave old policy live if tests fail.
+  Static alternative: target native CDN/R2 objects with the SAME policy. Use that
+    directly if proven soon; otherwise the transitional patch removes needless
+    browser requests without waiting for routing changes. Neither is deployed now.
+
+URGENT CORRECTIONS ARE A SEPARATE RELEASE GATE
+
+Targeted edge purge cannot revoke an already cached browser photograph. Before
+the 24-hour production change, record the owner-approved urgent watermark/access
+policy: immediately replace/restrict at the edge and use a changed identity where
+necessary, while acknowledging previously downloaded copies cannot be recalled.
+Do not promise instantaneous removal from every browser or quietly introduce a
+stamp/Service Worker. The ordinary artistic-replacement allowance is not approval
+of a 24-hour delay for urgent corrections.
+
+PRIORITY C: ADMISSION, PROMOTION, DETECTION AND REPAIR
+
+Graduation: prepare required public derivatives and aliases, verify hash/MIME/
+dimensions/watermark/access policy, and only then admit the artwork to a permanent
+collection. Expedition SmugMug delivery/freshness is unchanged until Graduation.
+An ordinary static collection-membership publish is still distinct from replacing
+the bytes of artwork already published. Existing-image replacement requires no
+Astro rebuild, automatic build trigger or second manual publish step.
+
+Replace the pending-source defect: source detection writes a pending generation;
+the published generation remains usable during preparation. Promotion checks all
+assets, uses an optimistic revision check and a resumable journal, writes stable
+aliases, purges only affected aliases/variants and verifies delivery. Multiple R2
+PUTs are not an atomic multi-object commit; specify/measure the promotion window
+and rollback/resume behavior. An unchanged scan makes no invalidations; metadata,
+pricing/design changes do not invalidate image bytes. SmugMug checks belong here,
+not in successful visitor delivery. Do not remove management registry records.
+
+Explicit detection signal: named DELIVERY_MISSING_DERIVATIVE, raised by permanent
+/img/ 404/5xx observations and by a failed publication verification. Owner: Wayne,
+through Image Manager; repair is authenticated, deduplicated by image/slot/revision,
+and conversion requires confirmation of a real storage defect. Visitor errors
+never create unbounded acquisition jobs. Keep successful delivery free of a logger
+Worker. Proposed signals in priority order:
+  - verify every newly promoted public object before completing the management job;
+  - native provider CDN error/status view scoped to the delivery namespace;
+  - bounded image-delivery-error events in the EXISTING analytics transport as a
+    fallback for real browser failures, at most one/image/slot/session and a small
+    session cap, with no automatic conversion from untrusted reports.
+During the pilot prove which CDN error signal is actually available on this Free
+account, its retention/delay, and how Wayne sees it in Image Manager. Do not claim
+Free includes a log feed or an automatic alert before verifying access. No new
+monitoring subscription or recurring audit is assumed. If only browser signals are
+available, name the residual risk explicitly: non-JavaScript and unvisited defects
+are not proactively detected. Observation/owner workflow is an unresolved release
+gate until validated, not something an authenticated repair button solves alone.
+
+RETIREMENT AND D1: SEPARATE APPROVALS
+
+Only after proven direct delivery and safe management publication, retire routine
+readiness/registry work, visitor acquisition and unnecessary diagnostics. Audit the
+existing minute publisher trigger: 60 x 24 = 1,440 Cloudflare executions/day before
+queue/retries, not Netlify executions. Preserve needed publishing/Graduation jobs;
+propose an event/manual replacement before removing a required trigger. No new
+schedule or retirement is implemented now.
+
+December 5's purge was user-approved storage-full recovery, not Cloudflare automatic
+retention. Existing forensic report documents the approval and 50,000 removed rows.
+Do not delete more. Compare private R2 incident/day diagnostics with lifecycle
+expiration against short D1 query retention and bounded maintenance. Native R2
+lifecycle has storage/Class A costs and asynchronous expiry, not a custom cron.
+Reusing or adding a maintenance trigger still requires a stated budget/approval.
+Candidate D1 cleanup budget: 2,000 metered row writes/day INCLUDING index/bookkeeping,
+not 2,000 statements or necessarily 2,000 records. Fifty thousand at the historical
+one-write-per-row floor takes >=25 days. Estimate ingestion/storage across ALL
+tables; such a cap is useless if growth still exhausts storage. Separate security
+read attribution (notably blocked_ips) from image bytes and useful visitor events.
+Current retention proposal/thresholds are already documented in the steady-state
+review; no archive, schema change, recurring job or deletion is approved here.
+
+ANALYTICS/SORTING WORKSTREAM: DESIGN BEFORE WORKER DEPLOYMENT
+
+Use the existing analytics origin/client and V3 reporting path; no Netlify browse
+function. Add a Sorting & Filters dashboard box grouped by gallery and action:
+series, theme, orientation, Favorites, search submit, Clear, and jump-number use.
+Record committed actions rather than every keypress; blank simulated cells emit
+nothing. Keep result count, selected state/theme ID and relevant catalog context;
+avoid collecting arbitrary search text unless separately justified. Preserve each
+event's original event_ts_ms, visitor/session, image IDs, stable client event ID,
+and a session sequence. Do not aggregate away individual actions during transport.
+
+Candidate buffer: flush at 10 events or 5 seconds AFTER the first queued event;
+also on pagehide/visibility-hidden. An empty buffer never creates a timer/request.
+Keep batches below 48 KiB with <=20 events; flush commerce preferentially/immediately.
+Use same-origin routing only if already approved/available without Netlify functions;
+otherwise use the existing Cloudflare origin and a validated CORS-safelisted payload
+to avoid needless preflights, with origin validation retained. Server acknowledges
+individual event IDs. Remove only acknowledged events, retry only unacknowledged
+items with capped backoff, and preserve IDs for dedupe. sendBeacon reports enqueue,
+not server acknowledgement. Test navigation, offline/reload, oversized/partial bad
+batches, duplicate submission, quota/storage failure and old-client compatibility.
+Bound any persisted retry queue; do not put commerce secrets in browser storage.
+
+Analytics Function Impact Statement (proposal, not authorization):
+  Files/endpoints: src/utils/analytics.ts, collectionCatalogControls.js, existing
+    Cloudflare analytics ingestion/V3 projection and dashboard. Exact deployment
+    entrypoint/schema changes must be enumerated after a source-level design.
+  Why dynamic: interactions/session attribution occur after build time. Physical
+    HTML/static data alone cannot receive them; the existing approved analytics
+    Worker is the intended receiver. No new Netlify browsing route.
+  Cache: ingestion POST responses private, no-store, never cached by CDN; static
+    public pages keep their existing policies. Existing admin dashboard stays live.
+  Cloudflare daily arithmetic: N new sorting events / mean batch occupancy B,
+    rounded per actual session, plus final partial batches, capped retries and any
+    unavoidable preflights. Example planning envelope 100 sessions x 10 new
+    sorting actions = 1,000 new events/day: up to 1,000 flush calls if all isolated,
+    or approximately 100 if grouped ten/session; with one retry maximum, <=2,000
+    flush attempts for that envelope. A preflight per attempt could double HTTP
+    attempts; verify suppression rather than assume zero. Immediate commerce adds
+    its own unchanged volume. These are scenarios, not measured visitor forecasts.
+    D1 still stores individual events: batching 10 events into one request does
+    not mean one row write. Measure raw/projection/index/dedupe amplification before
+    choosing a daily D1 cap or promising savings. CPU per batch also needs testing.
+  Netlify: 0 new browsing, transaction or scheduled function invocations/day.
+  Freshness: non-commerce normally <=5 seconds transport delay, plus offline/
+    retry delay; pagehide is best effort. Commerce remains preferential/immediate.
+    Report failed/lost queue counts; do not promise guaranteed delivery by beacon.
+  Static alternative rejected only for event collection: static CDN assets still
+    serve the entire public page/data, but cannot persist new interaction events.
+  Release gate: backward compatibility, individual-event fidelity, dashboard totals,
+    measured D1 amplification and an explicit analytics-worker deploy approval.
+
+MEASUREMENT AND RELEASE INVENTORY
+
+Compare each stage separately against December 2-8 averages and December 9's dev
+spike. Record Worker requests/CPU, R2 A/B operations/storage, D1 read/write/storage,
+Netlify functions and bandwidth/builds, SmugMug requests and image transforms.
+The local cache's measured avoidance is separate from historical replay opportunity.
+Do not subtract browser, dev-cache and native-delivery savings from the same request
+more than once. Free/paid comparison remains deliberate; no subscription change.
+
+No production build/deploy in this local cache work. Existing SSR inventory:
+  Admin lane: GalleryDataSwapper and certificate routes plus existing aliases;
+    live data, no shared cache. Prior partial daily observation was zero calls;
+    it is not a validated daily cap. Measure one admin-lane budget in any release.
+  Transaction: /api/cart/quote, no-store; existing budget/behavior unchanged. Prior
+    active-checkout observation zero; direct route volume not independently known.
+  Public collection/artwork/Expedition browsing: physical generated HTML/static
+    data, zero new Netlify browsing functions. Local middleware is not deployed.
+No broader production change should be inferred from this proposal or the already
+published /all design release.
+
+DOCUMENTATION CHECKED DECEMBER 9
+https://developers.cloudflare.com/rules/cloud-connector/
+https://developers.cloudflare.com/rules/cloud-connector/providers/
+https://developers.cloudflare.com/r2/buckets/public-buckets/
+https://developers.cloudflare.com/cache/concepts/cache-control/
+See existing usage, routing, D1-forensics, browser-cache and R2-repair evidence.

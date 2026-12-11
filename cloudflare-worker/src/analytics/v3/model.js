@@ -1,8 +1,10 @@
 import { mergeEntryEvidence, parseEntryEvidence } from './entry-engagement.js';
 import { SHOPPING_STAGES, shoppingTotal, mergeShoppingCounts, shoppingImageIds } from './shopping.js';
 import { isRotatingProxyCrawler } from '../../shared/rotating-proxy-crawl.js';
+import {decodeCollectionControl,COLLECTION_ACTION_LABELS,COLLECTION_SERIES_LABELS} from '../../../../src/utils/collectionControlEvent.mjs';
 
 export const V3_CORE_EVENT_TYPES = Object.freeze([
+  'collection_control',
   'zone_h1_click',
   'page_view', 'chapter_view', 'nav_next', 'nav_prev', 'sister_image_click',
   'cowboy_jump', 'picture_shows_jump', 'presentation_last_image_back_to_start',
@@ -147,6 +149,7 @@ export function getV3ActionLabel(type, sourceLayer = null) {
 }
 
 export function getV3ActionGroup(type) {
+  if (type === 'collection_control') return 'Collection filters';
   if (['order_clicked', 'order_submitted', 'order_smugmug_clicked', 'order_email_clicked', 'order_native_cart_opened',
     'native_cart_add', 'native_cart_view', 'native_checkout_start', 'native_checkout_quote',
     'native_payment_start', 'native_order_complete', 'native_checkout_error', 'native_checkout_cancel'].includes(type)) return 'Commerce';
@@ -321,6 +324,7 @@ export function buildV3RollupBatch(rows, previousSessions = []) {
       continue;
     }
     if (!isV3BrowserEvent(row)) continue;
+    if (row.event_type === 'collection_control' && !decodeCollectionControl(row.target_id)) continue;
     const sessionKey = `${day}\u0000${row.session_id}`;
     const core = V3_CORE_EVENT_TYPES.includes(String(row.event_type || ''));
     const lifecycle = ['page_engagement', 'session_exit'].includes(row.event_type);
@@ -421,6 +425,16 @@ export function buildV3RollupBatch(rows, previousSessions = []) {
       const region = String(row.region || '').trim();
       const city = String(row.city || '').trim();
       addCount(imageGeography, `${day}\u0000${imageId}\u0000${country}\u0000${region}\u0000${city}`);
+    }
+    if (row.event_type === 'collection_control') {
+      const control = decodeCollectionControl(row.target_id);
+      if (control) {
+        incrementDimension(day, 'collection_action', COLLECTION_ACTION_LABELS[control.action]);
+        const gallery = normalizeV3Path(row.page)?.replace(/\/all(?:\/themes\/[^/]+)?$/, '');
+        if (gallery) incrementDimension(day, 'collection_gallery', gallery);
+        if (control.action === 'theme' && control.selection.theme) incrementDimension(day, 'collection_theme', control.selection.theme);
+        if (control.action === 'series') incrementDimension(day, 'collection_series', COLLECTION_SERIES_LABELS[control.selection.series]);
+      }
     }
     const action = getV3ActionLabel(row.event_type, row.source_layer);
     if (row.event_type === 'wall_preview_open') {
@@ -630,6 +644,8 @@ export function summarizeV3Rollup(batch, label = 'Archive sample') {
         .map((row) => ({ ...row, imageViews: viewCounts.get(row.label) || 0 }));
     })(),
     wallPreviews: top('wall_preview_size', 32),
+    collectionFilters: {actions: top('collection_action', 12), themes: top('collection_theme', 25),
+      series: top('collection_series', 6), galleries: top('collection_gallery', 25)},
     expeditionActions: top('expedition_action', 30),
     actionGroups: top('action_group', 10),
     actions: top('action', 20).filter((row) => !['Order clicked — SmugMug', 'Order clicked — email'].includes(row.label)),

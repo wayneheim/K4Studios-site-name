@@ -1,0 +1,121 @@
+{
+  "reviewDate": "2026-12-09",
+  "status": "Canary not proven. Exact exclusion created and removed, first target still invoked Worker; evidence is consistent with control-plane/edge propagation race.",
+  "passed": false,
+  "approvedRequestCeiling": 23,
+  "publicImageRequestsUsed": 16,
+  "nativeTargetGetAttempts": 1,
+  "workerBypassProven": false,
+  "nativeColdWarmComparisonCompleted": false,
+  "createdExclusionId": "1dce330a39ea48409c735a8369bde907",
+  "removedExclusionId": "1dce330a39ea48409c735a8369bde907",
+  "activationSentAt": "2026-12-10T02:54:40.242Z",
+  "activationDetectedAt": "2026-12-10T02:54:40.706Z",
+  "originalRoutesApiRestoredAt": "2026-12-10T02:54:41.669Z",
+  "nativeWindowMs": 963,
+  "servingEdgeRollbackVerifiedAt": "2026-12-10T02:55:56.486Z",
+  "allEightOriginalRoutesVerified": true,
+  "providerTraceSessionsDeleted": true,
+  "traceEvidence": [
+    {
+      "url": "https://www.k4studios.com/img/i-gJ9dPt9/s.webp?__k4delivery=r2-20261129&__k4tracecontrol=REDACTED&phase=before",
+      "method": "GET",
+      "outcome": "ok",
+      "cpuTime": 9,
+      "wallTime": 227,
+      "truncated": false
+    },
+    {
+      "url": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp?__k4delivery=r2-20261129&__k4canaryperf=REDACTED",
+      "method": "GET",
+      "outcome": "ok",
+      "cpuTime": 10,
+      "wallTime": 189,
+      "truncated": false
+    }
+  ],
+  "targetProbe": {
+    "label": "after-first-connection",
+    "url": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp?__k4delivery=r2-20261129&__k4canaryperf=5e0fa5e7-3aa6-4a6a-8c03-9ea586b60602",
+    "method": "GET",
+    "startedAt": "2026-12-10T02:54:40.711Z",
+    "ttfbMs": 299.67,
+    "totalMs": 300.45,
+    "status": 200,
+    "bytes": 13070,
+    "headers": {
+      "age": "22098",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a678f760ee4524f4-CMH",
+      "content-type": "image/webp",
+      "date": "Thu, 10 Dec 2026 02:54:41 GMT",
+      "etag": "W/\"5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1\"",
+      "x-content-type-options": "nosniff",
+      "x-k4-r2-cache": "HIT",
+      "x-k4-revision": "c299696f90b6924ac128862027f33719-r5",
+      "x-robots-tag": "noai, noimageai"
+    },
+    "sha256": "5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1",
+    "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'public, max-age=0, must-revalidate'\n- 'public, max-age=86400, must-revalidate'\n                   ^\n"
+  },
+  "rollbackHeadDuringTransition": {
+    "label": "rollback-head",
+    "url": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp?__k4delivery=r2-20261129",
+    "method": "HEAD",
+    "startedAt": "2026-12-10T02:54:42.192Z",
+    "ttfbMs": 171.23,
+    "totalMs": 171.25,
+    "status": 200,
+    "bytes": 0,
+    "headers": {
+      "cache-control": "public, max-age=86400, must-revalidate",
+      "cf-cache-status": "MISS",
+      "cf-ray": "a678f769c97524ce-CMH",
+      "content-type": "image/webp",
+      "date": "Thu, 10 Dec 2026 02:54:42 GMT",
+      "etag": "W/\"3c51ecae4e43156eb079b325841c645d\"",
+      "x-content-type-options": "nosniff",
+      "x-robots-tag": "noai, noimageai"
+    }
+  },
+  "operatorCleanup": {
+    "confirmedAt": "2026-12-10T02:58:02.247Z",
+    "wafRulesetVersion": 59,
+    "allFiveWafRulesOriginal": true,
+    "temporaryWwwRuleCountRemoved": 4,
+    "originalIsolatedPilotRulesUnchanged": true,
+    "verifiedBy": "Wayne/dashboard operator; WAF/cache/Connector API unavailable to Hank"
+  },
+  "beforeTiming": [
+    {
+      "label": "before-first-connection",
+      "ttfbMs": 730.92,
+      "totalMs": 731.86,
+      "sampledAt": "2026-12-10T01:59:45.508Z",
+      "privateImageCache": "HIT"
+    },
+    {
+      "label": "before-repeat-connection",
+      "ttfbMs": 145.81,
+      "totalMs": 146.41,
+      "sampledAt": "2026-12-10T01:59:46.247Z",
+      "privateImageCache": "HIT"
+    }
+  ],
+  "limitations": [
+    "First target GET was still a Worker response; no valid native before/after latency conclusion",
+    "Later native-style HEAD is untraced and has no body; not a bypass or byte-integrity proof",
+    "Generic WebSocket transport failed prior control readiness; corrected Wrangler-compatible transport observed control and target events",
+    "30-second proposed settling delay is not a guaranteed provider propagation SLA"
+  ],
+  "retestPreparedOnly": "docs/www-native-canary-settled-retest-2026-12-09.txt",
+  "servingInventory": {
+    "newSSR": [],
+    "changedSSR": [],
+    "netlifyServingDeployments": 0,
+    "workerDeployments": 0,
+    "workerRoutes": "Original eight restored; exact canary exclusion removed",
+    "existingSSRAdminAndCartQuote": "Unchanged by test; no site build or serving deployment"
+  }
+}

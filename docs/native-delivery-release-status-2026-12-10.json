@@ -1,0 +1,94 @@
+{
+  "preparedAt": "2026-12-10T07:15:44.993Z",
+  "status": "LIVE: production native S/M/L delivery verified",
+  "namespace": {
+    "checkedAt": "2026-12-10T06:55:25.661Z",
+    "images": 3539,
+    "objects": 10617,
+    "bytes": 346881990,
+    "destinationListRequests": 11,
+    "sourceListRequests": 22,
+    "sourceObjects": 21909,
+    "sourceBaselineArtworkAndRegistryObjects": 21856,
+    "sourceMissing": 0,
+    "sourceChanged": 0,
+    "sourceUnexpectedAdded": 0,
+    "managerObjectsOutsideBaseline": 53,
+    "sha256AndDimensionsReadbackPasses": 2,
+    "metadataVerified": true,
+    "privacy": {
+      "k4-images": {
+        "customDomains": [],
+        "publicDevelopmentEnabled": false
+      },
+      "k4-public-display": {
+        "customDomains": [],
+        "publicDevelopmentEnabled": false
+      }
+    },
+    "expeditionObjects": 0,
+    "jpegObjects": 0,
+    "protectedSizeObjects": 0,
+    "publicRoutesChanged": false
+  },
+  "helper": {
+    "restoredAt": "2026-12-10T06:53:19.592Z",
+    "worker": "k4-image-stage",
+    "originalVersion": "7404afca-d98c-4a7e-8c35-74a9a3d5fce3",
+    "bindingsExactlyRestored": true,
+    "sourceRestorationProof": "Original immutable version ID is active at 100%; its bindings match the pre-transfer snapshot",
+    "originalSourceSha256": "9ba1d6ff0f3e6e1c7c8b831fd5755fda64345d2867d1ef1624f16c8fba1d27b3",
+    "publicRoutesChanged": false
+  },
+  "build": {
+    "passed": true,
+    "stages": 28,
+    "seconds": 248.82,
+    "log": "tmp/native-release-20261210/build-final.log",
+    "conversions": 0,
+    "smugMugRetrievals": 0,
+    "missingPrivate": 0,
+    "missingPublic": 0
+  },
+  "tests": {
+    "targetedPassed": 62,
+    "warmingBrowser": "docs/image-warming-url-validation-2026-12-10.json"
+  },
+  "ci": "Unset by Wayne ruling; local authenticated builds only. Unattended CI intentionally fails closed.",
+  "staging": {
+    "operator": "Scout",
+    "wafVersion": "64",
+    "wafRuleId": "ee377e4a722b4f4eaabd316a117d719a",
+    "wafExpressionSha256": "d8f2ece01e43575af9c32db5a03242da1a8265d96936dbbe1bff4e3ee3911949",
+    "deliveryRules": "Enabled and read-back verified; pilot rules subsequently retired",
+    "connectorId": "0b9b5df86b7a4397b4fa1aa75c53c80f"
+  },
+  "remaining": [],
+  "rollback": {
+    "first": "Restore original www/apex /img/* Worker bindings",
+    "watchdog": "One local 15-minute watchdog per controlled cutover; 0 Netlify or Cloudflare scheduled executions/day"
+  },
+  "ssrClosingInventory": {
+    "newPublicSSR": 0,
+    "newPublicNetlifyInvocationsPerDay": 0,
+    "physicalPublicHtml": "Collections, theme views, artwork/Merchant pages and Expedition pagination remain physical build output; unmatched URLs use CDN 404.html.",
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "cachePolicy": "Unchanged. These page sources do not explicitly set Cache-Control; deployed platform headers were not re-probed. Live admin save/data endpoints retain their existing policies.",
+      "dailyBudget": "Existing Wayne-only admin lane; separately measured daily volume unavailable in this run; zero added invocations/day from this work."
+    },
+    "transactionLane": {
+      "route": "/api/cart/quote",
+      "rendering": "Existing SSR POST endpoint",
+      "cachePolicy": "no-store",
+      "dailyBudget": "Existing transactional volume; per-route measured daily total unavailable; zero added invocations/day."
+    }
+  },
+  "completedAt": "2026-12-10T08:15:05.269Z",
+  "productionReport": "docs/native-delivery-production-release-2026-12-10.json"
+}

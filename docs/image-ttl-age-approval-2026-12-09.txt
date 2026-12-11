@@ -1,0 +1,120 @@
+K4: INDEPENDENT 24-HOUR TTL / AGE CORRECTION
+December 9, 2026. Prepared and tested in isolation; production patch/deploy pending approval.
+
+RESULT
+The isolated Chromium test loaded the real, locally verified 400x300 pilot WebP
+across three visits. Inheriting Age=130259 yielded three network requests; creating
+a validated public-alias response yielded one. No production traffic or image
+conversion occurred. Five policy tests cover stale/wrong generation rejection,
+GET/HEAD/304, body integrity, header preservation and unchanged error behavior.
+Evidence: docs/image-ttl-age-prototype-results-2026-12-09.json.
+Prototype: scripts/poc/image-delivery/public-response.mjs and its tests.
+
+NARROW PRODUCTION CHANGE FOR REVIEW
+Scope only prepared, current, public S/M/L R2 WebP responses. Preserve legacy JPEG,
+restricted XL/src/x2, Expedition delivery and existing errors. This delivers the
+browser win on current collection images without redesigning legacy JPEG fallback.
+Legacy JPEG parity remains a native-delivery compatibility gate, not an excuse to
+rewrite SmugMug delivery in this transitional patch.
+
+In cloudflare-worker/src/images/r2-delivery.js:
+  Reuse the EXISTING uncached registry lookup; add no lookup or source API check.
+  Confirm the selected immutable key/ETag belongs to the current validated active
+  checksum/profile/serial. Keep this trusted context internal, not inferred from a
+  client-supplied header or a cached readiness flag. A cache hit retains the exact
+  prepared bytes. Reject stale, pending, mismatched or untrusted generation context.
+
+  After that validation, construct the response for the stable public alias with
+  Date at validation time, ETag for that generation, and:
+    Cache-Control: public, max-age=86400, must-revalidate
+  The old Age/Date/Expires from the different, immutable internal cache key do not
+  describe this newly validated alias. Do not blindly strip Age from an unvalidated
+  response. Public intermediary caches must then generate honest Age as it resides
+  there. There is no recurring freshness request or new browser mechanism.
+
+In cloudflare-worker/k4-image-proxy.js:
+  Pass that trusted context through adaptImageResponseForRequestMethod so the
+  second setter does not reset successful WebPs back to max-age=0. GET, HEAD and
+  matching-validator 304 must share the same policy, ETag and valid Date semantics.
+  Preserve MIME, size and protection headers. A mismatched old validator gets 200
+  with current bytes. Do not promote an error to a cacheable 200 or normalize other
+  response families under this narrow approval.
+
+Do NOT shorten, delete or blanket-purge immutable internal generation bodies.
+An immutable body can be old and still be the currently published generation.
+This measured correction supersedes the earlier suggestion of a blanket internal
+cache namespace reset: that reset is unnecessary if current generation selection
+and alias-response validation are proven. It would add avoidable R2 cold reads.
+
+VALIDATION STILL REQUIRED BEFORE A PRODUCTION RELEASE
+The prototype is not imported by the live Worker. After approval, integrate and run
+the existing Worker tests plus end-to-end tests of BOTH header setters, cached old
+metadata, full Worker GET/HEAD/304, changed checksum/serial, source/active mismatch,
+no cookie leakage, production header overrides, browser repeat navigation and
+ordinary replacement. Confirm identical behavior for content URLs with/without the
+existing delivery query. Test the public final response, not only a helper.
+
+The existing pending-source publisher defect is separately tracked. This patch
+must not pretend to fix it, add a registry cache that hides it, or serve a mismatched
+generation. Ordinary replacement should retain its old published generation until
+the management promotion fix is ready; changing that state machine is separate work.
+
+APPROVED URGENT POLICY
+Ordinary artistic replacement may remain in browser cache for up to 24 hours.
+For urgent watermark/access issues, immediately replace or restrict the server-side
+derivative and purge affected edge copies. Prior browser/downloaded copies cannot
+be reliably recalled. Exceptional URL changes are individual decisions. No Service
+Worker, freshness manifest, stamp or recurring browser dependency is introduced.
+This policy was explicitly approved by Wayne/Quill in the current conversation.
+
+FUNCTION IMPACT STATEMENT
+Routes/files: existing /img/<ImageKey>/ S/M/L WebP aliases; the two Worker files
+above. No new public route, SSR route, loader, Netlify function or schema change.
+
+Why dynamic: no new dynamic rendering. The existing image Worker already selects
+the current R2 generation. Only its successful public response policy changes.
+Target architecture replaces this Worker path with native prepared objects.
+
+Cache: public, max-age=86400, must-revalidate; initial public CDN successful freshness
+also <=86400. No stale-while-revalidate or stale-if-error. No new error-TTL exception.
+Internal immutable content keeps its existing long lifetime under its private,
+hash-specific cache key; it is never treated as a stable public-alias freshness
+decision. A higher zone Browser TTL override must not defeat the 24-hour policy.
+
+Cloudflare/day: zero new per-browse Worker invocations, zero new transaction or
+scheduled invocations, zero new registry reads or transformation calls per miss.
+Existing misses still invoke the image Worker and its existing security/logging
+paths. Before/after requests are approximately the sum of requested image variants
+per browser vs distinct variants needing validation within that browser's 24-hour
+cache window, subject to eviction, manual reload and new visitors. Historical
+image Worker average 21,455/day is context, not a promised post-change count.
+Measured isolated example: 3 visits x 1 image = 3 requests before, 1 after. No
+blanket generation-cache reset, so no deliberate account-wide R2 refill cost.
+
+Netlify/day: 0 new browsing, transaction or scheduled function invocations. Static
+public HTML/data and pricing publication are unchanged. Admin lane unchanged.
+
+Freshness end to end: after verified promotion and targeted edge purging, an already
+fresh browser copy can remain for up to 24 hours. Date/Age carry the SAME public
+alias validation age through intermediaries; independent cache layers must not
+restart another 24-hour window for a superseded generation. No new pointer TTL.
+An open tab need not re-request already displayed pixels merely because TTL passes.
+Purge completion must be verified before reporting a replacement complete.
+
+Failure: preserve existing non-success responses; do not serve mismatched stale
+bytes, silently fall through to more acquisition work, or extend stale-on-error.
+Rollback can restore prior header behavior, but cannot recall a browser response
+already cached under the 24-hour policy; the approved urgent policy still applies.
+
+Static/native alternative: prepared R2 objects behind native CDN with equivalent
+headers. Prefer applying the common policy directly there if the proof clears soon.
+Cloud Connector/DNS permissions currently block that proof, so this transitional
+patch is independently reviewable. No registry micro-optimization is included.
+
+Approval requested separately: integrate the narrow correction and validate the
+full Worker, then deploy only with the explicit production Worker approval. This
+document, its prototype and the isolated test results are not a deployment.
+
+References:
+https://www.rfc-editor.org/rfc/rfc9111.html#section-4.2.3
+https://developers.cloudflare.com/cache/concepts/cache-control/

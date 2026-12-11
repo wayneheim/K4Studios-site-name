@@ -1,6 +1,6 @@
 import SharedPrintSelection, { useSharedPrintSelection } from './commerce/SharedPrintSelection.jsx';
 import { chapterNavigationUrl } from '../lib/commerce/sharedProductGroup.mjs';
-const SharedCollectionOrderModal = lazy(() => import('./commerce/CollectionOrderModal.jsx'));
+import { readBrowseContext, selectBrowseImages, withBrowseContext } from '../utils/collectionBrowseContext.mjs';
 
 function getSisterGalleryPath(path) {
   const normalizedPath = (path || '').replace(/\/+$/, '');
@@ -28,6 +28,7 @@ function getSisterGalleryPath(path) {
 }
 import { warmImage } from "../utils/warmImage";
 import { observeChapterAcquisition } from "../utils/imageAcquisition.js";
+import { observeChapterColumnAlignment } from "../utils/chapterColumnAlignment.js";
 import { getProxySrc as getSharedProxySrc } from "../utils/imageProxyCore.js";
 import { trackEvent, emitActionPixel, emitChapterViewPixel } from "../utils/analytics";
 import { useState, useRef, useEffect, useMemo, useCallback, lazy, Suspense } from "react";
@@ -60,6 +61,7 @@ import { siteNav } from "../data/siteNav.js";
 import { useImageFallbackRedirect } from "./utils/useImageFallbackRedirect.js";
 import { themes } from "../data/themes/themes.mjs";
 import { getThemeGalleryPath } from "../utils/themeLinks.mjs";
+import { resolveNarrativeColorThemeSlug } from "../utils/narrativeColorThemeAliases.mjs";
 import blogImageMap from "../data/blogImageMap.js";
 import { getChapterDoorwayLink } from "../data/chapterDoorwayLinks.js";
 import { isWesternImagePath, westernImageAttributionText } from "../data/wayneEntity.js";
@@ -70,6 +72,7 @@ import { shouldUseNativeCollectionCart, shouldUseNativeMerchantCart } from "../c
 import ImagePricingSummary from "./ImagePricingSummary.jsx";
 import { isPublishedOimImage } from '../data/publishedClassification.mjs';
 
+const SharedCollectionOrderModal = lazy(() => import('./commerce/CollectionOrderModal.jsx'));
 const ZoomOverlay = lazy(() => import("./ZoomOverlay.jsx"));
 const RebuiltScrollGrid = lazy(() => import("./RebuiltScrollGrid"));
 const StoryShow = lazy(() => import("./Gallery-Slideshow.jsx"));
@@ -89,11 +92,17 @@ function GalleryImageFrame({
   currentId,
   children,
 }) {
-  const className = "flex flex-col md:flex-row gap-6 md:gap-6 items-center md:items-start justify-center md:min-h-[75vh]";
+  const className = "chapter-gallery-frame flex flex-col md:flex-row gap-6 md:gap-6 items-center justify-center";
+  const alignmentCleanup = useRef(null);
+  const attachFrame = useCallback((frame) => {
+    alignmentCleanup.current?.();
+    alignmentCleanup.current = frame ? observeChapterColumnAlignment(frame) : null;
+  }, []);
 
   if (plain) {
     return (
       <div
+        ref={attachFrame}
         className={className}
         {...swipeHandlers}
         data-image-id={currentId}
@@ -106,6 +115,7 @@ function GalleryImageFrame({
   return (
     <AnimatePresence mode="wait">
       <motion.div
+        ref={attachFrame}
         key={frameKey}
         initial={enableEntryAnimation ? { opacity: 0, x: direction > 0 ? 150 : -150 } : false}
         animate={{ opacity: 1, x: 0 }}
@@ -575,9 +585,18 @@ export default function ChapterGalleryBase({
 
   // Check for theme filter in URL query params - hydration-safe
   const [themeSlug, setThemeSlug] = useState(null);
+  const [browseContext, setBrowseContext] = useState(null);
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
-    setThemeSlug(params.get("theme"));
+    const requested = params.get("theme");
+    const resolved = resolveNarrativeColorThemeSlug(requested, basePath);
+    setThemeSlug(resolved);
+    if (requested !== resolved) {
+      const url = new URL(window.location.href);
+      if (resolved) url.searchParams.set('theme', resolved);
+      else url.searchParams.delete('theme');
+      window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash);
+    }
   }, []);
 
   // Look up the theme name from the themes registry
@@ -585,6 +604,12 @@ export default function ChapterGalleryBase({
     if (!themeSlug) return null;
     return themes.find(t => t.slug === themeSlug) || null;
   }, [themeSlug]);
+  const gridTheme = browseContext
+    ? themes.find(theme => theme.slug === browseContext.selection?.theme) || null
+    : activeTheme;
+  const gridThemeName = browseContext?.selection?.picks
+    ? "Wayne's Favorite Pics"
+    : gridTheme?.name || null;
 
   // Strip theme param from URL immediately after processing (SEO: prevents duplicate content)
   // BUT: preserve params if ?view=grid is present (shared theme links need to survive refresh)
@@ -622,6 +647,7 @@ export default function ChapterGalleryBase({
       : directWindow || (Array.isArray(rawData) ? rawData : []);
     let filtered = arr
       .filter((e) => e && (e.__placeholder || (!isGhost(e) && !isHidden(e))));
+    if (browseContext) return selectBrowseImages(browseContext, filtered, Boolean(directWindow));
     
     // If theme filter is active, filter to only images with that theme
     if (themeSlug) {
@@ -642,7 +668,7 @@ export default function ChapterGalleryBase({
     }
     
     return filtered;
-  }, [rawData, loadedRawData, directImagePayload, isDirectDataMode, themeSlug]);
+  }, [rawData, loadedRawData, directImagePayload, isDirectDataMode, themeSlug, browseContext]);
 
   // Keep saved theme links usable after their images move to another gallery.
   useEffect(() => {
@@ -684,6 +710,15 @@ export default function ChapterGalleryBase({
     setSeriesRegistry(registry);
     return registry;
   };
+
+  useEffect(() => {
+    let context = null;
+    try { context = readBrowseContext(window.sessionStorage, window.location.href, basePath, initialImageId); } catch {}
+    if (!context) return;
+    setBrowseContext(context);
+    if (initialImageId) setCurrentIndex(context.ids.indexOf(initialImageId));
+    ensureFullGalleryLoaded().catch(() => {});
+  }, []);
 
   // 🚨 ADD THIS LINE:
 
@@ -811,15 +846,15 @@ export default function ChapterGalleryBase({
   const prevImage = rawPrevImage && !rawPrevImage.__placeholder ? rawPrevImage : null;
   const nextImage = rawNextImage && !rawNextImage.__placeholder ? rawNextImage : null;
   const prevHref = basePath && currentIndex > 0
-    ? (prevImage ? `${basePath}/${prevImage.id}` : "#")
+    ? (prevImage ? withBrowseContext(`${basePath}/${prevImage.id}`, browseContext) : "#")
     : null;
   const nextHref = basePath && currentIndex < galleryData.length - 1
-    ? (nextImage ? `${basePath}/${nextImage.id}` : "#")
+    ? (nextImage ? withBrowseContext(`${basePath}/${nextImage.id}`, browseContext) : "#")
     : null;
   const normalizedBasePath = basePath ? basePath.replace(/\/$/, "") : null;
-  const collectionHref = normalizedBasePath ? `${normalizedBasePath}/all` : null;
+  const collectionHref = normalizedBasePath ? withBrowseContext(browseContext?.returnPath || `${normalizedBasePath}/all`, browseContext) : null;
   const gridHref = normalizedBasePath
-    ? `${normalizedBasePath}?${themeSlug ? `theme=${encodeURIComponent(themeSlug)}&` : ''}view=grid`
+    ? withBrowseContext(`${normalizedBasePath}?${themeSlug ? `theme=${encodeURIComponent(themeSlug)}&` : ''}view=grid`, browseContext)
     : null;
   const relatedImageHref = (() => {
     if (!currentImageId) return null;
@@ -1004,7 +1039,7 @@ export default function ChapterGalleryBase({
     setIsExpanded(false);
     const newIndex = Math.max(currentIndex - 1, 0);
     if (galleryData[newIndex]?.__placeholder) {
-      const fullData = await ensureFullGalleryLoaded();
+      const fullData = selectBrowseImages(browseContext, await ensureFullGalleryLoaded());
       const currentId = galleryData[currentIndex]?.id;
       const fullCurrentIndex = Array.isArray(fullData)
         ? fullData.findIndex((img) => img?.id === currentId)
@@ -1025,7 +1060,7 @@ export default function ChapterGalleryBase({
     setIsExpanded(false);
     const newIndex = Math.min(currentIndex + 1, galleryData.length - 1);
     if (galleryData[newIndex]?.__placeholder) {
-      const fullData = await ensureFullGalleryLoaded();
+      const fullData = selectBrowseImages(browseContext, await ensureFullGalleryLoaded());
       const currentId = galleryData[currentIndex]?.id;
       const fullCurrentIndex = Array.isArray(fullData)
         ? fullData.findIndex((img) => img?.id === currentId)
@@ -1082,10 +1117,14 @@ export default function ChapterGalleryBase({
     if (idFromURL) {
       // Case-insensitive comparison to handle URL case variations
       const idFromURLLower = idFromURL.toLowerCase();
-      const idx = galleryData.findIndex((e) => e.id && e.id.toLowerCase() === idFromURLLower);
+      let context = browseContext;
+      try { context ||= readBrowseContext(window.sessionStorage, window.location.href, basePath, idFromURL); } catch {}
+      const idx = context
+        ? context.ids.findIndex(id => id.toLowerCase() === idFromURLLower)
+        : galleryData.findIndex((e) => e.id && e.id.toLowerCase() === idFromURLLower);
       if (idx !== -1) setCurrentIndex(idx);
     }
-  }, [initialImageId, galleryData.length]);
+  }, [initialImageId, galleryData.length, browseContext?.token]);
 
   // Auto-enter
   useEffect(() => {
@@ -1129,12 +1168,12 @@ export default function ChapterGalleryBase({
       ? `${basePath}/${imageId}/print/${encodeURIComponent(selectedMerchantProductKey)}`
       : `${basePath}/${imageId}${preserveMerchantVariant ? '-sketch' : ''}`;
     if (productGroup) {
-      const target = chapterNavigationUrl(window.location.href, galleryData[currentIndex]?.canonicalArtworkPath || `${basePath}/${imageId}`,
-        imageId.toLowerCase() === String(productGroup.imageId).toLowerCase());
+      const target = withBrowseContext(chapterNavigationUrl(window.location.href, galleryData[currentIndex]?.canonicalArtworkPath || `${basePath}/${imageId}`,
+        imageId.toLowerCase() === String(productGroup.imageId).toLowerCase()), browseContext);
       if (window.location.pathname + window.location.search + window.location.hash !== target)
         window.history.pushState(null, "", target);
-    } else if (window.location.pathname !== newUrl) window.history.pushState(null, "", newUrl);
-  }, [currentIndex, hasEnteredChapters, basePath, galleryData, viewMode, initialMerchantImageId, selectedMerchantProductKey, productGroup]);
+    } else if (window.location.pathname !== newUrl) window.history.pushState(null, "", withBrowseContext(newUrl, browseContext));
+  }, [currentIndex, hasEnteredChapters, basePath, galleryData, viewMode, initialMerchantImageId, selectedMerchantProductKey, productGroup, browseContext]);
 
   // Always emit chapter_view when the active image changes.
   // This is the most reliable signal for next/prev and internal navigation.
@@ -1341,51 +1380,26 @@ export default function ChapterGalleryBase({
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [viewMode, isZoomed]);
+  }, [viewMode, isZoomed, currentIndex, galleryData, browseContext]);
 
   // ═══════════════════════════════════════════════════════════════════════════
   // IMAGE WARMING: Pre-fetch adjacent viewer images to reduce cold-cache delays
   // Size mapping: s = grid thumbs, m = grid cards, l = viewer, xl = slideshow
   // ═══════════════════════════════════════════════════════════════════════════
 
-  // Phase 1: Viewer navigation warm - warm current ±3 to cover flip nav
+  // Viewer navigation: keep a small, forward-biased window warm.
   useEffect(() => {
-    if (!galleryData?.length || viewMode !== "flip") return;
+    if (!hasEnteredChapters || !galleryData?.length || viewMode !== "flip") return;
     
-    // Warm current + 3 before + 3 after at 'l' for viewer navigation.
+    // The visible image loads normally. Warm one behind and two ahead.
     // Grid mode loads its own 'm' images when the grid is opened.
-    const warmRange = 3;
-    for (let offset = -warmRange; offset <= warmRange; offset++) {
+    for (const offset of [-1, 1, 2]) {
       const idx = currentIndex + offset;
       if (idx >= 0 && idx < galleryData.length && galleryData[idx]?.id && !galleryData[idx]?.__placeholder) {
-        warmImage(galleryData[idx].id, 'l'); // For viewer display
+        warmImage(galleryData[idx].id, 'l', getViewerDisplaySrc(galleryData[idx], basePath));
       }
     }
-  }, [currentIndex, galleryData, viewMode]);
-
-  // Phase 2: Gallery landing warm - warm images that are clickable on landing page
-  // Uses galleryData.length as dep so it runs once data is actually loaded
-  useEffect(() => {
-    if (!galleryData?.length) return;
-    if (typeof window !== "undefined") {
-      const params = new URLSearchParams(window.location.search);
-      const isImageDetailPath = isChapterDetailPathname(window.location.pathname);
-      const isSharedGridView = params.get("view") === "grid" || params.has("theme");
-      if (isImageDetailPath || isSharedGridView) return;
-    }
-    
-    // Warm first image at 'l' for "Explore the Gallery" click
-    if (!galleryData[0]?.__placeholder) warmImage(galleryData[0].id, 'l');
-    
-    // Warm preview strip images at 's' for display AND 'l' for click-through
-    // 's' = what the thumbnails actually render, 'l' = what viewer loads
-    galleryData.slice(0, 6).filter((img) => !img?.__placeholder).forEach(img => {
-      warmImage(img.id, 's'); // for display
-      warmImage(img.id, 'l'); // for click-through
-    });
-  }, [galleryData.length]); // Run once when data loads
-
-  // ═══════════════════════════════════════════════════════════════════════════
+  }, [currentIndex, galleryData, viewMode, basePath, hasEnteredChapters]);
 
   // Orientation + mobile detection
   // NOTE: For 2-in-1 laptops with touch screens, we need to check BOTH pointer type AND screen size.
@@ -2375,15 +2389,6 @@ export default function ChapterGalleryBase({
                       return desktopLayoutStyle;
                     })()}
                   >
-                    {/* Separator */}
-                    <div className="hidden md:flex justify-center my-2">
-                      <div className="flex items-center justify-center gap-3 my-4 text-[#7a6a58]">
-                        
-                       
-                        
-                      </div>
-                    </div>
-
                     {/* Logo Watermark - shows theme icon when in theme mode, K4 logo otherwise */}
                     <nav className="mb-4 flex justify-center relative z-0 hidden md:flex" aria-label="Gallery navigation">
                       <a
@@ -2924,7 +2929,7 @@ export default function ChapterGalleryBase({
                 <RebuiltScrollGrid
                   galleryData={galleryData}
                   galleryKey={basePath}
-                  theme={activeTheme}
+                  theme={browseContext ? null : activeTheme}
                   onCardClick={(i) => {
                     if (tourOpen()) return;
                     setCurrentIndex(i);
@@ -2936,15 +2941,15 @@ export default function ChapterGalleryBase({
                   isEngrainedSeries={isEngrainedSeries}
                   style={{ display: viewMode === "grid" ? "block" : "none" }}
                   // Pass theme info for shared theme links (grid header)
-                  themeName={activeTheme?.name || null}
-                  themeIntroLead={activeTheme?.introLead || null}
-                  themeIntroFollow={activeTheme?.introFollow || null}
-                  themeDescription={activeTheme?.description || null}
-                  themeTransitionLine={activeTheme?.transitionLine || null}
-                  themeStoryUrl={activeTheme?.storyUrl || null}
-                  themeStoryCta={activeTheme?.storyCta || null}
-                  themeImageCountLabel={activeTheme?.imageCountLabel || null}
-                  themeImageCount={activeTheme ? galleryData.length : null}
+                  themeName={gridThemeName}
+                  themeIntroLead={gridTheme?.introLead || null}
+                  themeIntroFollow={gridTheme?.introFollow || null}
+                  themeDescription={gridTheme?.description || null}
+                  themeTransitionLine={gridTheme?.transitionLine || null}
+                  themeStoryUrl={gridTheme?.storyUrl || null}
+                  themeStoryCta={gridTheme?.storyCta || null}
+                  themeImageCountLabel={browseContext ? null : activeTheme?.imageCountLabel || null}
+                  themeImageCount={gridThemeName ? galleryData.length : null}
                 />
               </Suspense>
             )}

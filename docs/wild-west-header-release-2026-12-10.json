@@ -1,0 +1,121 @@
+{
+  "checkedAt": "2026-12-11T01:38:10.651Z",
+  "deployId": "6b1b524988294e1b8a5bd415",
+  "state": "ready",
+  "publishedAt": "2026-12-11T01:33:39.156Z",
+  "newDeployCreated": false,
+  "ordinaryUrl": {
+    "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+    "status": 200,
+    "headerFix": false,
+    "cacheStatus": "HIT",
+    "age": "10197"
+  },
+  "browser": [
+    {
+      "width": 1280,
+      "name": "Civil-War-Portraits",
+      "header": {
+        "landingZone": true,
+        "background": "rgb(255, 255, 255)",
+        "top": "rgb(128, 143, 158)",
+        "bottom": "rgb(128, 143, 158)",
+        "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+      }
+    },
+    {
+      "width": 1280,
+      "name": "Wild-West",
+      "header": {
+        "landingZone": true,
+        "background": "rgb(255, 255, 255)",
+        "top": "rgb(128, 143, 158)",
+        "bottom": "rgb(128, 143, 158)",
+        "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+      }
+    },
+    {
+      "width": 390,
+      "name": "Civil-War-Portraits",
+      "header": {
+        "landingZone": true,
+        "background": "rgb(255, 255, 255)",
+        "top": "rgb(128, 143, 158)",
+        "bottom": "rgb(128, 143, 158)",
+        "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+      }
+    },
+    {
+      "width": 390,
+      "name": "Wild-West",
+      "header": {
+        "landingZone": true,
+        "background": "rgb(255, 255, 255)",
+        "top": "rgb(128, 143, 158)",
+        "bottom": "rgb(128, 143, 158)",
+        "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+      }
+    }
+  ],
+  "freshProduction": {
+    "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West?header-release=6b1b524988294e1b8a5bd415",
+    "header": {
+      "landingZone": true,
+      "background": "rgb(255, 255, 255)",
+      "top": "rgb(128, 143, 158)",
+      "bottom": "rgb(128, 143, 158)"
+    }
+  },
+  "cachePurge": {
+    "completed": false,
+    "reason": "Existing saved login is documented as lacking Cloudflare HTML purge permission; no credential workaround attempted.",
+    "urls": [
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/"
+    ]
+  },
+  "closingServingInventory": {
+    "newPublicServing": "Physical build-time HTML and existing static browser assets; 0 new Netlify Functions calls per visit, V visits/day × 0 = 0/day.",
+    "netlify": {
+      "functions": {
+        "newBrowsingPerDay": 0,
+        "newTransactionsPerDay": 0
+      },
+      "edge": "Existing /Galleries/* Edge router still handles gallery requests. No new Edge function, match rule, scheduled job, API lookup, or SSR render was added."
+    },
+    "cloudflare": {
+      "newHtmlWorkerInvocationsPerDay": 0,
+      "newTransactionsPerDay": 0,
+      "newScheduledExecutionsPerDay": 0,
+      "note": "Existing image delivery and analytics remain in place; their request totals are not represented as zero or blended with Netlify."
+    },
+    "remainingSSR": [
+      {
+        "lane": "Admin — one standing live-data exception",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cachePolicy": "Existing live-data behavior; Data Swapper no-cache, certificate route has no explicit source cache override. Save/write endpoints remain live.",
+        "expectedInvocationsPerDay": "Wayne-only, on demand. Latest recorded partial 24h sample observed 0 admin markers; this is not a complete current daily measurement or a hard daily cap.",
+        "measurement": {
+          "source": "docs/narrative-grid-production-release-2026-12-10.json",
+          "checkedAt": "2026-12-08T16:56:51.528Z",
+          "observedMarkers": 0,
+          "functionsChecked": 29,
+          "limitation": "SSR log pagination limited to five pages; not remeasured for this local implementation."
+        }
+      },
+      {
+        "lane": "Existing transaction compatibility endpoint",
+        "routes": [
+          "/api/cart/quote"
+        ],
+        "cachePolicy": "no-store",
+        "expectedInvocationsPerDay": "0 from active checkout, which uses the existing Cloudflare commerce worker. Direct requests invoke this endpoint once each; direct daily volume was not measured."
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-10T17:06:43.276Z",
+  "physicalCheckedAt": "2026-12-10T16:58:22.831Z",
+  "registryBasis": "Build live R2 registry snapshot; physical object existence, size and recorded MIME; not a new full-byte/hash or source watermark audit",
+  "eligibleImages": 3538,
+  "expectedPrivateDerivatives": 17690,
+  "presentPrivateDerivatives": 17690,
+  "missingPrivateDerivatives": 0,
+  "mismatchedPrivateDerivatives": 0,
+  "imagesWithoutRegistry": [],
+  "distinctPublicPaths": 65292,
+  "channels": {
+    "generated-html": 21784,
+    "structured-data": 11569,
+    "social-metadata": 3987,
+    "generated-data": 3826,
+    "merchant-center": 3133,
+    "image-sitemaps": 4194,
+    "generated-javascript": 14981,
+    "dynamic-javascript": 17690,
+    "dynamic-semantic": 12171,
+    "jpeg-compatibility": 12171,
+    "pinterest": 3538,
+    "source-literals": 372
+  },
+  "scanned": {
+    "dist": 4935,
+    "public": 38
+  },
+  "dynamicConsumers": 163,
+  "nativeCandidatePaths": 16000,
+  "requiredCompactPublicWebps": 7076,
+  "publicNamespace": {
+    "status": "Not activated or populated; private revision keys are not public aliases",
+    "eligibleSizes": [
+      "s",
+      "m"
+    ],
+    "protectedSizes": [
+      "l",
+      "xl",
+      "src",
+      "x2"
+    ],
+    "semanticUrlsRequireInternalRewrite": true
+  },
+  "outsideEligiblePaths": 1316,
+  "systemPlaceholderPaths": 65,
+  "externalSmugMugPathsRetained": 3584,
+  "expeditionExternalPathsRetained": 962,
+  "physicalListingRequests": 24,
+  "cloudWrites": 0,
+  "conversions": 0,
+  "smugMugRetrievals": 0,
+  "workerRequests": 0,
+  "productionChanges": 0,
+  "evidence": "docs/www-native-canary-stage-results-2026-12-09.json",
+  "expeditions": "Unchanged direct SmugMug delivery; not enrolled by this inventory",
+  "report": ".netlify/image-reconciliation/report.json"
+}

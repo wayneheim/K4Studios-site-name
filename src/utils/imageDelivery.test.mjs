@@ -31,7 +31,10 @@ test('approved acquisition catalog selects WebP before enrollment and namespaces
   assert.match(selectImageDeliveryUrl('i-new','m','/img/i-new/m/test.jpg',options), /\/m\/test\.webp\?__k4delivery=/);
   assert.match(selectImageDeliveryUrl('i-new','l','/img/i-new/test.jpg',options), /test\.webp\?__k4delivery=/);
   assert.equal(selectImageDeliveryUrl('i-archive','m','/img/i-archive/m/test.jpg',options), '/img/i-archive/m/test.jpg');
-  assert.match(imageJpegFallbackUrl('/img/i-new/m/test.webp','https://www.k4studios.com'), /\/m\/test\.jpg\?__k4delivery=/);
+  const fallback = new URL(imageJpegFallbackUrl('/img/i-new/m/test.webp','https://www.k4studios.com'));
+  assert.equal(fallback.pathname, '/img/i-new/m/test.jpg');
+  assert.equal(fallback.searchParams.get('__k4format'), 'jpeg');
+  assert.ok(fallback.searchParams.has('__k4delivery'));
 });
 
 test("literal proxy URLs preserve their requested size through shared normalization", () => {
@@ -154,8 +157,9 @@ test('preview size fallback cannot switch image identities, hosts, or grow to XL
 test('a failed L WebP uses the same-size JPEG and a declared L WebP cannot loop',()=>{
  const recover=installImageDeliveryFallback({addEventListener(){},images:[]},'https://www.k4studios.com');
  const image={tagName:'IMG',src:'https://www.k4studios.com/img/i-test/title.webp',currentSrc:'',getAttribute:()=>null,closest:()=>null};
- recover(image);assert.match(image.src,/\/title\.jpg\?__k4delivery=/);
- image.currentSrc=image.src;recover(image);assert.match(image.src,/\/title\.jpg\?__k4delivery=/);
+ const expected = imageJpegFallbackUrl(image.src, 'https://www.k4studios.com');
+ recover(image);assert.equal(image.src, expected);
+ image.currentSrc=image.src;recover(image);assert.equal(image.src, expected);
  const preview={tagName:'IMG',src:'https://www.k4studios.com/img/i-test/m/title.jpg',currentSrc:'',getAttribute:()=>'/img/i-test/title.webp',closest:()=>null};
- recover(preview);assert.match(preview.src,/\/title\.jpg\?__k4delivery=/);
+ recover(preview);assert.equal(preview.src, expected);
 });

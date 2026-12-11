@@ -1,0 +1,102 @@
+K4 LOCAL DEVELOPMENT IMAGE CACHE
+December 9, 2026
+
+Implemented under Priority A of Quill's consolidated plan. Local development and
+isolated tests only. No production Worker, routing, bucket, database or analytics
+change. The existing public serving inventory remains unchanged.
+
+START AND USE
+
+  npm run dev:netlify
+  npm run dev
+
+Netlify Dev (localhost:8888) and direct Astro (localhost:4321) use the same
+workspace .cache/k4-public-images directory. The Netlify CLI preload intercepts
+before its production image redirects; the Vite plugin intercepts direct Astro.
+The existing CLI patch validates its anchors and stops if an upgrade changes
+them, rather than silently starting without the intended hooks.
+
+Only approved catalog /img/ S/M/L JPEG and WebP requests are cached, including
+semantic paths and their query strings. Restricted sizes, unknown IDs, analytics,
+acquisition and Expedition SmugMug URLs are outside this cache. Image ID eligibility
+reloads when imageDeliveryReady.json changes. There is no catalog-wide warm-up.
+
+  npm run dev:images -- status
+  npm run dev:images -- refresh --image i-gJ9dPt9
+  npm run dev:images -- refresh --gallery Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color
+  npm run dev:images -- refresh --all
+  npm run dev:images -- clear
+
+Refresh invalidates local entries only, with zero immediate upstream requests.
+The next local image request fills its entry. It does not purge Cloudflare or
+guarantee bypass of Cloudflare's existing production cache. Refreshing a gallery
+also invalidates its shared image IDs wherever reused locally. A refresh while an
+old request is still filling prevents subsequent requests reusing that generation.
+
+Limits: 24-hour disk TTL; 1 GiB of image bodies; 10 MiB per image; four simultaneous
+downloads per adapter process; 1,000 upstream attempts per adapter process/session.
+Both adapters share bodies and per-image fill locks across processes; their
+concurrency and attempt limits are per process, not a shared daily account budget.
+LRU eviction is on demand. No timers, scheduled functions, cloud maintenance or
+new services. Statistics and metadata have small additional disk overhead.
+
+Only successful JPEG/WebP responses with matching signatures are retained. Body
+length/hash are checked on reuse. Errors and redirects are not cached; a failed
+fill returns a local 502 without bypassing the safety limits via another fetch.
+Upstream requests carry no visitor cookies/authentication and identify themselves
+as K4-Cache-Warmer/1.0 LocalDevelopment. The disk cache contains public derivatives,
+not originals or credentials. It is not an offline stale-on-error image archive.
+
+Local browser policy: private, no-cache, with a content ETag. Revalidation goes to
+localhost and reuses disk bytes, allowing explicit local refresh to take effect.
+Origin Age, cookies and public cache policy are not copied to localhost. This
+local policy does not change the public site's browser TTL. Public routes and
+production output do not import the cache. Vite's plugin is serve-only and excluded
+when building. .cache is already ignored by Git and Vite's development watcher,
+and is outside public/ and dist/.
+
+Optional troubleshooting bypass, process environment only:
+  $env:K4_DEV_IMAGE_CACHE='off'
+  npm run dev:netlify
+Remove that process variable or open a fresh shell to restore the default cache.
+Bypass can resume production image requests; it is not the normal test mode.
+
+AUTOMATED BROWSER TESTS
+
+  npm run test:dev-images
+  npm run test:dev-images:browser
+
+The first command uses injected synthetic responses, including a real two-process
+deduplication test. The browser command defaults to a routed synthetic document,
+placeholder photographs and blocked analytics/acquisition: zero hosted requests.
+
+Use scripts/lib/dev-test-requests.mjs in browser checks that do not need real
+photographs, immediately after creating a context with serviceWorkers: 'block'.
+Install other fixture routes first; the guard uses fallback so fixture handlers
+still work. It covers popups, images, fetch preloads and tracking beacons. Modes:
+placeholder (default), block, and live with exact-URL allowlisting. Tracking and
+acquisition stay suppressed in live-image mode. Registering a later overriding
+route or continuing a request from a page handler can bypass context guards; keep
+the guard in the actual request chain. Existing unrelated legacy verification
+scripts have not all been retrofitted; using a browser does not itself activate
+this helper. Tests intended to exercise acquisition/analytics must mock the
+service or use a separately approved isolated target rather than live production.
+
+The optional K4_DEV_CACHE_LIVE_CHECK=1 browser check expects the documented small
+photograph to have been primed locally and asserts HIT on both ports. It decodes
+one allowlisted photograph, not a full gallery. This flag is not set by default.
+
+MEASURED VALIDATION
+
+13 unit/integration checks passed; two actual Chromium checks passed.
+Validated process-restart reuse, two-process cold-fill deduplication, concurrency,
+corrupt-body recovery, query/size separation, refresh races, gallery refresh,
+capacity/TTL, failed-origin behavior, request budgets, local HEAD/304, and CLI hook
+ordering. A real public S WebP (i-gJ9dPt9, 13,070 bytes) fetched once and was then
+reused across ports and a complete Netlify/Astro restart. The JSON evidence file
+records the final measured counters; do not treat this small controlled test as a
+forecast for all daily traffic. Layout fixture suppressed one image plus three
+analytics/acquisition requests, with zero requests escaping to a live service.
+
+No full site build or deployment was needed. The dev server was restarted and left
+running on ports 8888 and 4321. The previously published /all release is unchanged.

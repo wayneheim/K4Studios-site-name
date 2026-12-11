@@ -33,7 +33,8 @@ export function selectImageDeliveryUrl(imageId, size, jpegUrl, options = {}) {
   const asset = entry?.variants?.[slot];
   if (!eligible && (!asset || !/^[a-f0-9]{32}$/.test(entry?.checksum || ""))) return jpegUrl;
   const parsed = new URL(jpegUrl, "https://www.k4studios.com");
-  if (!options.forceJpeg && ["s", "m", "l"].includes(slot))
+  if(options.forceJpeg||entry?.workerFallbackSizes?.includes(slot))parsed.searchParams.set('__k4format','jpeg');
+  if (!options.forceJpeg && !entry?.workerFallbackSizes?.includes(slot) && ["s", "m", "l"].includes(slot))
     parsed.pathname = parsed.pathname.replace(/\.jpe?g$/i, ".webp");
   // A new delivery namespace avoids reusing already-stored one-year browser JPEGs.
   // Revision changes are resolved by the Worker; outward URLs stay revalidating.
@@ -65,6 +66,8 @@ export function imageJpegFallbackUrl(
   )
     return null;
   url.pathname = url.pathname.replace(/\.webp$/i, ".jpg");
+  // Keep an intentional JPEG recovery out of native JPEG-to-WebP redirects.
+  url.searchParams.set('__k4format','jpeg');
   url.searchParams.set("__k4delivery", IMAGE_DELIVERY_NAMESPACE);
   return url.href;
 }

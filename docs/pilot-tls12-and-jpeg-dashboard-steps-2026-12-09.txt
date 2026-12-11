@@ -1,0 +1,94 @@
+PILOT TLS 1.2 AND JPEG COMPATIBILITY: EXACT SETTINGS
+December 9, 2026. Pilot hosts only; no www production change approved.
+
+CURRENT VERIFIED STATUS
+Wayne deployed the 12-path Connector expression; all six JPEG integrity/cache
+tests pass through it. The separately authorized R2-origin minTLS update is now
+applied and propagated: native-origin-pilot rejects TLS 1.0/1.1 handshakes and
+accepts 1.2/1.3. Zone-wide/www settings were not changed. native-pilot still accepts
+TLS 1.0/1.1 and returned 200 to legacy-TLS HEAD probes. The pilot-only dashboard
+HTTP-block rule below remains the available isolated dashboard action; do not
+mistake the origin API change for a minimum on the front hostname.
+
+TLS: IMPORTANT SCOPE DISTINCTION
+Cloudflare's documented zone Minimum TLS Version dashboard control applies to
+ordinary proxied hostnames across the whole zone, including www. It does NOT apply
+to R2 custom domains. The documented per-hostname handshake minimum for ordinary
+proxied hosts requires Advanced Certificate Manager and is API-only. R2 domain
+minTLS is also documented via its own API. Do not make a zone-wide change or buy
+ACM merely to complete this pilot without explicit approval.
+
+PILOT-ONLY DASHBOARD OPTION: REQUIRE TLS 1.2 FOR HTTP IMAGE DELIVERY
+This blocks HTTP requests over old TLS without changing www or the zone minimum.
+It does not claim to reject the TLS handshake itself.
+
+1. Open Cloudflare -> k4studios.com -> Security -> Security rules.
+   If using the older navigation, choose Security -> WAF -> Custom rules.
+2. Choose Create rule -> Custom rule. Name: K4 Native Pilot TLS 1.2 Only.
+3. Choose Edit expression and paste:
+
+   (http.host in {"native-origin-pilot.k4studios.com" "native-pilot.k4studios.com"})
+   and not (cf.tls_version in {"TLSv1.2" "TLSv1.3"})
+
+4. Action: Block. Place before any Skip rule that could bypass it. Deploy.
+   If no custom-rule slot is available, stop and report that fact; do not delete
+   an existing protection rule or broaden another rule's scope.
+5. TLS 1.2/1.3 image requests should return the photograph; TLS 1.0/1.1 HTTP requests
+   should be blocked. Plain HTTP also has no accepted TLS version and is blocked
+   unless an earlier HTTPS redirect handles it. Hank will verify the actual result.
+
+R2 ORIGIN HANDSHAKE MINIMUM
+Open R2 -> k4-native-delivery-pilot-20261209 -> Settings -> Custom Domains to inspect
+native-origin-pilot.k4studios.com. Do not change Public Development URL or the source
+k4-images bucket. Cloudflare documents editing minTLS through this exact API:
+
+  PUT /accounts/c5ae1f4fcace74d8a47cae50fc60a198/r2/buckets/k4-native-delivery-pilot-20261209/domains/custom/native-origin-pilot.k4studios.com
+  {"enabled":true,"zoneId":"bb6ab9b09eedd5be046ef4940b4ffe20","minTLS":"1.2"}
+
+Hank can apply this scoped origin setting using existing saved Wrangler OAuth if
+authorized; no new token or subscription is needed. No origin TLS change is made
+by this instruction file. Afterward the R2 origin should reject old TLS handshakes.
+The ordinary native-pilot hostname still needs either the pilot-only HTTP block
+above, or a separately approved true handshake-minimum change.
+
+IF A TRUE TLS HANDSHAKE FLOOR IS REQUIRED ON THE FRONT PILOT HOST
+The Free zone-level dashboard path is:
+  k4studios.com -> SSL/TLS -> Edge Certificates -> Minimum TLS Version -> TLS 1.2.
+Do NOT save this as part of the isolated pilot: it affects existing production
+hostnames and would require explicit approval. Even after such approval, the R2
+origin minTLS must be changed separately. Per-hostname ACM is the documented paid
+alternative, not an assumed existing entitlement or a proposed subscription change.
+
+JPEG CLOUD CONNECTOR EXPRESSION UPDATE
+After Hank confirms the six new JPEG keys are verified, edit ONLY the existing
+isolated Cloud Connector rule. Keep the same R2 bucket and origin. Replace its
+filter with the following 12-path expression; this adds the six prepared JPEGs
+and leaves its six approved WebP paths intact:
+
+ (http.host eq "native-pilot.k4studios.com") and
+ (http.request.method in {"GET" "HEAD"}) and
+ (http.request.uri.path in {
+   "/img/i-gJ9dPt9/s.webp"
+   "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp"
+   "/img/i-gJ9dPt9/m.webp"
+   "/img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.webp"
+   "/img/i-gJ9dPt9/l.webp"
+   "/img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.webp"
+   "/img/i-gJ9dPt9/s.jpg"
+   "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.jpg"
+   "/img/i-gJ9dPt9/m.jpg"
+   "/img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.jpg"
+   "/img/i-gJ9dPt9/l.jpg"
+   "/img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.jpg"
+ })
+
+Preserve path/query, both pilot header/cache rules, the existing DNS records and
+r2.dev disabled. This is only an isolated rule update, not a www route exception.
+Tell Hank when the update is deployed; he can run the remaining bounded connector
+JPEG checks. Origin JPEG and missing/restore tests proceed independently.
+
+References checked December 9:
+https://developers.cloudflare.com/ssl/edge-certificates/additional-options/minimum-tls/
+https://developers.cloudflare.com/r2/buckets/public-buckets/#minimum-tls-version--cipher-suites
+https://developers.cloudflare.com/api/r2/buckets/domains/custom/methods/edit/
+https://developers.cloudflare.com/ruleset-engine/rules-language/fields/reference/cf.tls_version/

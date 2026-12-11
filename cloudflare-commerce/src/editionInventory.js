@@ -37,10 +37,7 @@ export function buildEditionReservationGroups(items) {
   return result;
 }
 
-export async function reserveEditionInventory(db, orderId, items) {
-  const groups = buildEditionReservationGroups(items);
-  if (!groups.length) return [];
-
+export async function assertEditionPoolsMigrated(db, groups) {
   // Old shared pools must be reconciled explicitly before switching identities.
   for (const key of new Set(groups.filter(group => group.inventoryKey.startsWith('series:') && group.inventoryKey.split(':').length >= 4).map(group => group.inventoryKey.split(':').slice(0, 3).join(':')))) {
     const legacy = await db.prepare('SELECT baseline_sold, checkout_sold, reserved_quantity FROM edition_inventory WHERE inventory_key = ?').bind(key).first();
@@ -48,12 +45,19 @@ export async function reserveEditionInventory(db, orderId, items) {
       throw new Error('This edition requires its previous inventory to be reconciled by size before checkout.');
     }
   }
+}
 
+export async function reserveEditionInventory(db, orderId, items, { otherAllocations = false } = {}) {
+  const groups = buildEditionReservationGroups(items);
+  if (!groups.length) return [];
+  await assertEditionPoolsMigrated(db, groups);
+  const keys = otherAllocations ? JSON.stringify(groups.map(group => group.inventoryKey)) : null;
   const existing = await db.prepare(`
     SELECT inventory_key, quantity, status
     FROM edition_allocations
     WHERE order_id = ?
-  `).bind(orderId).all();
+      AND (? IS NULL OR inventory_key IN (SELECT value FROM json_each(?)))
+  `).bind(orderId, keys, keys).all();
   const existingRows = existing.results || [];
   if (existingRows.length) {
     const expected = new Map(groups.map((group) => [group.inventoryKey, group.quantity]));
@@ -65,7 +69,18 @@ export async function reserveEditionInventory(db, orderId, items) {
     return existingRows;
   }
 
-  const now = nowIso();
+  try {
+    await db.batch(editionReservationStatements(db, orderId, groups));
+  } catch (error) {
+    if (/constraint|edition_inventory/i.test(String(error?.message || error))) {
+      throw new Error("The requested limited edition is sold out or currently reserved by another order.");
+    }
+    throw error;
+  }
+  return groups;
+}
+
+export function editionReservationStatements(db, orderId, groups, now = nowIso()) {
   const statements = [];
   for (const group of groups) {
     statements.push(db.prepare(`
@@ -92,18 +107,10 @@ export async function reserveEditionInventory(db, orderId, items) {
     ));
   }
 
-  try {
-    await db.batch(statements);
-  } catch (error) {
-    if (/constraint|edition_inventory/i.test(String(error?.message || error))) {
-      throw new Error("The requested limited edition is sold out or currently reserved by another order.");
-    }
-    throw error;
-  }
-  return groups;
+  return statements;
 }
 
-export async function commitEditionReservations(db, orderId) {
+async function transitionEditionReservations(db, orderId, status) {
   const result = await db.prepare(`
     SELECT inventory_key, quantity
     FROM edition_allocations
@@ -116,47 +123,35 @@ export async function commitEditionReservations(db, orderId) {
   const statements = [];
   for (const row of rows) {
     const quantity = Number(row.quantity);
+    // A competing capture or webhook may have settled this allocation after
+    // the initial read. Recheck this order's hold within the batch.
     statements.push(db.prepare(`
       UPDATE edition_inventory
       SET reserved_quantity = reserved_quantity - ?,
           checkout_sold = checkout_sold + ?,
           updated_at = ?
       WHERE inventory_key = ? AND reserved_quantity >= ?
-    `).bind(quantity, quantity, now, row.inventory_key, quantity));
+        AND EXISTS (
+          SELECT 1 FROM edition_allocations
+          WHERE order_id = ? AND inventory_key = edition_inventory.inventory_key
+            AND status = 'reserved' AND quantity = ?
+        )
+    `).bind(quantity, status === 'sold' ? quantity : 0, now, row.inventory_key, quantity, orderId, quantity));
     statements.push(db.prepare(`
       UPDATE edition_allocations
-      SET status = 'sold', updated_at = ?
+      SET status = ?, updated_at = ?
       WHERE order_id = ? AND inventory_key = ? AND status = 'reserved'
-    `).bind(now, orderId, row.inventory_key));
+        AND changes() = 1
+    `).bind(status, now, orderId, row.inventory_key));
   }
   await db.batch(statements);
   return rows;
 }
 
-export async function releaseEditionReservations(db, orderId) {
-  const result = await db.prepare(`
-    SELECT inventory_key, quantity
-    FROM edition_allocations
-    WHERE order_id = ? AND status = 'reserved'
-  `).bind(orderId).all();
-  const rows = result.results || [];
-  if (!rows.length) return [];
+export function commitEditionReservations(db, orderId) {
+  return transitionEditionReservations(db, orderId, 'sold');
+}
 
-  const now = nowIso();
-  const statements = [];
-  for (const row of rows) {
-    const quantity = Number(row.quantity);
-    statements.push(db.prepare(`
-      UPDATE edition_inventory
-      SET reserved_quantity = reserved_quantity - ?, updated_at = ?
-      WHERE inventory_key = ? AND reserved_quantity >= ?
-    `).bind(quantity, now, row.inventory_key, quantity));
-    statements.push(db.prepare(`
-      UPDATE edition_allocations
-      SET status = 'released', updated_at = ?
-      WHERE order_id = ? AND inventory_key = ? AND status = 'reserved'
-    `).bind(now, orderId, row.inventory_key));
-  }
-  await db.batch(statements);
-  return rows;
+export function releaseEditionReservations(db, orderId) {
+  return transitionEditionReservations(db, orderId, 'released');
 }

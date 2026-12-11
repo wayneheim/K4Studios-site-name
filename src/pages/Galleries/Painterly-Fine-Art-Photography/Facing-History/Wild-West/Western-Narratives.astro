@@ -42,6 +42,9 @@ import '@/styles/oneupheader.css';
 
 const pagePath = "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives";
 const dataSectionPath = "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives";
+// The four entrance tiles define the narrative collection, including the
+// Native American galleries whose URLs are outside this page's prefix.
+const themeGalleryPaths = landingWestern.tombstones.map(stone => stone.href);
 
 // Filter gallery data for StorySlider (reduce payload)
 const cowboyColorData = cowboyColorDataFull
@@ -101,7 +104,7 @@ const structuredData = getStructuredData({
   }
 });
 const faqStructuredData = getFAQPageStructuredData(westernFAQ, `https://www.k4studios.com${pagePath}`);
-const themeStructuredData = getThemeItemListStructuredData(dataSectionPath);
+const themeStructuredData = getThemeItemListStructuredData(dataSectionPath, "Gallery Themes", pagePath, { galleryPaths: themeGalleryPaths });
 
 // ----------------------
 // NEW: dynamic OG/Twitter image
@@ -196,7 +199,7 @@ if (!landingMeta.twitterUrl) landingMeta.twitterUrl = `https://www.k4studios.com
                 <details class="mobile-themes-accordion responsive-theme-block" data-theme-block>
                   <summary>Featured Themes</summary>
                   <div class="themes-content">
-                    <ThemeBlock client:only="react" galleryKey={dataSectionPath} />
+                    <ThemeBlock client:only="react" galleryKey={dataSectionPath} galleryPaths={themeGalleryPaths} />
                   </div>
                 </details>
                 </>

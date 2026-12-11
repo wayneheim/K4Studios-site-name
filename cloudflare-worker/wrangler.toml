@@ -1,6 +1,7 @@
 name = "k4-image-proxy"
 main = "k4-image-proxy.js"
 compatibility_date = "2024-01-01"
+keep_vars = true
 
 # Route configuration
 # Deploy to: k4studios.com/img/*
@@ -19,7 +20,9 @@ service = "k4-analytics"
 ANALYTICS_ENABLED = "true"
 IMAGE_VERIFIED_BOT_BYPASS = "true"
 IMAGE_R2_ENABLED = "true"
-IMAGE_R2_X2_ENABLED = "false"
+IMAGE_R2_X2_ENABLED = "true"
+IMAGE_NATIVE_FALLBACK_ENABLED = "true"
+IMAGE_BROWSER_CACHE_24H = "true"
 IMAGE_ACQUISITION_ENABLED = "true"
 IMAGE_VIEW_ORIGINS = "https://www.k4studios.com"
 # MANIFEST_CACHE_TTL = "3600"
@@ -52,7 +55,9 @@ port = 8787
 ANALYTICS_ENABLED = "true"
 IMAGE_VERIFIED_BOT_BYPASS = "true"
 IMAGE_R2_ENABLED = "true"
-IMAGE_R2_X2_ENABLED = "false"
+IMAGE_R2_X2_ENABLED = "true"
+IMAGE_NATIVE_FALLBACK_ENABLED = "true"
+IMAGE_BROWSER_CACHE_24H = "true"
 IMAGE_ACQUISITION_ENABLED = "true"
 IMAGE_VIEW_ORIGINS = "https://www.k4studios.com"
 

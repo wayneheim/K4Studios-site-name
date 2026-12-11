@@ -2,9 +2,9 @@ function nowIso() {
   return new Date().toISOString();
 }
 
-export async function insertPendingOrder(db, { order, rawCart, verifiedItems, quote, shippingAddress }) {
+export function pendingOrderStatement(db, { order, rawCart, verifiedItems, quote, shippingAddress }) {
   const now = nowIso();
-  await db.prepare(`
+  return db.prepare(`
     INSERT INTO orders (
       id, order_number, mode, status, currency,
       merchandise_cents, shipping_cents, tax_cents, total_cents,
@@ -23,14 +23,18 @@ export async function insertPendingOrder(db, { order, rawCart, verifiedItems, qu
     order.buyerName, order.buyerEmail, order.buyerPhone || null,
     JSON.stringify(shippingAddress), JSON.stringify(rawCart), JSON.stringify(verifiedItems), JSON.stringify(quote),
     now, now,
-  ).run();
+  );
+}
+
+export async function insertPendingOrder(db, details) {
+  await pendingOrderStatement(db, details).run();
 }
 
 export async function markPayPalOrderCreated(db, localOrderId, paypalOrderId, paypalStatus, debugId) {
   await db.prepare(`
     UPDATE orders
     SET status = 'pending_approval', paypal_order_id = ?, paypal_order_status = ?, paypal_debug_id = ?, updated_at = ?
-    WHERE id = ?
+    WHERE id = ? AND status = 'creating_payment'
   `).bind(paypalOrderId, paypalStatus, debugId || null, nowIso(), localOrderId).run();
 }
 
@@ -104,6 +108,7 @@ export async function savePaymentAndQueueEmail(db, order, capture, rawTransactio
       ) VALUES (?, ?, 'paypal', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       ON CONFLICT(provider_capture_id) DO UPDATE SET
         status = excluded.status, raw_transaction_json = excluded.raw_transaction_json, updated_at = excluded.updated_at
+      WHERE payments.status <> 'COMPLETED' OR excluded.status = 'COMPLETED'
     `).bind(
       paymentId, order.id, order.paypal_order_id, captureId, status,
       amountCents, String(capture?.amount?.currency_code || "USD"),
@@ -115,10 +120,10 @@ export async function savePaymentAndQueueEmail(db, order, capture, rawTransactio
       SET status = ?, paypal_order_status = ?,
           financial_status = CASE WHEN ? = 'COMPLETED' THEN 'paid' WHEN ? = 'DENIED' THEN 'denied' ELSE financial_status END,
           paid_at = CASE WHEN ? = 'COMPLETED' THEN COALESCE(paid_at, ?) ELSE paid_at END, updated_at = ?
-      WHERE id = ?
+      WHERE id = ? AND (status <> 'paid' OR ? = 'COMPLETED')
     `).bind(
       status === "COMPLETED" ? "paid" : `payment_${status.toLowerCase()}`,
-      status, status, status, status, now, now, order.id,
+      status, status, status, status, now, now, order.id, status,
     ),
   ];
 

@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-09T17:32:48.282Z",
+  "scope": "Read-only investigation; no deployment or cache-policy changes",
+  "confirmed": {
+    "imageWorkerRequestsAtPreviousSnapshot": 67546,
+    "analyticsWorkerRequestsAtPreviousSnapshot": 1735,
+    "localDevImageProxyAttempts": [
+      {
+        "file": "tmp/narrative-color-dev-restart.log",
+        "requests": 5369
+      },
+      {
+        "file": "tmp/narrative-local-badge-dev.log",
+        "requests": 12529
+      },
+      {
+        "file": "tmp/shared-collection-rollout-dev.log",
+        "requests": 835
+      }
+    ],
+    "localDevAttemptTotal": 18733,
+    "liveSample": {
+      "path": "/img/i-v4TzPgF/s/can-western-cowboy-art.webp?__k4delivery=r2-20261129",
+      "hosts": [
+        "www.k4studios.com",
+        "k4-image-proxy.wayneheim.workers.dev"
+      ],
+      "status": 200,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "cfCacheStatus": "HIT",
+      "r2Cache": "HIT"
+    },
+    "codePaths": {
+      "browserRevalidation": "cloudflare-worker/src/images/r2-delivery.js:92",
+      "responseAdaptation": "cloudflare-worker/k4-image-proxy.js:669",
+      "workerCacheLookup": "cloudflare-worker/k4-image-proxy.js:1320",
+      "allGridImages": "src/components/all-pages/CommercialCollectionAllPage.astro:753"
+    }
+  },
+  "interpretation": [
+    "The Worker performs the image-byte cache lookup after invocation; a hit avoids reloading image bytes but does not establish zero Worker requests.",
+    "R2 outward browser policy requires revalidation; a conditional 304 still reaches the Worker.",
+    "The confirmed-browser V3 dashboard intentionally measures a different population than total image Worker requests.",
+    "Local dev requests use the live image proxy and contribute to provider metrics. The local counts are proxy attempts, not proof every attempt became a billed invocation.",
+    "Remaining image requests cannot be attributed to visitors, bots, or development from these aggregate metrics alone."
+  ],
+  "mitigationAlreadyInChecks": "tmp/shared-collection-rollout-check.mjs blocks images/fonts for interaction checks; no live image loads needed for layout-only regressions."
+}

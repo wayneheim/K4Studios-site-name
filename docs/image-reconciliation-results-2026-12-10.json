@@ -1,0 +1,135 @@
+{
+  "completedAt": "2026-12-10T05:06:59.946Z",
+  "status": "Local implementation and validation complete; native production activation not performed",
+  "counts": {
+    "eligibleArtworkImages": 3538,
+    "requiredPrivateDerivatives": 17690,
+    "physicallyPresent": 17690,
+    "missing": 0,
+    "mismatched": 0,
+    "allArtworkReferenceUrls": 65267,
+    "directSmugMugReferencesRetained": 3582,
+    "expeditionSmugMugReferencesRetained": 960,
+    "nativeCompactSMWebpsRequired": 7076,
+    "nativeSemanticAndCompactPaths": 16000,
+    "preparedPermanentPublicWebps": 7078,
+    "legacyCompatibilityCandidatePaths": 1316,
+    "nativePublicSMBytesRequired": 134233656,
+    "nativeHistoricalCompatibilityWebps": 2,
+    "nativePublicSMBytesPrepared": 134262028
+  },
+  "physicalValidation": {
+    "registry": "All 3,538 current R2 registry records read or matched to their current R2 ETags",
+    "objects": "Actual physical R2 object keys, byte lengths and recorded MIME compared with registry assets; zero registry-generation mismatches",
+    "limits": "Not a repeated full-image byte/hash/watermark audit. Newly repaired/projected objects receive byte/hash read-back verification.",
+    "referenceDetail": ".netlify/image-reconciliation/references.json",
+    "report": ".netlify/image-reconciliation/report.json"
+  },
+  "warmReconciliation": {
+    "seconds": 16.801,
+    "r2ListRequests": 24,
+    "registryDownloads": 0,
+    "conversions": 0,
+    "smugMugRetrievals": 0,
+    "workerRequests": 0,
+    "netlifyFunctions": 0,
+    "d1RowsRead": 0,
+    "d1RowsWritten": 0,
+    "cloudWrites": 0
+  },
+  "build": {
+    "status": "passed",
+    "completedStages": 28,
+    "expectedStages": 28,
+    "seconds": 243.48698240000002,
+    "pricingGuard": "passed",
+    "staticRouteAndSSRGuards": "passed",
+    "productionDeployed": false
+  },
+  "tests": {
+    "passed": 66,
+    "failed": 0,
+    "log": "tmp/image-reconciliation/tests.log"
+  },
+  "implemented": [
+    "Physical inventory before repair, with explicit pre-repair gaps recorded privately",
+    "Targeted missing-slot repair; complete source inventories make zero conversions and zero SmugMug retrievals",
+    "Management already-ready checks verify actual private objects; native-ready checks include public aliases when bound",
+    "Conditional healing stage before URL consumers; final generated HTML/JavaScript/metadata/feed reference audit",
+    "Verified per-size JPEG fallback uses existing URL builders; publication blocks without verified bytes or a verified fallback",
+    "Private ETag registry cache retained between Netlify builds; no visitor-facing manifest",
+    "Safe source/generation promotion retains the old working revision when preparation fails",
+    "S/M-only native projection and targeted per-artwork prefix purging; failed purge remains pending for retry",
+    "Approved shared retained-Worker prefix adapter; disabled by default; JPEG, HEAD and L/XL/src anti-scraping protections tested",
+    "Explicit Expedition rejection before preparation, storage mutation or public projection"
+  ],
+  "productionBlockers": [
+    {
+      "item": "Cloudflare rules",
+      "evidence": [
+        {
+          "phase": "http_request_cloud_connector",
+          "error": "Cloudflare HTTP 403"
+        },
+        {
+          "phase": "http_request_transform",
+          "error": "Cloudflare HTTP 403"
+        },
+        {
+          "phase": "http_request_cache_settings",
+          "error": "Cloudflare HTTP 403"
+        }
+      ],
+      "action": "Authorized dashboard operator must stage permanent Connector, semantic rewrite, security, retained-Worker redirect and cache rules from docs/native-routing-execution-preparation-2026-12-09.json; no production route activation is authorized by the local adapter approval"
+    },
+    {
+      "item": "Production adapters and CI identity",
+      "action": "Configure permanent bucket bindings and a scoped image-purge identity for the independent publisher; supply scoped K4_IMAGE_RECONCILE_TOKEN for CI inventory and the existing authenticated publisher/owner connection for missing-only local preparation. No existing Netlify CF_API_TOKEN was read. Analytics Worker changes remain undeployed and require separate authorization."
+    }
+  ],
+  "explicitPreservation": {
+    "expeditions": "Nothing in Expeditions goes to R2. Existing direct SmugMug delivery, pagination, thumbnails, lightbox/slideshow URLs and independent refresh remain unchanged.",
+    "jpegCatalog": "Not created",
+    "paidUpgrade": "None",
+    "serviceWorker": "None",
+    "visitorFacingManifest": "None",
+    "newSchedules": "None",
+    "productionRoutes": "Unchanged",
+    "analyticsDeployment": "None",
+    "databaseSchemaChanges": "None",
+    "recordDeletions": "None",
+    "canaryEvidenceReused": "docs/www-native-canary-stage-results-2026-12-09.json"
+  },
+  "approval": {
+    "retainedPrefix": "Approved by Wayne December 10 for implementation and local tests; implemented and tested without production activation",
+    "impactStatement": "docs/native-fallback-route-impact-2026-12-09.json",
+    "automaticReview": "An early heal-mode invocation was rejected under the prior read-only boundary. Explicit report-only runs completed safely and found no live repairs to perform. No rejected write was bypassed."
+  },
+  "ssrClosingInventory": {
+    "newPublicSSR": 0,
+    "newPublicNetlifyInvocationsPerDay": 0,
+    "physicalPublicHtml": "Collections, theme views, artwork/Merchant pages and Expedition pagination remain physical build output; unmatched URLs use CDN 404.html.",
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "cachePolicy": "Unchanged. These page sources do not explicitly set Cache-Control; deployed platform headers were not re-probed. Live admin save/data endpoints retain their existing policies.",
+      "dailyBudget": "Existing Wayne-only admin lane; separately measured daily volume unavailable in this run; zero added invocations/day from this work."
+    },
+    "transactionLane": {
+      "route": "/api/cart/quote",
+      "rendering": "Existing SSR POST endpoint",
+      "cachePolicy": "no-store",
+      "dailyBudget": "Existing transactional volume; per-route measured daily total unavailable; zero added invocations/day."
+    }
+  },
+  "providerReferences": [
+    "https://developers.cloudflare.com/cache/how-to/purge-cache/",
+    "https://developers.cloudflare.com/cache/how-to/purge-cache/purge_by_prefix/"
+  ],
+  "updatedAt": "2026-12-10T06:10:33.985Z",
+  "publicNamespaceResult": "docs/public-namespace-population-results-2026-12-10.json"
+}

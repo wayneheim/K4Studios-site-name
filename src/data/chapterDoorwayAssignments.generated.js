@@ -617,8 +617,8 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 0
   },
   "i-SDjNXTK": {
-    "theme": "western",
-    "href": "/Narrative-Western-Art",
+    "theme": "nativeAmerican",
+    "href": "/western-art-prints",
     "frameIndex": 4
   },
   "i-DmX6WnR": {
@@ -777,9 +777,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 2
   },
   "i-KSjhpnn": {
-    "theme": "western",
-    "href": "/western-portrait-photography",
-    "frameIndex": 1
+    "theme": "nativeAmerican",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 0
   },
   "i-bq4FKvX": {
     "theme": "western",
@@ -852,9 +852,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 3
   },
   "i-JVgpDGC": {
-    "theme": "western",
-    "href": "/American-Western-Art",
-    "frameIndex": 0
+    "theme": "nativeAmerican",
+    "href": "/western-photos",
+    "frameIndex": 1
   },
   "i-b3wKqDw": {
     "theme": "western",
@@ -982,9 +982,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 2
   },
   "i-BxK562q": {
-    "theme": "western",
-    "href": "/Western-Cowboy-Photography",
-    "frameIndex": 4
+    "theme": "nativeAmerican",
+    "href": "/wild-west-art",
+    "frameIndex": 2
   },
   "i-RsLmsLZ": {
     "theme": "western",
@@ -992,9 +992,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 0
   },
   "i-Vhv8w9H": {
-    "theme": "western",
-    "href": "/Cowboy-Photography",
-    "frameIndex": 0
+    "theme": "nativeAmerican",
+    "href": "/american-wild-west",
+    "frameIndex": 3
   },
   "i-H9WnQws": {
     "theme": "western",
@@ -1042,8 +1042,8 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 1
   },
   "i-Qz68CtR": {
-    "theme": "western",
-    "href": "/Western-Black-and-White-Photography",
+    "theme": "nativeAmerican",
+    "href": "/vintage-western-art",
     "frameIndex": 4
   },
   "i-trZrk2w": {
@@ -1052,9 +1052,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 0
   },
   "i-5j2Knmb": {
-    "theme": "western",
-    "href": "/western-cowboy-art",
-    "frameIndex": 1
+    "theme": "nativeAmerican",
+    "href": "/American-Western-Art",
+    "frameIndex": 0
   },
   "i-MHGPvcs": {
     "theme": "western",
@@ -1097,9 +1097,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 1
   },
   "i-jRxNbgX": {
-    "theme": "western",
-    "href": "/cowboy-pictures",
-    "frameIndex": 0
+    "theme": "nativeAmerican",
+    "href": "/Western-Fine-Art-Photography",
+    "frameIndex": 1
   },
   "i-X4SH26N": {
     "theme": "western",
@@ -2192,9 +2192,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 0
   },
   "i-FkPcsBV": {
-    "theme": "western",
-    "href": "/western-portrait-photography",
-    "frameIndex": 1
+    "theme": "nativeAmerican",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 2
   },
   "i-jGrpdg5": {
     "theme": "western",
@@ -2392,9 +2392,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 1
   },
   "i-WXNSQzk": {
-    "theme": "western",
-    "href": "/american-wild-west",
-    "frameIndex": 2
+    "theme": "nativeAmerican",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 3
   },
   "i-c98L2bs": {
     "theme": "western",
@@ -2722,19 +2722,19 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 4
   },
   "i-5LbHbKg": {
-    "theme": "western",
-    "href": "/American-Western-Art",
-    "frameIndex": 1
+    "theme": "nativeAmerican",
+    "href": "/western-art-prints",
+    "frameIndex": 4
   },
   "i-bFKhSX6": {
-    "theme": "western",
-    "href": "/western-artwork",
-    "frameIndex": 2
+    "theme": "nativeAmerican",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 0
   },
   "i-RCdV4qG": {
-    "theme": "western",
-    "href": "/western-art-prints",
-    "frameIndex": 3
+    "theme": "nativeAmerican",
+    "href": "/western-photos",
+    "frameIndex": 1
   },
   "i-ffBV67P": {
     "theme": "western",
@@ -2762,9 +2762,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 0
   },
   "i-cKQWBTh": {
-    "theme": "western",
-    "href": "/Cowboy-Photography",
-    "frameIndex": 1
+    "theme": "nativeAmerican",
+    "href": "/wild-west-art",
+    "frameIndex": 2
   },
   "i-wgjW9P9": {
     "theme": "western",
@@ -2987,9 +2987,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 3
   },
   "i-GTRWHk8": {
-    "theme": "western",
-    "href": "/Western-Cowboy-Photography",
-    "frameIndex": 0
+    "theme": "nativeAmerican",
+    "href": "/american-wild-west",
+    "frameIndex": 3
   },
   "i-JwPHbxK": {
     "theme": "western",
@@ -3040,6 +3040,66 @@ export const chapterDoorwayAssignments = {
     "theme": "western",
     "href": "/Cowboy-Fine-Art-Photography",
     "frameIndex": 1
+  },
+  "i-CGgQbpL": {
+    "theme": "nativeAmerican",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 3
+  },
+  "i-gdmkLfh": {
+    "theme": "nativeAmerican",
+    "href": "/western-art-prints",
+    "frameIndex": 4
+  },
+  "i-RSJ5xX8": {
+    "theme": "nativeAmerican",
+    "href": "/american-wild-west",
+    "frameIndex": 3
+  },
+  "i-4kjL5dN": {
+    "theme": "nativeAmerican",
+    "href": "/western-art-prints",
+    "frameIndex": 4
+  },
+  "i-ckkf2x2": {
+    "theme": "nativeAmerican",
+    "href": "/western-photos",
+    "frameIndex": 1
+  },
+  "i-Ns73cwK": {
+    "theme": "nativeAmerican",
+    "href": "/western-art-prints",
+    "frameIndex": 4
+  },
+  "i-6NQ6hQZ": {
+    "theme": "nativeAmerican",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 0
+  },
+  "i-dzbLJ9N": {
+    "theme": "nativeAmerican",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 2
+  },
+  "i-jWFcDHr": {
+    "theme": "nativeAmerican",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 3
+  },
+  "i-h679dhn": {
+    "theme": "nativeAmerican",
+    "href": "/American-Western-Art",
+    "frameIndex": 0
+  },
+  "i-7hD9CCh": {
+    "theme": "nativeAmerican",
+    "href": "/western-photos",
+    "frameIndex": 1
+  },
+  "i-rRdrQBg": {
+    "theme": "nativeAmerican",
+    "href": "/american-wild-west",
+    "frameIndex": 0
   },
   "i-mqQxwNn": {
     "theme": "western",
@@ -3147,9 +3207,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 1
   },
   "i-stm5tCK": {
-    "theme": "western",
+    "theme": "nativeAmerican",
     "href": "/vintage-western-art",
-    "frameIndex": 2
+    "frameIndex": 4
   },
   "i-k5zmxS5": {
     "theme": "western",
@@ -3237,9 +3297,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 3
   },
   "i-7vSccct": {
-    "theme": "western",
-    "href": "/Narrative-Western-Art",
-    "frameIndex": 4
+    "theme": "nativeAmerican",
+    "href": "/American-Western-Art",
+    "frameIndex": 0
   },
   "i-dc76hpJ": {
     "theme": "western",
@@ -3347,9 +3407,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 1
   },
   "i-tMGHpqv": {
-    "theme": "western",
-    "href": "/western-cowboy-art",
-    "frameIndex": 2
+    "theme": "nativeAmerican",
+    "href": "/Western-Fine-Art-Photography",
+    "frameIndex": 1
   },
   "i-qpF8JQN": {
     "theme": "western",
@@ -3402,9 +3462,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 4
   },
   "i-m3DqTjX": {
-    "theme": "western",
-    "href": "/western-art-prints",
-    "frameIndex": 0
+    "theme": "nativeAmerican",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 2
   },
   "i-GzcBLWP": {
     "theme": "western",
@@ -3437,9 +3497,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 3
   },
   "i-tfZTHXq": {
-    "theme": "western",
-    "href": "/Western-Cowboy-Photography",
-    "frameIndex": 4
+    "theme": "nativeAmerican",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 3
   },
   "i-5qMPjFM": {
     "theme": "western",
@@ -3462,9 +3522,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 0
   },
   "i-6vszqTK": {
-    "theme": "western",
-    "href": "/western-cowboy-art",
-    "frameIndex": 1
+    "theme": "nativeAmerican",
+    "href": "/western-art-prints",
+    "frameIndex": 4
   },
   "i-Dh8nT9S": {
     "theme": "western",
@@ -3477,9 +3537,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 3
   },
   "i-FJWqP6b": {
-    "theme": "western",
-    "href": "/Cowboy-Fine-Art-Photography",
-    "frameIndex": 4
+    "theme": "nativeAmerican",
+    "href": "/Western-Photography-Prints",
+    "frameIndex": 0
   },
   "i-rZpSGr2": {
     "theme": "western",
@@ -3492,9 +3552,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 1
   },
   "i-7zpT5Hs": {
-    "theme": "western",
-    "href": "/vintage-western-art",
-    "frameIndex": 2
+    "theme": "nativeAmerican",
+    "href": "/western-photos",
+    "frameIndex": 1
   },
   "i-Xm6WSP3": {
     "theme": "western",
@@ -3582,9 +3642,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 0
   },
   "i-KG7ZwXT": {
-    "theme": "western",
-    "href": "/Narrative-Western-Art",
-    "frameIndex": 1
+    "theme": "nativeAmerican",
+    "href": "/wild-west-art",
+    "frameIndex": 2
   },
   "i-BzhQxMz": {
     "theme": "western",
@@ -3592,8 +3652,8 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 2
   },
   "i-phBP9Mt": {
-    "theme": "western",
-    "href": "/Cowboy-Fine-Art-Photography",
+    "theme": "nativeAmerican",
+    "href": "/american-wild-west",
     "frameIndex": 3
   },
   "i-6rCCMf9": {
@@ -3602,9 +3662,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 4
   },
   "i-5xcvjQJ": {
-    "theme": "western",
-    "href": "/old-west-pictures",
-    "frameIndex": 0
+    "theme": "nativeAmerican",
+    "href": "/vintage-western-art",
+    "frameIndex": 4
   },
   "i-Q9ddntR": {
     "theme": "western",
@@ -3627,9 +3687,9 @@ export const chapterDoorwayAssignments = {
     "frameIndex": 1
   },
   "i-rR76nKr": {
-    "theme": "western",
-    "href": "/western-artwork",
-    "frameIndex": 2
+    "theme": "nativeAmerican",
+    "href": "/American-Western-Art",
+    "frameIndex": 0
   },
   "i-vPsFX8r": {
     "theme": "western",
@@ -5881,21 +5941,6 @@ export const chapterDoorwayAssignments = {
     "href": "/old-west-pictures",
     "frameIndex": 0
   },
-  "i-rRdrQBg": {
-    "theme": "nativeAmerican",
-    "href": "/american-wild-west",
-    "frameIndex": 0
-  },
-  "i-CGgQbpL": {
-    "theme": "nativeAmerican",
-    "href": "/Western-Black-and-White-Photography",
-    "frameIndex": 3
-  },
-  "i-gdmkLfh": {
-    "theme": "nativeAmerican",
-    "href": "/western-art-prints",
-    "frameIndex": 4
-  },
   "i-4Hz6D7k": {
     "theme": "nativeAmerican",
     "href": "/Western-Fine-Art-Photography",
@@ -5940,11 +5985,6 @@ export const chapterDoorwayAssignments = {
     "theme": "nativeAmerican",
     "href": "/wild-west-art",
     "frameIndex": 2
-  },
-  "i-RSJ5xX8": {
-    "theme": "nativeAmerican",
-    "href": "/american-wild-west",
-    "frameIndex": 3
   },
   "i-qLzRgbS": {
     "theme": "nativeAmerican",
@@ -6006,11 +6046,6 @@ export const chapterDoorwayAssignments = {
     "href": "/american-wild-west",
     "frameIndex": 2
   },
-  "i-4kjL5dN": {
-    "theme": "nativeAmerican",
-    "href": "/western-art-prints",
-    "frameIndex": 4
-  },
   "i-WkSzw97": {
     "theme": "nativeAmerican",
     "href": "/Western-Photography-Prints",
@@ -6025,11 +6060,6 @@ export const chapterDoorwayAssignments = {
     "theme": "nativeAmerican",
     "href": "/Western-Fine-Art-Photography",
     "frameIndex": 0
-  },
-  "i-ckkf2x2": {
-    "theme": "nativeAmerican",
-    "href": "/western-photos",
-    "frameIndex": 1
   },
   "i-JbWnV3V": {
     "theme": "nativeAmerican",
@@ -6061,11 +6091,6 @@ export const chapterDoorwayAssignments = {
     "href": "/vintage-western-art",
     "frameIndex": 4
   },
-  "i-h679dhn": {
-    "theme": "nativeAmerican",
-    "href": "/American-Western-Art",
-    "frameIndex": 0
-  },
   "i-QJXw3Sj": {
     "theme": "nativeAmerican",
     "href": "/Western-Fine-Art-Photography",
@@ -6076,11 +6101,6 @@ export const chapterDoorwayAssignments = {
     "href": "/Western-Photography-Art",
     "frameIndex": 2
   },
-  "i-jWFcDHr": {
-    "theme": "nativeAmerican",
-    "href": "/Western-Black-and-White-Photography",
-    "frameIndex": 3
-  },
   "i-qnRRJK2": {
     "theme": "nativeAmerican",
     "href": "/western-art-prints",
@@ -6090,11 +6110,6 @@ export const chapterDoorwayAssignments = {
     "theme": "nativeAmerican",
     "href": "/Western-Photography-Prints",
     "frameIndex": 0
-  },
-  "i-7hD9CCh": {
-    "theme": "nativeAmerican",
-    "href": "/western-photos",
-    "frameIndex": 1
   },
   "i-wWNfZsT": {
     "theme": "nativeAmerican",
@@ -6131,16 +6146,6 @@ export const chapterDoorwayAssignments = {
     "href": "/Western-Black-and-White-Photography",
     "frameIndex": 3
   },
-  "i-Ns73cwK": {
-    "theme": "nativeAmerican",
-    "href": "/western-art-prints",
-    "frameIndex": 4
-  },
-  "i-6NQ6hQZ": {
-    "theme": "nativeAmerican",
-    "href": "/Western-Photography-Prints",
-    "frameIndex": 0
-  },
   "i-QNdCxKN": {
     "theme": "nativeAmerican",
     "href": "/western-photos",
@@ -6170,11 +6175,6 @@ export const chapterDoorwayAssignments = {
     "theme": "nativeAmerican",
     "href": "/Western-Fine-Art-Photography",
     "frameIndex": 1
-  },
-  "i-dzbLJ9N": {
-    "theme": "nativeAmerican",
-    "href": "/Western-Photography-Art",
-    "frameIndex": 2
   },
   "i-wBqCvQv": {
     "theme": "nativeAmerican",
@@ -16739,7 +16739,7 @@ export const chapterDoorwayAssignments = {
 };
 
 export const chapterDoorwayCursors = {
-  "nativeAmerican": 84,
+  "nativeAmerican": 111,
   "western": 1162,
   "civilWar": 92,
   "wwii": 729,
@@ -16751,11 +16751,11 @@ export const chapterDoorwayCursors = {
 };
 
 export const chapterDoorwayAssignmentMeta = {
-  "generatedAt": "2026-12-08T17:00:08.889Z",
+  "generatedAt": "2026-12-11T02:33:02.907Z",
   "assignedCount": 3347,
   "themeCounts": {
-    "nativeAmerican": 82,
-    "western": 1066,
+    "nativeAmerican": 109,
+    "western": 1039,
     "civilWar": 92,
     "wwii": 726,
     "roaring20s": 48,

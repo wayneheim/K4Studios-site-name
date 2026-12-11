@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import GalleryHeader from "@/components/Gallery-LandingHeader.jsx";
-import GalleryInfo from "@/components/GalleryInfo.jsx";
+import GalleryInfo, { pickGalleryIntroImages } from "@/components/GalleryInfo.jsx";
 import ChapterViewer from "@/components/Chapter-Transportation-Cars.jsx";
 import Footer from "@/components/Footer.astro";
 import ImageDetailsWidget from "@/components/ImageDetailsWidget.jsx";
@@ -190,7 +190,7 @@ let sisterLink = sitemapMatches.find(m => m.a.includes(currentImageId))?.b || nu
         {usedEntranceData.subtitle && (
           <h2 class="gallery-landing-subtitle">{fixMojibake(usedEntranceData.subtitle)}</h2>
         )}
-        <GalleryInfo client:only="react" entranceData={{
+        <GalleryInfo introImages={pickGalleryIntroImages(allImages)} client:only="react" entranceData={{
           ...usedEntranceData,
           title: fixMojibake(usedEntranceData.title),
           subtitle: fixMojibake(usedEntranceData.subtitle),

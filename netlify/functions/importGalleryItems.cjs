@@ -323,6 +323,7 @@ exports.handler = async (event) => {
         total: finalArr.length,
         galleryData: savedRecords,
         graduation: tracking.graduation,
+        imageImports: tracking.imageImports || 0,
       }),
     };
   } catch (err) {

@@ -3,14 +3,53 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import ts from 'typescript';
 
-async function handler() {
+async function handler(collectionRoutes = {}) {
   const source=fs.readFileSync('netlify/edge-functions/smart-404-edge.ts','utf8')
-    .replace(/^import collectionViews.*$/m,'const collectionViews = {routes:{}};')
+    .replace(/^import builtImageIdMap.*$/m,"const builtImageIdMap = {'i-N3S92fb':['/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White']};")
+    .replace(/^import collectionViews.*$/m,'const collectionViews = ' + JSON.stringify({routes: collectionRoutes}) + ';')
     .replace(/^import expeditionPages.*$/m,"const expeditionPages = {'fiddlers-green-2026':5};")
+    .replace(/^import merchantRouting.*$/m,'const merchantRouting = {archive:[], groups:{}};')
+    .replace(/^import \{legacyMerchantTarget\}.*$/m,'const legacyMerchantTarget = () => null;')
     .replace(/^import expeditionRegistry.*$/m,'const expeditionRegistry = [];');
   const {outputText}=ts.transpileModule(source,{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ESNext}});
   return (await import('data:text/javascript;base64,'+Buffer.from(outputText).toString('base64'))).default;
 }
+
+test('retired Narrative Chase query clears to existing collection HTML', async () => {
+  const route = '/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all';
+  const run = await handler({[route]: {themes: ['dust-thunder']}});
+  const result = await run(new Request('https://www.k4studios.com' + route + '?theme=the-chase'), {
+    next: () => {throw Error('The retired selection must resolve to the saved collection');},
+  });
+  assert.ok(result instanceof URL);
+  assert.equal(result.pathname, route);
+  assert.equal(result.searchParams.has('theme'), false);
+});
+
+test('chapter routes forward saved pages and redirect moved artwork without fetching the image map', async () => {
+  const run = await handler();
+  const origin = 'https://www.k4studios.com';
+  const chapter = '/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/i-N3S92fb';
+  const originalFetch = globalThis.fetch;
+  const fetches = [];
+  globalThis.fetch = async (url) => {
+    fetches.push(String(url));
+    throw new Error('Artwork routing must use the build map');
+  };
+  try {
+    let forwards = 0;
+    const context = { next: async () => { forwards++; return new Response('Saved chapter'); } };
+    const saved = await run(new Request(origin + chapter), context);
+    assert.equal(await saved.text(), 'Saved chapter');
+    const moved = await run(new Request(origin + '/Galleries/Old/Location/i-N3S92fb?theme=example'), context);
+    assert.equal(moved.status, 301);
+    assert.equal(moved.headers.get('location'), origin + chapter + '?theme=example');
+    assert.equal(forwards, 1);
+    assert.deepEqual(fetches, []);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
 
 test('staging redirects preserve the full path and query before reading any live data',async()=>{
   const run=await handler();

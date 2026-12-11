@@ -162,6 +162,7 @@ const heroImageId = candidatePool[0]?.id || null;
           style={`animation-delay: ${delay}ms`}
           data-image-id={img.id}
           data-preview-click
+          data-viewer-src={getSemanticImageUrl(img, { galleryPath: resolvedBaseUrl }, 'l')}
         >
           <img
             src={getSemanticImageUrl(img, { galleryPath: resolvedBaseUrl }, 's')}
@@ -175,12 +176,18 @@ const heroImageId = candidatePool[0]?.id || null;
 </section>
 
 <script>
-  import { getProxySrc as getSharedProxySrc } from '../utils/imageProxyCore.js';
+  import { warmImage } from '../utils/warmImage';
   const analyticsEndpoint = 'https://edge.k4studios.com/__k4e';
   const pixelEndpoint = 'https://edge.k4studios.com/_state';
 
   // Track preview strip clicks
-  document.querySelectorAll('[data-preview-click]').forEach(link => {
+  document.querySelectorAll<HTMLAnchorElement>('[data-preview-click]').forEach(link => {
+    const warmViewer = () => {
+      const { imageId, viewerSrc } = link.dataset;
+      if (imageId && viewerSrc) warmImage(imageId, 'l', viewerSrc);
+    };
+    link.addEventListener('pointerenter', warmViewer);
+    link.addEventListener('focus', warmViewer);
     link.addEventListener('click', () => {
       const w = window as any;
 
@@ -284,26 +291,6 @@ const heroImageId = candidatePool[0]?.id || null;
     });
   });
 
-  // Warm preview strip images (s for display, l for click-through)
-  (() => {
-    const stripImgs = document.querySelectorAll('.gallery-strip img');
-    if (!stripImgs.length) return;
-    
-    // Fire-and-forget warming via Image() preload
-    const warmImage = (id, size) => {
-      const img = new Image();
-      img.src = getSharedProxySrc(id, size);
-    };
-    
-    stripImgs.forEach(img => {
-      const src = img.getAttribute('src');
-      const match = src?.match(/\/img\/(i-[^/]+)/);
-      if (match) {
-        warmImage(match[1], 's'); // Display size
-        warmImage(match[1], 'l'); // Click-through size
-      }
-    });
-  })();
 </script>
 
 <style>

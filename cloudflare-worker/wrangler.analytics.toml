@@ -1,6 +1,7 @@
 name = "k4-analytics"
 main = "src/analytics/worker.js"
 compatibility_date = "2024-01-01"
+keep_vars = true
 
 # Worker route configuration
 # If your Wrangler API token has permission to manage routes for the zone,
@@ -26,6 +27,7 @@ routes = [
 
 [vars]
 CHECKOUT_ALERTS_ENABLED = "true"
+IMAGE_NATIVE_WAF_SYNC = "true"
 
 [[services]]
 binding = "K4_COMMERCE"
@@ -44,3 +46,7 @@ port = 8788
 [[r2_buckets]]
 binding = "IMAGE_REGISTRY"
 bucket_name = "k4-images"
+
+[[r2_buckets]]
+binding = "IMAGE_PUBLIC_DISPLAY"
+bucket_name = "k4-public-display"

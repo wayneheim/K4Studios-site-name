@@ -1,0 +1,291 @@
+K4 STUDIOS: STEADY-STATE IMAGE DELIVERY AND DIAGNOSTIC RETENTION
+December 9, 2026. Architectural reassessment and forensic investigation only.
+
+DECISION
+
+Yes. Prepared-before-publication eliminates migration-driven ready-versus-unready
+selection from normal permanent-collection delivery. Recommend one delivery path
+for the approved public derivative families, no per-image readiness routing, no
+routine registry reads, and no visitor-driven acquisition for published artwork.
+
+This supersedes the migration-era routing discussion in the earlier assessment.
+The earlier 63-image gap has been repaired. Image Manager reports 3,538/3,538 ready,
+including 3,491 non-Engrained images. This is the operational readiness baseline;
+the repair did not re-download and re-hash every pre-existing catalog object.
+
+WHAT IS NO LONGER NEEDED IN STEADY STATE
+
+* Checking readiness to decide where each visitor's image request should go.
+* Per-image Worker route exceptions separating migrated and unmigrated images.
+* A registry lookup to discover a finished derivative on every request.
+* Public image GETs, browser visibility or an ordinary CDN miss starting acquisition.
+* Catalog freshness stamps, change manifests or a browser Service Worker for v1.
+
+The registry remains useful for publishing, inventory, validation, incident repair
+and revisions. Removing it from delivery is not deleting it or its protections.
+Normal CDN cache misses are ordinary delivery: fetch the prepared public R2 object.
+Missing R2 objects are incidents: repair the publication, rather than silently
+switching back to an ongoing-migration architecture.
+
+TARGET REQUEST FLOW
+
+  Public permanent image URL, unchanged
+       |
+       +-- fresh browser HTTP cache --> display; no network
+       |
+       +-- native Cloudflare CDN hit --> display; no image Worker or D1 lookup
+       |
+       +-- CDN miss --> prepared public R2 derivative --> CDN --> browser
+                       no image Worker or D1 lookup
+
+  Missing/corrupt prepared derivative
+       -> bounded incident signal / owner report / publication verification failure
+       -> authenticated management repair
+       -> restore or prepare -> verify -> targeted publication/purge -> verify
+
+  Expeditions -> existing live SmugMug delivery and refresh path, unchanged
+
+This is a target, not the current live topology. Current /img/* routes still run
+k4-image-proxy, and k4-images remains private. A header saying HIT does not prove
+Worker bypass. A future pilot must demonstrate it using provider request counts.
+
+REMAINING DELIVERY ENGINEERING
+
+Prepared catalog images do not automatically mean that their current private R2
+keys match every public URL. Existing objects use checksum/profile/source-filename
+keys. Public URLs also include semantic filenames, compact size forms, legacy JPEG
+forms and the existing delivery query namespace. These are addressing/compatibility
+issues, not readiness-selection issues.
+
+Resolve this once during publication. Prefer a stable public-delivery namespace
+whose object keys match the existing public paths, or a few URL-pattern-based
+native rewrites into stable ImageKey/size/format keys. A pattern rewrite is not a
+per-image route exception. Do not reintroduce a per-request lookup from public URL
+to a private revisioned key. Keep immutable internal generations as the source for
+publishing mutable, stable public objects.
+
+Cloud Connector is documented on Free website plans and supports R2 custom-domain
+origins in the same zone. It does not authenticate private R2 objects and does not
+itself set all rewrite/cache behavior. A separate public-display-only origin is
+required; do not expose the mixed k4-images management/registry bucket. The old
+broad image Worker route must not catch the new path. The Netlify /img fallback
+rewrite must not accidentally send intended direct requests to workers.dev.
+
+Cloud Connector/native mapping feasibility is promising, not yet demonstrated for
+all current aliases and policy headers. If Free-plan rewrite capabilities prove
+insufficient, materializing the exact published alias keys is an alternative to
+using per-image routing. Compare measured storage/operation costs before choosing.
+
+Current prepared S/M/L are WebP; legacy public JPEG URLs can still resolve through
+SmugMug in today's Worker. Full zero-Worker delivery must also preserve those URLs
+and formats, or separately approve a change to that contract. Prepare any required
+compatibility JPEGs during publishing; do not substitute a larger/restricted file
+or silently change a force-JPEG response into WebP. Inventory public aliases and
+formats before cutting over. Readiness for current formats is not proof that every
+historical URL representation has been materialized as a native-delivery object.
+
+This remaining one-time publication work does not justify normal ready/unready
+routing. Do it before broad cutover; maintain the existing delivery until validated.
+
+Retain public URL/SEO identity, MIME types, size policy, noai/noimageai and indexing
+headers. Keep originals, registry/control records, fulfillment assets and restricted
+large variants private. Security rules required on the old Worker must either be
+preserved outside it or explicitly reviewed; do not silently remove protections.
+
+GRADUATION, REPLACEMENTS AND REPAIR
+
+Graduation must become an admission rule: required derivatives AND public-delivery
+keys are generated, validated and available before permanent artwork is published.
+Failure leaves the artwork pending with a visible reason. This changes preparation
+sequencing, not edition policy. No second manual website-publish step is proposed
+for replacing an existing artwork. Existing gallery-content publishing may still
+be needed when adding artwork membership to a static page.
+
+Replacement workflow:
+  detect through existing owner scan/refresh
+  -> prepare an isolated generation
+  -> verify required sizes/formats/hashes/policy
+  -> promote the public delivery objects
+  -> purge only that ImageKey's affected variants/aliases
+  -> verify public delivery and complete the management operation.
+
+An unchanged scan performs no invalidation. Adding one artwork does not invalidate
+the other 515. Caption/design/pricing changes do not invalidate image caches.
+Keep SmugMug source/archive checks in management operations, not normal delivery.
+
+The current publisher updates source metadata before all replacement assets are
+ready. The steady-state publisher must distinguish detected/pending and published
+generations, retaining ordinary last-known-good delivery during preparation.
+Multiple stable R2 object writes are not a multi-object atomic transaction: specify
+a completion journal, concurrency checks, rollback/resume and the acceptable
+promotion window. A rollback of artistic content uses a new published generation.
+
+An unexpected missing permanent derivative no longer needs an acquisition fallback
+that runs for every visitor. Restore its stable public object from a verified
+internal generation, or prepare it through the authenticated repair operation.
+Do not let arbitrary visitor errors create unlimited conversion jobs. Native
+CDN error reporting must not reintroduce a Worker in front of every successful
+request. Verify error-cache policy so repaired objects are not hidden by a cached
+404; any public short/error TTL exception must be approved before implementation.
+
+FRESHNESS AND RESOURCE EFFECT
+
+Adjustable 24-hour browser caching remains the ordinary-replacement baseline.
+Use ordinary validators and keep CDN/browser Age and Date behavior correct; do not
+accidentally add separate 24-hour windows or inherit an old internal byte-cache Age
+as a newly validated publication. Targeted edge purges cannot erase browser copies.
+Urgent watermark/access changes still need their separate policy. Already retained
+bytes cannot be recalled. No browser stamp or Service Worker is needed merely to
+meet the accepted ordinary 24-hour window.
+
+Expected per-image request costs under the target:
+  browser hit: zero image-network requests, zero Worker/D1/R2 operations;
+  native CDN hit: image-network traffic, zero image Worker/D1/R2-origin operations;
+  native CDN miss: R2 read and image transfer, zero image Worker/D1 operations;
+  repair/replacement: bounded management work when something changes.
+
+Measured verified-ledger S/M/L payload total: 346,800,218 bytes for 3,538 images.
+One additional S/M/L delivery projection is approximately 0.347 GB of payload.
+This excludes extra alias copies, compatibility JPEGs, metadata and retained
+generations. It is not a complete storage forecast. Existing account storage was
+about 2.45 GB at repair preflight. Check actual projected totals before approval.
+
+The prior image Worker average was 21,455 requests/day. That is an upper-bound
+historical opportunity, not a forecast that all such requests disappear: endpoints,
+bad URLs and excluded variants remain to be classified. Browser-cache savings and
+CDN bypass savings overlap and must not be double-counted. Visitor analytics remain
+separate; V3 image-view counts use chapter_view, not raw image-byte fetch counts.
+Validate event/session continuity during a pilot. Do not instrument every CDN hit
+with a replacement Worker solely to recreate diagnostic traffic.
+
+DECEMBER 5 DELETIONS: TRIGGER NOW ESTABLISHED
+
+The project session record resolves the previously unknown cause:
+
+05:00:10 UTC (12:00 a.m. Eastern): Wayne reported
+  Update failed: {"error":"D1_ERROR: Exceeded maximum DB size"}
+05:01:14: investigation reported database size 499,998,720 bytes, near the
+  Free per-database limit of 500 MB.
+05:02–05:03: the assistant exported and verified all 153,905 diagnostic rows and
+  identified 135,161 rows older than October 21 as a proposed cleanup scope.
+05:03:36: explicit approval requested before live deletion.
+05:04:15: Wayne replied "lapproved" to that request.
+05:04:52 and 05:06:31: the assistant issued bounded remote Wrangler SQL deletes.
+  Existing provider metadata corroborates six chunks totaling 50,000 row writes.
+05:07:07: the assistant reported V3 updates caught up, roughly 19.3 MB recovered,
+  and deliberately stopped with 85,161 candidate rows left to preserve write budget.
+
+Thus this was user-approved Codex maintenance in response to DATABASE STORAGE
+exhaustion. It was not automatic Cloudflare eviction, normal visitor activity, or
+a demonstrated scheduled-retention task. The commands were ad hoc, explaining why
+they were absent from committed Worker source. Historical backup verification is
+recorded in the session; current availability of the backup file was not rechecked.
+
+D1 Free allows 5 GB aggregate account storage but only 500 MB per database. The
+incident concerned that smaller per-database cap, not proof that daily writes or
+total account storage had been exhausted. Deleting rows itself consumes writes.
+No additional database records were deleted during this investigation.
+
+Evidence: d1-diagnostic-deletion-review-2026-12-09.json includes the filtered causal
+timeline, command call identifiers and the source project-session path. Earlier
+metrics-only attribution is superseded by this evidence.
+
+FUTURE DIAGNOSTIC RETENTION WITHOUT LARGE SPIKES
+
+1. Separate operational diagnostics from visitor, commerce and V3 analytics.
+   The current repository contains diagnostic-table creation/insertion but no
+   application reader found by this review. Keep useful incident access, but do
+   not treat indefinite diagnostic history as essential customer analytics.
+
+2. Reduce future diagnostic ingestion deliberately. In the target delivery path,
+   routine image requests no longer run the image Worker that writes these logs.
+   Use native CDN/provider diagnostics and bounded management checks where suitable.
+   Confirm provider availability/retention before relying on a particular log feed.
+   Do not reduce chapter/session/commerce tracking to make room for diagnostics.
+
+3. If D1 diagnostics are still needed, retain a short approved query window and
+   prune incrementally using the existing created_at index and stable ID batches.
+   Establish daily metered-row budgets, not just number-of-statements budgets.
+   Example proposal: no more than 2,000 cleanup row writes/day, in small chunks
+   with conservative index-amplification reservations and actual D1 meta checks.
+   At the historical one-write-per-deleted-row observation, 50,000 rows would take
+   at least 25 days at that cap; amplification or less headroom makes it longer.
+   Smaller batches spread cost; they do not eliminate deletion cost.
+
+   Sustainable cleanup must outpace ingestion and preserve enough storage margin.
+   Estimate growth across ALL tables; deleting diagnostics alone will not bound
+   raw/canonical analytics growth. Alert below the database cap, not at failure.
+   Candidate review thresholds are 80% and 90%, not approved new monitoring jobs.
+   No full historical count/scans or index drops on every cleanup run. No table
+   drop/recreation as a supposed free substitute. Choose retention lengths with
+   the owner before deleting more history.
+
+4. For diagnostics not requiring SQL, evaluate bounded PRIVATE R2 incident/day
+   objects with native lifecycle expiration. This avoids D1 per-row insert/delete
+   work for those future logs. It does not remove D1 cost for the old backlog.
+   R2 writes, storage, buffering and inspection have their own costs. Lifecycle
+   expiration is asynchronous (typically within 24 hours of expiry), not an exact
+   deletion deadline. Do not expose diagnostics in the public image bucket.
+   Prefer existing manager/incident operations; do not create a new request for
+   every CDN hit or depend on volatile isolate buffers for durable records.
+
+5. A modest paid plan remains an explicit alternative to emergency maintenance.
+   Workers Paid starts at $5/month; D1's per-database cap becomes 10 GB. It buys
+   storage headroom but does not make retention or arbitrary deletes free. The
+   confirmed planning baseline remains Free; no upgrade is requested or made.
+
+RETENTION IMPACT STATEMENT — PROPOSAL ONLY
+
+No recurring job was created. If an automatic cleanup is later approved:
+  Cloudflare: one private scheduled maintenance invocation every 24 hours:
+    24 hours / 24-hour interval = 1 execution/day before retries.
+    No retries by default; bounded resumable work on the next run.
+    Up to the approved D1 cleanup-write budget plus separately capped reads;
+    account for bookkeeping/index writes in that same budget.
+  Netlify: 0 new browsing calls, 0 transaction calls, 0 scheduled calls/day.
+  Public routes: no new endpoint or public loader.
+  Cache: private maintenance, no public cached response.
+  Why dynamic: expiry and database occupancy change over time; a build-time file
+    cannot remove expired rows. Manual bounded maintenance is the no-schedule
+    alternative and should be compared before approving automation.
+  Freshness: this changes diagnostic retention only, not image freshness or prices.
+  Failure: stop within budget, preserve remaining records, record the outcome;
+    never continue deleting just because an hourly/daily timer fired.
+
+Do not attach an unbounded cleanup loop to the existing one-minute image publisher
+trigger. A per-minute job would be 60 x 24 = 1,440 executions/day, not one/day.
+Any new schedule, archive policy, retention deletion, schema change or infrastructure
+must receive its own concrete approval. This investigation authorizes none of them.
+
+RECOMMENDED NEXT REVIEW
+
+Approve no production changes based solely on this reassessment. Review a bounded
+native-delivery pilot plan: dedicated public derivative scope, complete URL/format
+inventory, stable object publication, response-policy preservation, same-URL repair,
+and a whole-scope cutover/rollback. No per-image migration routing should be part
+of the target. Keep the local development cache work independent.
+
+In parallel, choose diagnostic retention and a maintenance budget after confirming
+current storage/growth. Preserve the remaining historical records until separately
+approved. The December 5 cause is resolved; no audit-log access expansion or new
+credentials are necessary to establish it.
+
+SOURCES (CURRENT DOCUMENTATION CHECKED DECEMBER 9)
+
+https://developers.cloudflare.com/rules/cloud-connector/
+https://developers.cloudflare.com/rules/cloud-connector/providers/
+https://developers.cloudflare.com/rules/transform/url-rewrite/
+https://developers.cloudflare.com/workers/cache/#pricing
+https://developers.cloudflare.com/r2/buckets/object-lifecycles/
+https://developers.cloudflare.com/r2/pricing/
+https://developers.cloudflare.com/d1/platform/limits/
+https://developers.cloudflare.com/d1/platform/pricing/
+https://developers.cloudflare.com/workers/platform/pricing/
+
+Local evidence: r2-missing-image-repair-2026-12-09.json;
+cloudflare-delivery-routing-review-2026-12-09.json;
+cloudflare-d1-attribution-2026-12-09.json;
+d1-diagnostic-deletion-review-2026-12-09.json.
+
+No production code, routes, bucket access, cache policy, schedules or records were
+changed for this reassessment. No build, deploy, acquisition or deletion occurred.

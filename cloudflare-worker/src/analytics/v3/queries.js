@@ -77,6 +77,7 @@ export async function getV3CoreSummary(env, { windowKey = 'today', now = new Dat
         FROM analytics_v3_daily_dimensions
         WHERE day BETWEEN ? AND ? AND dimension IN (
           'page','action','action_group','image_geo_views','expedition_action','wall_preview_size',
+          'collection_action','collection_theme','collection_series','collection_gallery',
           'merchant_inspection_session','merchant_inspection_action',
           'merchant_inspection_product','merchant_inspection_location'
         )
@@ -293,6 +294,10 @@ export async function getV3CoreSummary(env, { windowKey = 'today', now = new Dat
       ...row, imageViews: imageViewGeoCounts.get(row.label) || 0
     })),
     wallPreviews: top('wall_preview_size', 32),
+    collectionFilters: {
+      actions: top('collection_action', 12), themes: top('collection_theme', 25),
+      series: top('collection_series', 6), galleries: top('collection_gallery', 25),
+    },
     expeditionActions: top('expedition_action', 30),
     actionGroups: top('action_group', 10),
     actions: top('action', 25).filter((row) => !['Order clicked — SmugMug', 'Order clicked — email'].includes(row.label)),

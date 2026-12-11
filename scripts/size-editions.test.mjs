@@ -89,8 +89,8 @@ function database() {
   sqlite.exec(fs.readFileSync(new URL('../cloudflare-commerce/migrations/0003_edition_inventory.sql', import.meta.url), 'utf8'));
   return {
     sqlite,
-    prepare(sql) { return { values: [], bind(...values) { this.values = values; return this; }, async first() { return sqlite.prepare(sql).get(...this.values) || null; }, async all() { return { results: sqlite.prepare(sql).all(...this.values) }; }, async run() { return sqlite.prepare(sql).run(...this.values); } }; },
-    async batch(statements) { sqlite.exec('BEGIN'); try { const results = []; for (const statement of statements) results.push(await statement.run()); sqlite.exec('COMMIT'); return results; } catch (error) { sqlite.exec('ROLLBACK'); throw error; } },
+    prepare(sql) { return { values: [], bind(...values) { this.values = values; return this; }, async first() { return sqlite.prepare(sql).get(...this.values) || null; }, async all() { return { results: sqlite.prepare(sql).all(...this.values) }; }, run() { return sqlite.prepare(sql).run(...this.values); } }; },
+    async batch(statements) { sqlite.exec('BEGIN'); try { const results = statements.map(statement => statement.run()); sqlite.exec('COMMIT'); return results; } catch (error) { sqlite.exec('ROLLBACK'); throw error; } },
   };
 }
 
@@ -129,6 +129,34 @@ test('legacy shared sales block an unsafe switch to new size keys', async () => 
     await commitEditionReservations(db, 'legacy');
     await assert.rejects(reserve(db, 'new', [{ ...legacy, inventoryKey: 'series:s-test:legend:legend-40x60-cotton-rag', editionLimit: 5 }]), /reconciled by size/);
   } finally { db.sqlite.close(); }
+});
+
+test('overlapping edition replays preserve another order’s hold', async () => {
+  for (const [transition, finalStatus, sold] of [
+    [commitEditionReservations, 'sold', 1],
+    [releaseEditionReservations, 'released', 0],
+  ]) {
+    const db = database();
+    try {
+      const inventoryKey = 'series:s-test:legend:legend-40x60-cotton-rag';
+      const item = { imageId: 'i-test', seriesKey: 'legend', inventoryKey, editionLimit: 5, editionBaselineSold: 3, quantity: 1 };
+      await reserve(db, 'first', [item]);
+      await reserve(db, 'second', [item]);
+
+      // Both requests read the first reservation before either batch runs.
+      await Promise.all([transition(db, 'first'), transition(db, 'first')]);
+
+      const pool = db.sqlite.prepare('SELECT checkout_sold, reserved_quantity FROM edition_inventory').get();
+      assert.equal(pool.checkout_sold, sold);
+      assert.equal(pool.reserved_quantity, 1);
+      const allocations = db.sqlite.prepare('SELECT status FROM edition_allocations ORDER BY order_id').all();
+      assert.deepEqual(allocations.map(row => row.status), [finalStatus, 'reserved']);
+      await commitEditionReservations(db, 'second');
+      assert.equal(db.sqlite.prepare('SELECT checkout_sold FROM edition_inventory').get().checkout_sold, sold + 1);
+    } finally {
+      db.sqlite.close();
+    }
+  }
 });
 
 async function verifier({ proofs = {}, excluded = [], sold = {}, chronicleExcluded = [], chronicle = {} } = {}) {

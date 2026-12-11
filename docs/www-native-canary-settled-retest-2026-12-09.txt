@@ -1,0 +1,101 @@
+WWW CANARY: SETTLED RETEST PROPOSAL
+December 9, 2026. PREPARED ONLY; no new test or rule mutation authorized/performed.
+
+OBSERVED, NOT INFERRED
+The final synchronized attempt observed its known Worker control, created exact
+no-script route 1dce330a39ea48409c735a8369bde907 at 02:54:40.242 UTC and read the
+new route at 02:54:40.706. The target GET began at 02:54:40.711, only 469 ms after
+the create operation began. It returned correct image bytes but the old Worker
+policy (max-age=0), Worker headers and a provider-traced Worker invocation.
+The harness stopped and deleted that same exclusion by 02:54:41.669. The native
+window measured from API detection to restoration was 963 ms.
+Rollback HEAD began at 02:54:42.192, only 523 ms after the API restoration record,
+and returned native R2 headers/ETag with max-age=86400. Its lack of a Worker
+invocation was not traced, so this is suggestive of delayed routing propagation,
+not an accepted bypass proof. Later explicit GET/HEAD checks both confirmed the
+old Worker policy and Worker headers again; all eight original routes matched.
+No full native cold/warm, browser, protocol or guard comparison was completed.
+
+FULL RESTORATION
+Wayne/operator confirms saved original rule 2 bytes restored; original five WAF
+rules match saved backup, ruleset v59. Only original isolated pilot protection
+transform and Connector remain. Cache rules are back to the original five.
+The four temporary www Connector/cache/header rules are removed. The production
+zone is restored to its pre-canary configuration. Hank's WAF/rules permission
+remains unavailable, so those rule-level read-backs are operator verified.
+Original route restoration and actual GET/HEAD Worker delivery are independently
+verified by Hank. Provider sessions deleted; no test harness is left running.
+
+EXACT PROPOSED TIMING CHANGE
+Reuse the SAME one image, bucket, protected display bytes, guard and exact
+no-script exclusion. No new bucket, service, Worker or routing architecture.
+1. Operator restages the already-reviewed exact guard/header/cache/Connector
+   configuration. Preserve exact current live source bytes for later restoration.
+2. Take one before-timing GET pair, fresh connection then reused connection;
+   preserve actual cache state. Do not manufacture a cold private-body baseline.
+3. Open a unique filtered provider trace and observe its known control BEFORE
+   creating the exclusion. No observed control -> no route change.
+4. Harness creates the same exact no-script exclusion and waits 30 seconds
+   BEFORE its first target image probe. This finite settling delay is a proposed
+   conservative margin over the sub-second race, not a guaranteed provider SLA.
+5. Run one bounded set of native timing, byte/protocol/browser and guard checks.
+   Stop on the first failure; no polling with repeated image requests or retry.
+6. Observe the ending Worker control and capture complete filtered trace evidence.
+   Trace remains <=2 minutes; entire route window remains <=10 minutes.
+7. Delete the exact exclusion FIRST in finally, on success or failure. Verify
+   control-plane original routes, terminate/delete trace, then wait 30 seconds
+   BEFORE actual GET/HEAD rollback checks. Record API restoration and serving-edge
+   restoration as separate milestones; do not conflate their timing.
+8. Operator restores exact original rule 2 bytes and removes the same four
+   temporary www Connector/cache/header rules, with full read-back verification.
+
+EXACT REQUEST CEILING REQUEST
+16 image requests already used. The previous approved ceiling was 23, with seven
+unspent; none of the earlier usage is reset or erased.
+One settled retest reserves at most 15 additional public image requests:
+  2 before-timing GETs (fresh connection, repeat connection)
+  2 Worker controls (before/after)
+  2 native timing GETs (actual cold/warm cache status recorded)
+  1 bare-path HEAD
+  1 existing query-bearing conditional GET
+  3 worst-case browser image visits (first exact-byte hash + decoded dimensions;
+    following visits must be cached, no Playwright request routing)
+  2 invalid suffix/method guard probes
+  2 post-settle rollback GET/HEAD checks
+Total = 2+2+2+1+1+3+2+2 = 15 additional maximum.
+Requested cumulative ceiling: 16 + 15 = 31, eight above the previous ceiling23.
+Browser cache hits reduce actual wire requests; unused reservations are not spent
+on more probes. One attempt only; no automatic additional attempts.
+
+FUNCTION IMPACT STATEMENT / DELTA
+Same existing www single-image pathname, query forms and suffix containment.
+No public HTML/data route, SSR, new function, acquisition, transformation,
+database schema/write/deletion, recurring monitoring or schedule. Prepared R2
+image bytes are CDN/object delivery; no request-time rendering is needed.
+Success Cache-Control: public, max-age=86400, must-revalidate; edge <=24h, no stale
+extension. The approved error-only no-store policy and edge error bypass remain
+unchanged. Ordinary replacements retain <=24h browser staleness after publication
+and purge; previously downloaded bytes cannot be recalled for urgent corrections.
+Cloudflare: deliberate existing Worker calls = 2 baseline + 2 controls + 2 rollback
+= 6. Native/guard traffic targets zero image Worker invocations. Worst case all15
+controlled requests reach a Worker if routing fails; stop early. Cold native CDN
+requests may read R2, hits/browser reuse avoid R2 reads. Finite control-plane
+trace/route calls and bounded protection snapshot reads are accounted separately.
+Real visitor requests for this one alias during the <=10-minute route window
+target zero image Worker calls once native routing has propagated; unrelated
+traffic unchanged. Measure actual, do not infer from whole-site traffic.
+Netlify: zero new browsing/transaction/scheduled function invocations/day. Existing
+SSR/admin/cart-quote serving unchanged; no site build or serving deployment.
+The 30-second waits are local, finite test steps; no timer service or cron exists.
+Alternative: leave original delivery unchanged. That is the current restored
+state, but cannot establish native delivery at the existing www URL.
+
+PASS / NEXT ACTION
+Require exact image integrity, indexing/protection/cache policy, HEAD/304,
+browser reuse, guarded invalid requests, both traced controls with zero canary
+Worker events, no sampling/trace gaps, and independently verified rollback.
+Before/after latency must report actual cache states and TTFB/total; no cold R2
+baseline claim when old Worker reports HIT. One pair is directional, not p95.
+Only after success proceed directly to permanent alias inventory/preparation and
+a rollback-ready shared-namespace production cutover plan. Do not retain the
+single-image exclusion as permanent architecture. No broader cutover is approved.

@@ -41,6 +41,16 @@ export const galleryDoorwayAssignments = {
     "href": "/Western-Fine-Art-Photography",
     "frameIndex": 1
   },
+  "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color": {
+    "theme": "nativeAmerican",
+    "href": "/Western-Photography-Art",
+    "frameIndex": 2
+  },
+  "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White": {
+    "theme": "nativeAmerican",
+    "href": "/Western-Black-and-White-Photography",
+    "frameIndex": 3
+  },
   "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color": {
     "theme": "roaring20s",
     "href": "/historical-fine-art-photography-collection",
@@ -254,7 +264,7 @@ export const galleryDoorwayAssignments = {
 };
 
 export const galleryDoorwayCursors = {
-  "nativeAmerican": 2,
+  "nativeAmerican": 4,
   "western": 4,
   "civilWar": 2,
   "wwii": 6,
@@ -266,10 +276,10 @@ export const galleryDoorwayCursors = {
 };
 
 export const galleryDoorwayAssignmentMeta = {
-  "generatedAt": "2026-12-08T17:00:08.978Z",
-  "assignedCount": 50,
+  "generatedAt": "2026-12-11T02:33:03.007Z",
+  "assignedCount": 52,
   "themeCounts": {
-    "nativeAmerican": 2,
+    "nativeAmerican": 4,
     "western": 4,
     "civilWar": 2,
     "wwii": 6,

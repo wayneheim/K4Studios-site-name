@@ -22,8 +22,7 @@ export default {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all.astro",
       "themes": [
         "cowboys-horses-b-w",
-        "cowboys-with-horses",
-        "sketches-of-legends"
+        "cowboys-with-horses"
       ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all": {
@@ -36,7 +35,6 @@ export default {
         "hardship-sorrow",
         "law-outlaws",
         "love-goodbye",
-        "na-narrative-color-images",
         "sketches-of-legends",
         "the-chaise",
         "the-chase",
@@ -47,7 +45,6 @@ export default {
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/all.astro",
       "themes": [
-        "cowboys-horses-b-w",
         "cowboys-with-horses",
         "na-narrative-b-w-images"
       ]
@@ -55,27 +52,51 @@ export default {
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all.astro",
       "themes": [
-        "aces-smoke-whiskey",
+        "campfire-nights",
+        "coaches-wagons",
         "cowboys-and-horses",
+        "cowboys-and-horses-narrative",
+        "cowboys-at-work",
         "cowboys-with-horses",
         "dust-thunder",
-        "firelight-shadow",
+        "flashpoint",
+        "frontier-home",
         "frontier-women",
-        "hardship-sorrow",
-        "law-outlaws",
-        "love-goodbye",
+        "frontier-women-narrative",
+        "gunfights",
+        "horses",
+        "humor",
+        "lawmen-outlaws",
+        "love-farewells",
         "na-narrative-color-images",
-        "sketches-of-legends",
         "the-chaise",
-        "the-chase",
-        "whispering-reflection",
+        "the-long-trail",
+        "the-old-guard",
+        "whiskey-tales",
         "women-of-the-west"
+      ]
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White/all.astro",
+      "themes": [
+        "na-narrative-b-w-images"
+      ]
+    },
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all": {
+      "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all.astro",
+      "themes": [
+        "campfire-nights",
+        "flashpoint",
+        "frontier-women-narrative",
+        "horses",
+        "humor",
+        "na-narrative-color-images",
+        "the-old-guard"
       ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all.astro",
       "themes": [
-        "cowboys-horses-b-w",
         "cowboys-with-horses",
         "na-narrative-b-w-images"
       ]
@@ -83,20 +104,27 @@ export default {
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all.astro",
       "themes": [
-        "aces-smoke-whiskey",
+        "campfire-nights",
+        "coaches-wagons",
         "cowboys-and-horses",
+        "cowboys-and-horses-narrative",
+        "cowboys-at-work",
         "cowboys-with-horses",
         "dust-thunder",
-        "firelight-shadow",
+        "flashpoint",
+        "frontier-home",
         "frontier-women",
-        "hardship-sorrow",
-        "law-outlaws",
-        "love-goodbye",
+        "frontier-women-narrative",
+        "gunfights",
+        "horses",
+        "humor",
+        "lawmen-outlaws",
+        "love-farewells",
         "na-narrative-color-images",
-        "sketches-of-legends",
         "the-chaise",
-        "the-chase",
-        "whispering-reflection",
+        "the-long-trail",
+        "the-old-guard",
+        "whiskey-tales",
         "women-of-the-west"
       ]
     },

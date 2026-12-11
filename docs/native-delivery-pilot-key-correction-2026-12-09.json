@@ -1,0 +1,177 @@
+{
+  "startedAt": "2026-12-10T00:54:57.337Z",
+  "bucket": "k4-native-delivery-pilot-20261209",
+  "reason": "Source key overwrote destination key in original object spread",
+  "puts": 6,
+  "verificationGets": 9,
+  "erroneousCopyDeletes": 3,
+  "verifiedAliases": [
+    {
+      "key": "img/i-gJ9dPt9/s.webp",
+      "publicPath": "/img/i-gJ9dPt9/s.webp",
+      "slot": "s",
+      "sha256": "5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1",
+      "bytes": 13070,
+      "width": 400,
+      "height": 300,
+      "mime": "image/webp",
+      "cacheControl": "public, max-age=86400, must-revalidate"
+    },
+    {
+      "key": "img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp",
+      "publicPath": "/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp",
+      "slot": "s",
+      "sha256": "5eca173012603a4912284acfd06c346e7d6e2de627d18a2fbb1267f857ea62a1",
+      "bytes": 13070,
+      "width": 400,
+      "height": 300,
+      "mime": "image/webp",
+      "cacheControl": "public, max-age=86400, must-revalidate"
+    },
+    {
+      "key": "img/i-gJ9dPt9/m.webp",
+      "publicPath": "/img/i-gJ9dPt9/m.webp",
+      "slot": "m",
+      "sha256": "d5730a6a67f5281f0ea1e7545bebc88e336f368836817d0d87dec607a44fd724",
+      "bytes": 23032,
+      "width": 600,
+      "height": 450,
+      "mime": "image/webp",
+      "cacheControl": "public, max-age=86400, must-revalidate"
+    },
+    {
+      "key": "img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.webp",
+      "publicPath": "/img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.webp",
+      "slot": "m",
+      "sha256": "d5730a6a67f5281f0ea1e7545bebc88e336f368836817d0d87dec607a44fd724",
+      "bytes": 23032,
+      "width": 600,
+      "height": 450,
+      "mime": "image/webp",
+      "cacheControl": "public, max-age=86400, must-revalidate"
+    },
+    {
+      "key": "img/i-gJ9dPt9/l.webp",
+      "publicPath": "/img/i-gJ9dPt9/l.webp",
+      "slot": "l",
+      "sha256": "19b4a6e2b3948b3ecc17e05c364c59ce9c022c1cfaf48024bc9b3b9692b0e9cb",
+      "bytes": 54978,
+      "width": 800,
+      "height": 600,
+      "mime": "image/webp",
+      "cacheControl": "public, max-age=86400, must-revalidate"
+    },
+    {
+      "key": "img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.webp",
+      "publicPath": "/img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.webp",
+      "slot": "l",
+      "sha256": "19b4a6e2b3948b3ecc17e05c364c59ce9c022c1cfaf48024bc9b3b9692b0e9cb",
+      "bytes": 54978,
+      "width": 800,
+      "height": 600,
+      "mime": "image/webp",
+      "cacheControl": "public, max-age=86400, must-revalidate"
+    }
+  ],
+  "privacyBefore": {
+    "customDomains": [],
+    "r2DevEnabled": false
+  },
+  "listedBefore": [
+    {
+      "key": "webp/i-gJ9dPt9/c299696f90b6924ac128862027f33719/webp-s60-m50-l75-v2/l/_WHO2501-Edit-L.webp",
+      "size": 54978
+    },
+    {
+      "key": "webp/i-gJ9dPt9/c299696f90b6924ac128862027f33719/webp-s60-m50-l75-v2/m/_WHO2501-Edit-M.webp",
+      "size": 23032
+    },
+    {
+      "key": "webp/i-gJ9dPt9/c299696f90b6924ac128862027f33719/webp-s60-m50-l75-v2/s/_WHO2501-Edit-S.webp",
+      "size": 13070
+    }
+  ],
+  "listedAfter": [
+    {
+      "key": "img/i-gJ9dPt9/l.webp",
+      "size": 54978,
+      "http_metadata": {
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "contentType": "image/webp"
+      }
+    },
+    {
+      "key": "img/i-gJ9dPt9/m.webp",
+      "size": 23032,
+      "http_metadata": {
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "contentType": "image/webp"
+      }
+    },
+    {
+      "key": "img/i-gJ9dPt9/m/the-pack-horse-western-cowboy-art.webp",
+      "size": 23032,
+      "http_metadata": {
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "contentType": "image/webp"
+      }
+    },
+    {
+      "key": "img/i-gJ9dPt9/s.webp",
+      "size": 13070,
+      "http_metadata": {
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "contentType": "image/webp"
+      }
+    },
+    {
+      "key": "img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.webp",
+      "size": 13070,
+      "http_metadata": {
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "contentType": "image/webp"
+      }
+    },
+    {
+      "key": "img/i-gJ9dPt9/the-pack-horse-western-cowboy-art.webp",
+      "size": 54978,
+      "http_metadata": {
+        "cacheControl": "public, max-age=86400, must-revalidate",
+        "contentType": "image/webp"
+      }
+    }
+  ],
+  "privacyAfter": {
+    "customDomains": [],
+    "r2DevEnabled": false
+  },
+  "storedBytes": 182160,
+  "sourceBucketMutations": 0,
+  "domainsCreated": 0,
+  "websiteRoutesChanged": 0,
+  "passed": true,
+  "completedAt": "2026-12-10T00:55:16.054Z",
+  "reviewDateLocal": "2026-12-09",
+  "originalDefect": {
+    "cause": "Source asset.key overwrote the intended destination key because it was spread after that field",
+    "actualObjectsBefore": 3,
+    "actualPayloadBefore": 91080,
+    "earlierClaim": "Six aliases and 182160 bytes; incorrect because three source-shaped keys were each written twice",
+    "validationGap": "Original GET checks followed the same overwritten key and did not independently verify publicPath against destinationKey"
+  },
+  "fix": {
+    "sourceAndDestinationFieldsSeparated": true,
+    "regressionTests": 2,
+    "independentLiteralKeyGetVerification": true,
+    "fullFinalBucketListingVerification": true,
+    "originalSourceBucketUnchanged": true
+  },
+  "dashboardStateReportedByWayne": {
+    "responseHeaderRulesCreated": true,
+    "cacheRulesCreated": true,
+    "pilotDnsNamesPreviouslyExisted": false,
+    "customDomainsCreated": false,
+    "cloudConnectorRulesCreated": false
+  },
+  "publicDeliveryProof": "Still pending public hostname setup; object verification alone does not prove Cloud Connector or Worker bypass"
+}

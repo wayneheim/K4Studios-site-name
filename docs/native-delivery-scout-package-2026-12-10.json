@@ -1,0 +1,251 @@
+{
+  "preparedAt": "2026-12-10T06:53:09.646Z",
+  "status": "APPLIED AND VERIFIED; historical package, do not reapply. See docs/native-delivery-production-release-2026-12-10.json.",
+  "zoneId": "bb6ab9b09eedd5be046ef4940b4ffe20",
+  "accountId": "c5ae1f4fcace74d8a47cae50fc60a198",
+  "bucket": "k4-public-display",
+  "origin": "image-origin.k4studios.com",
+  "authorizedScope": "Native S/M/L WebP; L 60 requests/10 seconds/IP, Block 10 seconds, verified bots excluded; XL/src/X2 and actual JPEG retained on original Worker",
+  "permissions": {
+    "operatorRedirect": "Zone > Dynamic URL Redirects > Edit, restricted to k4studios.com. Needed for the retained-Worker redirect even though this package does not add JPEG-to-WebP format redirects.",
+    "publisherSecret": {
+      "worker": "k4-image-cloud-test",
+      "name": "IMAGE_PUBLIC_PURGE_TOKEN",
+      "scope": "New token: Zone Cache Purge, only k4studios.com. Configure directly as Worker secret; never paste into chat or commit."
+    },
+    "securitySecret": {
+      "worker": "k4-analytics",
+      "name": "IMAGE_NATIVE_WAF_TOKEN",
+      "scope": "New token: Zone WAF Edit, only k4studios.com. Configure directly as Worker secret; never paste into chat or commit."
+    },
+    "buildIdentity": "Do not create/configure CI identities. Wayne chose local verified builds; unattended CI fails closed."
+  },
+  "backups": "Before mutation, save exact live ruleset JSON for every affected phase and the complete Cloud Connector rule array. Preserve all non-K4-native refs, IDs, ordering, actions, enabled flags and metadata. Do not replace a whole list with only this package.",
+  "waf": {
+    "phase": "http_request_firewall_custom",
+    "rulesetId": "cd7ef45ffcf24d718a0078acfcaed3c3",
+    "targetDescription": "bot blockz + rotating IPv6 crawler",
+    "action": "block",
+    "enabled": true,
+    "operation": "Read live original bytes. Expand exactly its existing starts_with(lower(http.request.uri.path), \"/img/\") term to (originalTerm or starts_with(lower(http.request.uri.path), \"/img-worker/\")). Append originRestriction and managedEmergencyBranch as OR branches. Preserve the other four rules byte-for-byte and the original order. Require exactly one target term and exactly one target rule; final expression <=4096 characters.",
+    "originRestriction": "(http.host eq \"image-origin.k4studios.com\" and not ((http.request.method in {\"GET\" \"HEAD\"}) and ((http.request.uri.path wildcard r\"/img/i-*/s.webp\" or http.request.uri.path wildcard r\"/img/i-*/m.webp\" or http.request.uri.path wildcard r\"/img/i-*/l.webp\") and not http.request.uri.path wildcard r\"/img/i-*/*/*.webp\")))",
+    "managedEmergencyBranch": "See private staging package",
+    "managedPolicyRecord": {
+      "rulesetId": "cd7ef45ffcf24d718a0078acfcaed3c3",
+      "ruleId": "REPLACE_WITH_READ_BACK_EXISTING_TARGET_RULE_ID",
+      "managedBranch": "See private staging package"
+    },
+    "policyR2Key": "manager/native/waf-policy.json",
+    "nativeGetChecks": 0
+  },
+  "phases": {
+    "http_request_transform": [
+      {
+        "ref": "k4_native_s_rewrite",
+        "description": "K4 native S semantic alias",
+        "expression": "(http.host in {\"www.k4studios.com\" \"k4studios.com\"}) and (http.request.method in {\"GET\" \"HEAD\"}) and http.request.uri.path wildcard r\"/img/i-*/s/*.webp\"",
+        "action": "rewrite",
+        "enabled": false,
+        "action_parameters": {
+          "uri": {
+            "path": {
+              "expression": "wildcard_replace(http.request.uri.path, r\"/img/*/s/*.webp\", r\"/img/${1}/s.webp\")"
+            }
+          }
+        }
+      },
+      {
+        "ref": "k4_native_m_rewrite",
+        "description": "K4 native M semantic alias",
+        "expression": "(http.host in {\"www.k4studios.com\" \"k4studios.com\"}) and (http.request.method in {\"GET\" \"HEAD\"}) and http.request.uri.path wildcard r\"/img/i-*/m/*.webp\"",
+        "action": "rewrite",
+        "enabled": false,
+        "action_parameters": {
+          "uri": {
+            "path": {
+              "expression": "wildcard_replace(http.request.uri.path, r\"/img/*/m/*.webp\", r\"/img/${1}/m.webp\")"
+            }
+          }
+        }
+      },
+      {
+        "ref": "k4_native_l_rewrite",
+        "description": "K4 native L semantic alias",
+        "expression": "(http.host in {\"www.k4studios.com\" \"k4studios.com\"}) and (http.request.method in {\"GET\" \"HEAD\"}) and ((http.request.uri.path wildcard r\"/img/i-*/*.webp\" and not http.request.uri.path wildcard r\"/img/i-*/*/*.webp\") and not http.request.uri.path wildcard r\"/img/i-*/s.webp\" and not http.request.uri.path wildcard r\"/img/i-*/m.webp\" and not http.request.uri.path wildcard r\"/img/i-*/xl.webp\" and not http.request.uri.path wildcard r\"/img/i-*/x2.webp\" and not http.request.uri.path wildcard r\"/img/i-*/src.webp\")",
+        "action": "rewrite",
+        "enabled": false,
+        "action_parameters": {
+          "uri": {
+            "path": {
+              "expression": "wildcard_replace(http.request.uri.path, r\"/img/*/*.webp\", r\"/img/${1}/l.webp\")"
+            }
+          }
+        }
+      }
+    ],
+    "http_response_headers_transform": [
+      {
+        "ref": "k4_native_protection",
+        "description": "K4 native public image protection",
+        "expression": "(http.host in {\"www.k4studios.com\" \"k4studios.com\" \"image-origin.k4studios.com\"}) and ((http.request.uri.path wildcard r\"/img/i-*/s.webp\" or http.request.uri.path wildcard r\"/img/i-*/s/*.webp\") or (http.request.uri.path wildcard r\"/img/i-*/m.webp\" or http.request.uri.path wildcard r\"/img/i-*/m/*.webp\") or ((http.request.uri.path wildcard r\"/img/i-*/*.webp\" and not http.request.uri.path wildcard r\"/img/i-*/*/*.webp\") and not http.request.uri.path wildcard r\"/img/i-*/s.webp\" and not http.request.uri.path wildcard r\"/img/i-*/m.webp\" and not http.request.uri.path wildcard r\"/img/i-*/xl.webp\" and not http.request.uri.path wildcard r\"/img/i-*/x2.webp\" and not http.request.uri.path wildcard r\"/img/i-*/src.webp\"))",
+        "action": "rewrite",
+        "enabled": false,
+        "action_parameters": {
+          "headers": {
+            "x-content-type-options": {
+              "operation": "set",
+              "value": "nosniff"
+            },
+            "x-robots-tag": {
+              "operation": "set",
+              "value": "noai, noimageai"
+            }
+          }
+        }
+      },
+      {
+        "ref": "k4_native_error_policy",
+        "description": "K4 native image error policy",
+        "expression": "(http.host in {\"www.k4studios.com\" \"k4studios.com\" \"image-origin.k4studios.com\"}) and ((http.request.uri.path wildcard r\"/img/i-*/s.webp\" or http.request.uri.path wildcard r\"/img/i-*/s/*.webp\") or (http.request.uri.path wildcard r\"/img/i-*/m.webp\" or http.request.uri.path wildcard r\"/img/i-*/m/*.webp\") or ((http.request.uri.path wildcard r\"/img/i-*/*.webp\" and not http.request.uri.path wildcard r\"/img/i-*/*/*.webp\") and not http.request.uri.path wildcard r\"/img/i-*/s.webp\" and not http.request.uri.path wildcard r\"/img/i-*/m.webp\" and not http.request.uri.path wildcard r\"/img/i-*/xl.webp\" and not http.request.uri.path wildcard r\"/img/i-*/x2.webp\" and not http.request.uri.path wildcard r\"/img/i-*/src.webp\")) and http.response.code ge 400",
+        "action": "rewrite",
+        "enabled": false,
+        "action_parameters": {
+          "headers": {
+            "cache-control": {
+              "operation": "set",
+              "value": "no-store"
+            }
+          }
+        }
+      }
+    ],
+    "http_request_cache_settings": [
+      {
+        "ref": "k4_native_cache",
+        "description": "K4 native public image cache",
+        "expression": "(http.host in {\"www.k4studios.com\" \"k4studios.com\" \"image-origin.k4studios.com\"}) and ((http.request.uri.path wildcard r\"/img/i-*/s.webp\" or http.request.uri.path wildcard r\"/img/i-*/s/*.webp\") or (http.request.uri.path wildcard r\"/img/i-*/m.webp\" or http.request.uri.path wildcard r\"/img/i-*/m/*.webp\") or ((http.request.uri.path wildcard r\"/img/i-*/*.webp\" and not http.request.uri.path wildcard r\"/img/i-*/*/*.webp\") and not http.request.uri.path wildcard r\"/img/i-*/s.webp\" and not http.request.uri.path wildcard r\"/img/i-*/m.webp\" and not http.request.uri.path wildcard r\"/img/i-*/xl.webp\" and not http.request.uri.path wildcard r\"/img/i-*/x2.webp\" and not http.request.uri.path wildcard r\"/img/i-*/src.webp\"))",
+        "action": "set_cache_settings",
+        "enabled": false,
+        "action_parameters": {
+          "cache": true,
+          "edge_ttl": {
+            "mode": "bypass_by_default",
+            "status_code_ttl": [
+              {
+                "status_code_range": {
+                  "from": 400,
+                  "to": 599
+                },
+                "value": -1
+              }
+            ]
+          },
+          "browser_ttl": {
+            "mode": "respect_origin"
+          },
+          "serve_stale": {
+            "disable_stale_while_updating": true
+          }
+        }
+      }
+    ],
+    "http_request_dynamic_redirect": [
+      {
+        "ref": "k4_retained_image_worker",
+        "description": "K4 retained protected and JPEG image delivery",
+        "expression": "(http.host in {\"www.k4studios.com\" \"k4studios.com\"}) and (http.request.method in {\"GET\" \"HEAD\"}) and starts_with(http.request.uri.path, \"/img/\") and not ((http.request.uri.path wildcard r\"/img/i-*/s.webp\" or http.request.uri.path wildcard r\"/img/i-*/s/*.webp\") or (http.request.uri.path wildcard r\"/img/i-*/m.webp\" or http.request.uri.path wildcard r\"/img/i-*/m/*.webp\") or ((http.request.uri.path wildcard r\"/img/i-*/*.webp\" and not http.request.uri.path wildcard r\"/img/i-*/*/*.webp\") and not http.request.uri.path wildcard r\"/img/i-*/s.webp\" and not http.request.uri.path wildcard r\"/img/i-*/m.webp\" and not http.request.uri.path wildcard r\"/img/i-*/xl.webp\" and not http.request.uri.path wildcard r\"/img/i-*/x2.webp\" and not http.request.uri.path wildcard r\"/img/i-*/src.webp\"))",
+        "action": "redirect",
+        "enabled": false,
+        "action_parameters": {
+          "from_value": {
+            "target_url": {
+              "expression": "concat(\"https://\", http.host, \"/img-worker/\", substring(http.request.uri.path, 5))"
+            },
+            "status_code": 307,
+            "preserve_query_string": true
+          }
+        }
+      }
+    ],
+    "http_ratelimit": [
+      {
+        "description": "K4 native L burst limit 60 per 10 seconds",
+        "expression": "(not cf.client.bot and (http.request.uri.path wildcard r\"/img/i-*/*.webp\" and not http.request.uri.path wildcard r\"/img/i-*/*/*.webp\") and not http.request.uri.path wildcard r\"/img/i-*/s.webp\" and not http.request.uri.path wildcard r\"/img/i-*/m.webp\" and not http.request.uri.path wildcard r\"/img/i-*/xl.webp\" and not http.request.uri.path wildcard r\"/img/i-*/x2.webp\" and not http.request.uri.path wildcard r\"/img/i-*/src.webp\")",
+        "action": "block",
+        "enabled": false,
+        "ratelimit": {
+          "characteristics": [
+            "cf.colo.id",
+            "ip.src"
+          ],
+          "period": 10,
+          "requests_per_period": 60,
+          "mitigation_timeout": 10,
+          "requests_to_origin": false
+        },
+        "ref": "k4_native_l_burst"
+      }
+    ]
+  },
+  "connector": {
+    "endpoint": "/zones/bb6ab9b09eedd5be046ef4940b4ffe20/cloud_connector/rules",
+    "operation": "GET complete array, retain existing isolated pilot rule unchanged, append only this object, PUT complete preserved array, read back. This is the Cloud Connector API, not an invented Rulesets action.",
+    "rule": {
+      "enabled": false,
+      "expression": "(http.host in {\"www.k4studios.com\" \"k4studios.com\"}) and (http.request.method in {\"GET\" \"HEAD\"}) and ((http.request.uri.path wildcard r\"/img/i-*/s.webp\" or http.request.uri.path wildcard r\"/img/i-*/m.webp\" or http.request.uri.path wildcard r\"/img/i-*/l.webp\") and not http.request.uri.path wildcard r\"/img/i-*/*/*.webp\")",
+      "provider": "cloudflare_r2",
+      "description": "K4 permanent native S M L delivery",
+      "parameters": {
+        "host": "image-origin.k4studios.com"
+      }
+    }
+  },
+  "originBinding": {
+    "bucket": "k4-public-display",
+    "customDomain": "image-origin.k4studios.com",
+    "zoneId": "bb6ab9b09eedd5be046ef4940b4ffe20",
+    "enabled": true,
+    "minTLS": "1.2",
+    "publicDevelopmentUrlEnabled": false,
+    "precondition": "Origin-containment WAF branch read back before connecting the public domain; k4-images stays private."
+  },
+  "phaseOrdering": {
+    "http_request_transform": "Append three owned rules after existing unrelated rewrites; these preserve query and visible browser URLs.",
+    "http_response_headers_transform": "Protection after broader matching transforms; error policy last.",
+    "http_request_cache_settings": "Native cache rule last among matching cache rules; no query ignoring or custom cache key.",
+    "http_request_dynamic_redirect": "Retained-image redirect must precede any generic /img/ redirect. Initially disabled. No conditional format redirect in this release; JPEG compatibility stays on Worker.",
+    "http_ratelimit": "Create one zone entrypoint only after confirming the slot remains unused; one disabled owned rule, period=10, mitigation_timeout=10, requests_per_period=60. No Managed Challenge."
+  },
+  "stages": [
+    "Capture backups, add redirect permission and the two runtime Worker secrets. CI credentials remain unset.",
+    "Stage WAF amendment enabled and read back all five rules; return target rule ID and the exact combined expression hash.",
+    "Connect only the verified public bucket origin; set its custom-domain minimum TLS to 1.2; keep r2.dev disabled and k4-images private.",
+    "Stage all owned phase rules disabled and append the disabled Connector rule. Read back API IDs, expressions, actions, parameters and order.",
+    "Return one readiness report to Hank with IDs/versions and secret-name presence. Leave existing eight Worker route bindings unchanged.",
+    "Only after Hank says WORKER_ROUTES_READY, activate the owned rewrite/header/cache/Connector/rate rules and the retained-image redirect; read back and confirm. Hank then removes original /img/* bindings and runs bounded release checks."
+  ],
+  "handoffRequired": [
+    "Full read-back file paths or JSON for each affected phase and Connector array",
+    "Original five WAF rule IDs, target rule ID and combined expression hash",
+    "Native WAF managed policy record with real target rule ID",
+    "Rule IDs associated with all package refs; unrelated rules unchanged",
+    "The two secret names configured, never their values",
+    "Origin custom-domain status, TLS minimum and r2.dev disabled",
+    "Redirect phase permission verified and remaining Free quotas"
+  ],
+  "rollback": [
+    "Hank restores original www and apex /img/* Worker route bindings FIRST and waits 30 seconds before checking delivery.",
+    "Only after original delivery is confirmed: disable owned redirects, rewrites and Connector, then owned cache/header/rate rules. Preserve original unrelated rules and the isolated pilot.",
+    "Restore saved WAF expression byte-for-byte after original route delivery is proven. If analytics native WAF sync is enabled, disable that flag/restore original analytics version before restoring the old WAF expression.",
+    "Retain all public/private objects and rollback versions. Do not delete data or secrets during emergency rollback."
+  ],
+  "unchanged": [
+    "Expedition SmugMug image URLs/freshness",
+    "Existing public image URLs",
+    "XL/src/X2 protections and private storage",
+    "Analytics event batching, D1 schema and retention",
+    "Existing page SSR/function architecture"
+  ],
+  "finalActivationApproval": "Wayne approved the controlled production cutover tonight after staging read-back and release checks. Native L Block action explicitly confirmed in the follow-up reply.",
+  "privatePackage": "tmp/native-release-20261210/scout-package-private.json"
+}

@@ -1,0 +1,77 @@
+INDEPENDENT ANALYTICS AND D1 WORKSTREAM STATUS
+December 9, 2026. Prototype tests only; no Worker deployment/schema/deletion/schedule.
+
+ANALYTICS: MEASURED
+Eight buffer tests plus four sorting-event contract tests pass. A ten-action burst
+produced one simulated transport call, preserving all ten original timestamps,
+event_order values, IDs, session/visitor attribution and image/cart image IDs.
+Important commerce arriving during an in-flight send is sent next without waiting
+for the ordinary five-second timer. Partial acknowledgement retries only unacked
+IDs; network failures cap attempts without silently deleting their held events.
+An unacknowledged sendBeacon enqueue is not treated as durable server acceptance.
+Idle queues schedule/send nothing. Byte/queue limits fail explicitly.
+
+Sorting contract records committed series/theme/orientation/Favorites/search-submit/
+Clear/jump-submit actions, resulting state and count. Simulated blank cells emit
+nothing. Distinct rapid clicks retain distinct IDs/orders. Search state is selected
+from an explicit field list, excluding arbitrary raw search text.
+
+These are isolated, injected transport/clock tests. They are NOT proof of production
+server dedupe, persistence across reload, browser navigation flush, a live batching
+endpoint or completed dashboard reporting. The current Worker/DB has not changed.
+
+INTEGRATION STILL REQUIRED
+The current client trackEvent serializer explicitly selects fields; new control
+state/result fields would otherwise be discarded. Current burst duplicate keys
+also need review so distinct committed toggles are not collapsed. Preserve their
+original event_order even when transport prioritizes commerce. Add the committed
+control event to accepted events/V3 projection and the dashboard Sorting & Filters
+box; do not silently make it an unreported raw event.
+
+The existing /__k4e endpoint handles individual payloads through handleTrackRequest.
+Raw events are inserted separately; related canonical events have their own dedupe
+keys. The existing source does not prove safe replay of a new client event_id at
+raw ingestion. Do not deploy buffered retries until durable per-event idempotence,
+partial acknowledgement and old-client compatibility are proven. Enumerate any
+schema/index requirement and request approval BEFORE migrating it. Batch transport
+does not reduce the number of useful events stored or their D1 index/projection
+writes; measure amplification, CPU and preflight behavior independently.
+
+Browser-storage/offline persistence, pagehide/visibility behavior, server partial
+validation and dashboard parity remain required integration tests. The prototype
+uses an in-memory queue, holds exhausted retries and deliberately exposes an error
+for overflow; a production fallback/telemetry policy must handle those states.
+No timer, client listener or fetch is installed on the production website by these
+prototype modules. No Netlify public function is proposed.
+
+D1 RETENTION: SEPARATE, NO NEW DATA OPERATIONS
+This stage used no remote SQL, counted no historical tables, deleted no records,
+changed no indexes/schema, and added no maintenance schedule. Keep the resolved
+December 5 incident evidence and attribution reports as the measurement baseline:
+  docs/d1-diagnostic-deletion-review-2026-12-09.json
+  docs/cloudflare-d1-attribution-2026-12-09.json
+
+The historical 50,000 diagnostic-row deletion was explicitly approved recovery
+after the Free per-database storage cap was reached. Smaller delete batches spread
+metered writes; they do not make them free. A proposed 2,000 metered-write/day cap
+would require >=25 days for 50,000 at the historical one-write/row floor; index and
+bookkeeping amplification can extend it. This is a candidate budget, not a cleanup
+authorization. Source purge-d1-retention.ps1 covers other analytics tables and does
+not explain/automate image_proxy_fetch_log retention.
+
+Compare removing obsolete future byte diagnostics after native delivery against
+private R2 incident/day archives with lifecycle expiration for logs that do not
+need SQL. Keep visitor/commerce/security intelligence separate. R2 lifecycle is a
+provider storage policy with asynchronous expiration and object-operation costs;
+it is not an excuse for a new unbudgeted recurring archiver. Durability, object
+count, compression, inspection and actual incident frequency still need measurement
+before selecting retention or promising savings. Do not archive/rewrite the entire
+old backlog without a separate plan and approval.
+
+Remaining attribution concern: blocked_ips security reads are independent of image
+bytes/cache and retention deletions. Use bounded provider/query attribution rather
+than repeated D1 full-table scans. No new request path or monitoring cron is needed
+merely to continue that investigation. Overall DB growth includes raw/canonical
+analytics and other tables, so diagnostic retention alone cannot guarantee storage
+headroom. Thresholds/retention windows and any paid-plan decision remain explicit
+owner review items, never automatic changes in this workstream.

@@ -1,0 +1,19 @@
+{
+  "status": "Approved by Wayne: approve, following the stated impact and explicit site/Worker deployment question",
+  "routes": ["Existing POST https://edge.k4studios.com/__k4e", "Existing authenticated GET /__k4stats-v3", "Existing authenticated POST /__k4stats-v3/update"],
+  "publicPages": "All 55 gallery /all routes remain physical build-time HTML with zero added Netlify calls.",
+  "tracking": "At most one simple POST per committed control action. No initial-load, restore, hover, per-keystroke, polling or scheduled events. No raw title search text.",
+  "cachePolicy": "Existing uncached collector writes retained. No public HTML/data cache changes. A failed analytics request is not retried and never blocks filtering. Admin stats retain their existing private no-store live-data policy.",
+  "dailyInvocationExample": {
+    "netlifyBrowsing": "1000 visits/day * 0 additional Netlify calls = 0/day",
+    "cloudflareBrowsing": "1000 visits/day * 10% filter use * 8 committed actions = 800 additional Cloudflare POSTs/day. Simple text/plain POSTs avoid additional CORS preflight requests. This is a planning scenario, not a hard daily cap.",
+    "netlifyTransactions": "0 added/day",
+    "cloudflareTransactions": "0 added/day",
+    "admin": "Existing Wayne-only stats requests and explicit update flow retained; one cell adds no request endpoint or timer."
+  },
+  "freshness": "Tracking starts once the site hooks and collector update are published and loaded. V3 cell reflects the existing compact rollup snapshot until Wayne explicitly uses Update with new rows. Historical untracked actions cannot be recovered.",
+  "storagePlan": "Bounded versioned collection selection metadata in existing raw event fields and new dimension labels in existing V3 compact tables; no new column or table.",
+  "staticAlternative": "Static files can serve the controls and initial counts, but cannot record visitor actions or aggregate events that occurred after the build.",
+  "approvalSource": "AGENTS.md stop-and-ask gate for direct public function calls: No statement, no approval, no build.",
+  "approval": "User approved implementation and deployment on this basis in this conversation."
+}

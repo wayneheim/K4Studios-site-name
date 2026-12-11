@@ -53,7 +53,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The coach stops. The pistols do not. The man in the bowler hat has his hand up, and the men in the windows have their aim down. The road holds its breath. The coach was going somewhere. It is not going there now.\n\n© Wayne Heim",
+    "story": "The coach stops. The pistols do not. The man in the bowler hat has his hand up, and the men in the windows have their aim down. The road holds its breath. The coach was going somewhere. It is not going there now.",
     "notes": "The light is warm and low, catching the red of the coach and the gold of its lettering while the dusty road dissolves into a soft, painterly haze. The composition is a wide horizontal, the coach filling the frame with the bowler-hat man placed low in the foreground and the large wooden wheel anchoring the left, the men's pistols giving diagonals that carry the eye across the windows. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the foreground: no wide shot of a coach on the road, no chase - a single raised hand in front of a stopped coach, the story held in the standoff. The effect is tense and immediate; the viewer stands on the road behind the bowler-hat man, caught between the raised hand and the pistols, and the standoff does not break.",
     "rating": 4,
     "galleries": [
@@ -62,7 +62,13 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 0,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 0,
+      "flashpoint": 0,
+      "lawmen-outlaws": 0,
+      "humor": 0
+    }
   },
   {
     "id": "i-ncFcHDM",
@@ -116,12 +122,12 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 1,
     "themes": {
-      "sketches-of-legends": 0
+      "love-farewells": 0
     }
   },
   {
     "id": "i-MTnkbbW",
-    "title": "H & P",
+    "title": "Dr. Wishmore's H&P",
     "description": "An elderly medicine man in a bowler hat, green bow tie, and plaid jacket holds a small corked bottle labeled \"H & P\" toward the viewer against a stormy sky. The bottle fills the center of the frame, small and plain against the weather behind him. This painterly narrative Western photograph, made at Old Bedford Village, Pennsylvania, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
     "alt": "An elderly bearded medicine man in a bowler hat, green bow tie, and plaid jacket holds a small corked bottle labeled \"H & P\" toward the viewer against a stormy sky, in a painterly narrative Western photograph.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-MTnkbbW/0/LS3X7fCbskNpmDP48KTMsHs5L88xNfq2gCCf47MZq/XL/_HF20500-Edit-Edit-Edit-3-Edit-XL.jpg",
@@ -152,7 +158,7 @@ export const galleryData = [
       "old bedford village",
       "pennsylvania"
     ],
-    "story": "\"A little Hope & Promise in every serving.\n\n\"Journey ahead is a rough one. Full of all kinds of ails and tribulations, my friend.\nPlace your stock in Dr. Whitmore's H&P. A must-have for any journey! No packing is complete without a full supply. One bottle? Two? Three?... Supply IS limited!\nDon't let reservations leave you clutching an empty bottle.\"\"",
+    "story": "\"A little Hope & Promise in every serving.\n\n\"Journey ahead is a rough one. Full of all kinds of ails and tribulations, my friend.\nPlace your stock in Dr. Wishmore's H&P. A must-have for any journey! No packing is complete without a full supply. One bottle? Two? Three?... Supply IS limited!\nDon't let reservations leave you clutching an empty bottle.\"\"",
     "notes": "The composition is a single gesture: the bottle, held straight toward the viewer, sits at the center of the frame while the stormy sky fills everything behind it. The portrait is stripped to essentials - a bowler hat, a green bow tie, a plaid jacket, and the small corked bottle - and the painterly handling keeps the medicine man warm and human rather than a caricature of a pitchman. What makes it land is the directness: the bottle is offered to you, not to a crowd, and the stormy sky behind him leaves the small bottle as the calm center of the frame.",
     "rating": 4,
     "galleries": [
@@ -161,7 +167,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 2,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "whiskey-tales": 0,
+      "the-old-guard": 0,
+      "humor": 1
+    }
   },
   {
     "id": "i-qVp6kFw",
@@ -206,7 +217,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 3,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-trail": 0
+    }
   },
   {
     "id": "i-c5K798H",
@@ -258,15 +272,14 @@ export const galleryData = [
     "sortOrder": 4,
     "themes": {
       "cowboys-with-horses": 0,
-      "law-outlaws": 14,
-      "sketches-of-legends": 13
+      "flashpoint": 1
     }
   },
   {
     "id": "i-5wzbMt4",
-    "title": "Standing Guard",
-    "description": "A white-bearded old-timer in a slouch hat holds a lit kerosene lantern up close in the dark, the warm light full on his face as he peers out. Photographed in Medora, North Dakota, this painterly Western photograph is a study in a single light source — one glowing lantern against the night, and a face that seems to be listening for something just beyond the frame.\n© Wayne Heim",
-    "alt": "A white-bearded old-timer in a slouch hat holds a lit kerosene lantern up close in the dark, peering out, in a painterly narrative Western photograph.",
+    "title": "Hide and Seek",
+    "description": "A close painterly portrait: an elderly white-bearded man in a slouch hat holds a large kerosene lantern high, its warm glow filling the right of the frame as he peers up into the dark. The companion piece to \"Standing Guard\" — the watcher gone looking for the voice that calls him. © Wayne Heim",
+    "alt": "Close portrait of a white-bearded old-timer in a slouch hat, his face turned up toward the large lit kerosene lantern he holds high beside him in the dark, in a painterly narrative Western photograph.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/NN4PtVrz4kHKvCnsFtTSXVnGTDgznLVtQFRpV5Hpc/XL/_HF22669-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/NN4PtVrz4kHKvCnsFtTSXVnGTDgznLVtQFRpV5Hpc/XL/_HF22669-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5wzbMt4/2/LdTvHWB4q6VXQDKjNLZJn9dsrgjsVphfWgkbCrdj2/L/_HF22669-Edit-L.jpg",
@@ -279,23 +292,27 @@ export const galleryData = [
     "keywords": [
       "man",
       "elder",
+      "elderly man",
       "white beard",
+      "beard",
       "slouch hat",
-      "cowboy hat",
-      "lantern",
       "kerosene lantern",
-      "glowing",
-      "light",
+      "lantern",
+      "lantern light",
       "night",
       "dark",
+      "darkness",
+      "close portrait",
       "portrait",
-      "echoes of the west",
-      "medora",
-      "north dakota"
+      "seeking",
+      "searching",
+      "calling out",
+      "old west",
+      "painterly photography"
     ],
 
-    "story": "Haunted, forbidden. A love that never was.\nSome nights she calls. Her voice echoing through the hills.\nCalling, to me, good old Stanley...\nAs loud as the stars are bright. Neither within reach.\nBut tonight, the voice... her voice so clear...\nCould it be...",
-    "notes": "The entire picture is one light source: a kerosene lantern held up close, throwing warm light across the old man's face and letting the dark swallow everything else. It is the oldest portrait trick in the book — light from below, a face half in shadow — and it works here because the sitter is not performing for the camera but peering out past it, as if listening for something. The frame's restraint is its strength: no setting, no props, just a man, a lantern, and the dark.",
+    "story": "No more games! Common out and give old Stanley some sugar! You know I was never good at this sneaky stuff. Don't got the knees or eyes or Hell, the patience.",
+    "notes": "The portrait is built on a single light source. The lantern's glow models the face from the right while the far side falls into shadow, and the raised arm and the lantern's bail draw a diagonal up to the gaze. The tight crop strips away all setting, leaving only the seeker and his light — a counterpoint in scale to the wider \"Standing Guard,\" where the same figure holds his post.",
     "rating": 4,
 
     "galleries": [
@@ -307,7 +324,11 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     autoGenerated: false,
-    autoTitle: false
+    autoTitle: false,
+    "themes": {
+      "campfire-nights": 0,
+      "the-old-guard": 1
+    }
   },
   {
     "id": "i-xpv7z8j",
@@ -345,7 +366,12 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "normal",
-    "sortOrder": 6
+    "sortOrder": 6,
+    "themes": {
+      "coaches-wagons": 1,
+      "campfire-nights": 1,
+      "the-long-trail": 1
+    }
   },
   {
     "id": "i-dBjHWS2",
@@ -377,7 +403,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "Straight down the barrel. The mustache does not move, the neckerchief does not move, and the younger man behind him does not move either. The smoke holds where it is. The shot has not been taken. That is the whole of it.\n\n© Wayne Heim",
+    "story": "Straight down the barrel. The mustache does not move, the neckerchief does not move, and the younger man behind him does not move either. The smoke holds where it is. The shot has not been taken. That is the whole of it.",
     "notes": "The light is dark and close, the smoke softening the background into a deep teal haze while the cowboy's face and the red neckerchief hold the frame. The composition is a tight close-up, the pistol's barrel cutting straight out toward the viewer and the younger man's face rising behind the cowboy's shoulder, the two faces giving the portrait its depth. In the lineage of the Pictorialist portrait, the image trades distance for intimacy, letting texture and tone carry what a wider scene would explain. The non-traditional choice is the closeness itself: no landscape, no standoff at a distance - a pistol at arm's length, a second face in the smoke, the story held in the barrel's line. The effect is immediate and unflinching; the viewer is the one the pistol points at, and the image does not look away.",
     "rating": 4,
     "galleries": [
@@ -386,11 +412,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 7,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 2
+    }
   },
   {
     "id": "i-TPbKRCS",
-    "title": "The Tree Holds the Sky",
+    "title": "Lost and Found",
     "description": "A huge spreading tree rises over a wooden fence in a wide grassy field at dusk at Medora, North Dakota, a small woman in a white dress standing beside the fence beneath its branches. The tree's canopy fills the upper frame, the fence line cuts low across the field, and the woman is small against both - a single pale figure in the gathering dark. The dusk sky, mottled blue and gray, holds the whole scene in a quiet, painterly light. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A large spreading tree rises over a wooden fence in a wide grassy field at dusk, where a small woman in a white dress stands beside the fence under a pale cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TPbKRCS/0/Mrfv9fBTR2jC3DFQ497FmnwJwwQBm4ZTKnjJhGR3P/XL/_WHO3965-Edit-Edit-Edit-2-Edit-XL.jpg",
@@ -420,7 +449,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The tree takes the sky. The fence takes the ground. She takes the space between - a white dress at the fence line, small enough to lose. Dusk comes down over all of it, and the field does not hurry. Whatever she is waiting for has not arrived yet - and the tree is not going anywhere.\n\n© Wayne Heim",
+    "story": "The canopy holds the whole of the sky, and the fence holds the whole of the field. The white dress sits at the foot of the tree, the grass holds the ground, and the dusk holds the light. Nothing has been said yet. The sitting does not end, and the sky does not darken. The tree does not move, and neither does the woman beneath it. The light stays pale, and the sitting stays still.",
     "notes": "The light is the low light of dusk, the sky a mottled wash of blue and gray that softens the field and leaves the tree's canopy in deep, textured green. The composition is built on scale: the tree dominates the upper frame, the fence runs low and horizontal across the grass, and the small woman in white stands between them, the only pale figure in the scene. In the lineage of the Pictorialist landscape, the image lets a single tree carry the weight a whole scene would usually share. The non-traditional choice is the scale itself: the woman is barely there, a small white dress at the fence line, and the tree - not the figure - holds the story. The effect is quiet and vast; the viewer stands in the field at dusk, looking up at the tree and down at the fence, and the smallness of the figure makes the landscape feel larger still.",
     "rating": 4,
     "galleries": [
@@ -429,7 +458,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 8,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 0,
+      "love-farewells": 1
+    }
   },
   {
     "id": "i-LCspRF4",
@@ -491,9 +524,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 9,
     "themes": {
-      "aces-smoke-whiskey": 16,
-      "firelight-shadow": 21,
-      "whispering-reflection": 25
+      "coaches-wagons": 2,
+      "the-long-trail": 2
     }
   },
   {
@@ -535,7 +567,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The night is too big for one fire. The flames stay low and close, the lantern glows behind him, and the red wheel stands in the dark at his back. He sits where the light reaches, and the stars take the rest. Whatever the night is keeping has not shown itself - and the fire is in no hurry to give it up.\n\n© Wayne Heim",
+    "story": "The night is too big for one fire. The flames stay low and close, the lantern glows behind him, and the red wheel stands in the dark at his back. He sits where the light reaches, and the stars take the rest. Whatever the night is keeping has not shown itself - and the fire is in no hurry to give it up.",
     "notes": "The light is firelight against deep night, the flames warming the man's face and hands while the starry sky above stays a cold, dark blue. The composition is tall and vertical, the fire at the bottom, the man sitting in the middle of the light, and the stars filling the upper frame, the red wagon wheel standing at his back as a bold shape. In the lineage of the Pictorialist night scene, the image lets darkness do the work a daylight scene would explain. The non-traditional choice is the vertical hold: no horizon, no landscape - only fire below and stars above, the man caught between the two lights. The effect is quiet and watchful; the viewer sits beside the fire, the night pressing close on every side, and the stars do not hurry to answer.",
     "rating": 4,
     "galleries": [
@@ -544,7 +576,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 10,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights": 2
+    }
   },
   {
     "id": "i-LqQvxKs",
@@ -584,11 +619,17 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 11,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 1,
+      "whiskey-tales": 1,
+      "campfire-nights": 3,
+      "humor": 2
+    }
   },
   {
     "id": "i-D8DM82H",
-    "title": "Leaning In",
+    "title": "Weight of Decision",
     "description": "A bearded man in a wide-brimmed hat and glasses sits by a campfire at night at Medora, North Dakota, a younger man leaning against his shoulder, both lit by the warm firelight. The firelight catches the older man's glasses and beard and warms the younger man's face, the two of them close together in the dark, the flames low before them. The tight crop leaves no distance between the viewer and the two men, only the firelight holding their faces out of the night. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A bearded man in a wide-brimmed hat and glasses sits by a campfire at night with a younger man leaning against his shoulder, both lit by the warm firelight.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-D8DM82H/0/KgXLxKs8jqQM5x9v48TQdqxGpCWw4h2PT6xR33SJK/XL/_HF21553-Edit-2-Edit-Edit-XL.jpg",
@@ -625,7 +666,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The fire does not ask who leans on whom. The younger man's head rests on the older man's shoulder, and the older man does not move away. The firelight warms both faces, and the dark keeps everything else. Whatever the night is keeping has not shown itself - and neither man is in a hurry to name it.\n\n© Wayne Heim",
+    "story": "The fire does not ask who leans on whom. The younger man's head rests on the older man's shoulder, and the older man does not move away. The firelight warms both faces, and the dark keeps everything else. Whatever the night is keeping has not shown itself - and neither man is in a hurry to name it.",
     "notes": "The light is firelight alone, warm and low, catching the older man's glasses and beard and the younger man's face while the background falls away into dark. The composition is a tight two-shot, the two faces filling the frame, the younger man's head resting on the older man's shoulder, the closeness itself the subject. In the lineage of the Pictorialist portrait, the image trades landscape for intimacy, letting firelight and proximity carry what a wider scene would explain. The non-traditional choice is the closeness itself: no camp, no night sky, no wide landscape - only two faces in the light, the flames low at the bottom of the frame, the lean between them doing all the storytelling. The effect is quiet and tender; the viewer is close enough to feel the warmth, and the dark around the two men does not hurry to explain itself.",
     "rating": 4,
     "galleries": [
@@ -634,11 +675,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 12,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights": 4
+    }
   },
   {
     "id": "i-BzksKgR",
-    "title": "The Reach",
+    "title": "Negotiations",
     "description": "A woman wrapped in a light blanket stands by a log cabin wall at night at Old Bedford Village, Pennsylvania, as a man in a wide-brimmed hat, striped shirt, and chaps reaches toward her, pulling her arm. The log wall runs behind them, the night dark around the pair, her pale blanket bright against the wood and his chaps and vest dark beside her. The tight frame holds the two of them close, the reach between them the only line that matters. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A woman wrapped in a light blanket stands by a log cabin wall at night as a man in a wide-brimmed hat, striped shirt, and chaps reaches toward her, pulling her arm.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-BzksKgR/0/LhfxXWqZfqMBFRL37M9QrMG3cKdF7qXLwwCssVMtv/XL/_HF21956-Edit-Edit-3-2-XL.jpg",
@@ -671,7 +715,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The hand closes on her arm, and the blanket does not let go. She stands against the cabin wall, and the night stands behind them both. The reach is the whole of it - his hand, her arm, the wall at her back. Whatever comes next has not arrived yet - and the dark is in no hurry to give it up.\n\n© Wayne Heim",
+    "story": "I shaved and everything!",
     "notes": "The light is the low light of night, the woman's pale blanket bright against the dark log wall while the man's vest and chaps stay in shadow. The composition is a tight two-figure scene, the log wall running behind them and the reach between them cutting across the frame, her arm in his hand the center of the image. In the lineage of the Pictorialist narrative, the image lets a single gesture carry what a wider scene would explain. The non-traditional choice is the stillness of the setting: no struggle, no flight - only a hand on an arm, a blanket, and a wall, the story held in the space between them. The effect is tense and intimate; the viewer stands close enough to feel the pull, and the night does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -680,7 +724,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 13,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 2,
+      "frontier-home": 0
+    }
   },
   {
     "id": "i-sCTcLkz",
@@ -725,7 +773,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 14,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 0,
+      "humor": 3
+    }
   },
   {
     "id": "i-XLhgVgj",
@@ -773,7 +825,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 15,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 3,
+      "flashpoint": 3,
+      "humor": 4
+    }
   },
   {
     "id": "i-rXSB5Xk",
@@ -818,7 +875,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 16,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights": 0,
+      "whiskey-tales": 2,
+      "humor": 5
+    }
   },
   {
     "id": "i-DctTrNG",
@@ -864,7 +926,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 17,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 3,
+      "whiskey-tales": 3,
+      "humor": 6
+    }
   },
   {
     "id": "i-26JfdBG",
@@ -904,7 +971,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 18,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-trail": 3,
+      "the-old-guard": 2,
+      "humor": 7
+    }
   },
   {
     "id": "i-vSZD9vJ",
@@ -951,7 +1023,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 19,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "lawmen-outlaws": 1,
+      "love-farewells": 2
+    }
   },
   {
     "id": "i-Hhz57kr",
@@ -1002,7 +1078,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 20,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights": 1,
+      "whiskey-tales": 4,
+      "humor": 8
+    }
   },
   {
     "id": "i-Vgq438x",
@@ -1048,7 +1129,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 21,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 4,
+      "love-farewells": 3
+    }
   },
   {
     "id": "i-gcx5g9X",
@@ -1093,11 +1178,16 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 22,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 5,
+      "frontier-home": 1,
+      "love-farewells": 4
+    }
   },
   {
     "id": "i-57W5f2r",
-    "title": "Four Horses",
+    "title": "Don't Shoot the Messenger",
     "description": "A red and yellow stagecoach drawn by four horses carries two men in cowboy hats across a grassy field at Medora, North Dakota, followed by cowboys on horseback. The horses fill the foreground, the coach bright red and yellow behind them, the two drivers up top and the riders following through the tall grass. The wide frame holds the whole field in a single glance - horses, coach, riders, and trees at the edge, the sky pale above. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A red and yellow stagecoach drawn by four horses carries two men in cowboy hats across a grassy field, followed by cowboys on horseback.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-57W5f2r/0/Mbw52CXLkQKx5Bmj7pP5brV9BzjxHXPQvskdJvpx4/XL/_HF20806-Edit-Edit-XL.jpg",
@@ -1129,7 +1219,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The coach is already moving. Four horses pull it across the field, the two men up top hold the reins and the rifle, and the riders follow where the wheels have already been. The grass bends under all of it, and the trees stand still at the edge. What waits at the end of the road has not shown itself - and the horses are not slowing down.\n\n© Wayne Heim",
+    "story": "The rifle rides upright, not leveled. That is the whole message so far. The coach comes on at a run, riders trailing behind it, and nobody up top reaches for anything. The word is still in transit — what it says when it lands is still down the road.",
     "notes": "The light is the soft light of a cloudy day, the grass and trees warm green behind the horses while the red and yellow coach holds the center of the frame. The composition is wide and low, the four horses filling the foreground, the coach rising behind them and the riders following at the right, the whole procession moving across the field. In the lineage of the Pictorialist narrative, the image lets a moving coach carry the story a still portrait would have to explain. The non-traditional choice is the motion itself: no standoff, no arrival - only a coach in the middle of its crossing, the riders behind it, the field going on in every direction. The effect is open and forward-moving; the viewer stands in the grass as the horses pass, and the road does not say where it ends.",
     "rating": 4,
     "galleries": [
@@ -1138,7 +1228,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 23,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses": 0,
+      "coaches-wagons": 4
+    }
   },
   {
     "id": "i-KQz8wWh",
@@ -1182,7 +1276,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 24,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights": 5,
+      "the-long-trail": 4
+    }
   },
   {
     "id": "i-HqGGCkJ",
@@ -1223,7 +1321,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "Dust first. Then the horses. Four black horses come down the dirt road, the red coach behind them, the yellow wheels turning, and the rider following where the road has already been. The trees hold still at the edge, and the sky holds its clouds. The coach does not slow. The road does not bend. Whatever is ahead has not shown itself - and the horses keep coming.\n\n© Wayne Heim",
+    "story": "Four of them, black as the same thought. The coach behind them can be red and yellow — the horses do not carry the color, they carry the weight. They come on together, heads level, hooves in one rhythm. Whatever is waiting up the road will have to deal with all four at once.",
     "notes": "The light is the soft light of a cloudy day, the grass and trees warm green behind the horses while the red coach and yellow wheels hold the center of the frame. The composition is head-on and low, the four black horses filling the foreground, the coach rising behind them and the rider following at the right, the dirt road running straight toward the viewer. In the lineage of the Pictorialist narrative, the image lets a road carry the story a still portrait would have to explain. The non-traditional choice is the approach itself: no profile, no crossing - only a coach coming straight down the road, the horses facing the viewer, the dust still in the air. The effect is direct and forward-moving; the viewer stands in the road as the horses come on, and the dust has not settled.",
     "rating": 4,
     "galleries": [
@@ -1232,7 +1330,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 25,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses": 1,
+      "coaches-wagons": 5
+    }
   },
   {
     "id": "i-rBM8m3p",
@@ -1267,7 +1369,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The coin goes up. The room goes quiet. One man holds the gold to his eye, and the other leans in close enough to watch it catch the light. The dark holds everything else, and the coin holds the light. Whatever the coin is worth has not been said out loud - and neither man is the first to say it.\n\n© Wayne Heim",
+    "story": "The coin goes up. The room goes quiet. One man holds the gold to his eye, and the other leans in close enough to watch it catch the light. The dark holds everything else, and the coin holds the light. Whatever the coin is worth has not been said out loud - and neither man is the first to say it.",
     "notes": "The light is the low light of a dark room, the gold coin bright against the shadows while the two men's faces hold the frame in warm, close tones. The composition is a tight two-shot, the coin at the center, the first man's face behind it and the bearded man's face leaning in from the right, the closeness itself the subject. In the lineage of the Pictorialist portrait, the image trades landscape for intimacy, letting a single small object carry what a wider scene would explain. The non-traditional choice is the scale itself: no landscape, no standoff - only a coin, two faces, and the dark, the story held in the space between the eye and the gold. The effect is quiet and held; the viewer leans in with the bearded man, and the coin does not say what it is worth.",
     "rating": 4,
     "galleries": [
@@ -1316,13 +1418,17 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 27,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 6,
+      "frontier-home": 2
+    }
   },
   {
     "id": "i-VzCVb9V",
-    "title": "Holding the Reins",
-    "description": "A woman in a long dress and a wide-brimmed hat stands in a vast grassy field holding the reins of a saddled white horse at Fiddlers Green, South Dakota, under a dramatic cloudy sky. The white horse stands in the tall grass, the saddle on its back, the woman beside its head holding the reins, the clouds stacked high above the field. The wide frame holds the whole prairie in a single glance - grass, horse, woman, and sky, the horizon low and far. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
-    "alt": "A woman in a long dress and a wide-brimmed hat stands in a vast grassy field holding the reins of a saddled white horse, under a dramatic cloudy sky.",
+    "title": "Plain Choices",
+    "description": "A woman in a long dress and a wide-brimmed hat stands in a vast grassy field beside a saddled white horse at Fiddlers Green, South Dakota, under a dramatic cloudy sky. The white horse stands in the tall grass, the saddle on its back, the woman beside its head, the clouds stacked high above the field. The wide frame holds the whole prairie in a single glance - grass, horse, woman, and sky, the horizon low and far. This painterly narrative Western photograph is a One-Image Movie - a single uninterrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
+    "alt": "A woman in a long dress and a wide-brimmed hat stands in a vast grassy field beside a saddled white horse, under a dramatic cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/MSBnKQ67HjZfg6S2KwB6ZNjh6p5Rd67pBd4X7j4Qs/XL/_HF24872-Edit-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/MSBnKQ67HjZfg6S2KwB6ZNjh6p5Rd67pBd4X7j4Qs/XL/_HF24872-Edit-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VzCVb9V/2/MqrbDqkWpbchhLQbWhwzhjBzgqC4MHQTxtvzxcXxK/L/_HF24872-Edit-Edit-L.jpg",
@@ -1347,13 +1453,12 @@ export const galleryData = [
       "long dress",
       "white horse",
       "reins",
-      "holding reins",
       "dramatic sky",
       "Fiddlers Green",
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The white horse does not pull away. She holds the reins, and the field holds the rest - grass in every direction, clouds stacked high above, and the saddle sitting empty on the horse's back. The wind moves the grass. The horse does not move. Whatever she is waiting for has not arrived yet - and the sky is in no hurry to give it up.\n\n© Wayne Heim",
+    "story": "Forward. No looking back. Each step a step closer to a decision. Newfound clarity. The result of \"plain choices.\"",
     "notes": "The light is the soft light of a cloudy day, the sky a wide wash of pale blue and gray above the golden grass while the white horse holds the center of the frame. The composition is wide and low, the horse large at the left, the woman small beside its head, the reins the thin line between them, the clouds filling the upper frame. In the lineage of the Pictorialist landscape, the image lets a single horse and a single figure carry the weight a whole scene would usually share. The non-traditional choice is the stillness itself: no ride, no departure - only a woman, a saddled horse, and a sky, the story held in the reins. The effect is quiet and vast; the viewer stands in the grass under the clouds, and the field does not hurry to explain itself.",
     "rating": 4,
     "galleries": [
@@ -1362,7 +1467,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 28,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 7,
+      "horses": 2
+    }
   },
   {
     "id": "i-qCwtSpd",
@@ -1401,7 +1510,7 @@ export const galleryData = [
       "galloping",
       "painterly photography"
     ],
-    "story": "The horse is already in the river. The water flies up around its legs, the cliff stands behind them, and the cowboy leans forward into the gallop. The bank is behind them. The far bank is ahead. Whatever waits on the other side has not shown itself - and the river does not ask where they are going.\n\n© Wayne Heim",
+    "story": "The horse is already in the river. The water flies up around its legs, the cliff stands behind them, and the cowboy leans forward into the gallop. The bank is behind them. The far bank is ahead. Whatever waits on the other side has not shown itself - and the river does not ask where they are going.",
     "notes": "The light is bright daylight, the river's surface catching the sun while the white horse holds the center of the frame against the layered rock of the badlands cliff. The composition is wide and low, the horse large in the foreground, the water spraying around its legs, the cliff rising behind, the rider leaning forward into the gallop. In the lineage of the Pictorialist narrative, the image lets motion carry the story a still portrait would have to explain. The non-traditional choice is the crossing itself: no trail, no arrival - only a horse mid-river, the water flying, the far bank still ahead. The effect is open and forward-moving; the viewer stands in the shallows as the horse comes on, and the river does not say where it ends.",
     "rating": 4,
     "galleries": [
@@ -1410,7 +1519,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 29,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 0,
+      "dust-thunder": 1
+    }
   },
   {
     "id": "i-MkT5KvX",
@@ -1448,7 +1561,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The man in the bowler hat does not lower his pistol. The wagon rolls on behind him, the barred windows holding whoever is inside, the driver up top holding the reins. The horses pull, and the trees stand still. The road runs on. The wagon runs on it. Nobody inside says a word - and the pistol does not lower.\n\n© Wayne Heim",
+    "story": "The man in the bowler hat does not lower his pistol. The wagon rolls on behind him, the barred windows holding whoever is inside, the driver up top holding the reins. The horses pull, and the trees stand still. The road runs on. The wagon runs on it. Nobody inside says a word - and the pistol does not lower.",
     "notes": "The light is bright daylight, the grass and trees warm green behind the wagon while the gray wood and dark bars hold the center of the frame. The composition is wide and low, the wagon large at the center, the man in the bowler hat standing in the foreground with his pistol, the driver up top and the horses pulling at the left, the trees filling the background. In the lineage of the Pictorialist narrative, the image lets a single wagon carry the story a still portrait would have to explain. The non-traditional choice is the stillness of the cargo: no chase, no escape - only a wagon rolling through the grass, the bars holding whoever is inside, the pistol out in front. The effect is tense and open; the viewer stands in the grass as the wagon passes, and the road does not say where it is going.",
     "rating": 4,
     "galleries": [
@@ -1457,7 +1570,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 30,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 6,
+      "lawmen-outlaws": 2
+    }
   },
   {
     "id": "i-SDjNXTK",
@@ -1504,11 +1621,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 31,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 0,
+      "humor": 9
+    }
   },
   {
     "id": "i-DmX6WnR",
-    "title": "Sitting at Dusk",
+    "title": "Lost and Found",
     "description": "A woman in a white dress sits by a wooden fence beneath a large tree in a grassy field at dusk at Medora, North Dakota, under a moody sky. The tall tree rises over the fence, the woman small in her white dress at its foot, the grass golden in the last light. The wide frame holds the whole field in a single glance - tree, fence, woman, and sky, the horizon low and far. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A woman in a white dress sits by a wooden fence beneath a large tree in a grassy field at dusk, under a moody sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-DmX6WnR/1/M3N5FpzMRjPZHLgRxnNsDxLhbkn2CMZwQqRwsQ5pm/XL/_WHO3965-Edit-Edit-Edit-2-XL.jpg",
@@ -1540,7 +1661,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "Dusk comes down, and she does not get up. The white dress stays where it is, at the fence, under the tree, and the field goes dark around her. The tree holds still. The fence holds still. The sky darkens over all of it, and the grass does not hurry. She sits. The dusk sits with her. Nothing in the frame moves.\n\n© Wayne Heim",
+    "story": "The canopy holds the whole of the sky, and the fence holds the whole of the field. The white dress sits at the foot of the tree, the grass holds the ground, and the dusk holds the light. Nothing has been said yet. The sitting does not end, and the sky does not darken. The tree does not move, and neither does the woman beneath it. The light stays pale, and the sitting stays still.",
     "notes": "The light is the low light of dusk, the sky turning moody over the field while the tree's leaves hold the last of the green. The composition is low and wide, the fence cutting across the grass, the tall tree rising above it, and the woman in white seated small at its foot - the sitting itself the subject. In the lineage of the Pictorialist landscape, the image lets a seated figure carry what a standing one would explain. The non-traditional choice is the posture: no standing, no walking, no arrival - only a woman sitting at a fence at dusk, the tree above her, the sky darkening. The effect is quiet and held; the viewer stands in the field as the light goes, and the grass does not hurry to explain itself.",
     "rating": 4,
     "galleries": [
@@ -1549,7 +1670,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 32,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 8,
+      "love-farewells": 5
+    }
   },
   {
     "id": "i-DPVn2Mt",
@@ -1595,7 +1720,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 33,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 4,
+      "whiskey-tales": 5,
+      "humor": 10
+    }
   },
   {
     "id": "i-8MWD9Zk",
@@ -1636,7 +1766,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "Green light in a dark wagon. The bearded man holds the glow to his face, and the other two hold cloths to theirs, leaning in. The wagon holds them close, and the glow holds the rest. Whatever the green thing is has not been named - and nobody inside is the first to name it.\n\n© Wayne Heim",
+    "story": "Green light in a dark wagon. The bearded man holds the glow to his face, and the other two hold cloths to theirs, leaning in. The wagon holds them close, and the glow holds the rest. Whatever the green thing is has not been named - and nobody inside is the first to name it.",
     "notes": "The light is the green light of the glowing object alone, bright against the dark wood of the wagon interior while the three faces hold the frame in warm, close tones. The composition is a tight three-shot, the bearded man at the center holding the glow to his face, the other two leaning in from either side, the wagon's dark walls closing the scene in. In the lineage of the Pictorialist interior, the image lets a single strange light carry what a wider scene would explain. The non-traditional choice is the glow itself: no landscape, no daylight - only a green light in a dark wagon, three faces around it, the story held in the space between the glow and the cloths. The effect is close and strange; the viewer leans in with the men, and the green light does not say what it is.",
     "rating": 4,
     "galleries": [
@@ -1645,11 +1775,16 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 34,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 7,
+      "whiskey-tales": 6,
+      "humor": 11
+    }
   },
   {
     "id": "i-TvQDjS3",
-    "title": "The Stop",
+    "title": "Dead or Alive",
     "description": "A horse-drawn jail wagon with barred windows stands stopped on a dirt road at Medora, North Dakota, as a lawman and a cowboy on horseback stand nearby and a person walks toward it. The gray wagon stands in the road, the barred windows dark, the lawman holding his pistol at the left, the cowboy sitting his horse, and the walking figure coming toward the wagon with a rifle on the shoulder. The wide frame holds the whole scene in a single glance - wagon, horses, men, and trees, the sky pale above. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A horse-drawn jail wagon with barred windows stands stopped on a dirt road as a lawman and a cowboy on horseback stand nearby and a person walks toward it.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-TvQDjS3/1/LQRZ9VLhcMwtFJM4bJt6Pb979Fw9kvLCM2GMcsHRc/XL/_WHO1229-Edit-Edit-XL.jpg",
@@ -1686,7 +1821,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "Stopped. The wagon stands in the road, the bars holding whoever is inside, and the walking figure does not stop. The lawman holds his pistol at the left, the cowboy sits his horse, and the trees stand still behind them. Nobody calls out. Nobody turns away. The wagon stands, the figure walks, and the road does not say what comes next.\n\n© Wayne Heim",
+    "story": "Stopped. The wagon stands in the road, the bars holding whoever is inside, and the walking figure does not stop. The lawman holds his pistol at the left, the cowboy sits his horse, and the trees stand still behind them. Nobody calls out. Nobody turns away. The wagon stands, the figure walks, and the road does not say what comes next.",
     "notes": "The light is bright daylight, the grass and trees warm green behind the wagon while the gray wood and dark bars hold the center of the frame. The composition is built on the approach: the wagon stands stopped in the road, the walking figure comes toward it from the foreground with a rifle on the shoulder, the lawman and the mounted cowboy holding the left side of the frame. In the lineage of the Pictorialist narrative, the image lets a single walk carry what a whole chase would explain. The non-traditional choice is the stillness of the wagon: no rolling, no escape - only a wagon standing in the road, a figure walking toward it, the bars holding whoever is inside. The effect is tense and held; the viewer walks with the figure toward the wagon, and the road does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -1695,7 +1830,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 35,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 8,
+      "lawmen-outlaws": 3
+    }
   },
   {
     "id": "i-cdd6kJ8",
@@ -1741,11 +1880,16 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 36,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 9,
+      "coaches-wagons": 9,
+      "lawmen-outlaws": 4
+    }
   },
   {
     "id": "i-Wtwbr3H",
-    "title": "The Revolver",
+    "title": "You see, Matilda here,... disagrees.",
     "description": "A white-bearded man in a dark hat and a plaid shirt with red trim holds a revolver up near his chest at Old Bedford Village, Pennsylvania, against a dark background. The man's weathered face fills the frame, his white beard catching the light, the revolver held up near his chest, the dark teal background closing around him. The tight close-up holds the whole portrait in a single glance - beard, hat, shirt, and revolver, the dark holding the scene. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A white-bearded man in a dark hat and a plaid shirt with red trim holds a revolver up near his chest against a dark background.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-Wtwbr3H/0/MhZcSQjPD8qKXkkzs5hhCPT9mnR3CGgfpGm5BK82F/XL/_HF22077-Edit-2-XL.jpg",
@@ -1781,7 +1925,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The revolver stays up, and the dark stays behind him. The white beard holds the light, the plaid shirt holds the red trim, and the dark hat holds the rest. Whatever the revolver is waiting for has not arrived yet - and the man does not lower it.\n\n© Wayne Heim",
+    "story": "An old man in his dressing gown, holding a revolver the way you hold a question. Both hands, barrel up, nobody's name on it yet. The beard is white, the night is blue, and the house behind him is asleep. Whatever woke him is still out there in the dark, deciding.",
     "notes": "The light is the low light of a dark room, warm on the white beard and the weathered face, the dark teal background closing around him. The composition is tight and close, the man's face filling the frame, the dark hat at the top, the plaid shirt and red trim at the bottom, the revolver held up near his chest at the center. In the lineage of the Pictorialist portrait, the image lets a single revolver hold a whole man's story. The non-traditional choice is the closeness itself: no setting, no distance - only a beard, a hat, and a revolver, the dark holding everything else. The effect is stark and held; the viewer stands close enough to hear the revolver, and the dark does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -1790,7 +1934,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 37,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 3
+    }
   },
   {
     "id": "i-9BhX2Lj",
@@ -1857,14 +2004,13 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 38,
     "themes": {
-      "aces-smoke-whiskey": 45,
-      "firelight-shadow": 80,
-      "law-outlaws": 85
+      "gunfights": 2,
+      "love-farewells": 6
     }
   },
   {
     "id": "i-HkPvwgM",
-    "title": "Hidden by the Sun",
+    "title": "Resolve and Resolution",
     "description": "A woman seen from behind stands in tall golden grass holding a pistol down at her side at Medora, North Dakota, her face hidden by a bright sun flare, with badlands hills behind her. The sun flares where her face would be, her braid and white blouse bright against the light, the pistol held down at her side, the golden grass tall around her and the layered badlands hills rising behind. The tall frame holds the whole scene in a single glance - grass, woman, flare, and hills, the sky pale above. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A woman seen from behind stands in tall golden grass holding a pistol down at her side, her face hidden by a bright sun flare, with badlands hills behind her.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HkPvwgM/1/L4w9d3SMHw4gGggHQq87gmrW2d386q2fPSrZrPWjn/XL/_WHO2423-Edit-XL.jpg",
@@ -1902,7 +2048,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "No face. Only a back, a braid, and a pistol held down at her side. The sun flares where her face would be, and the golden grass stands tall around her. The badlands hold still behind her. The pistol does not rise. Whatever she is waiting for has not arrived yet - and the flare does not lift.\n\n© Wayne Heim",
+    "story": "No face. Only a back, a braid, and a pistol held down at her side. The sun flares where her face would be, and the golden grass stands tall around her. The badlands hold still behind her. The pistol does not rise. Whatever she is waiting for has not arrived yet - and the flare does not lift.",
     "notes": "The light is the bright light of the sun itself, flaring across the frame where the woman's face would be, the golden grass glowing around her while the badlands hills hold the background in darker tones. The composition is tall and vertical, the woman seen from behind at the center, her braid and white blouse bright against the flare, the pistol held down at her side, the hills rising behind. In the lineage of the Pictorialist portrait, the image lets a single flare carry what a face would usually explain. The non-traditional choice is the concealment itself: no face, no gaze, no front - only a back, a braid, and a pistol, the story held in what the sun hides. The effect is bright and withheld; the viewer stands in the grass behind her, and the flare does not lift.",
     "rating": 4,
     "galleries": [
@@ -1911,11 +2057,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 39,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 10
+    }
   },
   {
     "id": "i-VmbmHdH",
-    "title": "Hat in Hand",
+    "title": "Show me the way.",
     "description": "An older cowboy with a mustache, wearing a patterned shirt, suspenders, a red neckerchief, and a gun belt, holds a tan cowboy hat in front of his chest with both hands and looks up at Fiddlers Green, South Dakota, under a cloudy sky. The tan hat rests at his chest, the red neckerchief bright against the patterned shirt, the clouds pale and mottled above him. The tall frame holds the whole man in a single glance - hat, neckerchief, suspenders, and sky, the clouds filling the upper frame. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "An older cowboy with a mustache, wearing a patterned shirt, suspenders, a red neckerchief, and a gun belt, holds a tan cowboy hat in front of his chest with both hands and looks up under a cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-VmbmHdH/2/LmhNB4sZVQKLscxjJJ4cQxkWMCtsNDRptWsQfKZvJ/XL/_HF24377-Edit-Edit-3-XL.jpg",
@@ -1950,7 +2099,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The hat stays in his hands, and the sky holds the rest. The tan hat rests at his chest, the red neckerchief bright against the patterned shirt, and the clouds hold still above him. The mustache holds its line, and the suspenders hold theirs. Whatever he is waiting for has not arrived yet - and the hat is not going back on.\n\n© Wayne Heim",
+    "story": "The hat stays in his hands, and the sky holds the rest. The tan hat rests at his chest, the red neckerchief bright against the patterned shirt, and the clouds hold still above him. The mustache holds its line, and the suspenders hold theirs. Whatever he is waiting for has not arrived yet - and the hat is not going back on.",
     "notes": "The light is the soft light of a cloudy day, the sky a wide wash of pale blue and gray above the cowboy while the red neckerchief and patterned shirt hold the lower frame. The composition is tall and vertical, the man large in the lower frame, the hat held at his chest, the clouds filling the upper frame, the upward tilt of his head drawing the eye from the hat to the sky. In the lineage of the Pictorialist portrait, the image lets a single held hat carry what a wider scene would explain. The non-traditional choice is the hat itself: no hat on the head, no horse, no landscape - only a man holding his hat at his chest, the sky above him, the story held in the space between the two. The effect is quiet and held; the viewer stands below the clouds with him, and the sky does not hurry to answer.",
     "rating": 4,
     "galleries": [
@@ -1959,11 +2108,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 40,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 4
+    }
   },
   {
     "id": "i-42mw3W8",
-    "title": "Rifles Up",
+    "title": "Hot Pursuit",
     "description": "Two cowboys on horseback gallop through a shallow river at Medora, North Dakota, splashing water, each holding a rifle up, with a rocky badlands cliff behind them. The two horses gallop through the shallows, water flying around their legs, the cowboys leaning forward with their rifles raised, the layered badlands cliff rising behind them. The wide frame holds the whole crossing in a single glance - river, horses, riders, and cliff, the sky pale above. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two cowboys on horseback gallop through a shallow river, splashing water, each holding a rifle up, with a rocky badlands cliff behind them.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-42mw3W8/3/LMqX33tf3hPsRR5nh4qC95JbLD2p5WjVCXTs9CgLs/XL/_HF27467-Edit-2-XL.jpg",
@@ -1999,7 +2151,7 @@ export const galleryData = [
       "galloping",
       "painterly photography"
     ],
-    "story": "The rifles go up, and the river goes everywhere. Two horses gallop through the shallows, the water flying in every direction, the cliff rising behind them. The cowboys lean forward, and the spray does not let up. What waits on the far bank has not shown itself - and neither rifle comes down.\n\n© Wayne Heim",
+    "story": "The rifles go up, and the river goes everywhere. Two horses gallop through the shallows, the water flying in every direction, the cliff rising behind them. The cowboys lean forward, and the spray does not let up. What waits on the far bank has not shown itself - and neither rifle comes down.",
     "notes": "The light is bright daylight, the river's surface catching the sun while the two horses hold the center of the frame against the layered rock of the badlands cliff. The composition is built on doubling: two horses in the foreground, the water spraying around their legs, the cliff rising behind, the two rifles raised above the riders. In the lineage of the Pictorialist narrative, the image lets motion carry the story a still portrait would have to explain. The non-traditional choice is the doubling itself: not one rider, not one rifle - two horses, two rifles, the water flying, the far bank still ahead. The effect is loud and forward-moving; the viewer stands in the spray as the horses come on, and the far bank does not say what waits there.",
     "rating": 4,
     "galleries": [
@@ -2008,11 +2160,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 41,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 1,
+      "dust-thunder": 2
+    }
   },
   {
     "id": "i-gqXFFh6",
-    "title": "Aiming Forward",
+    "title": "Through the Breach",
     "description": "A cowboy in a white shirt and dark vest rides a galloping brown horse across a grassy field at Medora, North Dakota, aiming a pistol forward under a cloudy sky. The brown horse gallops through the tall grass, the cowboy leaning forward in the saddle with his pistol out in front, the green trees and cloudy sky behind them. The wide frame holds the whole field in a single glance - horse, rider, grass, and trees, the sky pale above. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A cowboy in a white shirt and dark vest rides a galloping brown horse across a grassy field, aiming a pistol forward under a cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-gqXFFh6/0/KRjRhcTnJS4bgC5hvmckJskLG9TjwWffDC3Jv2sV4/XL/_WHO3802-Edit-Edit-Edit-2-XL.jpg",
@@ -2049,7 +2205,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The pistol points where the horse is going. The brown horse gallops across the field, the cowboy leaning forward in the saddle, the trees and the cloudy sky moving past behind them. The grass bends under the hooves. The reins stay in one hand, the pistol in the other. Whatever is ahead has not shown itself - and the cowboy does not look back.\n\n© Wayne Heim",
+    "story": "The arm goes first. The horse is only keeping up. Clouds pile behind him like the whole sky is pushing, and the reins hang loose — steering is done. Whatever is on the other side of this ride, he is already aimed at it.",
     "notes": "The light is the soft light of a cloudy day, the green trees and grass warm behind the horse while the brown horse and the cowboy's white shirt hold the center of the frame. The composition is wide and low, the horse large in the foreground, the cowboy leaning forward with his pistol out in front, the trees filling the background and the clouds stacked above. In the lineage of the Pictorialist narrative, the image lets a single gallop carry the story a still portrait would have to explain. The non-traditional choice is the aim itself: no standoff, no target - only a cowboy galloping across a field with his pistol out in front, the field going on in every direction. The effect is open and forward-moving; the viewer stands in the grass as the horse passes, and the field does not say what is ahead.",
     "rating": 4,
     "galleries": [
@@ -2058,7 +2214,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 42,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 2,
+      "gunfights": 3
+    }
   },
   {
     "id": "i-WZ26bSb",
@@ -2099,7 +2259,7 @@ export const galleryData = [
       "gray",
       "painterly photography"
     ],
-    "story": "The gray horse gallops, and the river goes everywhere. The spray flies white around its legs, the cowboy leaning forward with his pistol out in front. The trees hold still behind them. The sky holds its gray. Whatever is ahead has not shown itself - and the river keeps running.\n\n© Wayne Heim",
+    "story": "The gray horse gallops, and the river goes everywhere. The spray flies white around its legs, the cowboy leaning forward with his pistol out in front. The trees hold still behind them. The sky holds its gray. Whatever is ahead has not shown itself - and the river keeps running.",
     "notes": "The light is the soft light of a cloudy day, the white spray bright against the dark water while the gray horse holds the center of the frame. The composition is tall and vertical, the horse large in the foreground, the cowboy leaning forward with his pistol out in front, the green trees and cloudy sky filling the upper frame. In the lineage of the Pictorialist narrative, the image lets a single gray horse carry the story a wider scene would explain. The non-traditional choice is the gray itself: no bright color, no warmth - only a gray horse in a river, a pistol at the camera, the story held in the muted tones. The effect is stark and held; the viewer stands in the river as the horse comes on, and the gray does not break.",
     "rating": 4,
     "galleries": [
@@ -2108,11 +2268,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 43,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 3
+    }
   },
   {
     "id": "i-VQ3wXnh",
-    "title": "Over Her Shoulder",
+    "title": "Secret Lessons",
     "description": "Two women look down at a table together indoors at Old Bedford Village, Pennsylvania, an older woman in a light blouse seated and a younger woman in a dark dress leaning over her shoulder. The younger woman bends over the seated woman, her hands near the table, the dark room closing around them, the warm light holding where the two heads meet. The tight frame holds the whole moment in a single glance - two women, one table, and the lean between them. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two women look down at a table together indoors, an older woman in a light blouse seated and a younger woman in a dark dress leaning over her shoulder.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-VQ3wXnh/0/MVxrSnj8DPNrB6Sh9GXf8bQbZ5mXNpPmJv9MQJsZq/XL/_HF22782-Edit-Edit-XL.jpg",
@@ -2146,7 +2309,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "Two heads bend over one table. The younger woman leans over the older woman's shoulder, and the older woman stays where she is, her hands on the wood. The dark holds the room, and the table holds the rest. Whatever is between them has not been said out loud - and neither woman is the first to say it.\n\n© Wayne Heim",
+    "story": "One pair of hands knows the keys. The other pair is learning. The room stays dark and close, the lesson stays low — a finger points, the seated hands try again. What gets written here is not for the house to hear.",
     "notes": "The light is the low light of a dark room, warm on the two faces and the light blouse, the shadows gathering behind them. The composition is tight and close, the younger woman leaning in from the right, the older woman seated at the left, the table running low across the frame and the two heads meeting near the center. In the lineage of the Pictorialist portrait, the image lets a lean carry the story a wider room would explain. The non-traditional choice is the closeness itself: no setting, no distance - only two women, one table, the dark holding everything else. The effect is quiet and held; the viewer stands close enough to hear what is not said, and the room does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2155,11 +2318,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 44,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 11,
+      "frontier-home": 3
+    }
   },
   {
     "id": "i-wN3Jm56",
-    "title": "The Page Turns",
+    "title": "You can read this?",
     "description": "A younger man in a checkered vest leans over an older mustached man in suspenders reading a large book in an armchair at Medora, North Dakota, in a book-filled room. The younger man bends over the seated man's shoulder, the older man holding the open book in his lap, the bookshelves crowded behind them and the window light falling across the room. The tight frame holds the whole moment in a single glance - two men, one book, and the lean between them. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A younger man in a checkered vest leans over an older mustached man in suspenders reading a large book in an armchair, in a book-filled room.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wN3Jm56/1/KvwTqmjtCM8ptXRq6nqMsRzttmTW9D9FvMNk9NCNk/XL/_WHO0577-Edit-XL.jpg",
@@ -2198,7 +2365,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The book stays open. The younger man leans over the older man's shoulder, and the older man does not look up. The shelves hold the books, the window holds the light, and the pages hold the rest. Whatever the book is saying has not been said out loud - and the younger man is not the one to say it.\n\n© Wayne Heim",
+    "story": "The voice does the reading. The ears do the work. One man holds the book open and looks up mid-sentence; the other leans in close enough to catch every word the light lets out. The shelves behind the glass keep their own counsel. The page is not finished being heard.",
     "notes": "The light is the window light of a book-filled room, bright where it falls across the two men, the shelves dark behind them. The composition is tight and close, the younger man leaning in from the left, the older man seated at the right in his armchair, the open book low in the frame and the bookshelves filling the background. In the lineage of the Pictorialist interior, the image lets a single open book hold the whole room's story. The non-traditional choice is the stillness itself: no action, no landscape - only two men, one open book, the room holding everything else. The effect is quiet and held; the viewer stands close enough to hear the pages, and the book does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2207,11 +2374,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 45,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home": 4,
+      "the-old-guard": 5
+    }
   },
   {
     "id": "i-mWdGWhz",
-    "title": "The Grapple",
+    "title": "Out of Tune",
     "description": "Two men grapple in a dark parlor at Medora, North Dakota, as a woman in a white dress recoils near a doorway and another woman watches. One man in a dark coat and bowler hat grapples with a man in a light shirt and suspenders, his back to the camera, while the woman in white leans back with her arms out and the second woman watches from the wall. The wide frame holds the whole room in a single glance - the grapple at the center, the recoil at the door, the watching at the wall. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two men grapple in a dark parlor as a woman in a white dress recoils near a doorway and another woman watches.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-mWdGWhz/1/KRJdVf3NLdT5ncTksxKWLsCLNfKVn7CwBz9wmT9c3/XL/_HF26565-Edit-Edit-Edit-XL.jpg",
@@ -2250,7 +2421,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "Hands close, and the parlor holds its breath. Two men grapple in the middle of the room, a woman in white recoils at the doorway, and another watches from the wall. The dark keeps the rest of the house. Whatever started this has not been named - and nobody in the room is the first to name it.\n\n© Wayne Heim",
+    "story": "The punch is already thrown. The man in the bowler has both hands up and nothing behind them but wallpaper. In the doorway a woman in white throws her arms wide — stop, or surrender, or just the shock coming out of her. The other one watches from the doorframe, hand at her throat. The parlor was quiet a second ago.",
     "notes": "The light is the low light of a dark parlor, warm on the white dresses and the light shirt, the teal wallpaper dark behind them. The composition is wide and crowded, the grapple at the center, the recoiling woman at the left doorway, the watching woman at the right wall, the armchair and rug holding the foreground. In the lineage of the Pictorialist narrative, the image lets a single grapple hold four people in one room. The non-traditional choice is the crowding itself: no single hero, no empty space - only a room full of people, each holding a different part of the moment. The effect is tense and immediate; the viewer stands in the parlor as the grapple holds, and the room does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2259,7 +2430,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 46,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights": 4,
+      "frontier-home": 5
+    }
   },
   {
     "id": "i-KPtqdvB",
@@ -2303,7 +2478,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 47,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 12,
+      "frontier-home": 6
+    }
   },
   {
     "id": "i-6PVG6JB",
@@ -2339,7 +2518,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The porch step holds her. The patterned dress, the white apron, the rusty wash tub beside her - all of it waits where it was left. The window stands dark behind her, and the weathered logs hold the rest. Whatever she is waiting for has not arrived yet - and the porch does not hurry it.\n\n© Wayne Heim",
+    "story": "The tub sits empty. So does the bench beside her — she takes the end of it, apron smoothed, hands folded, like the waiting is a chore done properly. The porch gives her shade and a view of the road. The road gives her nothing yet.",
     "notes": "The light is the soft light of an overcast day, even on the weathered gray wood, the woman's patterned dress muted against the log wall. The composition is wide and low, the woman small at the bottom right, the cabin wall and dark window filling the rest, the porch step running across the lower frame. In the lineage of the Pictorialist portrait, the image lets a single seated figure hold a whole cabin wall. The non-traditional choice is the smallness itself: no close-up, no drama - only a woman on a step, a wash tub beside her, the cabin holding everything else. The effect is quiet and held; the viewer stands on the porch as she waits, and the cabin does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2348,11 +2527,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 48,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 13,
+      "frontier-home": 7
+    }
   },
   {
     "id": "i-H8rkkrz",
-    "title": "Wash Day",
+    "title": "A Fresh Start",
     "description": "A woman in a striped blouse and long skirt leans over a large metal wash tub at Old Bedford Village, Pennsylvania, washing a small boy who sits in the water looking at the camera. The woman bends over the tub, her hand on the boy's wet hair, the boy looking straight out of the frame, the dark wooden wall behind them. The tight frame holds the whole moment in a single glance - woman, boy, tub, and water, the teal wall holding the scene. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A woman in a striped blouse and long skirt leans over a large metal wash tub, washing a small boy who sits in the water looking at the camera.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-H8rkkrz/1/LJBfQbSHhCfkvL4RX7CpVP6rsTf7vGtzBf35p3vbb/XL/_HF23970-Edit-3-Edit-XL.jpg",
@@ -2388,7 +2571,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The water is already in the tub. The woman leans over it, her hand on the boy's wet hair, and the boy sits in the water looking straight out of the frame. The dark wall holds the rest. Whatever comes next has not arrived yet - and the water does not hurry it.\n\n© Wayne Heim",
+    "story": "Her hands are in his hair and her eyes are shut against the work. His are wide open. The water is warm, the scrubbing thorough, and the boy sits through it like a sentence being served. He comes out of that tub somebody new — ready or not.",
     "notes": "The light is the low light of a dark room, warm on the woman's striped blouse and the boy's wet hair, the teal wooden wall dark behind them. The composition is tight and close, the woman leaning in from the left, the boy low in the frame looking straight out, the wash tub holding the bottom of the image. In the lineage of the Pictorialist portrait, the image lets a single wash tub hold a whole room's story. The non-traditional choice is the closeness itself: no setting, no distance - only a woman, a boy, and water, the dark holding everything else. The effect is quiet and held; the viewer stands close enough to hear the water, and the tub does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2397,11 +2580,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 49,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 14
+    }
   },
   {
     "id": "i-6SnrfHn",
-    "title": "On the Hilltop",
+    "title": "Overtures",
     "description": "A small group in 19th-century clothing gathers on a grassy hilltop at Fiddlers Green, South Dakota, under a blue sky with clouds: a man in a straw hat stands holding a long rifle, a woman sits on a rock holding a child, a small girl in a blue dress stands in the grass, and a man bends over holding his hat. The group crowds the lower frame, the sky taking the rest, the grass bending under a wind the figures do not feel. The wide frame holds the whole hilltop in a single glance - rifle, rock, child, and blue dress, the clouds holding the scene. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A small group in 19th-century clothing gathers on a grassy hilltop under a blue sky with clouds: a man in a straw hat stands holding a long rifle, a woman sits on a rock holding a child, a small girl in a blue dress stands in the grass, and a man bends over holding his hat.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-6SnrfHn/0/K5K3M3wprXJs6VQthkrz6JwH3gsxwVdJXGkCcJ68g/XL/_HF21289-Edit-2-Edit-XL.jpg",
@@ -2438,7 +2624,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The hill holds them all. The man in the straw hat stands with his rifle, the woman sits on the rock with the child, the small girl in blue stands in the grass, and the other man bends over his hat. The sky crowds down behind them, and the grass bends under a wind the group does not feel. Whatever brought them up the hill has not been named - and nobody up there is the first to name it.\n\n© Wayne Heim",
+    "story": "One man bends all the way down to a child's height, hand open toward the grass — an overture, made gently. The family watches from the rock. The man at the edge keeps his rifle and his distance. An overture is only an opening; the answer belongs to the smallest one there, and she has not given it yet.",
     "notes": "The light is the bright light of a blue-sky day, warm on the straw hat and the blue dress, the clouds white against the blue. The composition is wide and low, the group crowded into the lower frame, the sky taking the upper two-thirds, the hilltop line running across the middle. In the lineage of the Pictorialist narrative, the image lets a single hilltop hold a whole family. The non-traditional choice is the sky itself: no landscape, no horizon - only a group at the bottom and a sky that takes the rest. The effect is open and held; the viewer stands on the hill as the group gathers, and the sky does not say what comes next.",
     "rating": 5,
     "galleries": [
@@ -2447,11 +2633,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 50,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 15,
+      "frontier-home": 8
+    }
   },
   {
     "id": "i-qRdRJrJ",
-    "title": "Holding Hands",
+    "title": "High Level Negotiations",
     "description": "A young man in a white shirt, vest, and cap sits on a rocky bank at Fiddlers Green, South Dakota, holding hands with a small girl in a long patterned dress and wide-brimmed straw hat standing below him in tall grass, under a blue sky with clouds. The young man sits on the rocks, the small girl standing below in the grass, their hands meeting between them, the tall grass bending around them and the blue sky taking the rest. The wide frame holds the whole bank in a single glance - man, girl, hand, and hat, the clouds holding the scene. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A young man in a white shirt, vest, and cap sits on a rocky bank holding hands with a small girl in a long patterned dress and wide-brimmed straw hat standing below him in tall grass, under a blue sky with clouds.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qRdRJrJ/0/NLQ3rcKwHBwkBGMTTjRRPnpfPxLJXLmdHXV96qZwn/XL/_HF21261-Edit-Edit-2-XL.jpg",
@@ -2487,7 +2677,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The hand holds, and the bank holds the rest. The young man sits on the rocks, the small girl stands below him in the tall grass, and the straw hat shades what the sky does not. The clouds move above them, and the grass bends around them. Whatever comes next has not arrived yet - and the hand does not let go.\n\n© Wayne Heim",
+    "story": "He has the high ground and she has the leverage. He sits on the bank grinning down; she stands in the road below, one hand up, holding on like a contract. Nothing has been signed. The grip says the talks are going well.",
     "notes": "The light is the bright light of a blue-sky day, warm on the white shirt and the straw hat, the clouds white against the blue. The composition is wide and low, the young man sitting on the rocks at the left, the small girl standing below at the right, their joined hands at the center, the tall grass filling the lower frame and the sky taking the rest. In the lineage of the Pictorialist narrative, the image lets a single held hand hold a whole bank. The non-traditional choice is the smallness itself: no hero, no action - only a man, a girl, and a hand, the sky holding everything else. The effect is open and held; the viewer stands on the bank as the hand holds, and the sky does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2496,13 +2686,16 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 51,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home": 9
+    }
   },
   {
     "id": "i-JqBKZg5",
-    "title": "Every loose end gets tied.",
-    "description": "A mustached man in a brown bowler hat, striped shirt, and tan vest swings a lasso in a wide arc before him, the rope loop curling large in motion in the left foreground, a windmill and buildings behind him under a cloudy sky. Photographed at Old Bedford Village, Pennsylvania, this painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n© Wayne Heim",
-    "alt": "A mustached man in a brown bowler hat, striped shirt, and tan vest swings a lasso in a wide arc before him, standing in a dusty yard under a cloudy sky, in a painterly narrative Western photograph.",
+    "title": "You're It",
+    "description": "A color painterly photograph: a bearded man in a brown bowler hat and tan vest stands in a village yard mid-throw, his lasso's loop curling large through the foreground toward the viewer, coils still in his left hand. White clapboard buildings and trees sit behind him under a heavy, storm-lit sky. © Wayne Heim",
+    "alt": "A bearded man in a brown bowler hat, striped shirt, and tan vest throws a lasso toward the camera in a village yard, the rope's loop curling large and blurred in the foreground, white buildings and trees behind him under a stormy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/NKZr5FGZcrcVDDP97dpZNVWGvzf7w7c7JDwZLpnGM/XL/_HF20208-Edit-2-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/NKZr5FGZcrcVDDP97dpZNVWGvzf7w7c7JDwZLpnGM/XL/_HF20208-Edit-2-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/MfWBV7Kq5pKJnq3j5B3HJv6JwGp6nwZQQgm3zFDXL/L/_HF20208-Edit-2-L.jpg",
@@ -2512,26 +2705,19 @@ export const galleryData = [
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/0/D3Q6dxLcWvFXQKJWjcdL8xpkmvZpXkLgMX2zvt6kN-1796237745-O/i-JqBKZg5.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-JqBKZg5/A",
     "keywords": [
-      "man",
-      "cowboy",
-      "mustache",
+      "man throwing a lasso",
+      "rope loop in foreground",
       "bowler hat",
-      "vest",
-      "lasso",
-      "rope",
-      "swinging",
-      "gun belt",
-      "yard",
-      "dust",
-      "sky",
-      "cloud",
-      "outdoor",
-      "portrait",
-      "old bedford village",
-      "pennsylvania"
+      "tan vest",
+      "striped shirt",
+      "village yard",
+      "stormy sky",
+      "Old Bedford Village",
+      "roping",
+      "direct gaze"
     ],
-    "story": "\"T.U.L.E. Work\" - tying up loose ends. Out here, nothing stays unfinished.",
-    "notes": "The frame is a study in motion held still: a rope loop curling large across the left foreground, an arm extended in the throw, and a man in a tan vest caught at the exact moment the lasso leaves his hand. The cloudy sky does the composing - its wide gray field holds the arc of the rope, the windmill and buildings anchor the yard behind him, and the striped shirt is the one patterned note in an otherwise quiet field of warm browns.\n\nWhat makes it land is how little is wasted: no gesture beyond the throw, no expression beyond the concentration, and the whole image hangs on the moment before the loop closes. It is pictorialist in its softness and its restraint, and it borrows the tradition of the working portrait - a single figure, a single skill, and a viewer left to wonder what the rope is about to catch.",
+    "story": "The loop is already in the air, and it is coming this way. He does not smile about it. The coils stay in his left hand, the storm stays behind him, and the rope keeps the middle for itself. Nothing has been caught yet. The loop has not closed — and his eyes have not left yours.",
+    "notes": "The picture is built on a dare: the rope's loop, thrown large and soft in the foreground, crosses the picture plane and puts the viewer where the calf would stand. Behind that blur the figure stays tack-sharp — bowler, vest, level gaze — lit by a break in a storm sky that does half the dramatics for free. It is the Russell and Remington action lineage shot from the receiving end.",
     "rating": 4,
     "galleries": [
       "Other/Photo-Shoots/Pennsylvannia"
@@ -2539,7 +2725,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 52,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work": 0,
+      "whiskey-tales": 7,
+      "humor": 12
+    }
   },
   {
     "id": "i-ZcD4fRZ",
@@ -2580,7 +2771,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The talking does not stop. Two men lean on the fence, the young woman sits by it, and the pale sky holds the rest. The grass holds the ground, and the fence holds them all. Whatever the talking is about has not been said out loud - and the woman by the fence is not the one to say it.\n\n© Wayne Heim",
+    "story": "The fence holds up the ones who need holding. One arm rides in a sling, one head wears its bandage, and both men lean like the rail was built for this. The woman sits below them with the bottle in her hands, studying it — or studying what it is going to cost. Nobody has crossed over yet.",
     "notes": "The light is the warm light of a pale-sky day, soft on the white blouse and the light hat, the fence rails dark against the sky. The composition is wide and layered, the young woman sitting low at the left, the two men standing and leaning at the center and right, the fence rails running across the frame and the pale sky filling the background. In the lineage of the Pictorialist narrative, the image lets a single fence hold three people and a conversation. The non-traditional choice is the layering itself: no single hero, no empty space - only a fence, three figures, and the talking between them. The effect is warm and held; the viewer stands at the fence as the talking goes on, and the fence does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2589,7 +2780,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 53,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 16,
+      "love-farewells": 7
+    }
   },
   {
     "id": "i-zdVVWjr",
@@ -2626,7 +2821,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The chin rests on the hand, and the chalkboard holds the rest. The writing runs across the board, the brass bell stands on the desk, and the book waits where it was left. The classroom holds its quiet. Whatever the lesson is has not been said out loud - and the woman at the desk is not the one to say it.\n\n© Wayne Heim",
+    "story": "The bell sits on the desk, the writing stops mid-board, and the teacher sits with her chin on her hand, looking at something over the empty desks. Whatever she is working out, it is not long division.",
     "notes": "The light is the soft light of a classroom, warm on the woman's face and the white apron, the teal chalkboard dark behind her. The composition is wide and layered, the woman seated at the center, the desk running low across the frame, the chalkboard filling the upper wall, the brass bell bright on the desk. In the lineage of the Pictorialist interior, the image lets a single desk hold a whole classroom. The non-traditional choice is the stillness itself: no students, no lesson in progress - only a woman at a desk, a bell, and a board full of writing. The effect is quiet and held; the viewer stands in the classroom as the lesson waits, and the chalkboard does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2635,7 +2830,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 54,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 17
+    }
   },
   {
     "id": "i-phL7LGd",
@@ -2680,7 +2878,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 55,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights": 5,
+      "whiskey-tales": 8,
+      "humor": 13
+    }
   },
   {
     "id": "i-XQXSZzW",
@@ -2722,7 +2925,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The hand closes on the shoulder, and the room does not breathe. One man grabs, another raises his hand, and the third reaches in from the side. The dark holds the left, the warm wall holds the right, and the three men hold the middle. Whatever started this has not been named - and nobody in the frame is the first to name it.\n\n© Wayne Heim",
+    "story": "A fist is only the second-worst thing in this frame. The worst is coming down from the left, in a hand nobody has noticed yet. The man in the middle takes the punch with his eyes wide, both fists up too late. The man who threw it has not seen the knife either.",
     "notes": "The light is the warm light of a sunlit wall, bright on the right, the dark gathering on the left, the three men caught between them. The composition is tight and crowded, the grabbing man at the right, the grabbed man at the center, the reaching man at the left, the wall running behind them and the dark holding the rest. In the lineage of the Pictorialist narrative, the image lets a single grab hold three men in one frame. The non-traditional choice is the crowding itself: no single hero, no empty space - only three men, one grab, the light holding everything else. The effect is tense and immediate; the viewer stands close enough to hear the grab, and the wall does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2731,7 +2934,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 56,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights": 6
+    }
   },
   {
     "id": "i-5C4Ph8B",
@@ -2773,7 +2979,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The hold tightens, and the middle man bends. The bearded man's arm goes around his neck, the third man's hand goes up to his hat, and the warm wall holds the light behind them. The dark holds the left. Whatever started this has not been named - and the bent man is not the one to name it.\n\n© Wayne Heim",
+    "story": "It is going the way it was always going to go. The man in the middle bends with a fist at his jaw and his hat sliding, eyes shut against the arithmetic. The man on the left holds his own head like it might be next. Nobody is reaching for a door.",
     "notes": "The light is the hard light of a sunlit wall, bright on the checkered shirts and the wide-brimmed hat, the dark closing in from the left. The composition is wide and spread, the bearded man at the right with his arm around the center man's neck, the center man bent forward at the middle, the third man reaching in from the left, the wall running behind them and the dark holding the rest. In the lineage of the Pictorialist narrative, the image lets a single hold carry three men in one frame. The non-traditional choice is the bend itself: no upright hero, no raised hand - only a man bent forward, an arm around his neck, the light holding everything else. The effect is tense and held; the viewer stands close enough to hear the hold, and the wall does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2782,7 +2988,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 57,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights": 7
+    }
   },
   {
     "id": "i-JJHwJmS",
@@ -2820,7 +3029,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The cup is small. The rifle is not. The boy leans against the man with his eyes closed. The man holds the cup in one hand and the rifle in the other, and the firelight warms them both. The dark keeps the rest. Whatever the night is keeping has not shown itself - and the boy does not open his eyes.\n\n© Wayne Heim",
+    "story": "The cup is small. The rifle is not. The boy leans against the man with his eyes closed. The man holds the cup in one hand and the rifle in the other, and the firelight warms them both. The dark keeps the rest. Whatever the night is keeping has not shown itself - and the boy does not open his eyes.",
     "notes": "The light is the warm light of a fire the frame does not show, catching the man's hat and neckerchief and the boy's closed eyes while the background falls away into dark. The composition holds two figures close: the man large, the boy small against his side, the rifle upright beside them, the cup small in the man's hand. In the lineage of the Pictorialist portrait, the image trades landscape for intimacy, letting firelight and closeness carry what a wider scene would explain. The non-traditional choice is the quiet itself: no camp, no fire visible, no night sky - only a man, a boy with closed eyes, a rifle, and a cup, the story held in the lean between them. The effect is quiet and held; the viewer is close enough to hear the fire, and the night does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2829,11 +3038,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 58,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights": 6
+    }
   },
   {
     "id": "i-dc9X7hT",
-    "title": "Hands Together",
+    "title": "Pressed for Time",
     "description": "Two older women in Victorian dress lean together over a table at Old Bedford Village, Pennsylvania, their hands resting together on its dark surface, flowers beside them. The two women bend over the table, their heads close together, their hands resting one on the other, the pink flowers bright at the left and the log wall behind them. The tight frame holds the whole moment in a single glance - two women, one table, and the hands between them. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two older women in Victorian dress lean together over a table, their hands resting together on its dark surface, flowers beside them.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-dc9X7hT/0/LzFKxR29LcdzrtBvWwJC8DHR79NQjNZ32Ntj6X8F2/XL/_WHO0567-Edit-Edit-XL.jpg",
@@ -2867,7 +3079,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The heads lean together, and the hands rest together. Two older women in Victorian dress bend over the table, the flowers beside them, the dark surface holding their hands. The room holds its quiet. Whatever the two of them are keeping has not been said out loud - and neither woman is the first to say it.\n\n© Wayne Heim",
+    "story": "Four hands, stacked on the table like they are holding something down — or holding each other up. One keeps a handkerchief pressed to her chest. The flowers on the table are fresh. Grief usually is, when it first arrives.",
     "notes": "The light is the soft light of a log-walled room, warm on the two faces and the white blouses, the flowers bright at the left. The composition is tight and close, the two women leaning together at the center, their heads meeting near the top, their hands resting together low on the dark table, the flowers filling the lower left. In the lineage of the Pictorialist portrait, the image lets a single pair of hands hold two women in one frame. The non-traditional choice is the closeness itself: no setting, no distance - only two women, one table, and the hands between them. The effect is quiet and held; the viewer stands close enough to hear what is not said, and the table does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2876,7 +3088,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 59,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 18,
+      "the-old-guard": 6
+    }
   },
   {
     "id": "i-44jcjTQ",
@@ -2940,10 +3156,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 60,
     "themes": {
-      "firelight-shadow": 0,
-      "law-outlaws": 0,
-      "sketches-of-legends": 1,
-      "whispering-reflection": 1
+      "gunfights": 8,
+      "frontier-home": 10,
+      "the-old-guard": 7
     }
   },
   {
@@ -2985,7 +3200,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The pinto does not move. The mounted man points, the standing man holds his pistol, and the storm crowds down over the rock. The clouds hold still, and the outcrop holds the rest. Whatever the pointing is for has not been named - and neither man is the first to name it.\n\n© Wayne Heim",
+    "story": "The finger picks the direction. The pistol stays down. One man points from the saddle like the sky owes him an answer; the other stands in the rocks with his gun hand quiet, reading whatever the pointing found. The storm behind them is making up its mind slower than they are.",
     "notes": "The light is the low light of a storm sky, gray-blue on the clouds, the pinto's brown and white bright against the dark rock. The composition is tall and vertical, the mounted cowboy at the left on the pinto, the standing cowboy at the right, the rocky outcrop filling the lower frame and the storm clouds taking the rest. In the lineage of the Pictorialist narrative, the image lets a single pointing arm hold a whole storm. The non-traditional choice is the sky itself: no landscape, no horizon - only two men, a horse, and a sky that takes the rest. The effect is tense and held; the viewer stands on the outcrop as the pointing holds, and the storm does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -2994,7 +3209,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 61,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 3,
+      "horses": 3
+    }
   },
   {
     "id": "i-Gjkng3g",
@@ -3035,7 +3254,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The brown horse drinks from the bucket, and the ridge rests. The white horse stands beside it, the man in the red vest sits on the grass with his legs stretched out, and the sky crowds down over the grass. A third figure sits half out of frame at the left edge, and the clouds keep the rest. Whatever the rest is for has not been named - and nobody up there is in a hurry to name it.\n\n© Wayne Heim",
+    "story": "The cup goes from one hand to the other over the horse's bowed head. The white horse waits saddled, the ridge waits in the wind, and the man at the edge of the frame keeps his rope and his counsel. A drink shared is a debt or a bond. Out here it is usually both, and nobody is keeping the ledger.",
     "notes": "The light is the low light of a cloudy sky, gray-blue on the clouds, the white horse bright against the dark grass and the red vest bright against the green. The composition is wide and horizontal, the two horses standing at the left and center, the sitting man at the right, the grassy ridge filling the lower frame and the dramatic clouds taking the rest. In the lineage of the Pictorialist narrative, the image lets a single bucket hold a whole rest. The non-traditional choice is the stillness itself: no ride, no gallop - only two horses, two men, and a ridge that takes the rest. The effect is quiet and held; the viewer sits on the ridge as the horse drinks, and the clouds do not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -3044,11 +3263,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 62,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 4,
+      "horses": 4
+    }
   },
   {
     "id": "i-KSjhpnn",
-    "title": "The Clearing",
+    "title": "Reluctance and Resolve",
     "description": "Two women face each other in a forest at Medora, North Dakota, a blonde woman in a plaid shirt with her arms outstretched and a woman in a fur-trimmed Native American dress reaching toward her. The blonde woman's long hair flows behind her, the fur-trimmed dress bright against the green, and their hands nearly touch in the sunlit clearing, the tall grass rising around them and the trees holding the light. The wide frame holds the whole meeting in a single glance - plaid, fur, and reaching hands, the forest holding the scene. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two women face each other in a forest, a blonde woman in a plaid shirt with her arms outstretched and a woman in fur-trimmed Native American dress reaching toward her.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-KSjhpnn/3/KKrQS5zGdmnZHjbBpQ9mCwwnKGkBhDLHjRbt6m3Np/XL/_WHO3286-Edit-Edit-Edit-2-XL.jpg",
@@ -3084,7 +3307,7 @@ export const galleryData = [
       "meeting",
       "painterly photography"
     ],
-    "story": "The hands do not meet yet. The blonde woman's arms stay outstretched, the fur-trimmed dress stays where it is, and the forest holds the light between them. The grass bends under a wind neither woman feels, and the sun comes down through the trees in pieces. Whatever the reaching is for has not been named - and neither woman is the first to name it.\n\n© Wayne Heim",
+    "story": "He pulls toward the trees. She leans toward everything behind her — and laughs while she does it. One hand holds on, the other points back, as if the way they came still gets a vote. The grip between them is the whole argument, and it is not letting go.",
     "notes": "The light is the dappled light of a sunlit forest, golden-green through the trees, the blonde hair bright against the dark green and the fur-trimmed dress warm against the grass. The composition is wide and horizontal, the two women facing each other across the center, their hands nearly touching, the tall grass filling the lower frame and the trees taking the rest. In the lineage of the Pictorialist narrative, the image lets a single reaching hand hold a whole forest. The non-traditional choice is the gap itself: no touch, no embrace - only two women, a clearing, and hands that have not yet met. The effect is tender and held; the viewer stands in the clearing as the reaching holds, and the forest does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -3093,7 +3316,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 63,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 1
+    }
   },
   {
     "id": "i-bq4FKvX",
@@ -3130,13 +3356,12 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 64,
     "themes": {
-      "sketches-of-legends": 2,
-      "whispering-reflection": 4
+      "cowboys-at-work": 1
     }
   },
   {
     "id": "i-R6gkCKR",
-    "title": "Face to Face",
+    "title": "Welcome Home",
     "description": "A bearded man with long wavy hair leans in close, face to face with a young girl in a floral dress, at Medora, North Dakota, as they gaze at each other tenderly, the reins in his hand and a horse's mane dark at the edge of the frame. The man's wavy hair falls over his forehead, the girl's floral dress bright against the pale mottled backdrop, and the dark leather reins hang from his hand between them. The tall frame holds the whole lean in a single glance - beard, floral dress, and reins, the pale backdrop holding the scene. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A bearded man with long wavy hair leans in close, face to face with a young girl in a floral dress, as they gaze at each other tenderly.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-R6gkCKR/0/MhfswdrqtXswZc9Tx8qZcdfcQN426ssQHTkP3bvth/XL/_WHO3897-Edit-Edit-XL.jpg",
@@ -3171,7 +3396,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The reins stay in his hand, and the lean does the rest. The bearded man bends close, the girl in the floral dress turns her face up, and the horse's mane stays dark at the edge of the frame. The pale backdrop holds the light, and nothing in the moment hurries. Whatever the lean is for has not been named - and neither of them is the first to name it.\n\n© Wayne Heim",
+    "story": "He has not even swung down yet. The reins are still in his fist, the horse still under him, and already he is bent to the one face that was waiting. Her chin is up, his is down, and the distance between them is doing all the talking. The ride is over. The arriving is not.",
     "notes": "The light is the soft light of a pale backdrop, blue-gray and cream on the mottled wall, the wavy hair bright against the dark beard and the floral dress bright against the pale ground. The composition is tall and vertical, the bearded man leaning in from the left, the girl's upturned face at the center, the dark reins hanging at the bottom and the horse's mane at the edge. In the lineage of the Pictorialist narrative, the image lets a single lean hold two faces in one frame. The non-traditional choice is the closeness itself: no landscape, no horse in full - only a lean, a floral dress, and reins in a hand. The effect is quiet and held; the viewer is close enough to feel the lean, and the moment does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -3180,7 +3405,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 65,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home": 11
+    }
   },
   {
     "id": "i-Mgmt7Dx",
@@ -3224,7 +3452,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 66,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "love-farewells": 8
+    }
   },
   {
     "id": "i-Fq42GPr",
@@ -3265,11 +3496,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 67,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 5,
+      "humor": 14
+    }
   },
   {
     "id": "i-NGJtWC2",
-    "title": "Under the Brim",
+    "title": "Line of Sight",
     "description": "A close-up of a cowboy in a wide-brimmed hat and checkered shirt aiming a long rifle directly at the camera at Fiddlers Green, South Dakota, his face shadowed under the hat brim. The rifle's barrel runs straight out of the frame, the cowboy's hands gripping it, the red neckerchief bright against the green checkered shirt and the dark blue-teal ground. The close crop leaves no distance between the viewer and the aim, only the shadowed face under the brim and the rifle's line. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A close-up of a cowboy in a wide-brimmed hat and checkered shirt aiming a long rifle directly at the camera, his face shadowed under the hat brim.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NGJtWC2/3/MDckW4ZqNTk2NJL6H6cZhmm9fwjWzPr3T8wtLBNpX/XL/_WHO4729-Edit-XL.jpg",
@@ -3302,7 +3537,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The brim keeps the face, and the rifle keeps the line. The checkered shirt stays where it is, the red neckerchief bright against the dark, and the hands hold the rifle steady. The blue-teal dark holds the rest, and the barrel points straight out of the frame. Whatever waits at the end of that line has not shown itself - and the brim does not lift.\n\n© Wayne Heim",
+    "story": "The brim keeps the face, and the rifle keeps the line. The checkered shirt stays where it is, the red neckerchief bright against the dark, and the hands hold the rifle steady. The blue-teal dark holds the rest, and the barrel points straight out of the frame. Whatever waits at the end of that line has not shown itself - and the brim does not lift.",
     "notes": "The light is the low light of a dark ground, blue-teal on the mottled backdrop, the checkered shirt pale against the dark and the red neckerchief bright at his throat. The composition is tall and vertical, the wide-brimmed hat filling the top, the rifle's barrel running straight out to the right, the shadowed face at the center and the hands gripping the rifle below. In the lineage of the Pictorialist portrait, the image lets a single rifle line hold a whole face in shadow. The non-traditional choice is the closeness itself: no landscape, no horse - only a hat, a rifle, and a face the brim will not give up. The effect is immediate and unflinching; the viewer meets the rifle's line head-on, and the brim does not lift.",
     "rating": 4,
     "galleries": [
@@ -3311,7 +3546,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 68,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 6
+    }
   },
   {
     "id": "i-Kncv2Pg",
@@ -3358,13 +3596,17 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     autoGenerated: false,
-    autoTitle: false
+    autoTitle: false,
+    "themes": {
+      "campfire-nights": 7,
+      "the-old-guard": 8
+    }
   },
   {
     "id": "i-M3fXnkq",
-    "title": "",
-    "description": "",
-    "alt": "Four young women in long dresses stand together with their backs to the camera, arms around each other, looking out over a vast prairie under a dramatic cloudy sky.",
+    "title": "Willing another Tomorrow",
+    "description": "Willing another Tomorrow is a painterly narrative Western photograph by Wayne Heim — a One-Image Movie in which three young women in period dress stand with their backs to the camera on a hilltop, arms around one another, looking out over a vast prairie valley under a dramatic cloudy sky. The backs-turned composition places the viewer beside them at the edge of an endless landscape, holding the hope, resolve, and uncertainty of a journey still ahead. A cinematic fine art Western print for collectors of frontier storytelling, historical Western photography, and narrative fine art.\n© Wayne Heim",
+    "alt": "Three young women in long dresses stand together with their backs to the camera, arms around each other, looking out over a vast prairie under a dramatic cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/K6q7NdQnVHCPZzz7ZvLnRK7TNRN6mLq9C28sbwgc4/XL/_WHO1071-Edit-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/K6q7NdQnVHCPZzz7ZvLnRK7TNRN6mLq9C28sbwgc4/XL/_WHO1071-Edit-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/Kv59w2rmr9RrdJtj2FxPxrRF3vVFzRnNjpxM6BqCV/L/_WHO1071-Edit-Edit-L.jpg",
@@ -3374,17 +3616,23 @@ export const galleryData = [
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/1/bDgFJntJgRcprs9hdC8k5hJnRcB7sbq7GpxkPGxF-1796237927-O/i-M3fXnkq.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-M3fXnkq/A",
     "keywords": [
-      "woman",
-      "dress",
-      "prairie",
-      "sky",
-      "cloud",
-      "group",
-      "outdoor",
-      "landscape"
+      "three women",
+      "period dress",
+      "long dresses",
+      "backs to camera",
+      "hilltop",
+      "prairie valley",
+      "dramatic cloudy sky",
+      "western frontier",
+      "pioneer women",
+      "narrative western photography",
+      "One-Image Movie",
+      "painterly western photography",
+      "companionship",
+      "frontier journey"
     ],
-    "story": "",
-    "notes": "",
+    "story": "Like morning coffee, each time serving a promise of \"tomorrow\". Weather, rivers, endless miles of desolation. Hope and supplies fade like the morning dew... Another \"tomorrow\" served.\n\nForward. Always forward. Blinders to the mounting costs. Every inch of progress met with more challenges, determination and blind faith... and another \"tomorrow\".\n\nEight hundred miles of promising tomorrows. Yet somewhere in that promise, she must once again find the strength to carry on — and will another tomorrow.",
+    "notes": "Light: soft, diffused daylight breaks through a dramatic cloudy sky, brightening the hilltop and the women's dresses against the muted tones of the prairie below. Composition: the three figures are grouped tightly at center on a rise, seen from behind, with the vast valley and horizon opening beyond them. The backs-turned, non-traditional choice withholds faces and identity, turning the figures into a shared vantage point rather than individual portraits. Effect: the viewer stands with them at the edge of the view, feeling the scale of the land ahead and the quiet steadiness of companionship before an unknown distance.",
     "rating": 4,
     "galleries": [
       "Other/Photo-Shoots/South-Dakota"
@@ -3392,7 +3640,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 70,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 19,
+      "the-long-trail": 5
+    }
   },
   {
     "id": "i-V6hWQms",
@@ -3433,7 +3685,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 71,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 20
+    }
   },
   {
     "id": "i-VXj8V5h",
@@ -3473,7 +3728,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The back does not turn. The man stands with his hat in his hand, the suspenders on his shoulders, and the dark parlor at his back. The window holds the light, and the woman's silhouette holds the window. An empty chair stands in the middle of the room, and the dark holds the rest. The hat stays in his hand.\n\n© Wayne Heim",
+    "story": "The back does not turn. The man stands with his hat in his hand, the suspenders on his shoulders, and the dark parlor at his back. The window holds the light, and the woman's silhouette holds the window. An empty chair stands in the middle of the room, and the dark holds the rest. The hat stays in his hand.",
     "notes": "The light is the bright light of a sunlit window, white-gold against the dark teal of the parlor, the man's white shirt bright against the dark and the woman's silhouette dark against the light. The composition is tall and vertical, the man's back filling the right foreground, the sunlit window at the left, the empty chair standing in the middle and the dark taking the rest. In the lineage of the Pictorialist interior, the image lets a single window hold a whole room. The non-traditional choice is the back itself: no face, no meeting - only a hat in a hand, a silhouette in a window, and a room that takes the rest. The effect is quiet and held; the viewer stands behind the man as the light holds, and the parlor does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -3482,7 +3737,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 72,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home": 12,
+      "love-farewells": 9
+    }
   },
   {
     "id": "i-k4b6c5b",
@@ -3526,9 +3785,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 73,
     "themes": {
-      "hardship-sorrow": 6,
-      "sketches-of-legends": 17,
-      "whispering-reflection": 15
+      "the-old-guard": 9
     }
   },
   {
@@ -3572,10 +3829,10 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 74,
     "themes": {
-      "cowboys-and-horses": 0,
-      "dust-thunder": 2,
       "the-chaise": 17,
-      "the-chase": 17
+      "cowboys-and-horses-narrative": 5,
+      "gunfights": 9,
+      "dust-thunder": 4
     }
   },
   {
@@ -3624,7 +3881,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 75,
     "themes": {
-      "law-outlaws": 83
+      "gunfights": 10,
+      "lawmen-outlaws": 5
     }
   },
   {
@@ -3675,7 +3933,11 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 76
+    "sortOrder": 76,
+    "themes": {
+      "gunfights": 11,
+      "lawmen-outlaws": 6
+    }
   },
   {
     "id": "i-B7ZSdfs",
@@ -3719,11 +3981,9 @@ export const galleryData = [
     "sortOrder": 77,
     "themes": {
       "women-of-the-west": 0,
-      "firelight-shadow": 1,
-      "frontier-women": 0,
-      "hardship-sorrow": 0,
-      "love-goodbye": 0,
-      "whispering-reflection": 0
+      "frontier-women-narrative": 21,
+      "campfire-nights": 8,
+      "love-farewells": 10
     }
   },
   {
@@ -3767,7 +4027,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 78,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 2
+    }
   },
   {
     "id": "i-b3wKqDw",
@@ -3806,7 +4069,7 @@ export const galleryData = [
       "grassy field",
       "painterly photography"
     ],
-    "story": "The arms go up, and the field holds the rest. The blue dress stands in the grass, the canvas tent stands at the left, and the river runs behind them both. The badlands hold still in the distance, and the sky holds its clouds. The stretch holds, and the field holds with it. Whatever comes next has not arrived yet - and the river does not hurry it.\n\n© Wayne Heim",
+    "story": "The arms go up, and the field holds the rest. The blue dress stands in the grass, the canvas tent stands at the left, and the river runs behind them both. The badlands hold still in the distance, and the sky holds its clouds. The stretch holds, and the field holds with it. Whatever comes next has not arrived yet - and the river does not hurry it.",
     "notes": "The light is the pale light of a cloudy sky, soft on the grass and the canvas tent, the blue dress bright against the green and the tent pale against the hills. The composition is wide and horizontal, the woman standing small at the center, the canvas tent at the left, the river running behind her and the badlands hills taking the distance. In the lineage of the Pictorialist landscape, the image lets a single stretch hold a whole field. The non-traditional choice is the smallness itself: no close-up, no portrait - only a woman, a tent, and a field that takes the rest. The effect is quiet and held; the viewer stands in the grass as the stretch holds, and the river does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -3815,11 +4078,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 79,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 22,
+      "the-long-trail": 6
+    }
   },
   {
     "id": "i-PdXB57m",
-    "title": "Flag Aloft",
+    "title": "Pronghorn Flag",
     "description": "Two cowboys crouch in tall grass on a hillside at Fiddlers Green, South Dakota, one holding a red flag aloft on a long pole while the other aims a rifle, under a cloudy sky. The cowboy in the light hat holds the long pole with the red flag snapping above him, the cowboy in the straw hat aims his rifle from the tall grass, and the rolling hills and green trees stretch behind them under the dramatic clouds. The wide frame holds the whole hillside in a single glance - flag, rifle, and grass, the cloudy sky holding the scene. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two cowboys crouch in tall grass on a hillside, one holding a red flag aloft on a long pole while the other aims a rifle, under a cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PdXB57m/0/M5Z5RhvL9cjzv96hh5fCj2QGVgHTNmMrSn59SrZc4/XL/_HF24351-Edit-XL.jpg",
@@ -3854,7 +4121,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The flag stays up, and the grass stays tall. One cowboy holds the pole, the other holds the rifle, and the hillside holds them both under a cloudy sky. The tall grass bends around their knees, and the red flag snaps in the wind. The rifle does not lower, and the flag does not come down.\n\n© Wayne Heim",
+    "story": "The flag stays up, and the grass stays tall. One cowboy holds the pole, the other holds the rifle, and the hillside holds them both under a cloudy sky. The tall grass bends around their knees, and the red flag snaps in the wind. The rifle does not lower, and the flag does not come down.",
     "notes": "The light is the low light of a cloudy sky, gray-blue on the clouds, the red flag bright against the pale sky and the tall grass green-brown in the foreground. The composition is wide and horizontal, the two cowboys crouched low in the grass at the center, the red flag rising on its long pole at the left, the rolling hills and green trees taking the distance and the dramatic clouds taking the rest. In the lineage of the Pictorialist narrative, the image lets a single red flag hold a whole hillside. The non-traditional choice is the crouch itself: no standing, no ride - only two men low in the grass, a flag, and a rifle. The effect is tense and held; the viewer crouches in the grass as the flag snaps, and the cloudy sky does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -3863,11 +4130,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 80,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work": 2
+    }
   },
   {
     "id": "i-H5RR9Fs",
-    "title": "Under the Orange Sky",
+    "title": "Eye of the Storm",
     "description": "Three cowboys on horseback cross a grassy prairie at sunset at Fiddlers Green, South Dakota, under a dramatic sky of intense orange-red clouds, one on a chestnut horse and another on a grey horse. The three riders move in a line across the prairie, the chestnut horse and the grey horse flanking the brown one, the grass bending under the hooves and the badlands hills low on the horizon. The wide frame holds the whole crossing in a single glance - three riders, three horses, and a sky on fire, the orange-red clouds holding the scene. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Three cowboys on horseback cross a grassy prairie at sunset under a dramatic sky of intense orange-red clouds, one on a chestnut horse and another on a grey horse.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H5RR9Fs/4/KdtbCgwdJbGNrmFgVMTML5P2FpZk2xrNGKmQd9K2T/XL/_WHO3964-Edit-Edit-XL.jpg",
@@ -3905,7 +4175,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The sky goes orange first. The three riders cross the prairie underneath it, the chestnut horse and the grey horse and the brown one between them, the grass bending under the hooves. The badlands hold still on the horizon, and the clouds hold their fire. The horses do not hurry, and the riders do not look back. The prairie takes the rest.\n\n© Wayne Heim",
+    "story": "The sky goes orange first. The three riders cross the prairie underneath it, the chestnut horse and the grey horse and the brown one between them, the grass bending under the hooves. The badlands hold still on the horizon, and the clouds hold their fire. The horses do not hurry, and the riders do not look back. The prairie takes the rest.",
     "notes": "The light is the low light of a sunset, orange-red on the clouds, the riders dark against the fire of the sky and the prairie gold-green below. The composition is wide and horizontal, the three riders moving in a line across the center, the horses' dark shapes against the bright sky, the grassy prairie filling the lower frame and the orange-red clouds taking the rest. In the lineage of the Pictorialist landscape, the image lets a single sunset hold a whole crossing. The non-traditional choice is the sky itself: no close-up, no portrait - only three riders, three horses, and a sky that takes the rest. The effect is warm and held; the viewer rides with them as the sky burns, and the prairie does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -3914,7 +4184,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 81,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 6,
+      "the-long-trail": 7
+    }
   },
   {
     "id": "i-X96mCPq",
@@ -3953,7 +4227,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The prairie goes on, and the riders go with it. Three horses in a line, the grass bending under the hooves, the badlands low on the horizon and the big cloudy sky taking the rest. The clouds move above them, and the grass moves below them. The horses keep their line, and the prairie keeps its distance.\n\n© Wayne Heim",
+    "story": "The prairie goes on, and the riders go with it. Three horses in a line, the grass bending under the hooves, the badlands low on the horizon and the big cloudy sky taking the rest. The clouds move above them, and the grass moves below them. The horses keep their line, and the prairie keeps its distance.",
     "notes": "The light is the soft light of a cloudy sky, blue-gray on the clouds, the golden grass bright below and the badlands hills tan on the horizon. The composition is wide and horizontal, the three riders moving in a line across the center, the horses' dark shapes against the pale grass, the golden prairie filling the lower frame and the big cloudy sky taking the rest. In the lineage of the Pictorialist landscape, the image lets a single sky hold a whole prairie. The non-traditional choice is the vastness itself: no close-up, no portrait - only three riders, three horses, and a prairie that takes the rest. The effect is open and held; the viewer rides with them as the grass bends, and the horizon does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -3962,7 +4236,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 82,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 7,
+      "the-long-trail": 8
+    }
   },
   {
     "id": "i-k4B5f5g",
@@ -4002,7 +4280,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The grass flies, and the horses do not slow. Two riders gallop through the tall prairie grass, the revolver out in front, and the badlands hold still on the horizon. The dust rises behind them, and the cloudy sky holds above them. The gallop holds, and the revolver holds with it.\n\n© Wayne Heim",
+    "story": "The grass flies, and the horses do not slow. Two riders gallop through the tall prairie grass, the revolver out in front, and the badlands hold still on the horizon. The dust rises behind them, and the cloudy sky holds above them. The gallop holds, and the revolver holds with it.",
     "notes": "The light is the pale light of a cloudy sky, soft on the golden grass and the badlands hills, the riders dark against the pale ground and the revolver dark against the sky. The composition is wide and horizontal, the two riders galloping across the center, the grey horse and the chestnut horse in full stride, the tall grass filling the lower frame and the badlands hills taking the distance. In the lineage of the Pictorialist narrative, the image lets a single revolver hold a whole gallop. The non-traditional choice is the speed itself: no standing, no portrait - only two riders, two horses, and grass flying under the hooves. The effect is fast and held; the viewer rides with them as the grass flies, and the badlands do not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -4011,7 +4289,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 83,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 5
+    }
   },
   {
     "id": "i-7XF2NrG",
@@ -4054,7 +4335,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The light goes low, and the horses go fast. Three riders gallop across the prairie under a sky of golden cloud, the grass bending under the hooves and the rolling hills taking the horizon. The badlands hold still, and the clouds keep their gold. The sun is going down, and the horses are not.\n\n© Wayne Heim",
+    "story": "The light goes low, and the horses go fast. Three riders gallop across the prairie under a sky of golden cloud, the grass bending under the hooves and the rolling hills taking the horizon. The badlands hold still, and the clouds keep their gold. The sun is going down, and the horses are not.",
     "notes": "The light is the low light of a sunset, golden on the clouds, the riders dark against the pale grass and the badlands hills tan on the horizon. The composition is wide and horizontal, the three riders galloping in a line across the center, the horses in full stride, the golden prairie filling the lower frame and the dramatic cloudy sky taking the rest. In the lineage of the Pictorialist landscape, the image lets a single sunset hold a whole gallop. The non-traditional choice is the speed itself: no standing, no walking - only three riders, three horses, and a sky going down. The effect is fast and warm; the viewer gallops with them as the light goes low, and the horizon does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -4063,7 +4344,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 84,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 6,
+      "the-long-trail": 9
+    }
   },
   {
     "id": "i-bfKMXS9",
@@ -4121,7 +4406,10 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 85,
     "themes": {
-      "law-outlaws": 10
+      "gunfights": 12,
+      "whiskey-tales": 9,
+      "frontier-home": 13,
+      "humor": 15
     }
   },
   {
@@ -4163,7 +4451,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 86,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 23
+    }
   },
   {
     "id": "i-Lbd9fRD",
@@ -4201,7 +4492,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "One hand holds the revolver, and the other holds the light. The white beard hangs over the striped shirt, the wide-brimmed hat shadows the face, and the wooden wall stands at his back. The lantern glows at the bottom, and the mist holds the rest. Whatever he is waiting for has not shown itself - and neither hand lets go.\n\n© Wayne Heim",
+    "story": "One hand holds the revolver, and the other holds the light. The white beard hangs over the striped shirt, the wide-brimmed hat shadows the face, and the wooden wall stands at his back. The lantern glows at the bottom, and the mist holds the rest. Whatever he is waiting for has not shown itself - and neither hand lets go.",
     "notes": "The light is the warm light of a lit lantern, golden at the bottom of the frame, the white beard bright against the striped shirt and the wide-brimmed hat dark against the misty ground. The composition is tall and vertical, the elderly man peering from behind the wooden wall at the left, the revolver in his right hand and the lantern glowing in his left, the misty pale ground taking the rest. In the lineage of the Pictorialist portrait, the image lets a single lantern hold a whole figure. The non-traditional choice is the pair itself: no single weapon, no single light - only a revolver in one hand, a lantern in the other, and a beard that takes the rest. The effect is weathered and held; the viewer meets the old man's eyes as the lantern glows, and the mist does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -4210,11 +4501,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 87,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights": 9,
+      "the-old-guard": 10
+    }
   },
   {
     "id": "i-qS5cr4C",
-    "title": "The Lasso",
+    "title": "Every loose end gets tied.",
     "description": "A mustached man in a wide-brimmed hat, striped shirt, and tan vest twirls a lasso in the air at Old Bedford Village, Pennsylvania, standing in a dusty field with trees behind, in a black-and-white photograph rendered in warm sepia tones. The man stands with his right hand raised, the lasso looping above him, the coiled rope in his left hand and the holster at his hip, the dark trees behind him and the white building at the right. The wide frame holds the whole twirl in a single glance - hat, vest, and rope, the sepia tones holding the scene. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A mustached man in a wide-brimmed hat, striped shirt, and tan vest twirls a lasso in the air, standing in a dusty field with trees behind, in a black-and-white photograph.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-qS5cr4C/0/MKkPDt23JnH5mXVGr3qFkg98sSSPnh3vzLTD4KkVT/XL/_HF20207-Edit-2-XL.jpg",
@@ -4251,7 +4546,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The rope goes up, and the dust stays down. The mustached man stands in the field, the lasso looping above him, the tan vest bright against the sepia sky. The trees hold still behind him, and the white building holds its quiet. The loop holds, and the man holds with it.\n\n© Wayne Heim",
+    "story": "\"T.U.L.E. Work\" — tying up loose ends. Out here, nothing stays unfinished.",
     "notes": "The light is the warm light of a sepia photograph, brown-gold on the tan vest and the dusty field, the striped shirt pale against the dark trees and the white building bright at the right. The composition is wide and horizontal, the mustached man standing at the center, the lasso looping above him, the dark trees taking the left and the pale sky taking the rest. In the lineage of the Pictorialist portrait, the image lets a single rope hold a whole field. The non-traditional choice is the tone itself: no color at all - only warm sepia, a hat, and a rope in the air. The effect is vintage and held; the viewer stands in the dust as the loop holds, and the sepia does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -4260,7 +4555,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 88,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work": 3,
+      "whiskey-tales": 10,
+      "humor": 16
+    }
   },
   {
     "id": "i-4zxZQQ2",
@@ -4309,9 +4609,8 @@ export const galleryData = [
     "themes": {
       "women-of-the-west": 66,
       "cowboys-with-horses": 1,
-      "cowboys-and-horses": 1,
-      "frontier-women": 1,
-      "na-narrative-color-images": 6
+      "cowboys-and-horses-narrative": 8,
+      "the-long-trail": 10
     }
   },
   {
@@ -4356,7 +4655,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The dog sits in the grass, and the rider sits on the horse. The pack horse lowers its head to the grass, the bedroll draped behind the saddle, and the sky breaks open above them all - gold through the gray, the clouds piled high. Nobody here is going anywhere. The horse stands, the dog sits, and the prairie goes on in every direction. Whatever the wait is for has not arrived yet - and the clouds are in no hurry to give it up.\n\n© Wayne Heim",
+    "story": "The dog sits in the grass, and the rider sits on the horse. The pack horse lowers its head to the grass, the bedroll draped behind the saddle, and the sky breaks open above them all - gold through the gray, the clouds piled high. Nobody here is going anywhere. The horse stands, the dog sits, and the prairie goes on in every direction. Whatever the wait is for has not arrived yet - and the clouds are in no hurry to give it up.",
     "notes": "The light is the warm light of a breaking sky, gold through gray clouds over the prairie, the tan duster and the dark horse bright against the golden grass. The composition is wide and horizontal, the rider and his horse at the center, the pack horse behind them and the black dog low at the left, the sky taking the upper half. In the lineage of the Pictorialist portrait, the image lets a halt hold a whole prairie. The non-traditional choice is the dog: a black shape in the grass at the edge, sitting the wait out with the rider. The effect is patient and held; the viewer stands in the grass as the clouds break, and the wait does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -4365,11 +4664,16 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 90,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 9,
+      "horses": 5,
+      "the-long-trail": 11
+    }
   },
   {
     "id": "i-NXM7bSq",
-    "title": "Looking Back",
+    "title": "Second Thoughts",
     "description": "A young woman in a wide-brimmed straw hat, blouse, and apron looks back over her shoulder at Fiddlers Green, South Dakota, a bucket in her hand at her side, her long hair moving in the wind. She stands in a pale, hazy field under a soft sky, the light warm on the straw hat and the rust-brown skirt. The tall frame holds the whole turn in a single glance - hat, hair, and bucket, the field going on behind her. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A young woman in a wide-brimmed straw hat, blouse, and apron looks back over her shoulder, a bucket in her hand at her side, her long hair moving in the wind in a pale, hazy field.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-NXM7bSq/2/MMGg9VWJzQrK82XK2mjFpCXkW9vc77BwCgDfSVCXw/XL/_HF25353-Edit-XL.jpg",
@@ -4405,7 +4709,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "She turns back. The straw hat holds its shade, the long hair moves in the wind, and the bucket stays in her hand at her side. The field goes on behind her, pale and hazy, and the light holds where it is. She does not turn all the way around. The turn is enough. Whatever comes next has not arrived yet - and the bucket does not leave her hand.\n\n© Wayne Heim",
+    "story": "She turns back. The straw hat holds its shade, the long hair moves in the wind, and the bucket stays in her hand at her side. The field goes on behind her, pale and hazy, and the light holds where it is. She does not turn all the way around. The turn is enough. Whatever comes next has not arrived yet - and the bucket does not leave her hand.",
     "notes": "The light is the warm light of a hazy field, pale gold on the straw hat and the cream blouse, the rust-brown skirt dark against the soft grass. The composition is tall and narrow, the young woman standing at the center, her body turned away and her face turned back, the bucket low at her side and the field going on behind her. In the lineage of the Pictorialist portrait, the image lets a single turn carry a whole field. The non-traditional choice is the bucket: an everyday weight in a portrait of looking back. The effect is quiet and held; the viewer stands where the turn lands, and the field does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -4414,7 +4718,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 91,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 24
+    }
   },
   {
     "id": "i-gxMVNh3",
@@ -4463,8 +4770,7 @@ export const galleryData = [
     "sortOrder": 92,
     "themes": {
       "women-of-the-west": 40,
-      "love-goodbye": 1,
-      "whispering-reflection": 5
+      "frontier-home": 14
     }
   },
   {
@@ -4503,7 +4809,12 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 93,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 10,
+      "gunfights": 13,
+      "dust-thunder": 7
+    }
   },
   {
     "id": "i-Wx5scCf",
@@ -4546,8 +4857,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 94,
     "themes": {
-      "dust-thunder": 5,
-      "na-narrative-color-images": 23
+      "gunfights": 14
     }
   },
   {
@@ -4594,8 +4904,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 95,
     "themes": {
-      "cowboys-and-horses": 6,
-      "firelight-shadow": 10
+      "cowboys-and-horses-narrative": 11,
+      "dust-thunder": 8,
+      "the-long-trail": 12
     }
   },
   {
@@ -4635,7 +4946,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The lantern sits low, and the dark takes the rest. The man holds his rifle upright, his face down in the shadow of the brim, and the red wheel stands behind him in the dark. The lantern's glow warms his hand on his knee, and the rifle stays where it is. The night does not ask, and the man does not answer.\n\n© Wayne Heim",
+    "story": "The lantern sits low, and the dark takes the rest. The man holds his rifle upright, his face down in the shadow of the brim, and the red wheel stands behind him in the dark. The lantern's glow warms his hand on his knee, and the rifle stays where it is. The night does not ask, and the man does not answer.",
     "notes": "The light is the warm light of a single lantern, golden on the man's hand and knee, the red wheel dark behind him and the night closing in from every side. The composition is wide and horizontal, the sitting man at the center, the rifle standing upright at his right, the lantern glowing at the bottom and the red wheel taking the right. In the lineage of the Pictorialist narrative, the image lets a single lantern's glow hold a whole night. The non-traditional choice is the darkness itself: no fire, no stars - only a man, a rifle, and a lantern that takes the rest. The effect is quiet and held; the viewer sits in the dark as the lantern glows, and the night does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -4644,7 +4955,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 96,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights": 10
+    }
   },
   {
     "id": "i-fM9qmKW",
@@ -4695,8 +5009,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 97,
     "themes": {
-      "aces-smoke-whiskey": 11,
-      "sketches-of-legends": 12
+      "whiskey-tales": 11,
+      "the-old-guard": 11
     }
   },
   {
@@ -4741,9 +5055,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 98,
     "themes": {
-      "firelight-shadow": 16,
-      "hardship-sorrow": 8,
-      "whispering-reflection": 18
+      "campfire-nights": 11,
+      "love-farewells": 11
     }
   },
   {
@@ -4784,7 +5097,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The horns speak first. The rock answers second. Everything after that is waiting - the rifle across his knees, the light coming down in pieces, the grass holding still. The sound has not come yet, and the ravine is in no hurry to give it one.\n\n© Wayne Heim",
+    "story": "The horns speak first. The rock answers second. Everything after that is waiting - the rifle across his knees, the light coming down in pieces, the grass holding still. The sound has not come yet, and the ravine is in no hurry to give it one.",
     "notes": "The light is the low light of a ravine, sunlight breaking through the grass and wildflowers above, the rock walls dark on either side and the warrior lit where the light reaches. The composition is tall and narrow, the crouched figure low in the frame, the horns curving up into the grass and the rifle lying across his knees. In the lineage of the Pictorialist portrait, the image lets a single crouch hold a whole ravine. The non-traditional choice is the horns themselves: a headdress that reads as animal and man at once, rising out of the rock. The effect is held and watchful; the viewer crouches with him in the ravine, and the sound does not come.",
     "rating": 4,
     "galleries": [
@@ -4793,7 +5106,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 99,
     "first_seen": "2026-12-08",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 3
+    }
   },
   {
     "id": "i-NdQnj6P",
@@ -4837,10 +5153,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 100,
-    "themes": {
-      "firelight-shadow": 4,
-      "whispering-reflection": 6
-    }
+    "themes": {}
   },
   {
     "id": "i-LJqNMfd",
@@ -4879,7 +5192,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The tree is the biggest thing in the field, and she is the smallest. The white dress sits at the fence, the canopy spreads above her, and the dusk comes down over all of it. The fence runs on in both directions, and the grass does not hurry. The sky darkens over the tree, and the field goes quiet around her. The white dress stays where it is.\n\n© Wayne Heim",
+    "story": "The tree is the biggest thing in the field, and she is the smallest. The white dress sits at the fence, the canopy spreads above her, and the dusk comes down over all of it. The fence runs on in both directions, and the grass does not hurry. The sky darkens over the tree, and the field goes quiet around her. The white dress stays where it is.",
     "notes": "The light is the low light of dusk, pale blue-gray on the spreading tree and the white dress, the warm horizon glowing at the left behind the fence. The composition is tall and narrow, the tree rising through the frame, the small woman sitting at the fence at the bottom, the fence running across the lower third and the moody sky taking the rest. In the lineage of the Pictorialist landscape, the image lets a single tree hold a whole field. The non-traditional choice is the scale: the woman is the smallest thing in the frame, and the tree is the biggest. The effect is quiet and held; the viewer stands in the grass as the dusk comes down, and the sitting does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -4888,7 +5201,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 101,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 25
+    }
   },
   {
     "id": "i-G7csptc",
@@ -4936,11 +5252,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 102,
     "themes": {
-      "cowboys-and-horses": 22,
-      "frontier-women": 8,
-      "hardship-sorrow": 20,
-      "love-goodbye": 26,
-      "whispering-reflection": 49
+      "frontier-women-narrative": 26,
+      "the-long-trail": 13
     }
   },
   {
@@ -5008,8 +5321,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 103,
     "themes": {
-      "law-outlaws": 7,
-      "whispering-reflection": 13
+      "lawmen-outlaws": 7,
+      "the-long-trail": 14
     }
   },
   {
@@ -5050,7 +5363,8 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 104,
     "themes": {
-      "na-narrative-color-images": 62
+      "horses": 6,
+      "na-narrative-color-images": 4
     },
     "contentSource": "human"
   },
@@ -5098,7 +5412,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 105
+    "sortOrder": 105,
+    "themes": {
+      "cowboys-at-work": 4,
+      "the-old-guard": 12
+    }
   },
   {
     "id": "i-Vhv8w9H",
@@ -5148,13 +5466,13 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 106,
     "themes": {
-      "na-narrative-color-images": 4
+      "na-narrative-color-images": 5
     },
     "contentSource": "human"
   },
   {
     "id": "i-H9WnQws",
-    "title": "Rifle at the Creek",
+    "title": "Defying Fate",
     "description": "A woman in a straw hat and vest sits by a creek at Fiddlers Green, South Dakota, holding a rifle upright, a patterned bag beside her in the grass. She sits with her back to the camera, the creek winding through the green before her, the hills rising in the distance under a pale sky. The wide frame holds the whole sitting in a single glance - hat, rifle, and bag, the creek taking the middle. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A woman in a straw hat and vest sits by a creek holding a rifle upright, a patterned bag beside her in the grass, seen from behind under a pale sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-H9WnQws/3/LQBNrJrmwFcxXh22zXs7RfJrwrRMqjnJVdb6VsR8f/XL/_HF20514-Edit-2-Edit-XL.jpg",
@@ -5194,7 +5512,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The rifle stands upright, and the creek runs on. The straw hat shades her back, the vest holds its line, and the patterned bag sits in the grass beside her. The creek winds through the green, the hills rise in the distance, and the sky holds its clouds. She does not turn around. The rifle does not lower. Whatever she is waiting for has not arrived yet - and the creek keeps its own time.\n\n© Wayne Heim",
+    "story": "The rifle stands upright, and the creek runs on. The straw hat shades her back, the vest holds its line, and the patterned bag sits in the grass beside her. The creek winds through the green, the hills rise in the distance, and the sky holds its clouds. She does not turn around. The rifle does not lower. Whatever she is waiting for has not arrived yet - and the creek keeps its own time.",
     "notes": "The light is the bright light of a summer creek, sun on the straw hat and the green grass, the blue water winding through the middle and the hills pale in the distance. The composition is wide and horizontal, the woman sitting at the center with her back to the camera, the rifle rising beside her, the patterned bag low at her right and the creek curving through the left. In the lineage of the Pictorialist landscape, the image lets a single sitting hold a whole creek. The non-traditional choice is the bag: a floral shape in the grass beside a rifle. The effect is quiet and held; the viewer sits in the grass as the creek runs on, and the sitting does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -5203,7 +5521,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 107,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 27
+    }
   },
   {
     "id": "i-2Xw7qGL",
@@ -5244,7 +5565,11 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 108,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "dust-thunder": 9,
+      "the-long-trail": 15
+    }
   },
   {
     "id": "i-m6WKrNG",
@@ -5282,7 +5607,11 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "normal",
-    "sortOrder": 109
+    "sortOrder": 109,
+    "themes": {
+      "frontier-women-narrative": 28,
+      "love-farewells": 12
+    }
   },
   {
     "id": "i-jcLJT4J",
@@ -5327,15 +5656,14 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 110,
     "themes": {
-      "frontier-women": 32,
-      "love-goodbye": 22,
-      "sketches-of-legends": 44,
-      "whispering-reflection": 46
+      "frontier-women-narrative": 29,
+      "frontier-home": 15,
+      "love-farewells": 13
     }
   },
   {
     "id": "i-9BJr2pc",
-    "title": "Leaning on the Fence",
+    "title": "Impressionistic",
     "description": "A young girl in a wide-brimmed straw hat and a long light dress leans against a dark wooden fence at Fiddlers Green, South Dakota, her arm resting on it, gazing off to the side in warm light. The straw hat shades her eyes, the red-checkered neckerchief bright against the cream dress, the dark planks of the fence behind her. The tall frame holds the whole lean in a single glance - hat, neckerchief, and fence, the warm light taking the upper half. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A young girl wearing a wide-brimmed straw hat and a long light dress leans against a dark wooden fence with her arm resting on it, gazing off to the side in warm light.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-9BJr2pc/0/NfTmRXtxwbk2HnSM9Rjkzn7dxqpGFNQDcG8pfFNq8/XL/_HF28398-Edit-Edit-XL.jpg",
@@ -5369,7 +5697,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "She does not look at the camera. The straw hat shades her eyes, the neckerchief holds its red check, and her arm rests on the dark fence. The warm light holds where it is, and the dark planks hold the rest. She leans, and the fence leans with her. Whatever comes next has not arrived yet - and the warm light does not hurry it.\n\n© Wayne Heim",
+    "story": "They said I'd be impressed.\nEasy to please they said.\nGoing on three months now...\nAnother day of waiting to be impressed by this.",
     "notes": "The light is the warm light of a fence at golden hour, pale gold on the straw hat and the cream dress, the red-checkered neckerchief bright against the dark planks. The composition is tall and narrow, the young girl standing at the center, her body leaning on the fence and her face turned to the side, the dark planks taking the background and the warm light taking the rest. In the lineage of the Pictorialist portrait, the image lets a single lean hold a whole fence. The non-traditional choice is the neckerchief: a red check in a portrait of quiet. The effect is still and held; the viewer stands where the lean lands, and the fence does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -5378,7 +5706,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 111,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home": 16
+    }
   },
   {
     "id": "i-rfFBRQM",
@@ -5423,10 +5754,8 @@ export const galleryData = [
     "sortOrder": 112,
     "themes": {
       "women-of-the-west": 4,
-      "frontier-women": 5,
-      "hardship-sorrow": 5,
-      "love-goodbye": 4,
-      "whispering-reflection": 11
+      "frontier-women-narrative": 30,
+      "love-farewells": 14
     }
   },
   {
@@ -5477,7 +5806,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 113,
     "themes": {
-      "law-outlaws": 82
+      "gunfights": 15
     }
   },
   {
@@ -5531,7 +5860,10 @@ export const galleryData = [
     "sortOrder": 114,
     "themes": {
       "women-of-the-west": 56,
-      "frontier-women": 100
+      "lawmen-outlaws": 8,
+      "whiskey-tales": 12,
+      "frontier-home": 17,
+      "humor": 17
     }
   },
   {
@@ -5584,17 +5916,12 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 115,
     "themes": {
-      "cowboys-with-horses": 5,
-      "cowboys-and-horses": 5,
-      "firelight-shadow": 6,
-      "law-outlaws": 6,
-      "sketches-of-legends": 7,
-      "whispering-reflection": 9
+      "cowboys-with-horses": 5
     }
   },
   {
     "id": "i-Qz68CtR",
-    "title": "The Blanket and the Rifle",
+    "title": "New Beginnings",
     "description": "Two people sit on a grassy hillside at Fiddlers Green, South Dakota, seen from behind, one in fringed buckskin with a rifle slung on his back and the other wrapped in a striped blanket, looking out over rocky badlands hills. They sit in the tall grass, the buckskin fringe still, the blanket's stripes bright against the green, the badlands rising in the distance under a pale sky. The tall frame holds the whole sitting in a single glance - backs, rifle, and blanket, the hills taking the rest. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two people sit on a grassy hillside seen from behind, one in fringed buckskin with a rifle slung on his back and the other wrapped in a striped blanket, looking out over rocky badlands hills.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-Qz68CtR/3/LCGp6fjKFvTjZDr3KSBRmNQ34LTXwm6gGdfCpfbgp/XL/_HF25792-Edit-XL.jpg",
@@ -5633,7 +5960,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "Two backs, and the land beyond them. The fringed buckskin holds the rifle, the striped blanket holds the shoulders, and the grass bends around them both. The badlands rise in the distance, and the sky holds its pale light. Neither one turns around. The rifle does not move, and the blanket does not slip. The land goes on in every direction, and the two sit where it is.\n\n© Wayne Heim",
+    "story": "Two backs, and the land beyond them. The fringed buckskin holds the rifle, the striped blanket holds the shoulders, and the grass bends around them both. The badlands rise in the distance, and the sky holds its pale light. Neither one turns around. The rifle does not move, and the blanket does not slip. The land goes on in every direction, and the two sit where it is.",
     "notes": "The light is the warm light of a hillside, pale gold on the buckskin fringe and the striped blanket, the tall grass green around them and the badlands pale in the distance. The composition is tall and narrow, the two figures sitting at the center with their backs to the camera, the rifle rising behind one shoulder and the blanket's stripes bright on the other, the grass taking the foreground and the hills taking the rest. In the lineage of the Pictorialist landscape, the image lets two backs hold a whole hillside. The non-traditional choice is the backs themselves: no faces at all, only a rifle and a blanket. The effect is quiet and held; the viewer sits in the grass behind them, and the hillside does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -5642,7 +5969,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 116,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 6
+    }
   },
   {
     "id": "i-trZrk2w",
@@ -5688,8 +6018,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 117,
     "themes": {
-      "firelight-shadow": 8,
-      "law-outlaws": 8
+      "cowboys-and-horses-narrative": 12,
+      "lawmen-outlaws": 9,
+      "campfire-nights": 12
     }
   },
   {
@@ -5767,10 +6098,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 119,
     "themes": {
-      "aces-smoke-whiskey": 12,
-      "firelight-shadow": 11,
-      "law-outlaws": 12,
-      "sketches-of-legends": 11
+      "whiskey-tales": 13,
+      "humor": 18
     }
   },
   {
@@ -5821,11 +6150,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 120,
     "themes": {
-      "aces-smoke-whiskey": 15,
-      "firelight-shadow": 17,
-      "hardship-sorrow": 9,
-      "love-goodbye": 9,
-      "whispering-reflection": 19
+      "campfire-nights": 13,
+      "love-farewells": 15,
+      "the-old-guard": 13
     }
   },
   {
@@ -5872,9 +6199,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 121,
     "themes": {
-      "aces-smoke-whiskey": 22,
-      "firelight-shadow": 9,
-      "law-outlaws": 11
+      "lawmen-outlaws": 10,
+      "whiskey-tales": 14
     }
   },
   {
@@ -5921,9 +6247,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 122,
     "themes": {
-      "aces-smoke-whiskey": 0,
-      "firelight-shadow": 23,
-      "whispering-reflection": 27
+      "whiskey-tales": 15,
+      "the-old-guard": 14
     }
   },
   {
@@ -5977,9 +6302,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 123,
     "themes": {
-      "firelight-shadow": 3,
-      "law-outlaws": 4,
-      "sketches-of-legends": 3
+      "lawmen-outlaws": 11,
+      "campfire-nights": 14,
+      "humor": 19
     }
   },
   {
@@ -6027,10 +6352,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 124,
     "themes": {
-      "aces-smoke-whiskey": 44,
-      "firelight-shadow": 83,
-      "sketches-of-legends": 135,
-      "whispering-reflection": 107
+      "whiskey-tales": 16
     }
   },
   {
@@ -6076,8 +6398,8 @@ export const galleryData = [
     "sortOrder": 125,
     "themes": {
       "women-of-the-west": 65,
-      "firelight-shadow": 12,
-      "frontier-women": 13
+      "frontier-women-narrative": 31,
+      "flashpoint": 7
     }
   },
   {
@@ -6125,8 +6447,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 126,
     "themes": {
-      "frontier-women": 6,
-      "sketches-of-legends": 27
+      "frontier-women-narrative": 32,
+      "whiskey-tales": 17,
+      "humor": 20
     }
   },
   {
@@ -6167,7 +6490,7 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 127,
     "themes": {
-      "na-narrative-color-images": 1
+      "na-narrative-color-images": 8
     },
     "contentSource": "ai"
   },
@@ -6210,10 +6533,7 @@ export const galleryData = [
     "sortOrder": 128,
     "themes": {
       "women-of-the-west": 51,
-      "cowboys-and-horses": 78,
-      "frontier-women": 98,
-      "love-goodbye": 50,
-      "whispering-reflection": 99
+      "horses": 7
     }
   },
   {
@@ -6257,9 +6577,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 129,
     "themes": {
-      "aces-smoke-whiskey": 25,
-      "firelight-shadow": 15,
-      "whispering-reflection": 17
+      "frontier-home": 18
     }
   },
   {
@@ -6304,7 +6622,12 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
     ],
     "visibility": "show",
-    "sortOrder": 130
+    "sortOrder": 130,
+    "themes": {
+      "whiskey-tales": 18,
+      "the-old-guard": 15,
+      "humor": 21
+    }
   },
   {
     "id": "i-Nn7scqm",
@@ -6352,7 +6675,7 @@ export const galleryData = [
     "sortOrder": 131,
     "themes": {
       "women-of-the-west": 6,
-      "frontier-women": 7
+      "frontier-women-narrative": 33
     }
   },
   {
@@ -6404,9 +6727,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 132,
     "themes": {
-      "aces-smoke-whiskey": 21,
-      "dust-thunder": 6,
-      "frontier-women": 34
+      "lawmen-outlaws": 12
     }
   },
   {
@@ -6448,8 +6769,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 133,
     "themes": {
-      "dust-thunder": 1,
-      "na-narrative-color-images": 25
+      "gunfights": 16
     }
   },
   {
@@ -6494,9 +6814,9 @@ export const galleryData = [
     "sortOrder": 134,
     "themes": {
       "women-of-the-west": 3,
-      "frontier-women": 4,
-      "hardship-sorrow": 3,
-      "love-goodbye": 3
+      "the-long-trail": 16,
+      "love-farewells": 16,
+      "humor": 22
     }
   },
   {
@@ -6542,7 +6862,8 @@ export const galleryData = [
     "sortOrder": 135,
     "themes": {
       "cowboys-with-horses": 7,
-      "cowboys-and-horses": 11
+      "coaches-wagons": 10,
+      "lawmen-outlaws": 13
     }
   },
   {
@@ -6588,10 +6909,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 136,
     "themes": {
-      "cowboys-and-horses": 79,
-      "dust-thunder": 3,
       "the-chaise": 15,
-      "the-chase": 15
+      "cowboys-and-horses-narrative": 13,
+      "cowboys-at-work": 5
     },
     "contentSource": "ai"
   },
@@ -6637,7 +6957,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 137,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work": 6,
+      "coaches-wagons": 11,
+      "campfire-nights": 15
+    }
   },
   {
     "id": "i-3SxncXS",
@@ -6682,8 +7007,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 138,
     "themes": {
-      "sketches-of-legends": 5,
-      "whispering-reflection": 7
+      "the-old-guard": 16
     }
   },
   {
@@ -6729,10 +7053,7 @@ export const galleryData = [
     "sortOrder": 139,
     "themes": {
       "women-of-the-west": 55,
-      "frontier-women": 104,
-      "hardship-sorrow": 42,
-      "sketches-of-legends": 133,
-      "whispering-reflection": 103
+      "frontier-women-narrative": 34
     }
   },
   {
@@ -6792,7 +7113,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 140,
     "themes": {
-      "sketches-of-legends": 19
+      "whiskey-tales": 19,
+      "frontier-home": 19,
+      "humor": 23
     }
   },
   {
@@ -6832,8 +7155,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 141,
     "themes": {
-      "firelight-shadow": 19,
-      "whispering-reflection": 23
+      "the-old-guard": 17
     }
   },
   {
@@ -6873,10 +7195,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 142,
     "themes": {
-      "frontier-women": 21,
-      "hardship-sorrow": 10,
-      "love-goodbye": 10,
-      "whispering-reflection": 24
+      "frontier-women-narrative": 35,
+      "coaches-wagons": 12,
+      "the-long-trail": 17
     },
     "contentSource": "human"
   },
@@ -6937,9 +7258,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 143,
     "themes": {
-      "aces-smoke-whiskey": 4,
-      "firelight-shadow": 18,
-      "law-outlaws": 17
+      "gunfights": 17,
+      "lawmen-outlaws": 14
     }
   },
   {
@@ -6997,8 +7317,8 @@ export const galleryData = [
     "sortOrder": 144,
     "themes": {
       "women-of-the-west": 8,
-      "frontier-women": 10,
-      "love-goodbye": 6
+      "frontier-women-narrative": 36,
+      "love-farewells": 17
     }
   },
   {
@@ -7044,8 +7364,8 @@ export const galleryData = [
     "sortOrder": 145,
     "themes": {
       "cowboys-with-horses": 6,
-      "cowboys-and-horses": 7,
-      "whispering-reflection": 10
+      "horses": 8,
+      "cowboys-at-work": 7
     },
     "contentSource": "human"
   },
@@ -7087,7 +7407,11 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "normal",
-    "sortOrder": 146
+    "sortOrder": 146,
+    "themes": {
+      "cowboys-and-horses-narrative": 14,
+      "gunfights": 18
+    }
   },
   {
     "id": "i-QB4jLsH",
@@ -7129,8 +7453,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 147,
     "themes": {
-      "dust-thunder": 8,
-      "law-outlaws": 15
+      "gunfights": 19,
+      "dust-thunder": 10
     }
   },
   {
@@ -7178,7 +7502,8 @@ export const galleryData = [
     "sortOrder": 148,
     "themes": {
       "cowboys-with-horses": 8,
-      "cowboys-and-horses": 10
+      "cowboys-and-horses-narrative": 15,
+      "flashpoint": 8
     }
   },
   {
@@ -7219,9 +7544,8 @@ export const galleryData = [
     "sortOrder": 149,
     "themes": {
       "women-of-the-west": 1,
-      "frontier-women": 2,
-      "law-outlaws": 3,
-      "sketches-of-legends": 4
+      "frontier-women-narrative": 37,
+      "humor": 24
     }
   },
   {
@@ -7264,9 +7588,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 150,
     "themes": {
-      "hardship-sorrow": 19,
-      "law-outlaws": 44,
-      "sketches-of-legends": 49
+      "lawmen-outlaws": 15
     }
   },
   {
@@ -7326,8 +7648,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 151,
     "themes": {
-      "aces-smoke-whiskey": 19,
-      "law-outlaws": 28
+      "whiskey-tales": 20,
+      "humor": 25
     }
   },
   {
@@ -7370,7 +7692,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "She leans on the tree, and the tree does not move. The straw hat shades her eyes, the long hair falls over her shoulders, and her arms fold in front of her. The grass goes on behind her, green and soft, and the sky holds its clouds. The bark is rough against her back, and the light is warm on the straw hat. Whatever comes next has not arrived yet - and the tree does not hurry it.\n\n© Wayne Heim",
+    "story": "She leans on the tree, and the tree does not move. The straw hat shades her eyes, the long hair falls over her shoulders, and her arms fold in front of her. The grass goes on behind her, green and soft, and the sky holds its clouds. The bark is rough against her back, and the light is warm on the straw hat. Whatever comes next has not arrived yet - and the tree does not hurry it.",
     "notes": "The light is the warm light of a field at midday, pale gold on the straw hat and the white blouse, the light blue dress bright against the tree's rough bark and the green grass soft behind her. The composition is tall and narrow, the young girl leaning at the center, the tree trunk rising at her right and the grass going on behind her, the pale sky taking the upper half. In the lineage of the Pictorialist portrait, the image lets a single lean hold a whole field. The non-traditional choice is the tree itself: a trunk, not a backdrop, holding the portrait up. The effect is still and held; the viewer stands in the grass as the light holds, and the lean does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -7379,7 +7701,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 152,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home": 20
+    }
   },
   {
     "id": "i-qB47jJT",
@@ -7417,9 +7742,7 @@ export const galleryData = [
     "sortOrder": 153,
     "themes": {
       "women-of-the-west": 5,
-      "frontier-women": 19,
-      "love-goodbye": 5,
-      "whispering-reflection": 12
+      "horses": 9
     }
   },
   {
@@ -7459,7 +7782,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 154,
     "themes": {
-      "firelight-shadow": 67
+      "coaches-wagons": 13,
+      "campfire-nights": 16
     }
   },
   {
@@ -7505,9 +7829,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 155,
     "themes": {
-      "dust-thunder": 0,
-      "hardship-sorrow": 12,
-      "law-outlaws": 22
+      "gunfights": 20,
+      "lawmen-outlaws": 16
     }
   },
   {
@@ -7555,7 +7878,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 156,
     "themes": {
-      "cowboys-and-horses": 12
+      "horses": 10
     }
   },
   {
@@ -7600,10 +7923,9 @@ export const galleryData = [
     "sortOrder": 157,
     "themes": {
       "cowboys-with-horses": 2,
-      "cowboys-and-horses": 3,
-      "law-outlaws": 1,
       "the-chaise": 20,
-      "the-chase": 20
+      "cowboys-and-horses-narrative": 16,
+      "the-long-trail": 18
     },
     "contentSource": "ai"
   },
@@ -7644,10 +7966,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 158,
     "themes": {
-      "cowboys-and-horses": 80,
-      "dust-thunder": 11,
       "the-chaise": 14,
-      "the-chase": 14
+      "cowboys-and-horses-narrative": 17,
+      "cowboys-at-work": 8
     }
   },
   {
@@ -7693,10 +8014,9 @@ export const galleryData = [
     "sortOrder": 159,
     "themes": {
       "cowboys-with-horses": 4,
-      "cowboys-and-horses": 4,
-      "dust-thunder": 4,
-      "law-outlaws": 5,
-      "sketches-of-legends": 8
+      "cowboys-and-horses-narrative": 18,
+      "dust-thunder": 11,
+      "the-long-trail": 19
     },
     "contentSource": "ai"
   },
@@ -7748,7 +8068,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 160,
     "themes": {
-      "sketches-of-legends": 18
+      "cowboys-at-work": 9
     }
   },
   {
@@ -7788,7 +8108,11 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "normal",
-    "sortOrder": 161
+    "sortOrder": 161,
+    "themes": {
+      "cowboys-and-horses-narrative": 19,
+      "horses": 11
+    }
   },
   {
     "id": "i-wfqSGcV",
@@ -7831,8 +8155,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 162,
     "themes": {
-      "firelight-shadow": 13,
-      "law-outlaws": 16
+      "lawmen-outlaws": 17
     }
   },
   {
@@ -7874,9 +8197,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 163,
     "themes": {
-      "firelight-shadow": 81,
-      "law-outlaws": 86,
-      "whispering-reflection": 109
+      "frontier-home": 21
     },
     "contentSource": "ai"
   },
@@ -7937,9 +8258,10 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 164,
     "themes": {
-      "firelight-shadow": 30,
-      "law-outlaws": 35,
-      "whispering-reflection": 40
+      "gunfights": 21,
+      "whiskey-tales": 21,
+      "frontier-home": 22,
+      "humor": 26
     }
   },
   {
@@ -7981,11 +8303,8 @@ export const galleryData = [
     "sortOrder": 165,
     "themes": {
       "women-of-the-west": 9,
-      "firelight-shadow": 14,
-      "frontier-women": 14,
-      "hardship-sorrow": 7,
-      "love-goodbye": 7,
-      "whispering-reflection": 16
+      "frontier-women-narrative": 38,
+      "frontier-home": 23
     }
   },
   {
@@ -8027,10 +8346,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 166,
     "themes": {
-      "frontier-women": 22,
-      "hardship-sorrow": 14,
-      "love-goodbye": 14,
-      "whispering-reflection": 31
+      "frontier-women-narrative": 39
     },
     "contentSource": "human"
   },
@@ -8091,11 +8407,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 167,
     "themes": {
-      "aces-smoke-whiskey": 18,
-      "firelight-shadow": 24,
-      "law-outlaws": 20,
-      "sketches-of-legends": 21,
-      "whispering-reflection": 29
+      "whiskey-tales": 22,
+      "humor": 27
     }
   },
   {
@@ -8160,10 +8473,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 168,
     "themes": {
-      "aces-smoke-whiskey": 17,
-      "law-outlaws": 21,
-      "sketches-of-legends": 20,
-      "whispering-reflection": 28
+      "gunfights": 22
     }
   },
   {
@@ -8223,8 +8533,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 169,
     "themes": {
-      "law-outlaws": 18,
-      "sketches-of-legends": 15
+      "gunfights": 23,
+      "lawmen-outlaws": 18
     }
   },
   {
@@ -8275,10 +8585,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 170,
     "themes": {
-      "dust-thunder": 15,
-      "hardship-sorrow": 13,
-      "law-outlaws": 24,
-      "sketches-of-legends": 23
+      "flashpoint": 9,
+      "whiskey-tales": 23,
+      "humor": 28
     }
   },
   {
@@ -8329,8 +8638,8 @@ export const galleryData = [
     "sortOrder": 171,
     "themes": {
       "women-of-the-west": 10,
-      "frontier-women": 20,
-      "hardship-sorrow": 2
+      "gunfights": 24,
+      "lawmen-outlaws": 19
     }
   },
   {
@@ -8385,9 +8694,7 @@ export const galleryData = [
     "sortOrder": 172,
     "themes": {
       "women-of-the-west": 33,
-      "frontier-women": 29,
-      "hardship-sorrow": 15,
-      "love-goodbye": 19
+      "frontier-home": 24
     }
   },
   {
@@ -8438,8 +8745,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 173,
     "themes": {
-      "law-outlaws": 19,
-      "sketches-of-legends": 16
+      "gunfights": 25
     }
   },
   {
@@ -8485,10 +8791,7 @@ export const galleryData = [
     "sortOrder": 174,
     "themes": {
       "women-of-the-west": 12,
-      "frontier-women": 3,
-      "hardship-sorrow": 11,
-      "love-goodbye": 12,
-      "whispering-reflection": 30
+      "frontier-women-narrative": 40
     }
   },
   {
@@ -8535,10 +8838,7 @@ export const galleryData = [
     "sortOrder": 175,
     "themes": {
       "women-of-the-west": 57,
-      "frontier-women": 105,
-      "hardship-sorrow": 45,
-      "love-goodbye": 54,
-      "whispering-reflection": 104
+      "frontier-women-narrative": 41
     }
   },
   {
@@ -8578,10 +8878,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 176,
     "themes": {
-      "frontier-women": 17,
-      "hardship-sorrow": 1,
-      "love-goodbye": 8,
-      "whispering-reflection": 20
+      "frontier-women-narrative": 42,
+      "love-farewells": 18
     }
   },
   {
@@ -8642,11 +8940,8 @@ export const galleryData = [
     "sortOrder": 177,
     "themes": {
       "women-of-the-west": 11,
-      "firelight-shadow": 20,
-      "frontier-women": 9,
-      "hardship-sorrow": 4,
-      "love-goodbye": 11,
-      "whispering-reflection": 26
+      "campfire-nights": 17,
+      "love-farewells": 19
     }
   },
   {
@@ -8691,8 +8986,10 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 178,
     "themes": {
-      "aces-smoke-whiskey": 3,
-      "firelight-shadow": 22
+      "whiskey-tales": 24,
+      "campfire-nights": 18,
+      "the-old-guard": 18,
+      "humor": 29
     }
   },
   {
@@ -8747,8 +9044,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 179,
     "themes": {
-      "dust-thunder": 18,
-      "law-outlaws": 37
+      "gunfights": 26
     },
     "contentSource": "ai"
   },
@@ -8796,10 +9092,9 @@ export const galleryData = [
     "themes": {
       "women-of-the-west": 39,
       "cowboys-with-horses": 14,
-      "cowboys-and-horses": 18,
-      "dust-thunder": 14,
       "the-chaise": 0,
-      "the-chase": 0
+      "lawmen-outlaws": 20,
+      "dust-thunder": 12
     }
   },
   {
@@ -8844,12 +9139,8 @@ export const galleryData = [
     "sortOrder": 181,
     "themes": {
       "cowboys-with-horses": 9,
-      "cowboys-and-horses": 8,
-      "dust-thunder": 7,
-      "law-outlaws": 13,
-      "sketches-of-legends": 14,
       "the-chaise": 13,
-      "the-chase": 13
+      "dust-thunder": 13
     }
   },
   {
@@ -8910,9 +9201,7 @@ export const galleryData = [
     "sortOrder": 182,
     "themes": {
       "cowboys-with-horses": 15,
-      "cowboys-and-horses": 17,
-      "dust-thunder": 12,
-      "law-outlaws": 23
+      "gunfights": 27
     }
   },
   {
@@ -8960,7 +9249,8 @@ export const galleryData = [
     "sortOrder": 183,
     "themes": {
       "cowboys-with-horses": 13,
-      "cowboys-and-horses": 16
+      "cowboys-and-horses-narrative": 20,
+      "cowboys-at-work": 10
     }
   },
   {
@@ -9009,8 +9299,8 @@ export const galleryData = [
     "sortOrder": 184,
     "themes": {
       "cowboys-with-horses": 10,
-      "cowboys-and-horses": 9,
-      "whispering-reflection": 21
+      "cowboys-and-horses-narrative": 21,
+      "the-long-trail": 20
     },
     "contentSource": "ai"
   },
@@ -9057,7 +9347,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 185
+    "sortOrder": 185,
+    "themes": {
+      "cowboys-at-work": 11
+    }
   },
   {
     "id": "i-8Ddjt5W",
@@ -9092,7 +9385,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 186
+    "sortOrder": 186,
+    "themes": {
+      "love-farewells": 20
+    }
   },
   {
     "id": "i-gj4hHmL",
@@ -9139,8 +9435,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 187,
     "themes": {
-      "dust-thunder": 17,
-      "firelight-shadow": 25
+      "campfire-nights": 19
     }
   },
   {
@@ -9185,13 +9480,12 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 188,
     "themes": {
-      "cowboys-and-horses": 13,
-      "whispering-reflection": 22
+      "cowboys-and-horses-narrative": 22
     }
   },
   {
     "id": "i-nCx27XD",
-    "title": "The Parley",
+    "title": "Mule Trade",
     "description": "A Native American warrior in a full feathered headdress and a cowboy in a black hat and red vest meet face to face on horseback at Fiddlers Green, South Dakota, the warrior's white horse and the cowboy's brown horse standing nose to nose in the tall grass. The warrior's feathers trail down his back, the cowboy holds a pipe between his teeth, and above them a dramatic cloudy sky fills the frame. The two riders hold still in the open prairie, neither advancing and neither turning away. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A Native American warrior in a feathered headdress on a white horse meets a cowboy in a black hat and red vest on a brown horse face to face on the prairie, the horses standing nose to nose beneath a cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/NHTDFgvkkZqbB8LXPPwcNCHrSb8F9PmrV4KBVMcBs/XL/_WHO1200-Edit-XL.jpg",
@@ -9226,7 +9520,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The horses stop first. The men do not. The pipe smoke rises and the feathers do not move, and the prairie holds the space between the two riders the way a held breath holds. Nothing has been decided. Nothing has been refused. The meeting is the whole of it, for now.\n\n© Wayne Heim",
+    "story": "The horses stop first. The men do not. The pipe smoke rises and the feathers do not move, and the prairie holds the space between the two riders the way a held breath holds. Nothing has been decided. Nothing has been refused. The meeting is the whole of it, for now.",
     "notes": "The light is open and high, the sun softened by cloud so that the white horse reads bright against the pale grass and the brown horse and red vest read warm against the gray-blue sky. The composition is a wide horizontal, the two riders placed at opposite thirds with the meeting point of the horses' noses at the center, the tall grass giving a low foreground and the vast sky filling the upper half. The symmetry of the encounter - one rider on each side, one horse white and one brown - gives the image its balance. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the meeting itself: no solitary figure against the land, no chase, no standoff with weapons - the portrait puts two worlds on horseback face to face, the pipe smoke and the stillness doing the talking. The effect is measured and watchful; the viewer stands on the prairie between the two riders, held in the pause before the first word.",
     "rating": 4,
     "galleries": [
@@ -9235,7 +9529,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 189,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses": 12,
+      "na-narrative-color-images": 9
+    }
   },
   {
     "id": "i-M2WdKTL",
@@ -9281,8 +9579,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 190,
     "themes": {
-      "cowboys-with-horses": 11,
-      "cowboys-and-horses": 14
+      "cowboys-with-horses": 11
     }
   },
   {
@@ -9342,8 +9639,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 191,
     "themes": {
-      "sketches-of-legends": 28,
-      "whispering-reflection": 35
+      "cowboys-at-work": 12
     }
   },
   {
@@ -9392,9 +9688,8 @@ export const galleryData = [
     "sortOrder": 192,
     "themes": {
       "women-of-the-west": 34,
-      "frontier-women": 27,
-      "sketches-of-legends": 34,
-      "whispering-reflection": 38
+      "frontier-women-narrative": 43,
+      "frontier-home": 25
     }
   },
   {
@@ -9441,7 +9736,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 193,
     "themes": {
-      "dust-thunder": 13
+      "gunfights": 28
     }
   },
   {
@@ -9489,7 +9784,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 194,
     "themes": {
-      "frontier-women": 25
+      "humor": 30
     }
   },
   {
@@ -9535,7 +9830,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 195,
     "themes": {
-      "sketches-of-legends": 24
+      "cowboys-at-work": 13
     },
     "contentSource": "human"
   },
@@ -9585,8 +9880,7 @@ export const galleryData = [
     "sortOrder": 196,
     "themes": {
       "cowboys-with-horses": 3,
-      "cowboys-and-horses": 2,
-      "law-outlaws": 2
+      "cowboys-and-horses-narrative": 23
     },
     "contentSource": "human"
   },
@@ -9633,7 +9927,12 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
     ],
     "visibility": "show",
-    "sortOrder": 197
+    "sortOrder": 197,
+    "themes": {
+      "cowboys-at-work": 14,
+      "whiskey-tales": 25,
+      "humor": 31
+    }
   },
   {
     "id": "i-ML9dbMj",
@@ -9692,7 +9991,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 198,
     "themes": {
-      "sketches-of-legends": 25
+      "cowboys-at-work": 15,
+      "lawmen-outlaws": 21
     }
   },
   {
@@ -9734,7 +10034,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 199,
     "themes": {
-      "law-outlaws": 26
+      "flashpoint": 10
     }
   },
   {
@@ -9784,8 +10084,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 200,
     "themes": {
-      "aces-smoke-whiskey": 13,
-      "firelight-shadow": 26
+      "whiskey-tales": 26,
+      "campfire-nights": 20
     }
   },
   {
@@ -9836,7 +10136,8 @@ export const galleryData = [
     "sortOrder": 201,
     "themes": {
       "women-of-the-west": 28,
-      "frontier-women": 38
+      "frontier-women-narrative": 44,
+      "frontier-home": 26
     }
   },
   {
@@ -9896,8 +10197,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 202,
     "themes": {
-      "firelight-shadow": 29,
-      "law-outlaws": 34
+      "whiskey-tales": 27,
+      "the-old-guard": 19,
+      "humor": 32
     }
   },
   {
@@ -9947,10 +10249,7 @@ export const galleryData = [
     "sortOrder": 203,
     "themes": {
       "women-of-the-west": 31,
-      "frontier-women": 28,
-      "hardship-sorrow": 16,
-      "love-goodbye": 20,
-      "whispering-reflection": 42
+      "love-farewells": 21
     },
     "contentSource": "human"
   },
@@ -10011,7 +10310,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 204,
     "themes": {
-      "law-outlaws": 29
+      "lawmen-outlaws": 22,
+      "whiskey-tales": 28,
+      "humor": 33
     }
   },
   {
@@ -10059,7 +10360,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 205
+    "sortOrder": 205,
+    "themes": {
+      "cowboys-and-horses-narrative": 24,
+      "flashpoint": 11
+    }
   },
   {
     "id": "i-6GQxb97",
@@ -10110,7 +10415,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 206,
     "themes": {
-      "hardship-sorrow": 17
+      "gunfights": 29
     },
     "contentSource": "human"
   },
@@ -10163,7 +10468,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 207,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights": 30
+    }
   },
   {
     "id": "i-8JSdTGz",
@@ -10213,8 +10521,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 208,
     "themes": {
-      "frontier-women": 31,
-      "love-goodbye": 21
+      "gunfights": 31
     }
   },
   {
@@ -10264,8 +10571,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 209,
     "themes": {
-      "aces-smoke-whiskey": 1,
-      "firelight-shadow": 27
+      "whiskey-tales": 29,
+      "campfire-nights": 21,
+      "humor": 34
     }
   },
   {
@@ -10316,8 +10624,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 210,
     "themes": {
-      "aces-smoke-whiskey": 10,
-      "firelight-shadow": 28
+      "campfire-nights": 22,
+      "humor": 35
     }
   },
   {
@@ -10367,7 +10675,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 211,
     "themes": {
-      "cowboys-and-horses": 20
+      "cowboys-and-horses-narrative": 25,
+      "the-long-trail": 21
     }
   },
   {
@@ -10417,7 +10726,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 212,
     "themes": {
-      "law-outlaws": 36
+      "gunfights": 32
     }
   },
   {
@@ -10469,7 +10778,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 213,
     "themes": {
-      "law-outlaws": 39
+      "gunfights": 33
     }
   },
   {
@@ -10521,8 +10830,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 214,
     "themes": {
-      "law-outlaws": 32,
-      "sketches-of-legends": 32
+      "campfire-nights": 23
     }
   },
   {
@@ -10547,9 +10855,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 215,
     "themes": {
-      "firelight-shadow": 32,
-      "hardship-sorrow": 18,
-      "whispering-reflection": 45
+      "whiskey-tales": 30,
+      "campfire-nights": 24,
+      "humor": 36
     },
     "contentSource": "ai"
   },
@@ -10598,9 +10906,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 216,
     "themes": {
-      "aces-smoke-whiskey": 27,
-      "firelight-shadow": 33,
-      "law-outlaws": 43
+      "campfire-nights": 25,
+      "the-old-guard": 20
     }
   },
   {
@@ -10648,9 +10955,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 217,
     "themes": {
-      "firelight-shadow": 34,
-      "frontier-women": 15,
-      "love-goodbye": 23
+      "love-farewells": 22
     }
   },
   {
@@ -10692,8 +10997,7 @@ export const galleryData = [
     "sortOrder": 218,
     "themes": {
       "women-of-the-west": 7,
-      "firelight-shadow": 7,
-      "frontier-women": 12
+      "frontier-home": 27
     }
   },
   {
@@ -10742,7 +11046,7 @@ export const galleryData = [
     "sortOrder": 219,
     "themes": {
       "women-of-the-west": 32,
-      "frontier-women": 16
+      "frontier-home": 28
     }
   },
   {
@@ -10786,9 +11090,7 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 220,
-    "themes": {
-      "aces-smoke-whiskey": 31
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -10830,8 +11132,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 221,
     "themes": {
-      "law-outlaws": 45,
-      "sketches-of-legends": 50
+      "gunfights": 34
     },
     "contentSource": "human"
   },
@@ -10869,8 +11170,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 222,
     "themes": {
-      "frontier-women": 33,
-      "love-goodbye": 24
+      "love-farewells": 23
     },
     "contentSource": "ai"
   },
@@ -10917,10 +11217,8 @@ export const galleryData = [
     "sortOrder": 223,
     "themes": {
       "women-of-the-west": 30,
-      "firelight-shadow": 35,
-      "frontier-women": 39,
-      "love-goodbye": 27,
-      "whispering-reflection": 50
+      "frontier-women-narrative": 45,
+      "campfire-nights": 26
     }
   },
   {
@@ -10970,7 +11268,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 224,
     "themes": {
-      "firelight-shadow": 48
+      "cowboys-and-horses-narrative": 26,
+      "the-long-trail": 22
     }
   },
   {
@@ -11015,7 +11314,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 225,
     "themes": {
-      "firelight-shadow": 36
+      "campfire-nights": 27
     },
     "contentSource": "human"
   },
@@ -11076,9 +11375,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 226,
     "themes": {
-      "aces-smoke-whiskey": 30,
-      "firelight-shadow": 37,
-      "law-outlaws": 49
+      "the-old-guard": 21
     }
   },
   {
@@ -11128,8 +11425,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 227,
     "themes": {
-      "aces-smoke-whiskey": 7,
-      "firelight-shadow": 41
+      "whiskey-tales": 31
     },
     "contentSource": "human"
   },
@@ -11173,9 +11469,7 @@ export const galleryData = [
     "sortOrder": 228,
     "themes": {
       "women-of-the-west": 27,
-      "firelight-shadow": 39,
-      "frontier-women": 44,
-      "whispering-reflection": 53
+      "frontier-women-narrative": 46
     },
     "contentSource": "human"
   },
@@ -11225,9 +11519,7 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 229,
-    "themes": {
-      "firelight-shadow": 45
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -11269,9 +11561,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 230,
     "themes": {
-      "firelight-shadow": 40,
-      "law-outlaws": 52,
-      "whispering-reflection": 55
+      "the-old-guard": 22
     },
     "contentSource": "human"
   },
@@ -11312,8 +11602,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 231,
     "themes": {
-      "sketches-of-legends": 64,
-      "whispering-reflection": 60
+      "the-old-guard": 23
     },
     "contentSource": "human"
   },
@@ -11354,10 +11643,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 232,
     "themes": {
-      "firelight-shadow": 47,
-      "frontier-women": 49,
-      "hardship-sorrow": 23,
-      "whispering-reflection": 58
+      "frontier-women-narrative": 47
     }
   },
   {
@@ -11418,10 +11704,7 @@ export const galleryData = [
     "sortOrder": 233,
     "themes": {
       "women-of-the-west": 38,
-      "frontier-women": 23,
-      "love-goodbye": 13,
-      "sketches-of-legends": 26,
-      "whispering-reflection": 32
+      "frontier-women-narrative": 48
     }
   },
   {
@@ -11464,8 +11747,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 234,
     "themes": {
-      "frontier-women": 41,
-      "love-goodbye": 29
+      "love-farewells": 24
     }
   },
   {
@@ -11517,9 +11799,7 @@ export const galleryData = [
     "sortOrder": 235,
     "themes": {
       "women-of-the-west": 22,
-      "frontier-women": 52,
-      "hardship-sorrow": 25,
-      "love-goodbye": 34
+      "love-farewells": 25
     },
     "contentSource": "human"
   },
@@ -11570,9 +11850,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 236,
     "themes": {
-      "frontier-women": 40,
-      "love-goodbye": 28,
-      "whispering-reflection": 52
+      "love-farewells": 26
     }
   },
   {
@@ -11621,7 +11899,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 237,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "whiskey-tales": 32
+    }
   },
   {
     "id": "i-6BgfRxb",
@@ -11669,7 +11950,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 238,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work": 16
+    }
   },
   {
     "id": "i-xr5chJG",
@@ -11710,7 +11994,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 239
+    "sortOrder": 239,
+    "themes": {
+      "cowboys-and-horses-narrative": 27,
+      "cowboys-at-work": 17
+    }
   },
   {
     "id": "i-PPJ9GKf",
@@ -11752,11 +12040,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 240,
     "themes": {
-      "cowboys-and-horses": 21,
-      "dust-thunder": 23,
-      "frontier-women": 35,
       "the-chaise": 9,
-      "the-chase": 9
+      "dust-thunder": 14
     }
   },
   {
@@ -11804,12 +12089,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 241,
     "themes": {
-      "cowboys-and-horses": 23,
-      "dust-thunder": 26,
-      "frontier-women": 42,
-      "law-outlaws": 51,
-      "the-chaise": 2,
-      "the-chase": 2
+      "the-chaise": 2
     }
   },
   {
@@ -11847,7 +12127,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 242,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work": 18
+    }
   },
   {
     "id": "i-gQ7GZ5s",
@@ -11896,9 +12179,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 243,
     "themes": {
-      "dust-thunder": 19,
-      "law-outlaws": 53,
-      "sketches-of-legends": 57
+      "flashpoint": 12
     }
   },
   {
@@ -11950,8 +12231,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 244,
     "themes": {
-      "dust-thunder": 9,
-      "law-outlaws": 55
+      "gunfights": 35,
+      "dust-thunder": 15
     }
   },
   {
@@ -12008,8 +12289,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 245,
     "themes": {
-      "dust-thunder": 16,
-      "law-outlaws": 31
+      "gunfights": 36,
+      "dust-thunder": 16
     }
   },
   {
@@ -12059,7 +12340,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
     ],
     "visibility": "show",
-    "sortOrder": 246
+    "sortOrder": 246,
+    "themes": {
+      "whiskey-tales": 33
+    }
   },
   {
     "id": "i-CNrD7G7",
@@ -12101,7 +12385,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 247,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 49
+    }
   },
   {
     "id": "i-bN9mRH6",
@@ -12143,7 +12430,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
     ],
     "visibility": "show",
-    "sortOrder": 248
+    "sortOrder": 248,
+    "themes": {
+      "cowboys-and-horses-narrative": 28,
+      "the-long-trail": 23
+    }
   },
   {
     "id": "i-zXnjqZZ",
@@ -12221,7 +12512,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 250,
     "themes": {
-      "sketches-of-legends": 69
+      "gunfights": 37
     },
     "contentSource": "human"
   },
@@ -12272,8 +12563,7 @@ export const galleryData = [
     "sortOrder": 251,
     "themes": {
       "women-of-the-west": 24,
-      "firelight-shadow": 46,
-      "frontier-women": 47
+      "campfire-nights": 28
     }
   },
   {
@@ -12321,8 +12611,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 252,
     "themes": {
-      "aces-smoke-whiskey": 33,
-      "firelight-shadow": 42
+      "campfire-nights": 29
     }
   },
   {
@@ -12369,7 +12658,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 253,
     "themes": {
-      "whispering-reflection": 57
+      "frontier-home": 29
     }
   },
   {
@@ -12412,9 +12701,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 254,
     "themes": {
-      "women-of-the-west": 26,
-      "frontier-women": 45,
-      "love-goodbye": 30
+      "women-of-the-west": 26
     }
   },
   {
@@ -12460,8 +12747,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 255,
     "themes": {
-      "frontier-women": 62,
-      "love-goodbye": 37
+      "frontier-home": 30,
+      "humor": 37
     }
   },
   {
@@ -12505,8 +12792,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 256,
     "themes": {
-      "frontier-women": 48,
-      "love-goodbye": 31
+      "frontier-home": 31
     }
   },
   {
@@ -12548,8 +12834,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 257,
     "themes": {
-      "frontier-women": 51,
-      "love-goodbye": 33
+      "love-farewells": 27
     }
   },
   {
@@ -12591,8 +12876,7 @@ export const galleryData = [
     "sortOrder": 258,
     "themes": {
       "women-of-the-west": 23,
-      "frontier-women": 50,
-      "love-goodbye": 32
+      "love-farewells": 28
     },
     "contentSource": "human"
   },
@@ -12679,10 +12963,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 260,
-    "themes": {
-      "dust-thunder": 21,
-      "law-outlaws": 54
-    }
+    "themes": {}
   },
   {
     "id": "i-2Cj8j9W",
@@ -12721,8 +13002,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 261,
     "themes": {
-      "frontier-women": 54,
-      "love-goodbye": 35
+      "frontier-home": 32
     }
   },
   {
@@ -12766,8 +13046,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 262,
     "themes": {
-      "aces-smoke-whiskey": 26,
-      "firelight-shadow": 71
+      "campfire-nights": 30,
+      "frontier-home": 33
     }
   },
   {
@@ -12810,9 +13090,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 263,
     "themes": {
-      "aces-smoke-whiskey": 37,
-      "firelight-shadow": 55,
-      "whispering-reflection": 71
+      "cowboys-at-work": 19,
+      "campfire-nights": 31
     }
   },
   {
@@ -12849,10 +13128,9 @@ export const galleryData = [
     "sortOrder": 264,
     "themes": {
       "women-of-the-west": 17,
-      "firelight-shadow": 54,
-      "frontier-women": 64,
-      "love-goodbye": 39,
-      "whispering-reflection": 70
+      "frontier-women-narrative": 50,
+      "frontier-home": 34,
+      "love-farewells": 29
     }
   },
   {
@@ -12891,7 +13169,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 265,
     "themes": {
-      "firelight-shadow": 52
+      "frontier-home": 35
     }
   },
   {
@@ -12931,11 +13209,7 @@ export const galleryData = [
     "sortOrder": 266,
     "themes": {
       "women-of-the-west": 16,
-      "firelight-shadow": 62,
-      "frontier-women": 68,
-      "hardship-sorrow": 28,
-      "love-goodbye": 42,
-      "whispering-reflection": 74
+      "love-farewells": 30
     }
   },
   {
@@ -12974,8 +13248,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 267,
     "themes": {
-      "law-outlaws": 69,
-      "whispering-reflection": 72
+      "lawmen-outlaws": 23
     },
     "contentSource": "human"
   },
@@ -13016,7 +13289,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 268,
     "themes": {
-      "sketches-of-legends": 83
+      "whiskey-tales": 34
     },
     "contentSource": "human"
   },
@@ -13056,11 +13329,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 269,
     "themes": {
-      "aces-smoke-whiskey": 40,
-      "firelight-shadow": 66,
-      "hardship-sorrow": 32,
-      "sketches-of-legends": 106,
-      "whispering-reflection": 86
+      "coaches-wagons": 14,
+      "the-long-trail": 24
     },
     "contentSource": "human"
   },
@@ -13134,7 +13404,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 271,
     "themes": {
-      "sketches-of-legends": 80
+      "frontier-home": 36
     },
     "contentSource": "human"
   },
@@ -13177,7 +13447,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 272,
     "themes": {
-      "law-outlaws": 70
+      "gunfights": 38
     }
   },
   {
@@ -13221,7 +13491,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 273,
     "themes": {
-      "sketches-of-legends": 84
+      "flashpoint": 13
     }
   },
   {
@@ -13262,7 +13532,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
     ],
     "visibility": "show",
-    "sortOrder": 274
+    "sortOrder": 274,
+    "themes": {
+      "gunfights": 39,
+      "lawmen-outlaws": 24
+    }
   },
   {
     "id": "i-b4hnpNn",
@@ -13300,7 +13574,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 275
+    "sortOrder": 275,
+    "themes": {
+      "gunfights": 40
+    }
   },
   {
     "id": "i-2pRkNng",
@@ -13390,7 +13667,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 277,
     "themes": {
-      "sketches-of-legends": 91
+      "gunfights": 41
     },
     "contentSource": "human"
   },
@@ -13432,8 +13709,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 278,
     "themes": {
-      "law-outlaws": 71,
-      "sketches-of-legends": 86
+      "flashpoint": 14
     },
     "contentSource": "human"
   },
@@ -13481,8 +13757,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 279,
     "themes": {
-      "cowboys-and-horses": 42,
-      "na-narrative-color-images": 27
+      "cowboys-and-horses-narrative": 29,
+      "cowboys-at-work": 20
     },
     "contentSource": "human"
   },
@@ -13524,7 +13800,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 280,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-trail": 25
+    }
   },
   {
     "id": "i-gvw9fpG",
@@ -13571,7 +13850,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 281,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 30,
+      "horses": 13,
+      "cowboys-at-work": 21
+    }
   },
   {
     "id": "i-SrcM3ZN",
@@ -13610,8 +13894,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 282,
     "themes": {
-      "firelight-shadow": 59,
-      "frontier-women": 67
+      "campfire-nights": 32
     }
   },
   {
@@ -13651,8 +13934,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 283,
     "themes": {
-      "aces-smoke-whiskey": 14,
-      "firelight-shadow": 58
+      "whiskey-tales": 35
     }
   },
   {
@@ -13692,9 +13974,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 284,
     "themes": {
-      "aces-smoke-whiskey": 8,
-      "firelight-shadow": 56,
-      "love-goodbye": 40
+      "whiskey-tales": 36,
+      "humor": 38
     },
     "contentSource": "human"
   },
@@ -13735,9 +14016,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 285,
     "themes": {
-      "aces-smoke-whiskey": 20,
-      "firelight-shadow": 57,
-      "hardship-sorrow": 27
+      "whiskey-tales": 37
     }
   },
   {
@@ -13779,8 +14058,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 286,
     "themes": {
-      "firelight-shadow": 51,
-      "frontier-women": 55
+      "campfire-nights": 33
     }
   },
   {
@@ -13819,8 +14097,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 287,
     "themes": {
-      "firelight-shadow": 60,
-      "love-goodbye": 41
+      "the-old-guard": 24
     }
   },
   {
@@ -13861,7 +14138,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 288,
     "themes": {
-      "frontier-women": 65
+      "the-long-trail": 26
     }
   },
   {
@@ -13898,7 +14175,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 289,
     "themes": {
-      "cowboys-and-horses": 65
+      "cowboys-and-horses-narrative": 31,
+      "the-long-trail": 27
     }
   },
   {
@@ -13937,7 +14215,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 290
+    "sortOrder": 290,
+    "themes": {
+      "horses": 14
+    }
   },
   {
     "id": "i-NzMs3RH",
@@ -13970,7 +14251,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 291,
     "themes": {
-      "firelight-shadow": 69
+      "coaches-wagons": 15,
+      "the-long-trail": 28
     }
   },
   {
@@ -14014,7 +14296,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 292,
     "themes": {
-      "cowboys-and-horses": 31
+      "cowboys-and-horses-narrative": 32,
+      "cowboys-at-work": 22
     }
   },
   {
@@ -14055,9 +14338,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 293,
-    "themes": {
-      "cowboys-and-horses": 27
-    }
+    "themes": {}
   },
   {
     "id": "i-WNLSRQf",
@@ -14100,7 +14381,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 294,
     "themes": {
-      "cowboys-and-horses": 28
+      "cowboys-and-horses-narrative": 33,
+      "cowboys-at-work": 23
     }
   },
   {
@@ -14142,8 +14424,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 295,
     "themes": {
-      "frontier-women": 70,
-      "love-goodbye": 43
+      "love-farewells": 31
     }
   },
   {
@@ -14264,7 +14545,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 298,
     "themes": {
-      "dust-thunder": 33
+      "flashpoint": 15,
+      "lawmen-outlaws": 25
     }
   },
   {
@@ -14298,7 +14580,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 299,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 16
+    }
   },
   {
     "id": "i-qDkTww8",
@@ -14335,7 +14620,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 300
+    "sortOrder": 300,
+    "themes": {
+      "flashpoint": 17
+    }
   },
   {
     "id": "i-z9Pfbc5",
@@ -14381,7 +14669,11 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "show",
-    "sortOrder": 301
+    "sortOrder": 301,
+    "themes": {
+      "cowboys-and-horses-narrative": 34,
+      "the-long-trail": 29
+    }
   },
   {
     "id": "i-drTwKMw",
@@ -14423,7 +14715,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 302,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work": 24,
+      "the-long-trail": 30
+    }
   },
   {
     "id": "i-qJtstjP",
@@ -14459,7 +14755,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 303,
     "themes": {
-      "cowboys-and-horses": 29
+      "cowboys-and-horses-narrative": 35,
+      "the-long-trail": 31
     }
   },
   {
@@ -14496,7 +14793,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 304,
     "themes": {
-      "frontier-women": 73
+      "frontier-home": 37
     }
   },
   {
@@ -14549,12 +14846,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 305,
     "themes": {
-      "women-of-the-west": 48,
-      "cowboys-and-horses": 67,
-      "frontier-women": 95,
-      "hardship-sorrow": 41,
-      "love-goodbye": 49,
-      "na-narrative-color-images": 10
+      "women-of-the-west": 48
     },
     "contentSource": "human"
   },
@@ -14595,7 +14887,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
     ],
     "visibility": "show",
-    "sortOrder": 306
+    "sortOrder": 306,
+    "themes": {
+      "cowboys-at-work": 25,
+      "lawmen-outlaws": 26
+    }
   },
   {
     "id": "i-V9Jx8D8",
@@ -14686,9 +14982,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 308,
-    "themes": {
-      "cowboys-and-horses": 33
-    }
+    "themes": {}
   },
   {
     "id": "i-qNb7qRw",
@@ -14734,9 +15028,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 309,
-    "themes": {
-      "cowboys-and-horses": 40
-    }
+    "themes": {}
   },
   {
     "id": "i-4G9GB3b",
@@ -14783,11 +15075,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 310,
     "themes": {
-      "cowboys-and-horses": 35,
-      "dust-thunder": 22,
-      "law-outlaws": 76,
-      "the-chaise": 3,
-      "the-chase": 3
+      "the-chaise": 3
     }
   },
   {
@@ -14835,9 +15123,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 311,
     "themes": {
-      "cowboys-and-horses": 41,
-      "firelight-shadow": 70,
-      "whispering-reflection": 87
+      "cowboys-and-horses-narrative": 36
     }
   },
   {
@@ -14870,7 +15156,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 312
+    "sortOrder": 312,
+    "themes": {
+      "gunfights": 42
+    }
   },
   {
     "id": "i-bhXQ8Hx",
@@ -14913,9 +15202,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 313,
     "themes": {
-      "cowboys-and-horses": 37,
-      "frontier-women": 88,
-      "whispering-reflection": 94
+      "cowboys-and-horses-narrative": 37,
+      "frontier-women-narrative": 51
     },
     "contentSource": "human"
   },
@@ -14951,9 +15239,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 314,
-    "themes": {
-      "na-narrative-color-images": 32
-    }
+    "themes": {}
   },
   {
     "id": "i-6FGmZK4",
@@ -14993,9 +15279,7 @@ export const galleryData = [
     "sortOrder": 315,
     "themes": {
       "women-of-the-west": 42,
-      "cowboys-and-horses": 53,
-      "frontier-women": 84,
-      "whispering-reflection": 92
+      "horses": 15
     },
     "contentSource": "human"
   },
@@ -15039,8 +15323,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 316,
     "themes": {
-      "cowboys-and-horses": 48,
-      "whispering-reflection": 91
+      "cowboys-and-horses-narrative": 38,
+      "the-long-trail": 32
     }
   },
   {
@@ -15083,7 +15367,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 317,
     "themes": {
-      "cowboys-and-horses": 52
+      "cowboys-and-horses-narrative": 39
     }
   },
   {
@@ -15126,7 +15410,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 318,
     "themes": {
-      "cowboys-and-horses": 56
+      "the-long-trail": 33
     },
     "contentSource": "human"
   },
@@ -15170,7 +15454,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 319,
     "themes": {
-      "cowboys-and-horses": 47
+      "cowboys-at-work": 26
     }
   },
   {
@@ -15205,11 +15489,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 320,
     "themes": {
-      "cowboys-and-horses": 43,
-      "frontier-women": 80,
-      "law-outlaws": 77,
       "the-chaise": 6,
-      "the-chase": 6
+      "dust-thunder": 17
     }
   },
   {
@@ -15245,12 +15526,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 321,
     "themes": {
-      "cowboys-and-horses": 44,
-      "dust-thunder": 25,
-      "frontier-women": 81,
-      "law-outlaws": 78,
       "the-chaise": 7,
-      "the-chase": 7
+      "dust-thunder": 18
     }
   },
   {
@@ -15292,11 +15569,8 @@ export const galleryData = [
     "sortOrder": 322,
     "themes": {
       "women-of-the-west": 46,
-      "cowboys-and-horses": 46,
-      "dust-thunder": 30,
-      "frontier-women": 89,
       "the-chaise": 5,
-      "the-chase": 5
+      "dust-thunder": 19
     }
   },
   {
@@ -15332,10 +15606,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 323,
     "themes": {
-      "cowboys-and-horses": 54,
-      "frontier-women": 87,
       "the-chaise": 1,
-      "the-chase": 1
+      "dust-thunder": 20,
+      "the-long-trail": 34
     }
   },
   {
@@ -15373,10 +15646,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 324,
     "themes": {
-      "cowboys-and-horses": 61,
-      "dust-thunder": 24,
       "the-chaise": 8,
-      "the-chase": 8
+      "dust-thunder": 21,
+      "the-long-trail": 35
     }
   },
   {
@@ -15414,7 +15686,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 325,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 18
+    }
   },
   {
     "id": "i-mWMXhcc",
@@ -15450,10 +15725,7 @@ export const galleryData = [
     "sortOrder": 326,
     "themes": {
       "women-of-the-west": 43,
-      "frontier-women": 83,
-      "hardship-sorrow": 36,
-      "love-goodbye": 46,
-      "whispering-reflection": 93
+      "love-farewells": 32
     },
     "contentSource": "human"
   },
@@ -15493,7 +15765,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 327,
     "themes": {
-      "cowboys-and-horses": 58
+      "flashpoint": 19
     },
     "contentSource": "human"
   },
@@ -15531,7 +15803,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 328,
     "themes": {
-      "cowboys-and-horses": 57
+      "cowboys-and-horses-narrative": 40
     }
   },
   {
@@ -15620,8 +15892,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 330,
     "themes": {
-      "cowboys-and-horses": 66,
-      "whispering-reflection": 98
+      "cowboys-and-horses-narrative": 41,
+      "horses": 16
     },
     "contentSource": "human"
   },
@@ -15665,7 +15937,10 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 331,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-trail": 36
+    }
   },
   {
     "id": "i-9fVdg3D",
@@ -15717,8 +15992,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 332,
     "themes": {
-      "cowboys-and-horses": 64,
-      "frontier-women": 93
+      "cowboys-at-work": 27,
+      "the-long-trail": 37
     }
   },
   {
@@ -15764,7 +16039,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 333,
     "themes": {
-      "na-narrative-color-images": 24
+      "the-long-trail": 38
     }
   },
   {
@@ -15816,9 +16091,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 334,
     "themes": {
-      "frontier-women": 92,
-      "hardship-sorrow": 38,
-      "sketches-of-legends": 126
+      "frontier-women-narrative": 52
     },
     "contentSource": "human"
   },
@@ -15871,7 +16144,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 335,
     "themes": {
-      "cowboys-and-horses": 69
+      "cowboys-at-work": 28
     },
     "contentSource": "human"
   },
@@ -15925,7 +16198,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 336,
     "themes": {
-      "cowboys-and-horses": 72
+      "cowboys-at-work": 29
     }
   },
   {
@@ -15978,7 +16251,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 337,
     "themes": {
-      "cowboys-and-horses": 71
+      "the-long-trail": 39
     }
   },
   {
@@ -16031,11 +16304,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 338,
     "themes": {
-      "women-of-the-west": 54,
-      "frontier-women": 103,
-      "hardship-sorrow": 43,
-      "love-goodbye": 52,
-      "whispering-reflection": 102
+      "women-of-the-west": 54
     }
   },
   {
@@ -16087,7 +16356,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 339,
     "themes": {
-      "cowboys-and-horses": 83
+      "cowboys-and-horses-narrative": 42
     },
     "contentSource": "human"
   },
@@ -16141,7 +16410,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 340,
     "themes": {
-      "cowboys-and-horses": 70
+      "cowboys-at-work": 30
     }
   },
   {
@@ -16176,9 +16445,7 @@ export const galleryData = [
     "sortOrder": 341,
     "themes": {
       "women-of-the-west": 62,
-      "firelight-shadow": 82,
-      "frontier-women": 110,
-      "law-outlaws": 87
+      "flashpoint": 20
     },
     "contentSource": "human"
   },
@@ -16213,7 +16480,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 342
+    "sortOrder": 342,
+    "themes": {
+      "horses": 17,
+      "the-long-trail": 40
+    }
   },
   {
     "id": "i-tnWbQrT",
@@ -16250,8 +16521,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 343,
     "themes": {
-      "cowboys-with-horses": 12,
-      "cowboys-and-horses": 15
+      "cowboys-with-horses": 12
     }
   },
   {
@@ -16287,9 +16557,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 344,
-    "themes": {
-      "cowboys-and-horses": 63
-    }
+    "themes": {}
   },
   {
     "id": "i-GSQ3KDN",
@@ -16326,7 +16594,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 345,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 43,
+      "dust-thunder": 22
+    }
   },
   {
     "id": "i-FkPcsBV",
@@ -16362,9 +16634,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 346,
     "themes": {
-      "cowboys-and-horses": 84,
-      "frontier-women": 112,
-      "na-narrative-color-images": 35
+      "frontier-women-narrative": 53,
+      "na-narrative-color-images": 10
     },
     "contentSource": "human"
   },
@@ -16410,7 +16681,7 @@ export const galleryData = [
     "sortOrder": 347,
     "themes": {
       "the-chaise": 18,
-      "the-chase": 18
+      "cowboys-and-horses-narrative": 44
     }
   },
   {
@@ -16449,8 +16720,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 348,
     "themes": {
-      "the-chaise": 4,
-      "the-chase": 4
+      "the-chaise": 4
     }
   },
   {
@@ -16492,9 +16762,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 349,
     "themes": {
-      "cowboys-and-horses": 26,
-      "dust-thunder": 20,
-      "law-outlaws": 73
+      "dust-thunder": 23
     },
     "contentSource": "human"
   },
@@ -16535,7 +16803,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 350
+    "sortOrder": 350,
+    "themes": {
+      "dust-thunder": 24,
+      "the-long-trail": 41
+    }
   },
   {
     "id": "i-mfNsJNb",
@@ -16575,7 +16847,10 @@ export const galleryData = [
     "rating": 0,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 351
+    "sortOrder": 351,
+    "themes": {
+      "cowboys-at-work": 31
+    }
   },
   {
     "id": "i-Fx7pPGJ",
@@ -16625,7 +16900,10 @@ export const galleryData = [
     "rating": 5,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 352
+    "sortOrder": 352,
+    "themes": {
+      "cowboys-at-work": 32
+    }
   },
   {
     "id": "i-GPq6m5q",
@@ -16661,9 +16939,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 353,
-    "themes": {
-      "frontier-women": 43
-    }
+    "themes": {}
   },
   {
     "id": "i-CmScKnv",
@@ -16698,9 +16974,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 354,
-    "themes": {
-      "frontier-women": 90
-    }
+    "themes": {}
   },
   {
     "id": "i-5PbMGPm",
@@ -16773,7 +17047,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 356,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights": 43
+    }
   },
   {
     "id": "i-KwjDZfx",
@@ -16814,7 +17091,7 @@ export const galleryData = [
     "sortOrder": 357,
     "themes": {
       "the-chaise": 19,
-      "the-chase": 19
+      "cowboys-and-horses-narrative": 45
     }
   },
   {
@@ -16850,7 +17127,10 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 358
+    "sortOrder": 358,
+    "themes": {
+      "love-farewells": 33
+    }
   },
   {
     "id": "i-jWBQ5p8",
@@ -16889,7 +17169,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 359
+    "sortOrder": 359,
+    "themes": {
+      "flashpoint": 21,
+      "whiskey-tales": 38
+    }
   },
   {
     "id": "i-zN6f785",
@@ -16930,7 +17214,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 360,
     "themes": {
-      "firelight-shadow": 68
+      "the-long-trail": 42
     }
   },
   {
@@ -16972,7 +17256,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 361,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-narrative": 54
+    }
   },
   {
     "id": "i-VrRHHjr",
@@ -17010,7 +17297,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 362
+    "sortOrder": 362,
+    "themes": {
+      "campfire-nights": 34
+    }
   },
   {
     "id": "i-BJckfhC",
@@ -17047,7 +17337,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 363
+    "sortOrder": 363,
+    "themes": {
+      "love-farewells": 34
+    }
   },
   {
     "id": "i-BpW5dbj",
@@ -17084,7 +17377,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 364,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "love-farewells": 35
+    }
   },
   {
     "id": "i-sH4qBFd",
@@ -17122,7 +17418,11 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 365
+    "sortOrder": 365,
+    "themes": {
+      "gunfights": 44,
+      "lawmen-outlaws": 27
+    }
   },
   {
     "id": "i-8rcVT5Z",
@@ -17237,7 +17537,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 368,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "whiskey-tales": 39
+    }
   },
   {
     "id": "i-jqZzRpS",
@@ -17311,7 +17614,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 370
+    "sortOrder": 370,
+    "themes": {
+      "frontier-home": 38
+    }
   },
   {
     "id": "i-zswx22S",
@@ -17347,7 +17653,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 371
+    "sortOrder": 371,
+    "themes": {
+      "love-farewells": 36
+    }
   },
   {
     "id": "i-F7q2SDf",
@@ -17386,7 +17695,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 372
+    "sortOrder": 372,
+    "themes": {
+      "frontier-home": 39
+    }
   },
   {
     "id": "i-459nCWS",
@@ -17426,7 +17738,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 373,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "love-farewells": 37
+    }
   },
   {
     "id": "i-KJsmT8q",
@@ -17463,7 +17778,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 374
+    "sortOrder": 374,
+    "themes": {
+      "frontier-home": 40
+    }
   },
   {
     "id": "i-6XC3VfC",
@@ -17504,7 +17822,10 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "show",
-    "sortOrder": 375
+    "sortOrder": 375,
+    "themes": {
+      "cowboys-and-horses-narrative": 46
+    }
   },
   {
     "id": "i-Fjhdhf2",
@@ -17587,7 +17908,10 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "show",
-    "sortOrder": 377
+    "sortOrder": 377,
+    "themes": {
+      "cowboys-and-horses-narrative": 47
+    }
   },
   {
     "id": "i-N7Wb28h",
@@ -17619,7 +17943,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 378
+    "sortOrder": 378,
+    "themes": {
+      "frontier-home": 41
+    }
   },
   {
     "id": "i-sxTV2KH",
@@ -17654,7 +17981,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 379
+    "sortOrder": 379,
+    "themes": {
+      "horses": 18
+    }
   },
   {
     "id": "i-JkFT62C",
@@ -17699,11 +18029,8 @@ export const galleryData = [
     "sortOrder": 380,
     "themes": {
       "women-of-the-west": 59,
-      "firelight-shadow": 79,
-      "frontier-women": 107,
-      "hardship-sorrow": 47,
-      "love-goodbye": 56,
-      "whispering-reflection": 106
+      "campfire-nights": 35,
+      "love-farewells": 38
     },
     "contentSource": "human"
   },
@@ -17740,7 +18067,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 381,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "whiskey-tales": 40,
+      "humor": 39
+    }
   },
   {
     "id": "i-79P6kHT",
@@ -17783,11 +18114,7 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 382,
-    "themes": {
-      "firelight-shadow": 64,
-      "frontier-women": 76,
-      "whispering-reflection": 82
-    }
+    "themes": {}
   },
   {
     "id": "i-Tcg3LZS",
@@ -17841,9 +18168,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 383,
     "themes": {
-      "aces-smoke-whiskey": 46,
-      "firelight-shadow": 87,
-      "whispering-reflection": 113
+      "cowboys-at-work": 33,
+      "whiskey-tales": 41
     },
     "contentSource": "human"
   },
@@ -17881,7 +18207,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 384,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights": 36
+    }
   },
   {
     "id": "i-Dw9TGRH",
@@ -17925,7 +18254,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The rifle does not lean. The cowboy holds it upright, the rope coiled in his other hand, and the white horse stands behind him in the tall grass. The sky holds its clouds, and the grass bends under a wind he does not feel. He does not move. The horse does not move. Whatever comes next has not arrived yet. The grass bends, and the rifle does not.\n\n© Wayne Heim",
+    "story": "He stands in the grass like a fence post with opinions — rifle upright, rope coiled, antlers on the pack behind him. The white horse waits with the patience of furniture. The hunt is in the bag behind him; the standing is for what has not happened yet. A man between one success and the next question.",
     "notes": "The light is the soft light of a cloudy sky, pale gold on the patterned shirt and the white horse, the dark suspenders and the rifle barrel sharp against the mottled clouds. The composition is tall and narrow, the cowboy standing at the center, the rifle rising beside his head and the white horse standing behind him, the tall grass taking the foreground and the sky taking the rest. In the lineage of the Pictorialist portrait, the image lets a single stance hold a whole field. The non-traditional choice is the rifle itself: held upright, not aimed, a vertical line in a horizontal landscape. The effect is still and held; the viewer stands in the grass as the clouds hold, and the stance does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -17934,7 +18263,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 385,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 48,
+      "horses": 19
+    }
   },
   {
     "id": "i-WXNSQzk",
@@ -17970,7 +18303,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 386,
     "themes": {
-      "na-narrative-color-images": 15
+      "na-narrative-color-images": 11
     },
     "contentSource": "human"
   },
@@ -18020,11 +18353,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 387,
     "themes": {
-      "women-of-the-west": 52,
-      "frontier-women": 101,
-      "hardship-sorrow": 44,
-      "love-goodbye": 53,
-      "whispering-reflection": 100
+      "women-of-the-west": 52
     },
     "contentSource": "ai"
   },
@@ -18069,7 +18398,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 388,
     "themes": {
-      "na-narrative-color-images": 47
+      "flashpoint": 22
     },
     "contentSource": "human"
   },
@@ -18132,7 +18461,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 390,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "horses": 20,
+      "humor": 40
+    }
   },
   {
     "id": "i-r3Kq9B4",
@@ -18155,7 +18488,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 391,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-trail": 43
+    }
   },
   {
     "id": "i-HKGtS4N",
@@ -18226,7 +18562,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The reins hold, and the river holds the bank. The cowboy walks through the tall grass, the white horse beside him, the rifle carried across his body and the badlands rising behind them. The grass bends under their feet, and the water runs pale at the edge. The horse walks where the reins go, and the cowboy walks where the river goes. Whatever waits at the end of the bank has not shown itself. The river runs on, and the walking does not stop.\n\n© Wayne Heim",
+    "story": "He leads the white horse out of the river grass with the rifle carried level and the badlands for a backdrop — walking, not riding, because the horse has earned the easy part. The pack rides high with antlers. Whatever the morning cost, the walk home is being taken at the horse's pace.",
     "notes": "The light is the warm light of a riverbank, pale gold on the white horse and the patterned shirt, the dark suspenders and the rifle barrel sharp against the green grass and the rocky badlands. The composition is wide and horizontal, the cowboy and the white horse walking at the center, the river curving through the left and the badlands rising behind them, the grass taking the foreground. In the lineage of the Pictorialist landscape, the image lets a single walk hold a whole riverbank. The non-traditional choice is the walk itself: no gallop, no stance, only a man and a horse moving through the grass. The effect is unhurried and held; the viewer walks in the grass beside them, and the river does not say what comes next.",
     "rating": 4,
     "galleries": [
@@ -18235,7 +18571,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 393,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 49,
+      "horses": 21
+    }
   },
   {
     "id": "i-3NNTv7n",
@@ -18277,7 +18617,11 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "normal",
-    "sortOrder": 394
+    "sortOrder": 394,
+    "themes": {
+      "cowboys-and-horses-narrative": 50,
+      "flashpoint": 23
+    }
   },
   {
     "id": "i-WkMCB7b",
@@ -18317,7 +18661,10 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 395,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 25
+    }
   },
   {
     "id": "i-p8tcGNm",
@@ -18356,7 +18703,10 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "normal",
-    "sortOrder": 396
+    "sortOrder": 396,
+    "themes": {
+      "the-long-trail": 44
+    }
   },
   {
     "id": "i-f6rgrSr",
@@ -18381,7 +18731,10 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 397,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-trail": 45
+    }
   },
   {
     "id": "i-48jGpLt",
@@ -18419,7 +18772,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 398
+    "sortOrder": 398,
+    "themes": {
+      "cowboys-at-work": 34
+    }
   },
   {
     "id": "i-mxtsPmq",
@@ -18465,7 +18821,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The fence does not move, and neither do they. The hats stay on, the hands stay busy - one pair clasped, one lifted to a brim that does not need lifting. The horse waits behind the rails, and the grass holds its ground. Nobody has said the thing yet. The light does not hurry it. Whatever it is, it is still on the other side of the words.\n\n© Wayne Heim",
+    "story": "The fence does not move, and neither do they. The hats stay on, the hands stay busy - one pair clasped, one lifted to a brim that does not need lifting. The horse waits behind the rails, and the grass holds its ground. Nobody has said the thing yet. The light does not hurry it. Whatever it is, it is still on the other side of the words.",
     "notes": "Warm daylight opens the frame across a grassy field, the wooden fence cutting a clean horizontal through the middle and holding the three figures in a single band of conversation. The horse behind the rails adds a second layer of depth, its head rising just above the wood, while the green hills soften the background into a painterly wash. The composition recalls the fence-line encounters of classic Western narrative photography, yet the choice here is not confrontation but talk - the fence as a meeting place rather than a barrier. The viewer stands close enough to hear the pause between sentences, and the image holds that pause without resolving it.",
     "rating": 4,
     "galleries": [
@@ -18522,7 +18878,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 400,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 16,
+      "humor": 41
+    }
   },
   {
     "id": "i-J7ZSksr",
@@ -18564,7 +18924,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The log has been down longer than he has been still. The grass bends around the rifle, and the sky bends over all of it. His cheek finds the stock the way it always has. The storm holds its breath above the hill, and the hill holds him below it. Nothing has moved yet. The trigger has not been asked. The log does not hurry, and neither does the man behind it.\n\n© Wayne Heim",
+    "story": "The log has been down longer than he has been still. The grass bends around the rifle, and the sky bends over all of it. His cheek finds the stock the way it always has. The storm holds its breath above the hill, and the hill holds him below it. Nothing has moved yet. The trigger has not been asked. The log does not hurry, and neither does the man behind it.",
     "notes": "A low, dark sky opens the frame, its storm clouds stacked in heavy bands above a golden hilltop, while the fallen log drives a pale, weathered diagonal through the lower half. The man lies flat behind it, small against the scale of the weather, his bowler hat the one dark anchor in the grass. The composition recalls the ambush scenes of classic Western narrative painting, yet the choice here is patience over action - the rifle held, not fired, the storm arriving before any shot. The viewer feels the weight of the waiting, the grass holding still, and the moment refusing to resolve.",
     "rating": 4,
     "galleries": [
@@ -18573,7 +18933,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 401,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 24
+    }
   },
   {
     "id": "i-P3zKJrZ",
@@ -18613,7 +18976,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The water does not stop them. It breaks around the hooves and runs on, and the horses take it in stride. The red shirt leads, the river pulls at the legs, and the riders behind keep their distance. Nothing on the far bank has shown itself yet. The crossing is the whole of it - the water, the weight, the waiting in between. The stream does not hurry, and neither do they.\n\n© Wayne Heim",
+    "story": "The water does not stop them. It breaks around the hooves and runs on, and the horses take it in stride. The red shirt leads, the river pulls at the legs, and the riders behind keep their distance. Nothing on the far bank has shown itself yet. The crossing is the whole of it - the water, the weight, the waiting in between. The stream does not hurry, and neither do they.",
     "notes": "Pale, splashing water opens the frame, its broken surface catching the light while the brown horse drives through the current, red shirt bright against the muddy bank behind. The lead rider sits high and forward, the riders behind him smaller in the stream's depth, and the steep bank closes the background into a single wall of earth and grass. The composition recalls the river crossings of classic Western narrative painting, yet the choice here is the crossing itself - no far bank in sight, no destination named, only the water and the will to get through it. The viewer feels the cold of the current and the weight of the pause mid-stream, the moment held before the far side is reached.",
     "rating": 4,
     "galleries": [
@@ -18622,7 +18985,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 402,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-trail": 46
+    }
   },
   {
     "id": "i-ddzwbnX",
@@ -18675,7 +19041,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 403,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "lawmen-outlaws": 28
+    }
   },
   {
     "id": "i-bg7f3fb",
@@ -18716,7 +19085,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The hill is the highest thing around, and the pinto knows it. The brush holds the slope, the clouds hold the sky, and the rifle holds its line straight up. The cowboy sits where the wind finds him first. Nothing below has moved yet. The horse does not shift. The rifle stays upright, a thin line against the cloud. The hilltop keeps its watch, and the watch does not end.\n\n© Wayne Heim",
+    "story": "The hill is the highest thing around, and the pinto knows it. The brush holds the slope, the clouds hold the sky, and the rifle holds its line straight up. The cowboy sits where the wind finds him first. Nothing below has moved yet. The horse does not shift. The rifle stays upright, a thin line against the cloud. The hilltop keeps its watch, and the watch does not end.",
     "notes": "A heavy, clouded sky opens the frame, its gray bands stacked above a brush-covered hilltop, while the pinto horse stands at the crest in a patchwork of brown and white. The rider sits high in the saddle, the long rifle rising as a thin vertical against the clouds, the only straight line in a frame of rolling brush and drifting weather. The composition recalls the lookout scenes of classic Western narrative painting, yet the choice here is stillness over signal - the rifle held upright, not aimed, the hilltop claimed without a word. The viewer feels the wind at the crest and the weight of the watching, the moment held before anything below moves.",
     "rating": 4,
     "galleries": [
@@ -18725,13 +19094,17 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 404,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 51,
+      "horses": 22
+    }
   },
   {
     "id": "i-wqPFcvt",
-    "title": "What She Watches",
-    "description": "A blonde woman in a plaid dress embraces two young girls with braided hair, who lean against her under a tree, the branches holding the light above them. The younger girl rests her head on the woman's shoulder, the older one closes her eyes against her, and the sunlit grass spreads out behind them. This painterly narrative Western photograph, made at Echoes of the West in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
-    "alt": "A blonde woman in a plaid dress embraces two young girls with braided hair, who lean against her under a tree.",
+    "title": "Promise of Tomorrow vs Weight of Today",
+    "description": "A color painterly photograph: a woman in a blue checked dress stands between two girls beneath tall trees, all three leaning into her — the younger girl resting her head on her shoulder with eyes open, the older girl's eyes closed against her hair. Soft gold light comes through the leaves. © Wayne Heim",
+    "alt": "Three females lean together beneath tall trees: a blonde woman in a blue checked dress with a long braid at the center, a young girl resting her head on the woman's shoulder with eyes open, and an older girl with a long braid leaning in with eyes closed, in soft golden light.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/KMhpHSZqkZL4wWdvkX7VKBFnBLCWsTvVLrRLCgkPL/XL/_WHO3901-Edit-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/KMhpHSZqkZL4wWdvkX7VKBFnBLCWsTvVLrRLCgkPL/XL/_WHO3901-Edit-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/LJd8R3VXqpcKN7K2GtGN8FsVNVB9NxmrhzXh73WCK/L/_WHO3901-Edit-Edit-L.jpg",
@@ -18741,32 +19114,19 @@ export const galleryData = [
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/0/FNzHxGtt4vcWSvxhMRs8B7vVSSXQtTthbSZbjnSsM-1796236242-O/i-wqPFcvt.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-wqPFcvt/A",
     "keywords": [
-      "woman",
-      "girl",
-      "two young girls",
-      "mother",
+      "woman and two girls",
+      "long braids",
+      "leaning together",
+      "resting heads",
+      "blue checked dress",
+      "tall trees",
+      "golden backlight",
+      "prairie dresses",
       "family",
-      "blonde woman",
-      "braids",
-      "braided hair",
-      "dress",
-      "blue plaid dress",
-      "plaid",
-      "tree",
-      "under a tree",
-      "embracing",
-      "leaning",
-      "outdoor",
-      "portrait",
-      "color portrait",
-      "sunlit grass",
-      "echoes of the west",
-      "medora",
-      "north dakota",
-      "painterly photography"
+      "quiet weariness"
     ],
-    "story": "Two small weights settle against her, and she does not move. The branches hold the light the way they always have. Whatever she is watching has not arrived yet - and whatever it is, it will find them like this: together, unhurried, and already decided.\n\n© Wayne Heim",
-    "notes": "Soft daylight opens the frame through the branches, the tree trunks framing the three figures in a close band of warmth and stillness. The woman holds the two girls against her, their braids falling over their shoulders, while the green grass and sunlit trees soften the background into a painterly wash. The composition recalls the family portraits of classic Western narrative photography, yet the choice here is not a posed record but a held moment - the embrace doing the talking, the watching doing the waiting. The viewer feels the weight of the two small heads against her and the quiet of the tree above, the moment held before whatever is being watched arrives.",
+    "story": "Three heads, and only one pair of shoulders to hold them. The youngest still looks out at what is coming. The other two have stopped looking for now. Nothing has been lifted yet. The weight stays where it leans — and the shoulders stay under it.",
+    "notes": "The composition is a study in support: three figures arranged around a single vertical center, the two outer heads angled in until the group reads as one shape. Warm backlight through the trees softens every edge, and the painterly handling keeps the checked cotton, the braids, and the bark in the same quiet register — a lineage running back through Russell and Remington to the women who held the frontier's households together.",
     "rating": 4,
     "galleries": [
       "Other/Photo-Shoots/North-Dakota"
@@ -18818,7 +19178,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The jug goes up, and the day stops for it. The chair holds him, the wagon holds the camp, and the trees hold the light where it falls. The drink is slow. The camp does not ask anything of him, and he does not offer anything back. The jug comes down when it is ready, and not before.\n\n© Wayne Heim",
+    "story": "The jug goes up, and the day stops for it. The chair holds him, the wagon holds the camp, and the trees hold the light where it falls. The drink is slow. The camp does not ask anything of him, and he does not offer anything back. The jug comes down when it is ready, and not before.",
     "notes": "Warm, hazy daylight opens the frame across a camp clearing, the wooden wagon's spoked wheels and the barrel anchoring the background while the old man sits forward in his folding chair. The white jug rises as the bright point of the image, its pale curve catching the light against his tan shirt, and the trees close the scene into a single quiet pocket of shade. The composition recalls the camp-rest scenes of classic Western narrative painting, yet the choice here is not labor but rest - the drink taken slowly, the wagon waiting, the afternoon unhurried. The viewer feels the weight of the jug and the ease of the chair, the moment held before the jug comes down again.",
     "rating": 4,
     "galleries": [
@@ -18827,7 +19187,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 406,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 25
+    }
   },
   {
     "id": "i-zwnJdVs",
@@ -18872,7 +19235,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The mug stays where it is, warm in both hands. The tent holds the camp behind him, and the clouds hold the sky above it. The glasses catch the light, and the fringe catches the wind. Nothing has called him away yet. The drink is not finished. The stool does not move, and neither does the man on it.\n\n© Wayne Heim",
+    "story": "The mug stays where it is, warm in both hands. The tent holds the camp behind him, and the clouds hold the sky above it. The glasses catch the light, and the fringe catches the wind. Nothing has called him away yet. The drink is not finished. The stool does not move, and neither does the man on it.",
     "notes": "Clouded daylight opens the frame across a camp clearing, the canvas tent rising as a pale, pointed shape behind the seated man, its light walls a soft counterpoint to his tan buckskin. The dark mug sits as the small, dense anchor of the image, held low in both hands, while the fringe of his coat and the strap across his chest carry the texture of the frontier. The composition recalls the camp-portrait scenes of classic Western narrative painting, yet the choice here is not action but pause - the drink held, the tent waiting, the camp at rest. The viewer feels the warmth of the mug and the stillness of the stool, the moment held before the drink is finished.",
     "rating": 4,
     "galleries": [
@@ -18881,7 +19244,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 407,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights": 37
+    }
   },
   {
     "id": "i-zd65q94",
@@ -18921,7 +19287,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The grass is taller than the work. The horse eats, and the cowboy bends, and the rifle points at the ground in his hand. The rope sits coiled on the saddle, waiting for a job that has not come yet. The trees hold the shade, and the cliff holds the distance. Nothing here is in a hurry. The grazing does not stop, and the bending does not end.\n\n© Wayne Heim",
+    "story": "The grass is taller than the work. The horse eats, and the cowboy bends, and the rifle points at the ground in his hand. The rope sits coiled on the saddle, waiting for a job that has not come yet. The trees hold the shade, and the cliff holds the distance. Nothing here is in a hurry. The grazing does not stop, and the bending does not end.",
     "notes": "Warm daylight opens the frame across a field of tall grass, the white horse standing as the pale, still center while the cowboy bends beside it, his back to the viewer and his hat shadowing his face. The coiled rope on the saddle and the rifle in his hand carry the tools of the trade, while the trees and the distant badlands cliff close the background into layered depth. The composition recalls the horse-tending scenes of classic Western narrative painting, yet the choice here is not departure but tending - the work done quietly, the horse fed, the day unhurried. The viewer feels the weight of the bending and the patience of the grazing, the moment held before either one moves on.",
     "rating": 4,
     "galleries": [
@@ -18930,7 +19296,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 408,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 52,
+      "horses": 23,
+      "cowboys-at-work": 35
+    }
   },
   {
     "id": "i-CxHhsBx",
@@ -18968,7 +19339,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The ground takes him first, and the grass takes the rest. The rifle stands upright in his hand, the horse stands beside him, and the two of them hold the quiet between them. His head stays down. The horse's head stays down. Nothing has called either one up yet. The grass bends around them both, and the day does not ask for more.\n\n© Wayne Heim",
+    "story": "The ground takes him first, and the grass takes the rest. The rifle stands upright in his hand, the horse stands beside him, and the two of them hold the quiet between them. His head stays down. The horse's head stays down. Nothing has called either one up yet. The grass bends around them both, and the day does not ask for more.",
     "notes": "Soft, warm daylight opens the frame across a slope of tall grass, the white horse standing as the pale, tall figure while the cowboy sits low beside it, his hat shadowing his bowed head. The long rifle rises as a thin vertical against the green, the only straight line in a frame of bending grass and leafy trees, and the horse's lowered head carries the weight of the watching. The composition recalls the rest scenes of classic Western narrative painting, yet the choice here is not exhaustion but companionship - the man down, the horse close, the day unhurried. The viewer feels the cool of the grass and the patience of the horse, the moment held before either one rises.",
     "rating": 4,
     "galleries": [
@@ -18977,7 +19348,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 409,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 53,
+      "horses": 24
+    }
   },
   {
     "id": "i-Z3S4JfF",
@@ -19020,7 +19395,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The pistol goes up, and the gallop does the rest. The water breaks under the hooves, the grass bends away, and the rider behind keeps his distance. Nothing ahead has shown itself yet. The shot has not been fired. The hand stays raised, and the horse stays at full run.\n\n© Wayne Heim",
+    "story": "The pistol goes up like an exclamation and the horse comes through the water like the sentence. Two riders, one splash, and the second man close enough to get wet by association. Nothing has been fired. Everything has been announced. The river crossing is the least of what is arriving.",
     "notes": "Bright, splashing water opens the frame, its broken surface catching the light while the tan horse drives through the current at full gallop, the young cowboy's raised pistol cutting a thin line against the trees. The rider behind sits smaller in the stream's depth, and the tall grass closes the background into a single wall of green. The composition recalls the river-charge scenes of classic Western narrative painting, yet the choice here is the charge itself - the pistol raised, the shot not yet fired, the far bank not yet reached. The viewer feels the speed of the gallop and the weight of the raised hand, the moment held before the trigger is pulled.",
     "rating": 4,
     "galleries": [
@@ -19029,7 +19404,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 410,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 26
+    }
   },
   {
     "id": "i-P9gxXrV",
@@ -19070,7 +19448,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The grass parts for the gallop and closes behind it. The red shirt leans forward, the pistol leads the way, and the brown horse does not slow. The trees hold the edge of the field, and the field holds the rest. Nothing ahead has shown itself yet. The aim does not waver, and the gallop does not break. The grass bends, and the horse does not.\n\n© Wayne Heim",
+    "story": "Red shirt, black hat, arm out front — he rides at the field like it insulted him. The brown horse is all extension, tail flying, brush streaming past. The pistol is not aimed at anything the frame contains. It is aimed at the next ten seconds, and the next ten seconds are losing.",
     "notes": "Golden grass opens the frame, its tall stalks bending under the gallop while the brown horse drives through at full speed, the red shirt bright against the green trees behind. The rider leans forward in the saddle, the pistol extended as a thin line toward the unseen, and the coiled rope on the saddle carries the tools of the trade. The composition recalls the pursuit scenes of classic Western narrative painting, yet the choice here is the pursuit itself - no quarry in sight, no destination named, only the gallop and the aim. The viewer feels the speed of the horse and the steadiness of the rider's hand, the moment held before the shot is taken.",
     "rating": 4,
     "galleries": [
@@ -19079,7 +19457,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 411,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 27
+    }
   },
   {
     "id": "i-8Rhbq5s",
@@ -19123,7 +19504,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The road holds him where he stands, and the wagon holds the distance. The camera stays at his face, the bowler stays on his head, and the dust stays where the wheels left it. The wagon comes on, slow as a held breath. Nothing has reached him yet. The road does not hurry, and neither does the man with the camera.\n\n© Wayne Heim",
+    "story": "The road holds him where he stands, and the wagon holds the distance. The camera stays at his face, the bowler stays on his head, and the dust stays where the wheels left it. The wagon comes on, slow as a held breath. Nothing has reached him yet. The road does not hurry, and neither does the man with the camera.",
     "notes": "Clouded daylight opens the frame across a dirt road, the man in the bowler hat standing as the dark, still figure in the foreground while the horse-drawn wagon comes on small in the distance. The camera at his face is the bright point of the image, its pale body catching the light against his dark coat, and the tree and the hills close the background into layered depth. The composition recalls the roadside encounters of classic Western narrative painting, yet the choice here is not the wagon but the watching - a photographer inside the frame, holding his picture still while the world comes toward him. The viewer feels the weight of the camera and the patience of the road, the moment held before the wagon arrives.",
     "rating": 4,
     "galleries": [
@@ -19132,7 +19513,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 412,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 17
+    }
   },
   {
     "id": "i-NHRmfkr",
@@ -19172,7 +19556,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "Both hands go up, and the wagon does not move. The bars hold the horse, the black horse holds the shade, and the hills hold the distance. The reach is the whole of it - the hands, the height, the horse waiting on the other side of the wood. Nothing has answered yet. The hands do not come down. The wagon does not move, and neither does she.\n\n© Wayne Heim",
+    "story": "Both hands go up, and the wagon does not move. The bars hold the horse, the black horse holds the shade, and the hills hold the distance. The reach is the whole of it - the hands, the height, the horse waiting on the other side of the wood. Nothing has answered yet. The hands do not come down. The wagon does not move, and neither does she.",
     "notes": "Soft daylight opens the frame across a grassy clearing, the dark wooden wagon rising as the tall, barred shape at the center, its wheels and slats carrying the weight of the scene. The woman's raised arms draw a pale line upward against the wagon's wood, her plaid dress and white blouse catching the light, while the black horse stands as the dark counterweight beside her. The composition recalls the wagon-side encounters of classic Western narrative painting, yet the choice here is not departure but tending - the hands reaching, the horse waiting, the wagon held still. The viewer feels the stretch of the reach and the patience of the horses, the moment held before the hands come down.",
     "rating": 4,
     "galleries": [
@@ -19181,7 +19565,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 413,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses": 25,
+      "coaches-wagons": 18
+    }
   },
   {
     "id": "i-bdXk7Cx",
@@ -19224,7 +19612,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The hands stay on the keys, and the light stays where the window put it. The pipe smoke rises, the man stands behind her, and the room holds its breath between notes. Nothing has been said yet. The music has not finished. The piano does not move, and neither do they.\n\n© Wayne Heim",
+    "story": "Her hands are on the keys and the piano takes the foreground like it is the one being courted. Behind her, lit by the window, he stands with his glasses in his hand — a man deciding whether listening is enough. The music goes where it goes. The room has stopped doing anything else.",
     "notes": "Bright window light opens the frame across a sunlit room, the grand piano's curved dark wood rising as the foreground shape while the woman sits bowed over its keys. The bearded man stands behind her, his pipe smoke a thin line against the light, and the patterned wallpaper and dark curtains close the scene into a single quiet interior. The composition recalls the parlor scenes of classic Western narrative painting, yet the choice here is not performance but listening - the music played, the pipe smoked, the room unhurried. The viewer feels the warmth of the light and the stillness between notes, the moment held before the song ends.",
     "rating": 4,
     "galleries": [
@@ -19276,7 +19664,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The arms hold, and the river holds the bank. The hat rests in her hand, the skirt falls over his arm, and the grass holds its ground beneath them. Nothing has been said yet. The carrying is the whole of it - the weight, the warmth, the road not yet walked. The river runs on, and the arms do not let go.\n\n© Wayne Heim",
+    "story": "The arms hold, and the river holds the bank. The hat rests in her hand, the skirt falls over his arm, and the grass holds its ground beneath them. Nothing has been said yet. The carrying is the whole of it - the weight, the warmth, the road not yet walked. The river runs on, and the arms do not let go.",
     "notes": "Soft, golden daylight opens the frame across a grassy riverbank, the two figures held close at the center, her long blue skirt falling over his arm and her braid resting against his chest. The wide-brimmed hat hangs low in her hand as the single loose object in a frame of held closeness, and the blurred green and gold of the bank closes the background into a painterly wash. The composition recalls the rescue and embrace scenes of classic Western narrative painting, yet the choice here is not urgency but tenderness - the carrying done slowly, the river unhurried, the moment unbroken. The viewer feels the weight of the woman in his arms and the warmth of the light, the moment held before the carrying ends.",
     "rating": 4,
     "galleries": [
@@ -19285,7 +19673,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 415,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "love-farewells": 39
+    }
   },
   {
     "id": "i-wcc8fnq",
@@ -19331,7 +19722,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The fence holds the field, and the hills hold the distance. The horse gallops through the grass, the rider leans into the run, and the pistol points at the unseen. Nothing ahead has shown itself yet. The fence falls behind, and the hills stay where they are. The gallop does not slow, and the rider does not turn.\n\n© Wayne Heim",
+    "story": "He comes at the gallop with the pistol carried out front and the rope carried easy — everything he owns in motion at once. The chestnut runs like the fence behind them is optional. What he is riding at has not shown itself. He is bringing everything he has to meet it.",
     "notes": "Golden grass opens the frame, its tall stalks bending under the gallop while the brown horse drives through the field, the wooden fence running behind and the rocky hills rising on the left. The rider leans into the run, the pistol extended as a thin line toward the unseen, and the clouds press low over the hills. The composition recalls the pursuit scenes of classic Western narrative painting, yet the choice here is the run itself - the fence left behind, the hills unmoving, the destination unnamed. The viewer feels the speed of the horse and the steadiness of the rider's hands, the moment held before the shot is taken.",
     "rating": 4,
     "galleries": [
@@ -19340,7 +19731,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 416,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 28
+    }
   },
   {
     "id": "i-XdRjTQX",
@@ -19385,7 +19779,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The mesa does not move, and the riders do not stop. The red shirt raises the pistol, the other rider holds the line, and the plain runs out beneath them. Nothing ahead has shown itself yet. The gallop carries them both, and the mesa holds its ground above them. The plain does not hurry, and neither do the horses.\n\n© Wayne Heim",
+    "story": "The mesa does not move, and the riders do not stop. The red shirt raises the pistol, the other rider holds the line, and the plain runs out beneath them. Nothing ahead has shown itself yet. The gallop carries them both, and the mesa holds its ground above them. The plain does not hurry, and neither do the horses.",
     "notes": "Pale, golden grass opens the frame, its long stalks bending under the gallop while the two riders drive across the plain, the red shirt bright against the mesa's pale rock. The large rocky mesa rises as the towering backdrop, its cliffs closing the background into a single wall of stone, while the green trees on the left carry the only other vertical. The composition recalls the mesa-plain scenes of classic Western narrative painting, yet the choice here is the pair in motion - two horses, one raised pistol, the plain unhurried beneath them. The viewer feels the speed of the gallop and the weight of the mesa above, the moment held before the riders reach the far side.",
     "rating": 4,
     "galleries": [
@@ -19394,7 +19788,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 417,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 29
+    }
   },
   {
     "id": "i-ghFHq9T",
@@ -19433,7 +19830,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "Her head stays bowed, and the talk stays above her. The fence holds the men, the gray holds the light, and the blouse holds the only white in the frame. The words go on, and she does not lift her eyes. Nothing has been decided yet. The gray light holds, and the talk does not end.\n\n© Wayne Heim",
+    "story": "Her head stays bowed, and the talk stays above her. The fence holds the men, the gray holds the light, and the blouse holds the only white in the frame. The words go on, and she does not lift her eyes. Nothing has been decided yet. The gray light holds, and the talk does not end.",
     "notes": "Gray light opens the frame, its soft, even tones washing across the wooden fence and the three figures, the woman's white blouse the single bright note against the men's darker clothes. The fence runs as a strong horizontal through the middle, holding the two leaning men above and the seated woman below, while the pale, open background closes the scene into a single quiet band of gray. The composition recalls the fence-line encounters of classic Western narrative photography, yet the choice here is monochrome - the color stripped away, the talk left to carry the whole weight of the moment. The viewer feels the stillness of the bowed head and the patience of the leaning men, the moment held before the words run out.",
     "rating": 4,
     "galleries": [
@@ -19485,7 +19882,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The arms cross, and the smile stays where it is. The fence holds them both, the horse holds the shade behind them, and the hills hold the distance. Nothing has been said that matters yet. The crossed arms do not move, and the smile does not fade. The horse waits behind the fence, and the hills wait beyond it.\n\n© Wayne Heim",
+    "story": "Two men at a fence, built like a disagreement the fence is refereeing. The big one grins around whatever he is holding in his mouth and crosses his arms like the verdict is already in. The smaller one leans on the rail and lets him have the moment. The horse keeps out of it. Other plans are being made on both sides of those arms.",
     "notes": "Warm daylight opens the frame across a grassy field, the wooden fence running as a strong horizontal through the middle, holding the two men in a single band of rest. The crossed arms and the smile carry the two poles of the image - one closed, one open - while the brown horse behind the rails adds a second layer of depth and the rocky hills close the background into a painterly wash. The composition recalls the fence-rest scenes of classic Western narrative painting, yet the choice here is not work but waiting - the men leaning, the horse standing, the day unhurried. The viewer feels the weight of the crossed arms and the ease of the smile, the moment held before either one moves on.",
     "rating": 4,
     "galleries": [
@@ -19542,7 +19939,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 420,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "lawmen-outlaws": 29,
+      "love-farewells": 40
+    }
   },
   {
     "id": "i-MV7XSMB",
@@ -19585,7 +19986,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The fence holds them, and the trees hold the light. His arm rests on her shoulder, her hands rest on the rail, and the grass holds its ground beneath them. Nothing has been said yet. The arm does not move, and the hands do not let go of the rail. The light stays where the trees put it, and the embrace does not end.\n\n© Wayne Heim",
+    "story": "His hand rides her shoulder; her chin comes up to meet it. They stand at the fence the way people stand at the edge of a decision — close, sunlit, in no hurry to be the first to move. The trees make a wall of green behind them. Whatever she is asking with that look, his grin is not the answer yet.",
     "notes": "Warm sunlight opens the frame across a grassy field, the wooden fence running as a strong horizontal through the middle, holding the couple in a single band of closeness. The red neckerchief carries the bright note of the image against the white of their shirts, while the trees and grass close the background into a painterly wash. The composition recalls the fence-side embraces of classic Western narrative painting, yet the choice here is not departure but tenderness - the arm resting, the smile held, the day unhurried. The viewer feels the warmth of the light and the weight of the arm on her shoulder, the moment held before either one moves on.",
     "rating": 4,
     "galleries": [
@@ -19594,7 +19995,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 421,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "love-farewells": 41
+    }
   },
   {
     "id": "i-FX3j9dj",
@@ -19640,7 +20044,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The rifle points at the sky, and the river points at the bank. The gray horse drives through the water, the cliff holds the distance, and the splash rises around them. Nothing ahead has shown itself yet. The rifle does not come down, and the horse does not slow. The cliff holds its ground, and the river runs on.\n\n© Wayne Heim",
+    "story": "The rifle points at the sky, and the river points at the bank. The gray horse drives through the water, the cliff holds the distance, and the splash rises around them. Nothing ahead has shown itself yet. The rifle does not come down, and the horse does not slow. The cliff holds its ground, and the river runs on.",
     "notes": "Bright, splashing water opens the frame, its broken surface catching the light while the dapple-gray horse drives through the current toward the camera, the rider's raised rifle cutting a thin line against the cliff. The steep badlands cliff rises as the towering backdrop, its pale rock closing the background into a single wall of stone, while the grassy banks carry the only other green. The composition recalls the river-charge scenes of classic Western narrative painting, yet the choice here is the charge itself - the rifle raised, the shot not yet fired, the far bank not yet reached. The viewer feels the cold of the current and the weight of the raised rifle, the moment held before the horse reaches the bank.",
     "rating": 4,
     "galleries": [
@@ -19649,7 +20053,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 422,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 30
+    }
   },
   {
     "id": "i-bk3NbBk",
@@ -19689,7 +20096,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The brass finds his eye, and the trees find the rest of him. The horse holds its head where it is, the reins hang loose, and the looking does all the work. Nothing has answered yet. The telescope does not move, and neither does the man behind it. The trees hold the distance, and the distance does not give it up.\n\n© Wayne Heim",
+    "story": "The brass finds his eye, and the trees find the rest of him. The horse holds its head where it is, the reins hang loose, and the looking does all the work. Nothing has answered yet. The telescope does not move, and neither does the man behind it. The trees hold the distance, and the distance does not give it up.",
     "notes": "Soft daylight opens the frame across a stand of trees, the cowboy's wide-brimmed hat and the long brass telescope carrying the two bright points of the image against the green and gray of the leaves. The gray horse's head rises at the bottom of the frame as the steady base, its ears forward, while the telescope's brass tube drives a thin horizontal across the middle. The composition recalls the lookout scenes of classic Western narrative painting, yet the choice here is the looking itself - the eye at the glass, the distance held, the answer not yet given. The viewer feels the weight of the brass and the stillness of the horse, the moment held before the telescope comes down.",
     "rating": 4,
     "galleries": [
@@ -19698,11 +20105,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 423,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 54
+    }
   },
   {
     "id": "i-T8zWV6j",
-    "title": "Under the Dark Sky",
+    "title": "Almost",
     "description": "A woman in a white blouse and long dark skirt stands in a grassy field under a large tree, holding a rifle, with a wooden fence behind her under a dark stormy sky. The woman stands steady in the tall grass, the tree spreading above her, and the storm clouds gathering overhead. This painterly narrative Western photograph, made at Echoes of the West in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A woman in a white blouse and long dark skirt stands in a grassy field under a large tree, holding a rifle, with a wooden fence behind her under a dark stormy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-T8zWV6j/1/KkmH6zSF6QK8h8j9CS653TLKf7DSjMv4tNGzbNSNP/XL/_WHO1614-Edit-Edit-XL.jpg",
@@ -19742,7 +20152,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The tree holds the sky, and the sky holds the storm. The rifle rests across her, the fence runs behind her, and the grass holds its ground beneath her. Nothing has come yet. The storm does not break, and she does not move. The tree does not bend, and the fence does not fall.\n\n© Wayne Heim",
+    "story": "The tree holds the sky, and the sky holds the storm. The rifle rests across her, the fence runs behind her, and the grass holds its ground beneath her. Nothing has come yet. The storm does not break, and she does not move. The tree does not bend, and the fence does not fall.",
     "notes": "Dark, stormy light opens the frame, its heavy clouds stacked above a grassy field while the large tree spreads its branches as the single great shape of the image. The woman stands small beneath it, the rifle resting across her and the white of her blouse the bright note against the dark skirt and the gray sky, while the wooden fence runs as a strong horizontal through the middle. The composition recalls the storm-watch scenes of classic Western narrative painting, yet the choice here is stillness over shelter - the woman standing, the storm gathering, the tree unmoved. The viewer feels the weight of the clouds and the patience of the standing figure, the moment held before the weather breaks.",
     "rating": 4,
     "galleries": [
@@ -19755,7 +20165,7 @@ export const galleryData = [
   },
   {
     "id": "i-8nNTpWp",
-    "title": "The Reach at Sunset",
+    "title": "Home At Last",
     "description": "A smiling cowboy in a black vest rides a brown horse with a white blaze across a grassy field at golden hour, toward a woman seen from behind in a patterned blouse and dark skirt who reaches up toward him, her dark hair in a bun. The clouds hold the evening light above the trees, and the field holds the warmth of the day. This painterly narrative Western photograph, made at Echoes of the West 2026 in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A smiling cowboy on a brown horse rides toward a woman seen from behind in a patterned blouse, who reaches toward him in a grassy field under a golden sunset sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-8nNTpWp/2/Kgczhn524xBpV8zXDhbN64zn4QFVQ8t782Rzc58gK/XL/_WHO4329-Edit-Edit-XL.jpg",
@@ -19801,7 +20211,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The reach comes first, and the horse comes second. The smile stays on his face, the reins stay in his hands, and the golden light stays where the sky put it. The grass holds the field beneath them, and the clouds hold the evening above it. Nothing has been said yet. The hand does not come down, and the horse does not stop. The light does not hurry, and neither do they.\n\n© Wayne Heim",
+    "story": "The reach comes first, and the horse comes second. The smile stays on his face, the reins stay in his hands, and the golden light stays where the sky put it. The grass holds the field beneath them, and the clouds hold the evening above it. Nothing has been said yet. The hand does not come down, and the horse does not stop. The light does not hurry, and neither do they.",
     "notes": "The golden light is the first formal fact: it comes low and warm from the right, lifting the cowboy's smile and the horse's white blaze out of the dusk and leaving the woman's back in soft shadow. The composition is a diagonal - the woman's reaching arm at lower left, the horse and rider rising to the right - and the line of the reach runs straight through the frame's center, carrying the eye from her hand to his face. The palette is a study in warm golds against the dark of the vest and skirt, a lineage that reaches back to the Hudson River School's sunset landscapes, where the light did the emotional work the figures only began. The non-traditional choice is the back: the woman is turned away, her face unseen, so the meeting is told entirely by the arm and the smile. The viewer feels the pause before the greeting, the held breath of a reunion that has not yet happened.",
     "rating": 4,
     "galleries": [
@@ -19810,11 +20220,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 425,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "love-farewells": 42
+    }
   },
   {
     "id": "i-ZNQkw3G",
-    "title": "The Water Gives Way",
+    "title": "Chasing Answers",
     "description": "A bearded cowboy in a wide-brimmed hat, patterned shirt, suspenders, and red neckerchief rides a galloping brown horse with a white blaze through shallow water, a revolver held high in his left hand, the splash rising around the hooves under a cloudy sky. The horse drives forward through the shallows, and the rider holds the reins through the run. This painterly narrative Western photograph, made at Echoes of the West 2026 in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A cowboy in a patterned shirt, suspenders, and red neckerchief rides a galloping brown horse through shallow water under a cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ZNQkw3G/1/NG2HV4fSBWdSJHMTSSbrNNkG5sHFWfGgZb9GHCW3H/XL/_HF27284-Edit-Edit-3-XL.jpg",
@@ -19859,7 +20272,7 @@ export const galleryData = [
       "cloudy sky",
       "painterly photography"
     ],
-    "story": "The water gives way, and the gallop does not. The patterned shirt holds the rider, the suspenders hold the shirt, and the brown horse holds the run through the shallows. The splash rises around the hooves, and the clouds hold the sky above it. Nothing ahead has shown itself yet. The reins stay in his hand, and the horse stays at full run. The shallows run out behind them, and the gallop runs on.\n\n© Wayne Heim",
+    "story": "The water gives way, and the gallop does not. The patterned shirt holds the rider, the suspenders hold the shirt, and the brown horse holds the run through the shallows. The splash rises around the hooves, and the clouds hold the sky above it. Nothing ahead has shown itself yet. The reins stay in his hand, and the horse stays at full run. The shallows run out behind them, and the gallop runs on.",
     "notes": "The first formal fact is the diagonal of the run: the horse drives from lower right to upper left, and the splash breaks the horizontal of the water into white against the dark of the coat. The light comes soft and high through the cloud, flattening the sky into a mottled gray-blue field that throws the rider's patterned shirt and red neckerchief forward. The composition holds the horse large in the frame, cropped close at the legs, so the gallop feels nearer than the landscape behind it - a lineage that runs to the action studies of the early Western painters, who found drama in a horse at full stretch. The non-traditional choice is the stillness of the rider inside the motion: his face is calm, his seat is set, and the run happens around him rather than through him. The viewer feels the speed without the noise, the water breaking and the horse not slowing.",
     "rating": 4,
     "galleries": [
@@ -19868,7 +20281,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 426,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 31
+    }
   },
   {
     "id": "i-HKL4Wkz",
@@ -19917,7 +20333,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The lead horse breaks the water first, and the second horse breaks what is left. The rifle stays up in the lead rider's hand, the gray horse stays ahead, and the brown horse stays behind it. The splash rises around all of them, and the bank holds the trees above it. Nothing ahead has shown itself yet. The lead rider does not look back, and the second rider does not fall behind. The river runs under them, and the gallop runs through it.\n\n© Wayne Heim",
+    "story": "The lead horse breaks the water first, and the second horse breaks what is left. The rifle stays up in the lead rider's hand, the gray horse stays ahead, and the brown horse stays behind it. The splash rises around all of them, and the bank holds the trees above it. Nothing ahead has shown itself yet. The lead rider does not look back, and the second rider does not fall behind. The river runs under them, and the gallop runs through it.",
     "notes": "The first formal fact is the pairing: two riders on a single diagonal, the gray horse large in the foreground and the brown horse smaller behind, so the frame reads as a depth study as much as a chase. The splash is the second fact - white water thrown high around the hooves, catching the light against the dark of the horses and the pale of the river. The composition keeps the lead rider's rifle as a vertical against the horizontal of the water, a thin line that holds the eye at the top of the frame. The lineage runs to the Western action painters, who used the river crossing as a test of nerve and horseflesh. The non-traditional choice is the second rider: he is not a follower but a measure, and the distance between the two horses is the whole of the tension. The viewer feels the water breaking and the horses not slowing, the run carrying both men forward together.",
     "rating": 4,
     "galleries": [
@@ -19926,7 +20342,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 427,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 32
+    }
   },
   {
     "id": "i-gLWcq2c",
@@ -19978,7 +20397,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The land is bigger than the riders, and the river is wider than both. Three horses move through the shallows in a line, and the bluff holds the bank above them. The clouds hold the sky, and the grass holds the water's edge. Nothing ahead has shown itself yet. The riders do not hurry, and the river does not hurry them. The water holds their reflections, and the land holds the rest.\n\n© Wayne Heim",
+    "story": "The land is bigger than the riders, and the river is wider than both. Three horses move through the shallows in a line, and the bluff holds the bank above them. The clouds hold the sky, and the grass holds the water's edge. Nothing ahead has shown itself yet. The riders do not hurry, and the river does not hurry them. The water holds their reflections, and the land holds the rest.",
     "notes": "The first formal fact is scale: the riders are small figures in a wide frame, and the land does nearly all of the talking. The composition is a horizontal in three bands - the river and its reflections at the bottom, the riders and the grassy bank in the middle, the bluff and the cloudy sky above - and the eye travels across it the way the horses do, left to right. The light is soft and even through the cloud, holding the pale water and the green grass in the same quiet key, a lineage that reaches back to the Hudson River School's river landscapes, where the figures were a measure of the country, not its subject. The non-traditional choice is the smallness: the cowboys are not heroes of the frame but travelers through it, and the bluff behind them is the largest thing in the picture. The viewer feels the breadth of the country first and the riders second, the crossing almost an afterthought against the land.",
     "rating": 4,
     "galleries": [
@@ -19987,7 +20406,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 428,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-trail": 47
+    }
   },
   {
     "id": "i-Khr5m27",
@@ -20034,11 +20456,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 429,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 33,
+      "humor": 42
+    }
   },
   {
     "id": "i-rS5vJCv",
-    "title": "The Whip Stays Out",
+    "title": "Something Fishy",
     "description": "A bearded cowboy in a wide-brimmed hat and dark vest rides a dapple-gray horse through a shallow river, holding a long whip out in his right hand, a leather arm guard on his forearm, green trees behind them under a cloudy sky. The horse moves through the shallows, and the water breaks around its hooves. This painterly narrative Western photograph, made at Echoes of the West 2026 in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A cowboy in a wide-brimmed hat and vest rides a dapple-gray horse through a shallow river, holding a whip, with green trees behind them.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-rS5vJCv/0/KqF2699B5tLrnk7cBV7crRp9N2VdZBVCS7fKCcGPm/XL/_HF29504-Edit-Edit-XL.jpg",
@@ -20081,7 +20507,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The whip stays out, and the river stays under. The dapple-gray horse moves through the shallows, the trees hold the bank behind them, and the clouds hold the sky above it. The rider's arm stays extended, the leather stays on his forearm, and the water breaks around the hooves. Nothing ahead has shown itself yet. The whip does not crack, and the horse does not stop. The trees hold their green, and the river holds the rest.\n\n© Wayne Heim",
+    "story": "The whip stays out over the water like the sentence is not finished. He sits the dapple grey in the shallows, grinning through the splash, leather guard on his forearm, the whip's line running out of the frame to whatever it is attached to. The horse does the standing in the cold water. The grin does the rest.",
     "notes": "The first formal fact is the horizontal: the whip draws a thin line straight across the frame, and the rider's extended arm follows it, so the whole composition reads left to right on a single taut thread. The crop is the second fact - the horse is cut at the bottom of the frame, its head and ears the only part visible, so the rider floats above the water rather than sitting in it. The light is soft through the cloud, holding the gray of the horse and the green of the trees in the same muted key, a lineage that runs to the portrait studies of the early Western painters, who found the whole of a man in his hands. The non-traditional choice is the whip itself: it is held, not used, and the threat of it hangs in the air without ever landing. The viewer feels the held line, the arm extended and the moment not yet spent.",
     "rating": 4,
     "galleries": [
@@ -20090,7 +20516,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 430,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 55
+    }
   },
   {
     "id": "i-khxCLLB",
@@ -20137,7 +20566,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The cabin holds the talk behind the fence, and the fence holds the talk in front of it. The brown skirt leans on the rail, the cowboy leans on the other side, and the sitting woman holds her place on the log. The trees hold the shade, and the grass holds the ground. The words go on, and the sitting woman does not join them. The talk does not end, and the sitting does not stop. The cabin keeps its door, and the fence keeps its line.\n\n© Wayne Heim",
+    "story": "The cabin holds the talk behind the fence, and the fence holds the talk in front of it. The brown skirt leans on the rail, the cowboy leans on the other side, and the sitting woman holds her place on the log. The trees hold the shade, and the grass holds the ground. The words go on, and the sitting woman does not join them. The talk does not end, and the sitting does not stop. The cabin keeps its door, and the fence keeps its line.",
     "notes": "The first formal fact is the layering: the fence in the foreground, the talking pair at the middle rail, the cabin behind them, and the trees behind that - four planes stacked in a single frame, each holding its own light. The composition keeps the talking pair at the center and the sitting woman at the left edge, so the eye moves from the listener to the talkers and back again. The light is warm and even, holding the brown of the logs and the brown of the skirt in the same quiet key, a lineage that reaches back to the American scene painters, who found the whole of a settlement in a single yard. The non-traditional choice is the sitting woman: she is not part of the talk, and her distance from it is the frame's real subject. The viewer feels the talk going on and the sitting going on beside it, two kinds of waiting in one yard.",
     "rating": 4,
     "galleries": [
@@ -20188,7 +20617,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The hand stays up, and the profile stays turned. The red neckerchief holds the cowboy, the dark coat holds the woman, and the gray holds everything behind them. The smile does not fade, and the hand does not come down. Nothing has been decided yet. The words keep coming, and the listening keeps going. The hand stays open, and the talk stays open with it.\n\n© Wayne Heim",
+    "story": "The hand stays up, and the profile stays turned. The red neckerchief holds the cowboy, the dark coat holds the woman, and the gray holds everything behind them. The smile does not fade, and the hand does not come down. Nothing has been decided yet. The words keep coming, and the listening keeps going. The hand stays open, and the talk stays open with it.",
     "notes": "The first formal fact is the pairing of opposites: the cowboy's profile at lower left, turned up and listening, and the woman's full face above him, smiling with her eyes closed - two kinds of attention in one frame. The composition is a tight diagonal, the hat at the bottom and the raised hand at the right, so the eye climbs from his brim to her palm. The light is soft and even, holding the red of the neckerchief and the dark of the coat in the same muted key, a lineage that reaches back to the portrait studies of the early Western painters, who found the whole of a meeting in two faces. The non-traditional choice is the closed eyes: the woman smiles without seeing him, and the talk is told entirely by the hand and the mouth. The viewer feels the warmth of the exchange and the strangeness of it, the listening without the looking.",
     "rating": 4,
     "galleries": [
@@ -20249,7 +20678,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The grass bends where they walk, and the wagon waits where it stands. The basket swings in the small hand, the blue skirts brush the grass, and the tree holds the shade behind it all. Nothing has been said yet. The walk does not hurry, and the wagon does not come to them. The grass holds their steps, and the wheels hold the distance. The walk goes on, and the wagon stays where it is.\n\n© Wayne Heim",
+    "story": "Four of them walk away from the camera like the picture is none of their business — two women, two girls, one basket, and a wagon loaded with everything a camp runs on. The little one's braid swings at the center of it all. The light comes through the trees like an apology for the work. They are not going anywhere the wagon is not going too.",
     "notes": "The first formal fact is the backs: all three figures are turned away, so the frame is read from behind, and the viewer walks with them rather than facing them. The composition is a diagonal from lower right to upper left, the small girl in the middle leading the eye toward the wagon's wheels, and the tall grass holds the foreground in a wash of gold. The light is soft and warm, holding the blue of the skirts and the gold of the grass in the same quiet key, a lineage that reaches back to the American scene painters, who found the whole of a journey in a walk across a field. The non-traditional choice is the absence of faces: the story is told entirely by the backs, the basket, and the skirts, and the wagon ahead is the only thing they are walking toward. The viewer feels the walk itself, the unhurried steps through the grass and the distance that has not yet closed.",
     "rating": 4,
     "galleries": [
@@ -20258,11 +20687,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 433,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 19,
+      "frontier-home": 42
+    }
   },
   {
     "id": "i-6cCgrSb",
-    "title": "The Pointing",
+    "title": "Searching for answers.",
     "description": "Three cowboys on horseback ride across a grassy field under a cloudy sky, two of them pointing out across the land, rocky badlands hills in the background. The horses stand in the sagebrush, and the wide field holds the three of them. This painterly narrative Western photograph, made at Echoes of the West 2026 in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Three cowboys on horseback ride across a grassy field under a cloudy sky, with rocky badlands hills in the background.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-6cCgrSb/1/LcZ6cB2Gjz3BtBhcwnFTXKHkZ7DkW3MRpw3mFbF44/XL/_HF25030-Edit-2-XL.jpg",
@@ -20305,7 +20738,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The arms go out, and the field holds them. Three horses stand in the grass, the badlands hold the distance, and the clouds hold the sky above it all. The pointing does not hurry, and the horses do not move. Nothing has been decided yet. The arms stay out, and the field stays wide. The hills hold their ground, and the pointing holds its line.\n\n© Wayne Heim",
+    "story": "Three riders stopped in the middle of the whole wide field, and all three arms are out — pointing at the same far thing, or three different ones. The storm stacks up blue on the right; the light goes gold on the left; the horses stand like they have heard this argument before. Distance is the only one not talking.",
     "notes": "The first formal fact is the gesture: two arms extended in the same direction, and the third rider sitting still between them, so the frame reads as a question asked twice and left unanswered. The composition is a wide horizontal, the riders small in the middle of the grass, and the badlands hills hold the background in a long low line. The light is soft through the cloud, holding the green of the grass and the pale of the sky in the same quiet key, a lineage that reaches back to the American scene painters, who found the whole of a country in a field and three riders. The non-traditional choice is the stillness: the horses are not running, the riders are not riding, and the whole of the motion is in two arms. The viewer feels the pointing without knowing its object, the direction held and the destination withheld.",
     "rating": 4,
     "galleries": [
@@ -20314,7 +20747,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 434,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 56
+    }
   },
   {
     "id": "i-pvDDK2L",
@@ -20361,7 +20797,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 435,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "love-farewells": 43
+    }
   },
   {
     "id": "i-dMrfcnW",
@@ -20411,7 +20850,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 436,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 25
+    }
   },
   {
     "id": "i-p98hCBw",
@@ -20505,7 +20947,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The braid hangs down her back, and the light comes low. The white blouse holds the sun, the long skirt holds the ground, and the grass holds the field around her. The sun stays low, and the valley stays where it is. Nothing has come yet. The standing does not end, and the light does not rise. The grass holds the field, and she holds her place in it.\n\n© Wayne Heim",
+    "story": "She walks away from the camera into the sun like the light owes her a meeting. Braid down her back, skirt in the grass, the river shining off to the left and the bluffs catching fire ahead. Nothing is chasing her. Nothing is calling her back. The going itself is the whole event, and the sun is keeping the appointment.",
     "notes": "The first formal fact is the back: a single figure turned away, centered in the frame, so the whole of the picture is read over her shoulder and the viewer stands where she stands. The composition is a wide horizontal, the woman small against the valley, and the sun's flare holds the left of the frame against the dark of the tree at the right. The light is the second fact - low, golden, and long, throwing the grass into a wash of gold that holds the pale of the blouse and the dark of the skirt in the same quiet key, a lineage that reaches back to the Hudson River School's sunset landscapes, where the light did the emotional work the figure only began. The non-traditional choice is the stillness: she is not walking, not looking back, and the whole of the story is in a stance that has not yet moved. The viewer feels the held breath of the evening, the light going down and the standing not yet ended.",
     "rating": 4,
     "galleries": [
@@ -20551,7 +20993,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The barrel does not waver, and the cheek does not leave the stock. The hair falls across her face, the tree holds the right of the frame, and the rifle holds the center of it. The squint does not blink, and the finger does not move. Nothing has been fired yet. The sights stay where they are, and the breath stays with them. The tree does not move, and neither does the woman behind it.\n\n© Wayne Heim",
+    "story": "The barrel does not waver, and the cheek does not leave the stock. The hair falls across her face, the tree holds the right of the frame, and the rifle holds the center of it. The squint does not blink, and the finger does not move. Nothing has been fired yet. The sights stay where they are, and the breath stays with them. The tree does not move, and neither does the woman behind it.",
     "notes": "The first formal fact is the line: the rifle's barrel runs straight out of the frame toward the viewer, so the composition has no distance in it - the subject is the lens itself. The crop is the second fact, a tight close portrait that holds her face and the rifle and nothing else, the tree trunk at the right the only vertical against the horizontal of the barrel. The light is soft and even, holding the dark of her hair and the white of the blouse in the same quiet key, a lineage that reaches back to the portrait studies of the early Western painters, who found the whole of a person in a face and a weapon. The non-traditional choice is the directness: the aim is not off-frame but at the viewer, and the picture puts the audience inside the story rather than in front of it. The viewer feels the held breath and the unblinking eye, the barrel that does not waver and the finger that has not yet moved.",
     "rating": 4,
     "galleries": [
@@ -20560,7 +21002,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 439,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 26
+    }
   },
   {
     "id": "i-swzQL2w",
@@ -20601,7 +21046,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The doorway holds him, and the cabin holds the doorway. The rifle stands upright in his right hand, the left hand rests on his hip, and the logs hold the walls around them both. The fence holds the yard, and the trees hold the shade. Nothing has come yet. The standing does not end, and the rifle does not lower. The logs hold their line, and the rifle holds its own.\n\n© Wayne Heim",
+    "story": "The doorway holds him, and the cabin holds the doorway. The rifle stands upright in his right hand, the left hand rests on his hip, and the logs hold the walls around them both. The fence holds the yard, and the trees hold the shade. Nothing has come yet. The standing does not end, and the rifle does not lower. The logs hold their line, and the rifle holds its own.",
     "notes": "The first formal fact is the framing: the man stands inside the doorway, so the cabin frames him the way a picture frame holds a portrait, and the doorway's dark holds him against the pale of the logs. The composition is a wide horizontal, the cabin large in the frame and the man small in its opening, so the building does nearly all of the talking. The light is soft and even, holding the brown of the logs and the tan of the coat in the same quiet key, a lineage that reaches back to the American scene painters, who found the whole of a settlement in a single building. The non-traditional choice is the stillness: he is not leaving, not arriving, and the whole of the story is in a stance that has not yet moved. The viewer feels the held doorway, the rifle upright and the hip cocked, the threshold not yet crossed.",
     "rating": 4,
     "galleries": [
@@ -20610,7 +21055,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 440,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home": 43
+    }
   },
   {
     "id": "i-Ldvgx6c",
@@ -20656,7 +21104,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The hat stays in his hand, and the pistols stay out of the windows. The red coach holds the men, the dark coat holds the man, and the road holds the dust between them. The bowler stays on, the hat stays off, and the wheel stays where it stopped. Nothing has been fired yet. The hat does not go back on, and the pistols do not come down. The coach holds its place, and the man holds his.\n\n© Wayne Heim",
+    "story": "Four guns come out of the coach windows and the man outside takes his hat off — politeness, or surrender, or a man who knows the difference is timing. The mustached face in the doorway does the talking for all of them. The hat stays in his hand like a white flag that has not decided. Nobody has fired. Everybody has voted.",
     "notes": "The first formal fact is the standoff: the red coach fills the left of the frame and the lone man fills the right, so the whole of the picture is a confrontation across a narrow gap of road. The composition is a tight horizontal, the coach's wheel at the bottom and the pistols at the top, and the eye moves from the barrels to the hat and back again. The light is warm and direct, holding the red of the coach and the dark of the coat in the same sharp key, a lineage that reaches back to the Western action painters, who found the whole of a holdup in a single stopped coach. The non-traditional choice is the hat: the man holds it in his hand rather than on his head, and the gesture - surrender, respect, or both - is the frame's real subject. The viewer feels the stopped moment, the pistols out and the hat off, the road holding its breath between the coach and the man.",
     "rating": 4,
     "galleries": [
@@ -20665,7 +21113,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 441,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 20,
+      "flashpoint": 27,
+      "lawmen-outlaws": 30
+    }
   },
   {
     "id": "i-MPLV6j6",
@@ -20711,7 +21164,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The stars sit side by side, and so do the men. The rifle stands upright in the older hand, the reins stay in the younger one, and the wagon holds them both. The bars hold the window behind them, and the light holds the dust above it. Nothing has come yet. The sitting does not end, and the rifle does not lower. The wagon does not move, and neither do the men on it.\n\n© Wayne Heim",
+    "story": "The stars sit side by side, and so do the men. The rifle stands upright in the older hand, the reins stay in the younger one, and the wagon holds them both. The bars hold the window behind them, and the light holds the dust above it. Nothing has come yet. The sitting does not end, and the rifle does not lower. The wagon does not move, and neither do the men on it.",
     "notes": "The first formal fact is the pairing: two men on a single bench, the badges matching and the faces not, so the frame reads as a study in two kinds of age and two kinds of duty. The composition is a tight horizontal, the wagon's planks and the barred window holding the background, and the rifle's vertical holds the right of the frame against the horizontal of the bench. The light is warm and direct, holding the white of the older beard and the red of the younger neckerchief in the same sharp key, a lineage that reaches back to the Western portrait painters, who found the whole of a territory in two men and a wagon. The non-traditional choice is the sitting: the law is not riding, not chasing, and the whole of the authority is in a posture that has not yet moved. The viewer feels the weight of the bench and the upright rifle, the waiting that has not yet ended.",
     "rating": 4,
     "galleries": [
@@ -20720,11 +21173,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 442,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 21,
+      "lawmen-outlaws": 31
+    }
   },
   {
     "id": "i-5gjnxXr",
-    "title": "Dusk Under the Tree",
+    "title": "Lost and Found",
     "description": "A woman in a white dress sits by a wooden fence beneath a large tree in a grassy field at dusk, under a moody sky. The tree's canopy spreads above her, the fence runs across the field, and the pale golden light holds the grass. This painterly narrative Western photograph, made at Echoes of the West 2026 in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A woman in a white dress sits by a wooden fence beneath a large tree in a grassy field at dusk, under a moody sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5gjnxXr/3/M8QhwJGcsZ2vrSZg7jhJ8TW7MWz22zqkNNWTPB5P3/XL/_WHO3965-Edit-Edit-Edit-XL.jpg",
@@ -20760,7 +21217,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The canopy holds the whole of the sky, and the fence holds the whole of the field. The white dress sits at the foot of the tree, the grass holds the ground, and the dusk holds the light. Nothing has been said yet. The sitting does not end, and the sky does not darken. The tree does not move, and neither does the woman beneath it. The light stays pale, and the sitting stays still.\n\n© Wayne Heim",
+    "story": "The canopy holds the whole of the sky, and the fence holds the whole of the field. The white dress sits at the foot of the tree, the grass holds the ground, and the dusk holds the light. Nothing has been said yet. The sitting does not end, and the sky does not darken. The tree does not move, and neither does the woman beneath it. The light stays pale, and the sitting stays still.",
     "notes": "The first formal fact is the canopy: a single tree spreads across the top of the frame, and everything beneath it - the fence, the woman, the grass - sits in its shade. The composition is a wide horizontal, the tree at the center and the pale sky filling the rest, so the eye moves from the dark of the branches to the white of the dress and back again. The light is the second fact - pale, golden, and mottled, holding the grass and the sky in the same dreamlike key, a lineage that reaches back to the Pictorialist landscapes, where the mood of the light was the whole of the picture. The non-traditional choice is the smallness: the woman is a white note at the foot of the tree, and the frame belongs to the canopy, not to her. The viewer feels the dusk coming down and the sitting not yet ended, the tree holding its shade over a field that has gone quiet.",
     "rating": 4,
     "galleries": [
@@ -20773,7 +21230,7 @@ export const galleryData = [
   },
   {
     "id": "i-BJjFTR7",
-    "title": "The Reach Across the Water",
+    "title": "Destiny and Desperation",
     "description": "Cowboys on horseback gallop through a shallow river, splashing water, as a cowboy in a red shirt on a dark horse reaches out toward a rider aiming a pistol. The riders behind keep their distance, and the rocky cliff holds the riverbank. This painterly narrative Western photograph, made at Echoes of the West 2026 in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Cowboys on horseback gallop through a shallow river, splashing water, as a cowboy in a red shirt on a dark horse reaches out toward a rider aiming a pistol.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-BJjFTR7/2/LQsJvBVnXFH4bMnDvTFCfvxGbXhJfTcJjL5TM8MVL/XL/_WHO3714-Edit-Edit-XL.jpg",
@@ -20813,7 +21270,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The arm reaches out, and the pistol points on. The red shirt holds the rider, the dark horse holds the run, and the river holds the splash beneath them. The riders behind keep their distance, and the cliff holds the bank above it. Nothing ahead has shown itself yet. The reach does not close, and the aim does not waver. The reach holds, and the river holds the rest.\n\n© Wayne Heim",
+    "story": "The arm reaches out, and the pistol points on. The red shirt holds the rider, the dark horse holds the run, and the river holds the splash beneath them. The riders behind keep their distance, and the cliff holds the bank above it. Nothing ahead has shown itself yet. The reach does not close, and the aim does not waver. The reach holds, and the river holds the rest.",
     "notes": "The first formal fact is the reach: a single arm extended across the gap between two horses, and the whole of the frame is read through that gesture. The composition is a wide horizontal, the red shirt at the right and the aiming rider at the center, so the eye moves from the reach to the pistol and back again. The light is warm and mottled, holding the pale of the water and the dark of the horses in the same textured key, a lineage that reaches back to the Western action painters, who found the whole of a chase in a single gesture. The non-traditional choice is the reach itself: it is not a grab, not a wave, and the frame leaves the reason for it open. The viewer feels the gallop and the gap at once, the water breaking and the arm not yet closed.",
     "rating": 4,
     "galleries": [
@@ -20822,7 +21279,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 444,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 34
+    }
   },
   {
     "id": "i-hbqxR2C",
@@ -20869,7 +21329,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The small thing holds the older man's eyes, and the laugh holds the other man's mouth. The fence holds them both, the saddled horse holds the shade behind them, and the trees hold the light above it all. The words go on, and the hands do not open. The laugh does not stop, and the fence does not move. The fence holds its line, and the small thing holds its secret.\n\n© Wayne Heim",
+    "story": "The small thing holds the older man's eyes, and the laugh holds the other man's mouth. The fence holds them both, the saddled horse holds the shade behind them, and the trees hold the light above it all. The words go on, and the hands do not open. The laugh does not stop, and the fence does not move. The fence holds its line, and the small thing holds its secret.",
     "notes": "The first formal fact is the pairing of opposites: the older man's bowed head and the younger man's raised laugh, two kinds of attention in one frame. The composition is a wide horizontal, the fence running across the middle and the two men standing on either side of it, so the eye moves from the hands to the laugh and back again. The light is warm and even, holding the white of the older shirt and the brown of the saddled horse in the same quiet key, a lineage that reaches back to the American scene painters, who found the whole of a friendship in a fence and two men. The non-traditional choice is the small thing: it is never named, never shown, and the frame's whole story hangs on an object the viewer cannot see. The viewer feels the laugh and the looking at once, the secret held in the hands and the joke held in the air.",
     "rating": 4,
     "galleries": [
@@ -20878,7 +21338,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 445,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 26,
+      "humor": 43
+    }
   },
   {
     "id": "i-rJTNHxr",
@@ -20924,7 +21388,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The coach comes on, and the trees hold the road. Four horses pull it forward, two men ride on top, and the rider follows behind. The grass holds the field, and the dust holds the wheels. Nothing has arrived yet. The coach does not stop, and the rider does not catch up. The trees hold the road, and the coach holds the middle of it.\n\n© Wayne Heim",
+    "story": "The coach comes on, and the trees hold the road. Four horses pull it forward, two men ride on top, and the rider follows behind. The grass holds the field, and the dust holds the wheels. Nothing has arrived yet. The coach does not stop, and the rider does not catch up. The trees hold the road, and the coach holds the middle of it.",
     "notes": "The first formal fact is the approach: the coach comes straight down the road toward the viewer, so the composition has no distance in it - the subject is the road itself. The composition is a wide horizontal, the trees lining both sides and the four horses holding the center, so the eye moves from the wheels to the men on top and back again. The light is warm and even, holding the red of the coach and the green of the trees in the same quiet key, a lineage that reaches back to the Western action painters, who found the whole of a journey in a coach on a road. The non-traditional choice is the following rider: he is not beside the coach but behind it, and the gap between him and the wheels is the frame's real subject. The viewer feels the approach and the following at once, the coach coming on and the rider not yet caught up.",
     "rating": 4,
     "galleries": [
@@ -20933,7 +21397,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 446,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses": 26,
+      "coaches-wagons": 22
+    }
   },
   {
     "id": "i-p6Ttb2p",
@@ -20980,7 +21448,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The bars hold the wagon, and the field holds the bars. The wagon sits in the middle of the grass, the person stands beside it, and the riders hold their horses nearby. The log holds the foreground, and the clouds hold the sky above it all. Nothing has moved yet. The standing does not end, and the riding does not begin. The grass holds the field, and the wagon holds its place in it.\n\n© Wayne Heim",
+    "story": "The bars hold the wagon, and the field holds the bars. The wagon sits in the middle of the grass, the person stands beside it, and the riders hold their horses nearby. The log holds the foreground, and the clouds hold the sky above it all. Nothing has moved yet. The standing does not end, and the riding does not begin. The grass holds the field, and the wagon holds its place in it.",
     "notes": "The first formal fact is the width: a panoramic frame that holds the wagon small in the middle of a wide field, so the land does nearly all of the talking. The composition is a long horizontal, the wagon at the center and the riders at the edges, and the eye travels across it the way a rider would, left to right. The light is soft through the cloud, holding the blue-gray of the wagon and the gold of the grass in the same quiet key, a lineage that reaches back to the Hudson River School's river landscapes, where the figures were a measure of the country, not its subject. The non-traditional choice is the stillness: the wagon is not moving, the riders are not riding, and the whole of the story is in a pause that has not yet ended. The viewer feels the breadth of the field first and the bars second, the wagon standing in the grass and the riders standing beside it.",
     "rating": 4,
     "galleries": [
@@ -20989,11 +21457,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 447,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 23,
+      "lawmen-outlaws": 32
+    }
   },
   {
     "id": "i-LB84RMM",
-    "title": "The Hands on the Bars",
+    "title": "Other Plans",
     "description": "A guard with a rifle stands facing a jail wagon as a prisoner grips the bars from inside and a woman reaches up toward the window. The guard holds the rifle at his side, the woman's hands rise to the bars, and the prisoner's hands grip them from within. This painterly narrative Western photograph, made at Echoes of the West 2026 in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A guard with a rifle stands facing a jail wagon as a prisoner grips the bars from inside and a woman reaches up toward the window.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-LB84RMM/3/MgFLdS6DLvGn9kk6rG4Ff63gGkxJBRcxhtKB9kJzq/XL/_HF25687-Edit-XL.jpg",
@@ -21035,7 +21507,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The hands grip the bars, and the bars hold the hands. The guard holds the rifle, the woman holds the reach, and the wagon holds them all. The dust holds the road, and the light holds the dust. Nothing has been said yet. The grip does not loosen, and the reach does not fall. The bars stay where they are, and the hands stay where they are.\n\n© Wayne Heim",
+    "story": "The marshal's prisoner keeps both hands on the bars and his pistol pointed politely at nobody — yet. The guard outside stands tall with the long gun and the long coat, watching the hands more than the face. A third man crouches at the wheel, reaching up like he is part of the plan. Other plans are exactly what bars are built to interrupt.",
     "notes": "The first formal fact is the triangle: the guard at the left, the prisoner in the window, and the woman reaching up at the right, so the whole of the frame is read through three figures and the bars between them. The composition is a tight horizontal, the wagon filling the frame and the three figures holding its edges, and the eye moves from the rifle to the grip to the reach and back again. The light is warm and dusty, holding the dark of the coats and the pale of the dust in the same mottled key, a lineage that reaches back to the Western action painters, who found the whole of a standoff in a single wagon. The non-traditional choice is the reach: the woman's hands rise to the bars without touching them, and the gap between her hands and the prisoner's is the frame's real subject. The viewer feels the grip and the reach at once, the bars holding and the hands not yet meeting.",
     "rating": 4,
     "galleries": [
@@ -21044,7 +21516,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 448,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 24,
+      "lawmen-outlaws": 33
+    }
   },
   {
     "id": "i-MfL9wsj",
@@ -21095,7 +21571,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The horses pull, and the wagon follows. Two men ride on top, the rider holds his horse alongside, and the bars hold the windows behind them. The road holds the dust, and the hills hold the distance. Nothing has arrived yet. The wheels do not stop, and the rifle does not lower. The road holds the dust, and the wagon holds its place on it.\n\n© Wayne Heim",
+    "story": "The horses pull, and the wagon follows. Two men ride on top, the rider holds his horse alongside, and the bars hold the windows behind them. The road holds the dust, and the hills hold the distance. Nothing has arrived yet. The wheels do not stop, and the rifle does not lower. The road holds the dust, and the wagon holds its place on it.",
     "notes": "The first formal fact is the motion: a wide panoramic frame that holds the wagon moving, so the whole of the picture is read as a journey rather than a pause. The composition is a long horizontal, the horses at the right and the wagon at the center, and the eye travels across it the way the road does, left to right. The light is warm and even, holding the pale of the wagon and the dark of the horses in the same quiet key, a lineage that reaches back to the Western action painters, who found the whole of a territory in a wagon on the move. The non-traditional choice is the riders: the lawmen sit on top rather than inside, and the whole of the authority is in a posture that rides along rather than driving. The viewer feels the pull and the pace at once, the horses moving and the wagon following, the road holding its dust beneath them.",
     "rating": 4,
     "galleries": [
@@ -21104,7 +21580,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 449,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 25,
+      "lawmen-outlaws": 34
+    }
   },
   {
     "id": "i-skxxqH3",
@@ -21151,7 +21631,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The orange holds the sky, and the dark holds the two of them. The coat holds the man, the blue dress holds the woman, and the hill holds them both. The clouds hold the sunset, and the hills hold the dark below it. Nothing has been said yet. The embrace does not loosen, and the sky does not fade. The orange stays where it is, and the two stay where they are.\n\n© Wayne Heim",
+    "story": "The sky does all the burning; they just stand in front of it. His arm is around her, her profile turned up toward his hat brim, the badlands going purple below. Nothing is being said. The day is ending at exactly the speed of their standing still, and neither of them is arguing with it.",
     "notes": "The first formal fact is the silhouette: two figures in near-black against a burning orange sky, so the whole of the picture is read as a shape against a color. The composition is a tight vertical, the couple holding the center and the sky filling the rest, so the eye moves from the dark of the coat to the orange of the clouds and back again. The light is the second fact - low, orange, and long, throwing the hills into a dark line that holds the pale of the blouse and the blue of the dress in the same quiet key, a lineage that reaches back to the Hudson River School's sunset landscapes, where the light did the emotional work the figures only began. The non-traditional choice is the darkness: the faces are almost lost, and the whole of the story is in two shapes holding each other against a sky that has gone orange. The viewer feels the embrace and the sunset at once, the dark holding and the orange not yet faded.",
     "rating": 4,
     "galleries": [
@@ -21160,11 +21640,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 450,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "love-farewells": 44
+    }
   },
   {
     "id": "i-m6DR2FR",
-    "title": "The Arm Extended",
+    "title": "Eye For An Eye",
     "description": "A close-up of an older man in a dark coat and tweed vest aims a revolver directly at the camera, his right arm extended, his weathered face steady behind the gun. The revolver's barrel fills the foreground, and the mottled green-gray background holds the frame behind him. This painterly narrative Western photograph, made at Echoes of the West 2026 in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A close-up of an older man in a dark coat and tweed vest aims a revolver directly at the camera, his right arm extended.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-m6DR2FR/2/M7wsxmsJvgmrRqjHSHVr698wWCxvbtr5vTzTbg8tB/XL/_HF24289-Edit-Edit-2-XL.jpg",
@@ -21201,7 +21684,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The arm comes straight out, and the revolver comes with it. The tweed holds the vest, the dark coat holds the torso, and the bowler holds the head. The weathered face does not flinch, and the trigger finger does not move. Nothing has been fired yet. The revolver does not waver, and the arm does not bend. The coat does not move, and neither does the man in it.\n\n© Wayne Heim",
+    "story": "The arm comes straight out, and the revolver comes with it. The tweed holds the vest, the dark coat holds the torso, and the bowler holds the head. The weathered face does not flinch, and the trigger finger does not move. Nothing has been fired yet. The revolver does not waver, and the arm does not bend. The coat does not move, and neither does the man in it.",
     "notes": "The first formal fact is the crop: a tight close portrait that holds his face and his torso and nothing else, the bowler hat at the top and the revolver at the center, so the whole of the frame is a single man and a single gun. The line is the second fact - the revolver's barrel runs straight out toward the viewer, and the arm follows it, so the composition has no distance in it. The light is warm and muted, holding the brown of the tweed and the green-gray of the background in the same painterly key, a lineage that reaches back to the portrait studies of the early Western painters, who found the whole of a person in a face and a weapon. The non-traditional choice is the directness: the aim is not off-frame but at the viewer, and the picture puts the audience inside the story rather than in front of it. The viewer feels the held arm and the steady eye, the revolver that does not waver and the finger that has not yet moved.",
     "rating": 4,
     "galleries": [
@@ -21210,11 +21693,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 451,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 28,
+      "the-old-guard": 27
+    }
   },
   {
     "id": "i-5LbHbKg",
-    "title": "The Feather Fan",
+    "title": "Passing of the Legends",
     "description": "A Native American elder in a feathered headdress sits with a group around a fire at night, holding a feather fan, with a red wagon wheel behind them. The firelight holds his face, the group holds the circle around him, and the red wheel holds the dark. This painterly narrative Western photograph, made at Echoes of the West 2026 in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A Native American elder in a feathered headdress sits with a group around a fire at night, holding a feather fan, with a red wagon wheel behind them.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5LbHbKg/0/LQgVDqrsSgnbx5c9q79mdmFL9HmxxnJqpFtngfPJk/XL/_WHO1634-Edit-3-XL.jpg",
@@ -21256,7 +21743,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The fan holds the feathers, and the fire holds the faces. The elder sits at the center, the wheel holds the dark behind him, and the group holds the circle around him. The light comes warm from the fire, and the night holds the rest. Nothing has been said yet. The fan does not move, and the faces do not turn. The fire holds its light, and the circle holds its own.\n\n© Wayne Heim",
+    "story": "The elder sits at the center of the fire with the feather fan open like a held breath. Faces ring him in the firelight — young, old, one in a fur hat with its back to the camera — and the wagon wheels loom out of the dark behind. Whatever is being decided, it is being decided the old way: sitting down, together, after dark.",
     "notes": "The first formal fact is the light: a single warm firelight that holds the elder's face and leaves the rest of the circle in deep shadow, so the whole of the picture is read as a face against the dark. The composition is a tight circle, the elder at the center and the group around him, and the red wagon wheel holds the background like a second sun. The palette is a study in warm orange against deep black, a lineage that reaches back to the firelight portraits of the early Western painters, who found the whole of a council in a single flame. The non-traditional choice is the fan: it is held, not waved, and the feathers hold the elder's hands the way the fire holds his face. The viewer feels the warmth of the fire and the weight of the circle, the light held and the night not yet ended.",
     "rating": 4,
     "galleries": [
@@ -21265,7 +21752,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 452,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights": 38,
+      "the-old-guard": 28,
+      "na-narrative-color-images": 12
+    }
   },
   {
     "id": "i-bFKhSX6",
@@ -21313,7 +21805,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The staff stands taller than the man it stands behind. The elder keeps his face turned, and the fire keeps its light low. The circle holds the dark where it belongs, and the glow holds the three of them where they are. Nothing has been spoken yet - and the silence is doing the work the words would have done. The staff stays upright. The earrings catch the last of the glow. The night waits outside the light, and the fire does not hurry.\n\n© Wayne Heim",
+    "story": "The staff stands taller than the man it stands behind. The elder keeps his face turned, and the fire keeps its light low. The circle holds the dark where it belongs, and the glow holds the three of them where they are. Nothing has been spoken yet - and the silence is doing the work the words would have done. The staff stays upright. The earrings catch the last of the glow. The night waits outside the light, and the fire does not hurry.",
     "notes": "The composition is built on a single vertical: the tall feathered staff that rises behind the elder and holds the frame upright while the firelight works horizontally across three faces. The light is low and warm, catching the elder's profile, the round earrings, and the beaded breastplate in turn, and leaving the rest of the circle to the dark. In the manner of the great firelit portraits - Rembrandt's night watchers, the campfire studies of the American West - the image trusts a small pool of light to carry a whole gathering, and it withholds the rest. The non-traditional choice is the profile itself: the elder, the subject of the frame, turns his face away from the viewer and down toward the fire, so the portrait is made of attention rather than address. The viewer feels the quiet of that attention, the weight of the staff, and the warmth held close against the night.",
     "rating": 4,
     "galleries": [
@@ -21322,7 +21814,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 453,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights": 39,
+      "na-narrative-color-images": 13
+    }
   },
   {
     "id": "i-RCdV4qG",
@@ -21365,7 +21861,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The pipe stays lit, and the dark stays dark. The fur keeps the cold where it belongs, and the fire keeps the face where the light can find it. The smoke goes up in a thin line, and the night does not ask where it is going. Nothing has been said yet. The pipe stays where it is, and the fire stays low. The smoke keeps climbing, and the dark keeps its own counsel.\n\n© Wayne Heim",
+    "story": "The fire does the lighting and the flute does the talking. A feather hangs from the instrument, still as the hands are not. Whoever the music is for, they are out in the dark where the light gives out — and he plays like they are listening.",
     "notes": "The first formal fact is the diagonal: the long pipe cuts across the lower frame while the fur headdress holds the upper half, and the smoke rises as the only vertical in the dark. The light is a single warm firelight from below, catching the profile, the fur, and the beads of the necklace, and leaving the rest of the frame to the night. In the manner of the great firelit portraits - the campfire studies of the American West, the candlelit faces of the Dutch masters - the image trusts one small pool of light to carry a whole presence, and it withholds the rest. The non-traditional choice is the darkness itself: most of the frame is given over to night, and the portrait is made of what the fire spares. The viewer feels the warmth of the light and the cold of the dark at once, the smoke rising between them.",
     "rating": 4,
     "galleries": [
@@ -21374,7 +21870,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 454,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights": 40,
+      "na-narrative-color-images": 14
+    }
   },
   {
     "id": "i-ffBV67P",
@@ -21416,7 +21916,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 455,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 29
+    }
   },
   {
     "id": "i-7fVrFW8",
@@ -21459,7 +21962,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The grass comes up to their waists, and the trees come down over them. The white blouse holds one side of the embrace, and the blue dress holds the other. The field does not ask what brought them here, and the trees do not ask what keeps them. Nothing has been said yet. The arms stay where they are, and the grass stays where it is. The light comes soft through the leaves, and the field keeps the moment.\n\n© Wayne Heim",
+    "story": "Cheek to cheek in the tall grass, arms where words would go. Whatever passed between them before this, the grass keeps it. The trees lean in. The light does not hurry them. A goodbye and a reunion look exactly alike from this far back.",
     "notes": "The first formal fact is the framing: the two women stand small in the lower half of the frame, the tall grass rising to their waists and the great trees filling the upper half, so the embrace is held inside the landscape rather than set against it. The light is soft and diffused, coming down through the leaves and catching the white blouse and the blue dress in turn. In the manner of the great pastoral embraces - the lovers of the Barbizon painters, the quiet reunions of the American West - the image trusts tenderness to carry a whole scene, and it withholds the reason for it. The non-traditional choice is the turned back: the woman in the white blouse faces away from the viewer, so the embrace is felt rather than watched. The viewer feels the warmth of the hold and the hush of the field around it, the trees standing over both.",
     "rating": 4,
     "galleries": [
@@ -21472,7 +21975,7 @@ export const galleryData = [
   },
   {
     "id": "i-Z2XjZxd",
-    "title": "The Basket in the Grass",
+    "title": "Working On Empty",
     "description": "A young blonde girl in a blue plaid dress and white apron carries a wicker basket through tall grass, barefoot, a covered wagon and a canvas tent standing behind her under a cloudy sky and the badlands hills beyond. The basket swings at her side, and the grass bends under her feet. This painterly narrative Western photograph, made at Echoes of the West in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A young blonde girl in a blue plaid dress and white apron carries a wicker basket through tall grass, with a covered wagon and a tent behind her under a cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Z2XjZxd/3/Mc65pN6Dcc5QFS425qKVHfj9XQT6rnSRnfcPcqkG2/XL/_HF29844-Edit-XL.jpg",
@@ -21515,7 +22018,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The basket swings, and the grass bends under her feet. The wagon waits behind her, and the tent waits beside it. The plaid dress holds the morning, and the apron holds the white against it. Nothing has been said yet. The basket does not set itself down, and the grass does not stop her. The field goes on in every direction, and the girl goes on through it.\n\n© Wayne Heim",
+    "story": "Barefoot, basket empty, camp behind her. She walks like the errand is hers alone and the whole field knows it. The wagons wait. The hills wait. What the basket is supposed to come back holding, nobody has told her yet — or she is the only one they told.",
     "notes": "The first formal fact is the scale: the girl stands small and low in the frame, the tall grass rising around her and the wagon and tent holding the middle distance, so the whole of the camp is held in a single wide glance. The light is pale and even, the morning sun catching the blue plaid and the white apron against the green and gold of the field. In the manner of the great child portraits of the prairie - the barefoot wanderers of the American West, the small figures of the Dutch landscape painters - the image trusts a small figure to carry a whole world, and it withholds the errand. The non-traditional choice is the emptiness around her: the wagon and the tent are unpeopled, and the girl walks alone through the middle of the frame. The viewer feels the quiet of the morning and the weight of the basket, the field going on in every direction around her.",
     "rating": 4,
     "galleries": [
@@ -21524,11 +22027,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 457,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 26,
+      "frontier-home": 44
+    }
   },
   {
     "id": "i-M9nsFM2",
-    "title": "The Hand on Her Head",
+    "title": "Morning Flowers",
     "description": "A blonde woman in a white blouse and long brown skirt tenderly touches a young girl's head, the small girl in a dark floral dress with braids holding a basket at her side while an older girl with a long braid stands beside them in a golden field. The woman's hand rests gently on the child's head, and the light comes warm through the trees. This painterly narrative Western photograph, made at Echoes of the West in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A blonde woman in a white blouse and long brown skirt tenderly touches a young girl's head as another girl stands beside them in a grassy field.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-M9nsFM2/4/Mq9jD2tQ2bfG5Hg2RLzD86PpXCHsgvWJxMCwF6MRs/XL/_HF29767-Edit-XL.jpg",
@@ -21572,7 +22079,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The hand rests on her head, and the field rests around them. The white blouse leans in, and the braid stays where it is. The basket hangs at her side, and the grass holds the three of them where they stand. Nothing has been said yet. The hand does not lift, and the braid does not move. The light comes warm through the trees, and the moment stays where it is.\n\n© Wayne Heim",
+    "story": "A hand on the head is never just a hand. The tall one gives it like a blessing; the small one takes it with her eyes shut, basket forgotten at her side. The third stands close enough to be part of it. Whatever is being passed down here travels by touch.",
     "notes": "The first formal fact is the triangle: the woman's leaning figure, the small girl's bowed head, and the older girl's standing braid form a closed shape at the center of the frame, and the golden field holds the space around it. The light is warm and low, catching the white blouse and the blonde hair while the dark floral dress holds the shadow at the bottom of the frame. In the manner of the great tender portraits - the mothers and children of the Dutch masters, the quiet guardians of the American West - the image trusts a single touch to carry a whole story, and it withholds the reason for it. The non-traditional choice is the bowed head: the small girl's face is turned down and away, so the portrait is made of the hand, not the face. The viewer feels the warmth of the touch and the hush of the field, the moment held between the hand and the head.",
     "rating": 4,
     "galleries": [
@@ -21585,7 +22092,7 @@ export const galleryData = [
   },
   {
     "id": "i-GTNbXhc",
-    "title": "Under the Canvas",
+    "title": "Night Moves",
     "description": "Two young blonde girls peek out from under the canvas cover of a wagon, gripping its wooden side and looking toward the camera, one in a dark blue floral dress with a white lace collar and the other in a light blue-green dress, the heavy canvas closing in around them and the dark holding the rest of the wagon. The small hands hold the wood, and the canvas holds the dark. This painterly narrative Western photograph, made at Echoes of the West in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two young blonde girls peek out from under the canvas cover of a wagon, gripping its wooden side and looking at the camera.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GTNbXhc/2/KjtwSDSBRXG9WdtMq4rRvktNGQZh2q5759PQ4cMrS/XL/_WHO3677-Edit-3-XL.jpg",
@@ -21627,7 +22134,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The canvas holds the dark, and the wood holds the hands. The blonde hair catches the little light there is, and the blue dresses hold the rest of it. The wagon does not move, and the girls do not come out. Nothing has been said yet. The hands stay on the wood, and the canvas stays where it is. The dark keeps the rest, and the two of them keep the edge.\n\n© Wayne Heim",
+    "story": "Two faces over the tailgate, and the whole dark behind them. The canvas keeps the grown-ups' world out and the girls' world in — mostly. Small hands grip the wood and hold. The night can come as close as it wants. It still has to get past the tailgate.",
     "notes": "The first formal fact is the frame-within-a-frame: the heavy canvas closes in from above and both sides, and the two small faces are held in the dark opening at the center, the wooden side cutting a horizontal line beneath their hands. The light is dim and blue, the little of it there is catching the blonde hair and the pale dresses while the canvas holds the dark. In the manner of the great hidden children - the small faces in the windows of the Dutch masters, the peeking children of the American West - the image trusts two small presences to carry a whole wagon, and it withholds the reason they are hiding. The non-traditional choice is the darkness itself: most of the frame is canvas and shadow, and the portrait is made of the small bright opening. The viewer feels the hush of the canvas and the grip of the small hands, the dark pressing close around both.",
     "rating": 4,
     "galleries": [
@@ -21636,11 +22143,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 459,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 27,
+      "frontier-home": 45
+    }
   },
   {
     "id": "i-cKQWBTh",
-    "title": "Holding Hands on Horseback",
+    "title": "Introductions",
     "description": "A Native American man and a woman in a white blouse ride side by side on horseback through tall grass, holding hands between the horses, she on a white horse and he on a brown horse, a tipi standing behind them at the edge of the trees. The hands meet in the space between the riders, and the grass bends under the horses' feet. This painterly narrative Western photograph, made at Echoes of the West in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A Native American man and a woman in a white blouse ride side by side on horseback through tall grass, holding hands, with a tipi behind them.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-cKQWBTh/0/NfrKhNxdqQ2hxDPVNNTtjCKzbsKDdK6tsS7WWXzsC/XL/_WHO3448-Edit-Edit-XL.jpg",
@@ -21679,7 +22190,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The hands meet between the horses, and the grass meets the horses' feet. The white horse walks where the brown horse walks, and the tipi stands where it always has. The white blouse holds the morning, and the vest holds the man against it. Nothing has been said yet. The hands do not let go, and the horses do not break stride. The field goes on in every direction, and the two of them ride on through it.\n\n© Wayne Heim",
+    "story": "The horses walk. The hands stay joined between them, across the gap the saddles keep. A tipi shrinks behind; the trees open ahead. Riding away and riding toward are the same picture — the hands are what decide which one this is.",
     "notes": "The first formal fact is the pairing: two horses, two riders, two tones of coat - the white horse and the brown horse walking in step, the white blouse and the dark vest set against each other, and the joined hands holding the center of the frame. The light is soft and diffused, the morning sun catching the white blouse and the pale horse while the trees hold the green behind them. In the manner of the great riding pairs - the lovers of the Barbizon painters, the side-by-side riders of the American West - the image trusts a single joined gesture to carry a whole journey, and it withholds the destination. The non-traditional choice is the turned backs: both riders face away from the viewer, so the ride is felt from behind rather than watched from the front. The viewer feels the ease of the pace and the steadiness of the hold, the grass going on in every direction around them.",
     "rating": 4,
     "galleries": [
@@ -21688,7 +22199,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 460,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 15
+    }
   },
   {
     "id": "i-wgjW9P9",
@@ -21735,7 +22249,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The white blouse bends over the wide brim, and the beard stays where it is. The trees hold the light behind them, and the grass holds the ground beneath them. Nothing has been said yet. The lean does not lift, and the bowed head does not rise. The day goes on around them, and the two of them stay where the lean put them.\n\n© Wayne Heim",
+    "story": "She holds his hand the way you hold something that is slipping. His eyes are shut, the jug is against his chest, and her face is all patience and worry braided together. Whatever he is dreaming, she is standing guard over it. The waking is what she is braced for.",
     "notes": "The first formal fact is the diagonal: the young woman's leaning figure cuts across the upper frame while the elderly man's bowed head holds the lower half, and the wide brim of his hat marks the point where the two meet. The light is soft and golden, catching the white blouse and the gray beard while the trees hold the green behind them. In the manner of the great tender portraits - the pietà-like leans of the old masters, the quiet comforts of the American West - the image trusts a single gesture to carry a whole relationship, and it withholds the reason for it. The non-traditional choice is the bowed head: the old man's face is turned down and away, so the portrait is made of the lean, not the face. The viewer feels the weight of the lean and the stillness of the bowed head, the day going on around both.",
     "rating": 4,
     "galleries": [
@@ -21744,7 +22258,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 461,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 29
+    }
   },
   {
     "id": "i-wN86CBv",
@@ -21792,7 +22309,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The cup stays in both hands, and the laugh stays on his face. The white blouse stands where it stands, and the ground holds him where he sits. The trees hold the light behind them, and the day holds the rest. Nothing has been said yet. The cup does not leave his hands, and the laugh does not leave his face. The ground goes on beneath them, and the two of them stay where the moment put them.\n\n© Wayne Heim",
+    "story": "He hugs the canteen like it told him something wonderful. The laugh takes his whole face; the white beard shakes with it. Behind him, she walks on, unimpressed, or pretending to be. A man and his joke can be alone together in a crowd of two.",
     "notes": "The first formal fact is the split of the frame: the young woman stands upright in the left half, and the elderly man sits low in the right half, and the white cup at the center holds the two halves together. The light is soft and golden, catching the white blouse and the white beard while the trees hold the green behind them. In the manner of the great laughing portraits - the open-mouthed elders of the Dutch masters, the unguarded moments of the American West - the image trusts a single laugh to carry a whole scene, and it withholds the joke. The non-traditional choice is the closed eyes: the old man's face is turned up in laughter with his eyes shut, so the portrait is made of the sound, not the sight. The viewer feels the warmth of the laugh and the steadiness of the cup, the day going on around both.",
     "rating": 4,
     "galleries": [
@@ -21801,11 +22318,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 462,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 30
+    }
   },
   {
     "id": "i-HLgkWHw",
-    "title": "The Hand Over His Mouth",
+    "title": "This one's Mine!",
     "description": "A young woman in a white blouse and brown vest leans over an elderly bearded man seated in a chair, playfully covering his mouth with her hand as he laughs with his eyes closed, a white cup held in both hands against his chest and a wagon wheel standing behind them in the soft light. The hand stays where it is, and the laugh stays where it is. This painterly narrative Western photograph, made at Echoes of the West in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A young woman in a white blouse and brown vest leans over an elderly bearded man seated in a chair, playfully covering his mouth with her hands as he laughs.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-HLgkWHw/4/LR9fhdTjtQWWV5jxHLzg72ndNMvw4vqMpXM25DnS7/XL/_HF28450-Edit-XL.jpg",
@@ -21853,7 +22373,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The hand covers his mouth, and the laugh comes anyway. The lean goes over the wide brim, and the cup stays where it is. The chair holds him where he sits, and the wheel holds the day behind them. Nothing has been said yet. The hand stays where it is, and the laugh stays where it is. The day goes on around them, and the two of them stay where the joke put them.\n\n© Wayne Heim",
+    "story": "Her hand comes for the jug and lands soft — this is an old campaign, and both of them know the moves. He folds around it, laughing into his own shoulder, eyes shut like a boy caught in the act. She is smiling too. The jug is winning, the way it always almost does.",
     "notes": "The first formal fact is the gesture: the young woman's outstretched hand covers the old man's mouth at the center of the frame, and the laugh underneath it holds the whole composition together. The light is soft and golden, catching the white blouse and the white beard while the trees hold the green behind them. In the manner of the great playful portraits - the teasing hands of the Dutch masters, the unguarded jokes of the American West - the image trusts a single touch to carry a whole relationship, and it withholds the joke. The non-traditional choice is the covered mouth: the old man's face is half hidden by her hand, so the portrait is made of the laugh, not the words. The viewer feels the warmth of the joke and the steadiness of the cup, the day going on around both.",
     "rating": 4,
     "galleries": [
@@ -21862,7 +22382,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 463,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 31,
+      "humor": 44
+    }
   },
   {
     "id": "i-wCm7jmJ",
@@ -21908,7 +22432,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The beard meets the cup halfway, and the wide brim holds the light. The neckerchief holds the shadow beneath it, and the day stands still behind him. Nothing has been said yet. The cup does not leave his hand, and the profile does not turn. The light holds his face, and the drink holds the moment.\n\n© Wayne Heim",
+    "story": "The jug comes up slow, both hands, like it deserves ceremony. His eyes close before it reaches him — the first drink is taken in the dark, by memory. The beard parts. The throat waits. Whatever is in that crock, it has been earned all day.",
     "notes": "The first formal fact is the closeness: the frame is filled by a single profile, the wide brim of the hat cutting across the top and the white cup rising into the lower half, so the whole of the image is one face and one gesture. The light is soft and warm, catching the white beard and the pale cup while the background holds a dusty blur. In the manner of the great close portraits - the weathered faces of the Dutch masters, the solitary drinkers of the American West - the image trusts one gesture to carry a whole life, and it withholds the reason for it. The non-traditional choice is the turned profile: the old man's face is turned away from the viewer and his eyes are nearly shut, so the portrait is made of the drink, not the look. The viewer feels the weight of the cup and the quiet of the profile, the day standing still behind both.",
     "rating": 4,
     "galleries": [
@@ -21917,7 +22441,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 464,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 32
+    }
   },
   {
     "id": "i-5b4rs3N",
@@ -21969,7 +22496,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The white cup finds his lips, and the laugh finds it there. The white blouse leans over the wide brim, and the chair holds him where he sits. The bare branches hold the light above them, and the day holds the rest. Nothing has been said yet. The cup does not leave her hands, and the laugh does not leave his face. The tree stands where it stands, and the two of them stay where the cup put them.\n\n© Wayne Heim",
+    "story": "She brings the cup to him because his own hands are busy holding on. He laughs with it at his lips, eyes shut, head back — surrender and appetite in the same posture. She does not laugh. Somebody has to keep the cup level.",
     "notes": "The first formal fact is the reach: the young woman's outstretched arms carry the white cup across the center of the frame to the old man's lips, and the bare branches above them hold the light in a high arc. The light is soft and golden, catching the white blouse and the white beard while the tree holds the shadow behind them. In the manner of the great tender portraits - the feeding hands of the old masters, the quiet care of the American West - the image trusts a single gesture to carry a whole relationship, and it withholds the reason for it. The non-traditional choice is the leaned-back head: the old man's face is tilted up and away with his eyes shut, so the portrait is made of the cup, not the face. The viewer feels the warmth of the laugh and the steadiness of the hands, the day going on around both.",
     "rating": 4,
     "galleries": [
@@ -21978,13 +22505,16 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 465,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 33
+    }
   },
   {
     "id": "i-5X25vZG",
-    "title": "Faces Turned Away",
-    "description": "A blonde woman in a plaid blouse embraces two young girls with braided hair, holding them close, the small girl with her back to the camera at one side and the older girl with her face buried against the woman's shoulder at the other, the soft blurred foliage closing in around them and the muted light falling over all three. The faces turn away, and the arms hold the rest. This painterly narrative Western photograph, made at Echoes of the West in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
-    "alt": "A blonde woman in a plaid blouse embraces two young girls with braided hair, holding them close.",
+    "title": "Braced",
+    "description": "A color painterly photograph: a woman in a checked dress gathers two girls into her — the younger seen from behind, a long braid down her back, the older with her face buried against the woman's shoulder. Only the woman's face is visible, lifted toward something beyond the frame. Soft, hazy light; dry grass behind them. © Wayne Heim",
+    "alt": "A woman with long blonde hair in a checked dress holds two girls close, her face turned up with a stricken expression: a young blonde girl seen from behind at her left with a long braid down her back, and an older girl with braided hair burying her face against the woman's shoulder at her right.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/NHvJ7GrqQvbbrGkK4kqVHxSDjLQBnZM95XMv4cD8W/XL/_HF28242-Edit-2-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/NHvJ7GrqQvbbrGkK4kqVHxSDjLQBnZM95XMv4cD8W/XL/_HF28242-Edit-2-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/LksTXvVpkJTQpGQ27FSWSgVDrC6p2pgWBtKNJX63w/L/_HF28242-Edit-2-L.jpg",
@@ -21994,37 +22524,18 @@ export const galleryData = [
     "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/2/DN66KNpVqL7zf2BwFfSXBkgVj9HfNTRBFNwxtwgsP-1796236732-O/i-5X25vZG.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5X25vZG/A",
     "keywords": [
-      "woman",
-      "blonde",
-      "girl",
-      "girls",
-      "two young girls",
-      "small girl",
-      "older girl",
-      "braids",
-      "braided hair",
+      "woman holding two girls",
       "long braid",
-      "plaid blouse",
-      "plaid",
-      "blue plaid",
-      "blouse",
-      "embracing",
-      "embrace",
-      "dress",
-      "portrait",
-      "group",
-      "outdoor",
-      "under a tree",
-      "tree",
-      "soft light",
-      "muted color",
-      "echoes of the west",
-      "medora",
-      "north dakota",
-      "painterly photography"
+      "checked dress",
+      "faces hidden",
+      "protective embrace",
+      "stricken expression",
+      "prairie dresses",
+      "vigilance",
+      "family"
     ],
-    "story": "The faces turn away, and the plaid holds the middle. The braids hold the sides, and the light holds the rest. The small one leans in from the left, and the older one leans in from the right. Nothing has been said yet. The arms do not let go, and the faces do not turn. The light comes soft through the leaves, and the three of them stay where the embrace put them.\n\n© Wayne Heim",
-    "notes": "The first formal fact is the withholding: both girls' faces are turned away - the small one's back to the camera, the older one's face buried against the woman's shoulder - so the embrace is made of backs and braids rather than faces. The framing is tight, the three figures filling the frame while the soft blurred foliage closes in around them, and the light is muted and cool, the blue-gray of the plaid and the small girl's dress set against the warm cream of the older girl's dress. In the manner of the great hidden-face portraits - the turned backs of the Dutch masters, the withheld gazes of the American West - the image trusts an embrace to carry a whole scene, and it withholds the reason for it. The non-traditional choice is the turned-away faces: the portrait refuses the faces it is about, so the viewer must read the hold instead. The viewer feels the weight of the two small bodies against her and the quiet of the muted light, the moment held between the arms.",
+    "story": "Her face does the facing for all three. The girls have given theirs to her shoulders — buried left, buried right, small hands gripping her arms. Her mouth trembles; her arms don't. Whatever is coming will have to go through the one who is looking at it.",
+    "notes": "One face carries the entire picture: the two girls are rendered as braids, lace, and gripping hands, while the central figure's lifted, unguarded expression takes the full light. The checked pattern of her dress anchors the composition's center, and the hazy, low-contrast ground refuses to explain what she faces — the Russell and Remington lineage turned to the domestic front line, where the charge is met standing still.",
     "rating": 4,
     "galleries": [
       "Other/Photo-Shoots/North-Dakota"
@@ -22036,7 +22547,7 @@ export const galleryData = [
   },
   {
     "id": "i-ncB29Zj",
-    "title": "The Pistol Forward",
+    "title": "No Going Back",
     "description": "A mustached cowboy in a wide-brimmed hat rides a galloping brown horse through a shallow river, water splashing up around them as he aims a pistol forward, the green trees and a badlands cliff standing behind him under a pale sky. The pistol points forward, and the river points back. This painterly narrative Western photograph, made at Echoes of the West in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A mustached cowboy in a wide-brimmed hat rides a galloping brown horse through a shallow river, splashing water, aiming a pistol forward.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-ncB29Zj/0/Mzfm2WTGRPCK7rQ6BjPG98qkJg6sCchx3RTtMpqhq/XL/_HF27458-Edit-XL.jpg",
@@ -22081,7 +22592,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The pistol points forward, and the river points back. The brown horse breaks the water, and the water breaks around it. The wide brim holds the light, and the mustache holds the line. Nothing has been said yet. The gallop does the talking, and the river does the rest. The water goes on beneath them, and the two of them ride on through it.\n\n© Wayne Heim",
+    "story": "He comes out of the river already aimed. The horse does the running and the spray does the flying; the man does only the thing he came for. The far bank gets closer by the second. Whatever waits on it is nearly out of time to get ready.",
     "notes": "The first formal fact is the diagonal: the pistol points forward from the upper center while the horse's gallop cuts across the lower frame, and the splash rises between them in a white arc. The light is bright and even, catching the wide brim, the patterned shirt, and the white blaze on the horse's face while the green trees hold the background. In the manner of the great action portraits - the charging riders of the American West, the direct gazes of the Dutch masters - the image trusts a single forward gesture to carry a whole scene, and it withholds the target. The non-traditional choice is the direct aim: the pistol points straight at the viewer, so the portrait is made of the confrontation, not the ride. The viewer feels the rush of the gallop and the spray of the river, the moment held between the aim and the splash.",
     "rating": 4,
     "galleries": [
@@ -22090,7 +22601,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 467,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 35
+    }
   },
   {
     "id": "i-dDtNsQN",
@@ -22137,7 +22651,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The white horse breaks the water, and the water breaks around it. The dark hat holds the light, and the revolver holds the line. The splash goes up in a white wall, and the cliff holds the rest. Nothing has been said yet. The revolver stays where it is, and the gallop stays where it is. The water goes on beneath them, and the two of them ride on through it.\n\n© Wayne Heim",
+    "story": "The white horse comes out of the river like it invented the far bank. The rider's gun hand is up and his grin is up with it — this is not a crossing, it is an arrival. Spray hangs in the light around them like the river is applauding. What they are arriving at has not shown itself yet.",
     "notes": "The first formal fact is the scale: the white horse fills the center of the frame, the water spraying up in a white wall around it and the rocky cliff holding the background, so the whole of the gallop is held in a single wide glance. The light is bright and even, catching the dark hat, the patterned shirt, and the white coat of the horse while the green foliage holds the edges. In the manner of the great action portraits - the charging riders of the American West, the direct confrontations of the Dutch masters - the image trusts a single forward gesture to carry a whole scene, and it withholds the target. The non-traditional choice is the direct aim: the revolver points straight at the viewer, so the portrait is made of the confrontation, not the ride. The viewer feels the rush of the gallop and the cold spray of the water, the white horse breaking the water in front of them.",
     "rating": 4,
     "galleries": [
@@ -22146,11 +22660,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 468,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses": 27,
+      "dust-thunder": 36
+    }
   },
   {
     "id": "i-PJKPfXv",
-    "title": "Head-On Through the Water",
+    "title": "Double Cross",
     "description": "A cowboy in a dark wide-brimmed hat rides a galloping white horse through water, splashing dramatically as he aims a revolver directly at the camera, the horse coming on toward the viewer with its front legs tucked and the water spraying up around them, a rocky cliff standing behind him under a pale sky. The horse comes on, and the water comes up with it. This painterly narrative Western photograph, made at Echoes of the West in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A cowboy in a dark wide-brimmed hat rides a galloping white horse through water, splashing dramatically, aiming a revolver at the camera.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-PJKPfXv/0/NZzhzCdwqWx5B8NG5H4MFK3FJSqfGBzfGMFH8RMFf/XL/_HF27197-Edit-XL.jpg",
@@ -22193,7 +22711,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The horse comes on, and the water comes up with it. The dark hat holds the light, and the revolver holds the line. The cliff holds the background, and the spray holds the rest. Nothing has been said yet. The gallop does not slow, and the aim does not drop. The water goes on beneath them, and the two of them come on through it.\n\n© Wayne Heim",
+    "story": "Straight at you, and the water is not consulted. The white horse throws the river aside in two bright wings; the rider keeps his pistol up and his eyes where the pistol points. The bluffs stand back. This is not a man crossing a river. This is a river being crossed by an argument.",
     "notes": "The first formal fact is the angle: the horse comes on in three-quarter view, its head turned toward the camera and its front legs tucked, so the gallop arrives head-on rather than passing in profile. The light is bright and even, catching the dark hat, the light shirt, and the gray-white coat of the horse while the cliff holds the muted background. In the manner of the great head-on portraits - the charging horses of the American West, the direct confrontations of the Dutch masters - the image trusts a single oncoming gesture to carry a whole scene, and it withholds the target. The non-traditional choice is the oncoming horse: the animal comes straight at the viewer, so the portrait is made of the approach, not the passage. The viewer feels the rush of the gallop and the cold spray of the water, the horse coming on through the frame.",
     "rating": 4,
     "galleries": [
@@ -22202,7 +22720,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 469,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses": 28
+    }
   },
   {
     "id": "i-WHFm8dq",
@@ -22250,7 +22771,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The log holds him where he sits, and the rifle holds the line. The horse stands with its back to the camera, and the tipi holds the middle of the frame. The trees hold the light behind them, and the sky holds the rest. Nothing has been said yet. The rifle does not move, and the horse does not turn. The day goes on around them, and the three of them stay where the moment put them.\n\n© Wayne Heim",
+    "story": "The horse shows the camera its tail and the man shows it his patience. He sits on the log with the rifle upright in his fist, tipi at his back, beard down to his chest — a sentry at a post nobody assigned him. The trees keep their green counsel. Whatever he is watching for knows he is there. That may be the point.",
     "notes": "The first formal fact is the scale: the man sits small at the lower right of a wide frame, the saddled horse holding the lower left and the tipi standing in the middle distance, so the whole of the camp is held in a single wide glance. The light is soft and diffused, the cloudy sky catching the white beard and the pale horse while the green trees hold the edges. In the manner of the great wide camp portraits - the small figures of the Dutch landscape painters, the quiet camps of the American West - the image trusts a small figure to carry a whole world, and it withholds the reason for the wait. The non-traditional choice is the smallness: the man, the subject of the frame, is given only a corner of it, so the portrait is made of the place, not the face. The viewer feels the quiet of the camp and the weight of the rifle, the day going on around both.",
     "rating": 4,
     "galleries": [
@@ -22259,11 +22780,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 470,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 34
+    }
   },
   {
     "id": "i-GMqtxfJ",
-    "title": "The Hand at Her Ear",
+    "title": "Strictly Business",
     "description": "A woman in a light blouse and long dark skirt sits on a stone staircase, her hand raised to her ear and her face turned to the side, the dim light catching the lace of her collar and the brooch at her throat while the dark stone and the shadow hold the rest of the stair. The hand stays at her ear, and the stairs stay where they are. This painterly narrative Western photograph, made at Echoes of the West in Medora, North Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A woman in a light blouse and long dark skirt sits on a stone staircase, her hand raised to her ear, looking off to the side.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-GMqtxfJ/2/KVdBWkGNHvtPnqcqwPZrwttZprDBp2fm83DK8hfx8/XL/_HF27221-Edit-XL.jpg",
@@ -22301,7 +22825,7 @@ export const galleryData = [
       "painterly photography",
       "echoes of the west"
     ],
-    "story": "The stairs hold her where she sits, and the stone holds the cold beneath her. The light blouse holds the light, and the dark skirt holds the shadow. The hand stays at her ear, and the day holds the rest. Nothing has been said yet. The hand does not drop, and the stairs do not move. The silence goes on around her, and she stays where the stillness put her.\n\n© Wayne Heim",
+    "story": "She sits on the stairs like the house set her there to listen. One hand at her ear, eyes shut — not sleeping, tuning. The steps climb into light behind her; she stays in the blue of the lower ones. Whatever the house is saying, it says it quietly, and she is the only one still enough to hear it.",
     "notes": "The first formal fact is the vertical: the stone staircase rises behind her in a steep diagonal while her seated figure holds the lower half of the frame, and the raised hand marks the point where the two meet. The light is dim and cool, catching the white blouse and the lace collar while the dark stone holds the shadow. In the manner of the great listening portraits - the still women of the Dutch masters, the quiet sitters of the American West - the image trusts a single gesture to carry a whole scene, and it withholds the sound. The non-traditional choice is the turned profile: her face is turned away from the viewer with her eyes downcast, so the portrait is made of the stillness, not the look. The viewer feels the hush of the stair and the weight of the raised hand, the silence going on around both.",
     "rating": 4,
     "galleries": [
@@ -22355,7 +22879,7 @@ export const galleryData = [
       "painterly photography",
       "echoes of the west"
     ],
-    "story": "The bowler stays on, and the keys stay where they are. The white dress stands beside him, and the other white dress reclines in the chair. The doorway holds the fourth, and the parlor holds the rest. Nothing has been said yet. The keys do not stop, and the doorway does not empty. The light comes dim through the chandelier, and the four of them stay where the room put them.\n\n© Wayne Heim",
+    "story": "The bowler stays on and the music keeps its manners. One woman beams from the chair by the piano; the other holds the far side of the room like a note she is not ready to sing. In the doorway, the man in black has stopped on the threshold — come to listen, or come to end it. The song is still deciding which.",
     "notes": "The first formal fact is the crowding: four figures fill a single parlor - the pianist's bowler at the foreground, the standing woman at the right, the reclining woman at the lower left, and the man in the doorway at the back - and the striped wallpaper holds them all in a close band. The light is dim and warm, catching the white dresses and the chandelier while the dark wood holds the shadow. In the manner of the great crowded parlors - the interiors of the Dutch masters, the tense rooms of the American West - the image trusts a single room to carry four stories, and it withholds the reason they are together. The non-traditional choice is the turned back: the pianist, the center of the frame, faces away from the viewer, so the portrait is made of the room, not the player. The viewer feels the hush of the parlor and the weight of the four figures, the music holding them where they are.",
     "rating": 4,
     "galleries": [
@@ -22364,7 +22888,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 472,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "whiskey-tales": 42,
+      "humor": 45
+    }
   },
   {
     "id": "i-vp25nsg",
@@ -22406,7 +22934,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The cabin holds the wall, and the sky holds the rest. The long hair holds the nearest man, and the rifle holds his hands. The second man holds the middle, and the third holds the distance. Nothing has been said yet. The nearest does not turn, and the farthest does not come closer. The blue sky goes on above them, and the day goes on around them.\n\n© Wayne Heim",
+    "story": "Three men, one wall, and a sky going the color of trouble. The nearest keeps his profile turned, rifle across his middle like a sentence already read. The farthest stands small in the open, keeping his distance like it is a job. The cabin has held this pose before. Nobody in it is talking.",
     "notes": "The first formal fact is the split: the dark weathered logs of the cabin hold the left half of the frame, and the bright blue sky holds the right half, and the three men stand on the line between them. The light is bright and clear, catching the wide brim, the striped shirt, and the fringed buckskin while the green trees hold the distance. In the manner of the great standing groups - the waiting men of the Dutch masters, the quiet confrontations of the American West - the image trusts three still figures to carry a whole scene, and it withholds the reason they are waiting. The non-traditional choice is the distance: the third man stands far apart from the other two, so the portrait is made of the gap, not the group. The viewer feels the weight of the rifles and the hush of the blue sky, the day going on around all three.",
     "rating": 4,
     "galleries": [
@@ -22415,7 +22943,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 473,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home": 46
+    }
   },
   {
     "id": "i-j3dqcgw",
@@ -22456,7 +22987,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The grin comes first, and the pistol comes second. The red window frames the small face, and the shingles crown the roof above it. The trees lean in from the left, and the sky stays pale behind them. Nothing has been fired yet. The cabin does not move, and the child does not pull back. The small hands stay where they are, and the grin stays where it is. The window keeps her, and the day keeps the cabin.\n\n© Wayne Heim",
+    "story": "The grin comes first, and the pistol comes second. The red window frames the small face, and the shingles crown the roof above it. The trees lean in from the left, and the sky stays pale behind them. Nothing has been fired yet. The cabin does not move, and the child does not pull back. The small hands stay where they are, and the grin stays where it is. The window keeps her, and the day keeps the cabin.",
     "notes": "The first formal fact is the red window frame: the only strong color in the image, it anchors the whole composition against the gray-brown chinked logs and the mossy shingles. The child sits low in the frame at the sill, small against the cabin wall, and the dark interior behind her makes the grin and the blonde hair read like light itself. In the manner of the great window portraits - the children at windows of the Dutch masters, the small figures of American folk painting - the image places its smallest subject at its highest point and lets the building do the rest. The non-traditional choice is the pistol in small hands, played as play rather than threat, so the danger and the delight arrive together. The viewer smiles back first, and only then wonders what the small hands are aiming at.",
     "rating": 4,
     "galleries": [
@@ -22465,11 +22996,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 474,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home": 47,
+      "humor": 46
+    }
   },
   {
     "id": "i-G97JJGZ",
-    "title": "The Hand Comes In",
+    "title": "Underhanded",
     "description": "An older man with white hair and a goatee, wearing a dark suit and bow tie, sits at a table in a dark room looking up at the camera, his left hand resting on the table beside a revolver, a bowler hat sitting on the table at the left, while a hand reaches in from the left foreground, out of focus. The dark wood holds the table, and the table holds the two of them. This painterly narrative Western photograph, made at Old Bedford Village, Pennsylvania, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "An older man with white hair and a goatee, wearing a dark suit and bow tie, sits at a table in a dark room looking up at the camera, his left hand resting on the table beside a revolver, a bowler hat sitting on the table at the left, as a hand gestures in the foreground.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-G97JJGZ/0/Nf9jmf2HJR5SST3FgJrGbSzqHvcTpXh8W4HXWDXqn/XL/_WHO3868-Edit-2-XL.jpg",
@@ -22505,7 +23040,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "Up. The look goes up from the table, and the hand comes in from the left. The bow tie stays knotted, and the revolver stays where it lies. The dark room keeps the wood, and the wood keeps the two of them. Nothing has been said yet. The older man does not look down, and the hand does not pull back. The hat sits where it was left, and the silence sits where it always has. The room stays dark, and the look stays held.\n\n© Wayne Heim",
+    "story": "A hand comes into the frame the way weather comes into a county — uninvited and already decided. The old man does not rise to it. He sits with his own hand flat on the table beside a small, ugly piece of iron, and lets his face do the answering. The beard is white. The eyes are not. Whatever is being demanded, the table has heard it before.",
     "notes": "The first formal fact is the depth of field: the seated man is sharp and the reaching hand is blurred, so the near and the far trade places - the hand is the closest thing in the room and the least known. The light is low and warm on the white hair and the goatee while the dark wood paneling swallows the rest of the room. In the manner of the great shadowed sitters - the interrogation portraits of the Dutch masters, the quiet confrontations of American Western portraiture - the image trusts a single upward look to carry the whole scene, and it withholds the face that the hand belongs to. The non-traditional choice is the cropped second man: the story's other half is reduced to one hand, so the viewer takes his place at the table. The viewer feels the weight of the revolver lying flat and the pull of the look that will not drop.",
     "rating": 4,
     "galleries": [
@@ -22514,11 +23049,17 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 475,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "lawmen-outlaws": 35,
+      "whiskey-tales": 43,
+      "the-old-guard": 35,
+      "humor": 47
+    }
   },
   {
     "id": "i-tpd6VnS",
-    "title": "Off to the Side",
+    "title": "Departure Time",
     "description": "A close portrait of a mustached man with a graying goatee, wearing a wide-brimmed hat, red neckerchief, and dark vest, looking off to the side. The brim cuts the light across his face, the red neckerchief holds the only strong color against the dark vest, and the dark background gives nothing away. The brim cuts the light, and the goatee holds the shadow. This painterly narrative Western photograph, made at Old Bedford Village, Pennsylvania, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A close portrait of a mustached man with a graying goatee, wearing a wide-brimmed hat, red neckerchief, and dark vest, looking off to the side.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-tpd6VnS/0/NDNJm9PkH3hQ8hHTB77w248bQ2VXTJXxGrhBrL8n9/XL/_HF20975-Edit-XL.jpg",
@@ -22548,7 +23089,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The brim cuts the light, and the goatee holds the shadow. The mustache stays where it is, and the red neckerchief stays where it was tied. The dark behind him gives nothing away, and the face gives nothing back. Nothing has been said yet. The eyes do not come back to the camera, and the mouth does not open. The vest stays buttoned, and the hat stays where it sits. The look goes on going left, and the day goes on around it.\n\n© Wayne Heim",
+    "story": "How did we get here?\nWhere do we go from this point?\nSo many questions that lacked significance only hours ago now hang heavy on each breath.\n\nHow much time do we have? Wait...\nWho the Hell is going to feed Walter?",
     "notes": "The first formal fact is the brim: a wide dark diagonal that cuts the frame and shadows the upper half of the face, so the eyes sit in half-light. The second is the red neckerchief - the single strong color in an otherwise earth-toned frame, a small flag at the throat. The crop is tight, the face filling the frame, so there is no context to lean on. In the manner of the great close character portraits - the weathered faces of the American West, the near sitters of the Dutch masters - the image trusts one face to carry a whole life, and it withholds the reason for the look. The non-traditional choice is the gaze itself: it leaves the frame entirely, so the portrait's subject is outside the picture. The viewer follows the look, finds nothing, and keeps looking - the face will not explain itself.",
     "rating": 4,
     "galleries": [
@@ -22557,7 +23098,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 476,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 36
+    }
   },
   {
     "id": "i-LJ85DTs",
@@ -22601,7 +23145,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The pistol stays out, and the man stays down. The blue skirt kneels in the grass, and the smoke curls above the sandbags. The cabin wall holds the back of the frame, and the grass holds the rest. Nothing has been said yet. The woman does not look down, and the man does not get up. The smoke goes on curling, and the kneel goes on holding. The field stays quiet around them both.\n\n© Wayne Heim",
+    "story": "She fires from her knees, and the grass takes the sound. One man is already down in front of her; the smoke from her pistol drifts back over the sacks like the fight is leaving. Her other hand stays on her hip — balance, or defiance. The cabin door stands open behind her. It is not an exit she is using.",
     "notes": "The first formal fact is the horizontal: the man lies flat along the bottom of the frame, a dark line in the grass, while the woman kneels upright above him - the composition is a fall and a rise in a single glance. The smoke is the second fact, a pale curl against the dark cabin wall that marks the shot just fired. The light is flat and overcast, holding the blue skirt and the red-checked shirt as the two notes of color in a field of green and gray. In the manner of the great aftermath frames - the quiet fields after the shot in American Western painting, the still lives of the Dutch masters - the image trusts a single curl of smoke to carry the whole story, and it withholds whether the man will rise. The non-traditional choice is the kneel: the woman does not stand over him or run to him; she stays down in the grass with the pistol still out. The viewer feels the silence after the shot, the field holding its breath.",
     "rating": 4,
     "galleries": [
@@ -22652,7 +23196,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "Behind him, the red check stays where it is. The rifle lies across the gray beard's body, and the stone wall lies behind them both. The light hat holds the sun off his face, and the striped shirt holds the light. Nothing has been said yet. The hands do not move, and the eyes do not come up. The wall stays where it was built, and the rifle stays where it was laid. The sun goes on over the stone, and the two men go on standing.\n\n© Wayne Heim",
+    "story": "The rifle lies across him like a bar across a gate. He points with the other hand — not at anything in the frame, at the thing being decided. Two men flank him in shadow, out of focus and out of the argument. The stone wall keeps the heat. The decision keeps its own counsel.",
     "notes": "The first formal fact is the horizontal: the long rifle lies flat across the frame, a dark line against the striped shirt, while the stone wall stands vertical behind it - the composition is a cross of two quiet lines. The light is warm and low, catching the gray beard and the light hat while the foreground figure at the left edge stays in shadow. In the manner of the great waiting men - the standing groups of the Dutch masters, the rifle-bearers of American Western painting - the image trusts stillness to carry the scene, and it withholds the reason for the wait. The non-traditional choice is the downward look: the hero does not face the camera or the horizon; he looks down at the rifle in his hands, so the portrait turns inward. The viewer feels the weight of the rifle and the warmth of the stone, and waits for the eyes to come up.",
     "rating": 4,
     "galleries": [
@@ -22661,11 +23205,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 478,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 37
+    }
   },
   {
     "id": "i-CpzJc6m",
-    "title": "Straight at You",
+    "title": "Off my grass!",
     "description": "A white-bearded man in a light wide-brimmed hat and blue shirt aims a revolver directly at the camera, a wooden sign behind him. The shout comes out of the beard, and the barrel comes out of the dark. The revolver fills the center of the frame, the weathered wooden post holds the left side, and the sign's red letters spell GUN behind the barrel. This painterly narrative Western photograph, made at Old Bedford Village, Pennsylvania, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A white-bearded man in a light wide-brimmed hat and blue shirt aims a revolver directly at the camera, a wooden sign behind him.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-CpzJc6m/1/MqCmFcSCwVCFjWgqmhNSKVRvksttHqvNwTMbXsxVD/XL/_HF22975-Edit-Edit-XL.jpg",
@@ -22701,7 +23248,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The shout comes out of the beard, and the barrel comes out of the dark. The white beard frames the open mouth, and the blue shirt frames the arms. The wooden sign hangs behind him, and the post holds the left side. Nothing has been fired yet. The hands do not waver, and the mouth does not close. The hat stays where it sits, and the beard stays where it grows. The barrel stays where it is, and the shout stays where it was.\n\n© Wayne Heim",
+    "story": "The shout comes out of the beard, and the barrel comes out of the dark. The white beard frames the open mouth, and the blue shirt frames the arms. The wooden sign hangs behind him, and the post holds the left side. Nothing has been fired yet. The hands do not waver, and the mouth does not close. The hat stays where it sits, and the beard stays where it grows. The barrel stays where it is, and the shout stays where it was.",
     "notes": "The first formal fact is the barrel: a dark horizontal aimed straight out of the frame at the viewer, so the gun breaks the fourth wall and the viewer becomes the target. The second is the shallow depth - the barrel soft, the face sharp - which puts the shout ahead of the weapon. The red letters of the sign are the only other strong color besides the blue shirt, a small flag behind the gun. In the manner of the great confrontational portraits - the gunfighters staring down the lens in early Western photography, the direct address of Dutch portraiture - the image trusts a single open mouth to carry the whole scene, and it withholds the reason for the shout. The non-traditional choice is the aim itself: the subject does not aim past the viewer or beside them; he aims at them. The viewer flinches first, and only then leans in.",
     "rating": 4,
     "galleries": [
@@ -22710,7 +23257,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 479,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 30,
+      "the-old-guard": 38,
+      "humor": 48
+    }
   },
   {
     "id": "i-p6NmgC2",
@@ -22747,7 +23299,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The glasses catch the dark, and the beard catches the light. The top hat holds the top of the frame, and the plaid coat holds the rest. The table holds his hands, and the dark holds the room. Nothing has been said yet. The hands do not move, and the eyes do not come back to the camera. The hat stays where it sits, and the beard stays where it grows. The dark goes on around him, and the table goes on holding his hands.\n\n© Wayne Heim",
+    "story": "A top hat in a dark room, and a beard doing the talking. Both hands flat on the table, spectacles catching what light there is — a man laying out terms, or laying down a law. The dark behind him offers no witnesses. Whatever he is settling, he is settling it seated.",
     "notes": "The first formal fact is the hat: a tall dark top hat that holds the top of the frame against the dark room, while the long white beard holds the only light in the image. The glasses catch what little light there is, and the plaid coat reads in gray, its pattern softened by the monochrome. In the manner of the great bearded sages - the top-hatted figures of nineteenth-century American photography, the shadowed sitters of the Dutch masters - the image trusts a single still figure to carry the whole scene, and it withholds the reason he stands at the table. The non-traditional choice is the monochrome itself: in a Color dataset, the black-and-white is the statement, stripping the scene to gray and letting the beard do the talking. The viewer meets an old man who has seen it all and will not explain.",
     "rating": 4,
     "galleries": [
@@ -22756,7 +23308,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 480,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 39
+    }
   },
   {
     "id": "i-RSk94M9",
@@ -22797,7 +23352,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The brooch catches the light, and the handkerchief catches the rest. The white blouse holds the room's only brightness, and the dark shawl holds the rest. The window keeps its curtains, and the mirror keeps the wall. Nothing has been said yet. The hand does not lower, and the eyes do not come back to the camera. The bun stays where it was tied, and the handkerchief stays where it was put. The room goes on being dark, and the silence goes on being held.\n\n© Wayne Heim",
+    "story": "The handkerchief is at her face and the tears are still only threatened. She stands in the cabin light with her composure literally in her hand. The news, whatever it was, has finished arriving. What it costs is still being counted.",
     "notes": "The first formal fact is the white blouse: the single light mass in a dark room, set against the dark shawl and the darker planks behind her. The second is the handkerchief, a small white flag at the face, the brightest thing after the blouse. The mirror behind her is a third fact - a second, empty frame within the frame, holding nothing but the wall. In the manner of the great grieving women - the mourning portraits of the Victorian era, the turned-away sitters of Dutch portraiture - the image trusts a single raised hand to carry the whole scene, and it withholds the reason for the grief. The non-traditional choice is the turned face: the sorrow is shown, not performed for the camera. The viewer stands in the room and does not know what to say - and that not-knowing is the point.",
     "rating": 4,
     "galleries": [
@@ -22845,7 +23400,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The lantern sits unlit, and the dresser keeps it. The bun holds the hair, and the shawl holds the shoulders. The white blouse holds the room's only brightness, and the profile holds the rest. Nothing has been said yet. The hands do not open, and the face does not turn. The handkerchief stays where it is held, and the lantern stays where it sits. The room goes on being dark, and the profile goes on being kept.\n\n© Wayne Heim",
+    "story": "Profile to the window, hands clasped around the handkerchief, she stands by the dresser like furniture that grieves. The lamp is unlit. The mirror keeps its gray. Morning comes through the glass whether it is welcome or not — and she has not decided yet if it is.",
     "notes": "The first formal fact is the profile: a single dark line against the light from the door, the face turned away from the camera and toward the light. The second is the dresser, a horizontal anchor at the left, holding the lantern that gives no light. The third is the handkerchief held low at the waist - the echo of the previous frame's handkerchief, now lowered, now held. In the manner of the great profile portraits - the quiet women of the Renaissance, the still sitters of Vermeer - the image trusts a single turned face to carry the whole scene, and it withholds the reason she will not turn. The non-traditional choice is the unlit lantern: the room's light comes from elsewhere, from the door, so the lantern is a shape, not a source. The viewer stands in the doorway light and watches a woman who will not turn.",
     "rating": 4,
     "galleries": [
@@ -22892,7 +23447,7 @@ export const galleryData = [
       "Pennsylvania",
       "painterly photography"
     ],
-    "story": "The eyes stay on the camera, and the water stays in the tub. The striped blouse leans over the rim, and the small hands hold the cloth. The wet hair sticks to his forehead, and the tub holds the rest. Nothing has been said yet. The woman does not look up, and the boy does not look away. The cloth stays where it is, and the water stays where it is. The tub goes on holding them both, and the day goes on around them.\n\n© Wayne Heim",
+    "story": "He endures the scrubbing with a stare that promises to remember it. Her hands are gentle and her face is not negotiating. The water will win — it always wins — but the boy in the tub is keeping a list, and bath night is at the top of it.",
     "notes": "The first formal fact is the tub: a large dark oval holding the bottom third of the frame, the boy low and centered in it, the woman leaning in from the upper left - the two form a diagonal from work to stillness. The second is the wet hair and bare shoulders, the texture of the water against the dry planks behind. The light is flat and even, holding the striped blouse and the boy's face as the two bright notes in a field of gray wood. In the manner of the great washing scenes - the mothers and children of Dutch genre painting, the quiet domestic frames of American folk art - the image trusts a single tub to carry the whole scene, and it withholds the reason for the boy's look. The non-traditional choice is the look itself: the boy holds the camera while the mother looks down, so the child, not the adult, holds the viewer's eye. The viewer is caught by that look and stays, feeling the water and the work.",
     "rating": 4,
     "galleries": [
@@ -22901,7 +23456,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 483,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home": 48
+    }
   },
   {
     "id": "i-JkQg5QR",
@@ -22942,7 +23500,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 484,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 40
+    }
   },
   {
     "id": "i-KKFT746",
@@ -22982,7 +23543,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 485,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "lawmen-outlaws": 36
+    }
   },
   {
     "id": "i-f6ktZZ4",
@@ -23017,7 +23581,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The braid goes down her back, and the skirt goes up in her hands. The light dress holds the wind, and the dark neckerchief holds the throat. The grass holds the field, and the hills hold the rest. Nothing has been said yet. The hands do not let go, and the eyes do not come back to the camera. The braid stays where it was braided, and the skirt stays where it was lifted. The field goes on around her, and the day goes on over it.\n\n© Wayne Heim",
+    "story": "She gathers her skirt like the grass owes her passage. Long hair down, kerchief at her throat, face turned toward something past the hills — the whole prairie is out there being enormous, and she is walking into it anyway. What she is going to meet has not introduced itself yet.",
     "notes": "The first formal fact is the girl's placement: left of center against the soft hills, the light dress the bright mass in a muted green-gold field. The second is the braid, a dark vertical line down her back, answered by the lifted skirt's pale triangle of cloth. The light is soft and overcast, holding the dress and the hills in the same quiet key. In the manner of the great girls in fields - the young figures of American folk painting, the still children of the Dutch masters - the image trusts a single small figure to carry a whole landscape, and it withholds the reason she lifts her skirt. The non-traditional choice is the turned face: the portrait is about the braid and the skirt, not the face. The viewer watches a girl caught mid-step, mid-thought, and waits for her to put the skirt down.",
     "rating": 4,
     "galleries": [
@@ -23026,7 +23590,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 486,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home": 49
+    }
   },
   {
     "id": "i-WBJ3qRg",
@@ -23065,7 +23632,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "One rider, two horses, and a rope between them. The gray horse holds the front, and the brown horse holds the back. The black hat holds the sun, and the red neckerchief holds the throat. Nothing has been said yet. The hands do not let go of the rope, and the horses do not slow. The rock stays where it was cut, and the dust stays where it was kicked. The canyon goes on around them, and the gallop goes on through it.\n\n© Wayne Heim",
+    "story": "One rider, two horses, and a badlands draw to get them through. The spare runs close enough to feel the other's shoulder; the ridden one keeps the line. Dust takes the bottom of the frame. Wherever they are bound, the rider is bringing his own remount — a man planning to be chased, or planning not to stop.",
     "notes": "The first formal fact is the pair: two horses on a diagonal across the frame, the gray in front and the brown behind, tied by a single thin lead rope. The second is the canyon itself, steep rocky walls closing the frame on both sides so the gallop has nowhere to go but forward. The dust at the hooves is the third fact, the only softness in a hard frame. In the manner of the great leading-horse frames - the canyon riders of American Western painting, the long diagonals of the Hudson River School's western turn - the image trusts a single rope to carry the whole story, and it withholds the reason for the second horse. The non-traditional choice is the empty saddle: the story's second man is absent, and the rope is all that is left of him. The viewer follows the rope from the rider's hand to the empty saddle and wonders where its rider went.",
     "rating": 4,
     "galleries": [
@@ -23074,7 +23641,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 487,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses": 29
+    }
   },
   {
     "id": "i-3x9Q8Zp",
@@ -23111,7 +23681,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The guitar leans on the wagon, and the bottle leans on his lips. The red shirt holds the grass, and the wide brim holds the sun. The covered wagon holds the back of the frame, and the tall grass holds the rest. Nothing has been said yet. The hand does not lower the bottle, and the eyes do not open. The neckerchief stays where it was tied, and the hat stays where it sits. The grass goes on around him, and the wagon goes on waiting behind him.\n\n© Wayne Heim",
+    "story": "Red union suit, hat on, hand to his brow like a man saluting his own afternoon. The chuck wagon stands behind him, the grass stands around him, and for the length of one sit-down, the work can see itself home without him. The hat will settle back to business soon enough. Not yet is the whole sermon.",
     "notes": "The first formal fact is the red shirt: the single strong color mass in a field of muted grass and canvas, holding the center of the frame. The second is the bottle tipped back, a diagonal against the vertical wagon. The third is the guitar leaning on the wagon at the left - music's promise set against the drink's present. The light is warm and low, holding the grass and the canvas in the same quiet key. In the manner of the great resting drinkers - the camp scenes of Dutch genre painting, the quiet pauses of American Western art - the image trusts a single tipped bottle to carry the whole scene, and it withholds the reason for the drink. The non-traditional choice is the shut eyes: the portrait is about the drink, not the look. The viewer smells the grass and the dust and waits for the bottle to come down.",
     "rating": 4,
     "galleries": [
@@ -23120,11 +23690,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 488,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 28,
+      "whiskey-tales": 44
+    }
   },
   {
     "id": "i-sfHM7JG",
-    "title": "In the Shade",
+    "title": "Big Sky Lunching",
     "description": "A saddled horse stands beside a large tree on the prairie while a figure rests in its shade, with a dog lying nearby under a dramatic cloudy sky. The clouds pile up over the tree, and the tree keeps its shade. The saddled horse stands at the left, the black dog lies at the right, and the resting figure sits small at the trunk. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A saddled horse stands beside a large tree on the prairie while a figure rests in its shade, with a dog lying nearby under a dramatic cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-sfHM7JG/0/Kc7BGjwmcsRvdWjsf6VhWtjbKvbskrRkbL6LSWRMp/XL/_HF27078-Edit-Edit-XL.jpg",
@@ -23158,7 +23732,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The clouds pile up over the tree, and the tree keeps its shade. The saddled horse stands at the left, and the dog lies at the right. The figure sits at the trunk, and the grass holds the rest. Nothing has been said yet. The horse does not move, and the dog does not rise. The figure does not stand, and the tree does not let go of its shade. The prairie goes on around them, and the clouds go on over it.\n\n© Wayne Heim",
+    "story": "One tree, and everything he owns arranged around it. The horse stands saddled in the shade it can get; the dog takes the rest; the man takes the trunk at his back and the badlands for a view. The clouds are building a whole weather up there. Down here, the shade is enough — for exactly as long as it lasts.",
     "notes": "The first formal fact is the tree: a single dark mass holding the center of the frame against a huge sky, the clouds piling up over it like a second landscape. The second is the balance - the saddled horse at the left and the black dog at the right, two small anchors holding the frame's edges. The third is the resting figure, small at the trunk: the human is the smallest thing in the image. In the manner of the great resting travelers - the wide prairie frames of the Hudson River School, the quiet figures of Dutch landscape painting - the image trusts the tree and the sky to do the work, and it withholds the reason for the rest. The non-traditional choice is the scale: the man is the smallest subject, and the tree is the hero. The viewer feels the heat of the prairie and the cool of the shade, and wants to sit down under the tree too.",
     "rating": 4,
     "galleries": [
@@ -23167,7 +23741,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 489,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses": 30
+    }
   },
   {
     "id": "i-rkvTsCG",
@@ -23216,7 +23793,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 490,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 31,
+      "campfire-nights": 41,
+      "na-narrative-color-images": 16
+    }
   },
   {
     "id": "i-qbqVg6X",
@@ -23266,7 +23848,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The beard goes white, and the sky goes dark. The fur coat stands, and the buckskin kneels. The long rifle holds the older man's hands, and the second rifle holds the younger man's. The clouds pile up behind them, and the grass holds the hilltop under them. Nothing has been said yet. The older man does not look up, and the younger man does not rise. The fur stays where it was worn, and the fringe stays where it was cut. The sky goes on over them, and the hill goes on under them.\n\n© Wayne Heim",
+    "story": "Two rifles, planted like fence posts, and the men lean on them the way men lean on the years. The old one stands; the young one kneels — same vigil, different knees. The storm stacks up behind them, patient as debt. Nothing has shown itself. That is what the rifles are for.",
     "notes": "The first formal fact is the two rifles: two verticals, one held by the standing man and one by the kneeling man, holding the frame between them. The second is the fur coat, a pale mass against the dark dramatic sky. The third is the kneeling figure, cropped by the frame's bottom edge, so the pair feels larger than the picture. The clouds pile up behind them, a second landscape above the hilltop. In the manner of the great old trapper and young hunter pairs - the standing-and-kneeling figures of American frontier painting, the age contrasts of Dutch portraiture - the image trusts the weight of the rifles to carry the whole scene, and it withholds the reason for the wait. The non-traditional choice is the crop: the younger man is presented as a fragment, not a full portrait. The viewer feels the weight of the rifles and the age between the two men, and waits for the older man to look up.",
     "rating": 4,
     "galleries": [
@@ -23275,11 +23857,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 491,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard": 41
+    }
   },
   {
     "id": "i-RmsxHdG",
-    "title": "Four on the Prairie",
+    "title": "Heading Home",
     "description": "A cowboy in a wide-brimmed hat and red neckerchief rides a chestnut horse across a grassy prairie under a dramatic cloudy sky, leading a pack horse while a black dog walks beside him. The dog keeps up, and the pack horse keeps its head down. The chestnut holds the middle, the pack horse holds the left, and the black dog holds the right, all under a sky piled with clouds. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A cowboy in a wide-brimmed hat and red neckerchief rides a chestnut horse across a grassy prairie under a dramatic cloudy sky, leading a pack horse while a black dog walks beside him.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RmsxHdG/1/K539tx3NdMJPSwB5Hc3x3Zt3QdLCwFcMjtgX9VJxp/XL/_WHO2454-Edit-XL.jpg",
@@ -23316,7 +23901,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The dog keeps up, and the pack horse keeps its head down. The chestnut holds the middle, and the clouds hold the sky above them all. The red neckerchief holds the throat, and the wide brim holds the sun. Nothing has been said yet. The hand does not leave the face, and the pack horse does not lift its head. The dog does not stop, and the chestnut does not slow. The prairie goes on around them, and the sky goes on over them.\n\n© Wayne Heim",
+    "story": "Four of them in a row across the grass: horse, horse, man, dog — ranked by patience. The pack horse grazes through the proceedings; the dog keeps the only honest watch. The rider shades his eyes against the whole enormous evening. What he is looking for is out there. It has the whole prairie to hide in.",
     "notes": "The first formal fact is the procession: four figures loose across the frame - the pack horse at the left, the chestnut at the center, the black dog at the right - moving together under a sky piled with clouds. The second is the split of attention: the rider looks at the camera while the pack horse looks down at the grass, so the party is divided between the viewer and the prairie. The third is the dog's tongue, out and pink, the only sign of heat and effort in a calm frame. The light is golden at the horizon and gray above, holding the grass and the canvas in the same quiet key. In the manner of the great traveling parties - the pack trains of American Western painting, the long diagonals of the Hudson River School's western turn - the image trusts a single small procession to carry a whole prairie, and it withholds the reason for the journey. The non-traditional choice is the dog: the smallest figure, given the same weight as the rider. The viewer falls in step with the little procession and walks the prairie with them.",
     "rating": 4,
     "galleries": [
@@ -23325,11 +23910,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 492,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses": 31,
+      "the-long-trail": 48
+    }
   },
   {
     "id": "i-tt5Cp24",
-    "title": "Under Her Hand",
+    "title": "Hope",
     "description": "Two young women with long dark hair stand close together by a tree, one in a wide-brimmed straw hat and light blouse, resting her hand gently on the other's head. The straw hat holds the sun, and the hand holds the head. The tree holds the left side, the light holds the rest, and the long dark hair holds the two of them together. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two young women with long dark hair stand close together by a tree, one in a wide-brimmed straw hat and light blouse, resting her hand gently on the other's head.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-tt5Cp24/1/Lp8zQVzkvQVqJQkVkFQ4G5JJbs78XhXVWvBsGRwNm/XL/_HF25036-Edit-Edit-2-XL.jpg",
@@ -23363,7 +23952,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The straw hat holds the sun, and the hand holds the head. The tree holds the left side, and the light holds the rest. The long dark hair holds the two of them together, and the brown dress holds the younger one. Nothing has been said yet. The hand does not lift, and the younger one does not pull away. The hat stays where it sits, and the hair stays where it falls. The tree goes on holding them, and the day goes on around them.\n\n© Wayne Heim",
+    "story": "The hand rests on the small head like a lid on something precious. The older girl does the holding; the younger one does the wilting — tear-stained, bonnet gone, sun too much. Trees give what shade they have. Being comforted is not the same as being consoled, and the little one's face knows the difference.",
     "notes": "The first formal fact is the pair: two figures as a single mass against the tree, the older woman upright and the younger curled at her side, the hand on the head holding them together. The second is the straw hat with its red-striped band, the single accent in a field of soft green and cream. The third is the sun-dappled foliage, a gentle backdrop that asks nothing of the figures. In the manner of the great protective pairs - the mothers and daughters of Dutch portraiture, the close figures of American folk painting - the image trusts a single hand to carry the whole scene, and it withholds the reason for the closeness. The non-traditional choice is the younger girl's turned face: the portrait's second subject looks away and down, refusing the camera. The viewer feels the weight of the hand and the quiet of the tree, and stands still so as not to break it.",
     "rating": 4,
     "galleries": [
@@ -23409,7 +23998,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The creek holds no water, and the sky holds all the light. The golden band sits at the horizon, and the dark clouds sit above it. The rolling hills hold the middle, and the dry bed holds the front. Nothing has been said yet. The light does not widen, and the creek does not fill. The grass stays where it grew, and the hills stay where they rose. The dusk goes on over the prairie, and the prairie goes on under it.\n\n© Wayne Heim",
+    "story": "No people. No horses. Just the land doing its one trick — a band of gold pried open under a sky full of weather. The dry creek keeps the foreground honest. Everything the light touches is promised; everything above it is threatened. The prairie has seen this bargain before. It signs it every evening.",
     "notes": "The first formal fact is the sky: the upper half of the frame, dark clouds over a golden band at the horizon, the light breaking through where the clouds part. The second is the dry creek bed, a pale winding line through the foreground grass, leading the eye into the hills. The third is the rolling hills themselves, a low dark band between sky and creek. There are no figures anywhere - the land is the subject. In the manner of the great empty landscapes - the vast prairie skies of the Hudson River School, the quiet fields of the Dutch masters - the image trusts the land alone to carry the movie, and it withholds any traveler. The non-traditional choice is the emptiness itself: no people, no horses, no story figures, only the dusk and the dry bed. The viewer stands in the grass at dusk and feels the size of the sky, and waits for the light to widen.",
     "rating": 4,
     "galleries": [
@@ -23422,7 +24011,7 @@ export const galleryData = [
   },
   {
     "id": "i-WgjwjVs",
-    "title": "Three at Sunset",
+    "title": "In the Moment",
     "description": "Three cowboys on horseback gather in a grassy prairie at sunset under a dramatic sky with pink clouds, one on a chestnut horse and another on a grey horse. The three face each other, and the sky faces them all. The pink sky holds the top, the grass holds the bottom, and the three horses hold the middle of the frame. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Three cowboys on horseback gather in a grassy prairie at sunset under a dramatic sky with pink clouds, one on a chestnut horse and another on a grey horse.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WgjwjVs/4/LKrJM2MMRBQKXZ2ZC5fLbBBt8kFvn8Cfxb4j3pD4h/XL/_WHO4137-Edit-Edit-Edit-Edit-XL.jpg",
@@ -23459,7 +24048,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The three face each other, and the sky faces them all. The pink sky holds the top, and the grass holds the bottom. The chestnut holds the left, and the grey holds the right. Nothing has been said yet. The reins stay where they are, and the hooves stay where they stand. The sunset stays where it was put, and the pink stays where it was spread. The prairie goes on around them, and the sky goes on over them.\n\n© Wayne Heim",
+    "story": "Three riders, turned in toward each other like the day ends in conference. The sky does the shouting — pink over purple over the last of the light — and the men keep their voices down. The horses stand easy. Whatever is being decided gets decided at a walk, under a sky that has already made up its mind about the dark.",
     "notes": "The first formal fact is the triangle: three riders loose across the frame, two on the left and one on the right, all facing each other, the horses standing still. The second is the pink band at the horizon, the single strong color against the purple-gray clouds above it. The third is the stillness itself - no one rides anywhere, no hooves move. In the manner of the great gathered riders - the sunset councils of American Western painting, the quiet groups of the Hudson River School - the image trusts a conversation to carry the whole scene, and it withholds what is being said. The non-traditional choice is the pause: the image is a talk, not a journey. The viewer stands in the grass and listens to a talk they cannot hear, and waits for the sun to go down.",
     "rating": 4,
     "galleries": [
@@ -23468,11 +24057,15 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 495,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses-narrative": 57,
+      "horses": 32
+    }
   },
   {
     "id": "i-pG9NjFW",
-    "title": "The Revolver Leads",
+    "title": "Retribution",
     "description": "Two cowboys on horseback gallop through tall prairie grass, one aiming a revolver forward, with rocky badlands hills behind them. The front rider leads on the dapple-grey, his revolver arm out straight, and the second rider follows on the chestnut a length behind. The grass bends under the gallop, and the badlands hold the horizon. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two cowboys on horseback gallop through tall prairie grass, one aiming a revolver forward, with rocky badlands hills behind them.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pG9NjFW/2/Ktjh4ng3s3frgfG4dJBCmcHF3tW72jbCtp2qDhpmx/XL/_WHO2969-Edit-2-XL.jpg",
@@ -23508,7 +24101,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The grass bends under the gallop, and the revolver points where the gallop is going. The dapple-grey leads, and the chestnut follows a length behind. The badlands hold the horizon, and the sky holds the pale light. Nothing has been said yet. The aim does not waver, and the grass does not slow them. The revolver stays where it was put, and the horses stay where they were sent. The gallop goes on ahead of them, and the grass goes on behind them.\n\n© Wayne Heim",
+    "story": "The revolver goes first and the horses argue about second. Two riders at a dead run across the gold grass, the leader's arm out front like he is introducing the prairie to the idea. The badlands watch from the horizon. Introductions like this do not usually end in conversation.",
     "notes": "The first formal fact is the diagonal: the two riders cut across the frame from lower left to upper right, the dapple-grey in front and the chestnut a length behind, the horses' legs driving the line. The second is the revolver arm - the single straight line in a frame of bending grass and moving horses. The third is the pale sky, washed out against the golden grass, which leaves the whole image to the riders. In the manner of the great gallop paintings - Frederic Remington's charging riders, the chase frames of the Western tradition - the image trusts speed to carry the scene, and it withholds what is being chased. The non-traditional choice is the aim: the revolver points at nothing the frame shows, and the shot never comes. The viewer rides alongside, waiting for a shot that has not been fired yet, and the grass goes on bending under the hooves.",
     "rating": 4,
     "galleries": [
@@ -23517,11 +24110,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 496,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 37
+    }
   },
   {
     "id": "i-zPPCs4s",
-    "title": "The Wagon Waits",
+    "title": "Overlook",
     "description": "A covered wagon stands on a distant hilltop with a lone figure beside it, overlooking a vast grassy prairie and eroded badlands under a wide cloudy sky. The wagon and the figure are small against the land, the green ridge rising in the foreground and the pale badlands falling away behind. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A covered wagon stands on a distant hilltop with a lone figure beside it, overlooking a vast grassy prairie and eroded badlands under a wide cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-zPPCs4s/2/MDzm9Lz25BpJkTjGdKXQRt54H35RHN66fKhRQnSzF/XL/_WHO2790-Edit-XL.jpg",
@@ -23557,7 +24153,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The wagon does not move, and the figure does not either. The hill holds them both where they are, and the badlands hold the land below. The sky goes wide over it all, and the grass goes green under it. No one has come for them yet. The wagon stays where it was left, and the figure stays where they stand. The land goes on past the wagon, and the sky goes on past the land.\n\n© Wayne Heim",
+    "story": "A wagon, a figure, and a hill between the world and whatever is coming up it. The badlands fall away below like the land gave up. The sky does something enormous and indifferent overhead. The wagon is not moving. The figure is not waving. Help, company, trouble — out here they all arrive at the same speed, and none of them is close yet.",
     "notes": "The first formal fact is the scale: the wagon and the figure are tiny against the land, almost lost on the ridge, and the image makes the viewer look for them. The second is the ridge itself, the green hill rising from the lower right and carrying the eye up to the wagon. The third is the wide cloudy sky, the light breaking through it, which holds the whole image open. In the manner of the great Western landscapes - Albert Bierstadt's vast West, the lone-wagon images of the frontier tradition, the Hudson River School's scale of man against land - the image trusts distance to carry the scene, and it withholds what the wagon is waiting for. The non-traditional choice is the subject: the distance itself is the picture, and the wagon is only the mark that measures it. The viewer stands on the ridge and feels the size of the land, waiting for the wagon to move or the figure to turn.",
     "rating": 4,
     "galleries": [
@@ -23566,7 +24162,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 497,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 29
+    }
   },
   {
     "id": "i-CdPF4Wx",
@@ -23601,7 +24200,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "One eye shows, and the rest stays under the brim. The barrel comes first, and the face comes second. The hands hold the wood, and the wood holds the line. No word has been said yet. The aim does not move, and the shadow does not lift. The barrel stays where it points, and the eye stays where it watches. The moment holds, and the shot has not come yet.\n\n© Wayne Heim",
+    "story": "One eye shows, and the rest stays under the brim. The barrel comes first, and the face comes second. The hands hold the wood, and the wood holds the line. No word has been said yet. The aim does not move, and the shadow does not lift. The barrel stays where it points, and the eye stays where it watches. The moment holds, and the shot has not come yet.",
     "notes": "The first formal fact is the closeness: the face and the rifle fill the frame, and there is nowhere else to look. The second is the barrel, a straight diagonal line that points out of the image at the viewer. The third is the shadow under the brim, which hides half the face and leaves one eye to hold the line. In the manner of the great confrontational portraits - the gunfighter staring down the lens, the daguerreotype portraits that met the viewer's eye - the image trusts a single look to carry the scene, and it withholds what happens after the look. The non-traditional choice is the target: the camera is where the bullet would go, and the viewer stands in its place. The viewer feels the barrel's line on them, waiting for a shot that has not come yet, and the eye does not blink.",
     "rating": 4,
     "galleries": [
@@ -23610,7 +24209,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 498,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 32
+    }
   },
   {
     "id": "i-V6MpVGC",
@@ -23654,7 +24256,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The spray comes up, and the pistol comes out. The grey horse breaks the river, and the river breaks around the horse. The trees hold the bank, and the mist holds the rest. Nothing has been called out yet. The aim does not move, and the gallop does not slow. The pistol holds its line, and the horse holds its run. The spray goes on rising, and the river goes on under it.\n\n© Wayne Heim",
+    "story": "The pistol is pointed at the camera, which makes you the far bank. The grey horse comes through the river throwing diamonds, and the rider's face says the water is the least of it. Crossings are supposed to be about getting over. This one is about getting to — and you are what is on the other side.",
     "notes": "The first formal fact is the charge: the horse and rider come straight at the viewer, head-on, the grey horse filling the middle of the frame. The second is the spray, a white curtain thrown up around the horse's legs, which catches the light and holds the eye. The third is the pistol arm, the single straight line in a frame of moving water and mist. In the manner of the great river-crossing paintings - Frederic Remington's fording riders, the chase frames of the Western tradition - the image trusts motion to carry the scene, and it withholds what the rider is aiming at. The non-traditional choice is the target: the pistol points at the camera, and the viewer stands where the bullet would go. The viewer feels the spray rising and the river under the hooves, waiting for a shot that has not been fired yet.",
     "rating": 4,
     "galleries": [
@@ -23663,11 +24265,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 499,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 38
+    }
   },
   {
     "id": "i-GPGwrks",
-    "title": "Prone in the Grass",
+    "title": "Final Two",
     "description": "Two cowboys lie prone in tall grass aiming rifles, one in a tan hat and plaid shirt in the foreground and another behind him, in a dry grassy landscape. The front man aims low across the frame, and the second man aims high behind him. The grass bends around them both, and the dust holds the rest. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two cowboys lie prone in tall grass aiming rifles, one in a tan hat and plaid shirt in the foreground and another behind him, in a dry grassy landscape.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GPGwrks/3/NX2fqfk6DG66t5Jm5TVjsh5SngFXKkFMvckVTD2Hr/XL/_WHO4704-Edit-XL.jpg",
@@ -23702,7 +24307,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The ground holds them, and the rifles hold the line. The tan hat aims low, and the dark hat aims high. The grass bends around them, and the dust holds the rest. No order has been given yet. The barrels do not move, and the grass does not give them away. The aim holds steady, and the men hold still. The grass keeps its secret, and the rifles keep their line.\n\n© Wayne Heim",
+    "story": "The ground holds them, and the rifles hold the line. The tan hat aims low, and the dark hat aims high. The grass bends around them, and the dust holds the rest. No order has been given yet. The barrels do not move, and the grass does not give them away. The aim holds steady, and the men hold still. The grass keeps its secret, and the rifles keep their line.",
     "notes": "The first formal fact is the low viewpoint: the camera sits at grass level, and the two men fill the frame from below. The second is the two barrels, crossing the frame on different diagonals - the front rifle low to the right, the rear rifle high to the right - which set the image's tension. The third is the grass itself, dry and pale, which hides the men even as it frames them. In the manner of the great ambush frames - the prone riflemen of Frederic Remington and the frontier painters - the image trusts aim to carry the scene, and it withholds what is being aimed at. The non-traditional choice is the absence: the target never appears, and the image is all aim and no object. The viewer lies in the grass with them, waiting for an order that has not been given yet, and the grass keeps its secret.",
     "rating": 4,
     "galleries": [
@@ -23711,11 +24316,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 500,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 33
+    }
   },
   {
     "id": "i-HBFJHND",
-    "title": "The Grey Beard",
+    "title": "Last Defence",
     "description": "A bearded cowboy in a wide-brimmed hat aims a long rifle toward the camera, holding it with both hands in a close painterly portrait. The grey beard fills the lower frame, the wide brim shades the eyes, and the barrel points toward the viewer. The red neckerchief holds the throat, and the pale light holds the background. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A bearded cowboy in a wide-brimmed hat aims a long rifle toward the camera, holding it with both hands in a close painterly portrait.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-HBFJHND/3/Lc9cGLbxdFSNVZD5TmzRwJ43pCThJdMXR8BpG2DL2/XL/_WHO4693-Edit-XL.jpg",
@@ -23749,7 +24357,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "Both hands hold the rifle, and the beard holds the face. The hat shades the eyes, and the barrel shades the rest. The red neckerchief holds the throat, and the pale light holds the background. The finger has not moved yet. The aim stays where it is, and the beard stays where it grew. The old man does not hurry, and the rifle does not wait. The shot waits for a word that has not been spoken.\n\n© Wayne Heim",
+    "story": "Both hands hold the rifle, and the beard holds the face. The hat shades the eyes, and the barrel shades the rest. The red neckerchief holds the throat, and the pale light holds the background. The finger has not moved yet. The aim stays where it is, and the beard stays where it grew. The old man does not hurry, and the rifle does not wait. The shot waits for a word that has not been spoken.",
     "notes": "The first formal fact is the closeness: the face and the rifle fill the frame, and there is nowhere else to look. The second is the beard, the dominant texture in the image, grey and full, which holds the lower half of the frame. The third is the barrel, a straight diagonal that points out of the image at the viewer. In the manner of the great confrontational portraits - the gunfighter staring down the lens, the daguerreotype portraits that met the viewer's eye - the image trusts a single look to carry the scene, and it withholds what happens after the look. The non-traditional choice is the subject: age carries the image, not the gun - the grey beard, not the barrel, is what the eye keeps returning to. The viewer faces an old man who has held a rifle longer than the viewer has lived, waiting for a word that has not been spoken.",
     "rating": 4,
     "galleries": [
@@ -23758,7 +24366,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 501,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint": 34,
+      "the-old-guard": 42
+    }
   },
   {
     "id": "i-gPdCB7R",
@@ -23793,7 +24405,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The hair falls, and the eyes go elsewhere. The denim holds her shoulders, and the neckerchief holds her throat. The trees hold the background, and the light holds the rest. She does not look at the camera. The profile stays where it is, and the wind stays where it was. The look goes on past the frame, and the frame goes on holding her.\n\n© Wayne Heim",
+    "story": "She looks past the camera like it owes her an explanation. Denim shoulders, dotted kerchief, hair down and unbothered by the wind's opinion. The rocks blur behind her; she does not. Whatever she is waiting to hear, she has already decided what she thinks of it.",
     "notes": "The first formal fact is the profile: the face turns fully to the side, and the image refuses the viewer's gaze altogether. The second is the hair, the dominant line in the frame, falling long over her shoulders and carrying the eye down to the denim. The third is the denim's pale blue against the warm, soft background, with the dotted neckerchief as the single pattern. In the manner of the great profile portraits - the quiet women of the frontier painters, the daguerreotype profiles that held their sitters still - the image trusts stillness to carry the scene, and it withholds what she is looking at. The non-traditional choice is the refusal: no eye contact, no acknowledgment, and the viewer is left outside the look. The viewer watches a woman who is not watching them, waiting for a look that does not come back.",
     "rating": 4,
     "galleries": [
@@ -23806,7 +24418,7 @@ export const galleryData = [
   },
   {
     "id": "i-PCKpb83",
-    "title": "The Braid and the Rifle",
+    "title": "Face to Face",
     "description": "A pioneer woman with a long braid stands in tall grass under a wide cloudy sky, holding a rifle upright, wearing a checkered blouse and a long light blue skirt. The braid hangs down her shoulder, the rifle stands up in her hand, and the grass rises tall around her. The sky goes wide over it all. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A pioneer woman with a long braid stands in tall grass under a wide cloudy sky, holding a rifle upright, wearing a checkered blouse and a long light blue skirt.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-PCKpb83/2/M33ptZC7WnsZfQrt3f4dh2f7GQmZSdvjRBH8qpNL8/XL/_HF28022-Edit-Edit-2-XL.jpg",
@@ -23842,7 +24454,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The braid hangs down her shoulder, and the rifle stands up in her hand. The sky goes wide over her, and the grass goes tall around her. The blouse holds the check, and the skirt holds the blue. Her face turns to the side, and the clouds keep moving. The rifle has not been raised yet. The grass bends, and the sky does not hurry. The braid stays where it falls, and the rifle stays where it stands.\n\n© Wayne Heim",
+    "story": "The rifle rides low in her hand, more carried than aimed. She stands in the tall grass with the whole summer sky behind her and looks at it level — chin up, braid down, apron clean. Whatever is out there gets her face first. The rifle is just punctuation.",
     "notes": "The first formal fact is the vertical: the woman stands tall in the center of the frame, the rifle upright in her hand, the grass rising around her and the sky going wide over it all. The second is the braid, the single dark line against the checkered blouse, which carries the eye down to the skirt. The third is the light blue skirt against the green grass, the one cool color in a warm field. In the manner of the great pioneer women - the standing women of the frontier painters, the daguerreotype portraits of women who held rifles - the image trusts readiness to carry the scene, and it withholds the reason to raise the rifle. The non-traditional choice is the rest: the rifle is held upright, not aimed, and the image is about readiness, not violence. The viewer stands in the grass with her, under a sky that goes on forever, waiting for a reason to raise the rifle that has not come.",
     "rating": 4,
     "galleries": [
@@ -23855,7 +24467,7 @@ export const galleryData = [
   },
   {
     "id": "i-vHgzTrB",
-    "title": "Two Braids",
+    "title": "No Regrets",
     "description": "A close-up portrait of a young blonde woman in a wide-brimmed straw hat with two long braids and a patterned neckerchief, looking off to the side against a soft pale background. The straw hat shades the eyes, the braids frame the face, and the neckerchief holds the throat. Her gaze goes past the frame, and the frame holds her still. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A close-up portrait of a young blonde woman in a wide-brimmed straw hat with two long braids and a patterned neckerchief, looking off to the side against a soft pale background.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-vHgzTrB/0/L7bSCwVk3ZVvsqTPkt8BVJpSM2cptcDrWjGPQ7NHr/XL/_WHO0455-Edit-2-Edit-XL.jpg",
@@ -23889,7 +24501,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The straw hat shades the eyes, and the braids frame the face. The neckerchief holds the throat, and the pale light holds the rest. She looks off to the side, and the background goes soft behind her. The braids do not move. The hat stays where it was put, and the look stays where it went. The face does not turn back, and the look does not come home.\n\n© Wayne Heim",
+    "story": "Two braids, a broad hat, and a look that has finished apologizing — if it ever started. Her arm is raised against the light, holding something up or holding something off; the face does not explain which. The kerchief is bright. The eyes are not. What she did, she would do again, and the picture knows it.",
     "notes": "The first formal fact is the closeness: the face fills the frame, the straw hat's wide brim across the top, and there is nowhere else to look. The second is the two braids, parallel lines framing the face, which carry the eye down to the neckerchief. The third is the patterned neckerchief, the single color accent against the pale blouse and the soft background. In the manner of the great close-up portraits - the young women of the frontier painters, the daguerreotype portraits that held their sitters still - the image trusts a single face to carry the scene, and it withholds what she is looking at. The non-traditional choice is the gaze: it goes elsewhere, and the viewer is left outside the look. The viewer studies a face that will not meet their eye, waiting for a look that does not come back.",
     "rating": 4,
     "galleries": [
@@ -23902,7 +24514,7 @@ export const galleryData = [
   },
   {
     "id": "i-GTRWHk8",
-    "title": "Drawn Up",
+    "title": "Head of the Household",
     "description": "A young Native American girl with braided hair sits with her knees drawn up and her arms wrapped around them, wearing a fringed buckskin dress and a purple neckerchief, looking directly at the camera. The braids frame her face, the fringe frames her shoulders, and the purple neckerchief holds her throat. Her gaze meets the lens, and the frame holds her still. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A young Native American girl with braided hair sits with her knees drawn up and her arms wrapped around them, wearing a fringed buckskin dress and a purple neckerchief, looking directly at the camera.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-GTRWHk8/1/MMfKzTJrsGWG7cFGQrXmZ3V6h3p6FfkvfvNZ4gSX6/XL/_HF24988-Edit-Edit-XL.jpg",
@@ -23938,7 +24550,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The knees come up, and the arms come around them. The braids frame her face, and the fringe frames her shoulders. The purple neckerchief holds her throat, and the pale light holds the rest. She does not smile. The knees stay where they are drawn, and the arms stay where they are wrapped. The eyes meet the camera, and the camera does not look away.\n\n© Wayne Heim",
+    "story": "Drawn up small, knees to chest, arms locked around them like the whole arrangement is hers to hold together. Dirt on the knees. Fringe on the sleeves. Eyes up and wet and absolutely not looking away. Grown-ups make the decisions out here. She does the enduring, and she does it at full size.",
     "notes": "The first formal fact is the pose: the girl sits with her knees drawn up and her arms wrapped around them, the compact shape held at the center of the frame. The second is the gaze, direct and solemn, which meets the lens and does not turn away. The third is the fringe, the dominant texture in the image, with the purple neckerchief as the single color accent against the mustard dress and the pale background. In the manner of the great child portraits - the young sitters of the frontier painters, the daguerreotype portraits that held their subjects still - the image trusts stillness to carry the scene, and it withholds what she is waiting for. The non-traditional choice is the gaze: it comes straight at the viewer, and the viewer must meet it. The viewer meets a solemn young gaze that does not flinch, waiting for a look that does not turn away.",
     "rating": 4,
     "galleries": [
@@ -23947,7 +24559,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 505,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 17
+    }
   },
   {
     "id": "i-JwPHbxK",
@@ -23993,7 +24608,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The green goes by, and the grey goes through it. The rider leans forward, and the horse leans into the hill. The rope stays coiled, and the reins stay in his hands. The brush bends under the hooves, and the tail streams behind. The gallop has not slowed yet. The grey holds its run, and the green holds its ground. The hill goes on ahead of them, and the brush goes on around them.\n\n© Wayne Heim",
+    "story": "The grey rears up out of the green like the hill objected. The rider sits the objection — one hand in the mane, grin where a curse should be, rope riding easy at his hip. This is not a wreck. This is two opinions becoming one, at speed.",
     "notes": "The first formal fact is the diagonal: the horse and rider cut across the frame, the grey horse leaning into the hill and the green brush bending under the hooves. The second is the contrast - the grey horse against the green brush, the single cool color in a warm green field. The third is the coiled lasso, the still circle on the saddle in a frame of pure motion. In the manner of the great gallop paintings - Frederic Remington's charging riders, the brush-country frames of the Western tradition - the image trusts speed to carry the scene, and it withholds where the ride is going. The non-traditional choice is the rope: it stays coiled, and the image is a ride, not a roping. The viewer rides alongside through the brush, waiting for the rope to leave the saddle - and it never does.",
     "rating": 4,
     "galleries": [
@@ -24002,11 +24617,14 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 506,
     "first_seen": "2026-12-08",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "dust-thunder": 39
+    }
   },
   {
     "id": "i-WqfdZgm",
-    "title": "The Red Pants",
+    "title": "Paying the Piper",
     "description": "Cowboys gather around a campfire at night, one man lying on the ground in red pants while the others bend over him, with a covered wagon behind them under a dark cloudy sky. The three standing men hold their instruments - two guitars and an accordion - and the firelight holds the wagon canvas. The man in red lies still under the music, and the night holds them all. This painterly narrative Western photograph, made at Fiddlers Green, South Dakota, is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Cowboys gather around a campfire at night, one man lying on the ground in red pants while the others bend over him, with a covered wagon behind them under a dark cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-WqfdZgm/2/M3GXVpTXwj4LNJ8KF828sdXK2WdFjtFvH8SvPtpFJ/XL/_WHO1580-Edit-2-XL.jpg",
@@ -24048,7 +24666,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The guitars play, and the red pants do not move. The accordion breathes, and the firelight holds the wagon. The three bend over him, and the night bends over them all. No one has said what happened yet. The music goes on, and the stillness goes on under it. The red stays red, and the dark stays dark. The song has not ended, and the man has not risen.\n\n© Wayne Heim",
+    "story": "The guitars play, and the red pants do not move. The accordion breathes, and the firelight holds the wagon. The three bend over him, and the night bends over them all. No one has said what happened yet. The music goes on, and the stillness goes on under it. The red stays red, and the dark stays dark. The song has not ended, and the man has not risen.",
     "notes": "The first formal fact is the night: the firelight is the only light, the wagon canvas glowing orange against the dark cloudy sky, and the men held inside its circle. The second is the red pants, the single strong color in the frame, which hold the eye at the center of the circle. The third is the three standing men bent over the fourth, their instruments - two guitars and an accordion - the sound of the scene. In the manner of the great campfire scenes - the night gatherings of the frontier painters, the music-making cowboys of Frederic Remington - the image trusts a song to carry the scene, and it withholds what happened to the man on the ground. The non-traditional choice is the pairing: the music plays over a man who does not move, and the image is a song and a stillness at once. The viewer stands at the edge of the firelight, listening to a song that has not ended, waiting for a man who has not risen.",
     "rating": 4,
     "galleries": [
@@ -24057,7 +24675,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 507,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coaches-wagons": 30,
+      "campfire-nights": 42,
+      "humor": 49
+    }
   },
   {
     "id": "i-Z3sHLGx",
@@ -24091,7 +24714,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 508,
     "themes": {
-      "cowboys-and-horses": 59
+      "cowboys-and-horses-narrative": 58
     },
     "contentSource": "human"
   },
@@ -24124,7 +24747,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 509
+    "sortOrder": 509,
+    "themes": {
+      "flashpoint": 35,
+      "lawmen-outlaws": 37
+    }
   },
   {
     "id": "i-cRmVc3S",
@@ -24157,7 +24784,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 510,
     "themes": {
-      "cowboys-and-horses": 60
+      "cowboys-and-horses-narrative": 59,
+      "the-long-trail": 49
     }
   },
   {
@@ -24253,9 +24881,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 512,
-    "themes": {
-      "cowboys-and-horses": 32
-    }
+    "themes": {}
   },
   {
     "id": "i-msZxHgR",
@@ -24346,7 +24972,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 514,
     "themes": {
-      "cowboys-and-horses": 39
+      "flashpoint": 36
     }
   },
   {
@@ -24389,10 +25015,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 515,
     "themes": {
-      "women-of-the-west": 20,
-      "frontier-women": 57,
-      "love-goodbye": 36,
-      "whispering-reflection": 68
+      "women-of-the-west": 20
     }
   },
   {
@@ -24469,9 +25092,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 517,
-    "themes": {
-      "na-narrative-color-images": 49
-    }
+    "themes": {}
   },
   {
     "id": "i-qFwnr64",
@@ -24538,9 +25159,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 519,
-    "themes": {
-      "na-narrative-color-images": 34
-    }
+    "themes": {}
   },
   {
     "id": "i-gL3Nnth",
@@ -24582,10 +25201,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 520,
-    "themes": {
-      "dust-thunder": 10,
-      "na-narrative-color-images": 64
-    }
+    "themes": {}
   },
   {
     "id": "i-89qzJ6S",
@@ -24633,9 +25249,7 @@ export const galleryData = [
     ],
     "visibility": "hidden",
     "sortOrder": 521,
-    "themes": {
-      "na-narrative-color-images": 2
-    }
+    "themes": {}
   },
   {
     "id": "i-9LC3ZrM",
@@ -24679,12 +25293,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 522,
-    "themes": {
-      "cowboys-and-horses": 30,
-      "frontier-women": 77,
-      "love-goodbye": 44,
-      "whispering-reflection": 85
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -24728,9 +25337,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 523,
-    "themes": {
-      "cowboys-and-horses": 49
-    }
+    "themes": {}
   },
   {
     "id": "i-zsjbqS8",
@@ -24894,9 +25501,7 @@ export const galleryData = [
     "visibility": "hidden",
     "sortOrder": 527,
     "themes": {
-      "women-of-the-west": 53,
-      "frontier-women": 102,
-      "whispering-reflection": 101
+      "women-of-the-west": 53
     },
     "contentSource": "human"
   },
@@ -24978,11 +25583,7 @@ export const galleryData = [
     "visibility": "hidden",
     "sortOrder": 529,
     "themes": {
-      "women-of-the-west": 58,
-      "frontier-women": 106,
-      "hardship-sorrow": 46,
-      "love-goodbye": 55,
-      "whispering-reflection": 105
+      "women-of-the-west": 58
     }
   },
   {
@@ -25025,9 +25626,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 530,
-    "themes": {
-      "cowboys-and-horses": 74
-    }
+    "themes": {}
   },
   {
     "id": "i-hKcrxwf",
@@ -25072,10 +25671,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 531,
-    "themes": {
-      "cowboys-and-horses": 62,
-      "firelight-shadow": 75
-    }
+    "themes": {}
   },
   {
     "id": "i-sSHtMSC",
@@ -25112,9 +25708,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 532,
-    "themes": {
-      "na-narrative-color-images": 61
-    }
+    "themes": {}
   },
   {
     "id": "i-48G2HVM",
@@ -25220,10 +25814,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 535,
-    "themes": {
-      "hardship-sorrow": 37,
-      "sketches-of-legends": 117
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -25310,9 +25901,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 537,
-    "themes": {
-      "cowboys-and-horses": 24
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -25395,9 +25984,7 @@ export const galleryData = [
     ],
     "visibility": "hidden",
     "sortOrder": 539,
-    "themes": {
-      "na-narrative-color-images": 60
-    }
+    "themes": {}
   },
   {
     "id": "i-kvNsMGB",
@@ -25474,8 +26061,7 @@ export const galleryData = [
     "visibility": "hidden",
     "sortOrder": 541,
     "themes": {
-      "women-of-the-west": 63,
-      "frontier-women": 111
+      "women-of-the-west": 63
     }
   },
   {
@@ -25558,11 +26144,7 @@ export const galleryData = [
     "visibility": "hidden",
     "sortOrder": 543,
     "themes": {
-      "cowboys-and-horses": 36,
-      "dust-thunder": 27,
-      "law-outlaws": 75,
-      "the-chaise": 12,
-      "the-chase": 12
+      "the-chaise": 12
     }
   },
   {
@@ -25810,11 +26392,7 @@ export const galleryData = [
     "visibility": "hidden",
     "sortOrder": 549,
     "themes": {
-      "cowboys-and-horses": 55,
-      "dust-thunder": 29,
-      "law-outlaws": 79,
-      "the-chaise": 10,
-      "the-chase": 10
+      "the-chaise": 10
     }
   },
   {
@@ -25849,9 +26427,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 550,
-    "themes": {
-      "sketches-of-legends": 123
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -25889,11 +26465,7 @@ export const galleryData = [
     ],
     "visibility": "",
     "sortOrder": 551,
-    "themes": {
-      "firelight-shadow": 72,
-      "law-outlaws": 80,
-      "sketches-of-legends": 121
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -25944,11 +26516,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 552,
-    "themes": {
-      "cowboys-and-horses": 25,
-      "dust-thunder": 28,
-      "law-outlaws": 72
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -26023,10 +26591,7 @@ export const galleryData = [
     ],
     "visibility": "hidden",
     "sortOrder": 554,
-    "themes": {
-      "dust-thunder": 32,
-      "sketches-of-legends": 114
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -26080,9 +26645,7 @@ export const galleryData = [
     ],
     "visibility": "hidden",
     "sortOrder": 555,
-    "themes": {
-      "love-goodbye": 58
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -26144,10 +26707,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 556,
-    "themes": {
-      "firelight-shadow": 2,
-      "whispering-reflection": 3
-    }
+    "themes": {}
   },
   {
     "id": "i-mqDfN5z",
@@ -26194,9 +26754,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 557,
-    "themes": {
-      "whispering-reflection": 114
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -26260,11 +26818,7 @@ export const galleryData = [
     ],
     "visibility": "hidden",
     "sortOrder": 558,
-    "themes": {
-      "firelight-shadow": 85,
-      "law-outlaws": 88,
-      "sketches-of-legends": 144
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -26354,8 +26908,7 @@ export const galleryData = [
     "visibility": "hidden",
     "sortOrder": 560,
     "themes": {
-      "the-chaise": 11,
-      "the-chase": 11
+      "the-chaise": 11
     }
   },
   {
@@ -26407,8 +26960,7 @@ export const galleryData = [
     "visibility": "hidden",
     "sortOrder": 561,
     "themes": {
-      "women-of-the-west": 45,
-      "frontier-women": 86
+      "women-of-the-west": 45
     },
     "contentSource": "human"
   },
@@ -26457,8 +27009,7 @@ export const galleryData = [
     "visibility": "hidden",
     "sortOrder": 562,
     "themes": {
-      "women-of-the-west": 49,
-      "frontier-women": 96
+      "women-of-the-west": 49
     },
     "contentSource": "human"
   },
@@ -26538,5 +27089,490 @@ export const galleryData = [
     "visibility": "hidden",
     "sortOrder": 564,
     "contentSource": "human"
+  },
+  {
+    "id": "i-CGgQbpL",
+    "title": "Devil's in the Details",
+    "description": "A young Native American woman stands at a barbed wire fence at Fiddlers Green, South Dakota, her back turned to the camera and her long braided hair falling over a fringed buckskin dress. One hand rests on the wire beside a weathered wooden fence post, and above her a wide sky fills with towering clouds. The frame holds her at the edge of the open land, caught between the fence line and everything beyond it. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
+    "alt": "A young Native American woman with long braided hair in a fringed buckskin dress stands at a barbed wire fence with her back to the camera beneath a wide, cloudy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/L9VXDrDHJN72BcbnDNVFPH3x5LfDrZ8MFFpvvJ7R4/XL/_WHO1617-Edit-Edit-2-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/L9VXDrDHJN72BcbnDNVFPH3x5LfDrZ8MFFpvvJ7R4/XL/_WHO1617-Edit-Edit-2-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/MSTftTf6V8C29gQnBQ3ZVfW69tGCpGNJP6mXGxwwd/L/_WHO1617-Edit-Edit-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/Lb44ZPBj6z4ntFxLZLgJ9bBZrzDZM84D6Qdf9Gc67/M/_WHO1617-Edit-Edit-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/Lq4BzBtb3BzDkBr3bcdxsPL6HdvRvFgjfCbdPC7zC/S/_WHO1617-Edit-Edit-2-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/LwSSHD7rzMCQRbh9r56TFjr9WgD5bvb5kPL2sZjJk/X2/_WHO1617-Edit-Edit-2-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/CM8vvVjPKW6g9VX2HQ5MCZPWjHQPsJwCV6ZmCT84g-1796237924-O/i-CGgQbpL.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/A",
+    "keywords": [
+      "native american",
+      "woman",
+      "braid",
+      "buckskin",
+      "dress",
+      "fence",
+      "barbed wire",
+      "sky",
+      "cloud",
+      "outdoor",
+      "portrait",
+      "fringed dress",
+      "braided hair",
+      "fence post",
+      "back view",
+      "prairie",
+      "South Dakota",
+      "painterly photography"
+    ],
+    "story": "Twisted and spurred, miles of division separating what was once one. Carves, segments, and divides with indifference to the past — past and traditions that worked.\n\nIn the name of \"progress and innovation... for the betterment of all.\" Coming and going, and no way yet to tell which is which.\n\nBent, stretched taut, held under pressure... Something has to give.",
+    "notes": "The light is open and high, the sun softened by cloud so that the buckskin reads warm against the blue of the sky and the pale grass. The composition places the woman low in the frame beneath a vast sky, the diagonal of the barbed wire cutting across the image and leading the eye from the weathered post toward her hand. The fence line gives the portrait its structure: a horizontal boundary that the figure stands just behind, half turned away. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the turned back: the sitter's face is withheld, and the portrait asks the viewer to read a person from posture, dress, and the hand on the wire instead. The effect is quiet and watchful; the viewer stands behind her at the fence, sharing the pause rather than observing it.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 565,
+    "first_seen": "2026-12-01",
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 18
+    }
+  },
+  {
+    "id": "i-gdmkLfh",
+    "title": "Standing Guard",
+    "description": "A young Native American warrior stands behind a seated elder at Fiddlers Green, South Dakota, a feather in his long dark hair and a rifle resting across the foreground. The elder sits wrapped in a colorful striped blanket, his gray hair falling over his shoulders, and both men face the same wide sky, filled with towering clouds. The frame holds two generations in a single stillness, the standing figure guarding the seated one beneath the open air. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
+    "alt": "A young Native American warrior with a feather in his hair stands behind a seated elder wrapped in a colorful striped blanket, a rifle resting across the foreground beneath a dramatic cloudy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/LZng5hHmrS472Dvn8GqFfqfG82zTTXbLjvjXLKG9g/XL/_HF26564-Edit-Edit-Edit-2-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/LZng5hHmrS472Dvn8GqFfqfG82zTTXbLjvjXLKG9g/XL/_HF26564-Edit-Edit-Edit-2-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/MxVGnHjvMNpJWNk52HJf89Fs9cTKcn9xn89JRVvnC/L/_HF26564-Edit-Edit-Edit-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/MwTqzMkr6Pk5VdFHqHjMV2z3j8vmzJGkPz4LzBBPM/M/_HF26564-Edit-Edit-Edit-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/KNT8MFqBvf99vJknhZR7fH3BNrmfCH3vLx9cGKMjp/S/_HF26564-Edit-Edit-Edit-2-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/Kn8ZV68VktHZSTVbpc3zLz5KQmDH5WzXCNSSKSsB6/X2/_HF26564-Edit-Edit-Edit-2-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/8LnKSPMB2rBbrFRnjkqm7RvcnRj3bnV6Kw2pBLKJ-1796237926-O/i-gdmkLfh.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/A",
+    "keywords": [
+      "native american",
+      "warrior",
+      "elder",
+      "rifle",
+      "blanket",
+      "sky",
+      "cloud",
+      "outdoor",
+      "portrait",
+      "feather",
+      "striped blanket",
+      "buckskin",
+      "prairie",
+      "South Dakota",
+      "painterly photography"
+    ],
+    "story": "One stands. One sits. The years between them need no bridge - they have a blanket, a rifle, and a sky that keeps getting bigger. Whatever is coming has not arrived yet, and the waiting is the work.",
+    "notes": "The light is open and high, the sun breaking through cloud so that the buckskin and the blanket's stripes read warm against the blue of the sky. The composition stacks the two figures in a single vertical, the standing warrior rising behind the seated elder, the diagonal of the rifle cutting across the lower frame and leading the eye between them. The sky takes the upper half of the image, vast and unsettled, giving the pair a scale larger than themselves. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the pairing itself: no solitary figure against the land, but two generations held in one frame, the younger standing guard over the older. The effect is solemn and watchful; the stillness between the two men holds the viewer as surely as any action would.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 566,
+    "first_seen": "2026-12-01",
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 19
+    }
+  },
+  {
+    "id": "i-RSJ5xX8",
+    "title": "Down the Sights",
+    "description": "A Native American warrior aims a rifle straight toward the viewer at Fiddlers Green, South Dakota, his face in sharp focus behind the barrel and a feather in his hair. An older man with gray hair stands just behind him, softened by the mist, and the warm, hazy backdrop dissolves into nothing the eye can hold. The frame is a tight close-up, the rifle's length cutting across the image and the warrior's gaze fixed down its sights. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
+    "alt": "A Native American warrior aims a rifle straight toward the viewer, a feather in his hair, with an older man standing behind him in the mist.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/NKTHNVsL5b8FDk4wfmKRHtQzQHg759j6r5bb5LfLt/XL/_WHO1424-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/NKTHNVsL5b8FDk4wfmKRHtQzQHg759j6r5bb5LfLt/XL/_WHO1424-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/NC4rkXjX2sGpH5B3V8HB2fZZwnFSqMZp9MNmD6Vvh/L/_WHO1424-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/LL826zrMczbCzGhmXCp6cLj9P5sbXP5X9bndfLsbP/M/_WHO1424-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/LH5g4jqdfpLH9B7bwP6pR5t9tXBw5xPNmcfqKfcmB/S/_WHO1424-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/LmjZn3DKwR5bGMmrDdCV8S3HMNxVpGZdwxbMtgfvg/X2/_WHO1424-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/0/Db2fF8NkkzdWRPnR2bfKNLQ5dFqgG36jffV4h92Lw-1796237924-O/i-RSJ5xX8.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-RSJ5xX8/A",
+    "keywords": [
+      "native american",
+      "warrior",
+      "feather",
+      "rifle",
+      "aiming",
+      "outdoor",
+      "portrait",
+      "elder",
+      "close-up portrait",
+      "buckskin",
+      "prairie",
+      "South Dakota",
+      "painterly photography"
+    ],
+    "story": "The barrel does the talking now. The eye behind it does not blink. The mist holds everything else - the elder, the ground, the distance - and gives back nothing. Whatever the sights have found has not moved either.",
+    "notes": "The light is soft and diffused, the mist scattering it so that the warrior's face reads sharp against the hazy ground behind him. The composition is a tight close-up, the rifle's barrel making a strong diagonal across the frame and the warrior's eye set just above it, the elder a second, quieter presence at the left edge. The shallow depth holds only the shooter in focus; everything else falls away into warmth and haze. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the direction of the aim: no distant target, no profile shot - the rifle points out of the frame at the viewer, and the portrait makes the viewer the thing being watched. The effect is confrontational and intimate; the viewer feels found by the sights and held there, unable to look away first.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 567,
+    "first_seen": "2026-12-01",
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 20
+    }
+  },
+  {
+    "id": "i-4kjL5dN",
+    "title": "Greatings",
+    "description": "A cowboy in a black hat with a pipe in his mouth rides a brown horse on the prairie at Fiddlers Green, South Dakota, facing a Native American warrior in a feathered headdress on a white horse, the two horses standing nose to nose in the tall grass. The riders face each other across the narrow space between the horses while a dramatic cloudy sky presses down over the open land, the wide frame holding the meeting at the center of the empty expanse. Nothing has been decided between them, and the pause is the whole of the picture. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
+    "alt": "A cowboy in a black hat on a brown horse faces a Native American warrior in a feathered headdress on a white horse, the two horses nose to nose on a prairie beneath a dramatic cloudy sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/0/Kz5RR6FpQbwSvT4jCX2dXkw566NrSGj5GrfzvbSJ8/XL/_WHO1138-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/0/Kz5RR6FpQbwSvT4jCX2dXkw566NrSGj5GrfzvbSJ8/XL/_WHO1138-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/0/KG4N9ZQhkcVtzhXdwnQ7KVDFLwPGwd9QPhPFwpSQk/L/_WHO1138-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/0/Krt5qxgrK3JzWcPxGjKrWd3vB8MchJ5nDmz6Bw4MF/M/_WHO1138-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/0/LWqDsGVpZmPgLXGtFb2jvL9B2zgFRKrtxjLGQnSLJ/S/_WHO1138-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/0/NKX6GS4qTrsfsDRKm3xcPSrPFC2Bpmn5NXH8z8pR8/X2/_WHO1138-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/0/mkcdzwd27bbJgcbrZbmsk92JSfQW8tBCrm6sZTxd-1796237929-O/i-4kjL5dN.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/A",
+    "keywords": [
+      "cowboy",
+      "native american",
+      "warrior",
+      "horse",
+      "feather",
+      "headdress",
+      "hat",
+      "vest",
+      "riding",
+      "prairie",
+      "grass",
+      "sky",
+      "outdoor",
+      "landscape",
+      "white horse",
+      "brown horse",
+      "pipe",
+      "parley",
+      "South Dakota",
+      "painterly photography"
+    ],
+    "story": "Neither rider speaks first. The horses stand nose to nose in the tall grass, and the prairie holds its breath around them. The pipe smoke curls up and thins. Whatever was supposed to happen here has not happened yet - and neither man is in a hurry to make it happen.",
+    "notes": "The light is low and dramatic, the clouds breaking just enough to catch the riders and horses in a pale glow against the dark sky. The composition is a wide horizontal, the two riders placed at opposite thirds with the horses meeting at the center and the tall grass giving a low foreground, the vast sky filling the upper half. The pairing itself gives the image its balance: a brown horse against a white one, a black hat against feathers, two men facing each other across a space no wider than a handshake. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the meeting itself: no chase, no standoff, no solitary figure against the land - two riders face to face on the open prairie, the first word still unspoken. The effect is tense and watchful; the viewer stands in the grass between the two horses, held in the silence before the meeting breaks.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 568,
+    "first_seen": "2026-12-01",
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 21
+    }
+  },
+  {
+    "id": "i-ckkf2x2",
+    "title": "Two Generations",
+    "description": "A young Native American warrior with a single feather in his hair stands in the foreground at Fiddlers Green, South Dakota, a fringed buckskin shirt across his shoulders and a rifle in his hands, while behind him an elder with gray hair stands wrapped in a light blanket. The two face the camera together beneath a wide, misty sky, the younger man's steady gaze holding the frame and the elder's presence quiet behind him. The tall frame holds the pair close, the generations standing shoulder to shoulder in the pale light. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
+    "alt": "A young Native American warrior with a feather in his hair and a fringed buckskin shirt stands in front of an elder wrapped in a light blanket, beneath a wide misty sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/NBHGhs9LccCfK2t7b6QDfMxsrxChdMZ8MjFnthhRC/XL/_WHO1316-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/NBHGhs9LccCfK2t7b6QDfMxsrxChdMZ8MjFnthhRC/XL/_WHO1316-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/LjMwx6xcjpzDBJdkcJjhJB3CvwTdVR9kfqgzxkr7H/L/_WHO1316-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/LN4SCTdFFjk5Fbzqsv2CqSX5m7Js4Nz9xDqd4374W/M/_WHO1316-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/L5bFtf2Mxn5GrFHXhPSgDJC2fwjvLj2qwTwjMb65L/S/_WHO1316-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/KvCfhB77cPXqxDQk4Q9FLCsN82Q3mjjpXb9ZBbp8v/X2/_WHO1316-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/CrcMmgV9dqKm653nHFXgkjnQ5XZXTdnnJ5hzcMVzk-1796237925-O/i-ckkf2x2.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/A",
+    "keywords": [
+      "native american",
+      "warrior",
+      "rifle",
+      "buckskin",
+      "fringe",
+      "elder",
+      "sky",
+      "cloud",
+      "outdoor",
+      "portrait",
+      "feather",
+      "blanket",
+      "two generations",
+      "South Dakota",
+      "painterly photography"
+    ],
+    "story": "If the elder speaks, the warrior listens. The rifle rests in the young hands, and the blanket rests on the old shoulders. The sky behind them is wide enough for both, and the mist does not choose a side. What comes next has not shown itself. The mist holds the rest.",
+    "notes": "The light is soft and pale, the mist washing the sky into a warm haze that leaves the two figures standing out in quiet relief. The composition is a tall vertical, the young warrior filling the lower frame with the elder rising behind him, the feather and the rifle giving vertical lines that carry the eye up into the open sky. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the pairing: no lone warrior, no chase, no standoff - two generations in a single frame, the story held between them. The effect is quiet and weighty; the viewer stands close to the pair, held in the stillness of a moment that belongs to both of them.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/South-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 569,
+    "first_seen": "2026-12-01",
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 22
+    }
+  },
+  {
+    "id": "i-Ns73cwK",
+    "title": "Keeper of the Flame",
+    "description": "Two figures sit back to back on a large rock beside the water, one in a feathered headdress and the other turned toward the open landscape. Their bodies remain close while their attention moves in opposite directions, holding the moment in quiet stillness within a Native American fine art photography scene.\n\n© Wayne Heim",
+    "alt": "Back-to-back figures in traditional clothing sitting on a rock near a river, one wearing a feathered headdress and facing away toward the landscape.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Ns73cwK/0/M9Jk3CqFS4v8jWbvKbzBrcXdZWjH89ScXtg4TF67Q/XL/_WHO4968-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Ns73cwK/0/M9Jk3CqFS4v8jWbvKbzBrcXdZWjH89ScXtg4TF67Q/XL/_WHO4968-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Ns73cwK/3/M4fcPPX58ZrCnt6Q4bzNSZQ3rzq8CQTxbWgM3KXHd/L/_WHO5639-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Ns73cwK/3/LpZD42gdDrWjSsjwZxxWn4FRMJ87zMS84bdLCtBz6/M/_WHO5639-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Ns73cwK/3/LtMhKXKswfpb3DJbgjSJ4MqR3mPpt3zdV6J8GM2Nd/S/_WHO5639-Edit-S.jpg",
+    "srcOriginal": "",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Native-Americans/n-3qSRW8/i-Ns73cwK/A",
+    "keywords": [
+      "Native American fine art photography",
+      "Native American portraits",
+      "Native American photography",
+      "Indigenous experience",
+      "Native American tradition",
+      "spirit of the West",
+      "painterly Native American portraits",
+      "Western Native American gallery",
+      "Native American wall art"
+    ],
+    "story": "Burning embers... whispering stories of the people before us. Ghosts flicker-reflecting their tales in every bead and feather-pride, honor, lessons forged inside tradition. Generations gather to kindle flames, passing memory, love, and lessons. Their story comes alive. Their fire burns. Through us, the keepers of their flame.",
+    "notes": "Connection here is carried through proximity rather than interaction, allowing the relationship to exist without overt gesture. The figures share space but not direction, creating a subtle tension that invites longer viewing.\n\nThe image leans into quiet continuity-suggesting lineage and shared presence-while avoiding sentimentality. It reflects a painterly approach where stillness and separation carry equal weight.",
+    "rating": 4,
+    "galleries": [],
+    "visibility": "show",
+    "sortOrder": 570,
+    "themes": {
+      "na-narrative-color-images": 23
+    }
+  },
+  {
+    "id": "i-6NQ6hQZ",
+    "title": "High Ground Justice",
+    "description": "A figure raises a bow overhead, body turned and arm extended as light falls across painted skin, fur, and layered adornment. The background remains subdued, allowing the gesture and materials to carry the scene. Details in the headdress, face paint, and chest piece are clearly defined, holding the moment in tension and readiness. Captured within a Native American fine art photography context, the image emphasizes action held just before release.\n\n© Wayne Heim",
+    "alt": "Native American warrior with face paint raising a bow overhead, wearing traditional headdress and chest piece in a painterly scene.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-6NQ6hQZ/0/LM599HhPqKD7B5LjM2ddv6PQCpW6xpL3hLCk7VcbQ/XL/_HF27324-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-6NQ6hQZ/0/LM599HhPqKD7B5LjM2ddv6PQCpW6xpL3hLCk7VcbQ/XL/_HF27324-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-6NQ6hQZ/1/KH3H8n6nbzTq34W7FpFxX9ChJPSSX7mNNcdFhfHJ9/L/_HF27362-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-6NQ6hQZ/1/MWhmW9nnCh4V8fHzQ7Fsq7V8LVcCbNT25rkqG5DGf/M/_HF27362-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-6NQ6hQZ/1/MGtzcDRG4J5ZqsWJwLLB4qPKJ7GpssFwzHXnnvZBs/S/_HF27362-Edit-S.jpg",
+    "srcOriginal": "",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Native-Americans/n-3qSRW8/i-6NQ6hQZ/A",
+    "keywords": [
+      "Native American art prints",
+      "Native American fine art photography",
+      "Native American photography",
+      "Native American portraits",
+      "Indigenous experience",
+      "Native American heritage art",
+      "Native American tradition",
+      "painterly Native American portraits",
+      "spirit of the West"
+    ],
+    "story": "From up here it doesn't look like justice. It looks like geometry.\n\nThat's the comfort of the high ground - it converts people into angles.\n\nThe men below are about to learn what the cliffs already know: every road in this canyon was drawn by somebody who meant it.",
+    "notes": "Rather than depicting motion itself, this image holds at the threshold of it. The raised bow introduces a vertical force that directs the eye upward, while the grounded stance anchors the figure in place. This contrast creates a controlled tension, where the moment feels suspended rather than resolved. The surrounding restraint keeps attention on the figure's posture and intent, allowing the narrative to emerge through direction and readiness rather than action.",
+    "rating": 4,
+    "galleries": [],
+    "visibility": "show",
+    "sortOrder": 571,
+    "themes": {
+      "na-narrative-color-images": 24
+    },
+    "contentSource": "ai"
+  },
+  {
+    "id": "i-dzbLJ9N",
+    "title": "Trust and Discovery",
+    "description": "Two Native American women and a bearded man stand with two horses in a forest at Medora, North Dakota, one woman in a yellow fringed dress reaching up toward a horse's head while the other woman stands apart in the green light. The bearded man in a wide-brimmed hat watches from behind as the horse lowers its head to the woman's hand, the trees closing around them in a soft, painterly green. The tall frame holds the group close, the forest's leaves and branches filling the background, the reaching hand the center of the picture. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
+    "alt": "Two Native American women and a bearded man stand with two horses in a forest, one woman reaching toward a horse's head.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/NSZB8RkrqNjt5zcpHZh7WLZVHXzrpdsmpFPsfnPXp/L/_HF24509-Edit-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/LpnNBTpnsW97CLDHzhfSTjj4QFH63XtNVN9gXvp4L/M/_HF24509-Edit-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/LXf5gNVmhLpf7mXqJCBkXDR26DCZbLJkX5Z2kdwsD/S/_HF24509-Edit-S.jpg",
+    "srcX2": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/NTp9x3qMDTL9rzCHK9xwvLxwrHpRDrvKT3t9bjcdv/X2/_HF24509-Edit-X2.jpg",
+    "srcOriginal": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/CgC9zrDLHbWtKt2nFK4nD34tzwn6kT6RTnBmV8ZpC-1796236726-O/i-dzbLJ9N.jpg",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/A",
+    "keywords": [
+      "native american",
+      "woman",
+      "man",
+      "beard",
+      "cowboy hat",
+      "horse",
+      "dress",
+      "beads",
+      "necklace",
+      "reaching",
+      "forest",
+      "tree",
+      "outdoor",
+      "group",
+      "portrait",
+      "Medora",
+      "North Dakota",
+      "painterly photography"
+    ],
+    "story": "Between the trees, a hand reaches up. The horse lowers its head to meet it, the bearded man watches from behind, and the other woman stands apart in the green light. The forest does not hurry. Neither does the hand.",
+    "notes": "The light is soft and green, filtering through the trees to fall across the women's dresses and the horses' coats while the forest dissolves into a painterly wash of leaves. The composition is a tall vertical, the group placed low in the frame with the horses rising on either side and the trees filling the upper half, the reaching arm giving a diagonal that carries the eye from the woman's hand to the horse's lowered head. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the gentleness: no chase, no standoff, no open prairie - a hand reaching for a horse in the trees, the story held in the touch. The effect is quiet and tender; the viewer stands in the forest with the group, held by a touch that does not need words.",
+    "rating": 4,
+    "galleries": [
+      "Other/Photo-Shoots/North-Dakota"
+    ],
+    "visibility": "normal",
+    "sortOrder": 572,
+    "first_seen": "2026-12-01",
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-color-images": 25
+    }
+  },
+  {
+    "id": "i-jWFcDHr",
+    "title": "Breath Before Thunder",
+    "description": "A Native American figure fires a rifle, captured at the instant of release as smoke and force move outward from the barrel. The image focuses on timing, control, and the physical reality of the action within painterly Western fine art photography.\n\n© Wayne Heim",
+    "alt": "Native American man firing a rifle with visible muzzle flash and smoke, captured mid-action.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-jWFcDHr/1/KgDDgW7gkmtK9CSqSRMTTXBfrjNfWZJ8vZV7GCb5n/XL/_WHO1458-891-893-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-jWFcDHr/1/KgDDgW7gkmtK9CSqSRMTTXBfrjNfWZJ8vZV7GCb5n/XL/_WHO1458-891-893-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-jWFcDHr/2/LdbcfBNP7vSgHHNWrGckfSz39HV7dMxkBvkMwjz8M/XL/_WHO1264-894-XL.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-jWFcDHr/2/KDJKRsxLZzjwFGMLSmcV2B57NskWXhq78MvXhDjCG/L/_WHO1264-894-L.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-jWFcDHr/2/M3q4Xsqb7wrf4tKrcXnCVZmBzL3nbCmRGfrX4tskH/S/_WHO1264-894-S.jpg",
+    "srcOriginal": "",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Native-Americans/n-3qSRW8/i-jWFcDHr/A",
+    "keywords": [
+      "Native American fine art photography",
+      "Western fine art photography",
+      "Native American portraits",
+      "Indigenous photography",
+      "painterly Western photography",
+      "American West imagery",
+      "rifle marksman",
+      "historical reenactment photography",
+      "cinematic Western scene",
+      "Western wall art",
+      "Native American photography",
+      "Western Native American gallery",
+      "Native American art prints"
+    ],
+    "story": "One shot. For honor... for memory... for the right to tell our story. Dust in my throat, pulse in my ears-breathe. Heartbeat before thunder. Steady hand. Present of day fades to silence. Nothing matters but the mark. We write our chapter with this outcome.",
+    "notes": "This piece is built around a precise instant-the release itself. The subject is not posed but engaged, with attention fixed and movement resolved into a single outcome. The visual weight comes from timing and clarity rather than embellishment, allowing the viewer to read the action directly without distraction.",
+    "rating": 3,
+    "galleries": [],
+    "visibility": "show",
+    "sortOrder": 573,
+    "themes": {
+      "na-narrative-color-images": 26
+    }
+  },
+  {
+    "id": "i-h679dhn",
+    "title": "Carried Without Words",
+    "description": "A woman kneels at the water's edge, tilting a container as it fills while her hands steady it against the current. Another figure stands just behind her, partially out of focus, adding depth to the scene without drawing attention away. The shoreline, water, and figures come together in a quiet moment within a Native American fine art photography setting.\n\n© Wayne Heim",
+    "alt": "Native American woman kneeling at the water performing a quiet traditional act in a painterly fine art photograph.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-h679dhn/0/KVTLxxQwM7HdcwgDV8Kvv3xnn6QNzvfsCT3T5Spwq/XL/_WHO0338-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-h679dhn/0/KVTLxxQwM7HdcwgDV8Kvv3xnn6QNzvfsCT3T5Spwq/XL/_WHO0338-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-h679dhn/3/NLRqF6bz66jjxbMtDChwqPqjpRbScmq5BztBtR8jD/XL/_WHO0618-Edit-XL.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-h679dhn/3/NP65NCJMS2nCvWCJvrRnb3n4BSwxKtzfdJQtk6nHN/L/_WHO0618-Edit-L.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-h679dhn/3/K3HTWCKcTZPVc94wzJJbr5LJpCkvnHWZtDFrB5jh3/S/_WHO0618-Edit-S.jpg",
+    "srcOriginal": "",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Native-Americans/n-3qSRW8/i-h679dhn/A",
+    "keywords": [
+      "Native American art prints",
+      "Native American fine art photography",
+      "Native American photography",
+      "Native American Portraits",
+      "painterly Native American portraits",
+      "Indigenous experience",
+      "Native American heritage art",
+      "Native American tradition",
+      "spirit of the West"
+    ],
+    "story": "Where the water slows and the surface listens, a kneel in the quiet the hands already know.\n\nNothing is spoken.\nWhat matters has already been learned by the hands.\n\nThe river takes it without comment,\nand keeps moving.",
+    "notes": "The softened tonal range and painterly surface echo pictorialist traditions while maintaining a contemporary sensitivity to presence and dignity. The image functions less as a depiction of ritual and more as an acknowledgment of continuity - an unbroken line of knowledge carried through everyday acts. It rewards slow looking, revealing its depth through quiet attention rather than narrative instruction.",
+    "rating": 5,
+    "galleries": [],
+    "visibility": "show",
+    "sortOrder": 574,
+    "themes": {
+      "na-narrative-color-images": 27
+    },
+    "contentSource": "human"
+  },
+  {
+    "id": "i-7hD9CCh",
+    "title": "At the Water's Edge",
+    "description": "A Native American woman kneels at the edge of a river, her hand lowered into the water while she steadies a long rifle at her side. Fringed clothing, braids, and gear are visible as she leans forward, with ripples forming around her fingers. This painterly Native American photography image captures a quiet interaction with the water in an outdoor setting.\n\n© Wayne Heim",
+    "alt": "Native American woman kneeling at a river's edge with hand in the water and rifle beside her.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-7hD9CCh/0/Ng4bCdQhv8c3vf9fKxNCdDfq5P4n9MFTQsKrv4Sf4/XL/_WHO1626-886-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-7hD9CCh/0/Ng4bCdQhv8c3vf9fKxNCdDfq5P4n9MFTQsKrv4Sf4/XL/_WHO1626-886-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-7hD9CCh/3/LRQ3WDw8JFjGJQTvZBMjf3kHCPcgXgbCVCkPCpTq7/L/_WHO1676-887-888-2-L.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-7hD9CCh/3/KNmMDZ8w9t8KZsXd3stwFFWqr4bnjvrJvLz8JfTBK/M/_WHO1676-887-888-2-M.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-7hD9CCh/3/M4QtNPq297SZ2BDkg6TXF3dKP9gm5SJmszVM47hpx/S/_WHO1676-887-888-2-S.jpg",
+    "srcOriginal": "",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Native-Americans/n-3qSRW8/i-7hD9CCh/A",
+    "keywords": [
+      "Native American fine art photography",
+      "Native American portraits",
+      "Native American art prints",
+      "painterly Native American images",
+      "painterly Native American portraits",
+      "Native American tradition",
+      "Indigenous experience",
+      "Indigenous fine art",
+      "heritage and tradition in art",
+      "spirit of the West",
+      "Western Native American gallery",
+      "Native American wall art",
+      "fine art Western photography",
+      "pictorialist tradition"
+    ],
+    "story": "Slow at the water's edge, giving the river its due.\n\nNothing is taken without notice.\nThe river sets the pace, and she follows.\n\nThis is not a pause.\nIt's a conversation.",
+    "notes": "This image is grounded in observation rather than interpretation, allowing gesture and setting to carry meaning without intrusion. The figure's posture and placement emphasize attentiveness and continuity, aligning the work with pictorialist traditions that privilege presence over explanation.\n\nThe painterly surface treatment softens detail while preserving intent, encouraging the viewer to slow down and engage with the moment on its own terms. By centering respect, restraint, and relationship to place, the work appeals to collectors drawn to fine art that honors lived tradition through quiet, enduring imagery.",
+    "rating": 5,
+    "galleries": [],
+    "visibility": "show",
+    "sortOrder": 575,
+    "themes": {
+      "na-narrative-color-images": 28
+    },
+    "contentSource": "human"
+  },
+  {
+    "id": "i-rRdrQBg",
+    "title": "Above the Divide",
+    "description": "A Native American rider sits high along the ridge beneath a wide, shifting sky, horse and rider held in quiet balance against the open land. This painterly Native American fine art photography image creates Native American wall art rooted in continuity, land, movement, and the enduring spirit of the American West.\n\n© Wayne Heim",
+    "alt": "Figure in feathered headdress seated on a horse along a ridge beneath a wide, clouded sky.",
+    "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-rRdrQBg/0/LhMVZt54VBgBSfMCPgdZhC3VghscbNcSPfgjws4tp/XL/_WHO1062-Edit-Edit-XL.jpg",
+    "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-rRdrQBg/0/LhMVZt54VBgBSfMCPgdZhC3VghscbNcSPfgjws4tp/XL/_WHO1062-Edit-Edit-XL.jpg",
+    "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-rRdrQBg/0/MqDHxQCXBdDSp2c2SV5W2rBv6gg5n3bFR5QvrWTRk/XL/_WHO1570-Pano-Edit-Edit-XL.jpg",
+    "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-rRdrQBg/0/NWrcRpzXrbMcgcmP48CHjZh7PHDj3RZPh3rTtNqkK/L/_WHO1570-Pano-Edit-Edit-L.jpg",
+    "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-rRdrQBg/0/M4ncFnR4RL5jvDPc9HFCZZZTZJ5hNhscXSpfTWPst/S/_WHO1570-Pano-Edit-Edit-S.jpg",
+    "srcOriginal": "",
+    "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Native-Americans/n-3qSRW8/i-rRdrQBg/A",
+    "keywords": [
+      "Native American fine art photography",
+      "Native American portraits",
+      "Native American rider",
+      "painterly Native American images",
+      "western fine art photography",
+      "frontier landscape",
+      "horseback rider",
+      "Native American tradition",
+      "high country western",
+      "cinematic western photography",
+      "Native American photography"
+    ],
+    "story": "Bathing in the morning light, stormy distance lingers. We have been this way before but THIS, this is different. There. That, that there is our future. That is where we need to be. That is where the winds will take us. As grand as this vista... this is the journey we must make. There we make our stand. There we will let our voice be heard. That is where we make our story.",
+    "notes": "The image is structured around elevation and isolation, placing the rider in a position that separates foreground from distant land while maintaining a strong vertical presence. The horizon line sits low, allowing sky and atmosphere to carry visual weight, a compositional approach seen in Western painting traditions where land and figure share narrative responsibility. The stillness of the horse contrasts with the movement implied in the clouds, creating tension without overt action. The painterly handling softens transitions while preserving clarity in the subject, allowing the work to balance scale, presence, and restraint.",
+    "rating": 4,
+    "galleries": [],
+    "visibility": "show",
+    "sortOrder": 576,
+    "themes": {
+      "na-narrative-color-images": 29
+    }
   }
 ];

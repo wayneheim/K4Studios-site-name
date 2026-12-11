@@ -1020,10 +1020,12 @@ const jsonLdScripts = [
           if (!/\/all\/?$/i.test(destination.pathname)) return false;
 
           var current = new URL(window.location.href);
+          // Same-page links (including an already selected collection icon)
+          // may only scroll or do nothing. They never fire pageshow to clear
+          // a navigation overlay, even when the hash is already identical.
           var sameDocument =
             current.pathname === destination.pathname &&
-            current.search === destination.search &&
-            current.hash !== destination.hash;
+            current.search === destination.search;
           if (sameDocument) return false;
 
           return true;
@@ -1041,14 +1043,7 @@ const jsonLdScripts = [
           if (!shouldShowCollectionLoader(anchor)) return;
 
           showCollectionLoader();
-          event.preventDefault();
-
-          window.requestAnimationFrame(function () {
-            window.setTimeout(function () {
-              window.location.href = anchor.href;
-            }, 60);
-          });
-        }, true);
+        });
 
         window.addEventListener('pageshow', function () {
           overlay.classList.remove('is-active');

@@ -1,0 +1,1796 @@
+{
+  "checkedAt": "2026-12-11T01:41:23.811Z",
+  "deployId": "6b1b524988294e1b8a5bd415",
+  "publishedAt": "2026-12-11T01:33:39.156Z",
+  "scope": "Every gallery landing zone importing Landing-Header.jsx; desktop and mobile, public URL and published release",
+  "rows": [
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits",
+      "blue": true,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits",
+          "cache": "HIT",
+          "age": "3439",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(73, 62, 58)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(233, 233, 233)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(73, 62, 58)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(233, 233, 233)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+      "blue": true,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+          "cache": "HIT",
+          "age": "16908",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(73, 62, 58)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(233, 233, 233)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(73, 62, 58)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(233, 233, 233)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Fine-Art-Photography",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Fine-Art-Photography",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography",
+          "cache": "MISS",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": true,
+      "publicProtected": true,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Fine-Art-Photography/Architecture",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Fine-Art-Photography/Architecture",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Architecture",
+          "cache": "MISS",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": true,
+      "publicProtected": true,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Fine-Art-Photography/Landscapes",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Fine-Art-Photography/Landscapes",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes",
+          "cache": "HIT",
+          "age": "2471",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Fine-Art-Photography/Landscapes/By-Location",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location",
+          "cache": "HIT",
+          "age": "5088",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Fine-Art-Photography/Landscapes/By-Location/International",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Location/International",
+          "cache": "HIT",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Fine-Art-Photography/Landscapes/By-Theme",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Fine-Art-Photography/Landscapes/By-Theme",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Landscapes/By-Theme",
+          "cache": "MISS",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": true,
+      "publicProtected": true,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Fine-Art-Photography/Miscellaneous",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Fine-Art-Photography/Miscellaneous",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Miscellaneous",
+          "cache": "HIT",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Fine-Art-Photography/Portraits",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Fine-Art-Photography/Portraits",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits",
+          "cache": "HIT",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Fine-Art-Photography/Portraits/Portraits",
+      "blue": true,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Fine-Art-Photography/Portraits/Portraits",
+          "cache": null,
+          "age": "2",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Portraits/Portraits",
+          "cache": "MISS",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": true,
+      "publicProtected": true,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Fine-Art-Photography/Transportation",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Fine-Art-Photography/Transportation",
+          "cache": null,
+          "age": "2",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Fine-Art-Photography/Transportation",
+          "cache": "HIT",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography",
+          "cache": null,
+          "age": "2",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography",
+          "cache": "HIT",
+          "age": "25945",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 403,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+          "cache": null,
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+          "cache": "HIT",
+          "age": "3674",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": false
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits",
+      "blue": true,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits",
+          "cache": null,
+          "age": "2",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits",
+          "cache": "HIT",
+          "age": "3666",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits",
+      "blue": true,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits",
+          "cache": "HIT",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+      "blue": true,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+          "cache": "HIT",
+          "age": "187",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": true,
+      "publicProtected": true,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+      "blue": true,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+          "cache": "HIT",
+          "age": "20520",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII",
+      "blue": true,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII",
+          "cache": "MISS",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": true,
+      "publicProtected": true,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines",
+      "blue": true,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines",
+          "cache": "MISS",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": true,
+      "publicProtected": true,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits",
+      "blue": true,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits",
+          "cache": "MISS",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": true,
+      "publicProtected": true,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War",
+      "blue": true,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War",
+          "cache": null,
+          "age": "3",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War",
+          "cache": "HIT",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(128, 143, 158)",
+              "bottom": "rgb(128, 143, 158)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(192, 207, 230) 0px, rgb(192, 207, 230) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Landscapes",
+          "cache": null,
+          "age": "2",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes",
+          "cache": "HIT",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location",
+          "cache": "MISS",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": true,
+      "publicProtected": true,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme",
+          "cache": "MISS",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": true,
+      "publicProtected": true,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Miscellaneous",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous",
+          "cache": "HIT",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    },
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Transportation",
+      "blue": false,
+      "checks": [
+        {
+          "kind": "published",
+          "status": 200,
+          "url": "https://6b1b524988294e1b8a5bd415--k4studios.netlify.app/Galleries/Painterly-Fine-Art-Photography/Transportation",
+          "cache": null,
+          "age": "0",
+          "versions": [
+            {
+              "width": 1280,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": true,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(44, 44, 44)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        },
+        {
+          "kind": "public",
+          "status": 200,
+          "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Transportation",
+          "cache": "HIT",
+          "age": null,
+          "versions": [
+            {
+              "width": 1280,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            },
+            {
+              "width": 390,
+              "protected": false,
+              "background": "rgb(255, 255, 255)",
+              "top": "rgb(122, 102, 94)",
+              "bottom": "rgb(122, 102, 94)",
+              "breadcrumb": "rgb(59, 52, 46)",
+              "stripes": "repeating-linear-gradient(rgb(180, 168, 162) 0px, rgb(180, 168, 162) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, 0) 6px)"
+            }
+          ]
+        }
+      ],
+      "publishedCorrect": true,
+      "publicMatches": false,
+      "publicProtected": false,
+      "publishedHttpOk": true
+    }
+  ],
+  "summary": {
+    "checked": 27,
+    "publishedIncorrect": [],
+    "publicVisualMismatch": [
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+      "/Galleries/Fine-Art-Photography/Landscapes",
+      "/Galleries/Fine-Art-Photography/Landscapes/By-Location",
+      "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International",
+      "/Galleries/Fine-Art-Photography/Miscellaneous",
+      "/Galleries/Fine-Art-Photography/Portraits",
+      "/Galleries/Fine-Art-Photography/Transportation",
+      "/Galleries/Painterly-Fine-Art-Photography",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War",
+      "/Galleries/Painterly-Fine-Art-Photography/Landscapes",
+      "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous",
+      "/Galleries/Painterly-Fine-Art-Photography/Transportation"
+    ],
+    "publicOldHeader": [
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+      "/Galleries/Fine-Art-Photography/Landscapes",
+      "/Galleries/Fine-Art-Photography/Landscapes/By-Location",
+      "/Galleries/Fine-Art-Photography/Landscapes/By-Location/International",
+      "/Galleries/Fine-Art-Photography/Miscellaneous",
+      "/Galleries/Fine-Art-Photography/Portraits",
+      "/Galleries/Fine-Art-Photography/Transportation",
+      "/Galleries/Painterly-Fine-Art-Photography",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War",
+      "/Galleries/Painterly-Fine-Art-Photography/Landscapes",
+      "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous",
+      "/Galleries/Painterly-Fine-Art-Photography/Transportation"
+    ],
+    "publishedNon200": [
+      {
+        "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+        "status": 403
+      }
+    ],
+    "darkPublicHeaders": [
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives"
+    ]
+  },
+  "cachePurge": {
+    "completed": false,
+    "reason": "Existing saved login lacks Cloudflare HTML purge permission; no credential workaround attempted.",
+    "files": [
+      "docs/gallery-landing-header-purge-batch-1-2026-12-10.txt",
+      "docs/gallery-landing-header-purge-batch-2-2026-12-10.txt"
+    ]
+  }
+}

@@ -56,7 +56,6 @@ export const entranceData = {
     <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans"
       style="color: inherit; text-decoration: none; cursor: pointer; pointer-events: auto; position: relative; z-index: 9999; transition: color 0.2s ease;"
       onmouseover="this.style.color='#4aa8ff'"
-      onmouseout="this.style.color='inherit'">Native Americans</a> |
-    Black &amp; White
+      onmouseout="this.style.color='inherit'" title="Native Americans" aria-label="Native Americans">Native A.</a> | Portraits — B/W
   `,
 };

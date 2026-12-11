@@ -4,8 +4,9 @@
  * This script walks the gallery structure defined in siteNav.ts, reads all
  * .mjs gallery files, and generates a static JSON file with image pools.
  * 
- * The pools are organized by category and use round-robin selection from
- * sub-galleries to ensure diversity.
+ * The pools sample public 4- and 5-star images without preferring gallery order.
+ * Keep at most 500 entries, including up to 100 Western images. HomeCarousel
+ * makes a fresh random selection from these lists in the browser on each visit.
  * 
  * Usage: node scripts/generate-carousel-pools.cjs
  * Output: public/carouselPools.json
@@ -14,6 +15,18 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+
+const WESTERN_POOL_LIMIT = 100;
+const OTHER_POOL_LIMIT = 50;
+
+function sampleImages(images, limit) {
+  const shuffled = [...images];
+  for (let index = shuffled.length - 1; index > 0; index--) {
+    const other = Math.floor(Math.random() * (index + 1));
+    [shuffled[index], shuffled[other]] = [shuffled[other], shuffled[index]];
+  }
+  return shuffled.slice(0, limit);
+}
 
 // Hero image IDs that are always available (pre-optimized .webp versions)
 const HERO_IDS = ['i-ncFcHDM', 'i-KtmPcCf', 'i-rqk5Kdk'];
@@ -40,8 +53,6 @@ const WESTERN_HREF_PRIORITY = [
   '/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans'
 ];
 
-// Max images per pool (to keep JSON file size reasonable)
-const MAX_IMAGES_PER_POOL = 20;
 const imageIdMapPath = path.join(__dirname, '..', 'public', 'imageIdMap.json');
 const imageIdMap = fs.existsSync(imageIdMapPath)
   ? JSON.parse(fs.readFileSync(imageIdMapPath, 'utf-8'))
@@ -149,16 +160,10 @@ function readGalleryMjs(filePath) {
  * Convert gallery href to file path (like getSideImages does)
  */
 function hrefToFilePath(href) {
-  // /Galleries/... -> src/data/Galleries/....mjs
-  return path.join(__dirname, '..', 'src', 'data', href + '.mjs');
-}
-
-/**
- * Generate proxy URL for an image
- * Uses /img/{id}/{size} pattern to hide SmugMug origin
- */
-function getProxyUrl(imageId, size) {
-  return `/img/${imageId}/${size}`;
+  const direct = path.join(__dirname, '..', 'src', 'data', href + '.mjs');
+  if (fs.existsSync(direct)) return direct;
+  // Theme galleries keep their dataset inside a folder of the same name.
+  return path.join(__dirname, '..', 'src', 'data', href, path.posix.basename(href) + '.mjs');
 }
 
 function isWesternGalleryHref(href) {
@@ -205,76 +210,35 @@ function normalizeImage(img, galleryHref) {
     id: img.id,
     title: img.title || '',
     galleryPath: resolvedGalleryHref,
-    // All src fields now use proxy URLs
-    src: getProxyUrl(img.id, 's'),
-    srcS: getProxyUrl(img.id, 's'),
-    srcM: getProxyUrl(img.id, 'm'),
-    srcL: getProxyUrl(img.id, 'l'),
+    // HomeCarousel derives its display URLs from id, title and galleryPath.
+    // Preserve the authored text used in alt attributes and ImageObject captions.
     alt: img.alt || img.title || '',
     description: img.description || '',
     width: img.width || 0,
     height: img.height || 0,
-    rating: img.rating || 0,
+    rating: Number(img.rating) || 0,
     href: `${resolvedGalleryHref}/${img.id}`
   };
 }
 
 /**
- * Build a pool from gallery sources using round-robin selection
+ * Gather all eligible candidates before sampling, so late-gallery images and
+ * 4-star images have the same chance as early-gallery images and 5-star images.
  */
-function buildPoolRoundRobin(sources, maxImages, excludeIds = new Set()) {
+function buildPool(sources, excludeIds = new Set()) {
   const pool = [];
+  const usedIds = new Set(excludeIds);
   
   // Filter out Archive galleries - they shouldn't appear in carousels
   const filteredSources = sources.filter(source => !source.href.startsWith('/Other/Archive'));
   
-  // Load all galleries
-  const galleries = filteredSources.map(source => {
+  for (const source of filteredSources) {
     const filePath = hrefToFilePath(source.href);
-    const images = readGalleryMjs(filePath)
-      .filter(img => 
-        isPublicVisibleImage(img) &&
-        !excludeIds.has(img.id)
-      )
-      .sort((a, b) => (b.rating || 0) - (a.rating || 0)); // Higher ratings first
-    
-    return { href: source.href, label: source.label, images, index: 0 };
-  }).filter(g => g.images.length > 0);
-  
-  if (galleries.length === 0) return pool;
-  
-  console.log(`    Found ${galleries.length} galleries with images`);
-  
-  // Round-robin: pull 1 from each gallery, repeat
-  let galleryIdx = 0;
-  let rounds = 0;
-  const usedIds = new Set(excludeIds);
-  
-  while (pool.length < maxImages) {
-    const gallery = galleries[galleryIdx];
-    
-    // Find next unused image from this gallery
-    while (gallery.index < gallery.images.length) {
-      const img = gallery.images[gallery.index];
-      gallery.index++;
-      
-      if (!usedIds.has(img.id)) {
-        usedIds.add(img.id);
-        pool.push(normalizeImage(img, gallery.href));
-        break;
-      }
+    for (const img of readGalleryMjs(filePath)) {
+      if (!isPublicVisibleImage(img) || ![4, 5].includes(Number(img.rating)) || usedIds.has(img.id)) continue;
+      usedIds.add(img.id);
+      pool.push(normalizeImage(img, source.href));
     }
-    
-    // Move to next gallery
-    galleryIdx = (galleryIdx + 1) % galleries.length;
-    
-    // Check if we've completed a full round
-    if (galleryIdx === 0) {
-      rounds++;
-      if (galleries.every(g => g.index >= g.images.length)) break;
-    }
-    
-    if (rounds > 10) break;
   }
   
   return pool;
@@ -332,12 +296,14 @@ function main() {
     const sources = findGallerySourcesByCollection(siteNav, collectionPaths);
     console.log(`  Found ${sources.length} gallery-source entries`);
     
-    pools[poolName] = buildPoolRoundRobin(sources, MAX_IMAGES_PER_POOL, usedIds);
+    const candidates = buildPool(sources, usedIds);
+    const limit = poolName === 'westernCowboy' ? WESTERN_POOL_LIMIT : OTHER_POOL_LIMIT;
+    pools[poolName] = sampleImages(candidates, limit);
     
     // Mark used IDs so other pools don't duplicate
     pools[poolName].forEach(img => usedIds.add(img.id));
     
-    console.log(`  → ${pools[poolName].length} images in pool\n`);
+    console.log(`  → ${pools[poolName].length} sampled from ${candidates.length} eligible images\n`);
   }
   
   // Add hero metadata
@@ -350,7 +316,8 @@ function main() {
   
   // Write to public folder
   const outputPath = path.join(__dirname, '..', 'public', 'carouselPools.json');
-  fs.writeFileSync(outputPath, JSON.stringify(output, null, 2));
+  // Compact JSON saves transfer/parse bytes without shortening authored text.
+  fs.writeFileSync(outputPath, JSON.stringify(output) + '\n');
   
   console.log(`✅ Generated ${outputPath}`);
   

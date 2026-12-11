@@ -1,13 +1,12 @@
-// These public gallery modules load only when a theme explicitly includes them.
-const loaders = {
-  'src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs':
-    () => import('../Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs'),
-  'src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs':
-    () => import('../Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs'),
-};
+import { getThemeSourceDatasets } from '../../utils/themeModel.mjs';
+// Static gallery chunks are imported on selection; no public function/API calls.
+const modules = import.meta.glob('../Galleries/**/*.mjs');
+const otherModules = import.meta.glob(['../Other/**/*.mjs', '!../Other/Photo-Shoots/**']);
+const loaders = Object.fromEntries(Object.entries({...modules, ...otherModules})
+  .map(([path, loader]) => ['src/data/' + path.replace(/^\.\.\//, ''), loader]));
 
 export function loadAdditionalThemeGalleries(theme) {
-  return Promise.all((theme.additionalDatasets || []).map(async dataset => {
+  return Promise.all(getThemeSourceDatasets(theme).slice(1).map(async dataset => {
     if (!loaders[dataset]) throw new Error(`No public theme gallery loader for ${dataset}`);
     const { galleryData } = await loaders[dataset]();
     if (!Array.isArray(galleryData)) throw new Error(`Missing theme gallery data for ${dataset}`);

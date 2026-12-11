@@ -16,7 +16,9 @@ import {
 import { shouldPersistAnalyticsEvent } from "../shared/analytics-write-gate.js";
 import { handleOrderTrackerRequest } from "./orders/route.js";
 import { handleImageManagerRequest } from "./images/route.js";
+import { syncNativeWaf } from "../images/native-waf-sync.js";
 import { notifyLoggedCheckoutError, handleCheckoutAlertsAdmin } from "./checkout-alerts.js";
+import { normalizeCollectionControl, encodeCollectionControl } from "../../../src/utils/collectionControlEvent.mjs";
 
 var __defProp = Object.defineProperty;
 var __name = (target, value) => __defProp(target, "name", { value, configurable: true });
@@ -8846,6 +8848,7 @@ function isLevel4BlockCandidate({
 __name(isLevel4BlockCandidate, "isLevel4BlockCandidate");
 __name2(isLevel4BlockCandidate, "isLevel4BlockCandidate");
 const CANONICAL_TRACKED_EVENTS = /* @__PURE__ */ new Set([
+  "collection_control",
   "zone_h1_click",
   "xl_zoom",
   "browse_all_click",
@@ -9748,6 +9751,7 @@ async function handleTrackRequest(request, env, ctx) {
       page_instance_id = null,
       engaged_ms = null,
       engagement_meta = null,
+      collection_control = null,
       page_path = null,
       trigger = null,
       event_ts_ms = null,
@@ -9756,6 +9760,14 @@ async function handleTrackRequest(request, env, ctx) {
       // Event sequence within session
     } = body;
     const normalizedPagePath = typeof page_path === "string" && page_path ? page_path.startsWith("/") ? page_path : "/" + page_path : null;
+    const normalizedCollectionControl = event === 'collection_control' ? normalizeCollectionControl(collection_control) : null;
+    if (event === 'collection_control' && (!normalizedCollectionControl
+      || normalizedCollectionControl.eventTsMs <= 0 || normalizedCollectionControl.eventOrder <= 0
+      || normalizedCollectionControl.eventTsMs !== event_ts_ms || normalizedCollectionControl.eventOrder !== event_order
+      || !/^\/(?:Galleries|Other)\/[a-z0-9/-]+\/all(?:\/themes\/[a-z0-9_-]+)?$/i.test(normalizedPagePath || ''))) {
+      return new Response(JSON.stringify({ok:false,error:'Invalid collection control event'}), {status:400,
+        headers:applyNoStore(applyCors(new Headers({'Content-Type':'application/json'}),request,'POST'))});
+    }
     const normalizedPageKey = normalizePageKey(page_key) || resolvePilotPageKey(normalizedPagePath);
     const normalizedEntryReferrer = normalizeOptionalText(entry_referrer || clientReferrer, 2048);
     const normalizedDocumentReferrer = normalizeOptionalText(document_referrer, 2048);
@@ -9844,6 +9856,7 @@ async function handleTrackRequest(request, env, ctx) {
     const storedEventType = event === "zoom_open" || event === "zoom" ? "xl_zoom" : event;
     const normalizedTrigger = normalizeOptionalText(trigger, 128);
     let resolvedSourceLayer = typeof source_layer === "string" && source_layer ? source_layer : null;
+    if (normalizedCollectionControl) resolvedSourceLayer = `collection_control_${normalizedCollectionControl.action}_v1`;
     if (storedEventType === "order_clicked") {
       resolvedSourceLayer = ({
         zoom_pricing_summary: "pricing_zoom_summary_v1",
@@ -9854,7 +9867,9 @@ async function handleTrackRequest(request, env, ctx) {
         : resolvedSourceLayer);
     }
     let targetId = null;
-    if (storedEventType === "page_view") {
+    if (storedEventType === "collection_control") {
+      targetId = encodeCollectionControl(normalizedCollectionControl);
+    } else if (storedEventType === "page_view") {
       targetId = normalizedPagePath;
     } else if (storedEventType === "chapter_view") {
       targetId = image_id || inferImageIdFromPath(normalizedPagePath);
@@ -10333,6 +10348,7 @@ async function handleBlockIP(request, env) {
       WHERE ip_hash = ?
     `
     ).bind(normalizedIpHash).run();
+    await syncNativeWaf(env,{enabled:enabled&&blockEnabled});
     return new Response(JSON.stringify({ success: true, ip_hash: normalizedIpHash }), {
       status: 200,
       headers: { "Content-Type": "application/json" }
@@ -10444,6 +10460,7 @@ async function handleBulkBlockIP(request, env) {
       ).bind(ip_hash).run();
       blocked++;
     }
+    await syncNativeWaf(env,{enabled:enabled&&blockEnabled});
     return new Response(JSON.stringify({ success: true, blocked, skipped_trusted: skippedTrusted, skipped_protected: skippedProtected }), {
       status: 200,
       headers: { "Content-Type": "application/json" }
@@ -10488,6 +10505,7 @@ async function handleUnblockIP(request, env) {
       WHERE ip_hash = ?
     `
     ).bind(ip_hash).run();
+    await syncNativeWaf(env,{enabled:enabled&&blockEnabled});
     return new Response(JSON.stringify({ success: true, ip_hash }), {
       status: 200,
       headers: { "Content-Type": "application/json" }
@@ -10561,6 +10579,7 @@ async function handleToggleBotIntelligence(request, env) {
       getBotBlockEnabled(env),
       getBotFrictionEnabled(env)
     ]);
+    await syncNativeWaf(env,{enabled:botIntelEnabled&&botBlockEnabled});
     return new Response(JSON.stringify({
       success: true,
       flag,

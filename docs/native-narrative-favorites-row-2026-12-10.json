@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-10",
+  "status": "passed",
+  "layout": "Normal responsive row; one Favorites button and remaining cells blank, noninteractive, aria-hidden.",
+  "checks": [
+    {
+      "tone": "Color",
+      "width": 1440,
+      "columns": 6,
+      "buttons": 1,
+      "blankCells": 5,
+      "buttonWidth": 168,
+      "rowWidth": 1048
+    },
+    {
+      "tone": "Color",
+      "width": 900,
+      "columns": 4,
+      "buttons": 1,
+      "blankCells": 3,
+      "buttonWidth": 198,
+      "rowWidth": 816
+    },
+    {
+      "tone": "Color",
+      "width": 390,
+      "columns": 2,
+      "buttons": 1,
+      "blankCells": 1,
+      "buttonWidth": 161,
+      "rowWidth": 330
+    },
+    {
+      "tone": "Black-White",
+      "width": 1440,
+      "columns": 6,
+      "buttons": 1,
+      "blankCells": 5,
+      "buttonWidth": 168,
+      "rowWidth": 1048
+    },
+    {
+      "tone": "Black-White",
+      "width": 900,
+      "columns": 4,
+      "buttons": 1,
+      "blankCells": 3,
+      "buttonWidth": 198,
+      "rowWidth": 816
+    },
+    {
+      "tone": "Black-White",
+      "width": 390,
+      "columns": 2,
+      "buttons": 1,
+      "blankCells": 1,
+      "buttonWidth": 161,
+      "rowWidth": 330
+    }
+  ],
+  "favoritesAndClearAll": true,
+  "productionDeployed": false
+}

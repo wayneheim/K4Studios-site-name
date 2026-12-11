@@ -1,0 +1,39 @@
+---
+import GalleryShellCore from '@/components/GalleryShellCore.astro';
+import ChapterGalleryDirect from '@/components/ChapterGalleryDirect.jsx';
+import ChapterViewer from '@/components/Chapter-NativeAmericanNarrativesColor.jsx';
+import { galleryData as allImages } from '@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs';
+import { landingWestern as landingData } from '@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/landingstones.ts';
+import { buildDirectImagePayload } from '@/utils/buildDirectImagePayload.js';
+
+const GALLERY_PATH = '/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color';
+const FALLBACK_DESCRIPTION = 'Explore color Native American narrative art by Wayne Heim.';
+
+const { breadcrumb, entranceData, initialImageId } = Astro.props;
+const isDirectImagePage = Boolean(initialImageId && initialImageId !== 'i-k4studios');
+const directImagePayload = isDirectImagePage
+  ? buildDirectImagePayload({ allImages, initialImageId, galleryPath: GALLERY_PATH })
+  : null;
+---
+
+<GalleryShellCore
+  allImages={allImages}
+  landingData={landingData}
+  galleryPath={GALLERY_PATH}
+  baseFallbackDescription={FALLBACK_DESCRIPTION}
+  breadcrumb={breadcrumb}
+  entranceData={entranceData}
+  initialImageId={initialImageId}
+>
+  {directImagePayload ? (
+    <ChapterGalleryDirect
+      slot="chapter-viewer"
+      client:load
+      initialImageId={initialImageId}
+      directImagePayload={directImagePayload}
+      galleryPath={GALLERY_PATH}
+    />
+  ) : (
+    <ChapterViewer slot="chapter-viewer" client:load initialImageId={initialImageId} />
+  )}
+</GalleryShellCore>

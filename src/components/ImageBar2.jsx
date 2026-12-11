@@ -2,7 +2,6 @@ import { useEffect, useRef, useState, useCallback } from "react";
 import "../styles/ImageBar2.css";
 import { buildContextualAlt, getPageContext } from "../utils/buildContextualAlt";
 import { getSemanticImageSrcset, getSemanticImageUrl } from "@/utils/imageProxy.js";
-import { warmImage } from "../utils/warmImage";
 
 /**
  * Carousel image sizing:
@@ -152,16 +151,6 @@ export default function ImageBar2({ slides = [], pageContext: propPageContext = 
       setDuplicated(true);
     }
   }, [finalSlides, duplicated]);
-
-  // Warm all carousel images immediately for faster loading
-  useEffect(() => {
-    if (!finalSlides.length) return;
-    
-    // Warm all images at once - curtain wipe buys time
-    finalSlides.forEach(slide => {
-      if (slide.id) warmImage(slide.id, 'm');
-    });
-  }, [finalSlides]);
 
   if (!finalSlides.length || !duplicated) return null;
 

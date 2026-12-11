@@ -34,7 +34,7 @@ export default function LandingHeader({ breadcrumb }) {
   return (
     <div
       role="banner"
-      className={`landing-header${animateStripes ? " desktop-animate" : ""}`}
+      className={`landing-header landing-zone-header${animateStripes ? " desktop-animate" : ""}`}
       style={{ position: "relative", zIndex: 100 }}
     >
       <div

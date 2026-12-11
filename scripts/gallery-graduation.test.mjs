@@ -171,3 +171,43 @@ test('a failed review save restores the gallery and removes the uncommitted grad
   const result=await f.call();assert.equal(result.statusCode,500);
   assert.equal(f.read(target),original);assert.equal(f.read(reviewFile),reviews);assert.equal(f.exists(f.tracking),false);
 });
+
+const pendingFile='src/data/image-import-pending.json';
+test('curated imports log ImageKeys durably, including reuse in a second gallery; duplicate clicks add no event',async t=>{
+  const f=fixture(t);
+  assert.equal((await f.call()).data.imageImports,1);
+  let pending=JSON.parse(f.read(pendingFile));
+  assert.equal(pending.entries.length,1);assert.equal(pending.entries[0].imageId,a.id);
+  assert.equal(pending.entries[0].destination,'/'+target);
+  const event=pending.entries[0].eventId;
+  assert.equal((await f.call()).data.imageImports,0);
+  assert.equal(JSON.parse(f.read(pendingFile)).entries.length,1);
+  await f.call({toDatasetPath:secondTarget});
+  pending=JSON.parse(f.read(pendingFile));assert.equal(pending.entries.length,2);
+  assert.notEqual(pending.entries[1].eventId,event);assert.equal(pending.entries[1].imageId,a.id);
+});
+test('a failed pending-log save rolls back the gallery and never creates graduation dates',async t=>{
+  const f=fixture(t,{io:()=>({...fsp,async rename(from,to){if(to.endsWith('image-import-pending.json'))throw Object.assign(Error('fixture failure'),{code:'EIO'});return fsp.rename(from,to);}})});
+  const original=f.read(target),result=await f.call();
+  assert.equal(result.statusCode,500);assert.equal(f.read(target),original);
+  assert.equal(f.exists(f.tracking),false);assert.equal(f.exists(pendingFile),false);
+  assert.equal(f.exists(pendingFile+'.lock'),false);
+});
+test('a later metadata failure also rolls back the pending log without erasing prior imports',async t=>{
+  const f=fixture(t,{io:()=>({...fsp,async rename(from,to){if(to.endsWith('.graduated.json'))throw Object.assign(Error('fixture failure'),{code:'EIO'});return fsp.rename(from,to);}})});
+  const previous='{"version":1,"entries":[]}\n';f.write(pendingFile,previous);
+  const original=f.read(target),result=await f.call();
+  assert.equal(result.statusCode,500);assert.equal(f.read(target),original);assert.equal(f.read(pendingFile),previous);
+});
+test('source-only and Expedition destinations never enter the R2 import log',async t=>{
+  const f=fixture(t),other='src/data/Other/Photo-Shoots/Test/Other.mjs',expedition='src/data/Other/Expeditions/Test.mjs';
+  f.write(other,content([ghost]));f.write(expedition,content([ghost]));
+  assert.equal((await f.call({toDatasetPath:other})).statusCode,200);
+  assert.equal((await f.call({toDatasetPath:expedition})).statusCode,200);
+  assert.equal(f.exists(pendingFile),false);
+});
+test('a malformed pending log or another import-state writer prevents an unlogged gallery import',async t=>{
+  const f=fixture(t),original=f.read(target);
+  f.write(pendingFile,'{broken');assert.equal((await f.call()).statusCode,500);assert.equal(f.read(target),original);
+  f.write(pendingFile+'.lock','');assert.equal((await f.call()).statusCode,409);assert.equal(f.read(target),original);
+});

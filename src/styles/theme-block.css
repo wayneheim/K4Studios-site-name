@@ -1,0 +1,35 @@
+.theme-block-wrapper {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+.theme-block-box {
+  width: 100%;
+  max-width: 280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.theme-list-container::-webkit-scrollbar {
+  width: 5px;
+}
+.theme-list-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+.theme-list-container::-webkit-scrollbar-thumb {
+  background-color: #c4b8a8;
+  border-radius: 3px;
+}
+@media (min-width: 768px) {
+  .theme-block-wrapper {
+    margin-top: 0;
+    margin-left: 0;
+    display: flex;
+    justify-content: center;
+  }
+  .theme-block-box {
+    width: 200px;
+    max-width: 200px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

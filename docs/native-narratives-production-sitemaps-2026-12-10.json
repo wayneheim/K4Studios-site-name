@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2026-12-11T01:37:45.208Z",
+  "deployId": "6b1b524988294e1b8a5bd415",
+  "status": "passed",
+  "queryParametersUsedToVerifyFreshPublication": true,
+  "sitemapsChecked": 26,
+  "rows": [
+    {
+      "file": "blog-sitemap.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-architecture.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-civilwar.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-cowboy.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-engrained.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-index.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-landscapes-painterly.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-landscapes-traditional.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-miscellaneous.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-painterly-misc.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-portraits.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-roaring20s.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-transportation.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-wild-west-cowboy-portraits-black-white.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-wild-west-cowboy-portraits-color.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-wild-west-native-american-narratives-black-white.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-wild-west-native-american-narratives-color.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-wild-west-native-americans-black-white.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-wild-west-native-americans-color.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-wild-west-western-narratives-black-white.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-wild-west-western-narratives-color.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-wild-west.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "image-sitemap-wwii.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "product-sitemap.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "sitemap-index.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    },
+    {
+      "file": "sitemap.xml",
+      "status": 200,
+      "exactBuildMatch": true
+    }
+  ],
+  "ordinaryCachedSitemapsRequireOwnerPurge": true
+}

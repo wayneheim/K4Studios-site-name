@@ -2,6 +2,18 @@
    CLS Prevention - Reserve space for client:only components
    ======================================== */
 
+@media (min-width: 768px) {
+  .chapter-gallery-frame[data-chapter-aligned] {
+    align-items: flex-start;
+  }
+  .chapter-gallery-frame[data-chapter-aligned] > :first-child {
+    margin-top: var(--chapter-image-top, 0px);
+  }
+  .chapter-gallery-frame[data-chapter-aligned] > :nth-child(2) {
+    margin-top: var(--chapter-story-top, 0px);
+  }
+}
+
 /* StorySlider: Hide skeleton when React component loads */
 .story-slider-wrapper:has(.story-slider-container) .story-slider-skeleton {
   display: none;

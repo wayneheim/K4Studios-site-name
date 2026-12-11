@@ -1,0 +1,142 @@
+{
+  "checkedAt": "2026-12-09T20:30:33.125Z",
+  "source": "Read-only sampled Cloudflare D1 statement metrics; literals removed from query shapes",
+  "operations": [
+    {
+      "hourUTC": "2026-12-05T05:00:00Z",
+      "executions": 1,
+      "rowsRead": 10001,
+      "rowsWritten": 10000,
+      "fingerprint": "609af2327002b864",
+      "queryShape": "DELETE FROM image_proxy_fetch_log WHERE id >= <number> AND id <= <number> AND created_at < '<literal>';"
+    },
+    {
+      "hourUTC": "2026-12-05T05:00:00Z",
+      "executions": 1,
+      "rowsRead": 10001,
+      "rowsWritten": 10000,
+      "fingerprint": "996dc6f8824e5730",
+      "queryShape": "DELETE FROM image_proxy_fetch_log WHERE id >= <number> AND id <= <number> AND created_at < '<literal>';"
+    },
+    {
+      "hourUTC": "2026-12-05T05:00:00Z",
+      "executions": 1,
+      "rowsRead": 10001,
+      "rowsWritten": 10000,
+      "fingerprint": "b78ea5284d573adc",
+      "queryShape": "DELETE FROM image_proxy_fetch_log WHERE id >= <number> AND id <= <number> AND created_at < '<literal>';"
+    },
+    {
+      "hourUTC": "2026-12-05T05:00:00Z",
+      "executions": 1,
+      "rowsRead": 10001,
+      "rowsWritten": 10000,
+      "fingerprint": "a038811e2c97ffa9",
+      "queryShape": "DELETE FROM image_proxy_fetch_log WHERE id >= <number> AND id <= <number> AND created_at < '<literal>';"
+    },
+    {
+      "hourUTC": "2026-12-05T05:00:00Z",
+      "executions": 1,
+      "rowsRead": 9001,
+      "rowsWritten": 9000,
+      "fingerprint": "4f54778187ae17c9",
+      "queryShape": "DELETE FROM image_proxy_fetch_log WHERE id >= <number> AND id <= <number> AND created_at < '<literal>';"
+    },
+    {
+      "hourUTC": "2026-12-05T05:00:00Z",
+      "executions": 1,
+      "rowsRead": 1001,
+      "rowsWritten": 1000,
+      "fingerprint": "29c1b010fb06517c",
+      "queryShape": "DELETE FROM image_proxy_fetch_log WHERE id >= <number> AND id <= <number> AND created_at < '<literal>';"
+    }
+  ],
+  "findings": {
+    "timing": "All six observed statements ran in the December 5, 2026 05:00?06:00 UTC hour (midnight?1 a.m. Eastern).",
+    "shape": "Explicit bounded ID ranges combined with a created_at cutoff.",
+    "estimatedRowsDeleted": 50000,
+    "chunks": [
+      10000,
+      10000,
+      10000,
+      10000,
+      9000,
+      1000
+    ],
+    "repositoryTrace": "No matching DELETE statement found in the examined current image/analytics Worker sources, root-level maintenance scripts or local command artifacts. The existing 45-day retention script does not include this table. The matching commands were ad hoc session commands, not committed Worker retention logic.",
+    "attribution": "Resolved: user-approved Codex maintenance after D1 per-database storage exhaustion.",
+    "changesPerformed": "None during this investigation; historical session records and existing provider metadata were read. No additional records deleted."
+  },
+  "resolvedAt": "2026-12-09T21:04:08.149Z",
+  "previousAttribution": "The initial query-metrics-only investigation could not identify the actor or trigger; the saved project session now resolves this.",
+  "cause": {
+    "trigger": "Wayne reported Update failed: D1_ERROR: Exceeded maximum DB size",
+    "incident": "Analytics database was reported at 499,998,720 bytes, effectively its 500 MB Free per-database limit; V3 updates were failing.",
+    "executor": "Codex assistant in the K4-Studios project session, using normal Wrangler D1 remote SQL commands",
+    "authorization": "Assistant requested approval to delete the backed-up image-proxy logs older than October 21; Wayne replied lapproved at 2026-12-05T05:04:15.078Z.",
+    "backupAtTime": "Session records export and verification of all 153,905 image-proxy log rows before production deletion. Current backup-file availability has not been independently revalidated in this review.",
+    "selection": "135,161 diagnostic rows older than 2026-10-21 00:00:00 UTC were candidates; 50,000 were removed in bounded ID ranges.",
+    "stopReason": "Stopped after recovering enough space and restoring V3 updates, to preserve daily D1 write capacity; 85,161 candidate rows were deliberately left.",
+    "resultAtTime": "Reported approximately 19.3 MB recovered, database 480,722,944 bytes, V3 caught up to the newest raw event.",
+    "notCausedBy": [
+      "Automatic Cloudflare eviction or automatic database retention",
+      "The current image-cache investigation",
+      "An observed gallery-image traffic spike"
+    ],
+    "sourceSession": "C:\\Users\\Wayne\\.codex\\sessions\\2026\\12\\05\\rollout-2026-12-05T00-00-09-01a24492-ed20-7c23-a632-577c2fa0a39f.jsonl"
+  },
+  "evidence": [
+    {
+      "timestamp": "2026-12-05T05:00:10.226Z",
+      "role": "user",
+      "text": "Update failed: {\"error\":\"D1_ERROR: Exceeded maximum DB size\"}\\\n"
+    },
+    {
+      "timestamp": "2026-12-05T05:00:16.097Z",
+      "role": "assistant",
+      "text": "I’ll trace the D1 failure and check how this database is used so we can fix it without deleting needed data or adding function traffic."
+    },
+    {
+      "timestamp": "2026-12-05T05:01:14.037Z",
+      "role": "assistant",
+      "text": "The live analytics database is at 499,998,720 bytes—effectively the 500 MB D1 limit. That explains the failed update. I’m checking which tables hold the space and what history can be archived before proposing cleanup."
+    },
+    {
+      "timestamp": "2026-12-05T05:02:35.440Z",
+      "role": "assistant",
+      "text": "There are 135,161 image-proxy log rows older than 45 days. Those are a focused cleanup candidate that would leave raw visitor events and V3 reports intact. I’ll export and verify that log table first; removing old rows will require your approval."
+    },
+    {
+      "timestamp": "2026-12-05T05:03:36.896Z",
+      "role": "assistant",
+      "text": "Confirmed: the analytics database has reached its 500 MB limit.\n\nI exported and verified all 153,905 image-proxy log rows. Removing the 135,161 logs older than October 21 should recover roughly 47 MB, while preserving raw visitor events and V3 reports.\n\nApprove deleting those backed-up logs? Approval is needed because this removes historical records from the live database. No live data has been changed."
+    },
+    {
+      "timestamp": "2026-12-05T05:04:15.078Z",
+      "role": "user",
+      "text": "lapproved\n"
+    },
+    {
+      "timestamp": "2026-12-05T05:05:37.199Z",
+      "role": "assistant",
+      "text": "The first batch succeeded and freed space immediately. I’m checking the D1 plan before the larger batches so the cleanup doesn’t hit a daily write limit."
+    },
+    {
+      "timestamp": "2026-12-05T05:07:07.057Z",
+      "role": "assistant",
+      "text": "The update is working again: the live V3 cursor advanced and caught up with the newest raw event. I’ve removed 50,000 old log rows and recovered about 19.3 MB. I’m leaving the remaining 85,161 backed-up logs for a later cleanup to preserve D1 write headroom."
+    }
+  ],
+  "commandEvidence": [
+    {
+      "timestamp": "2026-12-05T05:04:52.606Z",
+      "callId": "call_7124f6cb469747ce8b526de5487293c0",
+      "purpose": "First bounded remote delete after approval"
+    },
+    {
+      "timestamp": "2026-12-05T05:06:31.735Z",
+      "callId": "call_1f99709d640b4505950c31a9664be2e3",
+      "purpose": "Subsequent bounded remote delete batches"
+    }
+  ]
+}

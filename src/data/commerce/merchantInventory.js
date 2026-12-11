@@ -1,4 +1,5 @@
 import { galleryDataMap } from "../galleryMaps/MasterGalleryData.mjs";
+import { preferredNativeNarrativePath } from '../../utils/nativeNarrativeRoutes.mjs';
 import { galleryData as engrainedGalleryData } from "../Other/K4-Select-Series/Engrained/Engrained-Series.mjs";
 import {
   MERCHANT_ENGRAINED_GALLERY_PATH,
@@ -27,7 +28,7 @@ export function listCanonicalMerchantArtwork() {
     for (const image of images) {
       if (!visible(image)) continue;
       const current = records.get(image.id);
-      if (current) {
+      if (current && !preferredNativeNarrativePath([galleryPath])) {
         continue;
       }
       const chapterUrl = `${MERCHANT_SITE_URL}${galleryPath}/${image.id}`;

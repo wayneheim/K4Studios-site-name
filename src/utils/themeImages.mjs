@@ -1,12 +1,15 @@
 import { getThemeGalleryPath } from './themeLinks.mjs';
+import { getThemeSourceDatasets, normalizeThemeDataset } from './themeModel.mjs';
 
 export function getThemeDatasets(theme) {
-  return [...new Set([theme?.dataset, ...(theme?.additionalDatasets || [])].filter(Boolean))];
+  return getThemeSourceDatasets(theme);
 }
 
 export function mergeThemeImages(theme, sources) {
   const images = new Map();
+  const allowedSources = new Set(getThemeDatasets(theme));
   for (const { dataset, galleryData } of sources) {
+    if (!allowedSources.has(normalizeThemeDataset(dataset))) continue;
     for (const image of galleryData || []) {
       const visibility = String(image?.visibility ?? '').trim().toLowerCase();
       if (!image?.id || image.id === 'i-k4studios'

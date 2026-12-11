@@ -36,6 +36,14 @@ exports.handler = async (event, context) => {
       };
     }
 
+    // Display names may repeat; URL keys and gallery ownership must be unambiguous.
+    try {
+      const {validateTheme} = await import('../../src/utils/themeModel.mjs');
+      for (const theme of themesArray) validateTheme(theme, themesArray);
+    } catch (error) {
+      return {statusCode: 400, body: error.message};
+    }
+
     // Validate and resolve path
     let resolvedPath;
     try {
@@ -59,6 +67,12 @@ exports.handler = async (event, context) => {
  *  - description: SEO description for the theme
  *  - dataset: Path to the gallery .mjs file this theme draws from
  *  - visible: Whether theme appears in dropdowns/buttons (true/false)
+ *  - scope: gallery (one source) or shared (multiple gallery sources)
+ *  - additionalDatasets: Image sources for shared themes, separate from display placements
+ *  - showOn: Independent section, gallery, and all display switches
+ *  - galleryKeys: Extra section display placements; never additional image sources
+ *  - name may repeat; slug is a globally unique, stable membership and URL key
+ *  - allOnly: Show only on /all pages, excluding landing/gallery widgets
  *  - createdAt / updatedAt: Timestamps
  *
  * HOW THEME MEMBERSHIP WORKS:

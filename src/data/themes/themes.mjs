@@ -13,6 +13,12 @@
  *  - dataset: Path to the gallery .mjs file this theme draws from
  *  - additionalDatasets: Other public galleries contributing selected images
  *  - visible: Whether theme appears in dropdowns/buttons (true/false)
+ *  - scope: gallery (one source) or shared (multiple gallery sources)
+ *  - additionalDatasets: Image sources for shared themes, separate from display placements
+ *  - showOn: Independent section, gallery, and all display switches
+ *  - galleryKeys: Extra section display placements; never additional image sources
+ *  - name may repeat; slug is a globally unique, stable membership and URL key
+ *  - allOnly: Show only on /all pages, excluding landing/gallery widgets
  *  - createdAt / updatedAt: Timestamps
  *
  * HOW THEME MEMBERSHIP WORKS:
@@ -26,28 +32,38 @@
 
 export const themes = [
   {
-    "name": "Cowboys and Horses",
+    "name": "Cowboys & Horses",
     "slug": "cowboys-and-horses",
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-    "additionalDatasets": ["src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs"],
     "description": "The partnership between rider and mount — moments of trust, labor, and movement that defined Western life. These images explore connection and survival, revealing the quiet bond beneath frontier mythology.",
     "visible": true,
-    "imageCount": 80,
-    "firstImage": "i-7Mzzbvp",
+    "imageCount": 9,
+    "firstImage": "i-9Qt4nh7",
     "createdAt": "2025-12-07T03:38:46.821Z",
-    "updatedAt": "2025-12-07T03:38:46.821Z"
+    "updatedAt": "2025-12-07T03:38:46.821Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "Cowboys & Horses B/W",
     "slug": "cowboys-horses-b-w",
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs",
-    "additionalDatasets": ["src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs"],
     "description": "Black and white portraits exploring the elemental relationship between cowboy and horse — stripped of color, reduced to form, gesture, and the unspoken communication of the working West.",
     "visible": true,
-    "imageCount": 15,
-    "firstImage": "i-kxnK2MM",
+    "imageCount": 1,
+    "firstImage": "i-D2fQjDQ",
     "createdAt": "2025-12-07T04:08:17.039Z",
-    "updatedAt": "2025-12-07T04:38:21.750Z"
+    "updatedAt": "2025-12-07T04:38:21.750Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "Tanks",
@@ -58,7 +74,13 @@ export const themes = [
     "imageCount": 19,
     "firstImage": "i-pd3hvNk",
     "createdAt": "2025-12-07T04:12:27.519Z",
-    "updatedAt": "2025-12-07T04:12:27.519Z"
+    "updatedAt": "2025-12-07T04:12:27.519Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "Hardship & Sorrow",
@@ -66,10 +88,16 @@ export const themes = [
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
     "description": "Portraits and frontier scenes forged in survival — the emotional weight of loss, sacrifice, and the unspoken grief that shaped Western life. These images sit with difficulty rather than resolve it.",
     "visible": true,
-    "imageCount": 50,
-    "firstImage": "i-B7ZSdfs",
+    "imageCount": 17,
+    "firstImage": "i-k4b6c5b",
     "createdAt": "2025-12-09T19:10:52.274Z",
-    "updatedAt": "2025-12-09T22:24:59.322Z"
+    "updatedAt": "2025-12-09T22:24:59.322Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "Frontier Women",
@@ -77,10 +105,16 @@ export const themes = [
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
     "description": "Portraits of Western women — strength, grit, and resilience written in posture and expression. These images recover the presence of those who shaped the frontier but were rarely centered in its mythology.",
     "visible": true,
-    "imageCount": 114,
-    "firstImage": "i-B7ZSdfs",
+    "imageCount": 40,
+    "firstImage": "i-6Ffpw9t",
     "createdAt": "2025-12-09T19:39:40.417Z",
-    "updatedAt": "2025-12-09T22:20:41.191Z"
+    "updatedAt": "2025-12-09T22:20:41.191Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "Law & Outlaws",
@@ -88,22 +122,16 @@ export const themes = [
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
     "description": "Justice, revenge, and the blurred territory between lawman and outlaw. These images explore the moral ambiguity of frontier order — where badges and bandanas often told the same story.",
     "visible": true,
-    "imageCount": 89,
-    "firstImage": "i-44jcjTQ",
+    "imageCount": 29,
+    "firstImage": "i-Dw6Z8ff",
     "createdAt": "2025-12-09T19:56:15.238Z",
-    "updatedAt": "2025-12-09T22:29:52.021Z"
-  },
-  {
-    "name": "Dust & Thunder",
-    "slug": "dust-thunder",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-    "galleryKeys": ["/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits"],
-    "description": "Motion, grit, and raw kinetic power — dust clouds rising, hooves striking earth, bodies in urgent movement. These images capture the West at full velocity, where stillness was a luxury few could afford.",
-    "visible": true,
-    "imageCount": 33,
-    "firstImage": "i-KVxkXrV",
-    "createdAt": "2025-12-09T20:01:47.516Z",
-    "updatedAt": "2025-12-09T22:12:08.274Z"
+    "updatedAt": "2025-12-09T22:29:52.021Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "Firelight & Shadow",
@@ -111,10 +139,16 @@ export const themes = [
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
     "description": "Intimate moments shaped by flame and fading light — campfires, lantern glow, and shadow-rich compositions. These images reveal the frontier after dark, where faces emerge from darkness and stories are told in silence.",
     "visible": true,
-    "imageCount": 88,
-    "firstImage": "i-44jcjTQ",
+    "imageCount": 18,
+    "firstImage": "i-pcP7hcf",
     "createdAt": "2025-12-09T20:07:45.095Z",
-    "updatedAt": "2025-12-09T22:15:00.836Z"
+    "updatedAt": "2025-12-09T22:15:00.836Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "Sketches of Legends",
@@ -122,10 +156,16 @@ export const themes = [
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
     "description": "Character studies and mythic faces — portraits that feel like the first draft of a legend. These images capture presence before narrative, suggesting larger stories without telling them.",
     "visible": true,
-    "imageCount": 146,
+    "imageCount": 103,
     "firstImage": "i-ncFcHDM",
     "createdAt": "2025-12-09T20:20:50.535Z",
-    "updatedAt": "2025-12-09T22:38:50.626Z"
+    "updatedAt": "2025-12-09T22:38:50.626Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "Whispering & Reflection",
@@ -133,10 +173,16 @@ export const themes = [
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
     "description": "Soft wind, quiet reflection, and the unspoken stories that drift between dust and horizon. These images reveal the frontier's gentler register — contemplative pauses in a landscape shaped by urgency.",
     "visible": true,
-    "imageCount": 115,
-    "firstImage": "i-B7ZSdfs",
+    "imageCount": 50,
+    "firstImage": "i-3SxncXS",
     "createdAt": "2025-12-09T20:29:30.153Z",
-    "updatedAt": "2025-12-09T22:43:45.852Z"
+    "updatedAt": "2025-12-09T22:43:45.852Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "Aces, Smoke & Whiskey",
@@ -144,10 +190,16 @@ export const themes = [
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
     "description": "Lantern-lit saloons, drifting smoke, and the sharp tension of frontier card games. These images capture the interior West — outlaws and gamblers testing luck in spaces where fortunes shifted faster than the light.",
     "visible": true,
-    "imageCount": 47,
-    "firstImage": "i-T7TFJX2",
+    "imageCount": 18,
+    "firstImage": "i-8zFZ3jn",
     "createdAt": "2025-12-09T20:39:09.240Z",
-    "updatedAt": "2025-12-09T22:03:31.035Z"
+    "updatedAt": "2025-12-09T22:03:31.035Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "Love & Goodbye",
@@ -155,22 +207,33 @@ export const themes = [
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
     "description": "Devotion, distance, and the quiet heartbreak of the frontier. These images capture moments when affection meets duty — partings, lingering glances, and the weight of what the West asked of the heart.",
     "visible": true,
-    "imageCount": 59,
-    "firstImage": "i-B7ZSdfs",
+    "imageCount": 14,
+    "firstImage": "i-pcP7hcf",
     "createdAt": "2025-12-09T20:47:50.403Z",
-    "updatedAt": "2025-12-09T22:34:12.020Z"
+    "updatedAt": "2025-12-09T22:34:12.020Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "The Chase",
     "slug": "the-chase",
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-    "additionalDatasets": ["src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs"],
     "description": "Pursuit and flight across the frontier — outlaws running, posses closing in, and the kinetic tension of Western justice in motion. These images freeze the moment between escape and capture.",
     "visible": true,
-    "imageCount": 21,
-    "firstImage": "i-v4vRSb8",
+    "imageCount": 1,
+    "firstImage": "i-LWJjbct",
     "createdAt": "2026-01-07T20:59:52.590Z",
-    "updatedAt": "2026-01-07T23:40:20.413Z"
+    "updatedAt": "2026-01-07T23:40:20.413Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "Lore & Legacy",
@@ -184,21 +247,16 @@ export const themes = [
     "storyCta": "Take a Narrated Tour",
     "imageCountLabel": "33 images in this collection",
     "visible": true,
-    "imageCount": 32,
+    "imageCount": 33,
     "firstImage": "i-rxQn29x",
     "createdAt": "2026-01-26T01:47:00.341Z",
-    "updatedAt": "2026-01-26T01:51:58.675Z"
-  },
-  {
-    "name": "NA Narrative Color Images",
-    "slug": "na-narrative-color-images",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-    "description": "Color images rooted in Native American narrative, where presence, posture, and moment carry the story. These painterly photographs draw from living history to explore identity, resilience, and the human reality beneath the legend.",
-    "visible": true,
-    "imageCount": 67,
-    "firstImage": "i-7hD9CCh",
-    "createdAt": "2026-04-14T17:44:19.021Z",
-    "updatedAt": "2026-07-14T03:37:27.504Z"
+    "updatedAt": "2026-01-26T01:51:58.675Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
   },
   {
     "name": "NA Narrative B/W Images",
@@ -209,6 +267,325 @@ export const themes = [
     "imageCount": 15,
     "firstImage": "i-7vSccct",
     "createdAt": "2026-04-14T17:49:40.219Z",
-    "updatedAt": "2026-04-14T17:49:40.219Z"
+    "updatedAt": "2026-04-14T17:49:40.219Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
+  },
+  {
+    "name": "Cowboys & Horses",
+    "slug": "cowboys-and-horses-narrative",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "The partnership that built the West — rider and horse, one story told in two heartbeats.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 60,
+    "firstImage": "i-qCwtSpd",
+    "createdAt": "2025-12-07T03:38:46.821Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "aliases": [
+      "cowboys-and-horses"
+    ]
+  },
+  {
+    "name": "Frontier Women",
+    "slug": "frontier-women-narrative",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "Armed, waiting, working, deciding — the women who carried the frontier story.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 55,
+    "firstImage": "i-TPbKRCS",
+    "createdAt": "2025-12-09T19:39:40.417Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "aliases": [
+      "frontier-women"
+    ]
+  },
+  {
+    "name": "Horses",
+    "slug": "horses",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "The horse as subject and co-star, filling the frame the way it filled the West.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 33,
+    "firstImage": "i-57W5f2r",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
+  },
+  {
+    "name": "Cowboys at Work",
+    "slug": "cowboys-at-work",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "Cattle, rope, herd and haul — the job itself, done the hard way.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 36,
+    "firstImage": "i-JqBKZg5",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
+  },
+  {
+    "name": "Coaches & Wagons",
+    "slug": "coaches-wagons",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "Stagecoaches, covered wagons and jail wagons — the vehicle carries the moment.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 31,
+    "firstImage": "i-rt4hFzL",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
+  },
+  {
+    "name": "Gunfights",
+    "slug": "gunfights",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "Shots fired and smoke hanging — the fight itself and what it leaves behind.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 45,
+    "firstImage": "i-rXSB5Xk",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
+  },
+  {
+    "name": "Flashpoint",
+    "slug": "flashpoint",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "The breath before the shot — weapon leveled, decision not yet made, story not yet finished.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 37,
+    "firstImage": "i-rt4hFzL",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
+  },
+  {
+    "name": "Lawmen & Outlaws",
+    "slug": "lawmen-outlaws",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "Pinkertons, wanted men and hired guns — identity, consequence, and the price on both.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 38,
+    "firstImage": "i-rt4hFzL",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
+  },
+  {
+    "name": "Whiskey & Tales",
+    "slug": "whiskey-tales",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "Saloons, card tables and medicine men — where the tall tales got taller.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 45,
+    "firstImage": "i-MTnkbbW",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
+  },
+  {
+    "name": "Dust & Thunder",
+    "slug": "dust-thunder",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "Galloping riders under big sky — the West at full speed, dust in its teeth.",
+    "visible": true,
+    "imageCount": 40,
+    "firstImage": "i-sCTcLkz",
+    "createdAt": "2025-12-09T20:01:47.516Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "allOnly": false,
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
+  },
+  {
+    "name": "Campfire Nights",
+    "slug": "campfire-nights",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "Firelight, lantern light and the night watch — stories told after dark.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 43,
+    "firstImage": "i-5wzbMt4",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
+  },
+  {
+    "name": "The Long Trail",
+    "slug": "the-long-trail",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "Miles adding up — river crossings, packhorses, and the long way home.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 50,
+    "firstImage": "i-qVp6kFw",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
+  },
+  {
+    "name": "Frontier Home",
+    "slug": "frontier-home",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "Cabin, porch and schoolhouse — the home the frontier was fought for.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 50,
+    "firstImage": "i-BzksKgR",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
+  },
+  {
+    "name": "Love & Farewells",
+    "slug": "love-farewells",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "Courtship, parting and return — the ones who wait and the ones who come back.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 45,
+    "firstImage": "i-ncFcHDM",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
+  },
+  {
+    "name": "The Old Guard",
+    "slug": "the-old-guard",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "Old-timers: wisdom, humor, wear — and what remains when the trail ends.",
+    "visible": true,
+    "allOnly": true,
+    "imageCount": 43,
+    "firstImage": "i-MTnkbbW",
+    "createdAt": "2026-12-10T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
+  },
+  {
+    "name": "Native Americans",
+    "slug": "na-narrative-color-images",
+    "collectionHref": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "The first storytellers of the West — see the full Native American Narratives color gallery for the complete collection.",
+    "visible": true,
+    "imageCount": 30,
+    "firstImage": "i-SDjNXTK",
+    "createdAt": "2026-04-14T17:44:19.021Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "allOnly": false,
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    }
+  },
+  {
+    "name": "Humor",
+    "slug": "humor",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+    "description": "The West was hard; the laughing was harder to kill — Wayne's dry wit, tall tales and punchlines.",
+    "visible": true,
+    "imageCount": 50,
+    "firstImage": "i-rt4hFzL",
+    "createdAt": "2026-12-10T20:19:24.551Z",
+    "updatedAt": "2026-12-10T20:19:24.552Z",
+    "allOnly": true,
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    }
   }
 ];

@@ -1,0 +1,157 @@
+{
+  "checkedAt": "2026-12-09T17:25:49.072Z",
+  "windowUTC": {
+    "from": "2026-12-02T00:00:00Z",
+    "toExclusive": "2026-12-09T00:00:00Z"
+  },
+  "source": "Cloudflare GraphQL provider metrics using saved Wrangler OAuth; aggregate metrics only",
+  "billingPlan": "Free, confirmed by Wayne; previous provider billing lookup returned HTTP 403",
+  "daily": [
+    {
+      "date": "2026-12-02",
+      "requests": 25569,
+      "analytics": 8071,
+      "rowsRead": 426582,
+      "rowsWritten": 36674
+    },
+    {
+      "date": "2026-12-03",
+      "requests": 15408,
+      "analytics": 2353,
+      "rowsRead": 322728,
+      "rowsWritten": 12395
+    },
+    {
+      "date": "2026-12-04",
+      "requests": 40723,
+      "analytics": 4476,
+      "rowsRead": 679506,
+      "rowsWritten": 33788
+    },
+    {
+      "date": "2026-12-05",
+      "requests": 28610,
+      "analytics": 785,
+      "rowsRead": 2144048,
+      "rowsWritten": 71246
+    },
+    {
+      "date": "2026-12-06",
+      "requests": 26961,
+      "analytics": 716,
+      "rowsRead": 673288,
+      "rowsWritten": 13783
+    },
+    {
+      "date": "2026-12-07",
+      "requests": 22529,
+      "analytics": 1648,
+      "rowsRead": 890488,
+      "rowsWritten": 20236
+    },
+    {
+      "date": "2026-12-08",
+      "requests": 42920,
+      "analytics": 8612,
+      "rowsRead": 540337,
+      "rowsWritten": 20485
+    }
+  ],
+  "averagePerDay": {
+    "requests": 28960,
+    "analytics": 3809,
+    "rowsRead": 810997,
+    "rowsWritten": 29801
+  },
+  "peak": {
+    "requests": 42920,
+    "analytics": 8612,
+    "rowsRead": 2144048,
+    "rowsWritten": 71246
+  },
+  "workers": [
+    {
+      "name": "k4-image-proxy",
+      "total": 150184,
+      "averagePerDay": 21455
+    },
+    {
+      "name": "k4-analytics",
+      "total": 26661,
+      "averagePerDay": 3809
+    },
+    {
+      "name": "k4-image-cloud-test",
+      "total": 14380,
+      "averagePerDay": 2054
+    },
+    {
+      "name": "k4-image-stage",
+      "total": 3943,
+      "averagePerDay": 563
+    },
+    {
+      "name": "k4-commerce-live",
+      "total": 3524,
+      "averagePerDay": 503
+    },
+    {
+      "name": "k4-expedition-refresh",
+      "total": 2015,
+      "averagePerDay": 288
+    },
+    {
+      "name": "k4-commerce-sandbox",
+      "total": 2013,
+      "averagePerDay": 288
+    }
+  ],
+  "limitsUsedForComparison": {
+    "workerRequestsPerDay": 100000,
+    "d1RowsReadPerDay": 5000000,
+    "d1RowsWrittenPerDay": 100000
+  },
+  "samplingNote": "Provider Workers adaptive analytics aggregates; usage estimates rather than an invoice.",
+  "todayPartial": {
+    "fromUTC": "2026-12-09T00:00:00Z",
+    "toUTC": "2026-12-09T17:26:50.761Z",
+    "requests": 71001,
+    "analyticsRequests": 1735,
+    "rowsRead": 599895,
+    "rowsWritten": 14515,
+    "workers": {
+      "k4-expedition-refresh": 216,
+      "k4-commerce-sandbox": 216,
+      "k4-commerce-live": 238,
+      "k4-image-cloud-test": 1050,
+      "k4-analytics": 1735,
+      "k4-image-proxy": 67546
+    },
+    "hours": {
+      "2026-12-09T00:00:00Z": 2425,
+      "2026-12-09T01:00:00Z": 1461,
+      "2026-12-09T02:00:00Z": 2555,
+      "2026-12-09T03:00:00Z": 2185,
+      "2026-12-09T04:00:00Z": 576,
+      "2026-12-09T05:00:00Z": 1232,
+      "2026-12-09T06:00:00Z": 14537,
+      "2026-12-09T07:00:00Z": 18218,
+      "2026-12-09T08:00:00Z": 290,
+      "2026-12-09T09:00:00Z": 321,
+      "2026-12-09T10:00:00Z": 342,
+      "2026-12-09T11:00:00Z": 565,
+      "2026-12-09T12:00:00Z": 1365,
+      "2026-12-09T13:00:00Z": 1204,
+      "2026-12-09T14:00:00Z": 1525,
+      "2026-12-09T15:00:00Z": 2165,
+      "2026-12-09T16:00:00Z": 17672,
+      "2026-12-09T17:00:00Z": 2363
+    }
+  },
+  "planConfirmation": {
+    "plan": "Free",
+    "source": "Wayne confirmed the Cloudflare account is Free in this conversation",
+    "recordedAt": "2026-12-09T20:28:04.515Z",
+    "providerBillingSubscriptionRead": "Previously unavailable; no new subscription API read performed"
+  }
+}

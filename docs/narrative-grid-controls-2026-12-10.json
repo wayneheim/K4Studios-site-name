@@ -1,0 +1,34 @@
+{
+  "published": false,
+  "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all",
+  "totalWorks": 528,
+  "slot17": {"label": "Humor", "count": 50, "visibility": "all-only"},
+  "slot18": {"label": "Wayne's Favorites", "compactLabel": "Wayne's Fav's", "count": 70, "membership": "dynamic five-star ratings", "style": "same as other theme buttons"},
+  "oim": {
+    "total": 155,
+    "withinHumor": 34,
+    "withinFavorites": 41,
+    "countBehavior": "Live intersection with theme or Favorites, series, orientation and title search; ignores the OIM toggle itself when computing its available count",
+    "selectedStyle": "Red light and red whole-control highlight",
+    "badge": "/images/OIM-1-web.webp",
+    "emptySelection": "Zero results with Clear all available; no fallback"
+  },
+  "series": {
+    "firstButton": "ALL",
+    "behavior": "Filters matching cards and removes empty edition section headings, preserving all other active filters",
+    "foundation": 272,
+    "chronicle": 254,
+    "legend": 22,
+    "allButton": "Removes only the series restriction",
+    "clearAll": "Resets every filter",
+    "restoration": "Series URL parameter and existing stored chapter/return context"
+  },
+  "accessibility": "All eighteen descriptions and the OIM description are real DOM text connected by aria-describedby, revealed on hover and keyboard focus. Decorative OIM badge has empty alt and aria-hidden.",
+  "verification": {
+    "automatedTests": 49,
+    "browserReports": ["tmp/series-filter-browser.json", "tmp/oim-catalog-browser.json", "tmp/theme-slots17-18-browser.json"],
+    "desktopPreview": "tmp/narrative-grid-preview.png",
+    "mobilePreview": "tmp/narrative-grid-mobile-preview.png"
+  },
+  "servingImpact": "Browser DOM filtering over existing static card metadata; no new routes, serverless calls, schedules or cache-policy changes"
+}

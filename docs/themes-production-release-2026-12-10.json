@@ -1,0 +1,378 @@
+{
+  "checkedAt": "2026-12-10T19:49:45.619Z",
+  "status": "Production deployed and verified; existing Cloudflare page-cache invalidation pending owner action",
+  "deployment": {
+    "id": "6b1b00ffef8199dff757088c",
+    "state": "ready",
+    "publishedAt": "2026-12-10T19:44:52.845Z",
+    "url": "https://www.k4studios.com",
+    "deployUrl": "https://6b1b00ffef8199dff757088c--k4studios.netlify.app",
+    "previousDeploy": "6b1adc74c9f7bda874ec26af",
+    "initialPublish": "6b1afe3ffd4aa9601d81d693",
+    "correctedBuildRoot": true,
+    "files": 6068,
+    "functions": 29,
+    "edgeFunctions": 3,
+    "frameworkRoot": "tmp/themes-production-20261210",
+    "remoteBuild": false,
+    "workerDeployments": 0
+  },
+  "build": {
+    "passed": true,
+    "stages": 28,
+    "expectedStages": 28,
+    "seconds": 282.0849449,
+    "log": "tmp/themes-production-20261210/tmp/themes-production-final-build.log",
+    "windowsDependencyPackaging": "Dependency files hard-linked inside release copy so Netlify traced the correct root"
+  },
+  "scope": {
+    "themes": 16,
+    "collectionWorks": 528,
+    "nativeAmericans": 30,
+    "currentGalleryThemes": 30,
+    "multiGalleryThemes": 0,
+    "remainingCrossGalleryAssignments": 0,
+    "excludedCheckoutFiles": [
+      "src/components/commerce/PayPalSandboxCheckout.jsx",
+      "src/pages/order-confirmation.astro"
+    ],
+    "unchangedCheckout": "Sandbox edition-confirmation UI and confirmation-page work excluded from release; no Commerce Worker deployment"
+  },
+  "verification": {
+    "automatedTestsPassed": 44,
+    "built": {
+      "origin": "http://127.0.0.1:4331",
+      "checkedAt": "2026-12-10T19:30:41.815Z",
+      "themes": [
+        {
+          "name": "Cowboys & Horses",
+          "count": 60
+        },
+        {
+          "name": "Frontier Women",
+          "count": 55
+        },
+        {
+          "name": "Horses",
+          "count": 33
+        },
+        {
+          "name": "Cowboys at Work",
+          "count": 36
+        },
+        {
+          "name": "Coaches & Wagons",
+          "count": 31
+        },
+        {
+          "name": "Gunfights",
+          "count": 45
+        },
+        {
+          "name": "Flashpoint",
+          "count": 37
+        },
+        {
+          "name": "Lawmen & Outlaws",
+          "count": 38
+        },
+        {
+          "name": "Whiskey & Tales",
+          "count": 45
+        },
+        {
+          "name": "Dust & Thunder",
+          "count": 40
+        },
+        {
+          "name": "Campfire Nights",
+          "count": 43
+        },
+        {
+          "name": "The Long Trail",
+          "count": 50
+        },
+        {
+          "name": "Frontier Home",
+          "count": 50
+        },
+        {
+          "name": "Love & Farewells",
+          "count": 45
+        },
+        {
+          "name": "The Old Guard",
+          "count": 43
+        },
+        {
+          "name": "Native Americans",
+          "count": 30
+        }
+      ],
+      "checks": [
+        "All 16 memberships/counts/order, search within theme, orientation, and Clear to 528",
+        "All 16 mobile theme buttons fit at 375px",
+        "Saved theme links can change themes and Clear; retired Narrative Chase clears",
+        "Narratives landing has two doors; Wild West aggregates current gallery themes; no shared themes created",
+        "Added twin chapter opens in Narratives without an NA redirect",
+        "Deployed Theme Builder exposes gallery/shared scope and additional sources; no saves performed",
+        "Real Expedition thumbnail and lightbox photographs decode using SmugMug URLs"
+      ],
+      "photographs": [
+        {
+          "label": "Added NA twin photograph",
+          "url": "http://127.0.0.1:4331/img/i-CGgQbpL/s/the-wire-between-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "width": 250,
+          "height": 182
+        },
+        {
+          "label": "Expedition thumbnail",
+          "url": "https://photos.smugmug.com/Other/Photo%2DShoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/2/LsM8RsHMh4tkjqBktJRgxPSwtrkTZv92m8HXCJZh5/M/_HF24220-Edit-Edit-M.jpg",
+          "width": 333,
+          "height": 450
+        },
+        {
+          "label": "Expedition lightbox",
+          "url": "https://photos.smugmug.com/Other/Photo%2DShoots/North-Dakota/Echoes-of-the-West-2026-E/i-fBk56hh/1/NSCV2mqSrgBqs69HnBdcc8GWcjZ7Zxx7XxSfTcRZJ/L/_HF21792-Edit-L.jpg"
+        }
+      ],
+      "errors": [],
+      "photoResponses": [
+        {
+          "url": "http://127.0.0.1:4331/img/i-CGgQbpL/s/the-wire-between-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "status": 302
+        },
+        {
+          "url": "https://www.k4studios.com/img/i-CGgQbpL/s/the-wire-between-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "status": 200,
+          "type": "image/webp"
+        },
+        {
+          "url": "https://photos.smugmug.com/Other/Photo%2DShoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/2/LsM8RsHMh4tkjqBktJRgxPSwtrkTZv92m8HXCJZh5/M/_HF24220-Edit-Edit-M.jpg",
+          "status": 200,
+          "type": "image/jpeg"
+        },
+        {
+          "url": "https://photos.smugmug.com/Other/Photo%2DShoots/North-Dakota/Echoes-of-the-West-2026-E/i-fBk56hh/1/NSCV2mqSrgBqs69HnBdcc8GWcjZ7Zxx7XxSfTcRZJ/L/_HF21792-Edit-L.jpg",
+          "status": 200,
+          "type": "image/jpeg"
+        }
+      ],
+      "passed": true
+    },
+    "production": {
+      "origin": "https://www.k4studios.com",
+      "checkedAt": "2026-12-10T19:47:35.441Z",
+      "freshLandings": true,
+      "themes": [
+        {
+          "name": "Cowboys & Horses",
+          "count": 60
+        },
+        {
+          "name": "Frontier Women",
+          "count": 55
+        },
+        {
+          "name": "Horses",
+          "count": 33
+        },
+        {
+          "name": "Cowboys at Work",
+          "count": 36
+        },
+        {
+          "name": "Coaches & Wagons",
+          "count": 31
+        },
+        {
+          "name": "Gunfights",
+          "count": 45
+        },
+        {
+          "name": "Flashpoint",
+          "count": 37
+        },
+        {
+          "name": "Lawmen & Outlaws",
+          "count": 38
+        },
+        {
+          "name": "Whiskey & Tales",
+          "count": 45
+        },
+        {
+          "name": "Dust & Thunder",
+          "count": 40
+        },
+        {
+          "name": "Campfire Nights",
+          "count": 43
+        },
+        {
+          "name": "The Long Trail",
+          "count": 50
+        },
+        {
+          "name": "Frontier Home",
+          "count": 50
+        },
+        {
+          "name": "Love & Farewells",
+          "count": 45
+        },
+        {
+          "name": "The Old Guard",
+          "count": 43
+        },
+        {
+          "name": "Native Americans",
+          "count": 30
+        }
+      ],
+      "checks": [
+        "All 16 memberships/counts/order, search within theme, orientation, and Clear to 528",
+        "All 16 mobile theme buttons fit at 375px",
+        "Saved theme links can change themes and Clear; retired Narrative Chase clears",
+        "Narratives landing has two doors; Wild West aggregates current gallery themes; no shared themes created",
+        "Added twin chapter opens in Narratives without an NA redirect",
+        "Production admin access remains protected (403 for unauthenticated browser); Theme Builder UI verified against built files",
+        "Real Expedition thumbnail and lightbox photographs decode using SmugMug URLs"
+      ],
+      "photographs": [
+        {
+          "label": "Added NA twin photograph",
+          "url": "https://www.k4studios.com/img/i-CGgQbpL/s/the-wire-between-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "width": 250,
+          "height": 182
+        },
+        {
+          "label": "Expedition thumbnail",
+          "url": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/2/LsM8RsHMh4tkjqBktJRgxPSwtrkTZv92m8HXCJZh5/M/_HF24220-Edit-Edit-M.jpg",
+          "width": 333,
+          "height": 450
+        },
+        {
+          "label": "Expedition lightbox",
+          "url": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fBk56hh/1/NSCV2mqSrgBqs69HnBdcc8GWcjZ7Zxx7XxSfTcRZJ/L/_HF21792-Edit-L.jpg"
+        }
+      ],
+      "errors": [],
+      "photoResponses": [
+        {
+          "url": "https://www.k4studios.com/img/i-CGgQbpL/s/the-wire-between-western-cowboy-art.webp?__k4delivery=r2-20261129",
+          "status": 200,
+          "type": "image/webp"
+        },
+        {
+          "url": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/2/LsM8RsHMh4tkjqBktJRgxPSwtrkTZv92m8HXCJZh5/M/_HF24220-Edit-Edit-M.jpg",
+          "status": 200,
+          "type": "image/jpeg"
+        },
+        {
+          "url": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-fBk56hh/1/NSCV2mqSrgBqs69HnBdcc8GWcjZ7Zxx7XxSfTcRZJ/L/_HF21792-Edit-L.jpg",
+          "status": 200,
+          "type": "image/jpeg"
+        }
+      ],
+      "passed": true
+    },
+    "note": "All /all filter/count/order/search/orientation/Clear/mobile checks used ordinary production URLs. Fresh query requests were necessary for cached landing/restore-chapter HTML. Production admin remains protected (403 to unauthenticated browser); builder UI verified in built artifact.",
+    "homeAudit": {
+      "passed": true,
+      "galleryFiles": 72,
+      "themes": 30,
+      "crossings": 0
+    }
+  },
+  "cache": {
+    "standardReleaseDataPurge": {
+      "passed": true,
+      "urls": 17,
+      "ranFromOriginalWorkspace": true,
+      "worker": "Existing scoped publisher; no production Netlify Cloudflare credential read"
+    },
+    "htmlPurge": {
+      "pending": true,
+      "existingOAuthReturned": 401,
+      "localTokenConfigured": false,
+      "credentialsModified": false,
+      "netlifyProductionCloudflareCredentialsRead": false,
+      "policyChanges": 0,
+      "files": "docs/theme-release-cache-purge-urls-2026-12-10.json",
+      "batches": [
+        "docs/theme-cache-purge-batch-1-2026-12-10.txt",
+        "docs/theme-cache-purge-batch-2-2026-12-10.txt"
+      ],
+      "consequence": "Bare cached landing pages can still list old themes, and cached restored-image redirects can still select the NA page until these entries are purged or expire. Fresh requests confirm the deployed content and routing are correct."
+    }
+  },
+  "servingInventory": {
+    "publicPages": "Physical build-time HTML/data. All 29 collections, saved theme views, artwork routes, and Expedition build fallback pages passed artifact checks. Public gallery browsing adds zero Netlify function invocations.",
+    "newFunctions": 0,
+    "newSchedules": 0,
+    "cachePolicyChanges": 0,
+    "addedNetlifyFunctionInvocationsPerDay": 0,
+    "addedCloudflareWorkerInvocationsPerDay": 0,
+    "remainingSSR": [
+      {
+        "lane": "Admin: single standing live-data exception",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cachePolicy": "Existing live-data tools; no shared cache added. Recorded Data Swapper no-cache; certificate route has no explicit source override. Live read/write endpoints preserved.",
+        "expectedInvocationsPerDay": "Wayne-only administrative use; latest recorded 24h accounting sample observed 0 admin markers across 29 functions. SSR pagination was capped, so this is not a complete daily invocation count or a configured cap.",
+        "measuredLaneAccounting": {
+          "checkedAt": "2026-12-08T16:56:51.528Z",
+          "window": {
+            "from": "2026-12-07T16:56:48.959Z",
+            "to": "2026-12-08T16:56:48.959Z"
+          },
+          "adminLaneObservedInvocations": 0,
+          "budgetMarkers": 3,
+          "providerReportLines": 396,
+          "functionsChecked": 29,
+          "managementLogPages": 33,
+          "issues": [
+            "ssr: limited to five log pages"
+          ],
+          "scope": "Existing Netlify function logs only. Administrative markers aggregated as one lane; raw logs, request identifiers and customer data are never persisted. Marker counts are measured observations, not a hard budget or a completeness claim for uninstrumented history. No functions invoked for this read."
+        }
+      },
+      {
+        "lane": "Existing transactional compatibility endpoint",
+        "route": "/api/cart/quote",
+        "cachePolicy": "no-store",
+        "expectedInvocationsPerDay": "0 from active checkout, which uses the existing Cloudflare commerce worker. Any direct request admitted to this endpoint would invoke it once; direct daily volume is not measured by this release."
+      }
+    ],
+    "inventoryNote": "Existing SSR lane accounting copied from prior release report and not remeasured; no serving policy or deployment changed in this task.",
+    "ssrRouting": [
+      "/admin/GalleryDataSwapper",
+      "/admin/gallerydataswapper",
+      "/admin/print/certificate/:certificateId",
+      "/admin/print/certificate/:certificateid",
+      "/api/cart/quote"
+    ],
+    "netlify": {
+      "functions": 29,
+      "edgeFunctions": 3,
+      "newFunctions": 0,
+      "newSSR": 0,
+      "addedBrowsingInvocationsPerDay": 0,
+      "addedTransactionInvocationsPerDay": 0
+    },
+    "cloudflare": {
+      "workerDeployments": 0,
+      "newSchedules": 0,
+      "addedOngoingInvocationsPerDay": 0,
+      "existingExpeditionDelivery": "Saved live HTML/data and existing refresh remain active without site publish; SmugMug photos preserved and decoded in browser"
+    },
+    "newOrChangedCachePolicies": 0,
+    "newOrChangedSchedules": 0,
+    "adminMeasurement": "Prior Dec 8 partial 24h sample observed zero admin markers; not remeasured for this release and not a complete daily rate or hard cap."
+  }
+}

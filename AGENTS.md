@@ -122,6 +122,35 @@ exception manually. If a token route is subsequently authorized, use only a
 new, scoped, short-lived token provided for that purpose, never the existing
 production token. Do not work around missing Wrangler cache-rule permission.
 
+### Public-page cache purge access — Wayne ruling (2026-12-10)
+
+Wayne provided a dedicated Cloudflare cache-purge token and authorized retaining
+it for future page purges. It is protected by Windows DPAPI for this Windows user
+in the Git-ignored `.netlify/cloudflare-cache-purge-token.dpapi` file. Wayne did
+not set an expiration. Never print, commit, deploy, or copy this credential into
+application code or environment files. The original plaintext import was removed.
+
+For an authorized release or page-cache correction, write only the affected
+public page URLs (one per line) to a local file, then run:
+
+```powershell
+npm run purge:pages -- -UrlListFile tmp/changed-public-pages.txt
+```
+
+The command purges only the listed URLs, in batches of 30, without changing
+Wrangler login, environment variables, cache policy, Workers, or site content.
+Include trailing-slash variants when applicable. Verify the ordinary public
+URLs afterward; a cache-bypass query alone does not complete a release. Do not
+purge all site content or images as a workaround for stale page HTML.
+
+If the token is revoked or rotated, import a new dedicated token from an ignored
+local file with `-ImportTokenFile tmp/cloudflare-purge-token.txt`; the command
+encrypts it and removes the plaintext import. This page-purge permission does
+not authorize cache-rule changes or alter the Expedition credential ruling above.
+Windows DPAPI may be unavailable inside the execution sandbox even when the file
+exists. Use the approved current-user process permissions for the purge command;
+do not mistake sandbox decryption failure for an invalid or missing token.
+
 ### Pricing publication — Wayne ruling
 
 Keep EditorPro pricing on the Save -> build -> deploy workflow. Saving edits

@@ -3,6 +3,11 @@ PAYPAL_CLIENT_ID=""
 PAYPAL_CLIENT_SECRET=""
 PAYPAL_WEBHOOK_ID=""
 
+# Opt-in for the numbered Chronicle and Legend confirmation in Sandbox only.
+# Set a random secret of at least 32 characters in the local .dev.vars.
+EDITION_CONFIRMATION_ENABLED="false"
+EDITION_CONFIRMATION_SECRET=""
+
 # Shared HMAC secret used between this Worker and order-email.cjs.
 ORDER_EMAIL_SHARED_SECRET=""
 

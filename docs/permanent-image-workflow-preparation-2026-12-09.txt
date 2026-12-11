@@ -1,0 +1,105 @@
+PERMANENT PUBLISHING / REPAIR: IMPLEMENTATION PREPARATION
+December 9, 2026. Isolated management contracts tested; production adapters not wired.
+
+Seven executable tests pass in scripts/poc/image-delivery/maintenance.test.mjs.
+The prototype is imported only by isolated tests. It is not an admin endpoint,
+authorization implementation, production state journal or new data schema.
+
+EXACT INCIDENT IDENTITY
+DELIVERY_MISSING_DERIVATIVE contains ImageKey, derivative slot, format, published
+generation, failed public pathname, first/last observation, response status and
+verification state. Example:
+  i-gJ9dPt9 | M | WebP | checksum c299... / serial 5
+This is not a gallery-wide "some image failed" notice. Query strings are excluded
+from the stored incident identity; unknown IDs/private sizes/foreign hosts cannot
+select storage keys. Public paths map through the management publication manifest,
+not a new visitor-time registry lookup. Deduplicate by image/slot/format/generation.
+
+Detect the original WebP error BEFORE installImageDeliveryFallback rewrites it to
+JPEG; a successful fallback must not hide the affected WebP. Prefer existing CDN
+error observations where the account actually exposes them. A bounded browser
+error event can use the existing analytics transport; it cannot authorize repair.
+No new per-success-image logging Worker. A provider-error feed with ImageKey/path
+detail remains to be demonstrated, not assumed from aggregate HTTP status counts.
+Without that feed, browser-only detection misses non-JavaScript/unvisited defects;
+publication verification covers changed objects, not arbitrary future deletion.
+State this limitation until detection is proven. No new monitoring schedule.
+
+IMAGE MANAGER FLOW (PROPOSED)
+An incident card displays title/thumbnail, ImageKey, "Medium WebP missing", current
+generation and an explicit Repair derivative action. Wayne does not choose bucket
+keys, inspect storage, identify a gallery from memory, or diagnose CDN routing.
+
+The existing authenticated /__k4stats/images family owns the action. Reuse the
+analytics Worker's Basic-auth administrator gate, same-origin/CSRF checks and
+bounded JSON parser. Proposed new POST /__k4stats/images/repair accepts incidentId
+and expected published revision, never arbitrary URLs/keys. The server resolves
+the approved manifest and validates the incident before enqueueing a repair job.
+Public ingestion cannot supply an administrator flag; the prototype's trusted
+administrator argument stands in for the existing server gate in tests only.
+
+Automatic diagnosis in that authenticated action:
+  1. Resolve current published generation; stale incident -> recheck current state.
+  2. Check exact public alias and its expected R2 source hash/MIME/dimensions.
+  3. Alias matches and route healthy -> resolve without rewriting or conversion.
+  4. Alias missing/corrupt, verified source exists -> restore only that alias,
+     targeted purge, verify the public bytes and clear the incident.
+  5. Source derivative missing -> prepare only affected public size/format under
+     existing source/watermark/transform/storage guards, then publish/verify it.
+  6. Source/alias healthy but route/headers wrong -> identify the exact failed
+     configuration automatically. Restore only an approved known configuration
+     where permissions allow; otherwise expose a precise operator-required state,
+     with the repair job/context intact. Do not regenerate good image bytes.
+
+Record queued -> checking -> restoring/preparing -> purging -> verifying -> resolved
+or a precise hold reason. Repeat clicks/jobs use one idempotency key. Source-change
+or concurrent-promotion conflict must never overwrite the newer generation. Only
+mark resolved after public verification, not merely after a PUT or ready flag.
+
+KNOWN EXISTING CODE GAPS
+cloudflare-worker/src/analytics/images/route.js /retry returns alreadyReady based
+on state.readyIds. It cannot repair a physically missing object still marked ready.
+The current /summary attention list is gated on progress.failed, so it can hide
+such an incident completely. Both need incident-aware behavior independent of the
+preparation-failed count. The existing cloud consumer accepts only acquire/scan/
+batch; a derivative-scoped repair job requires deliberate support. prepareCloudImage
+also short-circuits current ready metadata and normally rebuilds all five slots;
+do not masquerade a targeted repair as visitor acquisition or regenerate everything.
+Existing reserveTransforms reserves three conversions/image; a one-derivative
+repair must reserve/measure its real work, retaining all allowance safeguards.
+
+GRADUATION / REPLACEMENT
+Required derivative and alias manifests are explicit and format-correct. Admission
+checks complete physical verification, dimensions, nonzero bytes, MIME, hashes,
+source watermark policy, published revision and protection headers. A missing or
+unverified required variant blocks permanent admission. Expeditions continue using
+their current SmugMug freshness/delivery until admission and publication succeed.
+
+Stage a replacement as pending while retaining published checksum/serial/assets.
+Do not mutate published source selection before preparation succeeds. Compare the
+expected current revision before committing. An urgent restriction follows the
+approved urgent policy instead of serving the old server-side derivative.
+
+R2 writes across alias objects are not atomic. Production adapter work still needs
+a durable per-alias journal, conditional promotion, partial failure resume/rollback,
+and public verification. The pure commit contract tests readiness/concurrency but
+does NOT prove atomic multi-object promotion. Keep the published record unchanged
+until all required candidate writes and verification pass; report/repair any mixed
+promotion window and retain prior verified aliases for rollback. Purge all aliases
+affected by a change, never the whole catalog. No manual second publish or Astro
+build for replacement of existing artwork.
+
+Remaining integration: authenticated route + renderer incident cards; manifest/
+incident storage; automatic diagnosis adapters; derivative-scoped executor and
+budgets; replacement journal; targeted purge permissions; public verification and
+provider error-feed validation. Deployment of either analytics or image-management
+Worker still needs explicit approval. No DB schema migration is proposed yet.
+
+ADMIN FUNCTION IMPACT (PREPARATION ONLY)
+Existing admin lane stays live and authenticated, with private no-store responses.
+No public browsing or Netlify function is added. An owner repair needs a bounded
+control-plane action and work only for affected aliases, with exact reads/writes/
+conversion reservations reported per actual plan before execution. Existing Image
+Manager summary polling remains owner-driven; no public polling or new schedule.
+Budgets for the production adapter must include status and journal writes. These
+contracts do not authorize recurring audits, database records or live repair runs.

@@ -85,19 +85,41 @@ export const siteNav = [
                 "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
                 "children": [
 {
-                    "label": "Color",
+                    "label": "Portraits — Color",
                     "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color",
+                    "toggleGroup": "native-american-portraits",
+                    "toggleLabel": "C",
                     "code": "P-S1-Ss5-Sss3-Ssss1",
                     "slug": "na-color",
                     "type": "gallery-source"
                   },
 {
-                    "label": "Black & White",
+                    "label": "Portraits — B&W",
                     "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White",
+                    "toggleGroup": "native-american-portraits",
+                    "toggleLabel": "B",
                     "code": "P-S1-Ss5-Sss3-Ssss2",
                     "slug": "na-black--white",
                     "type": "gallery-source"
-                  }
+                  },
+{
+  "label": "Narratives — Color",
+  "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+                    "toggleGroup": "native-american-narratives",
+                    "toggleLabel": "C",
+  "code": "P-S1-Ss5-Sss3-Ssss3",
+  "slug": "na-narratives-color",
+  "type": "gallery-source"
+},
+{
+  "label": "Narratives — B&W",
+  "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+                    "toggleGroup": "native-american-narratives",
+                    "toggleLabel": "B",
+  "code": "P-S1-Ss5-Sss3-Ssss4",
+  "slug": "na-narratives-black-white",
+  "type": "gallery-source"
+}
                 ],
                 "code": "P-S1-Ss5-Sss3",
                 "slug": "native-americans",

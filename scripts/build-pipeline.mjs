@@ -6,17 +6,19 @@ import {spawn} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {buildPlan} from './lib/build-plan.mjs';
 import {buildEnvironment} from './lib/build-resources.mjs';
+import {sealImageImportRelease} from './lib/image-import-build.mjs';
 export async function runBuildPipeline({jobs}={}) {
  const resources=buildEnvironment(jobs===undefined?process.env:{...process.env,K4_BUILD_JOBS:String(jobs)});jobs=resources.profile.generatorJobs;
  const root=process.cwd(),pkg=JSON.parse(fs.readFileSync('package.json')),started=performance.now();
- const report={startedAt:new Date().toISOString(),jobs,resources:resources.profile,logicalCpus:os.cpus().length,steps:[],status:'running',productionDeployed:false};
+ const report={runId:crypto.randomUUID(),startedAt:new Date().toISOString(),jobs,resources:resources.profile,logicalCpus:os.cpus().length,steps:[],status:'running',productionDeployed:false};
  const reportFile=path.join(root,'.netlify/build-pipeline.json');fs.mkdirSync(path.dirname(reportFile),{recursive:true});
  const pending=new Map(buildPlan.map(step=>[step.id,step])),running=new Map(),done=new Set();let failure;
  const ids=new Set(buildPlan.map(step=>step.id));
  for(const step of buildPlan){if(!pkg.scripts[step.id])throw Error('Missing build stage '+step.id);for(const dep of step.dependencies)if(!ids.has(dep))throw Error('Unknown dependency '+dep);}
- const env=resources.env;
+ const env={...resources.env,K4_BUILD_RUN_ID:report.runId};
  console.log('[pipeline] RESOURCES '+JSON.stringify(resources.profile));
  const persist=()=>fs.writeFileSync(reportFile,JSON.stringify({...report,seconds:(performance.now()-started)/1000},null,2)+'\n');
+ persist();
  function start(step) {
   pending.delete(step.id);const at=performance.now(),row={id:step.id,dependencies:step.dependencies,command:pkg.scripts[step.id],startedSeconds:(at-started)/1000};report.steps.push(row);
   console.log('[pipeline] START '+step.id);
@@ -43,6 +45,7 @@ export async function runBuildPipeline({jobs}={}) {
  report.completedStages=done.size;report.expectedStages=buildPlan.length;
  report.feedSha256=crypto.createHash('sha256').update(fs.readFileSync('public/google-merchant-feed.xml')).digest('hex');persist();
  if(failure)throw failure;
+ try{await sealImageImportRelease(root,report);}catch(error){report.status='failed';persist();throw error;}
  console.log('[pipeline] COMPLETE '+((performance.now()-started)/1000).toFixed(2)+'s; all '+buildPlan.length+' stages and pricing guard passed.');return report;
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {

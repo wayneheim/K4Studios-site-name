@@ -56,7 +56,7 @@ export const galleryData = [
   },
   {
     "id": "i-CGgQbpL",
-    "title": "The Wire Between",
+    "title": "Devil's in the Details",
     "description": "A young Native American woman stands at a barbed wire fence at Fiddlers Green, South Dakota, her back turned to the camera and her long braided hair falling over a fringed buckskin dress. One hand rests on the wire beside a weathered wooden fence post, and above her a wide sky fills with towering clouds. The frame holds her at the edge of the open land, caught between the fence line and everything beyond it. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A young Native American woman with long braided hair in a fringed buckskin dress stands at a barbed wire fence with her back to the camera beneath a wide, cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-CGgQbpL/0/L9VXDrDHJN72BcbnDNVFPH3x5LfDrZ8MFFpvvJ7R4/XL/_WHO1617-Edit-Edit-2-XL.jpg",
@@ -87,7 +87,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The wire runs where the land stops being hers to walk. Her hand rests on it the way a question rests - unanswered, and not going anywhere. The sky keeps the rest of the story, and it is not telling.\n\n© Wayne Heim",
+    "story": "Twisted and spurred, miles of division separating what was once one. Carves, segments, and divides with indifference to the past — past and traditions that worked.\n\nIn the name of \"progress and innovation... for the betterment of all.\" Coming and going, and no way yet to tell which is which.\n\nBent, stretched taut, held under pressure... Something has to give.",
     "notes": "The light is open and high, the sun softened by cloud so that the buckskin reads warm against the blue of the sky and the pale grass. The composition places the woman low in the frame beneath a vast sky, the diagonal of the barbed wire cutting across the image and leading the eye from the weathered post toward her hand. The fence line gives the portrait its structure: a horizontal boundary that the figure stands just behind, half turned away. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the turned back: the sitter's face is withheld, and the portrait asks the viewer to read a person from posture, dress, and the hand on the wire instead. The effect is quiet and watchful; the viewer stands behind her at the fence, sharing the pause rather than observing it.",
     "rating": 4,
     "galleries": [
@@ -128,7 +128,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "One stands. One sits. The years between them need no bridge - they have a blanket, a rifle, and a sky that keeps getting bigger. Whatever is coming has not arrived yet, and the waiting is the work.\n\n© Wayne Heim",
+    "story": "One stands. One sits. The years between them need no bridge - they have a blanket, a rifle, and a sky that keeps getting bigger. Whatever is coming has not arrived yet, and the waiting is the work.",
     "notes": "The light is open and high, the sun breaking through cloud so that the buckskin and the blanket's stripes read warm against the blue of the sky. The composition stacks the two figures in a single vertical, the standing warrior rising behind the seated elder, the diagonal of the rifle cutting across the lower frame and leading the eye between them. The sky takes the upper half of the image, vast and unsettled, giving the pair a scale larger than themselves. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the pairing itself: no solitary figure against the land, but two generations held in one frame, the younger standing guard over the older. The effect is solemn and watchful; the stillness between the two men holds the viewer as surely as any action would.",
     "rating": 4,
     "galleries": [
@@ -205,7 +205,7 @@ export const galleryData = [
       "painterly photography"
     ],
 
-    "story": "The horns speak first. The rock answers second. Everything after that is waiting - the rifle across his knees, the light coming down in pieces, the grass holding still. The sound has not come yet, and the ravine is in no hurry to give it one.\n\n© Wayne Heim",
+    "story": "The horns speak first. The rock answers second. Everything after that is waiting - the rifle across his knees, the light coming down in pieces, the grass holding still. The sound has not come yet, and the ravine is in no hurry to give it one.",
     "notes": "The light comes from above and behind, breaking through the grass at the top of the ravine so that the warrior is lit in pieces - bright on the headdress, shadowed in the rock. The composition is a narrow vertical cut, the stone walls framing the figure on both sides and the diagonal of the rifle leading the eye across his lap. The wildflowers at the upper edge soften the hard rock, giving the image a color contrast between the pale stone and the green and purple growth. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the low crouch: no standing figure against the sky, no horse, no open range - the portrait puts its warrior down in the earth, hidden in a fold of the land. The effect is coiled and watchful; the viewer looks down into the ravine and feels the held breath of a moment before something happens.",
     "rating": 4,
 
@@ -290,7 +290,7 @@ export const galleryData = [
       "painterly photography"
     ],
 
-    "story": "The knife is already up. The shield is already turned. The buffalo on it has watched this ground longer than any of them, and it does not blink. The hills hold their breath. Whatever comes over the ridge will meet the waiting first.\n\n© Wayne Heim",
+    "story": "The knife is already up. The shield is already turned. The buffalo on it has watched this ground longer than any of them, and it does not blink. The hills hold their breath. Whatever comes over the ridge will meet the waiting first.",
     "notes": "The light is open and high, the sun breaking through cloud so that the buckskin reads warm against the green of the hills and the pale rock. The composition places the warrior low and left in the frame, the diagonal of his raised arm and the round shield giving the image its two anchors, while the wide sky and the rolling hills fill the rest. The shield's painted buffalo sits at the center of the frame, a dark shape against the pale hide, drawing the eye first. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the crouch: no standing figure against the sky, no horse, no open range - the portrait puts its warrior down on the rock, coiled and ready, the fight or the flight still undecided. The effect is taut and immediate; the viewer feels the moment just before movement, held at the edge of the outcrop.",
     "rating": 4,
 
@@ -432,7 +432,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The arm goes up first. The sound follows. The sky is wide enough to take it all, and the rifle points at nothing the eye can name. What answers comes later - if it comes at all.\n\n© Wayne Heim",
+    "story": "The arm goes up first. The sound follows. The sky is wide enough to take it all, and the rifle points at nothing the eye can name. What answers comes later - if it comes at all.",
     "notes": "The light is open and high, the sun breaking through cloud so that the green buckskin and the beadwork read vivid against the blue and gray of the sky. The composition is a rising diagonal, the raised arm and the rifle making one long line from the lower frame to the upper edge, the warrior's face set just below it. The sky takes most of the image, vast and unsettled, giving the shout a scale larger than the man. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the cry itself: no stoic stillness, no quiet gaze - the portrait catches its warrior mid-shout, the sound still in the air, the moment unresolved. The effect is electric and immediate; the viewer hears the shout before seeing the man, and the raised rifle holds the eye until the sound fades.",
     "rating": 4,
     "galleries": [
@@ -506,7 +506,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The hand goes up before the words do. The horse knows the shape of it - it has carried this signal before, and it holds still under the weight. The prairie takes the sound and keeps it. Whatever is being called has not answered yet.\n\n© Wayne Heim",
+    "story": "The hand goes up before the words do. The horse knows the shape of it - it has carried this signal before, and it holds still under the weight. The prairie takes the sound and keeps it. Whatever is being called has not answered yet.",
     "notes": "The light is open and high, the sun softened by cloud so that the white horse reads bright against the pale grass and the gray-blue sky. The composition places the rider and horse low in the frame beneath a vast sky, the diagonal of the raised arm leading the eye upward and the long feathers of the headdress trailing down behind him, giving the image its vertical counterweight. The horse's profile gives the portrait its calm center against the rider's urgency. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the raised hand: no weapon, no reins pulled tight, no charge - the portrait catches its warrior signaling, the message still in the air. The effect is open and watchful; the viewer stands on the prairie with the rider, waiting for the answer the raised hand expects.",
     "rating": 4,
     "galleries": [
@@ -545,7 +545,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The barrel does the talking now. The eye behind it does not blink. The mist holds everything else - the elder, the ground, the distance - and gives back nothing. Whatever the sights have found has not moved either.\n\n© Wayne Heim",
+    "story": "The barrel does the talking now. The eye behind it does not blink. The mist holds everything else - the elder, the ground, the distance - and gives back nothing. Whatever the sights have found has not moved either.",
     "notes": "The light is soft and diffused, the mist scattering it so that the warrior's face reads sharp against the hazy ground behind him. The composition is a tight close-up, the rifle's barrel making a strong diagonal across the frame and the warrior's eye set just above it, the elder a second, quieter presence at the left edge. The shallow depth holds only the shooter in focus; everything else falls away into warmth and haze. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the direction of the aim: no distant target, no profile shot - the rifle points out of the frame at the viewer, and the portrait makes the viewer the thing being watched. The effect is confrontational and intimate; the viewer feels found by the sights and held there, unable to look away first.",
     "rating": 4,
     "galleries": [
@@ -601,7 +601,7 @@ export const galleryData = [
   },
   {
     "id": "i-nCx27XD",
-    "title": "The Parley",
+    "title": "Mule Trade",
     "description": "A Native American warrior in a full feathered headdress and a cowboy in a black hat and red vest meet face to face on horseback at Fiddlers Green, South Dakota, the warrior's white horse and the cowboy's brown horse standing nose to nose in the tall grass. The warrior's feathers trail down his back, the cowboy holds a pipe between his teeth, and above them a dramatic cloudy sky fills the frame. The two riders hold still in the open prairie, neither advancing and neither turning away. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A Native American warrior in a feathered headdress on a white horse meets a cowboy in a black hat and red vest on a brown horse face to face on the prairie, the horses standing nose to nose beneath a cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-nCx27XD/0/NHTDFgvkkZqbB8LXPPwcNCHrSb8F9PmrV4KBVMcBs/XL/_WHO1200-Edit-XL.jpg",
@@ -636,7 +636,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The horses stop first. The men do not. The pipe smoke rises and the feathers do not move, and the prairie holds the space between the two riders the way a held breath holds. Nothing has been decided. Nothing has been refused. The meeting is the whole of it, for now.\n\n© Wayne Heim",
+    "story": "The horses stop first. The men do not. The pipe smoke rises and the feathers do not move, and the prairie holds the space between the two riders the way a held breath holds. Nothing has been decided. Nothing has been refused. The meeting is the whole of it, for now.",
     "notes": "The light is open and high, the sun softened by cloud so that the white horse reads bright against the pale grass and the brown horse and red vest read warm against the gray-blue sky. The composition is a wide horizontal, the two riders placed at opposite thirds with the meeting point of the horses' noses at the center, the tall grass giving a low foreground and the vast sky filling the upper half. The symmetry of the encounter - one rider on each side, one horse white and one brown - gives the image its balance. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the meeting itself: no solitary figure against the land, no chase, no standoff with weapons - the portrait puts two worlds on horseback face to face, the pipe smoke and the stillness doing the talking. The effect is measured and watchful; the viewer stands on the prairie between the two riders, held in the pause before the first word.",
     "rating": 4,
     "galleries": [
@@ -745,7 +745,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The sky takes most of the frame, and the rider takes the rest. The horns point at nothing the eye can find, and the pinto walks on, unhurried, into the pale. What waits ahead has not shown itself, and the rider is in no hurry to meet it.\n\n© Wayne Heim",
+    "story": "The sky takes most of the frame, and the rider takes the rest. The horns point at nothing the eye can find, and the pinto walks on, unhurried, into the pale. What waits ahead has not shown itself, and the rider is in no hurry to meet it.",
     "notes": "The light is pale and diffused, the hazy sky scattering it so that the rider and horse read as a soft dark shape against the bright air. The composition is a study in scale: the warrior and pinto sit low in the frame, small and still, while the empty sky takes the upper three-quarters of the image and gives the pair a vastness larger than themselves. The two curved horns make the only verticals in the frame, rising against the pale ground like a signature. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the emptiness itself: no landscape, no action, no face - the portrait gives its warrior almost nothing to stand on and asks the viewer to feel the size of the sky instead. The effect is hushed and spacious; the viewer looks up into the pale air with the rider and feels how small a journey can be, and how large.",
     "rating": 4,
     "galleries": [
@@ -758,7 +758,7 @@ export const galleryData = [
   },
   {
     "id": "i-87mwd9t",
-    "title": "The Spear Across the Sky",
+    "title": "A Line Drawn",
     "description": "A Native American warrior rides a white horse at Fiddlers Green, South Dakota, a full feathered headdress fanning behind his head and a beaded breastplate across his bare chest. He holds a long spear horizontally overhead in both hands, the shaft stretching beyond the frame on either side, and the white horse stands in profile beneath him. Above them a dramatic cloudy sky fills the tall frame, warm and painterly, the clouds towering over the small figure below. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A Native American warrior in a feathered headdress and beaded breastplate rides a white horse, holding a long spear horizontally overhead, beneath a dramatic cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-87mwd9t/2/MwNVxP4GnJhzpzCLGzBbskLjcNkvRw77SvLHFwmnS/XL/_WHO2047-Edit-Edit-XL.jpg",
@@ -789,7 +789,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "The spear does not point. It rests - a long line across the sky, held in both hands. The horse stands under it, steady as the clouds are not. Whatever the line is measuring has not been found yet, and the rider is in no hurry to lower it.\n\n© Wayne Heim",
+    "story": "The spear does not point. It rests - a long line across the sky, held in both hands. The horse stands under it, steady as the clouds are not. Whatever the line is measuring has not been found yet, and the rider is in no hurry to lower it.",
     "notes": "The light is soft and diffused, the cloud scattering it so that the white horse and the feathered headdress read bright against the warm tones of the sky. The composition is a tall vertical, the rider and horse placed low in the frame with the spear making a strong horizontal across the middle, the vast clouds filling the upper half and giving the figure a scale larger than itself. The horizontal of the spear against the vertical of the frame gives the image its tension: a line held still in a sky that will not hold still. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the spear itself: no rifle, no raised arm, no charge - the portrait holds its warrior in a moment of balance, the long shaft level across the sky, the purpose still undeclared. The effect is poised and watchful; the viewer stands under the clouds with the rider, waiting for the line to tip.",
     "rating": 4,
     "galleries": [
@@ -835,7 +835,7 @@ export const galleryData = [
   },
   {
     "id": "i-rkvTsCG",
-    "title": "What the Dark Keeps",
+    "title": "From the Shadowed Edge of Dawn",
     "description": "Three Native American warriors lie prone on a grassy hilltop at Fiddlers Green, South Dakota, rifles aimed into the dark beneath a deep blue night sky. The warrior in front aims straight toward the viewer, his face lit behind the sights, while two more crouch behind him with rifles raised and feathered headdresses catching the faint light. A red blanket lies on the grass beside them, and the hill falls away into darkness on every side. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Three Native American warriors lie prone on a grassy hilltop at night, rifles aimed, beneath a deep blue sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-rkvTsCG/3/K2nR7s9cRbRNtKsfV7bLdvG7Ld46FGn3X6H7LBHMK/XL/_HF26679-Edit-Edit-XL.jpg",
@@ -866,7 +866,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "Nobody moves. The grass holds three rifles and three men, and the dark keeps the rest. The one in front does not blink. What comes over the hill has not arrived yet - and the night is in no hurry to give it up.\n\n© Wayne Heim",
+    "story": "Nobody moves. The grass holds three rifles and three men, and the dark keeps the rest. The one in front does not blink. What comes over the hill has not arrived yet - and the night is in no hurry to give it up.",
     "notes": "The light is low and warm against the cold blue of the night, a firelit glow catching the warriors' faces and the grass while the sky stays deep and dark above them. The composition is a low horizontal, the three figures arranged in depth across the hilltop - the nearest in sharp focus, the two behind softening into the dark - with the grass giving a low foreground and the night sky filling the upper half. The red blanket at the lower edge is the only warm color in the frame, drawing the eye down to the grass. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the night itself: no daylight, no open sky, no solitary figure - the portrait puts its warriors in the dark, low on a hill, the ambush still waiting. The effect is tense and hushed; the viewer lies on the hill with the three men, holding still in the dark, waiting for what comes over the crest.",
     "rating": 4,
     "galleries": [
@@ -879,7 +879,7 @@ export const galleryData = [
   },
   {
     "id": "i-qrgr2Sr",
-    "title": "Two on the Ridge",
+    "title": "Signs",
     "description": "Two Native American warriors ride horseback along a grassy prairie ridge at Fiddlers Green, South Dakota, one on a white horse and the other on a pinto, both in feathered headdresses and holding long weapons upright. The riders face the camera across the tall grass, spaced apart on the crest, while behind them a dark and dramatic cloudy sky presses down over the open land. The frame holds the pair at the edge of the storm, still and watchful in the wide expanse. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two Native American warriors in feathered headdresses ride horseback on a grassy prairie ridge, one on a white horse and the other on a pinto, beneath a dark cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-qrgr2Sr/1/Khgs8R6cGKhVKjW5G7rdqzmnmx5MXwcVc8PCNPczk/XL/_WHO1849-Edit-XL.jpg",
@@ -910,7 +910,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "Two horses. Two riders. One ridge. The sky crowds down behind them, dark and heavy, and the grass bends under a wind the riders do not feel. The weapons stand upright, and the waiting stands with them. What comes up the ridge has not shown itself - and the two do not move to meet it.\n\n© Wayne Heim",
+    "story": "Two horses. Two riders. One ridge. The sky crowds down behind them, dark and heavy, and the grass bends under a wind the riders do not feel. The weapons stand upright, and the waiting stands with them. What comes up the ridge has not shown itself - and the two do not move to meet it.",
     "notes": "The light is low and dramatic, the storm-dark clouds breaking just enough to catch the riders and horses in a pale glow against the dark sky. The composition is a wide horizontal, the two riders placed at opposite thirds with the ridge line running between them and the tall grass giving a low foreground, the vast sky filling the upper half. The symmetry of the pair - one horse white, one pinto, both riders upright with weapons raised - gives the image its balance. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the pairing itself: no solitary figure against the land, no chase, no standoff - the portrait holds two riders on a ridge, the storm behind them, the meeting still to come. The effect is stately and watchful; the viewer stands on the prairie below the ridge, looking up at the two figures, held in the pause before the storm breaks.",
     "rating": 4,
     "galleries": [
@@ -950,7 +950,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "Aiming is the quiet part. The rifle rests where her cheek already knows it, and the braid hangs still over one shoulder. Nothing has been decided yet - except that she will not be the one to hurry it. What stands in front of her has not moved. Neither has she.\n\n© Wayne Heim",
+    "story": "Aiming is the quiet part. The rifle rests where her cheek already knows it, and the braid hangs still over one shoulder. Nothing has been decided yet - except that she will not be the one to hurry it. What stands in front of her has not moved. Neither has she.",
     "notes": "The light is warm and close, falling across her face and the fringe of the buckskin while the background dissolves into a soft, painterly haze. The composition is a tight close-up, the face filling the frame with the rifle's line cutting diagonally across it and the braid dropping vertically down one side, the two lines holding the portrait in balance. In the lineage of the Pictorialist portrait, the image trades distance for intimacy, letting texture and tone carry what a wider scene would explain. The non-traditional choice is the subject herself: no rider on a ridge, no figure against the land - a woman aiming, filling the frame, the story held in the pause before the shot. The effect is immediate and unflinching; the viewer stands close enough to feel the aim, held in the stillness of a moment that has not yet broken.",
     "rating": 4,
     "galleries": [
@@ -1024,7 +1024,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "One finger carries the whole story. The headdress trails behind him, the fringe catches the wind, and the prairie holds still for a man already halfway to wherever he is pointing. Whatever waits out there has not answered yet - and he is not waiting for it to.\n\n© Wayne Heim",
+    "story": "One finger carries the whole story. The headdress trails behind him, the fringe catches the wind, and the prairie holds still for a man already halfway to wherever he is pointing. Whatever waits out there has not answered yet - and he is not waiting for it to.",
     "notes": "The light is warm and low, washing the figure and the feathers in a pale gold while the background dissolves into a soft, dusty haze. The composition is a wide horizontal, the warrior placed left of center with his extended arm drawing a strong diagonal across the frame and the empty prairie opening to the right, the gesture itself becoming the leading line. In the lineage of the Pictorialist portrait, the image lets movement and atmosphere carry the subject rather than stillness. The non-traditional choice is the direction: no face to the camera, no confrontation - a figure in profile, already turned away, pointing at something the viewer cannot see. The effect is urgent and open-ended; the viewer follows the arm out past the frame, held in the moment before whatever is out there answers.",
     "rating": 4,
     "galleries": [
@@ -1062,7 +1062,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "Somewhere downrange, something waits. Her hair blows loose across her face, the rifle steadies in the foreground, and one eye stays on the line. The wind moves. She does not. What she is aiming at has not shown itself - and the barrel does not waver.\n\n© Wayne Heim",
+    "story": "Somewhere downrange, something waits. Her hair blows loose across her face, the rifle steadies in the foreground, and one eye stays on the line. The wind moves. She does not. What she is aiming at has not shown itself - and the barrel does not waver.",
     "notes": "The light is warm and close, falling across her face and the fringe of the buckskin while the background dissolves into a soft, painterly haze. The composition is a tight close-up, the rifle's dark line cutting across the lower frame and the face held above it, the loose hair giving a diagonal of movement against the stillness of the aim. In the lineage of the Pictorialist portrait, the image trades distance for intimacy, letting texture and tone carry what a wider scene would explain. The non-traditional choice is the direction of the aim: no distant ridge, no figure against the land - the barrel points out of the frame, straight at the viewer, and the whole image hangs on that line. The effect is immediate and unflinching; the viewer stands downrange with the rifle's line running straight toward them, held in a pause that does not let go.",
     "rating": 4,
     "galleries": [
@@ -1174,7 +1174,7 @@ export const galleryData = [
   },
   {
     "id": "i-4kjL5dN",
-    "title": "Nose to Nose",
+    "title": "Greatings",
     "description": "A cowboy in a black hat with a pipe in his mouth rides a brown horse on the prairie at Fiddlers Green, South Dakota, facing a Native American warrior in a feathered headdress on a white horse, the two horses standing nose to nose in the tall grass. The riders face each other across the narrow space between the horses while a dramatic cloudy sky presses down over the open land, the wide frame holding the meeting at the center of the empty expanse. Nothing has been decided between them, and the pause is the whole of the picture. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A cowboy in a black hat on a brown horse faces a Native American warrior in a feathered headdress on a white horse, the two horses nose to nose on a prairie beneath a dramatic cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-4kjL5dN/0/Kz5RR6FpQbwSvT4jCX2dXkw566NrSGj5GrfzvbSJ8/XL/_WHO1138-Edit-XL.jpg",
@@ -1207,7 +1207,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "Neither rider speaks first. The horses stand nose to nose in the tall grass, and the prairie holds its breath around them. The pipe smoke curls up and thins. Whatever was supposed to happen here has not happened yet - and neither man is in a hurry to make it happen.\n\n© Wayne Heim",
+    "story": "Neither rider speaks first. The horses stand nose to nose in the tall grass, and the prairie holds its breath around them. The pipe smoke curls up and thins. Whatever was supposed to happen here has not happened yet - and neither man is in a hurry to make it happen.",
     "notes": "The light is low and dramatic, the clouds breaking just enough to catch the riders and horses in a pale glow against the dark sky. The composition is a wide horizontal, the two riders placed at opposite thirds with the horses meeting at the center and the tall grass giving a low foreground, the vast sky filling the upper half. The pairing itself gives the image its balance: a brown horse against a white one, a black hat against feathers, two men facing each other across a space no wider than a handshake. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the meeting itself: no chase, no standoff, no solitary figure against the land - two riders face to face on the open prairie, the first word still unspoken. The effect is tense and watchful; the viewer stands in the grass between the two horses, held in the silence before the meeting breaks.",
     "rating": 4,
     "galleries": [
@@ -1249,7 +1249,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "Up the hill, the flag goes first. The rifle follows, held high against a sky that has already chosen its color. The grass bends under a wind the man does not feel. Whatever waits below the hill has not arrived yet - and he is not the one who will lower his arm first.\n\n© Wayne Heim",
+    "story": "Up the hill, the flag goes first. The rifle follows, held high against a sky that has already chosen its color. The grass bends under a wind the man does not feel. Whatever waits below the hill has not arrived yet - and he is not the one who will lower his arm first.",
     "notes": "The light is bright and open, the sun catching the gold of the buckskin and the red of the flag against a deep blue sky scattered with white cloud. The composition is a tall vertical, the figure placed low on the crest with the flag rising above him and the rifle's line cutting diagonally across the sky, the hill's slope giving a strong diagonal from the lower corner. In the lineage of the Pictorialist portrait, the image lets color and atmosphere carry the subject rather than detail. The non-traditional choice is the flag itself: no rider, no weapon aimed, no figure against the land - a single red standard on a hilltop, the story held in what it signals. The effect is bold and open; the viewer stands below the crest looking up at the figure, the red of the flag staying with them long after the rest of the image fades.",
     "rating": 4,
     "galleries": [
@@ -1384,7 +1384,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "If the elder speaks, the warrior listens. The rifle rests in the young hands, and the blanket rests on the old shoulders. The sky behind them is wide enough for both, and the mist does not choose a side. What comes next has not shown itself. The mist holds the rest.\n\n© Wayne Heim",
+    "story": "If the elder speaks, the warrior listens. The rifle rests in the young hands, and the blanket rests on the old shoulders. The sky behind them is wide enough for both, and the mist does not choose a side. What comes next has not shown itself. The mist holds the rest.",
     "notes": "The light is soft and pale, the mist washing the sky into a warm haze that leaves the two figures standing out in quiet relief. The composition is a tall vertical, the young warrior filling the lower frame with the elder rising behind him, the feather and the rifle giving vertical lines that carry the eye up into the open sky. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the pairing: no lone warrior, no chase, no standoff - two generations in a single frame, the story held between them. The effect is quiet and weighty; the viewer stands close to the pair, held in the stillness of a moment that belongs to both of them.",
     "rating": 4,
     "galleries": [
@@ -1548,7 +1548,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "Profile is a kind of silence. The braid falls over one shoulder, the tipi rises behind her, and the light holds everything still. She does not turn toward the camera. What comes next has not arrived yet - and the prairie is not in a hurry to bring it.\n\n© Wayne Heim",
+    "story": "Profile is a kind of silence. The braid falls over one shoulder, the tipi rises behind her, and the light holds everything still. She does not turn toward the camera. What comes next has not arrived yet - and the prairie is not in a hurry to bring it.",
     "notes": "The light is soft and warm, washing the tipi's canvas and the girl's braid in a pale gold while the background dissolves into a creamy, painterly haze. The composition is a tall vertical, the girl placed low in the frame with the tipi's poles rising behind her and the open sky filling the upper half, the profile itself becoming the leading line. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the turn away: no gaze held, no story told outright - a girl in profile before a tipi, the story held in what she does not show. The effect is quiet and tender; the viewer stands beside the tipi looking at the girl's turned face, held in the stillness of a moment that asks nothing of them.",
     "rating": 4,
     "galleries": [
@@ -1621,7 +1621,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "Down go the eyes. Down goes the light. The doll stays where small hands put it, and the tipi rises behind her into the pale sky. Nothing here is in a hurry - least of all the girl, who is not looking at the camera and not about to start.\n\n© Wayne Heim",
+    "story": "Down go the eyes. Down goes the light. The doll stays where small hands put it, and the tipi rises behind her into the pale sky. Nothing here is in a hurry - least of all the girl, who is not looking at the camera and not about to start.",
     "notes": "The light is soft and warm, washing the girl's braids and the fringe of the buckskin in a pale gold while the background dissolves into a creamy, painterly haze. The composition is a tall vertical, the girl filling the frame with the tipi's poles rising behind her and the open sky filling the upper half, the downward gaze giving a diagonal that carries the eye to the small doll in her hands. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the downward look: no gaze held, no smile offered - a girl with her doll, already turned inward, the story held in what she keeps to herself. The effect is quiet and tender; the viewer stands close to the girl, held by a gaze that does not meet theirs and does not need to.",
     "rating": 4,
     "galleries": [
@@ -1788,9 +1788,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 47,
-    "themes": {
-      "na-narrative-color-images": 40
-    }
+    "themes": {}
   },
   {
     "id": "i-h679dhn",
@@ -1821,9 +1819,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 48,
-    "themes": {
-      "na-narrative-color-images": 13
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -1855,9 +1851,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 49,
-    "themes": {
-      "na-narrative-color-images": 12
-    }
+    "themes": {}
   },
   {
     "id": "i-567K6d3",
@@ -1892,9 +1886,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 50,
-    "themes": {
-      "na-narrative-color-images": 42
-    }
+    "themes": {}
   },
   {
     "id": "i-jWFcDHr",
@@ -1929,9 +1921,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 51,
-    "themes": {
-      "na-narrative-color-images": 36
-    }
+    "themes": {}
   },
   {
     "id": "i-qnRRJK2",
@@ -1965,9 +1955,7 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 52,
-    "themes": {
-      "na-narrative-color-images": 44
-    }
+    "themes": {}
   },
   {
     "id": "i-LwWLjbH",
@@ -2002,9 +1990,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 53,
-    "themes": {
-      "na-narrative-color-images": 41
-    }
+    "themes": {}
   },
   {
     "id": "i-7hD9CCh",
@@ -2040,9 +2026,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 54,
-    "themes": {
-      "na-narrative-color-images": 0
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -2076,9 +2060,7 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 55,
-    "themes": {
-      "na-narrative-color-images": 11
-    }
+    "themes": {}
   },
   {
     "id": "i-zjtVmT8",
@@ -2112,9 +2094,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 56,
-    "themes": {
-      "na-narrative-color-images": 28
-    }
+    "themes": {}
   },
   {
     "id": "i-zZJbbHG",
@@ -2144,9 +2124,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 57,
-    "themes": {
-      "na-narrative-color-images": 20
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -2179,9 +2157,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 58,
-    "themes": {
-      "na-narrative-color-images": 39
-    }
+    "themes": {}
   },
   {
     "id": "i-bxDjH9c",
@@ -2212,9 +2188,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 59,
-    "themes": {
-      "na-narrative-color-images": 22
-    }
+    "themes": {}
   },
   {
     "id": "i-whbHxkn",
@@ -2248,9 +2222,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 60,
-    "themes": {
-      "na-narrative-color-images": 31
-    },
+    "themes": {},
     "contentSource": "human"
   },
   {
@@ -2284,9 +2256,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 61,
-    "themes": {
-      "na-narrative-color-images": 8
-    }
+    "themes": {}
   },
   {
     "id": "i-Ns73cwK",
@@ -2317,9 +2287,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 62,
-    "themes": {
-      "na-narrative-color-images": 14
-    }
+    "themes": {}
   },
   {
     "id": "i-6NQ6hQZ",
@@ -2350,9 +2318,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 63,
-    "themes": {
-      "na-narrative-color-images": 18
-    },
+    "themes": {},
     "contentSource": "ai"
   },
   {
@@ -2390,9 +2356,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 64,
-    "themes": {
-      "na-narrative-color-images": 43
-    }
+    "themes": {}
   },
   {
     "id": "i-sGW55ch",
@@ -2424,9 +2388,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 65,
-    "themes": {
-      "na-narrative-color-images": 46
-    }
+    "themes": {}
   },
   {
     "id": "i-vJgKthL",
@@ -2467,9 +2429,7 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 66,
-    "themes": {
-      "na-narrative-color-images": 5
-    }
+    "themes": {}
   },
   {
     "id": "i-R7jg62J",
@@ -2502,9 +2462,7 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 67,
-    "themes": {
-      "na-narrative-color-images": 37
-    }
+    "themes": {}
   },
   {
     "id": "i-7VSrLtw",
@@ -2575,7 +2533,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "The staff points up. The eyes point down. The headdress trails feathers and fur, the braids hang still, and the pale sky takes the rest. He does not look up. The sky stays pale, and the staff stays upright.\n\n© Wayne Heim",
+    "story": "The staff points up. The eyes point down. The headdress trails feathers and fur, the braids hang still, and the pale sky takes the rest. He does not look up. The sky stays pale, and the staff stays upright.",
     "notes": "The light is soft and pale, washing the fur and feathers of the headdress in a muted gold while the sky dissolves into a smooth, painterly blue. The composition is a tall vertical, the man's profile placed low in the frame with the staff rising at the edge and the empty sky filling the upper half, the downward gaze giving a diagonal that carries the eye to the feathered staff. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the downcast look: no confrontation, no display - a man in a feathered headdress, already turned inward, the story held in what he keeps to himself. The effect is quiet and weighty; the viewer stands close to the man, the pale sky behind him, and the downcast look lingers after the rest of the frame is gone.",
     "rating": 4,
     "galleries": [
@@ -2588,7 +2546,7 @@ export const galleryData = [
   },
   {
     "id": "i-dzbLJ9N",
-    "title": "A Hand Up",
+    "title": "Trust and Discovery",
     "description": "Two Native American women and a bearded man stand with two horses in a forest at Medora, North Dakota, one woman in a yellow fringed dress reaching up toward a horse's head while the other woman stands apart in the green light. The bearded man in a wide-brimmed hat watches from behind as the horse lowers its head to the woman's hand, the trees closing around them in a soft, painterly green. The tall frame holds the group close, the forest's leaves and branches filling the background, the reaching hand the center of the picture. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Two Native American women and a bearded man stand with two horses in a forest, one woman reaching toward a horse's head.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg",
@@ -2619,7 +2577,7 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "Between the trees, a hand reaches up. The horse lowers its head to meet it, the bearded man watches from behind, and the other woman stands apart in the green light. The forest does not hurry. Neither does the hand.\n\n© Wayne Heim",
+    "story": "Between the trees, a hand reaches up. The horse lowers its head to meet it, the bearded man watches from behind, and the other woman stands apart in the green light. The forest does not hurry. Neither does the hand.",
     "notes": "The light is soft and green, filtering through the trees to fall across the women's dresses and the horses' coats while the forest dissolves into a painterly wash of leaves. The composition is a tall vertical, the group placed low in the frame with the horses rising on either side and the trees filling the upper half, the reaching arm giving a diagonal that carries the eye from the woman's hand to the horse's lowered head. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the gentleness: no chase, no standoff, no open prairie - a hand reaching for a horse in the trees, the story held in the touch. The effect is quiet and tender; the viewer stands in the forest with the group, held by a touch that does not need words.",
     "rating": 4,
     "galleries": [
@@ -2662,7 +2620,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "Both arms go out at once. The white dress and the yellow dress stand shoulder to shoulder, and the pointing does not waver. The light holds where it is, and the two do not look back. The arms stay out. The story stays open.\n\n© Wayne Heim",
+    "story": "Both arms go out at once. The white dress and the yellow dress stand shoulder to shoulder, and the pointing does not waver. The light holds where it is, and the two do not look back. The arms stay out. The story stays open.",
     "notes": "The light is warm and even, falling across the white and yellow dresses and the fringe while the background dissolves into a soft, mottled gold. The composition is a wide horizontal, the two women placed at the center with their extended arms drawing a strong line across the frame and the open backdrop giving them room, the pairing itself becoming the leading line. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the pairing: no lone portrait, no still pose - two women shoulder to shoulder, both pointing, the story held in the gesture. The effect is bright and open; the viewer stands with the pair, the pointing arms still out, and the image does not let go.",
     "rating": 4,
     "galleries": [
@@ -2782,7 +2740,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "One feather stands taller than the rest. The boy stands his ground. The breastplate hangs to his waist, the bow rests in his hand, and the prairie goes on behind him in every direction. He does not smile. The hills hold still. So does the boy.\n\n© Wayne Heim",
+    "story": "One feather stands taller than the rest. The boy stands his ground. The breastplate hangs to his waist, the bow rests in his hand, and the prairie goes on behind him in every direction. He does not smile. The hills hold still. So does the boy.",
     "notes": "The light is soft and pale, washing the boy's headdress and breastplate in a muted gold while the prairie dissolves into a hazy, painterly expanse. The composition is a wide horizontal, the boy placed at the center with the rolling hills stretching behind him and the pale sky filling the upper half, the tall feather giving a vertical line that carries the eye up into the open sky. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the youth: no grown warrior, no rider, no weapon raised - a boy with a bow, standing small in a wide land, the story held in how young he is. The effect is quiet and weighty; the viewer stands on the prairie with the boy, small against the hills, and the boy's steady look stays with them.",
     "rating": 4,
     "galleries": [

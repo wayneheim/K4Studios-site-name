@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-10",
+  "scope": "First and repeat visits across the homepage, landing, gallery, all, chapter and article pages; source and browser pipeline audit.",
+  "productionChanges": "None. No deployment, CDN purge, route edit, credential change, repair or analytics change.",
+  "conclusion": "No global request, redirect, hydration or navigation loop found in the sampled paths. Finite duplicate image downloads and a recoverable shared-widget hydration mismatch are confirmed. First-document response waits and some intentional navigation delays explain a substantial part of the observed cold-page pause.",
+  "method": {
+    "samples": "Six distinct pages, each visited once and then revisited in the same browser context.",
+    "cacheMeaning": "First browser visits, not deliberately purged CDN origins. No cache warming or purge performed.",
+    "writeAvoidance": "Audit browser blocked analytics, acquisition and function calls to avoid audit-generated writes. Real HTML, CSS, JavaScript, fonts and photographs were loaded. Earlier exact chapter-click tests also ran with analytics enabled.",
+    "limitations": [
+      "This is a bounded sample, not a percentile benchmark or an exhaustive route proof.",
+      "No controlled pre-rollout timing baseline exists, so these measurements do not establish a numerical regression from yesterday.",
+      "Page load is not the same metric as first visible photograph or visual animation completion.",
+      "Homepage first-visit total included 2682 ms of audit-browser proxy initialization. Its 2924 ms apparent TTFB must not be attributed to the website; its post-send response wait was about 91 ms."
+    ]
+  },
+  "timingsMilliseconds": [
+    { "page": "landing", "firstTtfb": 381, "firstDomReady": 829, "firstLoad": 829, "repeatLoad": 71 },
+    { "page": "gallery", "firstTtfb": 340, "firstDomReady": 436, "firstLoad": 551, "repeatLoad": 123 },
+    { "page": "all", "firstTtfb": 385, "firstDomReady": 568, "firstLoad": 569, "repeatLoad": 117 },
+    { "page": "chapter", "firstTtfb": 333, "firstDomReady": 363, "firstLoad": 407, "repeatLoad": 54 },
+    { "page": "article", "firstTtfb": 240, "firstDomReady": 476, "firstLoad": 954, "repeatLoad": 168 }
+  ],
+  "findings": [
+    {
+      "id": "overlapping-image-warming",
+      "status": "Confirmed",
+      "evidence": "Gallery first visit fetched 12 artwork/size/format groups through different URLs with more than one actual transfer. Combined wire bytes in those groups: 865523. Redundant transfer lower bound, retaining the largest transfer per group: 432745 bytes.",
+      "sources": ["src/components/GalleryPreviewStrip.astro", "src/components/GalleryInfo.jsx", "src/components/ChapterGalleryBase.jsx", "src/components/ImageBar2.jsx", "src/utils/warmImage.ts"],
+      "cause": "Rendered semantic aliases and compact warmer aliases identify the same photograph but occupy separate browser cache entries. GalleryPreviewStrip also has its own unshared Image warmer.",
+      "attribution": "Mixed legacy and changed behavior. Compact warmers predate native delivery; recently corrected exact semantic URL warming can overlap those older warmers. This is finite duplication, not a loop.",
+      "recommendedFix": "Use the exact rendered URL for warming and one shared deduplication path. Retain the approved two-ahead/one-behind chapter window and delay optional grid warming."
+    },
+    {
+      "id": "eager-gallery-catalog",
+      "status": "Confirmed",
+      "evidence": "Gallery first visit transferred 2931759 JavaScript bytes across 117 transferring script requests, including unrelated gallery datasets.",
+      "sources": ["src/components/GalleryInfo.jsx:40", "src/components/GalleryShellCore.astro"],
+      "cause": "GalleryInfo eagerly imports every Galleries and Other data module to resolve data for one selected gallery.",
+      "attribution": "The eager imports already exist in HEAD; not introduced by the native R2 release.",
+      "recommendedFix": "Supply the selected gallery's needed data from the static build, or import only that gallery, preserving the static introduction, hero and theme behavior."
+    },
+    {
+      "id": "video-widget-hydration-rebuild",
+      "status": "Causally verified in isolated browser",
+      "evidence": "React recovered error 418 on home, landing and gallery. VideoModalCta's initial DOM lacked its 5121-character style child; React restored it during client rendering. Restoring that same CSS to its expected position in the audit browser before hydration eliminated the error. One React renderer observed.",
+      "sources": ["src/components/VideoModalCta.jsx:104", "src/middleware.ts:263"],
+      "cause": "HTML cleanup hoists body style tags into head, including a style tag that React expects to own inside this component.",
+      "attribution": "Preexisting mechanism; middleware is unchanged by current delivery work.",
+      "recommendedFix": "Move the widget CSS to a stylesheet so server and client agree on the component tree. This rebuild affects the widget once, not the whole page repeatedly."
+    },
+    {
+      "id": "series-registry-cache-bypass",
+      "status": "Confirmed",
+      "evidence": "Public series registry uses a timestamp query and cache:no-store on every document initialization. Gallery sample transferred about 234 KB over 201 ms; chapter about 233 KB over 191 ms.",
+      "sources": ["src/data/seriesDefinitions.js:84"],
+      "attribution": "Preexisting cache-404 workaround, unrelated to per-image R2 freshness.",
+      "recommendedFix": "Use the public static registry with a deliberate cache/version policy while retaining admin live reads and pricing's approved Save-build-deploy workflow. It is background work, not proof that the main photograph waits on the registry."
+    },
+    {
+      "id": "intentional-navigation-delay",
+      "status": "Confirmed in source",
+      "evidence": "Some menu links wait 150 ms after starting prefetch before setting location. The collection-loading overlay has a separate 60 ms different-document delay. Existing entry animations also affect perceived readiness.",
+      "sources": ["src/utils/prefetchGallery.ts:60", "src/components/siteNavMenu.jsx", "src/components/siteNavMenuHome.jsx", "src/layouts/BaseLayout.astro"],
+      "attribution": "The 150 ms helper predates this work; there is no universal newly added 500 ms timer.",
+      "recommendedFix": "Remove the unconditional menu wait if warming can start on intent or continue without holding navigation. Do not remove useful viewer transitions merely to improve a synthetic load metric."
+    },
+    {
+      "id": "chapter-edge-map-dependency",
+      "status": "Confirmed in source; isolated contribution not measured",
+      "evidence": "smart-404 Edge handling awaits imageIdMap before context.next on artwork detail URLs, even for valid physical pages. Cold isolates may fetch the approximately 366 KB static map. Module promise coalescing prevents repeated concurrent map loads in the same isolate.",
+      "sources": ["netlify/edge-functions/smart-404-edge.ts"],
+      "attribution": "Preexisting; cannot explain all regular cold-page pauses because ordinary non-artwork pages skip that lookup.",
+      "recommendedFix": "Review build-known map use or missing-response-only lookup while preserving historical artwork redirects. Measure separately before changing Edge behavior."
+    },
+    {
+      "id": "legacy-jpeg-compatibility-hop",
+      "status": "Confirmed expected behavior",
+      "evidence": "Five literal JPEG URLs in the article sample redirected once with 307 to img-worker and returned 200. Native WebPs did not take this path.",
+      "attribution": "The extra compatibility redirect is part of the native delivery rollout. It is an extra dependency for retained JPEG requests, not a redirect loop.",
+      "recommendedFix": "Use verified native WebPs for suitable first-party rendered image references while preserving legacy JPEG links and consumers requiring real JPEG bytes. No JPEG catalog is required."
+    }
+  ],
+  "negativeChecks": [
+    "All twelve sampled visits returned HTTP 200 and displayed real photographs without sampled image failures.",
+    "All sampled pages had zero history changes and zero resize callbacks in the final settled second.",
+    "No canonical document redirect chains or repeated gallery initialization loop observed.",
+    "Full-gallery loading coalesces concurrent callers; image recovery has a bounded WebP-to-JPEG sequence.",
+    "Development image cache plugin is disabled in production; build reconciliation and healing do not run on visitor page requests.",
+    "Readiness data compressed growth is about 2857 bytes over HEAD, not a newly added multi-megabyte visitor lookup.",
+    "No new public SSR route introduced by this audit or identified in the native delivery changes."
+  ],
+  "fixOrder": [
+    "Unify exact-URL image warming and remove redundant preview/carousel warmers.",
+    "Eliminate the video widget's hydration mismatch.",
+    "Stop importing the entire gallery catalog for one landing page.",
+    "Remove unnecessary public registry cache bypass with a suitable publication policy.",
+    "Remove artificial menu delay; separately evaluate Edge map dependency and first-party JPEG references."
+  ],
+  "releaseInventory": {
+    "changeInInvocations": "Zero; audit only. No added timers, recurring tasks, visitor functions or writes.",
+    "publicBrowsingHtml": "Existing physical build-generated pages; existing Netlify Edge routing remains. Observed HTML browser policy public,max-age=3600,must-revalidate predates audit and was not changed.",
+    "ssrRoutesUnchanged": ["/admin/GalleryDataSwapper", "/admin/gallerydataswapper", "/admin/print/certificate/:certificateId", "/admin/print/certificate/:certificateid", "/api/cart/quote"],
+    "budgetNote": "Admin remains one standing live-data lane; cart quote remains its approved transaction lane. This audit does not change their cache policies or daily invocation budgets and did not measure a new daily budget.",
+    "expeditions": "Unchanged; artwork remains on SmugMug, outside R2.",
+    "tracking": "Still pending independently; no analytics Worker or D1 schema change."
+  },
+  "localEvidence": [
+    "tmp/navigation-pipeline-audit-20261210/browser-results.json",
+    "tmp/navigation-pipeline-audit-20261210/react-roots.json",
+    "tmp/navigation-pipeline-audit-20261210/video-hydration-comparison.json",
+    "tmp/navigation-pipeline-audit-20261210/video-style-proof.json"
+  ]
+}

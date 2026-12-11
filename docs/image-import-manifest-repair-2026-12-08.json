@@ -1,0 +1,340 @@
+{
+  "checkedAt": "2026-12-08T17:40:34.129Z",
+  "cause": "Image worker requests an older versioned CDN manifest which omits imported and Archive image IDs; the unversioned published manifest already contains their working source URLs.",
+  "oldManifest": "https://www.k4studios.com/image-manifest.json?v=20261204-restored-677a1a59a032",
+  "preparedManifest": "https://www.k4studios.com/image-manifest.json?v=20261208-imports-de82cf7eeb44",
+  "omittedIds": 24,
+  "curatedImages": 10,
+  "archiveImages": 14,
+  "byPublicGallery": {
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color": 1,
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color": 5,
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color": 4,
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White": 1,
+    "/Other/Archive": 14
+  },
+  "sourceChecks": {
+    "checked": 48,
+    "failed": []
+  },
+  "browser": {
+    "scope": "Actual modified worker code, real published refreshed manifest and SmugMug image bytes; browser /img requests intercepted locally; production is unchanged",
+    "narrativeCards": [
+      {
+        "id": "i-CDWDNGQ",
+        "photo": {
+          "src": "http://localhost:4321/img/i-CDWDNGQ/s/horned-western-cowboy-art.jpg",
+          "width": 250,
+          "height": 187
+        }
+      },
+      {
+        "id": "i-gJ9dPt9",
+        "photo": {
+          "src": "http://localhost:4321/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.jpg",
+          "width": 250,
+          "height": 187
+        }
+      },
+      {
+        "id": "i-H9WnQws",
+        "photo": {
+          "src": "http://localhost:4321/img/i-H9WnQws/s/rifle-at-the-creek-western-cowboy-art.jpg",
+          "width": 250,
+          "height": 168
+        }
+      },
+      {
+        "id": "i-gPdCB7R",
+        "photo": {
+          "src": "http://localhost:4321/img/i-gPdCB7R/s/denim-and-dots-western-cowboy-art.jpg",
+          "width": 250,
+          "height": 187
+        }
+      },
+      {
+        "id": "i-JwPHbxK",
+        "photo": {
+          "src": "http://localhost:4321/img/i-JwPHbxK/s/the-grey-in-the-green-western-cowboy-art.jpg",
+          "width": 250,
+          "height": 176
+        }
+      }
+    ],
+    "photographsDecoded": 24,
+    "passed": true
+  },
+  "tests": {
+    "passed": 12,
+    "failed": 0
+  },
+  "deployment": {
+    "performed": true,
+    "worker": "k4-image-proxy",
+    "currentVersionId": "dc7d7493-82a4-458a-9efc-dbc415893590",
+    "uploaded": true,
+    "triggersDeployed": true,
+    "wranglerExitCode": 0,
+    "netlifyBuildPerformed": false,
+    "netlifyDeployPerformed": false,
+    "scope": "One image manifest URL version updated in k4-image-proxy. Analytics worker and Netlify deployment unchanged."
+  },
+  "affected": [
+    {
+      "id": "i-t8L7vRk",
+      "title": "Chin on Her Hand",
+      "routes": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
+      ]
+    },
+    {
+      "id": "i-CDWDNGQ",
+      "title": "Horned",
+      "routes": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color"
+      ]
+    },
+    {
+      "id": "i-KVG74h3",
+      "title": "The Buffalo Watches",
+      "routes": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color"
+      ]
+    },
+    {
+      "id": "i-w5qVTLZ",
+      "title": "Downrange",
+      "routes": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color"
+      ]
+    },
+    {
+      "id": "i-4kjL5dN",
+      "title": "Nose to Nose",
+      "routes": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color"
+      ]
+    },
+    {
+      "id": "i-jF6NGMV",
+      "title": "Both Hands on the Reins",
+      "routes": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
+      ]
+    },
+    {
+      "id": "i-gJ9dPt9",
+      "title": "The Pack Horse",
+      "routes": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-H9WnQws",
+      "title": "Rifle at the Creek",
+      "routes": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-gPdCB7R",
+      "title": "Denim and Dots",
+      "routes": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-JwPHbxK",
+      "title": "The Grey in the Green",
+      "routes": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
+      ]
+    },
+    {
+      "id": "i-xNB7ZSk",
+      "title": "No Second Shot",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-R3CqrBr",
+      "title": "Where the Lesson Begins",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-4dnFJRg",
+      "title": "Tin Cup Philosophy",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-g2x5F67",
+      "title": "Of One Mind and Body #2",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-kvNsMGB",
+      "title": "What the Paper Says",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-b2k3Wd5",
+      "title": "Smoke and Silence",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-DK8t88F",
+      "title": "Closing the Distance",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-7Gh7Gq5",
+      "title": "Nothing Left to Say",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-8X7hMPk",
+      "title": "Standing the Night",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-r9dGJJx",
+      "title": "Not Alone in the Dark",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-s3f9DST",
+      "title": "Standing Guard",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-xgqQnWv",
+      "title": "Dust and Resolve",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-6QFpvwm",
+      "title": "No Easy Ground",
+      "routes": [
+        "/Other/Archive"
+      ]
+    },
+    {
+      "id": "i-xhZhRpL",
+      "title": "Frontier Patience",
+      "routes": [
+        "/Other/Archive"
+      ]
+    }
+  ],
+  "completedAt": "2026-12-08T17:52:29.545Z",
+  "liveVerification": {
+    "checkedAt": "2026-12-08T17:51:12.600Z",
+    "thumbnailChecks": 48,
+    "failed": [],
+    "realGalleryPhotographs": [
+      {
+        "id": "i-CDWDNGQ",
+        "title": "Horned",
+        "src": "https://www.k4studios.com/img/i-CDWDNGQ/s/horned-western-cowboy-art.jpg?__k4delivery=r2-20261129",
+        "width": 250,
+        "height": 187
+      },
+      {
+        "id": "i-gJ9dPt9",
+        "title": "The Pack Horse",
+        "src": "https://www.k4studios.com/img/i-gJ9dPt9/s/the-pack-horse-western-cowboy-art.jpg?__k4delivery=r2-20261129",
+        "width": 250,
+        "height": 187
+      },
+      {
+        "id": "i-H9WnQws",
+        "title": "Rifle at the Creek",
+        "src": "https://www.k4studios.com/img/i-H9WnQws/s/rifle-at-the-creek-western-cowboy-art.jpg?__k4delivery=r2-20261129",
+        "width": 250,
+        "height": 168
+      },
+      {
+        "id": "i-gPdCB7R",
+        "title": "Denim and Dots",
+        "src": "https://www.k4studios.com/img/i-gPdCB7R/s/denim-and-dots-western-cowboy-art.jpg?__k4delivery=r2-20261129",
+        "width": 250,
+        "height": 187
+      },
+      {
+        "id": "i-JwPHbxK",
+        "title": "The Grey in the Green",
+        "src": "https://www.k4studios.com/img/i-JwPHbxK/s/the-grey-in-the-green-western-cowboy-art.jpg?__k4delivery=r2-20261129",
+        "width": 250,
+        "height": 176
+      }
+    ],
+    "browserScope": "Production collection HTML and its production assets; browser traffic transported through Node without replacing any response bytes. Analytics and function endpoints excluded."
+  },
+  "futureImports": {
+    "preparedLocally": true,
+    "change": "Normal release --release-data purge now includes the exact versioned manifest and image route map URLs used by the proxy, alongside unversioned public files.",
+    "activation": "Used on the next normal production release from this workspace; not a separate hosted service.",
+    "freshness": "New curated images must be included in a normal site build/publish. CDN purge invalidates the source data URLs. Existing in-memory worker manifest may remain for up to one hour during healthy operation; stale fallback can persist through upstream fetch failures. Expedition live-refresh behavior is unchanged."
+  },
+  "servingInventory": {
+    "scope": "No Netlify build or deployment in this change. Existing route admission carried forward from docs/local-build-release-2026-12-08/ssr-inventory.json; cache/budget evidence from docs/function-budget-release-2026-11-30.json. No new measurement of daily transaction/admin volume was taken.",
+    "publicBrowsing": {
+      "newSsrRoutes": 0,
+      "addedNetlifyFunctionInvocationsPerDay": 0
+    },
+    "remainingSSR": [
+      {
+        "lane": "Admin: one standing live-data exception",
+        "routes": [
+          "/admin/GalleryDataSwapper",
+          "/admin/gallerydataswapper",
+          "/admin/print/certificate/:certificateId",
+          "/admin/print/certificate/:certificateid"
+        ],
+        "cachePolicy": "Existing live admin lane; no shared cache. Last recorded Data Swapper response: no-cache. Certificate source has no explicit cache override. No policy changed.",
+        "expectedInvocationsPerDay": "Existing Wayne-only request volume; complete-day measured budget unavailable in the recorded evidence. One controlled administrative read was measured in an earlier short sample, which is not a daily budget.",
+        "addedInvocationsPerDay": 0
+      },
+      {
+        "lane": "Transaction",
+        "route": "/api/cart/quote",
+        "cachePolicy": "no-store",
+        "expectedInvocationsPerDay": "Netlify: 1 invocation x actual quote requests/day, including invalid requests. Daily request count is not measured in this change.",
+        "addedInvocationsPerDay": 0
+      }
+    ],
+    "cloudflare": {
+      "imageWorker": "Existing image requests; existing successful JPEG cache policy public, max-age=31536000, immutable, or existing R2/migration policy when applicable. No new public endpoint or scheduled work.",
+      "manifestCache": "Existing in-memory/Worker cache: 3600 seconds; published manifest source CDN: max-age=86400. Policy unchanged.",
+      "addedInvocationsPerDay": 0
+    },
+    "netlify": {
+      "addedInvocationsPerDay": 0
+    },
+    "adminDailyBudgetMeasured": null
+  }
+}

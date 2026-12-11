@@ -1,0 +1,31 @@
+{
+  "status": "Prepared configuration only; do not activate before permanent namespace, publishing and rollback readiness are verified",
+  "publicBucket": "k4-public-display",
+  "originHostname": "image-origin.k4studios.com",
+  "privateBucket": "k4-images remains private",
+  "nativeScope": ["S WebP", "M WebP"],
+  "retainedWorkerScope": ["legacy JPEG", "L", "XL", "src", "X2", "exceptional fallback"],
+  "workerRoutesAfterCutover": [
+    {"pattern":"www.k4studios.com/img-worker/*","script":"k4-image-proxy"},
+    {"pattern":"k4studios.com/img-worker/*","script":"k4-image-proxy"}
+  ],
+  "nativePathExpression": "(http.request.uri.path wildcard r\"/img/i-*/s.webp\" or http.request.uri.path wildcard r\"/img/i-*/m.webp\" or http.request.uri.path wildcard r\"/img/i-*/s/*.webp\" or http.request.uri.path wildcard r\"/img/i-*/m/*.webp\")",
+  "semanticRewrites": [
+    {"size":"s","match":"/img/*/s/*.webp","pathExpression":"wildcard_replace(http.request.uri.path, r\"/img/*/s/*.webp\", r\"/img/${1}/s.webp\")","query":"preserve"},
+    {"size":"m","match":"/img/*/m/*.webp","pathExpression":"wildcard_replace(http.request.uri.path, r\"/img/*/m/*.webp\", r\"/img/${1}/m.webp\")","query":"preserve"}
+  ],
+  "retainedWorkerRedirect": {
+    "scope":"www and apex; GET/HEAD; /img/ paths outside nativePathExpression",
+    "targetExpression":"concat(\"https://\", http.host, \"/img-worker/\", substring(http.request.uri.path, 5))",
+    "statusCode":307,
+    "preserveQueryString":true,
+    "workerAdapter":"Implemented and locally tested after Wayne approval: enable IMAGE_NATIVE_FALLBACK_ENABLED=true only for the controlled rollout. The adapter normalizes only /img-worker/ to /img/ before the same Worker parsing and protections. Production flag/routes remain unchanged."
+  },
+  "connector": {"scope":"www/apex; GET/HEAD; compact S/M WebP paths after internal rewrite only","provider":"R2","origin":"image-origin.k4studios.com"},
+  "protection": {"nativeResponseHeaders":"Reuse the accepted pilot protections: nosniff; noai/noimageai; retain normal S/M image indexing; no Set-Cookie or private source URL leak","originTLSMinimum":"1.2","originPathScope":"Only compact S/M WebPs, GET/HEAD","waf":"Preserve current protections and extend the existing /img/ Ahrefs-path branch to /img-worker/; append origin restrictions to the existing block action rather than exceeding Free's five-rule limit"},
+  "cache": {"success":"Respect public, max-age=86400, must-revalidate and Age; no stale serving while updating","errors":"No cached image 404/403/5xx","ruleOrder":"Specific native image cache/error policies after broader rules; do not alter unrelated cache policies"},
+  "targetedPurge": {"method":"POST","url":"https://api.cloudflare.com/client/v4/zones/bb6ab9b09eedd5be046ef4940b4ffe20/purge_cache","exampleBody":{"prefixes":["www.k4studios.com/img/i-gJ9dPt9/","k4studios.com/img/i-gJ9dPt9/","image-origin.k4studios.com/img/i-gJ9dPt9/"]},"scope":"Only the changed artwork; post-transform prefix; all query variants; never purge everything"},
+  "cutoverOrder": ["Provision and physically verify the public S/M namespace while existing image routes remain intact", "Configure the independent publisher binding and scoped purge identity; verify missing-file repair and safe replacement", "Approve/implement the retained-Worker prefix adapter and test only the unproven routing/purge details", "Stage protection, redirect, rewrite, cache and Connector rules", "Verify both retained-Worker prefix routes before removing either original /img/ route", "Remove original /img/ Worker routes only when every preceding check passes; observe settled routing before final verification"],
+  "rollback": "Restore original www and apex /img/* Worker routes first. Verify settled original delivery, then disable only new delivery redirect/rewrite/Connector/cache rules. Retain published public objects and aliases; do not delete them during rollback.",
+  "sources": ["https://developers.cloudflare.com/rules/transform/url-rewrite/reference/parameters/","https://developers.cloudflare.com/workers/configuration/routing/routes/","https://developers.cloudflare.com/cache/how-to/purge-cache/","https://developers.cloudflare.com/cache/how-to/purge-cache/purge_by_prefix/"]
+}

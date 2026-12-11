@@ -74,6 +74,7 @@ export async function fetchPricingConfig() {
 
 let registryCache = null;
 let registryLoadPromise = null;
+const publicRegistryUrl = import.meta.env?.PUBLIC_SERIES_REGISTRY_URL || '/data/seriesRegistry.json';
 
 // Load series registry (cached - for initial page load, not for admin editing)
 export async function loadSeriesRegistry() {
@@ -82,10 +83,7 @@ export async function loadSeriesRegistry() {
   
   registryLoadPromise = (async () => {
     try {
-      // Always add a querystring cache-buster.
-      // We've seen CDN/edge cache a 404 for the bare URL; a querystring reliably bypasses that.
-      const cacheBuster = Date.now();
-      const res = await fetch(`/data/seriesRegistry.json?_t=${cacheBuster}`, { cache: "no-store" });
+      const res = await fetch(publicRegistryUrl);
       if (res.ok) {
         registryCache = await res.json();
         return registryCache;

@@ -27,7 +27,7 @@ const forceImageSize = (src = "", size: string = "s") => {
 <section id={id} class:list={["collection-dock", variant === "wall-art" && "collection-dock--wall-art"]} aria-labelledby={`${id}-heading`}>
   <div class="dock-heading">
     <div>
-      <h2 id={`${id}-heading`}><span class="dock-active-prefix"></span><span class="dock-active-title">{currentTitle}</span></h2>
+      <h2 id={`${id}-heading`}><span class="dock-active-prefix"></span><span class="dock-active-title">Explore Other Collections</span></h2>
     </div>
   </div>
   <div class="dock-shell">
@@ -116,7 +116,7 @@ const forceImageSize = (src = "", size: string = "s") => {
     display:flex;
     align-items:flex-start;
     justify-content:center;
-    margin-bottom:10px;
+    margin-bottom:4px;
     text-align:center;
   }
   .dock-heading h2 {
@@ -126,7 +126,7 @@ const forceImageSize = (src = "", size: string = "s") => {
     font-weight:400;
     font-size:1.38rem;
     line-height:1.35;
-    min-height:1.9em;
+    min-height:1.5em;
   }
   .dock-active-title {
     color:#6d4d34;
@@ -362,7 +362,11 @@ const forceImageSize = (src = "", size: string = "s") => {
     window.addEventListener("resize", centerCurrentCard);
 
     dockCards.forEach((card) => {
-      if (card.getAttribute("data-current") === "true") return;
+      if (card.getAttribute("data-current") === "true") {
+          card.addEventListener('mouseenter', () => setDockTitle(fallbackTitle, ''));
+          card.addEventListener('focus', () => setDockTitle(fallbackTitle, ''));
+          return;
+        }
       card.addEventListener("mouseenter", () => setDockTitle(card.getAttribute("data-dock-title"), card.getAttribute("data-dock-prefix") ?? "Browse"));
       card.addEventListener("focus", () => setDockTitle(card.getAttribute("data-dock-title"), card.getAttribute("data-dock-prefix") ?? "Browse"));
     });

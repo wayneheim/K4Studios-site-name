@@ -8,6 +8,7 @@ import { execSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {canonicalArtworkSitemapLink} from '../src/utils/merchantCanonical.server.js';
+import {nativeNarrativeRoutes, preferredNativeNarrativePath} from '../src/utils/nativeNarrativeRoutes.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -539,7 +540,10 @@ function generateUrlEntry(image, urlBase, lastmod = null) {
     return null;
   }
 
-  const pageUrl = canonicalArtworkSitemapLink(`${SITE_URL}${urlBase}/${image.id}`);
+  const originalPageUrl = `${SITE_URL}${urlBase}/${image.id}`;
+  const pageUrl = canonicalArtworkSitemapLink(originalPageUrl);
+  // Native narrative guests are indexed once, in their owning gallery sitemap.
+  if (preferredNativeNarrativePath([new URL(pageUrl).pathname]) && pageUrl !== originalPageUrl) return null;
   // Use proxy URLs capped at L - never expose XL or raw SmugMug URLs to bots.
   // Google now documents image:loc as the only active image-specific tag here;
   // titles/captions/licenses belong on the HTML page and structured data.
@@ -641,6 +645,13 @@ async function processSection(section) {
 }
 
 async function main() {
+  for (const route of nativeNarrativeRoutes) SECTIONS.push({
+    name: `wild-west-native-american-narratives-${route.tone.toLowerCase()}`,
+    displayName: `Native American Narratives - ${route.tone}`,
+    indexName: 'wild-west',
+    indexDisplayName: 'Wild West Image Sitemaps',
+    galleries: [{dataPath: `../src/data${route.gallery}.mjs`, urlBase: route.gallery}],
+  });
   console.log('🖼️  Generating Per-Section Image Sitemaps...\n');
 
   const sitemapIndex = [];

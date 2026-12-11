@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-10T23:58:07.185Z",
+  "status": "passed",
+  "origin": "local physical dist HTML",
+  "checks": [
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+      "works": 30,
+      "favorites": 5,
+      "oimWithFavorites": 1,
+      "photosDecoded": 2,
+      "chapterNext": "i-KSjhpnn",
+      "legacyRedirect": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all",
+      "mobileOverflow": false
+    },
+    {
+      "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+      "works": 15,
+      "favorites": 5,
+      "oimWithFavorites": 0,
+      "photosDecoded": 2,
+      "chapterNext": "i-tMGHpqv",
+      "legacyRedirect": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White/all",
+      "mobileOverflow": false
+    }
+  ],
+  "landing": {
+    "fourGalleryLinks": true,
+    "featuredDoors": 2,
+    "verbatimCopy": true,
+    "descriptionAllLayers": true
+  },
+  "canonicalChapters": 45,
+  "netlifyFunctionRequests": [],
+  "browserErrors": [],
+  "screenshots": [
+    "black-white-browser.png",
+    "black-white-mobile-browser.png",
+    "color-browser.png",
+    "color-mobile-browser.png",
+    "landing-desktop.png",
+    "landing-mobile.png"
+  ]
+}

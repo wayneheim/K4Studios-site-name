@@ -30,7 +30,8 @@ const VALID_SIZES = ['s', 'm', 'l', 'xl'];
 
 export function warmImage(
   imageId: string,
-  size: 's' | 'm' | 'l' | 'xl' = 'l'
+  size: 's' | 'm' | 'l' | 'xl' = 'l',
+  displaySrc?: string
 ) {
   // SSR guard
   if (typeof window === 'undefined') return;
@@ -41,25 +42,32 @@ export function warmImage(
   
   // Validate ID format strictly - must be i-XXXXXXX
   const trimmedId = imageId.trim();
-  if (!VALID_ID_PATTERN.test(trimmedId)) return;
+  if (trimmedId === 'i-k4studios' || !VALID_ID_PATTERN.test(trimmedId)) return;
 
-  const key = `${trimmedId}:${size}`;
+  // Reuse the visible image's exact URL, including its delivery query, so the
+  // browser can consume the preload rather than fetching a second alias.
+  const src = displaySrc || getProxySrc(trimmedId, size);
+  let parsed: URL;
+  try { parsed = new URL(src, window.location.href); } catch { return; }
+  if (!['http:', 'https:'].includes(parsed.protocol) ||
+      !parsed.pathname.startsWith(`/img/${trimmedId}/`)) return;
+  const key = parsed.href;
   if (warmed.has(key)) return;
   warmed.add(key);
 
   const img = new Image();
   img.decoding = 'async';
   img.loading = 'eager';
+  img.fetchPriority = 'low';
   inFlight.set(key, img);
 
   const cleanup = () => {
-    // Keep it around briefly after load/error to reduce thrash.
-    setTimeout(() => inFlight.delete(key), 1000);
+    inFlight.delete(key);
   };
   img.onload = cleanup;
   img.onerror = cleanup;
 
   // IMPORTANT: Warm the canonical URL so it hits the same Cloudflare cache key
   // the real <img> requests will use.
-  img.src = getProxySrc(trimmedId, size);
+  img.src = src;
 }

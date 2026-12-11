@@ -43,7 +43,13 @@ export function validateFullMerchant({root=process.cwd(),baselineFile=path.join(
   assert.equal(release.mode,'shared');assert.equal(routing.enabled,true);
   const feed=parser.parse(fs.readFileSync(path.join(directory,'google-merchant-feed.xml'),'utf8'));
   const items=[feed.rss.channel.item].flat(),original=[parser.parse(fs.readFileSync(baselineFile,'utf8')).rss.channel.item].flat();
-  const feedIntegrity=assertMerchantFeedIntegrity(items,original,catalog.byOfferId,{migration:process.env.K4_MERCHANT_MIGRATION_CHECK==='1'});
+  const approvedFile=path.join(root,'src/data/commerce/approvedMerchantAdditions.json');
+  const approvedAdditions=fs.existsSync(approvedFile)
+    ? JSON.parse(fs.readFileSync(approvedFile,'utf8')).approvals.flatMap(approval=>{
+      assert.ok(approval.authorization&&Array.isArray(approval.items),'Merchant additions require recorded authorization and exact item records');
+      return approval.items;
+    }) : [];
+  const feedIntegrity=assertMerchantFeedIntegrity(items,original,catalog.byOfferId,{migration:process.env.K4_MERCHANT_MIGRATION_CHECK==='1',approvedAdditions});
   const compiled=new Map();let totalBytes=0;
   for(const group of catalog.groups.values()) {
     const canonical=new URL(group.canonicalUrl);assert.ok(!excludedMerchantPath(canonical.pathname));

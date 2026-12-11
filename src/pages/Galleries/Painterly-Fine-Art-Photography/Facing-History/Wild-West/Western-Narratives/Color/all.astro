@@ -1,12 +1,17 @@
 ---
 export const prerender = true;
-const activeThemeSlug = Astro.props.collectionTheme || "";
+import { resolveNarrativeColorThemeSlug } from '@/utils/narrativeColorThemeAliases.mjs';
+const activeThemeSlug = resolveNarrativeColorThemeSlug(Astro.props.collectionTheme || "",
+  '/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color');
 
-import CommercialCollectionAllPage from "@/components/all-pages/CommercialCollectionAllPage.astro";
 import { galleryData as rawGalleryData } from "@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs";
 import { entranceData } from "@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/ColorEntranceData.ts";
 import { buildWildWestAllPageDock } from "@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/dock/buildWildWestAllPageDock.ts";
 import { getFormattedLowestStandardPrintPrice } from "@/data/pricing/printSeries.js";
+
+// Shared gallery controls are enabled on every /all page.
+const showCollectionSearch = true;
+const CollectionPage = (await import("@/components/all-pages/CommercialCollectionAllPage.astro")).default;
 
 const basePath = "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color";
 const canonicalPath = `${basePath}/all`;
@@ -53,7 +58,7 @@ const copy = {
 };
 ---
 
-<CommercialCollectionAllPage activeThemeSlug={activeThemeSlug}
+<CollectionPage activeThemeSlug={activeThemeSlug} showCollectionSearch={showCollectionSearch}
   rawGalleryData={rawGalleryData}
   entranceData={entranceData}
   basePath={basePath}

@@ -4,6 +4,24 @@ import GridOimSeal from "@/components/gallery/GridOimSeal.astro";
 import GridOimPopup from "@/components/gallery/GridOimPopup.astro";
 import GridOimFootnote from "@/components/gallery/GridOimFootnote.astro";
 import { buildEditionCatalog } from "@/utils/editionCatalog.js";
+import { themes } from "@/data/themes/themes.mjs";
+import { themeMatchesGallery } from "@/utils/themeLinks.mjs";
+import imageDeliveryReady from "@/data/imageDeliveryReady.json";
+import measuredDimensions from "@/data/collectionImageDimensions.json";
+import { getWaynePicks, isWaynePicksTheme } from "@/utils/waynePicks.mjs";
+import { buildCollectionThemeGrid, getCollectionThemeGridFillers } from "@/utils/collectionThemeGrid.mjs";
+import { OIM_ONLY_CONTROL } from "@/data/themes/collectionControls.mjs";
+import { isPublishedOimImage } from "@/data/publishedClassification.mjs";
+
+// Saved image metadata is read at build time, never fetched by the filters.
+const getOrientation = (image: any) => {
+  const variants = imageDeliveryReady.images[image.id]?.variants;
+  const dimensions = variants?.l || variants?.m || variants?.s || measuredDimensions[image.id];
+  if (!dimensions?.width || !dimensions?.height) return "unknown";
+  return dimensions.width > dimensions.height ? "horizontal"
+    : dimensions.width < dimensions.height ? "vertical" : "square";
+};
+// Shared build-time collection layout and browser filters for every gallery.
 import "@/styles/edition-catalog.css";
 import Footer from "@/components/Footer.astro";
 import PrintSeriesIcon from "@/components/PrintSeriesIcon.jsx";
@@ -45,6 +63,9 @@ const {
   gatewayAdditionalParagraphs = [],
   renderCollectionIntro = true,
   activeThemeSlug = '',
+  showCollectionSearch = true,
+  favoritesLast = false,
+  showEmptyOimControl = false,
 } = Astro.props as {
   rawGalleryData: any[];
   entranceData?: any;
@@ -73,6 +94,9 @@ const {
   gatewayAdditionalParagraphs?: string[];
   renderCollectionIntro?: boolean;
   activeThemeSlug?: string;
+  showCollectionSearch?: boolean;
+  favoritesLast?: boolean;
+  showEmptyOimControl?: boolean;
 };
 
 // Ordinary collections and theme selections are physical build-time HTML.
@@ -84,9 +108,29 @@ const galleryData = rawGalleryData.filter((img: any) =>
   img.id !== "i-k4studios"
 );
 
-const filteredGalleryData = activeThemeSlug
-  ? galleryData.filter((img: any) => Boolean(img?.themes?.[activeThemeSlug]))
+// Interactive catalogs retain every card so saved theme links can switch themes
+// and Clear can restore the complete collection without a server request.
+const filteredGalleryData = activeThemeSlug && !showCollectionSearch
+  ? galleryData.filter((img: any) => img?.themes?.[activeThemeSlug] != null)
   : galleryData;
+
+const waynePicks = getWaynePicks({ themes, images: filteredGalleryData, galleryPath: configuredContentBasePath || basePath });
+const waynePickOrder = new Map(waynePicks.imageIds.map((id, index) => [id, index]));
+
+// Use the same gallery assignments as the landing page's ThemeBlock.
+// Matching image tags alone must not expose another gallery's themes.
+const collectionThemes = themes
+  .filter((theme) => !isWaynePicksTheme(theme))
+  .filter((theme) => themeMatchesGallery(theme, configuredContentBasePath || basePath, { surface: 'all' }))
+  .map((theme) => ({
+    ...theme,
+    count: filteredGalleryData.filter((image: any) => image.themes?.[theme.slug] != null).length,
+  }))
+  .filter((theme) => theme.count > 0);
+const collectionThemeGrid = buildCollectionThemeGrid(collectionThemes, waynePicks, { favoritesLast });
+const collectionThemeGridFillers = getCollectionThemeGridFillers(collectionThemeGrid.length);
+// Match GridOimSeal's ID-based published marker exactly, including same-ID twins.
+const oimCount = filteredGalleryData.filter(image => isPublishedOimImage(image.id, null)).length;
 
 const humanizeSegment = (segment = "") =>
   decodeURIComponent(String(segment || ""))
@@ -325,7 +369,7 @@ const generatedCollectionGraph = getCollectionImageGalleryGraph({
   pageUrl: canonicalUrl,
   name: `${galleryTitle} Collection`,
   description: seoDescription,
-  images: filteredGalleryData,
+  images: orderedCatalogEntries.map(entry => entry.item),
   basePath: contentBasePath,
   includeProductReferences: true,
 });
@@ -405,6 +449,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
 
 <BaseLayout title={seoTitle} description={seoDescription} meta={pageMeta} structuredDataJSON={structuredDataJson} disableAutoBreadcrumbs={true} enableKeywordLinking={true}>
   <link href="https://fonts.googleapis.com/css2?family=Glegoo:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500&display=swap" rel="stylesheet" />
 
   <div class="all-page-header-frame">
     <LandingHeader client:load breadcrumb={compactBreadcrumbHtml} />
@@ -442,7 +487,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
     <section class="collection-dock" aria-labelledby="collection-dock-heading">
       <div class="dock-heading">
         <div>
-          <h2 id="collection-dock-heading"><span id="dock-active-prefix"></span><span id="dock-active-title">{currentDockTitle}</span></h2>
+          <h2 id="collection-dock-heading"><span id="dock-active-prefix"></span><span id="dock-active-title">Explore Other Collections</span></h2>
         </div>
       </div>
       <div class="dock-shell">
@@ -502,13 +547,10 @@ const compactBreadcrumbHtml = breadcrumbHtml
     </header>
 
     <span id="collection-browser" class="collection-browser-anchor" aria-hidden="true"></span>
-    <hr class="catalog-anchor-rule" />
     {isEngrainedCollection && <p class="print-options-heading">Ultra-Limited Signature Editions &middot; Printed into Baltic Birch</p>}
     {!isEngrainedCollection && <>
-    <p class="print-options-heading">K4 Series and Limited Editions &middot; Limited Edition Prints from {getFormattedLowestSeriesPrintPrice('chronicle')} &middot; Open Editions from {getFormattedLowestStandardPrintPrice()}</p>
-
     <!-- Available Print Series -->
-    <section class="print-options" aria-labelledby="print-options-heading">
+    <section class="print-options" aria-label="Available print series">
       <div class="series-widget" aria-label="Standard K4 paper print series">
         {standardPrintSeries.map((series) => (
           <article class="series-tile" data-series-tile>
@@ -543,20 +585,19 @@ const compactBreadcrumbHtml = breadcrumbHtml
     </section>
     </>}
 
-    <!-- Catalog Tools -->
-    <section class="catalog-tools" aria-labelledby="catalog-tools-heading">
-      <div class="catalog-tools-summary">
-        <h2 id="catalog-tools-heading" class="catalog-tools-title">{gatewayCollectionName} Collection</h2>
-        <p class="catalog-tools-count" data-catalog-count aria-live="polite">{imageCount} works</p>
-      </div>
+    <!-- Catalog Tools: only enabled galleries show this panel. -->
+    {showCollectionSearch && <>
+    <div class="catalog-search-suite" data-collection-search>
+    <section class="catalog-tools" aria-label="Search and filter collection">
       <div class:list={["catalog-tools-controls", { "catalog-tools-controls--engrained": isEngrainedCollection }]}>
         {!isEngrainedCollection && <>
-        <div class="series-sort" aria-label="Sort collection by print series">
-          <span class="series-sort-label">Sorting:</span>
-          <button class="series-sort-button is-active" type="button" data-series-sort="catalog" aria-pressed="true" title="Catalog order / all works">#/&#10045;</button>
-          <button class="series-sort-button" type="button" data-series-sort="foundation" aria-pressed="false" title="Foundation first">&#9733;</button>
-          <button class="series-sort-button" type="button" data-series-sort="chronicle" aria-pressed="false" title="Chronicle first">&#8984;</button>
-          <button class="series-sort-button" type="button" data-series-sort="legend" aria-pressed="false" title="Legend first">&#10070;</button>
+        <div class="series-sort" aria-label="Filter collection by print series">
+          <span class="series-sort-label">Series:</span>
+          <button class="series-sort-button is-active" type="button" data-series-sort="catalog" aria-pressed="true" title="All print series">ALL</button>
+          <button class="series-sort-button" type="button" data-series-sort="sketch" aria-pressed="false" aria-label="Sketch series only" title="Sketch series only">&#10045;</button>
+          <button class="series-sort-button" type="button" data-series-sort="foundation" aria-pressed="false" aria-label="Foundation series only" title="Foundation series only">&#9733;</button>
+          <button class="series-sort-button" type="button" data-series-sort="chronicle" aria-pressed="false" aria-label="Chronicle series only" title="Chronicle series only">&#8984;</button>
+          <button class="series-sort-button" type="button" data-series-sort="legend" aria-pressed="false" aria-label="Legend series only" title="Legend series only">&#10070;</button>
         </div>
         <span class="catalog-tools-divider" aria-hidden="true">|</span>
         </>}
@@ -582,8 +623,86 @@ const compactBreadcrumbHtml = breadcrumbHtml
       </div>
     </section>
 
+      <section class="catalog-themes" aria-labelledby="catalog-themes-heading">
+        <div class="catalog-themes-heading">
+          <h2 id="catalog-themes-heading">Browse by theme</h2>
+          <button type="button" class="catalog-themes-clear" data-theme-clear disabled>Clear all</button>
+        </div>
+        {collectionThemes.filter(theme => theme.collectionHref).map(theme => (
+          <p class="catalog-full-collection"><a href={theme.collectionHref}>Explore the full Native American Narratives color gallery</a></p>
+        ))}
+        <div class="catalog-theme-cells" role="group" aria-label="Filter collection by theme">
+          {collectionThemeGrid.map((entry) => {
+            const isPicks = entry.kind === 'picks';
+            const descriptionId = isPicks ? 'catalog-picks-description' : `catalog-theme-description-${entry.slug}`;
+            return (
+              <div class="catalog-theme-entry" data-catalog-slot={entry.slot}>
+                <button
+                  type="button"
+                  class:list={['catalog-theme-cell', {'catalog-wayne-picks': isPicks}]}
+                  data-theme-filter={isPicks ? undefined : entry.slug}
+                  data-theme-name={isPicks ? undefined : entry.name}
+                  data-theme-aliases={isPicks ? undefined : JSON.stringify(entry.aliases || [])}
+                  data-wayne-picks-filter={isPicks ? true : undefined}
+                  data-picks-source={isPicks ? entry.source : undefined}
+                  aria-pressed="false"
+                  aria-label={isPicks ? `${entry.name} ${entry.count}` : undefined}
+                  aria-controls="collection-grid"
+                  aria-describedby={descriptionId}
+                >
+                  <span class="catalog-theme-name">{entry.name}</span>
+                  {isPicks && <span class="catalog-theme-name--compact" aria-hidden="true">{entry.compactName}</span>}
+                  <span class="catalog-theme-count">{entry.count}</span>
+                </button>
+                <span class="catalog-theme-tooltip" id={descriptionId} role="tooltip">{entry.description}</span>
+              </div>
+            );
+          })}
+          {collectionThemeGridFillers.map(filler => <div
+            class:list={['catalog-theme-placeholder', {'catalog-theme-placeholder--desktop': filler.desktop,
+              'catalog-theme-placeholder--tablet': filler.tablet, 'catalog-theme-placeholder--mobile': filler.mobile}]}
+            aria-hidden="true"
+          />)}
+        </div>
+        <div class="catalog-orientation-controls">
+          <div class="catalog-orientation-options" role="group" aria-label="Filter by image orientation">
+          <span class="catalog-orientation-label">Orientation:</span>
+          <button type="button" class="catalog-orientation-option" data-orientation-filter="horizontal" aria-pressed="true" aria-controls="collection-grid">
+            <span class="catalog-orientation-light" aria-hidden="true"></span>
+            Horizontal
+          </button>
+          <button type="button" class="catalog-orientation-option" data-orientation-filter="vertical" aria-pressed="true" aria-controls="collection-grid">
+            <span class="catalog-orientation-light" aria-hidden="true"></span>
+            Vertical
+          </button>
+          </div>
+          <div class="catalog-count-badge">
+            <hr class="catalog-count-rule" aria-hidden="true" />
+            <p class="catalog-count-label" data-catalog-count aria-live="polite">{imageCount} works</p>
+            <hr class="catalog-count-rule" aria-hidden="true" />
+          </div>
+          {(oimCount > 0 || showEmptyOimControl) && <div class="catalog-oim-entry">
+            <button type="button" class="catalog-orientation-option catalog-oim-filter"
+              data-oim-filter aria-pressed="false" aria-controls="collection-grid"
+              aria-describedby="catalog-oim-description">
+              <span class="catalog-orientation-light" aria-hidden="true"></span>
+              <img class="catalog-oim-badge" src={OIM_ONLY_CONTROL.badgeSrc} alt="" aria-hidden="true" width="28" height="28" />
+              <span>{OIM_ONLY_CONTROL.name}</span>
+              <span class="catalog-theme-count" data-oim-count>{oimCount}</span>
+            </button>
+            <span class="catalog-theme-tooltip" id="catalog-oim-description" role="tooltip">{OIM_ONLY_CONTROL.description}</span>
+          </div>}
+        </div>
+      </section>
+    </div>
+
+    <hr class="catalog-grid-divider" />
+    </>}
+
     <!-- Image Grid -->
-    <div class="ssr-grid" id="collection-grid">
+    <div class="ssr-grid" id="collection-grid"
+      data-initial-theme={showCollectionSearch ? activeThemeSlug : undefined}
+      data-collection-path={showCollectionSearch ? canonicalPath : undefined}>
       {orderedCatalogEntries.map(({ item, idx, cardSeries, openEditionOnly }, displayIndex: number) => {
         // Use smallest sufficient size for 250px grid cards via proxy
         const imageUrl = getProxySrc(item.id, 's');
@@ -654,6 +773,10 @@ const compactBreadcrumbHtml = breadcrumbHtml
               data-series={cardSeriesKeys}
               data-edition-group={openEditionOnly ? "open" : "limited"}
               data-title={title}
+              data-theme-orders={JSON.stringify(item.themes || {})}
+              data-orientation={getOrientation(item)}
+              data-oim-marked={isPublishedOimImage(item.id, null) ? 'true' : 'false'}
+              data-wayne-pick-order={waynePickOrder.get(item.id)}
             >
               <a
                 href={linkUrl}
@@ -780,7 +903,6 @@ const compactBreadcrumbHtml = breadcrumbHtml
       margin:0 auto;
       padding:44px 28px;
       border-top:1px solid #dccfbe;
-      border-bottom:1px solid #dccfbe;
       text-align:center;
       background:transparent;
     }
@@ -946,7 +1068,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
       display:flex;
       align-items:flex-start;
       justify-content:center;
-      margin-bottom:10px;
+      margin-bottom:4px;
       text-align:center;
     }
     .dock-heading p {
@@ -961,7 +1083,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
       color:#2f241b;
       font-size:1.38rem;
       line-height:1.35;
-      min-height:1.9em;
+      min-height:1.5em;
     }
     #dock-active-title {
       color:#6d4d34;
@@ -1086,7 +1208,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
 
     .print-options {
       position:relative;
-      width:min(1320px, calc(100% - 80px));
+      width:min(1436px, calc(100% - 32px));
       max-width:none;
       margin:6px auto 22px;
       padding:8px 18px;
@@ -1128,7 +1250,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
     }
     .print-options-heading {
       position:relative;
-      width:min(1320px, calc(100% - 80px));
+      width:min(1436px, calc(100% - 32px));
       max-width:none;
       margin:22px auto 11px;
       padding:0 18px;
@@ -1159,7 +1281,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
       display:grid;
       grid-template-columns:repeat(4,minmax(0,1fr));
       gap:6px;
-      max-width:1180px;
+      max-width:none;
       margin:0 auto;
     }
     .series-tile {
@@ -1213,13 +1335,13 @@ const compactBreadcrumbHtml = breadcrumbHtml
       line-height:1;
       transition:color .18s ease;
     }
-    .series-tile strong {
+    .series-trigger strong {
       display:block;
       color:#2f241b;
       font-size:.86rem;
       line-height:1.15;
     }
-    .series-tile small {
+    .series-trigger small {
       display:block;
       margin-top:1px;
       color:#6b594b;
@@ -1232,9 +1354,9 @@ const compactBreadcrumbHtml = breadcrumbHtml
     .series-tile:hover .series-info-indicator,
     .series-tile:focus-within .series-info-indicator,
     .series-tile.is-active .series-info-indicator,
-    .series-tile:hover strong,
-    .series-tile:focus-within strong,
-    .series-tile.is-active strong {
+    .series-tile:hover .series-trigger strong,
+    .series-tile:focus-within .series-trigger strong,
+    .series-tile.is-active .series-trigger strong {
       color:#5d8fbc;
     }
     .series-tile.is-hover-ready .series-info-indicator,
@@ -1325,16 +1447,30 @@ const compactBreadcrumbHtml = breadcrumbHtml
       border-bottom:1px solid rgba(133,100,75,.45);
       flex:0 0 auto;
     }
-    .catalog-tools {
+    .catalog-search-suite {
       width:min(1400px, calc(100% - 68px));
-      margin:14px auto 18px;
-      padding:6px 22px;
+      margin:14px auto 0;
+      border:2px solid #b46a5f;
+      border-radius:6px;
+      background:#f5f1ec;
+      box-shadow:0 8px 22px rgba(48,34,23,.08);
+    }
+    .catalog-grid-divider {
+      width:min(1400px, calc(100% - 68px));
+      margin:28px auto 0;
+      border:0;
+      border-top:1px solid #d3c3b1;
+    }
+    .catalog-tools {
+      width:100%;
+      margin:0;
+      padding:9px 16px;
       box-sizing:border-box;
       display:grid;
       grid-template-columns:1fr;
       row-gap:6px;
       background:#f5f1ec;
-      border:1px solid #cec9c4;
+      border:0;
       overflow:hidden;
     }
     .catalog-tools-summary {
@@ -1344,7 +1480,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
       gap:18px;
       min-width:0;
       padding-bottom:6px;
-      border-bottom:1px solid #ded3c6;
+      border-bottom:1px solid #dfd0bd;
     }
     .catalog-tools-controls {
       display:grid;
@@ -1370,7 +1506,8 @@ const compactBreadcrumbHtml = breadcrumbHtml
       margin:0;
       color:#6b594b;
       font-size:.88rem;
-      white-space:nowrap;
+      white-space:normal;
+      text-align:right;
       grid-column:3;
       justify-self:end;
       min-width:0;
@@ -1402,24 +1539,35 @@ const compactBreadcrumbHtml = breadcrumbHtml
       font-size:.86rem;
     }
     .series-sort-button {
-      min-width:25px;
-      height:24px;
-      padding:0 5px;
-      border:1px solid transparent;
-      background:transparent;
-      color:#6f9aab;
-      font-family:'Glegoo',serif;
+      min-width:34px;
+      height:30px;
+      padding:0 7px;
+      border:1px solid #c4b5a4;
+      border-radius:3px;
+      background:linear-gradient(#fffdf9, #eee7dd);
+      box-shadow:inset 0 1px 0 #fff, 0 1px 2px rgba(48,34,23,.13);
+      color:#567c8c;
+      font-family:inherit;
       font-size:.82rem;
       line-height:1;
       cursor:pointer;
+      transition:background .12s ease, border-color .12s ease, box-shadow .12s ease;
     }
-    .series-sort-button:hover,
-    .series-sort-button:focus-visible,
+    .series-sort-button:hover {
+      border-color:#a58e74;
+      background:linear-gradient(#fffdf9, #e7ddcf);
+      box-shadow:inset 0 1px 0 #fff, 0 2px 4px rgba(48,34,23,.17);
+    }
+    .series-sort-button:focus-visible {
+      outline:2px solid #80552d;
+      outline-offset:2px;
+    }
+    .series-sort-button:active,
     .series-sort-button.is-active {
-      border-color:#9db9c5;
-      background:#fffdf9;
-      color:#356f88;
-      outline:none;
+      border-color:#9e866c;
+      background:#e4d8c8;
+      color:#3e5e6b;
+      box-shadow:inset 0 1px 3px rgba(48,34,23,.2);
     }
     .series-sort-button:disabled,
     .series-sort-button.is-disabled {
@@ -1427,6 +1575,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
       opacity:.52;
       cursor:not-allowed;
       pointer-events:none;
+      box-shadow:none;
     }
     .series-sort-button:disabled:hover,
     .series-sort-button:disabled:focus-visible {
@@ -1456,22 +1605,22 @@ const compactBreadcrumbHtml = breadcrumbHtml
       max-width:100%;
       padding:3px 7px;
       border:1px solid #cdbba6;
-      background:#fffdf9;
+      background:#fff;
       color:#2f241b;
-      font-family:'Glegoo',serif;
+      font-family:inherit;
       font-size:.88rem;
     }
     .jump-form button {
       padding:3px 11px;
-      border:1px solid #b89b78;
-      background:#fffdf9;
-      color:#5a3e2b;
-      font-family:'Glegoo',serif;
+      border:1px solid #c4b5a4;
+      background:#eee7dd;
+      color:#6b594b;
+      font-family:inherit;
       font-size:.88rem;
       cursor:pointer;
     }
     .jump-form button:hover {
-      background:#fffaf4;
+      background:#e4dacd;
     }
     .title-search-form {
       display:flex;
@@ -1494,24 +1643,24 @@ const compactBreadcrumbHtml = breadcrumbHtml
       flex:1 1 145px;
       padding:4px 8px;
       border:1px solid #cdbba6;
-      background:#fffdf9;
+      background:#fff;
       color:#2f241b;
-      font-family:'Glegoo',serif;
+      font-family:inherit;
       font-size:.84rem;
     }
     .title-search-form button {
       padding:4px 11px;
-      border:1px solid #b89b78;
-      background:#fffdf9;
-      color:#5a3e2b;
-      font-family:'Glegoo',serif;
+      border:1px solid #c4b5a4;
+      background:#eee7dd;
+      color:#6b594b;
+      font-family:inherit;
       font-size:.84rem;
       cursor:pointer;
     }
     .title-search-form button:hover,
     .title-search-form button:focus-visible {
-      border-color:#85644b;
-      background:#fffaf4;
+      border-color:#b3a08a;
+      background:#e4dacd;
     }
     .title-search-form .title-search-clear {
       border-color:transparent;
@@ -2029,22 +2178,27 @@ const compactBreadcrumbHtml = breadcrumbHtml
     }
 
     @media (max-width: 900px) {
+      .catalog-search-suite,
+      .catalog-grid-divider { width:100%; }
       .catalog-tools {
         width:100%;
         max-width:100%;
-        margin:14px 0 18px;
+        margin:0;
         padding:8px 12px;
         row-gap:6px;
         justify-items:stretch;
       }
       .catalog-tools-summary {
         width:100%;
-        gap:10px;
+        grid-template-columns:minmax(0,1fr);
+        gap:4px;
       }
       .catalog-tools-title,
       .catalog-tools-count {
         min-width:0;
         align-self:center;
+        grid-column:1;
+        justify-self:center;
       }
       .catalog-tools-title {
         font-size:.9rem;
@@ -2054,8 +2208,8 @@ const compactBreadcrumbHtml = breadcrumbHtml
       }
       .catalog-tools-count {
         font-size:.8rem;
-        white-space:nowrap;
-        text-align:right;
+        white-space:normal;
+        text-align:center;
       }
       .catalog-tools-controls {
         grid-template-columns:1fr;
@@ -2294,7 +2448,11 @@ const compactBreadcrumbHtml = breadcrumbHtml
       window.addEventListener('resize', centerCurrentCard);
 
       dockCards.forEach((card) => {
-        if (card.getAttribute('data-current') === 'true') return;
+        if (card.getAttribute('data-current') === 'true') {
+          card.addEventListener('mouseenter', () => setDockTitle(fallbackTitle, ''));
+          card.addEventListener('focus', () => setDockTitle(fallbackTitle, ''));
+          return;
+        }
         card.addEventListener('mouseenter', () => setDockTitle(card.getAttribute('data-dock-title'), 'Browse'));
         card.addEventListener('focus', () => setDockTitle(card.getAttribute('data-dock-title'), 'Browse'));
       });
@@ -2315,6 +2473,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
         window.requestAnimationFrame(() => {
           const target = document.querySelector(`[data-artwork-number="${Math.floor(rawValue)}"]`);
           target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (target) window.dispatchEvent(new Event('k4:catalog-jump'));
         });
       });
     })();
@@ -2537,7 +2696,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
 </script>
 
   <script>
-  import { initEditionCatalogs } from "@/utils/editionCatalogControls.js";
+  import { initEditionCatalogs } from "@/utils/collectionCatalogControls.js";
   initEditionCatalogs();
 </script>
 

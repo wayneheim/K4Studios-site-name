@@ -15,6 +15,9 @@
   targetPort = 4321
   autoLaunch = false
 
+[[plugins]]
+  package = "./netlify/plugins/image-reconciliation-cache"
+
 ##############################
 # ✅ Analytics Worker Proxy
 # Local Netlify preview does not own these routes, but production does via
@@ -910,3 +913,15 @@ force = true
 # Does NOT affect production builds unless you explicitly run with this context.
 [context.branch-deploy]
   command = "npm run build"
+
+# Keep these physical gallery pages on the approved full-day HTML policy.
+# Explicit config rules follow the global fallback, matching _headers.
+[[headers]]
+  for = "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, must-revalidate"
+
+[[headers]]
+  for = "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, must-revalidate"

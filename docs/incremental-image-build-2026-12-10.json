@@ -1,0 +1,130 @@
+{
+  "completedAt": "2026-12-10T21:51:36.240Z",
+  "status": "Implemented and locally validated; not deployed",
+  "workflow": {
+    "preparedInventory": "src/data/image-asset-inventory.json",
+    "pendingImporterLog": "src/data/image-import-pending.json",
+    "baselineImages": 3538,
+    "importTransaction": "Gallery append and pending log share the existing lock/rollback transaction. Curated and Engrained destination imports are logged; Expedition and source-only destinations are excluded.",
+    "routineBuild": "Compare local eligible ImageKeys with trusted prepared IDs. Known IDs make no asset/cloud checks. Prepare only logged new eligible IDs; exact-key read-back verifies all five private and three public files. A failed verification blocks publication.",
+    "duplicateOrMove": "Reuse assets by ImageKey across galleries; metadata and semantic URLs still regenerate normally.",
+    "partialFailure": "Persist successfully verified asset preparation immediately; keep publication events pending until a successful production deployment and existing release-data purge. Retry does not reconvert completed assets.",
+    "publicationAcknowledgement": "Production deploy script validates the matching completed-build receipt before deploy, then acknowledges its exact event IDs after deploy and purge succeed. Preview/build-only/failed deploys retain entries. Later imports are not cleared.",
+    "deletion": "No asset deletion or inventory pruning. Removed gallery images remain trusted for reuse.",
+    "imageManager": "Repairs/replacements remain independent of the routine build.",
+    "fullMaintenanceCheck": "npm run audit:images:full",
+    "limitation": "Unexpected loss of previously trusted R2 objects is detected by manual maintenance/Image Manager checks, not by routine builds. No recurring job added."
+  },
+  "build": {
+    "previousSavedSeconds": 266.1042724,
+    "currentSeconds": 161.32985200000002,
+    "savedSeconds": 104.7744204,
+    "reductionPercent": 39.37344539981914,
+    "comparison": "Current measured build versus previous saved build; not a controlled paired benchmark.",
+    "previousImageStages": {
+      "reconciliation": 31.536275599999996,
+      "referenceInventory": 99.74786850000001
+    },
+    "currentImageStages": {
+      "incrementalPreparation": 0.26837469999999986,
+      "localImportAudit": 0.2812311000000045
+    },
+    "completedStages": 28,
+    "expectedStages": 28,
+    "trustedImages": 3538,
+    "preparedNew": 0,
+    "r2InventoryRequests": 0,
+    "existingAssetChecks": 0,
+    "newAssetConversions": 0,
+    "pricingAndMerchantAndStaticGuards": "passed",
+    "log": "tmp/image-import-incremental/build.log"
+  },
+  "validation": {
+    "targetedTestsPassed": 65,
+    "targetedTestsFailed": 0,
+    "coverage": [
+      "transactional import log and rollback",
+      "duplicate and cross-gallery reuse",
+      "new-image verification, missing aliases, bad bytes/MIME/revisions",
+      "partial failure and retry",
+      "publication receipt validation and concurrent imports",
+      "gallery deletion retains prepared inventory",
+      "Expedition exclusion and existing route behavior"
+    ],
+    "browser": {
+      "checkedAt": "2026-12-10T21:50:05.549Z",
+      "passed": true,
+      "results": [
+        {
+          "surface": "chapter",
+          "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-sCTcLkz",
+          "realPhotos": 1,
+          "firstPhoto": {
+            "src": "http://127.0.0.1:51656/img/i-sCTcLkz/on-mother-western-cowboy-art.webp?__k4delivery=r2-20261129",
+            "width": 799,
+            "height": 571
+          },
+          "pageErrors": []
+        },
+        {
+          "surface": "expedition",
+          "path": "/Other/Expeditions/echoes-of-the-west-2026",
+          "realPhotos": 1,
+          "firstPhoto": {
+            "src": "https://photos.smugmug.com/Other/Photo%2DShoots/North-Dakota/Echoes-of-the-West-2026-E/i-Dw9TGRH/2/LsM8RsHMh4tkjqBktJRgxPSwtrkTZv92m8HXCJZh5/M/_HF24220-Edit-Edit-M.jpg",
+            "width": 333,
+            "height": 450
+          },
+          "pageErrors": []
+        }
+      ],
+      "scope": "Local compiled HTML/JS with real public photographs; all POSTs suppressed; no deploy or live administration"
+    },
+    "readOnlyExactKeyIntegration": {
+      "checkedAt": "2026-12-10T21:50:15.903Z",
+      "verified": true,
+      "requests": 9,
+      "conversions": 0,
+      "smugMugRequests": 0,
+      "cloudWrites": 0,
+      "scope": "One existing sample treated as a newly encountered ImageKey; exact private/public reads only"
+    },
+    "sandbox": "The initial full build and browser photo requests were blocked by filesystem/network sandbox permissions. Authorized escalated local verification passed; no safety check was bypassed."
+  },
+  "production": {
+    "deployed": false,
+    "newEndpoints": 0,
+    "newSchedules": 0,
+    "legacyJpegHandling": "unchanged",
+    "expeditionDeliveryAndIndependentRefresh": "unchanged"
+  },
+  "ssrClosingInventory": {
+    "publicBrowsing": "Physical HTML/data served from CDN; zero new public SSR routes and zero added Netlify invocations/day.",
+    "dynamicPaths": [
+      "/admin/GalleryDataSwapper",
+      "/admin/gallerydataswapper",
+      "/admin/print/certificate/:certificateId",
+      "/admin/print/certificate/:certificateid",
+      "/api/cart/quote"
+    ],
+    "adminLane": {
+      "routes": [
+        "/admin/GalleryDataSwapper",
+        "/admin/gallerydataswapper",
+        "/admin/print/certificate/:certificateId",
+        "/admin/print/certificate/:certificateid"
+      ],
+      "cachePolicy": "Unchanged existing admin policies. Page sources do not explicitly set Cache-Control; deployed platform headers not re-probed. Existing live admin data/save endpoints retain their existing policies.",
+      "dailyBudget": "Wayne-only standing admin lane; measured combined daily total unavailable in this run. No added invocation per importer action; pending-log write occurs inside the existing request. Zero added invocations/day."
+    },
+    "transactionLane": {
+      "route": "/api/cart/quote",
+      "cachePolicy": "no-store",
+      "dailyBudget": "Existing transaction volume; measured daily total unavailable. Zero added invocations/day."
+    },
+    "netlifyAddedInvocationsPerDay": 0,
+    "cloudflareAddedBrowsingInvocationsPerDay": 0,
+    "cloudflareAddedScheduledExecutionsPerDay": 0,
+    "unmatchedUrls": "CDN 404.html"
+  }
+}

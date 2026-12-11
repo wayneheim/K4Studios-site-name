@@ -66,7 +66,9 @@ export async function resolveR2Delivery(
     const key = new Request(
       "https://k4-r2-cache.invalid/" + asset.key + "?sha256=" + asset.sha256,
     );
+    const validatedAt=Date.now();
     let response = cache ? await cache.match(key) : null;
+    if(response&&(response.headers.get('ETag')!=='"'+asset.sha256+'"'||response.headers.get('Content-Type')!==(webp?'image/webp':'image/jpeg'))){await response.body?.cancel();response=null;}
     let cacheStatus = "HIT";
     if (!response) {
       const object = await env.IMAGE_REGISTRY.get(asset.key);
@@ -97,6 +99,7 @@ export async function resolveR2Delivery(
     return {
       revision,
       sourceUrls,
+      browserProof:{kind:'prepared-current-r2',slot,revision,etag:'"'+asset.sha256+'"',contentType:webp?'image/webp':'image/jpeg',validatedAt},
       response: new Response(response.body, { status: 200, headers }),
     };
   } catch {

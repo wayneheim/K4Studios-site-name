@@ -2,6 +2,8 @@ import {read,update,verifiedPolicy,reserveWake,lockPublisher,assertPublisher,unl
 import {prepareCloudImage} from './generation.js';import {isNamedGallery,currentImageReady} from '../acquisition.js';import {pendingImageJobKey,imageJobKey} from '../job-store.js';
 import {createOwnerApi} from './smugmug.js';
 import {refreshStorage} from './storage.js';
+import {publishNativeImage} from '../native-publisher.js';
+import {purgeReleaseData} from '../release-purge.js';
 const POLICY='manager/cloud/policy.json',STATE='manager/cloud/state.json';
 const CATALOG_LOADER_REVISION='live-leaf-v2';
 const response=(body,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'no-store','X-Robots-Tag':'noindex, nofollow'}});
@@ -80,8 +82,10 @@ export async function consume(env,id){
   let result;
   try{result=await prepareCloudImage(env,item,job.kind,policy,{assertLease:()=>assertPublisher(bucket,owner)});}
   catch(error){
-   const reason=safeError(error);
+   const nativeRetry=/^Native (?:targeted purge failed; repair remains pending|cache purge is not configured)$/.test(error.message);
+   const reason=nativeRetry?'Native delivery promotion is awaiting a verified cache purge':safeError(error);
    if(error.providerLimit){await update(bucket,'manager/cloud/budget/'+cycleOf(Date.now())+'.json',old=>({...old,providerExhausted:true}));result={state:'deferred',reason,retryAt:nextMonth(Date.now())};}
+   else if(nativeRetry)result={state:'deferred',reason,retryAt:new Date(Date.now()+300000).toISOString()};
    else if(reason==='Free storage guard reached'||reason==='Account storage verification unavailable'||reason==='Owner connection unavailable')result={state:'deferred',reason,retryAt:new Date(Date.now()+3600000).toISOString()};
    else if(/HTTP (429|5\d\d)$/.test(reason)||reason==='Source changed during preparation'||reason==='WebP conversion unavailable')result={state:'deferred',reason,retryAt:new Date(Date.now()+Math.max(60,error.retrySeconds||300)*1000).toISOString()};
    else result={state:'failed',reason};
@@ -126,7 +130,7 @@ export default {
    const [pending,history]=await Promise.all([read(env.IMAGE_REGISTRY,pendingImageJobKey(id)),read(env.IMAGE_REGISTRY,imageJobKey(id))]);
    return response({checkedAt:new Date().toISOString(),pending:pending.value,history:history.value});
   }
-  if(path==='/status'&&request.method==='GET'){const {value:policy}=await read(env.IMAGE_REGISTRY,POLICY);const state=(await read(env.IMAGE_REGISTRY,STATE)).value;return response({enabled:verifiedPolicy(policy),initialized:!!state,budget:await budgetStatus(env.IMAGE_REGISTRY,policy),ownerConnected:['SMUGMUG_API_KEY','SMUGMUG_API_SECRET','SMUGMUG_ACCESS_TOKEN','SMUGMUG_ACCESS_TOKEN_SECRET'].every(name=>!!env[name])});}
+  if(path==='/status'&&request.method==='GET'){const {value:policy}=await read(env.IMAGE_REGISTRY,POLICY);const state=(await read(env.IMAGE_REGISTRY,STATE)).value;return response({enabled:verifiedPolicy(policy),initialized:!!state,budget:await budgetStatus(env.IMAGE_REGISTRY,policy),nativeDeliveryConnected:!!env.IMAGE_PUBLIC_DISPLAY,nativePurgeConfigured:!!env.IMAGE_PUBLIC_PURGE_TOKEN,ownerConnected:['SMUGMUG_API_KEY','SMUGMUG_API_SECRET','SMUGMUG_ACCESS_TOKEN','SMUGMUG_ACCESS_TOKEN_SECRET'].every(name=>!!env[name])});}
   if(path==='/initialize'&&request.method==='POST'){
    const raw=await request.text();if(raw.length>1000000)return response({error:'Too large'},413);let body;try{body=JSON.parse(raw);}catch{return response({error:'Invalid metadata'},400);}
    const catalog=body.catalog,state=body.state;
@@ -163,10 +167,29 @@ export default {
     try{await assertPublisher(env.IMAGE_REGISTRY,body.owner);const renewed=await update(env.IMAGE_REGISTRY,'manager/cloud/publisher.json',old=>old?.owner===body.owner?{...old,expiresAt:new Date(Date.now()+20*60000).toISOString()}:null);return response({renewed:!!renewed},renewed?200:409);}catch{return response({renewed:false},409);}
    }
    if(path==='/publisher/release'){await unlockPublisher(env.IMAGE_REGISTRY,body.owner);return response({released:true});}
+   if(path==='/publisher/purge-files'){
+    try{await assertPublisher(env.IMAGE_REGISTRY,body.owner);}catch{return response({error:'Publisher lease expired'},409);}
+    return response(await purgeReleaseData(env,body.files));
+   }
+   if(path==='/publisher/project'){
+    try{await assertPublisher(env.IMAGE_REGISTRY,body.owner);}catch{return response({error:'Publisher lease expired'},409);}
+    const pointer=body.pointer;
+    if(!currentImageReady(pointer)||!pointer.galleries?.length||pointer.galleries.some(g=>!isNamedGallery(g)||/^\/?Other\/Expeditions(?:\/|$)/i.test(g)))return response({error:'Invalid permanent prepared generation'},400);
+    return response(await publishNativeImage(env,pointer,{assertLease:()=>assertPublisher(env.IMAGE_REGISTRY,body.owner)}));
+   }
    if(path==='/publisher/sync'){
     try{await assertPublisher(env.IMAGE_REGISTRY,body.owner);}catch{return response({error:'Publisher lease expired'},409);}
     if(!Array.isArray(body.ids)||body.ids.length>20||body.ids.some(id=>!/^i-[A-Za-z0-9]+$/.test(id)))return response({error:'Invalid image list'},400);
-    const catalog=await catalogFor(env),states=await Promise.all(body.ids.filter(id=>catalog.images[id]).map(async id=>({id,ready:currentImageReady((await read(env.IMAGE_REGISTRY,'registry/'+id+'.json')).value)})));
+    const catalog=await catalogFor(env),states=[];
+    for(const id of body.ids){
+     const pointer=(await read(env.IMAGE_REGISTRY,'registry/'+id+'.json')).value,ready=currentImageReady(pointer);
+     // A graduation can be physically prepared before the next public catalog
+     // is deployed. The authenticated publisher may synchronize that verified
+     // named generation now, so it is already ready when the catalog refreshes.
+     if(!catalog.images[id]&&(!ready||!pointer.galleries?.length||pointer.galleries.some(g=>!isNamedGallery(g)||/^\/?Other\/Expeditions(?:\/|$)/i.test(g))))continue;
+     if(ready)await publishNativeImage(env,pointer,{assertLease:()=>assertPublisher(env.IMAGE_REGISTRY,body.owner)});
+     states.push({id,ready});
+    }
     await update(env.IMAGE_REGISTRY,STATE,old=>{const ready=new Set(old.readyIds),failed={...old.failed};for(const state of states){if(state.ready){ready.add(state.id);delete failed[state.id];}else{ready.delete(state.id);if(body.failures?.[state.id])failed[state.id]=safeError(Error(String(body.failures[state.id]).slice(0,200)));}}return {...old,readyIds:[...ready],failed,updatedAt:new Date().toISOString()};});
     const policy=(await read(env.IMAGE_REGISTRY,POLICY)).value;await publishStatus(env,policy);return response({synced:body.ids.length});
    }
@@ -180,11 +203,11 @@ export default {
    const catalog=await catalogFor(env);if(!catalog.images[body.id])return response({error:'Outside named scope'},403);
    const owner=crypto.randomUUID();if(!await lockPublisher(env.IMAGE_REGISTRY,owner))return response({error:'Publisher busy'},409);
    const run=crypto.randomUUID(),prefix='manager/cloud/rehearsal/'+run+'/',actual=env.IMAGE_REGISTRY;
-   const scoped=key=>/^(registry|webp|display)\//.test(key)?prefix+key:key;
+   const scoped=key=>/^(?:(registry|webp|display)\/|manager\/native\/prepared\/)/.test(key)?prefix+key:key;
    const isolated={get:(key,...args)=>actual.get(scoped(key),...args),put:(key,...args)=>actual.put(scoped(key),...args),list:(...args)=>actual.list(...args)};
    try{
     const item={id:body.id,sizes:catalog.sizes[body.id],galleries:catalog.images[body.id].map(index=>catalog.galleries[index])};
-    const result=await prepareCloudImage({...env,IMAGE_REGISTRY:isolated},item,'acquire',body.policy,{assertLease:()=>assertPublisher(actual,owner)});
+    const result=await prepareCloudImage({...env,IMAGE_REGISTRY:isolated,IMAGE_PUBLIC_DISPLAY:undefined},item,'acquire',body.policy,{assertLease:()=>assertPublisher(actual,owner)});
     const pointer=(await read(isolated,'registry/'+body.id+'.json')).value;
     return response({result,run,prefix,assets:pointer?.active?.assets,budget:await budgetStatus(actual,body.policy),publicRegistryChanged:false});
    }catch(error){return response({error:safeError(error),publicRegistryChanged:false},503);}finally{await unlockPublisher(actual,owner);}
