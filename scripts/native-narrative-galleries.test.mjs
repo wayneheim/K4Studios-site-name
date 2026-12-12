@@ -25,13 +25,13 @@ for (const [index,route] of nativeNarrativeRoutes.entries()) {
   const {galleryData} = await import('../src/data'+route.gallery+'.mjs');
   const originals = mergeThemeImages(theme,[{dataset:theme.dataset,galleryData:source}]);
   const images = galleryData.filter(image => image.id !== 'i-k4studios');
-  test(`${route.tone}: exact source membership, chapter order, and original artwork fields`, () => {
+  test(`${route.tone}: canonical collection preserves chapter order and original artwork fields independently of guest themes`, () => {
     assert.equal(images.length,index===0?30:15);
-    assert.deepEqual(images.map(image=>image.id),originals.map(image=>image.id));
+    if(index===0) assert.deepEqual(images.map(image=>image.id),originals.map(image=>image.id));
     images.forEach((image,index) => {
       assert.equal(image.sortOrder,index);
-      const {sortOrder,galleries,...copy}=image;
-      const {sortOrder:oldOrder,galleries:oldGalleries,...original}=source.find(row=>row.id===image.id);
+      const {sortOrder,galleries,themes:localThemes,...copy}=image;
+      const {sortOrder:oldOrder,galleries:oldGalleries,themes:guestThemes,...original}=source.find(row=>row.id===image.id);
       assert.deepEqual(copy,original);
     });
     assert.ok(getDirectChapterConfig(route.gallery));
@@ -54,8 +54,8 @@ for (const [index,route] of nativeNarrativeRoutes.entries()) {
     assert.equal(legacyNativeNarrativeTarget(oldGallery+'/all?theme='+route.slug),null);
     assert.equal(legacyNativeNarrativeTarget(oldGallery+'?theme=unrelated'),null);
   });
-  test(`${route.tone}: Favorites works without inventing local themes and stays final`, () => {
-    assert.deepEqual(themes.filter(theme=>themeMatchesGallery(theme,route.gallery,{surface:'all'})),[]);
+  test(`${route.tone}: Favorites works beside the packet theme set and stays final`, () => {
+    assert.equal(themes.filter(theme=>themeMatchesGallery(theme,route.gallery,{surface:'all'})).length,index===0?4:0);
     const picks=getWaynePicks({themes,images,galleryPath:route.gallery});
     assert.equal(picks.imageIds.length,5);
     const grid=buildCollectionThemeGrid([{name:'Future curated theme'}],picks,{favoritesLast:true});

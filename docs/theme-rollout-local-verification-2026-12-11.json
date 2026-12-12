@@ -1,0 +1,1232 @@
+{
+  "origin": "http://localhost:8888",
+  "checkedAt": "2026-12-11T16:32:23.019Z",
+  "galleries": [
+    {
+      "name": "Western Narratives B/W",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White",
+      "count": 203,
+      "themes": [
+        {
+          "name": "Cowboys & Horses",
+          "count": 23,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Frontier Women",
+          "count": 41,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Horses",
+          "count": 27,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Cowboys at Work",
+          "count": 21,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Gunfights",
+          "count": 17,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Flashpoint",
+          "count": 39,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Lawmen & Outlaws",
+          "count": 15,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Coffee & Tales",
+          "count": 17,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Dust & Thunder",
+          "count": 15,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Campfire Nights",
+          "count": 18,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Long Trail",
+          "count": 31,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Frontier Home",
+          "count": 30,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Love & Farewells",
+          "count": 15,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Old Guard",
+          "count": 20,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Native Americans",
+          "count": 22,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Frontier Women",
+        "Flashpoint",
+        "Dust & Thunder"
+      ]
+    },
+    {
+      "name": "Cowboy Portraits Color",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color",
+      "count": 304,
+      "themes": [
+        {
+          "name": "Frontier Women",
+          "count": 59,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Cowboys & Horses",
+          "count": 31,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Cowboys at Work",
+          "count": 19,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Lawmen & Outlaws",
+          "count": 21,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Native Americans",
+          "count": 26,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Down the Barrel",
+          "count": 25,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Old Guard",
+          "count": 46,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Long Watch",
+          "count": 41,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Standing Ground",
+          "count": 44,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Smiles & Tales",
+          "count": 17,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Coffee & Smoke",
+          "count": 18,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Young Ones",
+          "count": 28,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Side by Side",
+          "count": 16,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Frontier Women",
+        "Down the Barrel",
+        "The Old Guard"
+      ]
+    },
+    {
+      "name": "Cowboy Portraits B/W",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White",
+      "count": 104,
+      "themes": [
+        {
+          "name": "Frontier Women",
+          "count": 35,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Old Guard",
+          "count": 22,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Long Watch",
+          "count": 24,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Standing Ground",
+          "count": 28,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Lawmen & Outlaws",
+          "count": 13,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Smiles & Tales",
+          "count": 15,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Frontier Women",
+        "The Long Watch"
+      ]
+    },
+    {
+      "name": "NA Portraits Color",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color",
+      "count": 71,
+      "themes": [
+        {
+          "name": "On Horseback",
+          "count": 17,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Native Women",
+          "count": 16,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Bow & Rifle",
+          "count": 26,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "In Regalia",
+          "count": 22,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "By the Water",
+          "count": 11,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "On Horseback",
+        "Native Women",
+        "In Regalia"
+      ]
+    },
+    {
+      "name": "NA Portraits B/W",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White",
+      "count": 11,
+      "themes": [],
+      "favoritesLast": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": []
+    },
+    {
+      "name": "NA Narratives Color",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+      "count": 30,
+      "themes": [
+        {
+          "name": "Two Worlds Meet",
+          "count": 9,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Hunters",
+          "count": 8,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Around the Fire",
+          "count": 9,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Native Women",
+          "count": 9,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Two Worlds Meet",
+        "Around the Fire"
+      ]
+    },
+    {
+      "name": "NA Narratives B/W",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White",
+      "count": 15,
+      "themes": [],
+      "favoritesLast": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": []
+    },
+    {
+      "name": "Civil War Portraits Color",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color",
+      "count": 63,
+      "themes": [
+        {
+          "name": "Under the Colors",
+          "count": 16,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Camp Life",
+          "count": 19,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "After the Smoke",
+          "count": 15,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Advance",
+          "count": 12,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Home & Heart",
+          "count": 14,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Old Guard",
+          "count": 14,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Under the Colors",
+        "Camp Life",
+        "After the Smoke"
+      ]
+    },
+    {
+      "name": "Civil War Portraits Black-White",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White",
+      "count": 30,
+      "themes": [
+        {
+          "name": "The Line",
+          "count": 13,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "After the Smoke",
+          "count": 11,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Camp & Counsel",
+          "count": 10,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Old Guard",
+          "count": 12,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "The Line",
+        "After the Smoke"
+      ]
+    },
+    {
+      "name": "Roaring 20s Portraits Color",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color",
+      "count": 21,
+      "themes": [
+        {
+          "name": "Law & Order",
+          "count": 12,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Porch & Town",
+          "count": 11,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Deals in Shadow",
+          "count": 9,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Gentlemen",
+          "count": 10,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Law & Order",
+        "Porch & Town"
+      ]
+    },
+    {
+      "name": "Roaring 20s Portraits Black-White",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White",
+      "count": 27,
+      "themes": [
+        {
+          "name": "Dressed for Town",
+          "count": 14,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Law & Shadow",
+          "count": 11,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Porch Life",
+          "count": 11,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Sunday Best",
+          "count": 12,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Dressed for Town",
+        "Law & Shadow"
+      ]
+    },
+    {
+      "name": "WWII Portraits Color",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color",
+      "count": 145,
+      "themes": [
+        {
+          "name": "Women in Uniform",
+          "count": 54,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Brothers in Arms",
+          "count": 38,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Camp Life",
+          "count": 49,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Called to Care",
+          "count": 19,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Long Wait",
+          "count": 46,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Word from Home",
+          "count": 19,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Sea & Sky",
+          "count": 17,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Faces of Command",
+          "count": 18,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Watch",
+          "count": 24,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Women in Uniform",
+        "Brothers in Arms",
+        "Camp Life"
+      ]
+    },
+    {
+      "name": "WWII Portraits Black-White",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White",
+      "count": 205,
+      "themes": [
+        {
+          "name": "Women in Uniform",
+          "count": 59,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Brothers in Arms",
+          "count": 46,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Camp Life",
+          "count": 56,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Called to Care",
+          "count": 23,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Long Wait",
+          "count": 47,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Word from Home",
+          "count": 31,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Faces of War",
+          "count": 15,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Sea & Sky",
+          "count": 13,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Faces of Command",
+          "count": 27,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Watch",
+          "count": 28,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Women in Uniform",
+        "Brothers in Arms",
+        "Camp Life"
+      ]
+    },
+    {
+      "name": "WWII Machines (Men & Machines) Color",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color",
+      "count": 52,
+      "themes": [
+        {
+          "name": "Tanks & Armor",
+          "count": 17,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "From the Sea",
+          "count": 25,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Crew & Machine",
+          "count": 26,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Guns & Fire",
+          "count": 18,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Wings Overhead",
+          "count": 6,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Tanks & Armor",
+        "From the Sea"
+      ]
+    },
+    {
+      "name": "WWII Machines (Men & Machines) Black-White",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White",
+      "count": 52,
+      "themes": [
+        {
+          "name": "Tanks & Armor",
+          "count": 17,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Eyes on the Sky",
+          "count": 12,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Crew & Machine",
+          "count": 28,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Guns & Crews",
+          "count": 12,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "From the Sea",
+          "count": 9,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Tanks & Armor",
+        "Eyes on the Sky"
+      ]
+    },
+    {
+      "name": "WWII War (Art of War) Color",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color",
+      "count": 194,
+      "themes": [
+        {
+          "name": "The Landing",
+          "count": 60,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Into the Fire",
+          "count": 56,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Carry Him Home",
+          "count": 15,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Hold the Line",
+          "count": 56,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Smoke & Steel",
+          "count": 50,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Breath Before",
+          "count": 53,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "The Other Side",
+          "count": 12,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "The Landing",
+        "Into the Fire",
+        "Carry Him Home"
+      ]
+    },
+    {
+      "name": "WWII War (Art of War) Black-White",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White",
+      "count": 115,
+      "themes": [
+        {
+          "name": "The Landing",
+          "count": 35,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Into the Fire",
+          "count": 40,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Carry Him Home",
+          "count": 30,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Hold the Line",
+          "count": 38,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Smoke & Steel",
+          "count": 34,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Breath Before",
+          "count": 41,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "The Landing",
+        "Into the Fire",
+        "Carry Him Home"
+      ]
+    },
+    {
+      "name": "Landscapes By Location — West",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery",
+      "count": 63,
+      "themes": [
+        {
+          "name": "Tetons & Peaks",
+          "count": 16,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Rivers & Lakes",
+          "count": 22,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Open Country",
+          "count": 19,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "What Remains",
+          "count": 17,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Weather & Light",
+          "count": 18,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Tetons & Peaks",
+        "Open Country",
+        "What Remains"
+      ]
+    },
+    {
+      "name": "Landscapes By Location — International",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery",
+      "count": 19,
+      "themes": [],
+      "favoritesLast": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": []
+    },
+    {
+      "name": "Landscapes By Location — Midwest",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery",
+      "count": 21,
+      "themes": [],
+      "favoritesLast": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": []
+    },
+    {
+      "name": "Landscapes By Location — Northeast",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Northeast/Gallery",
+      "count": 16,
+      "themes": [],
+      "favoritesLast": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": []
+    },
+    {
+      "name": "Landscapes By Location — South",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/South/Gallery",
+      "count": 16,
+      "themes": [],
+      "favoritesLast": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": []
+    },
+    {
+      "name": "Landscapes By Theme — Mountains",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains",
+      "count": 12,
+      "themes": [],
+      "favoritesLast": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": []
+    },
+    {
+      "name": "Landscapes By Theme — Sunsets",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Sunsets",
+      "count": 12,
+      "themes": [],
+      "favoritesLast": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": []
+    },
+    {
+      "name": "Landscapes By Theme — Water",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water",
+      "count": 24,
+      "themes": [
+        {
+          "name": "Waterfalls",
+          "count": 17,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Waterfalls"
+      ]
+    },
+    {
+      "name": "Miscellaneous — Portraits",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits",
+      "count": 64,
+      "themes": [
+        {
+          "name": "Women",
+          "count": 25,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Girls, Deciding",
+          "count": 16,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Frontier Men",
+          "count": 17,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Another Century",
+          "count": 34,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Women",
+        "Girls, Deciding",
+        "Frontier Men"
+      ]
+    },
+    {
+      "name": "Transportation — Cars",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars",
+      "count": 9,
+      "themes": [],
+      "favoritesLast": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": []
+    },
+    {
+      "name": "Transportation — Trains Color",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color",
+      "count": 45,
+      "themes": [
+        {
+          "name": "Steam & Smoke",
+          "count": 32,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Crew at Work",
+          "count": 16,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        },
+        {
+          "name": "Platform Waits",
+          "count": 15,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Steam & Smoke",
+        "Crew at Work",
+        "Platform Waits"
+      ]
+    },
+    {
+      "name": "Transportation — Trains Black & White",
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White",
+      "count": 30,
+      "themes": [
+        {
+          "name": "Steam & Smoke",
+          "count": 19,
+          "exactMembership": true,
+          "chapterOrderWithinEditions": true
+        }
+      ],
+      "favoritesLast": true,
+      "searchInTheme": true,
+      "orientationInTheme": true,
+      "dynamicRatingFiveFavorites": true,
+      "mutuallyExclusive": true,
+      "clearRestoresCount": true,
+      "featured": [
+        "Steam & Smoke"
+      ]
+    }
+  ],
+  "photographs": [
+    {
+      "gallery": "NA Portraits Color",
+      "width": 249,
+      "height": 161,
+      "source": "http://localhost:8888/img/i-rRdrQBg/s/above-the-divide-native-american-portrait-art.webp?__k4delivery=r2-20261129",
+      "screenshot": "artifacts/theme-rollout-2026-12-11/na-portraits-color.png"
+    },
+    {
+      "gallery": "WWII Machines (Men & Machines) Color",
+      "width": 250,
+      "height": 185,
+      "source": "http://localhost:8888/img/i-rBtrrtx/s/tracks-across-memory-wwii-military-vehicle-art.webp?__k4delivery=r2-20261129",
+      "screenshot": "artifacts/theme-rollout-2026-12-11/wwii-machines-men-machines-color.png"
+    },
+    {
+      "gallery": "Landscapes By Theme — Water",
+      "width": 244,
+      "height": 187,
+      "source": "http://localhost:8888/img/i-WfrdxRR/s/teton-reflections-water-landscape-photography.webp?__k4delivery=r2-20261129",
+      "screenshot": "artifacts/theme-rollout-2026-12-11/landscapes-by-theme-water.png"
+    }
+  ],
+  "errors": [],
+  "mobileWidth": 375,
+  "retiredQueries": [
+    {
+      "gallery": "Cowboy Portraits Color",
+      "slug": "hardship-sorrow",
+      "result": "Full gallery; no active theme",
+      "count": 304
+    },
+    {
+      "gallery": "Cowboy Portraits Color",
+      "slug": "firelight-shadow",
+      "result": "Full gallery; no active theme",
+      "count": 304
+    },
+    {
+      "gallery": "Cowboy Portraits Color",
+      "slug": "sketches-of-legends",
+      "result": "Full gallery; no active theme",
+      "count": 304
+    },
+    {
+      "gallery": "Cowboy Portraits Color",
+      "slug": "whispering-reflection",
+      "result": "Full gallery; no active theme",
+      "count": 304
+    },
+    {
+      "gallery": "Cowboy Portraits Color",
+      "slug": "aces-smoke-whiskey",
+      "result": "Full gallery; no active theme",
+      "count": 304
+    },
+    {
+      "gallery": "Cowboy Portraits Color",
+      "slug": "love-goodbye",
+      "result": "Full gallery; no active theme",
+      "count": 304
+    },
+    {
+      "gallery": "Cowboy Portraits Color",
+      "slug": "the-chase",
+      "result": "Full gallery; no active theme",
+      "count": 304
+    },
+    {
+      "gallery": "Cowboy Portraits B/W",
+      "slug": "cowboys-horses-b-w",
+      "result": "Full gallery; no active theme",
+      "count": 104
+    }
+  ],
+  "passed": true
+}

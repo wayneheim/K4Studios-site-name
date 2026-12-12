@@ -19,6 +19,7 @@
  *  - galleryKeys: Extra section display placements; never additional image sources
  *  - name may repeat; slug is a globally unique, stable membership and URL key
  *  - allOnly: Show only on /all pages, excluding landing/gallery widgets
+ *  - linkToAll: Landing theme links open the collection's filtered /all browser
  *  - createdAt / updatedAt: Timestamps
  *
  * HOW THEME MEMBERSHIP WORKS:
@@ -31,210 +32,6 @@
  */
 
 export const themes = [
-  {
-    "name": "Cowboys & Horses",
-    "slug": "cowboys-and-horses",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-    "description": "The partnership between rider and mount — moments of trust, labor, and movement that defined Western life. These images explore connection and survival, revealing the quiet bond beneath frontier mythology.",
-    "visible": true,
-    "imageCount": 9,
-    "firstImage": "i-9Qt4nh7",
-    "createdAt": "2025-12-07T03:38:46.821Z",
-    "updatedAt": "2025-12-07T03:38:46.821Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
-  {
-    "name": "Cowboys & Horses B/W",
-    "slug": "cowboys-horses-b-w",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs",
-    "description": "Black and white portraits exploring the elemental relationship between cowboy and horse — stripped of color, reduced to form, gesture, and the unspoken communication of the working West.",
-    "visible": true,
-    "imageCount": 1,
-    "firstImage": "i-D2fQjDQ",
-    "createdAt": "2025-12-07T04:08:17.039Z",
-    "updatedAt": "2025-12-07T04:38:21.750Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
-  {
-    "name": "Tanks",
-    "slug": "tanks",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color.mjs",
-    "description": "Armored vehicles of the Second World War — Sherman tanks, Panzers, and mobile artillery rendered as monuments of industrial warfare, mechanical power, and human conflict.",
-    "visible": true,
-    "imageCount": 19,
-    "firstImage": "i-pd3hvNk",
-    "createdAt": "2025-12-07T04:12:27.519Z",
-    "updatedAt": "2025-12-07T04:12:27.519Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
-  {
-    "name": "Hardship & Sorrow",
-    "slug": "hardship-sorrow",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-    "description": "Portraits and frontier scenes forged in survival — the emotional weight of loss, sacrifice, and the unspoken grief that shaped Western life. These images sit with difficulty rather than resolve it.",
-    "visible": true,
-    "imageCount": 17,
-    "firstImage": "i-k4b6c5b",
-    "createdAt": "2025-12-09T19:10:52.274Z",
-    "updatedAt": "2025-12-09T22:24:59.322Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
-  {
-    "name": "Frontier Women",
-    "slug": "frontier-women",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-    "description": "Portraits of Western women — strength, grit, and resilience written in posture and expression. These images recover the presence of those who shaped the frontier but were rarely centered in its mythology.",
-    "visible": true,
-    "imageCount": 40,
-    "firstImage": "i-6Ffpw9t",
-    "createdAt": "2025-12-09T19:39:40.417Z",
-    "updatedAt": "2025-12-09T22:20:41.191Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
-  {
-    "name": "Law & Outlaws",
-    "slug": "law-outlaws",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-    "description": "Justice, revenge, and the blurred territory between lawman and outlaw. These images explore the moral ambiguity of frontier order — where badges and bandanas often told the same story.",
-    "visible": true,
-    "imageCount": 29,
-    "firstImage": "i-Dw6Z8ff",
-    "createdAt": "2025-12-09T19:56:15.238Z",
-    "updatedAt": "2025-12-09T22:29:52.021Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
-  {
-    "name": "Firelight & Shadow",
-    "slug": "firelight-shadow",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-    "description": "Intimate moments shaped by flame and fading light — campfires, lantern glow, and shadow-rich compositions. These images reveal the frontier after dark, where faces emerge from darkness and stories are told in silence.",
-    "visible": true,
-    "imageCount": 18,
-    "firstImage": "i-pcP7hcf",
-    "createdAt": "2025-12-09T20:07:45.095Z",
-    "updatedAt": "2025-12-09T22:15:00.836Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
-  {
-    "name": "Sketches of Legends",
-    "slug": "sketches-of-legends",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-    "description": "Character studies and mythic faces — portraits that feel like the first draft of a legend. These images capture presence before narrative, suggesting larger stories without telling them.",
-    "visible": true,
-    "imageCount": 103,
-    "firstImage": "i-ncFcHDM",
-    "createdAt": "2025-12-09T20:20:50.535Z",
-    "updatedAt": "2025-12-09T22:38:50.626Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
-  {
-    "name": "Whispering & Reflection",
-    "slug": "whispering-reflection",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-    "description": "Soft wind, quiet reflection, and the unspoken stories that drift between dust and horizon. These images reveal the frontier's gentler register — contemplative pauses in a landscape shaped by urgency.",
-    "visible": true,
-    "imageCount": 50,
-    "firstImage": "i-3SxncXS",
-    "createdAt": "2025-12-09T20:29:30.153Z",
-    "updatedAt": "2025-12-09T22:43:45.852Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
-  {
-    "name": "Aces, Smoke & Whiskey",
-    "slug": "aces-smoke-whiskey",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-    "description": "Lantern-lit saloons, drifting smoke, and the sharp tension of frontier card games. These images capture the interior West — outlaws and gamblers testing luck in spaces where fortunes shifted faster than the light.",
-    "visible": true,
-    "imageCount": 18,
-    "firstImage": "i-8zFZ3jn",
-    "createdAt": "2025-12-09T20:39:09.240Z",
-    "updatedAt": "2025-12-09T22:03:31.035Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
-  {
-    "name": "Love & Goodbye",
-    "slug": "love-goodbye",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-    "description": "Devotion, distance, and the quiet heartbreak of the frontier. These images capture moments when affection meets duty — partings, lingering glances, and the weight of what the West asked of the heart.",
-    "visible": true,
-    "imageCount": 14,
-    "firstImage": "i-pcP7hcf",
-    "createdAt": "2025-12-09T20:47:50.403Z",
-    "updatedAt": "2025-12-09T22:34:12.020Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
-  {
-    "name": "The Chase",
-    "slug": "the-chase",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-    "description": "Pursuit and flight across the frontier — outlaws running, posses closing in, and the kinetic tension of Western justice in motion. These images freeze the moment between escape and capture.",
-    "visible": true,
-    "imageCount": 1,
-    "firstImage": "i-LWJjbct",
-    "createdAt": "2026-01-07T20:59:52.590Z",
-    "updatedAt": "2026-01-07T23:40:20.413Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
   {
     "name": "Lore & Legacy",
     "slug": "lore-and-legacy",
@@ -251,23 +48,6 @@ export const themes = [
     "firstImage": "i-rxQn29x",
     "createdAt": "2026-01-26T01:47:00.341Z",
     "updatedAt": "2026-01-26T01:51:58.675Z",
-    "scope": "gallery",
-    "showOn": {
-      "section": true,
-      "gallery": true,
-      "all": true
-    }
-  },
-  {
-    "name": "NA Narrative B/W Images",
-    "slug": "na-narrative-b-w-images",
-    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-    "description": "Painterly black and white photography of Native American life, created with living historians during reenactments. These narrative-driven images focus on authentic presence, cultural identity, and the human stories behind the American frontier.",
-    "visible": true,
-    "imageCount": 15,
-    "firstImage": "i-7vSccct",
-    "createdAt": "2026-04-14T17:49:40.219Z",
-    "updatedAt": "2026-04-14T17:49:40.219Z",
     "scope": "gallery",
     "showOn": {
       "section": true,
@@ -554,7 +334,6 @@ export const themes = [
   {
     "name": "Native Americans",
     "slug": "na-narrative-color-images",
-    "collectionHref": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all",
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
     "description": "The first storytellers of the West — see the full Native American Narratives color gallery for the complete collection.",
     "visible": true,
@@ -587,5 +366,2228 @@ export const themes = [
       "gallery": false,
       "all": true
     }
+  },
+  {
+    "name": "Cowboys & Horses",
+    "slug": "cowboys-horses-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "The partnership that built the West — rider and horse, one story told in two heartbeats.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 23,
+    "firstImage": "i-k5zmxS5",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Frontier Women",
+    "slug": "frontier-women-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "Armed, waiting, working, deciding — the women who carried the frontier story.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 41,
+    "firstImage": "i-GSk4JS8",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Horses",
+    "slug": "horses-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "The horse as subject and co-star, filling the frame the way it filled the West.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 27,
+    "firstImage": "i-stm5tCK",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Cowboys at Work",
+    "slug": "cowboys-at-work-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "Cattle, rope, herd and haul — the job itself, done the hard way.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 21,
+    "firstImage": "i-Txh4c8k",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Gunfights",
+    "slug": "gunfights-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "Shots fired and smoke hanging — the fight itself and what it leaves behind.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 17,
+    "firstImage": "i-Ld6kTtM",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Flashpoint",
+    "slug": "flashpoint-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "The breath before the shot — weapon leveled, decision not yet made, story not yet finished.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 39,
+    "firstImage": "i-mqQxwNn",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Lawmen & Outlaws",
+    "slug": "lawmen-outlaws-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "Badges, wanted men and hired guns — identity, consequence, and the price on both.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 15,
+    "firstImage": "i-JvnhWXr",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Coffee & Tales",
+    "slug": "coffee-tales-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "Tin cups, card tables and medicine men — where the tall tales got taller.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 17,
+    "firstImage": "i-HfQ5NVR",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Dust & Thunder",
+    "slug": "dust-thunder-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "Galloping riders and storm energy — the most cinematic action frames in the collection.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 15,
+    "firstImage": "i-k5zmxS5",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Campfire Nights",
+    "slug": "campfire-nights-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "Firelight, lantern light and night watch — stories told after dark.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 18,
+    "firstImage": "i-HfQ5NVR",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Long Trail",
+    "slug": "the-long-trail-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "Travel and distance — crossings, miles, and the road that keeps asking.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 31,
+    "firstImage": "i-stm5tCK",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Frontier Home",
+    "slug": "frontier-home-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "Cabin, porch and window light — domestic labor, children, and waiting at home.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 30,
+    "firstImage": "i-mqQxwNn",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Love & Farewells",
+    "slug": "love-farewells-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "Courtship, parting and return — the ones who wait and the ones who come back.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 15,
+    "firstImage": "i-dLDF4Q6",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Old Guard",
+    "slug": "the-old-guard-western-narratives-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "Old-timers carrying wisdom, humor and wear — what remains when the years settle in.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 20,
+    "firstImage": "i-nZbDC9C",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Native Americans",
+    "slug": "na-narrative-b-w-images",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
+    "description": "Native people at the center of the story — see the Native American galleries for the full collection.",
+    "visible": true,
+    "imageCount": 22,
+    "firstImage": "i-nZbDC9C",
+    "createdAt": "2026-04-14T17:49:40.219Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "allOnly": true,
+    "linkToAll": true
+  },
+  {
+    "name": "Frontier Women",
+    "slug": "frontier-women",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "Armed, waiting, working, deciding — the women who carried the frontier story.",
+    "visible": true,
+    "imageCount": 59,
+    "firstImage": "i-QWcX7JT",
+    "createdAt": "2025-12-09T19:39:40.417Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "allOnly": false,
+    "linkToAll": true
+  },
+  {
+    "name": "Cowboys & Horses",
+    "slug": "cowboys-and-horses",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "The partnership that built the West — rider and horse, one story told in two heartbeats.",
+    "visible": true,
+    "imageCount": 31,
+    "firstImage": "i-9Qt4nh7",
+    "createdAt": "2025-12-07T03:38:46.821Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "allOnly": true,
+    "linkToAll": true
+  },
+  {
+    "name": "Cowboys at Work",
+    "slug": "cowboys-at-work-western-cowboy-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "Cattle, rope, herd and haul — the job itself, done the hard way.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 19,
+    "firstImage": "i-8BbMZjs",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Lawmen & Outlaws",
+    "slug": "law-outlaws",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "Badges, wanted men and hired guns — identity, consequence, and the price on both.",
+    "visible": true,
+    "imageCount": 21,
+    "firstImage": "i-b3vCXwR",
+    "createdAt": "2025-12-09T19:56:15.238Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "allOnly": true,
+    "linkToAll": true
+  },
+  {
+    "name": "Native Americans",
+    "slug": "native-americans-western-cowboy-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "Native people at the center of the story — see the Native American galleries for the full collection.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 26,
+    "firstImage": "i-KtmPcCf",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Down the Barrel",
+    "slug": "down-the-barrel-western-cowboy-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "Weapon leveled at you — the portrait holds its breath and so do you.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 25,
+    "firstImage": "i-dwk4K8v",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Old Guard",
+    "slug": "the-old-guard-western-cowboy-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "Old-timers carrying wisdom, humor and wear — what remains when the years settle in.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 46,
+    "firstImage": "i-k4b6c5b",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Long Watch",
+    "slug": "the-long-watch-western-cowboy-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "Windows, porches and horizons — waiting and watching as a way of life.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 41,
+    "firstImage": "i-ncFcHDM",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Standing Ground",
+    "slug": "standing-ground-western-cowboy-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "The classic cowboy portrait — hat, stance, and a man who is not moving.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 44,
+    "firstImage": "i-ncFcHDM",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Smiles & Tales",
+    "slug": "smiles-tales-western-cowboy-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "Winks, salesmen and tall tales — the West with its grin showing.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 17,
+    "firstImage": "i-6Ffpw9t",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Coffee & Smoke",
+    "slug": "coffee-smoke-western-cowboy-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "Tin cup, pipe and firelight — the pause between the work and the story.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 18,
+    "firstImage": "i-8zFZ3jn",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Young Ones",
+    "slug": "the-young-ones-western-cowboy-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "Children and youth on the frontier — small figures carrying big country.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 28,
+    "firstImage": "i-Dthbn8K",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Side by Side",
+    "slug": "side-by-side-western-cowboy-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
+    "description": "Pairs, couples and companions — nobody out here stood entirely alone.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 16,
+    "firstImage": "i-dqdZcnX",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Frontier Women",
+    "slug": "frontier-women-western-cowboy-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs",
+    "description": "Armed, waiting, working, deciding — the women who carried the frontier story.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 35,
+    "firstImage": "i-W73hxx4",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Old Guard",
+    "slug": "the-old-guard-western-cowboy-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs",
+    "description": "Old-timers carrying wisdom, humor and wear — what remains when the years settle in.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 22,
+    "firstImage": "i-Sbr5tSx",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Long Watch",
+    "slug": "the-long-watch-western-cowboy-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs",
+    "description": "Windows, porches and horizons — waiting and watching as a way of life.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 24,
+    "firstImage": "i-727jVkX",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Standing Ground",
+    "slug": "standing-ground-western-cowboy-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs",
+    "description": "The classic cowboy portrait — hat, stance, and a man who is not moving.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 28,
+    "firstImage": "i-DJMTZ8z",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Lawmen & Outlaws",
+    "slug": "lawmen-outlaws-western-cowboy-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs",
+    "description": "Badges, wanted men and hired guns — identity, consequence, and the price on both.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 13,
+    "firstImage": "i-TpqkCVk",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Smiles & Tales",
+    "slug": "smiles-tales-western-cowboy-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White.mjs",
+    "description": "Winks, salesmen and tall tales — the West with its grin showing.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 15,
+    "firstImage": "i-W73hxx4",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "On Horseback",
+    "slug": "on-horseback-native-americans-na-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
+    "description": "Riders in regalia under open sky — horse and human moving as one.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 17,
+    "firstImage": "i-rRdrQBg",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Native Women",
+    "slug": "native-women-native-americans-na-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
+    "description": "Women standing their ground — presence, dignity, and continuity.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 16,
+    "firstImage": "i-CGgQbpL",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Bow & Rifle",
+    "slug": "bow-rifle-native-americans-na-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
+    "description": "Bow drawn and rifle ready — the held moment before the release.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 26,
+    "firstImage": "i-gdmkLfh",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "In Regalia",
+    "slug": "in-regalia-native-americans-na-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
+    "description": "Headdress, breastplate and ceremony — regalia worn as living history.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 22,
+    "firstImage": "i-rRdrQBg",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "By the Water",
+    "slug": "by-the-water-native-americans-na-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
+    "description": "Rivers and crossings — water as road, mirror, and measure.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 11,
+    "firstImage": "i-69qsFwx",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Two Worlds Meet",
+    "slug": "two-worlds-meet-native-americans-na-narratives-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+    "description": "Traders, greetings and first meetings — two worlds sizing each other up.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 9,
+    "firstImage": "i-SDjNXTK",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Hunters",
+    "slug": "hunters-native-americans-na-narratives-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+    "description": "Bows drawn together and rifles held steady — the hunt as shared discipline.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 8,
+    "firstImage": "i-CDWDNGQ",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Around the Fire",
+    "slug": "around-the-fire-native-americans-na-narratives-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+    "description": "Elders, pipe and firelight — legends passed hand to hand after dark.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 9,
+    "firstImage": "i-Qz68CtR",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Native Women",
+    "slug": "native-women-native-americans-na-narratives-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+    "description": "Women standing their ground — presence, dignity, and continuity.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 9,
+    "firstImage": "i-SDjNXTK",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Under the Colors",
+    "slug": "under-the-colors-civil-war-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color.mjs",
+    "description": "Flags, formations and the call to assemble — the regiment made visible.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 16,
+    "firstImage": "i-xhX479V",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Camp Life",
+    "slug": "camp-life-civil-war-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color.mjs",
+    "description": "Coffee, chores and quiet between drills — the war as it was lived day to day.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 19,
+    "firstImage": "i-kWVzc6g",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "After the Smoke",
+    "slug": "after-the-smoke-civil-war-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color.mjs",
+    "description": "Defeat, reckoning and reflection — what remained when the firing stopped.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 15,
+    "firstImage": "i-hM8SXCd",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Advance",
+    "slug": "the-advance-civil-war-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color.mjs",
+    "description": "Firing lines and forward motion — the moment the order becomes movement.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 12,
+    "firstImage": "i-xhX479V",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Home & Heart",
+    "slug": "home-heart-civil-war-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color.mjs",
+    "description": "Women, letters and the home front — what the men in blue were fighting to return to.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 14,
+    "firstImage": "i-vT7SdKj",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Old Guard",
+    "slug": "the-old-guard-civil-war-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color.mjs",
+    "description": "Officers, veterans and Lincoln — rank, age and the weight of command.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 14,
+    "firstImage": "i-C5ZGjMH",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Line",
+    "slug": "the-line-civil-war-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White.mjs",
+    "description": "Formation, colors and guns at the ready — the line before it moves.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 13,
+    "firstImage": "i-ShbbBcz",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "After the Smoke",
+    "slug": "after-the-smoke-civil-war-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White.mjs",
+    "description": "Silence, remnants and homefront grief — the cost carried afterward.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 11,
+    "firstImage": "i-834cDZ8",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Camp & Counsel",
+    "slug": "camp-counsel-civil-war-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White.mjs",
+    "description": "Reading, counsel and camp routine — the hours between orders.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 10,
+    "firstImage": "i-GqDJLmF",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Old Guard",
+    "slug": "the-old-guard-civil-war-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White.mjs",
+    "description": "Veterans and weathered faces — men the war had already changed.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 12,
+    "firstImage": "i-834cDZ8",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Law & Order",
+    "slug": "law-order-roaring-20s-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color.mjs",
+    "description": "Chiefs, call boxes and badges — small-town law keeping its watch.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 12,
+    "firstImage": "i-WSh3Nqv",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Porch & Town",
+    "slug": "porch-town-roaring-20s-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color.mjs",
+    "description": "Porches, shoeshine boys and Saturday afternoons — the town at ease.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 11,
+    "firstImage": "i-8zkKqtg",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Deals in Shadow",
+    "slug": "deals-in-shadow-roaring-20s-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color.mjs",
+    "description": "Holsters, thresholds and arrangements — business done quietly.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 9,
+    "firstImage": "i-k9qB2jV",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Gentlemen",
+    "slug": "the-gentlemen-roaring-20s-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color.mjs",
+    "description": "Canes, raincoats and reserved judgment — men of the era, dressed for it.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 10,
+    "firstImage": "i-8zkKqtg",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Dressed for Town",
+    "slug": "dressed-for-town-roaring-20s-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White.mjs",
+    "description": "Boaters, cloche hats and pinstripes — the twenties worn well.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 14,
+    "firstImage": "i-MhMbDtL",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Law & Shadow",
+    "slug": "law-shadow-roaring-20s-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White.mjs",
+    "description": "Thompsons, holsters and fog — the era's harder edge.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 11,
+    "firstImage": "i-W7rj9DJ",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Porch Life",
+    "slug": "porch-life-roaring-20s-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White.mjs",
+    "description": "Rockers, steps and front-porch accord — town life in the slow hours.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 11,
+    "firstImage": "i-7rWrmHq",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Sunday Best",
+    "slug": "sunday-best-roaring-20s-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White.mjs",
+    "description": "Couples, children and best clothes — the town presenting itself.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 12,
+    "firstImage": "i-MhMbDtL",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Women in Uniform",
+    "slug": "women-in-uniform-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color.mjs",
+    "description": "The women who served — nurses, WACs and servicewomen carrying the war in their own right.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 54,
+    "firstImage": "i-KBvWrXf",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Brothers in Arms",
+    "slug": "brothers-in-arms-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color.mjs",
+    "description": "Pairs, crews and companies — the bond between the men who stood shoulder to shoulder.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 38,
+    "firstImage": "i-8QXD4Cq",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Camp Life",
+    "slug": "camp-life-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color.mjs",
+    "description": "Coffee, canvas and a laugh between duties — the everyday life that held the war together.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 49,
+    "firstImage": "i-JnmQDPd",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Called to Care",
+    "slug": "called-to-care-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color.mjs",
+    "description": "Nurses and medics at the work of mercy — bandages, stethoscopes and hands that would not shake.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 19,
+    "firstImage": "i-NB2VdMF",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Long Wait",
+    "slug": "the-long-wait-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color.mjs",
+    "description": "Quiet faces between orders — waiting, watching and carrying it inward.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 46,
+    "firstImage": "i-8QXD4Cq",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Word from Home",
+    "slug": "word-from-home-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color.mjs",
+    "description": "Letters, radios and the long wait for news — home reaching across the distance.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 19,
+    "firstImage": "i-KBvWrXf",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Sea & Sky",
+    "slug": "sea-sky-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color.mjs",
+    "description": "Sailors and airmen — the war fought on water and in the clouds above it.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 17,
+    "firstImage": "i-H6jtL93",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Faces of Command",
+    "slug": "faces-of-command-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color.mjs",
+    "description": "Officers and sergeants — rank worn as responsibility, read in a steady gaze.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 18,
+    "firstImage": "i-wFV22SQ",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Watch",
+    "slug": "the-watch-portraits-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color.mjs",
+    "description": "Sentries, guards and military police — the ones who stayed awake so others could sleep.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 24,
+    "firstImage": "i-KBvWrXf",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Women in Uniform",
+    "slug": "women-in-uniform-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White.mjs",
+    "description": "The women who served — nurses, WACs and servicewomen carrying the war in their own right.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 59,
+    "firstImage": "i-3kHSr6x",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Brothers in Arms",
+    "slug": "brothers-in-arms-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White.mjs",
+    "description": "Pairs, crews and companies — the bond between the men who stood shoulder to shoulder.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 46,
+    "firstImage": "i-7wHMjmx",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Camp Life",
+    "slug": "camp-life-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White.mjs",
+    "description": "Coffee, canvas and a laugh between duties — the everyday life that held the war together.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 56,
+    "firstImage": "i-qfPmmsJ",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Called to Care",
+    "slug": "called-to-care-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White.mjs",
+    "description": "Nurses and medics at the work of mercy — bandages, stethoscopes and hands that would not shake.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 23,
+    "firstImage": "i-9zZ6HjL",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Long Wait",
+    "slug": "the-long-wait-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White.mjs",
+    "description": "Quiet faces between orders — waiting, watching and carrying it inward.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 47,
+    "firstImage": "i-7FwpMPD",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Word from Home",
+    "slug": "word-from-home-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White.mjs",
+    "description": "Letters, radios and the long wait for news — home reaching across the distance.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 28,
+    "firstImage": "i-7FwpMPD",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Faces of War",
+    "slug": "faces-of-war-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White.mjs",
+    "description": "Single faces carrying the whole war — the portrait as witness.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 15,
+    "firstImage": "i-WgTb7t4",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Sea & Sky",
+    "slug": "sea-sky-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White.mjs",
+    "description": "Sailors and airmen — the war fought on water and in the clouds above it.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 13,
+    "firstImage": "i-7FwpMPD",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Faces of Command",
+    "slug": "faces-of-command-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White.mjs",
+    "description": "Officers and sergeants — rank worn as responsibility, read in a steady gaze.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 27,
+    "firstImage": "i-B29WDb2",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Watch",
+    "slug": "the-watch-portraits-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White.mjs",
+    "description": "Sentries, guards and military police — the ones who stayed awake so others could sleep.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 28,
+    "firstImage": "i-LhVX3Qt",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Tanks & Armor",
+    "slug": "tanks",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color.mjs",
+    "description": "Shermans and armored steel on the move — weight, tracks and dust.",
+    "visible": true,
+    "imageCount": 17,
+    "firstImage": "i-rBtrrtx",
+    "createdAt": "2025-12-07T04:12:27.519Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "allOnly": false,
+    "linkToAll": true
+  },
+  {
+    "name": "From the Sea",
+    "slug": "from-the-sea-machines-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color.mjs",
+    "description": "Landing craft, submarines and the long crossing — the war arriving by water.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 25,
+    "firstImage": "i-fmd9mTF",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Crew & Machine",
+    "slug": "crew-machine-machines-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color.mjs",
+    "description": "The men who rode, fed and commanded the machines — one crew, one story.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 26,
+    "firstImage": "i-rBtrrtx",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Guns & Fire",
+    "slug": "guns-fire-machines-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color.mjs",
+    "description": "Field guns and muzzle flash — thunder answered at dusk.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 18,
+    "firstImage": "i-LMvspP9",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Wings Overhead",
+    "slug": "wings-overhead-machines-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color.mjs",
+    "description": "Aircraft through cloud — the war passing over the men below.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 6,
+    "firstImage": "i-TVmp5NX",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Tanks & Armor",
+    "slug": "tanks-armor-machines-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White.mjs",
+    "description": "Shermans and armored steel on the move — weight, tracks and dust.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 17,
+    "firstImage": "i-F2WkVxc",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Eyes on the Sky",
+    "slug": "eyes-on-the-sky-machines-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White.mjs",
+    "description": "Anti-aircraft guns and the crews scanning overhead — waiting for what comes through cloud.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 12,
+    "firstImage": "i-t6xx8Cq",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Crew & Machine",
+    "slug": "crew-machine-machines-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White.mjs",
+    "description": "The men who rode, fed and commanded the machines — one crew, one story.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 28,
+    "firstImage": "i-qrSVhmS",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Guns & Crews",
+    "slug": "guns-crews-machines-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White.mjs",
+    "description": "Artillery and the crews who fed it — shell by shell, by hand.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 12,
+    "firstImage": "i-qrSVhmS",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "From the Sea",
+    "slug": "from-the-sea-machines-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White.mjs",
+    "description": "Landing craft and open water — the crossing before the beach.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 9,
+    "firstImage": "i-wdnJQwf",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Landing",
+    "slug": "the-landing-war-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color.mjs",
+    "description": "Beaches, ramps and hedgehogs — the first yards ashore, taken under fire.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 60,
+    "firstImage": "i-nrtRrhM",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Into the Fire",
+    "slug": "into-the-fire-war-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color.mjs",
+    "description": "The charge and the advance — men moving forward because stopping was worse.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 56,
+    "firstImage": "i-xdJQsQQ",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Carry Him Home",
+    "slug": "carry-him-home-war-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color.mjs",
+    "description": "Medics and stretcher-bearers — nobody left where he fell.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 15,
+    "firstImage": "i-MLbJfVV",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Hold the Line",
+    "slug": "hold-the-line-war-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color.mjs",
+    "description": "Trenches, foxholes and prone rifles — ground held one breath at a time.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 56,
+    "firstImage": "i-dMQWS6q",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Smoke & Steel",
+    "slug": "smoke-steel-war-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color.mjs",
+    "description": "Tanks, guns and drifting smoke — the machinery of battle at human scale.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 50,
+    "firstImage": "i-4p3fBxJ",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Breath Before",
+    "slug": "breath-before-war-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color.mjs",
+    "description": "The held moment before the shout — watching, waiting, listening for what comes.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 53,
+    "firstImage": "i-4p3fBxJ",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Other Side",
+    "slug": "the-other-side-war-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color.mjs",
+    "description": "German soldiers and prisoners — the enemy as men, seen across the same mud.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 12,
+    "firstImage": "i-wp7KTps",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "The Landing",
+    "slug": "the-landing-war-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White.mjs",
+    "description": "Beaches, ramps and hedgehogs — the first yards ashore, taken under fire.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 35,
+    "firstImage": "i-p8JdtJM",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Into the Fire",
+    "slug": "into-the-fire-war-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White.mjs",
+    "description": "The charge and the advance — men moving forward because stopping was worse.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 40,
+    "firstImage": "i-p8JdtJM",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Carry Him Home",
+    "slug": "carry-him-home-war-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White.mjs",
+    "description": "Medics and stretcher-bearers — nobody left where he fell.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 30,
+    "firstImage": "i-F33M327",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Hold the Line",
+    "slug": "hold-the-line-war-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White.mjs",
+    "description": "Trenches, foxholes and prone rifles — ground held one breath at a time.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 38,
+    "firstImage": "i-wW9pC74",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Smoke & Steel",
+    "slug": "smoke-steel-war-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White.mjs",
+    "description": "Tanks, guns and drifting smoke — the machinery of battle at human scale.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 34,
+    "firstImage": "i-F33M327",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Breath Before",
+    "slug": "breath-before-war-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White.mjs",
+    "description": "The held moment before the shout — watching, waiting, listening for what comes.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 41,
+    "firstImage": "i-xs6MWcM",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Tetons & Peaks",
+    "slug": "tetons-peaks-west-gallery",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery.mjs",
+    "description": "The Teton wall and high stone — peaks, reflections and the country at their feet.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 16,
+    "firstImage": "i-G6gftd8",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Rivers & Lakes",
+    "slug": "rivers-lakes-west-gallery",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery.mjs",
+    "description": "Moving and still water — bends, falls, reservoirs and reflections.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 22,
+    "firstImage": "i-zwwCqFz",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Open Country",
+    "slug": "open-country-west-gallery",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery.mjs",
+    "description": "Plains, fields and long horizons where the sky does the talking.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 19,
+    "firstImage": "i-G6gftd8",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "What Remains",
+    "slug": "what-remains-west-gallery",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery.mjs",
+    "description": "Barns, churches, mills and homesteads still standing after the work moved on.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 17,
+    "firstImage": "i-5BJh8BQ",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Weather & Light",
+    "slug": "weather-light-west-gallery",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery.mjs",
+    "description": "Storm breaks, last light and skies deciding what happens next.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 18,
+    "firstImage": "i-zwwCqFz",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Waterfalls",
+    "slug": "waterfalls-water-water",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/Water.mjs",
+    "description": "Falls, spillways and forest water in motion — gravity doing the work.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 17,
+    "firstImage": "i-Pgks2np",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Women",
+    "slug": "women-miscellaneous-portraits",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits.mjs",
+    "description": "Adult women, sitting for themselves — listening, deciding, holding their ground.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 25,
+    "firstImage": "i-M2fMMNQ",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Girls, Deciding",
+    "slug": "girls-deciding-miscellaneous-portraits",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits.mjs",
+    "description": "Young sitters thinking it over — chin on hand, hat borrowed, answer not given up.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 16,
+    "firstImage": "i-dB6BX5J",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Frontier Men",
+    "slug": "frontier-men-miscellaneous-portraits",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits.mjs",
+    "description": "Bowlers, slouch hats, sheriffs and townsmen — the men of another century.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 17,
+    "firstImage": "i-ZHnSfxf",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Another Century",
+    "slug": "another-century-miscellaneous-portraits",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits.mjs",
+    "description": "Period dress head to toe — lace, straw boaters, dusters and brooches.",
+    "visible": true,
+    "allOnly": true,
+    "linkToAll": true,
+    "imageCount": 34,
+    "firstImage": "i-zS4W8Xv",
+    "scope": "gallery",
+    "showOn": {
+      "section": false,
+      "gallery": false,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Steam & Smoke",
+    "slug": "steam-smoke-transportation-trains-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color.mjs",
+    "description": "Steam locomotives under plume — the engine making her own weather.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 32,
+    "firstImage": "i-VzhZFL7",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Crew at Work",
+    "slug": "crew-at-work-transportation-trains-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color.mjs",
+    "description": "Conductors, switchmen and yard hands — the people who run her.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 16,
+    "firstImage": "i-PZMQcjb",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Platform Waits",
+    "slug": "platform-waits-transportation-trains-color",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color.mjs",
+    "description": "Arrivals, departures and the people watching for her.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 15,
+    "firstImage": "i-PT5GqfP",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "name": "Steam & Smoke",
+    "slug": "steam-smoke-transportation-trains-black-white",
+    "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White.mjs",
+    "description": "No. 16 under plume in monochrome — smoke first, engine second.",
+    "visible": true,
+    "allOnly": false,
+    "linkToAll": true,
+    "imageCount": 19,
+    "firstImage": "i-FrDFN7V",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z"
   }
 ];

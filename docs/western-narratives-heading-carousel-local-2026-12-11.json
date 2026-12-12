@@ -1,0 +1,101 @@
+{
+  "checkedAt": "2026-12-11T17:08:40.253Z",
+  "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+  "viewports": [
+    {
+      "viewport": 1580,
+      "text": "Narrative Western Art — Painterly Fine Art Photography of the American West",
+      "tracking": "-0.8px",
+      "width": 1200,
+      "scrollWidth": 1200,
+      "height": 33,
+      "lines": 1,
+      "fontLoaded": true
+    },
+    {
+      "viewport": 1440,
+      "text": "Narrative Western Art — Painterly Fine Art Photography of the American West",
+      "tracking": "-0.8px",
+      "width": 1200,
+      "scrollWidth": 1200,
+      "height": 33,
+      "lines": 1,
+      "fontLoaded": true
+    },
+    {
+      "viewport": 1280,
+      "text": "Narrative Western Art — Painterly Fine Art Photography of the American West",
+      "tracking": "-0.8px",
+      "width": 1200,
+      "scrollWidth": 1200,
+      "height": 33,
+      "lines": 1,
+      "fontLoaded": true
+    },
+    {
+      "viewport": 390,
+      "text": "Narrative Western Art — Painterly Fine Art Photography of the American West",
+      "tracking": "-0.8px",
+      "width": 358,
+      "scrollWidth": 358,
+      "height": 155,
+      "lines": 4,
+      "fontLoaded": true
+    }
+  ],
+  "visits": [
+    {
+      "first": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-HBRmWg4",
+      "ids": [
+        "i-HBRmWg4",
+        "i-2VTWJ3R",
+        "i-ML9dbMj",
+        "i-tfZTHXq",
+        "i-J7ZSksr",
+        "i-kp5NHNw",
+        "i-H9WnQws",
+        "i-fCtJFdX",
+        "i-qRdRJrJ",
+        "i-c8KvSxs"
+      ]
+    },
+    {
+      "first": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-HBRmWg4",
+      "ids": [
+        "i-HBRmWg4",
+        "i-dTzLRVW",
+        "i-dbK9xpf",
+        "i-J7ZSksr",
+        "i-qVZ9m7j",
+        "i-gn2RzqJ",
+        "i-F7q2SDf",
+        "i-BJWt4zd",
+        "i-mLPgSpC",
+        "i-KgKZZxg"
+      ]
+    },
+    {
+      "first": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-HBRmWg4",
+      "ids": [
+        "i-HBRmWg4",
+        "i-BJWt4zd",
+        "i-dTzLRVW",
+        "i-Wx5scCf",
+        "i-n5BfXBm",
+        "i-XMNrMRs",
+        "i-kp5NHNw",
+        "i-xpv7z8j",
+        "i-qVZ9m7j",
+        "i-gn2RzqJ"
+      ]
+    }
+  ],
+  "errors": [],
+  "deployed": false,
+  "photograph": {
+    "src": "http://localhost:8888/img/i-HBRmWg4/cough-and-covenant-western-cowboy-art.webp?__k4delivery=r2-20261129",
+    "width": 576,
+    "height": 768
+  },
+  "passed": true
+}

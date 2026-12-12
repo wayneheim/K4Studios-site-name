@@ -2,8 +2,10 @@ import { mergeEntryEvidence, parseEntryEvidence } from './entry-engagement.js';
 import { SHOPPING_STAGES, shoppingTotal, mergeShoppingCounts, shoppingImageIds } from './shopping.js';
 import { isRotatingProxyCrawler } from '../../shared/rotating-proxy-crawl.js';
 import {decodeCollectionControl,COLLECTION_ACTION_LABELS,COLLECTION_SERIES_LABELS} from '../../../../src/utils/collectionControlEvent.mjs';
+import { ARMATURE_EVENT_TYPES, ARMATURE_ACTION_LABELS, getArmatureDimensions, getArmatureSummary } from '../../../../src/utils/armatureEvents.mjs';
 
 export const V3_CORE_EVENT_TYPES = Object.freeze([
+  ...ARMATURE_EVENT_TYPES,
   'collection_control',
   'zone_h1_click',
   'page_view', 'chapter_view', 'nav_next', 'nav_prev', 'sister_image_click',
@@ -106,6 +108,7 @@ export function getV3OimDomain(row) {
 }
 
 export function getV3ActionLabel(type, sourceLayer = null) {
+  if (ARMATURE_ACTION_LABELS[type]) return ARMATURE_ACTION_LABELS[type];
   if (type === 'native_checkout_error' || type === 'native_checkout_cancel') {
     const stage = ({ config: 'Checkout configuration', quote: 'Final total',
       paypal_setup: 'PayPal loading / initialization', paypal_open: 'Opening PayPal',
@@ -149,6 +152,7 @@ export function getV3ActionLabel(type, sourceLayer = null) {
 }
 
 export function getV3ActionGroup(type) {
+  if (ARMATURE_EVENT_TYPES.includes(type)) return 'Armature';
   if (type === 'collection_control') return 'Collection filters';
   if (['order_clicked', 'order_submitted', 'order_smugmug_clicked', 'order_email_clicked', 'order_native_cart_opened',
     'native_cart_add', 'native_cart_view', 'native_checkout_start', 'native_checkout_quote',
@@ -436,6 +440,7 @@ export function buildV3RollupBatch(rows, previousSessions = []) {
         if (control.action === 'series') incrementDimension(day, 'collection_series', COLLECTION_SERIES_LABELS[control.selection.series]);
       }
     }
+    for (const [dimension, label] of getArmatureDimensions(row)) incrementDimension(day, dimension, label);
     const action = getV3ActionLabel(row.event_type, row.source_layer);
     if (row.event_type === 'wall_preview_open') {
       const preview = String(row.source_layer || '').match(/^wall_preview_size_(5x7|8x10|11x14|16x20|20x24|30x40|40x60)(?:_v1|_(zoom|pricing|order)_v2)$/);
@@ -643,6 +648,7 @@ export function summarizeV3Rollup(batch, label = 'Archive sample') {
       return topDistinctVisitors('imageGeo', 20, (row) => Boolean(row.imageGeo), true)
         .map((row) => ({ ...row, imageViews: viewCounts.get(row.label) || 0 }));
     })(),
+    armature: getArmatureSummary(top),
     wallPreviews: top('wall_preview_size', 32),
     collectionFilters: {actions: top('collection_action', 12), themes: top('collection_theme', 25),
       series: top('collection_series', 6), galleries: top('collection_gallery', 25)},

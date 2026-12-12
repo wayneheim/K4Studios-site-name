@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-11T17:53:50.928Z",
+  "rule": "All Color/unsplit galleries warm brown; explicit B/W galleries cool gray. Independent of duplicate names.",
+  "results": [
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+      "count": 17,
+      "warm": 17,
+      "gray": 0
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+      "count": 4,
+      "warm": 4,
+      "gray": 0
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+      "count": 9,
+      "warm": 9,
+      "gray": 0
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White",
+      "count": 15,
+      "warm": 0,
+      "gray": 15
+    }
+  ],
+  "passed": true,
+  "deployed": false
+}

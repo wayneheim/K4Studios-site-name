@@ -52,7 +52,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2013/i-wdnJQwf/5/KFQbgDNspnpqr8FGv7zGLkq5vKDcdm4DQvWgzBNr7/M/WWII%20reenactment%20photo_IMG6149-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2013/i-wdnJQwf/5/Ltd47LFg3bvCbcMNqdg5XVPZvQKSLzFFgx4GjZtS8/S/WWII%20reenactment%20photo_IMG6149-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-black-white": 0
+    }
   },
   {
     "id": "i-t6xx8Cq",
@@ -84,7 +87,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-t6xx8Cq/1/LF94K4R5wfdR5HWdB9t4jvDGp92HBmzBPqMBLmpBn/M/_PEN0383-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-t6xx8Cq/1/NLBScxFbpBPznfKSXt9DTZZzrpdGjnXxvSV2WsdsK/S/_PEN0383-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "eyes-on-the-sky-machines-black-white": 0
+    }
   },
   {
     "id": "i-qrSVhmS",
@@ -116,7 +122,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-qrSVhmS/2/K5cntrWzNnKsTWzs8RrcXtptmTBdsdmPn3r8W6NQP/L/_OWH0998-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-qrSVhmS/2/MkMcNXCpcxvh8tcTNfnnKvcCKCqpC96bZvqKsSfbN/S/_OWH0998-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 0,
+      "guns-crews-machines-black-white": 0
+    }
   },
   {
     "id": "i-8fbHpXN",
@@ -148,7 +158,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2014/i-8fbHpXN/4/NF6R68xtmQ2wvjM4FSNNNX7NkGntHNCvNfNZbSDtW/L/_W3H6584-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2014/i-8fbHpXN/4/Nggk3pzd8m7QZQZK2GnvGxXxg6ghLP9cfFL8JvP59/S/_W3H6584-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 1
+    }
   },
   {
     "id": "i-2MP7Gvv",
@@ -180,7 +193,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/DDay-Conneaut-2015-1/i-2MP7Gvv/3/NNT4jbMTMNCLwwpC2gQWDqXs7Shh8vB7hRbGXSN7K/L/_WHZ2111-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/DDay-Conneaut-2015-1/i-2MP7Gvv/3/MZrLg4QJqcnHBcdnqgrrNNd2XDfqqFdbPsDpwxcHG/S/_WHZ2111-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "guns-crews-machines-black-white": 1
+    }
   },
   {
     "id": "i-89dTvpV",
@@ -212,7 +228,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/DDay-Conneaut-2015-1/i-89dTvpV/3/KK6PcC9PSkLRMhdLTJh9cvGDPpRPFR9Bj2NXn9zV8/L/_WHZ2633-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/DDay-Conneaut-2015-1/i-89dTvpV/3/MKBcfpZ9TrbbHfxMHZVXrwBFXCPDwT44ZKxcr29rG/S/_WHZ2633-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 2,
+      "guns-crews-machines-black-white": 2
+    }
   },
   {
     "id": "i-Sns3Ksn",
@@ -244,7 +264,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/DDay-Conneaut-2015-1/i-Sns3Ksn/3/M8P3GnQNtKmzhrQ9X8zpXHbKjFxfrGJc9grDGr3QZ/M/_WHZ2648-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/DDay-Conneaut-2015-1/i-Sns3Ksn/3/NPnMpwj4SgjsXchZmG5WxnLrMrdg4Xs8PgVBXvz44/S/_WHZ2648-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 3,
+      "guns-crews-machines-black-white": 3
+    }
   },
   {
     "id": "i-F2WkVxc",
@@ -276,7 +300,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/FIG-2016/i-F2WkVxc/2/KGdFvkTBj5M7GNxqsfL64bmbVRLrrdDksVpBn9v6t/M/_WHZ8241-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/FIG-2016/i-F2WkVxc/2/Lrx9qtgn5xCZLnn7T66j4wvqzsphgRtMqMbTztdQc/S/_WHZ8241-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 0
+    }
   },
   {
     "id": "i-JgPqTqV",
@@ -308,7 +335,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-JgPqTqV/0/MKTXrR6wJnzz899zNPwkG4btvtXHfSn7d9FG2RmMX/M/_PEN0153-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-JgPqTqV/0/KS747Nv6msLjs4fDX5NCJDRj8BN7SSRqN45nL3488/S/_PEN0153-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 1
+    }
   },
   {
     "id": "i-wRbqxRm",
@@ -340,7 +370,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-wRbqxRm/2/M9XsL9d7gB2c9Mz9xsmK5Qrn6CPFWGrL3DfRzJRtq/M/_OWH0885-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-wRbqxRm/2/KtfgKnvD4p4StqMZ7h7r3J9DrVtbWPbqzH6TDsNX4/S/_OWH0885-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 2,
+      "crew-machine-machines-black-white": 4
+    }
   },
   {
     "id": "i-QpWNnWp",
@@ -372,7 +406,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-QpWNnWp/3/KqRBHkCgJsHZhs5W7Wnq8DL3ZfGnz3MXpXjn5sbsH/L/_OLY1802-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-QpWNnWp/3/Kn4bZMD5GHvdmM9s5Q9BdMxzPL36Xf365B24tbsz2/S/_OLY1802-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "eyes-on-the-sky-machines-black-white": 1
+    }
   },
   {
     "id": "i-xjxgdxN",
@@ -404,7 +441,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-xjxgdxN/2/NWwhtRZBSpHQptLMpWNtnFCjSv72Fb6sNNKS7cgKP/M/_WHK7171-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-xjxgdxN/2/MkCCftHqKFpXgtHBmdxTTg7pRv6rXJ5dLSv9jX2BN/S/_WHK7171-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 5
+    }
   },
   {
     "id": "i-f8W25wQ",
@@ -436,7 +476,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-f8W25wQ/2/KSFDnSSfDVtM9DZrwvLgXCtvnF5gH4DvZfSnBQdhb/L/_OWH0068-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-f8W25wQ/2/KD9RQhNrKMFDsmjTjC9K5TFQLsXxPrg2NQBTSXm2g/S/_OWH0068-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 6
+    }
   },
   {
     "id": "i-pNv5vGW",
@@ -468,7 +511,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-pNv5vGW/2/LVCbjR4GFmXXp9j8T3qvpvgH6d2XHP2Vxwfd5Bqbn/M/_WHK9176-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-pNv5vGW/2/LfQwWpsDqZkt5n92tQDj6RLf8ZqfHH9b7cHbgPvPT/S/_WHK9176-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "eyes-on-the-sky-machines-black-white": 2
+    }
   },
   {
     "id": "i-VDFRKvN",
@@ -500,7 +546,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-VDFRKvN/2/MfnHF8F5dCZM7rmWMV3CMmQZMbpSkFPnz5NbL6j97/M/_WHZ4507-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-VDFRKvN/2/NK925MFqjZBCx8GNX8ZRH5cbvK8J24gRsL55gfDRP/S/_WHZ4507-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 3,
+      "crew-machine-machines-black-white": 7
+    }
   },
   {
     "id": "i-597XdNX",
@@ -532,7 +582,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-597XdNX/2/KXJMD6Pprw4J2NXDRrsPjKz5jDHStkrXnV7cPHpQw/M/_WHK1109-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-597XdNX/2/M6cTBrwK8rJt3rk7CCLwsRKrRQpdSCWx36TbQNpzJ/S/_WHK1109-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 8
+    }
   },
   {
     "id": "i-whNr3dr",
@@ -564,7 +617,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-whNr3dr/2/LvQSFkmK4G4nXF7Znfpm6ZS4Vsg6KhXRVdDpT25TB/M/_WHZ5161-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-whNr3dr/2/Lm95cRHVKPDFgtqfBM54C8R6c2pDVd5LSkPfPxcMX/S/_WHZ5161-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 9
+    }
   },
   {
     "id": "i-Bwd2kfT",
@@ -596,7 +652,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-Bwd2kfT/2/LGXCbc2WxC4PnC7ZcWzTCd574DTRfWCKNxMJBwNpH/M/_WHK1395-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-Bwd2kfT/2/LmTr3fNnzq4NQSLBqHg8mWH2KwqHSjtpnkxq4jzdS/S/_WHK1395-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 4,
+      "crew-machine-machines-black-white": 10
+    }
   },
   {
     "id": "i-vVTBSzp",
@@ -632,7 +692,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-vVTBSzp/1/NMw2VtQT2Stfp5SwTGR3DW4gfLpCpzcg4VmCfDK6w/M/_WHK8903-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-vVTBSzp/1/KcqHRPs4MwHT2qhsGG8MtPfS5cmSpwQbzPZbcjbnF/S/_WHK8903-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 11
+    }
   },
   {
     "id": "i-35JcTVg",
@@ -664,7 +727,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-35JcTVg/3/K2McqMPH9XNSpFcRjnL453Bn9Vpstswq2LmSHxFSJ/M/_OLY0376-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-35JcTVg/3/MpK6Q7FWnR6Rf5WLckbhvLbBK3QKv55DjkKhKdbJm/S/_OLY0376-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 5
+    }
   },
   {
     "id": "i-5fCfkhm",
@@ -696,7 +762,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-5fCfkhm/3/M84qjGqpCk336hZFGR76PRBX4CjSNgXKstRxLH7tS/L/_OLY0431-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-5fCfkhm/3/Mh954MMSjf4ZGjp5sRJPPpxg4SZMdZgk2PjGPLd4d/S/_OLY0431-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 6
+    }
   },
   {
     "id": "i-D9rGNBw",
@@ -728,7 +797,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-D9rGNBw/3/MP3FcGHdrVJ68MddrpsFFk3dMqRhQ48pxptDcvJVQ/M/_OLY0470-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-D9rGNBw/3/KJrDbdDVDSsLSBQHCJTGX2fzHNnkgFVs52W8XKTNB/S/_OLY0470-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 7,
+      "crew-machine-machines-black-white": 12
+    }
   },
   {
     "id": "i-4BfzV3h",
@@ -759,7 +832,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-4BfzV3h/3/MdzKKZKpH22jk8wMcvnQTqdwNpgr4v95nVvXh2gT7/L/_OLY0619-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-4BfzV3h/3/MJ7Wss8rwttJBmJF7PWndfDHQJ6DNLMHzgPvsNxZn/S/_OLY0619-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 8,
+      "crew-machine-machines-black-white": 13
+    }
   },
   {
     "id": "i-WbRFtsn",
@@ -790,7 +867,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-WbRFtsn/3/K4Lq62fmHr5fvv2zHs3rLFS2CVFqxV5fPpF2d6khb/L/_OLY0773-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-WbRFtsn/3/M2bbx86WtJVwWk6wQCL94NdnwMWJgsz3PksJCfN4c/S/_OLY0773-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 9,
+      "crew-machine-machines-black-white": 14,
+      "from-the-sea-machines-black-white": 1
+    }
   },
   {
     "id": "i-7MTPDt4",
@@ -821,7 +903,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-7MTPDt4/3/Nf4vhZ2dhZVqFpT6t5mVzM7Kz6pkh7Vt59M2Rkbtx/L/_OLY0841-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-7MTPDt4/3/L2v6XFSjNTKtnq6pZ9BTt8bFbcmTpPp8bQq8g53S7/S/_OLY0841-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 10
+    }
   },
   {
     "id": "i-R69W3Cs",
@@ -853,7 +938,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-R69W3Cs/4/K6MbD3FQ9Xbp7Kbrr8HLJtcgVmqmZwB53pzzBkw9k/L/_OLY0959-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-R69W3Cs/4/MkP9qtGPcH6jtJShMrKSWx25Q2zqg4Lf8RZ9rHMwj/S/_OLY0959-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 11,
+      "crew-machine-machines-black-white": 15
+    }
   },
   {
     "id": "i-K2qMML6",
@@ -885,7 +974,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-K2qMML6/3/LB2QS5pn6gXqhJgLqstCLB6ztVN4MRG6sHBZVx3k8/M/_OLY1169-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-K2qMML6/3/KHWdtwHrrgq2KjMrvPDMtCwHW7fMNdW3D6gn4LrtN/S/_OLY1169-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 12
+    }
   },
   {
     "id": "i-zwwvP7j",
@@ -917,7 +1009,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-zwwvP7j/3/M2rndBk4r5KpdvWNdWf9LVLfxvvS93SWrXCdG4qQm/M/_OLY1810-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-zwwvP7j/3/MJ84VFrjF6q5frXQNPd4xQLxzGrDWXghKVxqgLqPt/S/_OLY1810-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "eyes-on-the-sky-machines-black-white": 3
+    }
   },
   {
     "id": "i-kr2stsR",
@@ -949,7 +1044,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-kr2stsR/3/LbFWPjz89RjmMLhmQ3c5G5qxxQfR4P6SGGfxqGJXb/M/_OLY2736-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-kr2stsR/3/MnnVJKdpfwQW4TZF7zqZzCLWrS89PDZRkfxd7nWvM/S/_OLY2736-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 13
+    }
   },
   {
     "id": "i-qTPmXLJ",
@@ -981,7 +1079,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-qTPmXLJ/0/KH36RMdMNfxWPkMnp2PNzhLvHRgmFm3MbWgx9zHMD/L/_ANA3303-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-qTPmXLJ/0/NjcXc2XCt3BKX24t4HRLVgDKt4KDqMqRH4BLh6R8D/S/_ANA3303-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-black-white": 2
+    }
   },
   {
     "id": "i-zN5fnqH",
@@ -1012,7 +1113,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-zN5fnqH/0/MnGppNXpZNTBcdxnx5zdfDsK9ZGrdmhkDBqsvx9wk/M/_PEN0128-Enhanced-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-zN5fnqH/0/KkNw9VFnPvGQ9RXDhRsgN7ft72rDZdtnZqtW22QFq/S/_PEN0128-Enhanced-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 14,
+      "crew-machine-machines-black-white": 16
+    }
   },
   {
     "id": "i-z7QmfM5",
@@ -1043,7 +1148,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-z7QmfM5/0/NFgcwZfM5xQwZ8vt27TMvncmmQ3ntLZPGx5Wcf3bX/M/_PEN0758-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-z7QmfM5/0/Mh8DFPFrPRw7btqGKCWHwXkhz86J5zTxH8BRrCnbD/S/_PEN0758-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-black-white": 3
+    }
   },
   {
     "id": "i-m3CWsjq",
@@ -1073,7 +1181,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-m3CWsjq/1/KwDCvM8mCPgpSQMRbVCRLD2DQ5h9GvGrWKpmKXdWS/L/_PEN0783-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-m3CWsjq/1/KjT8rXgKp7Ckn7LKLJJp9vmZWvxCXLG6sJMX9QkLC/S/_PEN0783-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-black-white": 4
+    }
   },
   {
     "id": "i-jsJGz2c",
@@ -1105,7 +1216,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-jsJGz2c/1/Lj8Wk74pBrMq63JcKCFRd8dnPVpPBwqSvWpRHb7Q6/M/_PEN0791-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-jsJGz2c/1/KRNkZ5RpLKfFM8vZRQqMtV6BVbb47dHwRhgbg3VF8/S/_PEN0791-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-black-white": 5
+    }
   },
   {
     "id": "i-fLNLCcT",
@@ -1137,7 +1251,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-fLNLCcT/1/L9HmgkHBXcmTCqtJJ5KVmhJQXD6Z6Cc555Zf6FPVG/M/_PEN0798-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-fLNLCcT/1/NVL9phLNXMtTLBVpvRVrjHGPTRvpL2LHWHjTx2Znw/S/_PEN0798-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 17,
+      "from-the-sea-machines-black-white": 6
+    }
   },
   {
     "id": "i-TD5LPgq",
@@ -1170,7 +1288,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-TD5LPgq/1/MhHFvsDzCz3cVNt2vZvs39WkCXXXxwjFPj752vVq6/L/_ANA4478-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-TD5LPgq/1/MwqxvQLzr2bq2RPdvPkGs2hBVPmJckXLCn4GRT4fr/S/_ANA4478-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-black-white": 7
+    }
   },
   {
     "id": "i-dhFcdtJ",
@@ -1203,7 +1324,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-dhFcdtJ/1/KpqVgmtrqspw4zWDNXxHLpF8ZxV6SsXJRqNc7jMrn/M/_PEN0366-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-dhFcdtJ/1/KnzzQkWqsx4Kk687TttcGPVvjrD92v9JRPW9Qk8g4/S/_PEN0366-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 18,
+      "from-the-sea-machines-black-white": 8
+    }
   },
   {
     "id": "i-L7zCNR2",
@@ -1233,7 +1358,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-L7zCNR2/0/KHVvjCKZnMfrpnJQJwvN9VgP2R4RKQp2hPgtFtV9G/M/_PEN0995-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-L7zCNR2/0/LC5nfxSnGQWZr3BDXqKJpf6shwVNGQKZ9Hmd3WMQ9/S/_PEN0995-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 19
+    }
   },
   {
     "id": "i-h3gzd8X",
@@ -1263,7 +1391,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-h3gzd8X/0/LnC8xw8FmNFC8HTkHtHq7DXk2GFbzQLVf88FdG8Hr/M/_OL36244-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-h3gzd8X/0/K5PQ8pvbd7Fj3rPsvkVdv85TmKvQdT2xXt9FB2NtV/S/_OL36244-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 15,
+      "crew-machine-machines-black-white": 20,
+      "guns-crews-machines-black-white": 4
+    }
   },
   {
     "id": "i-VGxz5Bb",
@@ -1294,7 +1427,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2022-D-Day-Conneaut-Reenactment/i-VGxz5Bb/0/MTf9QDJ4XzVfN65MCGzmPb5FdmP7HN3BQk6JDCCDZ/M/_O1H0726-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2022-D-Day-Conneaut-Reenactment/i-VGxz5Bb/0/MMNSzZNKXZ5H6k49XbQFXNBL8GLV9cvPwJDB4vS2C/S/_O1H0726-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "tanks-armor-machines-black-white": 16,
+      "crew-machine-machines-black-white": 21
+    }
   },
   {
     "id": "i-4c8N2wS",
@@ -1325,7 +1462,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-4c8N2wS/0/KghqKpq7vr2qJPNvW4pf6mmLwJVWfFmNKvh8ZCv36/M/_HF24705-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-4c8N2wS/0/MXqQg399Pv7hmS6JwgxjLk8q8gRhdRn2HGsFw7rsk/S/_HF24705-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "eyes-on-the-sky-machines-black-white": 4,
+      "crew-machine-machines-black-white": 22,
+      "guns-crews-machines-black-white": 5
+    }
   },
   {
     "id": "i-wMgfbn6",
@@ -1356,7 +1498,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-wMgfbn6/0/LnMTDJF4LRHc3xCsvN9B9nqt5TNCKZnmNSbzZW2gV/L/_HF24706-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-wMgfbn6/0/KvTH76bfRSC9pndrT4bKcWNk8xjczKKs8dtgLQ5KW/S/_HF24706-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "eyes-on-the-sky-machines-black-white": 5,
+      "crew-machine-machines-black-white": 23,
+      "guns-crews-machines-black-white": 6
+    }
   },
   {
     "id": "i-P4pmxKM",
@@ -1387,7 +1534,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-P4pmxKM/0/Ltnhfj2JpLZ7JBgPrQQq84GPJVrfsDVk2PJ8pCKwP/L/_HF24731-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-P4pmxKM/0/NRFcJtbk9mBP8vZGQFStcXVdDdQfTpHPmMCjLHMP7/S/_HF24731-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "eyes-on-the-sky-machines-black-white": 6,
+      "crew-machine-machines-black-white": 24,
+      "guns-crews-machines-black-white": 7
+    }
   },
   {
     "id": "i-s3QvQMQ",
@@ -1416,7 +1568,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-s3QvQMQ/0/KQ28fbw2LRNfRSWQBj7xscHdJzW7NFmZxxqxTh7Cb/M/_HF24748-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-s3QvQMQ/0/KNQjzp6HtbD5G3wCPfDdpBDNC3LRPNqsFWV9JWvjS/S/_HF24748-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "eyes-on-the-sky-machines-black-white": 7,
+      "crew-machine-machines-black-white": 25,
+      "guns-crews-machines-black-white": 8
+    }
   },
   {
     "id": "i-ctQFzW3",
@@ -1445,7 +1602,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-ctQFzW3/3/LRcLdfS65mmSsmXwL7gV3T4dJMwCKJNF5S24NMVDw/L/P8170170-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-ctQFzW3/3/NFnDtT9Vr3wMnjdgxCGh77H5r9fLZqjnVrsKGvwSd/S/P8170170-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 26
+    }
   },
   {
     "id": "i-6zntx9R",
@@ -1474,7 +1634,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-6zntx9R/0/KZrFswFkvdQV6xC29dGLmfG5K5rHspC5Fb2GT9rwg/L/_HF24764-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-6zntx9R/0/LzCDznjgknPG7B253t4xB3JQDgfchKRTtSLP7H7XF/S/_HF24764-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "eyes-on-the-sky-machines-black-white": 8
+    }
   },
   {
     "id": "i-9Cf3prX",
@@ -1508,7 +1671,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-9Cf3prX/0/MkcdRV4ZkL3cVRcbh4kJH8kLrH6PGt5rfRtPxk6Vs/L/_PEN0014-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-9Cf3prX/0/KVcF4rGW2ZGx7DcCQ88pbcRvBHvpfs7RghLCFQNzL/S/_PEN0014-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "eyes-on-the-sky-machines-black-white": 9
+    }
   },
   {
     "id": "i-nJm6QjG",
@@ -1539,7 +1705,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-nJm6QjG/0/KX5VWWbn2D53XPSFkJVjntVLnpt2T2CJkLv62BMZz/L/_PEN0018-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-nJm6QjG/0/MSvS3NjTgMz3VQDkBCKHMLwbJjDgfch8c7Jss9wx9/S/_PEN0018-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "eyes-on-the-sky-machines-black-white": 10
+    }
   },
   {
     "id": "i-wkXNbZh",
@@ -1570,7 +1739,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-wkXNbZh/0/KzzBR7TjNDxtr4jjvFJPppM94nsZRc9TWwzgtrMbr/L/_HF24777-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-wkXNbZh/0/M5gtZnp9xQj7WG8xZLTPdMWPGN2wS39Z4c6fgn9br/S/_HF24777-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "guns-crews-machines-black-white": 9
+    }
   },
   {
     "id": "i-mc37dxv",
@@ -1601,7 +1773,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-mc37dxv/0/L9vGBbVgKfPTQzpL8sFcNmkbT2Kh9kXJShKGfVQdt/L/_HF24782-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-mc37dxv/0/KhWHdFvcSpN2PHLZ7Kk7HZn6N9G7gfgQXz8mh9BN2/S/_HF24782-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "eyes-on-the-sky-machines-black-white": 11
+    }
   },
   {
     "id": "i-fqbP6GL",
@@ -1631,7 +1806,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-fqbP6GL/0/NFVswkGpX2dBJdcxKs9FPsckDs6N4nhgMtx6DnJjF/M/_O2H1131-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-fqbP6GL/0/KjdGZjc3Gnq2NnSTrwkHZ7DJtp6sLjDVK2Vr64jQd/S/_O2H1131-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "guns-crews-machines-black-white": 10
+    }
   },
   {
     "id": "i-f5TPN83",
@@ -1662,6 +1840,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/DDay-Conneaut-2015-1/i-f5TPN83/3/MJBfhkgx8ZNhVwHqg23cWLVXbsdr8R4fh9pNhqTRM/M/_WHZ2652-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/DDay-Conneaut-2015-1/i-f5TPN83/3/NZrQ8KmbvwwDg4S4nJ9bB4h73mTNdXf5xgtdKMH9d/S/_WHZ2652-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-black-white": 27,
+      "guns-crews-machines-black-white": 11
+    }
   }
 ];

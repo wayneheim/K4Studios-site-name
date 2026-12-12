@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import "../styles/galleryinfo.css";
 import ThemeBlock from "./ThemeBlock.jsx";
 import { themes } from "@/data/themes/themes.mjs";
-import { themeMatchesGallery } from "../utils/themeLinks.mjs";
+import { getThemeWidgetThemes } from "../utils/themeLinks.mjs";
 import { getSemanticImageUrl } from "../utils/imageProxy";
 import { trackEvent, emitActionPixel } from "../utils/analytics";
 import { getGalleryDoorwayLink } from "../data/galleryDoorwayLinks.js";
@@ -12,7 +12,7 @@ import { getGalleryDoorwayLink } from "../data/galleryDoorwayLinks.js";
    Check if gallery has matching themes
 --------------------------------------------------------- */
 function hasThemesForGallery(galleryKey) {
-  return themes.some((theme) => themeMatchesGallery(theme, galleryKey));
+  return getThemeWidgetThemes(themes, galleryKey, {includeGalleryThemes: true}).length > 0;
 }
 
 /* ---------------------------------------------------------

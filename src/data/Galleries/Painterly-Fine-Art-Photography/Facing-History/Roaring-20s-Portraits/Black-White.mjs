@@ -52,7 +52,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding/i-MhMbDtL/1/KbwmZJN9FzshCfFnN5F8zTvwmHpTvRP26MSjWZHMh/L/_WHZ6143-3-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Scheduled-Shoots/Mark--Beth-Wedding/i-MhMbDtL/1/KtphWxz6sTVv7RqLxKKXRGs2jLdJWkz67QxdfpPQx/S/_WHZ6143-3-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 0,
+      "sunday-best-roaring-20s-portraits-black-white": 0
+    }
   },
   {
     "id": "i-7rWrmHq",
@@ -84,7 +88,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-7rWrmHq/8/MG33DsnkjGnDf2dVdmFTnL7JKWvQVZ7K2wfGrTJdb/L/_DSF2408-Edit-3-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-7rWrmHq/8/Lc7ZJ3TG2g7xjsxvRmDdnLkmvK6C8vT75Snr9dd4D/S/_DSF2408-Edit-3-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 1,
+      "porch-life-roaring-20s-portraits-black-white": 0
+    }
   },
   {
     "id": "i-jRPgZj3",
@@ -117,7 +125,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-jRPgZj3/2/NM7bKhQz7vsQhjFFm3dp3xQ6DRL98br8S9FWPDKqr/L/_DSF2411-Edit-6-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-jRPgZj3/2/MVbSKSXCP97w2FhCT8m5FFvj75H7B64wCdN3XT3p6/S/_DSF2411-Edit-6-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-life-roaring-20s-portraits-black-white": 1,
+      "sunday-best-roaring-20s-portraits-black-white": 1
+    }
   },
   {
     "id": "i-Dc7Xpdw",
@@ -149,7 +161,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-Dc7Xpdw/6/KjtjHktp69wv5KsFKBS586TPCpqSx46wZjDTf3pjt/L/_DSF2475-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-Dc7Xpdw/6/NjjpMfMRv94KC5ZGQnFSj4fswPx8WB57k3V5P4G64/S/_DSF2475-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-life-roaring-20s-portraits-black-white": 2,
+      "sunday-best-roaring-20s-portraits-black-white": 2
+    }
   },
   {
     "id": "i-trPHqZK",
@@ -182,7 +198,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-trPHqZK/0/KNqktBMmtz8zVDRHtcL2zPqCQrkDMpLhphcDx6bSv/M/_DSF2500-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-trPHqZK/0/LnNxvrr8bwWgfHvSmdpmffvwKW2KxqvZfqp4MZBSj/S/_DSF2500-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-life-roaring-20s-portraits-black-white": 3,
+      "sunday-best-roaring-20s-portraits-black-white": 3
+    }
   },
   {
     "id": "i-DfS7sz2",
@@ -214,7 +234,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-DfS7sz2/0/LFcRzmKD6JfnWCBd2jzZmbN34CN478gr35dzdJSrr/L/_DSF2514-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-DfS7sz2/0/LQbWhV2HcPGjDDvMvhgdJG6BwqZLfLrqbxK5t8ZJm/S/_DSF2514-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 2,
+      "porch-life-roaring-20s-portraits-black-white": 4
+    }
   },
   {
     "id": "i-zKXCVqN",
@@ -246,7 +270,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-zKXCVqN/0/MwdVsZ4cbqKr4cXDzq6mjMSWshP8LXSW39RNBtNWt/L/_DSF2516-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-zKXCVqN/0/L8sc67dGWg6qkfBnrgXcwPDbnKjhJhd3Mt3N9zjG6/S/_DSF2516-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 3,
+      "porch-life-roaring-20s-portraits-black-white": 5
+    }
   },
   {
     "id": "i-W7rj9DJ",
@@ -278,7 +306,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-W7rj9DJ/3/M4CbQLc7nhMnkF7T4x5nXFFnhKhTNr5sdNZ83WHSj/L/_O1H0123-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-W7rj9DJ/3/LQSnkq67N8RLrMdrxS4SVw33RQq9bcS33fFHCpZpv/S/_O1H0123-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-shadow-roaring-20s-portraits-black-white": 0
+    }
   },
   {
     "id": "i-tpvJWLm",
@@ -311,7 +342,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-tpvJWLm/1/L3rV9XdC84VxnJjpfMj5tQ3wWfbsJRqnLFQMQ97mm/M/Havana-Car-p-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-tpvJWLm/1/LVMjfqS2rs9BBRZF8RNdFNNzVNjHtffNcdSpJsCj8/S/Havana-Car-p-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 4,
+      "law-shadow-roaring-20s-portraits-black-white": 1
+    }
   },
   {
     "id": "i-Pt7whDS",
@@ -344,7 +379,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-Pt7whDS/0/MTVDDL3gWcbpVzm66VZtbqwnp535tpQ5RtPHcTHxr/L/_DSF2590-Enhanced-NR-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-Pt7whDS/0/NHqHKFhcphq8M7XBCwWXbP573WFJKZxjWT7T6WzbM/S/_DSF2590-Enhanced-NR-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-shadow-roaring-20s-portraits-black-white": 2
+    }
   },
   {
     "id": "i-nDfspwn",
@@ -375,7 +413,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-nDfspwn/9/MGWDdPrRmv7Z7j8GmjDKvXQPjRNwqRh7bZwXcZ62M/L/_DSF2597-Enhanced-NR-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-nDfspwn/9/K2shWRbFpsWq9cFWwwSWhpbRFnkFNktq8TfKsfJks/S/_DSF2597-Enhanced-NR-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-shadow-roaring-20s-portraits-black-white": 3
+    }
   },
   {
     "id": "i-rWLJL2v",
@@ -408,7 +449,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-rWLJL2v/1/LPGpvQv25fwxRZfqvPfgw7SSfMqvzhBMSB2FHHVRN/M/_DSF2667-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-rWLJL2v/1/Kbprd9mPS2m3Xpw55LNsCRdVVJd8h2HvGh4WNCL9j/S/_DSF2667-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 5,
+      "sunday-best-roaring-20s-portraits-black-white": 4
+    }
   },
   {
     "id": "i-QmjZvHF",
@@ -440,7 +485,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-QmjZvHF/0/MLPkDrZdpx7WrjLTFXbj63HzBqwKZtpjm7VdLMpps/L/_DSF2766-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-QmjZvHF/0/KK27xgWS9vSnQTsL8Kz2TPD2ThkK8bNdfkBVbZzGp/S/_DSF2766-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-life-roaring-20s-portraits-black-white": 6,
+      "sunday-best-roaring-20s-portraits-black-white": 5
+    }
   },
   {
     "id": "i-mgVpfhT",
@@ -472,7 +521,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-mgVpfhT/0/KtzNKVCwmw7VJZqgWLr9c8K7HGtkMpNb5PdjsrXsV/M/_DSF2791-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-mgVpfhT/0/LfLRL2mBMSnLdDsxH2KHTL6DCRqnb5NNnj3HDzVGp/S/_DSF2791-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-shadow-roaring-20s-portraits-black-white": 4
+    }
   },
   {
     "id": "i-5WZKmbB",
@@ -504,7 +556,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-5WZKmbB/0/Mw3KxcgBskFPZb7gCD5nKg2FVfkf5Zpjj5xB8HMdJ/L/_DSF2815-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-5WZKmbB/0/KjtFxwM9cnDM3MrfgMqkJhhFsGKNq5NtKprZTrZz7/S/_DSF2815-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-life-roaring-20s-portraits-black-white": 7
+    }
   },
   {
     "id": "i-JMqBWxb",
@@ -536,7 +591,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-JMqBWxb/10/LWRsSX2RFbCZKCQ7twhVpf8rxPC7xJfT3TZT4s74s/L/_O1H0307-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-JMqBWxb/10/KkJGQnJbcbV3gxhzv8q65qxNMWr9n8dQkQjB4ZWFS/S/_O1H0307-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-shadow-roaring-20s-portraits-black-white": 5
+    }
   },
   {
     "id": "i-7dksHnz",
@@ -568,7 +626,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-7dksHnz/4/LSTx2fJK82QdRf9cHQ4vz8VDRTDX6C3CvfnXqJcKK/L/_O1H0321-Enhanced-NR-Edit-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-7dksHnz/4/LdqLDSHx9rPbqzvjkP7dWFZvMndT9fLjLXB5M5FCv/S/_O1H0321-Enhanced-NR-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 6,
+      "sunday-best-roaring-20s-portraits-black-white": 6
+    }
   },
   {
     "id": "i-cpRfZ8j",
@@ -600,7 +662,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-cpRfZ8j/0/LLdmXqKRJGDT4cZ3Lrq2JMLvMJGKT4CpzKZDcp88K/L/_DSF3049-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-cpRfZ8j/0/KK47FFmwwVZQ5FnPTv4pkRhtbjw6srSNFWJfDRWQZ/S/_DSF3049-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 7,
+      "sunday-best-roaring-20s-portraits-black-white": 7
+    }
   },
   {
     "id": "i-KdGdjFZ",
@@ -632,7 +698,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-KdGdjFZ/0/LjWxSQGnBK7BbqCj8PTgnjb9jzJgBXZ4rGTdqvsKs/L/_DSF3123-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-KdGdjFZ/0/KdVnK84whJ3TxjQwtNNjMK9rHknCbvNXGtwVV9kZb/S/_DSF3123-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 8,
+      "law-shadow-roaring-20s-portraits-black-white": 6
+    }
   },
   {
     "id": "i-fNTTW43",
@@ -664,7 +734,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-fNTTW43/2/LPQTNrjqHCScmMWtxRvVpVRGHVb59sfgFR3dh3X3Z/L/_DSF3123-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-fNTTW43/2/Lnk3ccpHGxJkhHwgLLBTmvrBpnmJr9Qv8LwD3N5gQ/S/_DSF3123-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 9,
+      "law-shadow-roaring-20s-portraits-black-white": 7
+    }
   },
   {
     "id": "i-T2XDQPG",
@@ -696,7 +770,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-T2XDQPG/0/MJvjPxv8wM5kQshxzqLwphcWHSsvMh5cKcsnr73NT/L/_DSF3141-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-T2XDQPG/0/ML7k9VJNnFQjXDFQP4XVq9RsSXRZz86qL86chRPmH/S/_DSF3141-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 10,
+      "law-shadow-roaring-20s-portraits-black-white": 8
+    }
   },
   {
     "id": "i-jm2ddJx",
@@ -728,7 +806,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-jm2ddJx/3/LfgZxtxWxcpVkkKmMmsvmZvBQsqtC5nqB3b5Qz6sq/L/_DSF3249-Edit-Edit-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-jm2ddJx/3/MmrbkdNDmhZT67dgK4mCnMFh89V8g5c6MD2kX3TDg/S/_DSF3249-Edit-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 11,
+      "law-shadow-roaring-20s-portraits-black-white": 9,
+      "sunday-best-roaring-20s-portraits-black-white": 8
+    }
   },
   {
     "id": "i-xfjX34L",
@@ -760,7 +843,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-xfjX34L/0/KbS7sMv2TjfqtQSSjCnspwCX5457cVxggDCM78sj4/L/_DSF3300-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-xfjX34L/0/LWw7ZM9Rhxn8FSL5RhhSKJHngJ8pcZzv4xd2Q8qv7/S/_DSF3300-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-life-roaring-20s-portraits-black-white": 8
+    }
   },
   {
     "id": "i-Gzdmm73",
@@ -792,7 +878,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-Gzdmm73/0/LX87RLGhZm3Q7PZDCV8pGbDDw4SHhBPP7KbwKSSPt/L/_DSF3546-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-Gzdmm73/0/NX5vbs6MR6mt9bwT6tD7Q2x7NRM24MvJLgwGmj3JF/S/_DSF3546-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "sunday-best-roaring-20s-portraits-black-white": 9
+    }
   },
   {
     "id": "i-jQCkBDs",
@@ -825,7 +914,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-jQCkBDs/0/LBTQpF8gKHQ2kKsGcZcj4w6LkBq6RHgTQWxkh7ZFF/L/_DSF3556-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-jQCkBDs/0/KFvBMtgQdZsBN6bHQsRPFX2s8PkGZdMH7ft7hxPsf/S/_DSF3556-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 12,
+      "sunday-best-roaring-20s-portraits-black-white": 10
+    }
   },
   {
     "id": "i-sjtz7Fj",
@@ -858,7 +951,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-sjtz7Fj/0/LM6HpGHmGMdvXKxcFDPXTRV9FdjWdjqv2kNgNhjSX/L/_DSF3571-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-sjtz7Fj/0/LcD9wjfcTfj2m2NHcfKB8J6RGq4fhx9LJhg72wQKx/S/_DSF3571-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "dressed-for-town-roaring-20s-portraits-black-white": 13,
+      "law-shadow-roaring-20s-portraits-black-white": 10,
+      "porch-life-roaring-20s-portraits-black-white": 9
+    }
   },
   {
     "id": "i-zgNxHdz",
@@ -890,6 +988,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-zgNxHdz/3/KTSpVgRn22DwKLqxRChkL4Smm5Fk4d9BX9T6MLd2S/M/_DSF3594-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-zgNxHdz/3/K55kkpSSZxnq8gfs3kqd8Lm48RfTjTHhZmtrxpk54/S/_DSF3594-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-life-roaring-20s-portraits-black-white": 10,
+      "sunday-best-roaring-20s-portraits-black-white": 11
+    }
   }
 ];

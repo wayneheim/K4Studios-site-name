@@ -4,54 +4,100 @@ export default {
   "routes": {
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/all.astro",
-      "themes": []
+      "themes": [
+        "after-the-smoke-civil-war-portraits-black-white",
+        "camp-counsel-civil-war-portraits-black-white",
+        "the-line-civil-war-portraits-black-white",
+        "the-old-guard-civil-war-portraits-black-white"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/all.astro",
-      "themes": []
+      "themes": [
+        "after-the-smoke-civil-war-portraits-color",
+        "camp-life-civil-war-portraits-color",
+        "home-heart-civil-war-portraits-color",
+        "the-advance-civil-war-portraits-color",
+        "the-old-guard-civil-war-portraits-color",
+        "under-the-colors-civil-war-portraits-color"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/all.astro",
-      "themes": []
+      "themes": [
+        "dressed-for-town-roaring-20s-portraits-black-white",
+        "law-shadow-roaring-20s-portraits-black-white",
+        "porch-life-roaring-20s-portraits-black-white",
+        "sunday-best-roaring-20s-portraits-black-white"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/all.astro",
-      "themes": []
+      "themes": [
+        "deals-in-shadow-roaring-20s-portraits-color",
+        "law-order-roaring-20s-portraits-color",
+        "porch-town-roaring-20s-portraits-color",
+        "the-gentlemen-roaring-20s-portraits-color"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/all.astro",
       "themes": [
-        "cowboys-horses-b-w",
-        "cowboys-with-horses"
+        "cowboys-with-horses",
+        "frontier-women-western-cowboy-portraits-black-white",
+        "lawmen-outlaws-western-cowboy-portraits-black-white",
+        "smiles-tales-western-cowboy-portraits-black-white",
+        "standing-ground-western-cowboy-portraits-black-white",
+        "the-long-watch-western-cowboy-portraits-black-white",
+        "the-old-guard-western-cowboy-portraits-black-white"
       ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/all.astro",
       "themes": [
-        "aces-smoke-whiskey",
+        "coffee-smoke-western-cowboy-portraits-color",
         "cowboys-and-horses",
-        "firelight-shadow",
+        "cowboys-at-work-western-cowboy-portraits-color",
+        "down-the-barrel-western-cowboy-portraits-color",
         "frontier-women",
-        "hardship-sorrow",
         "law-outlaws",
-        "love-goodbye",
-        "sketches-of-legends",
+        "native-americans-western-cowboy-portraits-color",
+        "side-by-side-western-cowboy-portraits-color",
+        "smiles-tales-western-cowboy-portraits-color",
+        "standing-ground-western-cowboy-portraits-color",
         "the-chaise",
-        "the-chase",
-        "whispering-reflection",
+        "the-long-watch-western-cowboy-portraits-color",
+        "the-old-guard-western-cowboy-portraits-color",
+        "the-young-ones-western-cowboy-portraits-color",
         "women-of-the-west"
       ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Black-White/all.astro",
       "themes": [
+        "campfire-nights-western-narratives-black-white",
+        "coffee-tales-western-narratives-black-white",
+        "cowboys-at-work-western-narratives-black-white",
+        "cowboys-horses-western-narratives-black-white",
         "cowboys-with-horses",
-        "na-narrative-b-w-images"
+        "dust-thunder-western-narratives-black-white",
+        "flashpoint-western-narratives-black-white",
+        "frontier-home-western-narratives-black-white",
+        "frontier-women-western-narratives-black-white",
+        "gunfights-western-narratives-black-white",
+        "horses-western-narratives-black-white",
+        "lawmen-outlaws-western-narratives-black-white",
+        "love-farewells-western-narratives-black-white",
+        "na-narrative-b-w-images",
+        "the-long-trail-western-narratives-black-white",
+        "the-old-guard-western-narratives-black-white"
       ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color/all.astro",
       "themes": [
+        "bow-rifle-native-americans-na-color",
+        "by-the-water-native-americans-na-color",
         "campfire-nights",
         "coaches-wagons",
         "cowboys-and-horses",
@@ -66,9 +112,12 @@ export default {
         "gunfights",
         "horses",
         "humor",
+        "in-regalia-native-americans-na-color",
         "lawmen-outlaws",
         "love-farewells",
         "na-narrative-color-images",
+        "native-women-native-americans-na-color",
+        "on-horseback-native-americans-na-color",
         "the-chaise",
         "the-long-trail",
         "the-old-guard",
@@ -78,27 +127,36 @@ export default {
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White/all.astro",
-      "themes": [
-        "na-narrative-b-w-images"
-      ]
+      "themes": []
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color/all.astro",
       "themes": [
-        "campfire-nights",
-        "flashpoint",
-        "frontier-women-narrative",
-        "horses",
-        "humor",
-        "na-narrative-color-images",
-        "the-old-guard"
+        "around-the-fire-native-americans-na-narratives-color",
+        "hunters-native-americans-na-narratives-color",
+        "native-women-native-americans-na-narratives-color",
+        "two-worlds-meet-native-americans-na-narratives-color"
       ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/all.astro",
       "themes": [
+        "campfire-nights-western-narratives-black-white",
+        "coffee-tales-western-narratives-black-white",
+        "cowboys-at-work-western-narratives-black-white",
+        "cowboys-horses-western-narratives-black-white",
         "cowboys-with-horses",
-        "na-narrative-b-w-images"
+        "dust-thunder-western-narratives-black-white",
+        "flashpoint-western-narratives-black-white",
+        "frontier-home-western-narratives-black-white",
+        "frontier-women-western-narratives-black-white",
+        "gunfights-western-narratives-black-white",
+        "horses-western-narratives-black-white",
+        "lawmen-outlaws-western-narratives-black-white",
+        "love-farewells-western-narratives-black-white",
+        "na-narrative-b-w-images",
+        "the-long-trail-western-narratives-black-white",
+        "the-old-guard-western-narratives-black-white"
       ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/all": {
@@ -130,29 +188,75 @@ export default {
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/all.astro",
-      "themes": []
+      "themes": [
+        "crew-machine-machines-black-white",
+        "eyes-on-the-sky-machines-black-white",
+        "from-the-sea-machines-black-white",
+        "guns-crews-machines-black-white",
+        "tanks-armor-machines-black-white"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/all.astro",
       "themes": [
-        "tanks"
+        "crew-machine-machines-color",
+        "from-the-sea-machines-color",
+        "guns-fire-machines-color",
+        "tanks",
+        "wings-overhead-machines-color"
       ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/all.astro",
-      "themes": []
+      "themes": [
+        "brothers-in-arms-portraits-black-white",
+        "called-to-care-portraits-black-white",
+        "camp-life-portraits-black-white",
+        "faces-of-command-portraits-black-white",
+        "faces-of-war-portraits-black-white",
+        "sea-sky-portraits-black-white",
+        "the-long-wait-portraits-black-white",
+        "the-watch-portraits-black-white",
+        "women-in-uniform-portraits-black-white",
+        "word-from-home-portraits-black-white"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/all.astro",
-      "themes": []
+      "themes": [
+        "brothers-in-arms-portraits-color",
+        "called-to-care-portraits-color",
+        "camp-life-portraits-color",
+        "faces-of-command-portraits-color",
+        "sea-sky-portraits-color",
+        "the-long-wait-portraits-color",
+        "the-watch-portraits-color",
+        "women-in-uniform-portraits-color",
+        "word-from-home-portraits-color"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/all.astro",
-      "themes": []
+      "themes": [
+        "breath-before-war-black-white",
+        "carry-him-home-war-black-white",
+        "hold-the-line-war-black-white",
+        "into-the-fire-war-black-white",
+        "smoke-steel-war-black-white",
+        "the-landing-war-black-white"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/all.astro",
-      "themes": []
+      "themes": [
+        "breath-before-war-color",
+        "carry-him-home-war-color",
+        "hold-the-line-war-color",
+        "into-the-fire-war-color",
+        "smoke-steel-war-color",
+        "the-landing-war-color",
+        "the-other-side-war-color"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/International/Gallery/all.astro",
@@ -172,7 +276,13 @@ export default {
     },
     "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/West/Gallery/all.astro",
-      "themes": []
+      "themes": [
+        "open-country-west-gallery",
+        "rivers-lakes-west-gallery",
+        "tetons-peaks-west-gallery",
+        "weather-light-west-gallery",
+        "what-remains-west-gallery"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Mountains/all.astro",
@@ -184,11 +294,18 @@ export default {
     },
     "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/all.astro",
-      "themes": []
+      "themes": [
+        "waterfalls-water-water"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/all.astro",
-      "themes": []
+      "themes": [
+        "another-century-miscellaneous-portraits",
+        "frontier-men-miscellaneous-portraits",
+        "girls-deciding-miscellaneous-portraits",
+        "women-miscellaneous-portraits"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars/all.astro",
@@ -196,11 +313,17 @@ export default {
     },
     "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White/all.astro",
-      "themes": []
+      "themes": [
+        "steam-smoke-transportation-trains-black-white"
+      ]
     },
     "/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color/all": {
       "component": "/src/pages/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Color/all.astro",
-      "themes": []
+      "themes": [
+        "crew-at-work-transportation-trains-color",
+        "platform-waits-transportation-trains-color",
+        "steam-smoke-transportation-trains-color"
+      ]
     },
     "/Other/K4-Select-Series/Engrained/Engrained-Series/all": {
       "component": "/src/pages/Other/K4-Select-Series/Engrained/Engrained-Series/all.astro",

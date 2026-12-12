@@ -89,7 +89,7 @@ test('entire migrated registry has valid scopes, source ownership and unique key
 });
 
 test('Wild West section includes its navigation children even when their legacy URLs sit outside its prefix', () => {
-  const portraitTheme = themes.find(theme => theme.slug === 'cowboys-and-horses');
+  const portraitTheme = themes.find(theme => theme.slug === 'frontier-women');
   const section = '/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West';
   assert.equal(themeMatchesGallery(portraitTheme, section), true);
   assert.equal(themeMatchesGallery(portraitTheme, section + '/Western-Narratives/Color'), false);

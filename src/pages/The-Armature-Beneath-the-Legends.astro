@@ -1,0 +1,319 @@
+---
+export const prerender = true;
+
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import LandingHeader from '@/components/Landing-Header.jsx';
+import SiteFooter from '@/components/Footer.astro';
+import { getSemanticImageUrl } from '@/utils/imageProxy.js';
+import '@/styles/global.css';
+import review from '@/data/Other/armatureReviewV2.json';
+import { galleryData as westernNarratives } from '@/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs';
+
+const title = 'The Armature Beneath the Legends';
+const seoTitle = `${title} — Wayne Heim in Mountain Outlaw | K4 Studios`;
+const socialTitle = `${title} — Wayne Heim`;
+const description = "There was a time when art asked more from the viewer than pure admiration. Wayne Heim's Mountain Outlaw essay on Russell, Remington, and the unnamed lives beneath the Western legends.";
+const canonicalUrl = 'https://www.k4studios.com/The-Armature-Beneath-the-Legends';
+const magazineUrl = 'https://www.mtoutlaw.com/the-armature-beneath-the-legends/';
+const galleryPath = '/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color';
+const artworks = [
+  {
+    id: 'i-9BhX2Lj',
+    title: 'Lenore',
+    alt: 'Lenore by Wayne Heim — a bearded frontiersman in a dark hat, vest and coat looks down at the revolver holstered at his hip, a watch chain across his waistcoat, in painterly Western narrative art.',
+  },
+  {
+    id: 'i-LL2Gp5r',
+    title: 'Special Delivery',
+    alt: 'Special Delivery by Wayne Heim — four armed men in frontier clothing stand in thick smoke, one caught in a bright beam of light, a painterly One-Image Movie of a midnight reckoning.',
+  },
+  {
+    id: 'i-HBRmWg4',
+    title: 'Cough and Covenant',
+    alt: 'Cough and Covenant by Wayne Heim — a frontier doctor wearing magnifying spectacles leans over an elderly patient in dim lamplight, examining him, in contemporary Western narrative art.',
+  },
+].map(artwork => {
+  const story = westernNarratives.find(image => image.id === artwork.id)?.story;
+  if (!story) throw new Error(`Missing artwork story: ${artwork.id}`);
+  return {
+  ...artwork,
+  story,
+  href: `${galleryPath}/${artwork.id}`,
+  src: getSemanticImageUrl(artwork.id, { title: artwork.title, galleryPath }, 'l'),
+  };
+});
+
+const author = {
+  '@type': 'Person',
+  '@id': 'https://www.k4studios.com/#person',
+  name: 'Wayne Heim',
+  url: 'https://www.k4studios.com/Other/Bio',
+  sameAs: ['https://www.instagram.com/k4studios/'],
+};
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  '@id': `${canonicalUrl}#article`,
+  headline: title,
+  description,
+  url: canonicalUrl,
+  mainEntityOfPage: { '@id': `${canonicalUrl}#webpage` },
+  author,
+  publisher: { '@id': 'https://www.k4studios.com/#organization' },
+  citation: magazineUrl,
+  isBasedOn: magazineUrl,
+  inLanguage: 'en-US',
+  datePublished: '2026-12-11',
+  image: artworks.map(artwork => ({
+    '@type': 'ImageObject',
+    '@id': `${canonicalUrl}#${artwork.id}`,
+    name: artwork.title,
+    description: artwork.alt,
+    caption: artwork.alt,
+    url: `https://www.k4studios.com${artwork.src}`,
+    contentUrl: `https://www.k4studios.com${artwork.src}`,
+    creator: author,
+    creditText: 'Wayne Heim',
+    copyrightNotice: '© Wayne Heim',
+    license: 'https://www.k4studios.com/copyright',
+  })),
+};
+const meta = {
+  seoTitle,
+  preserveTitleExact: true,
+  preserveTitleDashes: true,
+  completeDescription: description,
+  canonicalUrl,
+  ogUrl: canonicalUrl,
+  ogType: 'article',
+  ogImage: `https://www.k4studios.com${artworks[0].src}`,
+  ogImageAlt: artworks[0].alt,
+  twitterTitle: socialTitle,
+  twitterUrl: canonicalUrl,
+  robots: 'index, follow',
+};
+---
+
+<BaseLayout title={title} ogTitle={socialTitle} description={description} meta={meta} structuredDataJSON={JSON.stringify(structuredData)}>
+  <main class="armature-page">
+    <div class="drawer-mode">
+      <LandingHeader client:load breadcrumb={title} />
+    </div>
+
+    <article>
+      <header class="press-hero">
+        <div class="press-hero__heading">
+          <p class="eyebrow"><span>AS FEATURED IN MOUNTAIN OUTLAW</span>{' '}<span class="issue-season">— Winter 2027</span></p>
+          <h1>The Armature<br />Beneath the Legends</h1>
+          <div class="press-hero__teaser">
+            <p class="intro">There was a time when art asked more from the viewer than pure admiration. It asked you to step inside the moment — and finish the story yourself.</p>
+            <p>That is the argument at the heart of “The Armature Beneath the Legends,” my essay in the Winter 2027 issue of Mountain Outlaw Magazine.</p>
+          </div>
+        </div>
+        <div class="press-hero__copy">
+          <div class="magazine-feature">
+            <a class="magazine-feature-image" data-armature-placement="hero_image" href={magazineUrl}>
+              <img src="/images/MO-armature-beneath-the-legends.webp" alt="Mountain Outlaw’s The Armature Beneath the Legends article featuring Lenore by Wayne Heim and the Winter 2027 issue cover with Charley Crockett" width="1506" height="986" loading="eager" />
+            </a>
+            <div class="magazine-links">
+              <a class="magazine-link" data-armature-placement="hero_article" href={magazineUrl}><span aria-hidden="true">→</span> Read it in Mountain Outlaw</a>
+              <a data-armature-placement="hero_issue" href="https://www.mtoutlaw.com/issue/winter-2027/">See the Winter 2027 issue</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="opening">
+        <p>{review.framing}</p>
+      </div>
+
+      <section class="featured-pieces" aria-labelledby="inside-argument">
+        <div class="featured-pieces__inner">
+        <h2 id="inside-argument">Inside the Argument</h2>
+        <p class="featured-pieces__intro">Each a One-Image Movie — a moment, a title that opens doors, &amp; short stories that hand you a thread to pull. Asking you to step inside:</p>
+        <div class="artwork-grid">
+          {artworks.map(artwork => (
+            <figure class="artwork">
+              <h3 class="artwork__title"><a href={artwork.href}>{artwork.title}</a></h3>
+              <a class="artwork__image" href={artwork.href} aria-label={`Step inside ${artwork.title}`}>
+                <img src={artwork.src} alt={artwork.alt} loading="eager" />
+              </a>
+              <figcaption>
+                <a class="artwork__story-link" href={artwork.href} aria-label={`See the full story: ${artwork.title}`}>
+                  <span class="artwork__story-preview">{artwork.story}</span>
+                  <span class="artwork__story-cta" aria-hidden="true">See the full story <span aria-hidden="true">→</span></span>
+                </a>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+        </div>
+      </section>
+
+      <section class="conversation" aria-labelledby="conversation-heading">
+        <header class="conversation__intro">
+          <h2 id="conversation-heading">The Conversation</h2>
+          <p>{review.conversationIntro}</p>
+        </header>
+        <div class="quote-boxes">
+          {review.boxes.map((box, index) => (
+            <section class="quote-box" aria-labelledby={'conversation-' + index}>
+              <h3 id={'conversation-' + index}>{box.title}</h3>
+              <blockquote><p>{box.quote}</p><cite>— from the essay</cite></blockquote>
+              <p class="quote-box__expansion">{box.expansion}</p>
+              <div class="quote-box__cross-link">
+                <p>From <em>{box.essayTitle}</em>: “{box.excerpt}”</p>
+                <a href={box.href}>The conversation continues there <span aria-hidden="true">→</span></a>
+              </div>
+            </section>
+          ))}
+        </div>
+      </section>
+
+      <aside class="google-evidence" aria-labelledby="google-heading">
+        <h2 id="google-heading"><strong>Google's AI</strong>{review.googleHeading.slice("Google's AI".length)}</h2>
+        <p class="google-evidence__date">{review.googleDate}</p>
+        <p>{review.googleSummary}</p>
+        <p>{review.googleNote}</p>
+      </aside>
+
+      <div class="closing">
+        <blockquote><p>{review.closingQuote}</p><cite>— from the essay</cite></blockquote>
+        <p>{review.closingCopy}</p>
+        <p class="signature">— Wayne Heim, K4 Studios</p>
+      </div>
+      <nav class="keep-going" aria-labelledby="keep-going">
+        <h2 id="keep-going">Keep going</h2>
+        <a href="/Other/One-Image-Movie">What is a One-Image Movie? <span aria-hidden="true">→</span></a>
+        <a href="/Other/Narrative-Vacuum">The Narrative Vacuum — the longer argument <span aria-hidden="true">→</span></a>
+        <a href="/Other/Bio">About Wayne Heim <span aria-hidden="true">→</span></a>
+      </nav>
+      <section class="conversation-doorways" aria-labelledby="doorways-heading">
+        <h2 id="doorways-heading">{review.positioningHeading}</h2>
+        <p>{review.positioning} Two doors into that conversation:</p>
+        <div class="doorway-grid">
+          {review.doorways.map(doorway => (
+            <a href={doorway.href}>
+              <strong>{doorway.title} <span aria-hidden="true">→</span></strong>
+              <span>— {doorway.description}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+      <div class="magazine-finale">
+        <a class="magazine-finale__cta" data-armature-placement="finale_cta" href={magazineUrl}>Read it in Mountain Outlaw <span aria-hidden="true">→</span></a>
+        <a class="magazine-finale__cover" data-armature-placement="finale_cover" href={magazineUrl}>
+          <img src="/images/MO-armature-beneath-the-legends.webp" alt="Mountain Outlaw Winter 2027 magazine cover featuring Charley Crockett" width="1506" height="986" loading="lazy" />
+        </a>
+      </div>
+    </article>
+    <SiteFooter previewImages={[]} previewPath={galleryPath} title={title} label="" />
+  </main>
+</BaseLayout>
+
+<script>
+  import { initArmatureTracking } from '@/utils/armatureTracking';
+  initArmatureTracking();
+</script>
+
+<style>
+  /* Version 2: story previews, conversation quotes, rounded evidence, and magazine CTA. */
+  .armature-page { background: #fff; color: #342d27; font-family: 'Glegoo', serif; }
+  .press-hero { display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; gap: clamp(2rem, 5vw, 4rem); width: calc(100% - 3rem); max-width: 1100px; box-sizing: border-box; margin: 2.25rem auto 0; padding: clamp(2rem, 4vw, 3rem) 1.5rem 1.5rem; border: 2px solid var(--dark-brown, #7a665e); border-radius: 24px; box-shadow: 0 6px 18px rgb(122 102 94 / 12%); }
+  .press-hero > div { min-width: 0; }
+  .eyebrow { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1rem; margin: 0 0 1.2rem; color: #84613e; font-size: .7rem; font-weight: 700; letter-spacing: .1em; }
+  .issue-season { color: #75695f; letter-spacing: .02em; font-weight: 400; white-space: nowrap; }
+  h1 { margin: 0; color: #30251e; font-size: clamp(2.2rem, 3.6vw, 3.3rem); line-height: 1.16; letter-spacing: -.035em; }
+  p { line-height: 1.9; }
+  .intro { font-size: 1.05rem; }
+  .press-hero__teaser { margin-top: 1.4rem; }
+  .press-hero__teaser > p { margin-bottom: .9rem; font-size: .95rem; line-height: 1.8; }
+  .magazine-feature { display: flex; flex-direction: column; align-items: stretch; gap: 1.25rem; margin-top: 1.1rem; }
+  .magazine-links { display: flex; flex-direction: column; align-self: flex-end; align-items: flex-end; width: fit-content; margin-left: auto; gap: .8rem; font-size: .85rem; text-align: right; }
+  .magazine-feature-image { display: block; width: 100%; box-shadow: 0 3px 12px #33271e26; }
+  .magazine-feature-image img { display: block; width: 100%; height: auto; }
+  a { color: #7c4b2d; text-underline-offset: .25em; }
+  a:hover { color: #442819; text-decoration: underline; }
+  a:focus-visible { outline: 2px solid #8b5f1b; outline-offset: 5px; }
+  .magazine-link { border-bottom: 1px solid #a32118; padding-bottom: .5rem; color: #a32118; font-size: calc(1em + 1pt); font-weight: 700; }
+  .magazine-link:hover { color: #771611; }
+  .conversation { max-width: 960px; margin: 3rem auto 0; padding: 0 1.5rem; }
+  .conversation__intro { margin-bottom: 2.5rem; }
+  .conversation__intro h2 { margin-bottom: .65rem; }
+  .conversation__intro p, .conversation-doorways > p { font-size: .95rem; line-height: 1.9; }
+  .quote-boxes { display: grid; gap: 2rem; }
+  .quote-box { background: transparent; }
+  .quote-box + .quote-box { padding-top: 1.5rem; border-top: 1px solid #e4ddd5; }
+  .quote-box h3 { margin: 0 0 .8rem; font-size: 1.35rem; line-height: 1.4; }
+  .quote-box blockquote { margin: 0 0 1rem; padding: .8rem clamp(1.25rem, 3vw, 2rem); border: 1px solid #dfd3c5; border-left: 3px solid #9c754c; background: #f2ede6; }
+  .quote-box blockquote p { margin: 0 0 .6rem; font-size: 1.2rem; font-style: italic; line-height: 1.8; }
+  .quote-box__expansion { margin: 0; font-size: .95rem; line-height: 1.9; }
+  .quote-box__cross-link { margin-top: 1rem; padding: .2rem 0 .2rem 1.1rem; border-left: 1px solid #b9aea2; font-size: .82rem; background: transparent; }
+  .quote-box__cross-link p { margin: 0 0 .5rem; font-style: italic; }
+  .quote-box__cross-link a { font-weight: 700; }
+  .google-evidence { max-width: 760px; margin: 2.5rem auto; padding: 1.4rem 1.5rem; border: 1px solid #dedede; border-radius: .75rem; background: #f7f7f7; color: #535353; }
+  .google-evidence h2 strong { font-weight: 700; }
+  .google-evidence h2 { margin: 0 0 .4rem; font-size: .95rem; line-height: 1.6; color: inherit; }
+  .google-evidence p { margin: .7rem 0 0; font-size: .78rem; line-height: 1.9; }
+  .google-evidence .google-evidence__date { margin: 0 0 1rem; font-size: .72rem; color: #777; }
+  .conversation-doorways { max-width: 960px; margin: auto; padding: .85rem 1.5rem 2.5rem; }
+  .conversation-doorways > h2 { margin-bottom: .65rem; }
+  .doorway-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+  .doorway-grid a { padding: 1.4rem; border: 1px solid #dfd3c5; }
+  .doorway-grid strong, .doorway-grid a > span { display: block; }
+  .doorway-grid a > span { margin-top: .6rem; color: #63584e; font-size: .85rem; line-height: 1.9; }
+  .magazine-finale { display: grid; grid-template-columns: 120px 1fr 120px; align-items: center; gap: 2rem; width: calc(100% - 3rem); max-width: 912px; margin: 3.5rem auto 5rem; padding: .65rem 2rem; background: #443329; }
+  .magazine-finale__cover { display: block; position: relative; width: 120px; aspect-ratio: 193 / 260; margin-block: -3rem; overflow: hidden; box-shadow: 0 6px 16px #33271e33; transition: transform .45s ease; }
+  .magazine-finale__cover:hover, .magazine-finale__cover:focus-visible { transform: scale(1.06); }
+  @media (prefers-reduced-motion: reduce) { .magazine-finale__cover { transition: none; } .magazine-finale__cover:hover, .magazine-finale__cover:focus-visible { transform: none; } }
+  /* Frame the issue cover inside the supplied article graphic. */
+  .magazine-finale__cover img { position: absolute; width: 780.31%; max-width: none; height: auto; left: -658.55%; top: -15.77%; }
+  .magazine-finale__cta { display: block; grid-column: 2; color: #fff; text-align: center; font-size: clamp(1rem, 2vw, 1.3rem); line-height: 1.6; font-weight: 700; }
+  .magazine-finale__cta:hover { color: #fff; }
+  @media (max-width: 600px) {
+    .magazine-finale { grid-template-columns: 82px 1fr 82px; gap: .5rem; padding: .6rem 1rem; margin-block: 3rem 4rem; }
+    .magazine-finale__cover { width: 82px; margin-block: -2rem; }
+    .magazine-finale__cta { font-size: .9rem; }
+  }
+  @media (max-width: 800px) { .doorway-grid { grid-template-columns: 1fr; } .google-evidence { width: calc(100% - 3rem); } }
+  .opening { max-width: 1100px; margin: 1.75rem auto 0; padding: 1rem 1.5rem 0; border-top: 1px solid #d6cabb; }
+  .opening p { margin: 0 0 .8rem; font-size: .93rem; line-height: 1.8; }
+  h2 { margin: 0 0 1.5rem; color: #382b22; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.4; }
+  blockquote { margin: 0 0 1.8rem; padding: .5rem 0 .5rem 1.4rem; border-left: 2px solid #ae8963; }
+  cite { color: #7b6e62; font-size: .78rem; font-style: normal; }
+  .featured-pieces { width: calc(100% - 3rem); max-width: 1052px; margin: 1.5rem auto 0; background: #f2ede6; border-block: 3px solid #d6c5b1; }
+  .featured-pieces__inner { max-width: 1100px; margin: auto; padding: 1.1rem 1.5rem 1.25rem; }
+  .featured-pieces h2 { margin-bottom: .5rem; font-size: 1.55rem; }
+  .featured-pieces__intro { margin: 0 0 1rem; font-size: .85rem; line-height: 1.7; }
+  .artwork-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
+  .artwork { margin: 0; }
+  .artwork__image { display: flex; align-items: center; justify-content: center; height: clamp(160px, 16vw, 215px); }
+  .artwork img { display: block; width: auto; max-width: 100%; height: auto; max-height: 100%; object-fit: contain; outline: 2px solid transparent; outline-offset: 4px; transition: outline-color .2s ease; }
+  .artwork:hover img, .artwork:focus-within img { outline-color: #9c754c; }
+  .artwork figcaption { width: 80%; max-width: 15rem; margin: .6rem auto 0; }
+  .artwork__title { margin: 0 0 .35rem; font-size: 1.05rem; font-weight: 700; line-height: 1.4; text-align: center; }
+  .artwork__story-link { display: block; position: relative; height: 5.1em; font-size: .77rem; line-height: 1.7; color: #342d27; }
+  .artwork__story-preview { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; transition: opacity .65s ease; }
+  .artwork__story-cta { display: flex; position: absolute; inset: 0; align-items: center; justify-content: center; gap: .35em; color: #7c4b2d; font-weight: 700; opacity: 0; transition: opacity .65s ease; text-align: center; }
+  .artwork:hover .artwork__story-preview, .artwork:focus-within .artwork__story-preview { opacity: 0; }
+  .artwork:hover .artwork__story-cta, .artwork:focus-within .artwork__story-cta { opacity: 1; }
+  @media (prefers-reduced-motion: reduce) { .artwork img, .artwork__story-preview, .artwork__story-cta { transition: none; } }
+  .closing { max-width: 800px; margin: 1rem auto 1rem; padding: 1.5rem 1.5rem .5rem; text-align: center; }
+  .closing blockquote p { letter-spacing: -.025em; }
+  .closing > p:first-child { font-size: clamp(1.15rem, 2.5vw, 1.5rem); line-height: 1.8; }
+  .signature { margin-top: 1rem; color: #7b6e62; font-size: .85rem; }
+  .keep-going { max-width: 760px; margin: 0 auto; padding: 1rem 1.5rem .65rem; border-top: 1px solid #d6cabb; }
+  .keep-going h2 { margin-bottom: .6rem; font-size: 1.55rem; }
+  .keep-going a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid #e2d9ce; font-size: .9rem; }
+  @media (max-width: 800px) {
+    .press-hero { grid-template-columns: 1fr; gap: 1.5rem; }
+    h1 { font-size: clamp(2rem, 7.5vw, 3.5rem); }
+    .artwork-grid { gap: .75rem; }
+    .artwork__image { height: clamp(105px, 27vw, 190px); }
+    .artwork__title { min-height: 2.8em; font-size: .82rem; }
+    .artwork__story-link { font-size: .7rem; }
+    .magazine-links { font-size: .8rem; }
+    .magazine-feature { gap: 1rem; }
+    .featured-pieces { margin-top: 1rem; }
+  }
+</style>

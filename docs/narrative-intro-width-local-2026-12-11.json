@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-11T17:17:09.745Z",
+  "previousMaxWidth": 860,
+  "maxWidth": 1040,
+  "measurements": [
+    {
+      "viewport": 1440,
+      "width": 1040,
+      "left": 200,
+      "right": 1240,
+      "gap": 48,
+      "pageWidth": 1440
+    },
+    {
+      "viewport": 390,
+      "width": 390,
+      "left": 0,
+      "right": 390,
+      "gap": 48,
+      "pageWidth": 390
+    }
+  ],
+  "deployed": false,
+  "divider": {
+    "maxWidth": 1040,
+    "desktop": {
+      "intro": 1040,
+      "divider": 1040
+    },
+    "mobileNoOverflow": true
+  },
+  "tombstoneRow": {
+    "previousMaxWidth": 900,
+    "maxWidth": 800,
+    "gridWidth": 800,
+    "tileCount": 4,
+    "tileWidths": [
+      150,
+      150,
+      150,
+      150
+    ],
+    "gaps": [
+      58,
+      58,
+      58
+    ],
+    "dividerWidth": 1040,
+    "mobileNoOverflow": true
+  }
+}

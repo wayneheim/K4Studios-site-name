@@ -1825,6 +1825,8 @@ westernNarratives: {
   ],
 
   imagePhrases: [
+    // Outrank the same-zone landing phrase so it resolves to an artwork here.
+    { phrase: "narrative Western photography", rating: 6, use: true },
     { phrase: "narrative Western art", rating: 5, use: true },
     { phrase: "cinematic Western photography", rating: 5, use: true },
     { phrase: "Western storytelling", rating: 5, use: true },

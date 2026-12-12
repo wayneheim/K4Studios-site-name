@@ -166,7 +166,7 @@ if (!landingMeta.twitterUrl) landingMeta.twitterUrl = `https://www.k4studios.com
 
     <section class="section-heading-wrap">
       <div class="section-heading">
-        <h1 class="page-title fade-in reveal-on-scroll"><ZoneH1Text title={landingWestern.title} /></h1>
+        <h1 class="page-title fade-in reveal-on-scroll"><ZoneH1Text title={landingWestern.title} breakAtDash /></h1>
         <h2 class="page-subtitle fade-in reveal-on-scroll">
           {landingWestern.subtitle}
         </h2>
@@ -492,6 +492,7 @@ ul li::marker {
 
     .section-heading .page-title {
       font-size: 2rem;
+      line-height: 1.2;
       margin-bottom: .4rem;
     }
 

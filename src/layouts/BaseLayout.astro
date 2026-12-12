@@ -20,6 +20,7 @@ try {
 
 const {
   title = 'Gallery',
+  ogTitle,
   structuredDataJSON,
   structuredDataEntries = [],
   breadcrumbsJSON,
@@ -641,7 +642,7 @@ const jsonLdScripts = [
     <slot name="head" />
 
     <!-- ✅ OG / Twitter -->
-    <meta property="og:title" content={finalTitle} />
+    <meta property="og:title" content={ogTitle || finalTitle} />
     <meta property="og:description" content={socialDescription || seoDescription} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:secure_url" content={ogImageSecureUrl} />

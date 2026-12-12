@@ -1,6 +1,7 @@
 import { V3_DATACENTER_ASNS } from './model.js';
 import { entryVisit } from './entry-engagement.js';
 import { SHOPPING_STAGES } from './shopping.js';
+import { getArmatureSummary } from '../../../../src/utils/armatureEvents.mjs';
 
 const EASTERN_TIME_ZONE = 'America/New_York';
 const diagnosticAsnList = V3_DATACENTER_ASNS.join(',');
@@ -78,6 +79,7 @@ export async function getV3CoreSummary(env, { windowKey = 'today', now = new Dat
         WHERE day BETWEEN ? AND ? AND dimension IN (
           'page','action','action_group','image_geo_views','expedition_action','wall_preview_size',
           'collection_action','collection_theme','collection_series','collection_gallery',
+          'armature_action','armature_widget_link','armature_magazine_link','armature_internal_destination',
           'merchant_inspection_session','merchant_inspection_action',
           'merchant_inspection_product','merchant_inspection_location'
         )
@@ -293,6 +295,7 @@ export async function getV3CoreSummary(env, { windowKey = 'today', now = new Dat
     imageGeography: topSession('image_geo', 20).map((row) => ({
       ...row, imageViews: imageViewGeoCounts.get(row.label) || 0
     })),
+    armature: getArmatureSummary(top),
     wallPreviews: top('wall_preview_size', 32),
     collectionFilters: {
       actions: top('collection_action', 12), themes: top('collection_theme', 25),

@@ -42,7 +42,7 @@ export const galleryData = [
     ],
     "story": "The water was colder than he expected.\n\nSound fractured into pieces — surf, shouting, metal striking stone. Training dissolved into instinct somewhere between the boat and the sand.\n\nHe didn’t look back. There was only forward now.",
     "notes": "The diagonal thrust of the figure against the horizontal break of surf creates immediate visual tension. The low vantage point and compressed tonal range heighten the sensation of weight — gear, water, responsibility — bearing down at once.\n\nIn the lineage of war photography and action-driven narrative art, this piece balances documentary grit with compositional restraint. The monochrome treatment strips distraction, allowing movement, posture, and environment to define the psychological intensity of the moment.",
-    "rating": 4,
+    "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 0,
@@ -52,7 +52,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-2010/i-p8JdtJM/5/LbVfXtT34jNbg9GPTZVNvP8FsG9bVPPGSSPdh2gmt/M/_IGP6535-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-2010/i-p8JdtJM/5/NgGsLDRCxJh7pWkr4BXHrctpQ7h8B8BrxhT4ndbjt/S/_IGP6535-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 0,
+      "into-the-fire-war-black-white": 0
+    }
   },
   {
     "id": "i-F33M327",
@@ -74,7 +78,7 @@ export const galleryData = [
     ],
     "story": "“Medic!”\n\nThe word cut through smoke and surf, sharper than gunfire. He didn’t hesitate — only shifted the weight on his shoulder and moved toward the sound.\n\nFear could wait. Someone else couldn’t.",
     "notes": "The rear vantage point draws the viewer into the action, positioning us behind the advancing figures rather than safely observing from afar. The diagonal movement across uneven ground builds kinetic tension while maintaining compositional balance.\n\nWithin the lineage of classic war photography, this piece highlights a different form of heroism — the courage that runs toward danger rather than away from it. The restrained monochrome palette heightens contrast and clarity, allowing gesture, posture, and urgency to define the emotional core of the image.",
-    "rating": 4,
+    "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 1,
@@ -84,7 +88,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-F33M327/3/Kjd6LC6jd9KTM3SRvt3hN2TNGRKWNRnx7v2H9rv7Z/M/_IMG8831-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-F33M327/3/KGrWj5TFk8MwQ8pVdHkDNCMvBb5m25v2JBVsddmXj/S/_IMG8831-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 1,
+      "carry-him-home-war-black-white": 0,
+      "smoke-steel-war-black-white": 0
+    }
   },
   {
     "id": "i-74wg6VQ",
@@ -116,7 +125,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-74wg6VQ/3/LB4LF9LcPkW2tXcxQKRTgTSqmfMhSZL9s8KHnFS8t/L/_IMG6226-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-74wg6VQ/3/MCVntdzfwXNqhjJMLdrRssZdXXdZsZkXjX6d6g6fh/S/_IMG6226-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 1,
+      "into-the-fire-war-black-white": 2
+    }
   },
   {
     "id": "i-xs6MWcM",
@@ -148,7 +161,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2012/i-xs6MWcM/4/Kqhwt8NHLQ7nGnSdWqCHWxVv9NS6F7vMFFSn4BsvK/M/_IMG1173-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2012/i-xs6MWcM/4/L3QtdW5qktPRw5p4CgXJxc2cs7dgp9MMtVGhbCDr6/S/_IMG1173-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 3,
+      "breath-before-war-black-white": 0
+    }
   },
   {
     "id": "i-4Gk8HRG",
@@ -180,7 +197,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2013/i-4Gk8HRG/4/LFgsKQkxBFTRf5RTnBg96PR4tw4Ns9k9jPtpC8WKP/M/_WEH0736-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2013/i-4Gk8HRG/4/Kq3QGzWLg2szFxHbKGgkHxghkGxw9tNjmKVggtWvB/S/_WEH0736-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 2,
+      "carry-him-home-war-black-white": 1,
+      "breath-before-war-black-white": 1
+    }
   },
   {
     "id": "i-2Pwm8vt",
@@ -212,7 +234,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2013/i-2Pwm8vt/4/KWXV8cb6LKRNBzLKbDMrCjBtKSnPtQkmSsTWRm9c4/L/_IMG6140-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2013/i-2Pwm8vt/4/MmcC5wQzvsg3S27Bz4bRCTDNKcBvmLD8qjKPNsFhh/S/_IMG6140-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 3,
+      "carry-him-home-war-black-white": 2,
+      "breath-before-war-black-white": 2
+    }
   },
   {
     "id": "i-wdnJQwf",
@@ -244,7 +271,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2013/i-wdnJQwf/5/KFQbgDNspnpqr8FGv7zGLkq5vKDcdm4DQvWgzBNr7/M/WWII%20reenactment%20photo_IMG6149-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2013/i-wdnJQwf/5/Ltd47LFg3bvCbcMNqdg5XVPZvQKSLzFFgx4GjZtS8/S/WWII%20reenactment%20photo_IMG6149-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 4,
+      "breath-before-war-black-white": 3
+    }
   },
   {
     "id": "i-wW9pC74",
@@ -276,7 +307,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2014/i-wW9pC74/5/MprMwVPZMX4brsjZ2HXwQ3GZDcj4xHdzJdvq74kjb/M/_W3H4307-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2014/i-wW9pC74/5/K79XQFLRt8WCBRZ7KTHDR4L6crFvbSx5xr4hHpzkF/S/_W3H4307-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 3,
+      "hold-the-line-war-black-white": 0,
+      "smoke-steel-war-black-white": 1
+    }
   },
   {
     "id": "i-NZ3HttB",
@@ -308,7 +344,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2014/i-NZ3HttB/4/MS46FtwDf8SPMKCb3qNbDRHQTVw9NmqHwr4kJPqkC/M/_W3H4494-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2014/i-NZ3HttB/4/L3vLpp4qSP3TSShHCWtMj6sGxjch3VLqD9qpv2cjj/S/_W3H4494-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 4,
+      "breath-before-war-black-white": 4
+    }
   },
   {
     "id": "i-RQDpTBd",
@@ -340,7 +380,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/DDay-Conneaut-2015-1/i-RQDpTBd/3/L5MPG4t54sFCFm535MR4pvbmQXmPhdS76GK3KGjss/M/_WHZ3907-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/DDay-Conneaut-2015-1/i-RQDpTBd/3/LWBBgzPHsnthhqTDZwxwLtWzwrRZMvLB7BzXmPVGs/S/_WHZ3907-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 4,
+      "carry-him-home-war-black-white": 5,
+      "breath-before-war-black-white": 5
+    }
   },
   {
     "id": "i-wvPXPbw",
@@ -372,7 +417,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/FIG-2016/i-wvPXPbw/2/LXGMzNwHcTDk87NxnFbMxvZDJfPHRsWjhPPqgC6Mp/L/_WHZ8084-Editb-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/FIG-2016/i-wvPXPbw/2/NNG2sf8ZPKF6gLTXS9MnfH3pjn2Gg2qf7q79Pxv3V/S/_WHZ8084-Editb-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "smoke-steel-war-black-white": 2,
+      "breath-before-war-black-white": 6
+    }
   },
   {
     "id": "i-xkztczt",
@@ -405,7 +454,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/FIG-2016/i-xkztczt/2/KLwggS4m8RTwM5RsFZ5PZNnjBXHN63stMJLn42DxH/M/DSCF0611-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/FIG-2016/i-xkztczt/2/MdJjVBRBC5VvWt7s9f9tmwwC6t6P9FxtDxfgqJsGC/S/DSCF0611-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 5,
+      "hold-the-line-war-black-white": 1,
+      "breath-before-war-black-white": 7
+    }
   },
   {
     "id": "i-drjN6Mh",
@@ -438,7 +492,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-drjN6Mh/2/L28rdrXDDB2rpWrcn333JgFqGFRq4VVndM7t7BDLZ/M/_OWH0586-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-drjN6Mh/2/LKMNPNSnDfZX8nxRXnszwthNrVBVWDtQm95DXvHQx/S/_OWH0586-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 5,
+      "into-the-fire-war-black-white": 6
+    }
   },
   {
     "id": "i-c8WPctp",
@@ -471,7 +529,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-c8WPctp/2/L5HFhBvgLnVzmbhbLS5dWrLWV7zz4jMgK6ZgC4DdQ/L/_OWH0600-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-c8WPctp/2/MmmBSN3sssRPs5gPvFK8GFDj8nWGPHxSBvMSVqrDL/S/_OWH0600-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 7,
+      "breath-before-war-black-white": 8
+    }
   },
   {
     "id": "i-qTKSmBD",
@@ -504,7 +566,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-qTKSmBD/2/Mxs7KJFvVThscxJgsmnJbQMz9Pkzg3MkgstHNxst2/L/_WHK6013-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-qTKSmBD/2/KvFmQT7WmgK6ntJ3bCmg49mcxNWLV3b9HddbZtNM6/S/_WHK6013-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 8,
+      "hold-the-line-war-black-white": 2,
+      "breath-before-war-black-white": 9
+    }
   },
   {
     "id": "i-VcqWqCD",
@@ -537,7 +604,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-VcqWqCD/2/LdSjgxNGwD88LQhR2bj9vT5BjTgfP8SPJvjrR6M2P/L/_WHK6017-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-VcqWqCD/2/MkbCw43GZW54gQPD8BCWDK39JLzF8PCT5RfJztVB7/S/_WHK6017-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 6,
+      "into-the-fire-war-black-white": 9,
+      "carry-him-home-war-black-white": 6
+    }
   },
   {
     "id": "i-rDdbFnP",
@@ -570,7 +642,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-rDdbFnP/2/KN6qgJJxbCKdpTj63xZCD8L53q7fpBDVf9wWfNLSK/M/_OWH0697-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-rDdbFnP/2/KDSqHm69P8RfxFnZ8JHvFG7qcM6nnx22RFRLwjF9J/S/_OWH0697-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "breath-before-war-black-white": 10
+    }
   },
   {
     "id": "i-pBsM4NR",
@@ -593,7 +668,7 @@ export const galleryData = [
     ],
     "story": "They weren’t looking at the sky.\n\nThey were looking through it — past the dunes, past the wind, toward whatever would rise first. Rifles rested in steady hands, but it was the waiting that tightened their grip.\n\nThe horizon doesn’t move. Men do.",
     "notes": "The staggered positioning of the figures creates depth and visual rhythm, guiding the eye from foreground profile to distant shoreline. The horizon line functions as both spatial boundary and narrative threshold.\n\nThrough restrained monochrome and textured surface treatment, the image evokes classic wartime reportage while maintaining painterly compositional discipline. It is a study in anticipation — where stillness carries as much tension as movement.",
-    "rating": 4,
+    "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 17,
@@ -603,7 +678,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-pBsM4NR/2/KLjLGhX39MhBKhZxB6CXnMwsTh6PRHLrs7mQMGS9V/L/_OWH0699-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-pBsM4NR/2/NFh6QtsW6CCzwFWs4C2Qz7KcR4srd8wn39WjMfQ6k/S/_OWH0699-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "breath-before-war-black-white": 11
+    }
   },
   {
     "id": "i-9vvLmPk",
@@ -636,7 +714,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-9vvLmPk/2/NLF87BXRJBJnNf2FWQShT9LrWZmGBpwvcWCtrR9bT/M/_OWH0732-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-9vvLmPk/2/LfgmN5RtpnVmmrSWwFhvHVBMK5LGHb9htWMHdTStM/S/_OWH0732-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 7,
+      "into-the-fire-war-black-white": 10
+    }
   },
   {
     "id": "i-xdQMPhx",
@@ -669,7 +751,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-xdQMPhx/2/LDTZ8DtShCWq8hQJRfpC4DqtNZNzQQ7tP8jLTrCzZ/L/_WHK6104-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-xdQMPhx/2/MvFx38bmgPV6vkQrnsmM4qXSGZPdrh5hrdQnb7pwv/S/_WHK6104-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 11,
+      "smoke-steel-war-black-white": 3,
+      "breath-before-war-black-white": 12
+    }
   },
   {
     "id": "i-JtGX2Jj",
@@ -702,7 +789,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-JtGX2Jj/2/MbNjFC7Smgbs7TsGnDtqPxGGrdb8WptcGkzRGBLrz/L/_OWH0068-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-JtGX2Jj/2/KbrZ7WpZBtkwn6rTnfn7Gq8Wc5gm564n6gjSPPCb5/S/_OWH0068-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 7,
+      "hold-the-line-war-black-white": 3
+    }
   },
   {
     "id": "i-zhXRRQJ",
@@ -735,7 +826,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-zhXRRQJ/2/MnQqZT6F9SmgNnzPCQhk4JGnPLwqr4ftMsCM59Cfk/M/_OWH0096-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-zhXRRQJ/2/LsBmRNJxB2sJX8mGh2DqSc2C69ss3n8KkfxcD3z7j/S/_OWH0096-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 8
+    }
   },
   {
     "id": "i-v6mfR3M",
@@ -768,7 +862,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-v6mfR3M/2/Ld2JqCx4WFmxt6NkMwBBwbF9vVS2cxQRDb4vv8G3m/M/_WHK7895-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-v6mfR3M/2/NZ7VpCXLRhG7Q96BbDPmLjLmwMvmt87bWBfCFGCPR/S/_WHK7895-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 9,
+      "hold-the-line-war-black-white": 4
+    }
   },
   {
     "id": "i-wDQZ8SZ",
@@ -801,7 +899,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-wDQZ8SZ/2/NNWVK5KZp87TgqfxgLB9fCnZ6vcVtPbkDwv9QqQLt/M/_WHK7967-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-wDQZ8SZ/2/KMJkBnSdQcggLg337fMNL9sbHdrKgdPKBMN5qZ9hM/S/_WHK7967-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 10
+    }
   },
   {
     "id": "i-VCqzrtn",
@@ -824,7 +925,7 @@ export const galleryData = [
     ],
     "story": "The sky is louder than the guns.\n\nSmoke folds over itself, rising in dark columns that blot out distance and mercy alike. A lone figure moves through the churned sand, small against the violence overhead.\n\nThere is no shelter here — only forward.",
     "notes": "The sweeping horizontal expanse of sand grounds the composition while the towering smoke column commands the upper frame, creating a powerful contrast of scale. The lone figure becomes a focal point of resilience within overwhelming atmosphere.\n\nThrough restrained monochrome and cinematic framing, the image echoes classic wartime reportage while elevating the scene into fine art. It is a study in vulnerability and resolve — where the sky itself feels engaged in the conflict.",
-    "rating": 4,
+    "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 24,
@@ -834,7 +935,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-VCqzrtn/2/NGfbpcnRRGrHbx85L3Jh8kXBSKzDs4Hpk4bwpd7Sx/M/_WHK9845-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-VCqzrtn/2/L5bRvTBbF8SxNDxDfNQ5zwpgpbSwWTrCwWV2QsMJc/S/_WHK9845-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 8,
+      "into-the-fire-war-black-white": 12,
+      "smoke-steel-war-black-white": 4
+    }
   },
   {
     "id": "i-Zbv6GQz",
@@ -867,7 +973,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-Zbv6GQz/2/NRwB7gsqjszJbmwfVFKwBnK7jkw4ZRQxsgjvZHbnX/M/_WHK0158-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-Zbv6GQz/2/KrkPHrvdVz9B5jJzxZ6FQMMjB6Ntb9Q4fLSSHdXZS/S/_WHK0158-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 9,
+      "into-the-fire-war-black-white": 13
+    }
   },
   {
     "id": "i-wQTdr8b",
@@ -900,7 +1010,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-wQTdr8b/2/K9Qd4pBTVRFf7HMbVfPQ7v6RL724mhNpdx32sr3JZ/M/_WHK0746-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-wQTdr8b/2/KtVrn7nXptVbXB6fwfV34rms5QdTx9qVXXPm6LKb6/S/_WHK0746-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 10,
+      "smoke-steel-war-black-white": 5
+    }
   },
   {
     "id": "i-Q8VzmZb",
@@ -941,7 +1055,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-Q8VzmZb/1/LvxJp98h5V8sXq2ZwCKc7brcc62qGVv9w46sDM8R9/M/_WHK0746-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-Q8VzmZb/1/LJtcG5qqNGL5FjTJm7PgC3GtN7kPhPm5MmrcQnx7h/S/_WHK0746-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 11,
+      "smoke-steel-war-black-white": 6
+    }
   },
   {
     "id": "i-XQnNv53",
@@ -974,7 +1092,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-XQnNv53/2/MvW3jVT7tvGsN7R7b7kBRXKwhdC29JB3khqhxXg3X/L/_WHK0960-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-XQnNv53/2/NZwtBQWSJw8QnCzkPRfBsk9C6rCPVHPSLvXrjkN3m/S/_WHK0960-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 12,
+      "smoke-steel-war-black-white": 7,
+      "breath-before-war-black-white": 13
+    }
   },
   {
     "id": "i-65CBsn3",
@@ -1007,7 +1130,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-65CBsn3/2/MPHRrTKdsPv6XVBFMHMsz8jbnLH34bkGgWspqqHwt/L/_WHK0997-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-65CBsn3/2/NDRFL8n5GbKchzhGDz7ThZZk97CXZd2GSmGG4GxWp/S/_WHK0997-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 13,
+      "into-the-fire-war-black-white": 14,
+      "smoke-steel-war-black-white": 8
+    }
   },
   {
     "id": "i-krDJb3M",
@@ -1040,7 +1168,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-krDJb3M/2/LvLK6hHVn56Nmb4vqSDbqbPX8wpZM7Kx5hKP7rKqN/L/_WHK1043-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-krDJb3M/2/Lb4KSfzWndzsHzrP57bKBpktVmB67W33kPmBNtcv4/S/_WHK1043-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 5,
+      "smoke-steel-war-black-white": 9
+    }
   },
   {
     "id": "i-3Cq3WxQ",
@@ -1063,7 +1195,7 @@ export const galleryData = [
     ],
     "story": "The shoreline is already gone.\n\nFigures dissolve ahead of him, swallowed by the haze as sand gives way to something harder inland. He rises, hesitates only long enough to steady his breath, then steps forward.\n\nWhatever waits beyond the smoke will know they came.",
     "notes": "The atmospheric density functions as both veil and narrative device, dissolving figures into tonal gradients that echo classic wartime reportage while maintaining painterly restraint. The foreground soldier anchors the composition in human scale against the abstraction of smoke.\n\nThis piece embodies transitional tension — the moment between exposure and engagement. It is less about spectacle and more about the quiet courage required to walk into what cannot be seen.",
-    "rating": 4,
+    "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 31,
@@ -1073,7 +1205,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-3Cq3WxQ/1/KV3St5KvwkqpCJ5rNntknzDr3cc9Q8DZRtWHDW8R5/M/_WHK1109-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-3Cq3WxQ/1/LzSVFrqST6G5FZJPM2z6Dnj6zx3cs5V2NjbJMNdM2/S/_WHK1109-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 14,
+      "into-the-fire-war-black-white": 15,
+      "smoke-steel-war-black-white": 10
+    }
   },
   {
     "id": "i-fgksDHK",
@@ -1107,7 +1244,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-fgksDHK/4/MRTRKXbVkHbxhvpFrVw96hNL7rtDdxZqfJPbDB7d5/M/P8180665-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-fgksDHK/4/KhLXngLRFswJ5NWcJkVLGGF9pRGNCcwBzhPgbW3rJ/S/P8180665-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 16,
+      "hold-the-line-war-black-white": 6
+    }
   },
   {
     "id": "i-w43Z2Td",
@@ -1140,7 +1281,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-w43Z2Td/3/KrVJ8jjF5kV8JggR6NRH75M8c6sCVRx48JwF25JSS/L/_OLY3071-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-w43Z2Td/3/MzNkPxKtBgWQRp4hp8hszVsMFzx3gvW9pQm7MQ5c8/S/_OLY3071-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "smoke-steel-war-black-white": 11
+    }
   },
   {
     "id": "i-SkGBCPg",
@@ -1174,7 +1318,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-SkGBCPg/3/LqrGLJtNs3DRh347hsxWrs7rPn9RBLRFV98xZJSZ3/M/_OLY3077-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-SkGBCPg/3/LrMkGQ8jZw4W8tFtJRDxPzxzP6tJnDcBqZwvW9zfq/S/_OLY3077-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 17,
+      "smoke-steel-war-black-white": 12
+    }
   },
   {
     "id": "i-jbhq74R",
@@ -1208,7 +1356,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-jbhq74R/3/M3kRGcxZXbzZrSxqRzBMvz4HTxjd8t4qnBNgfPs3B/M/_OLY3273-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-jbhq74R/3/MtDjzS9d3SJcT6KsMtNZ2RjrHdRwJthzrDNfj6NWm/S/_OLY3273-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 15,
+      "into-the-fire-war-black-white": 18
+    }
   },
   {
     "id": "i-ZvrLLHG",
@@ -1240,7 +1392,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-ZvrLLHG/3/KGpLsdN8FwCSZGVPML6qk6fk3DzpXPTDk8ZBBtvmG/M/P8191709-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-ZvrLLHG/3/KR6Sb89DTbq4XmZqRCj8SbMxrXxzkWjbjcbvHc2Ng/S/P8191709-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 16,
+      "into-the-fire-war-black-white": 19
+    }
   },
   {
     "id": "i-szFGDLB",
@@ -1272,7 +1428,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-szFGDLB/3/LtrgWW9R4m3sc5jWrbcgxck4qZsvwwbwNT3CdjZq4/M/P8191721-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-szFGDLB/3/K2vcrdqLz8gVKRqShcdGZCTp9d4mzzj6Kr6qZ9LCL/S/P8191721-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 20,
+      "smoke-steel-war-black-white": 13
+    }
   },
   {
     "id": "i-fnsQQdz",
@@ -1294,7 +1454,7 @@ export const galleryData = [
     ],
     "story": "The smoke gives him up the way it gives up everything out here — a shape first, then a man, then a target.\n\nBelow him the machine gun team stays low, feeding belts and watching the horizon while the next push begins. The ground trembles with distant fire, but hesitation has already been left behind.\n\nThe order comes once, and he spends it at once — crossing the open ground with the smoke at his back.",
     "notes": "The power of this composition lies in its use of scale and silhouette. The towering soldier in the foreground transforms a simple battlefield movement into a symbolic passage across the landscape of war, while the machine gun crew anchors the lower frame with grounded realism.\n\nThe interplay of shadow, smoke, and layered figures evokes the visual language of historic wartime imagery while embracing the painterly treatment that defines this body of work. The result is a cinematic WWII battlefield moment that balances immediacy with mythic presence.",
-    "rating": 4,
+    "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 38,
@@ -1304,7 +1464,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-fnsQQdz/3/Lfd3VBMhGPbQq986C7Q58LNRd3jN5FpXngxgQjJxv/M/P8191726-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-fnsQQdz/3/LgwwJcXg2KKzJkQ4vppRVfMkH8BwTRr6QpsnNrDKR/S/P8191726-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 21,
+      "smoke-steel-war-black-white": 14
+    }
   },
   {
     "id": "i-bNFcCpd",
@@ -1336,7 +1500,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-bNFcCpd/3/KmNH55vpJDNLnSVs4K7P4LpL7dSJPSdFq3F4kCDbQ/M/P8191763-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-bNFcCpd/3/NGv88CVMctbKt2kFN3G9cF253HQbJDCZ8HLTPmGmk/S/P8191763-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 17,
+      "hold-the-line-war-black-white": 7,
+      "breath-before-war-black-white": 14
+    }
   },
   {
     "id": "i-wM6zgrQ",
@@ -1368,7 +1537,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-wM6zgrQ/3/LsfjF9Q7hPSwXRR96pwVRzv2xsq4DFJDNXL4xbgkR/L/_OLY3864-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-wM6zgrQ/3/MtLRPz9FrzJCCL53zXrZck5Df6BtDMN9c8kHLppzv/S/_OLY3864-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 11,
+      "hold-the-line-war-black-white": 8
+    }
   },
   {
     "id": "i-cHZFshj",
@@ -1400,7 +1573,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-cHZFshj/3/NF7jv5h3XxmrdkJxpFvW9wVw7jKVdfLSn7ZgNrxXD/L/_WHK2497-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-cHZFshj/3/KtppF2p8PgzLFXs2mHnLC4Tkcx5426jwLsxZJSVft/S/_WHK2497-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 22,
+      "smoke-steel-war-black-white": 15
+    }
   },
   {
     "id": "i-3w8Kpzz",
@@ -1432,7 +1609,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-3w8Kpzz/4/NRKDgS9DKfmD2ZVDx9z7xpHGF4z9gbMLtTL66fp58/L/_OLY4043-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-3w8Kpzz/4/KwhsVvrVkWs3fNNw89pc4KNZH5D6k6c5zxgtbnh8c/S/_OLY4043-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 18,
+      "carry-him-home-war-black-white": 12
+    }
   },
   {
     "id": "i-xkntcRq",
@@ -1464,7 +1645,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-xkntcRq/1/LJLrXS36HRwLnGjGmChXfnJnZGfCFZGfBcgVPhcC4/M/_PEN0887-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-xkntcRq/1/MRLWpGrPJNgbc84MZXc3Qfb8Hkkqgw2pPCNVT9Sm7/S/_PEN0887-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 23,
+      "breath-before-war-black-white": 15
+    }
   },
   {
     "id": "i-4DvQwz5",
@@ -1496,7 +1681,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-4DvQwz5/1/L55bxjZbdq4rGK4w98GxWnM3Lv8nxjnj3KQzdW8sc/M/_OLY2237-Edit-3-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-4DvQwz5/1/NZZt5njP8k9QggKdzmx3v9p5M7zqkJHsCWgGfTwQB/S/_OLY2237-Edit-3-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 24,
+      "carry-him-home-war-black-white": 13
+    }
   },
   {
     "id": "i-frBvQp7",
@@ -1528,7 +1717,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-frBvQp7/1/NNNn8q9DpQhjSf8MBS7xhHHRz48ZVf3nsDm9HTKTB/M/_OLY8775-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-frBvQp7/1/LkFgZZxFhbSLnnRbpWtKFP78gfPwf5SsdFLM6zgtX/S/_OLY8775-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 25,
+      "hold-the-line-war-black-white": 9,
+      "smoke-steel-war-black-white": 16
+    }
   },
   {
     "id": "i-z7QmfM5",
@@ -1560,7 +1754,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-z7QmfM5/0/NFgcwZfM5xQwZ8vt27TMvncmmQ3ntLZPGx5Wcf3bX/M/_PEN0758-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-z7QmfM5/0/Mh8DFPFrPRw7btqGKCWHwXkhz86J5zTxH8BRrCnbD/S/_PEN0758-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 19,
+      "into-the-fire-war-black-white": 26
+    }
   },
   {
     "id": "i-kvdDsK8",
@@ -1592,7 +1790,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-kvdDsK8/0/LcjTwHmmFxLQvH5njHHC68LGTNcTgRdBDMvMjHmkk/M/_PEN0762-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-kvdDsK8/0/MjwPJxxTKqfPB69PgsbrPxs9L7Gk2k5XQtRCkkkvd/S/_PEN0762-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 20,
+      "into-the-fire-war-black-white": 27
+    }
   },
   {
     "id": "i-jsJGz2c",
@@ -1624,7 +1826,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-jsJGz2c/1/Lj8Wk74pBrMq63JcKCFRd8dnPVpPBwqSvWpRHb7Q6/M/_PEN0791-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-jsJGz2c/1/KRNkZ5RpLKfFM8vZRQqMtV6BVbb47dHwRhgbg3VF8/S/_PEN0791-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 21,
+      "breath-before-war-black-white": 16
+    }
   },
   {
     "id": "i-fLNLCcT",
@@ -1646,7 +1852,7 @@ export const galleryData = [
     ],
     "story": "The men behind him could not see the shoreline. From where they sat, the world was the backs of helmets, the ramp, and one man's arm, raised and pointing at a strip of coast only he had picked out.\n\nThat was the arrangement, and nobody argued with it. He pointed the way the way a man points out a road in the dark — not because the hand knows more than the eyes behind it, but because somebody's has to be first, and his was.\n\nWhen the ramp dropped all the way, they would not be following the shore. They would be following the hand. It had not let them down yet, and the hand knew it, and stayed up.",
     "notes": "The commanding gesture at the center of the frame becomes the focal point of the entire composition. The raised arm and extended finger create a clear visual line that leads the viewer through the scene and toward the unseen shore.\n\nThe soldiers positioned behind the leader reinforce the narrative of coordinated movement, while the open water surrounding the craft heightens the sense of exposure and anticipation. The photograph captures a moment where direction and resolve converge just before action begins.",
-    "rating": 4,
+    "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 49,
@@ -1656,7 +1862,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-fLNLCcT/1/L9HmgkHBXcmTCqtJJ5KVmhJQXD6Z6Cc555Zf6FPVG/M/_PEN0798-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-fLNLCcT/1/NVL9phLNXMtTLBVpvRVrjHGPTRvpL2LHWHjTx2Znw/S/_PEN0798-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-landing-war-black-white": 22,
+      "into-the-fire-war-black-white": 28
+    }
   },
   {
     "id": "i-K7WCpBX",
@@ -1699,7 +1909,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-K7WCpBX/0/NX453DV3VCcsM3CstDSL3JspzkNmhStjqgCRWSrLG/M/_OL37565-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-K7WCpBX/0/MXvp3K3nvfmZw3stFfG4KMnPthxqZNBZqxGqHB5vN/S/_OL37565-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 29,
+      "hold-the-line-war-black-white": 10
+    }
   },
   {
     "id": "i-8rZ67C2",
@@ -1743,7 +1957,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-8rZ67C2/0/Lq2Fdndff5Bsb9fBVJk3QBSFdvnCCXKhcKCmnkXQs/M/_OL37604-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-8rZ67C2/0/KWZCpWjNqFMvRz7s4qZmhrJVwxKDfbVrkmfB73LJj/S/_OL37604-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 30
+    }
   },
   {
     "id": "i-tfMnxdj",
@@ -1786,7 +2003,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-tfMnxdj/0/K8JVwPsn79JLTjCXs4MjFnF7F96KJ3JpWMRkRgbTF/L/_OL37899-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-tfMnxdj/0/Kq7RMwf4Zt5JX96rpZRt9ZvT8cNK5cLdxDBhWjK63/S/_OL37899-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "breath-before-war-black-white": 17
+    }
   },
   {
     "id": "i-64t3cFv",
@@ -1831,7 +2051,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-64t3cFv/0/LSqsT7xfCCLSgZ5St9vf696PpzppsRqTGJGmDLb8W/M/_OL38491-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-64t3cFv/0/KRRVQJzxthLvTj9QznkxWVCPLqzbmj7wtZjrFJmSn/S/_OL38491-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 11,
+      "smoke-steel-war-black-white": 17
+    }
   },
   {
     "id": "i-q9gwvwQ",
@@ -1875,7 +2099,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-q9gwvwQ/1/Nfgd6xr5Jwzfbxp47Tq3n4QTbqRPHtz5dJ42p4bBF/M/_OL38761-Edit-4-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-q9gwvwQ/1/M958QJSMCKCsnqCKxzvBp6xfTNJZHQZCS7d65hGFk/S/_OL38761-Edit-4-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "breath-before-war-black-white": 18
+    }
   },
   {
     "id": "i-XpbzZrt",
@@ -1918,7 +2145,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-XpbzZrt/0/NcWRN5K9dhT2MrcDPBZ5wpWZqXs5NT8h5ZksLGzhf/M/_PEN0288-Edit-3-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-XpbzZrt/0/LvFhXn2DgSpp7tHdXPcNXHVdGwLpH4cC5Jkz49KBN/S/_PEN0288-Edit-3-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-landing-war-black-white": 23
+    }
   },
   {
     "id": "i-LD3zdft",
@@ -1961,7 +2191,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-LD3zdft/0/K7HzCSm5W49Jz9shw9tRtbJb3Xs9kNVQDNbJQG6jr/M/_ANA4477-Edit-3-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-LD3zdft/0/NJ8BTvCWmX58XtzFpCGwCsn5KXmW97d4k5hM2v9SN/S/_ANA4477-Edit-3-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-landing-war-black-white": 24,
+      "breath-before-war-black-white": 19
+    }
   },
   {
     "id": "i-TD5LPgq",
@@ -2004,7 +2238,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-TD5LPgq/1/MhHFvsDzCz3cVNt2vZvs39WkCXXXxwjFPj752vVq6/L/_ANA4478-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-TD5LPgq/1/MwqxvQLzr2bq2RPdvPkGs2hBVPmJckXLCn4GRT4fr/S/_ANA4478-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-landing-war-black-white": 25,
+      "hold-the-line-war-black-white": 12,
+      "breath-before-war-black-white": 20
+    }
   },
   {
     "id": "i-5MnLKFh",
@@ -2047,7 +2286,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-5MnLKFh/0/LNK8LJJSDG2kC7hBBpncTqNGzrmszfBhGJ2NffM7N/M/_PEN0418-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-5MnLKFh/0/M2BFv9k3f699FzBbhWk5Fs6JCcVDx2rSgTLQXpMgz/S/_PEN0418-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-landing-war-black-white": 26
+    }
   },
   {
     "id": "i-Wd8cVgw",
@@ -2091,7 +2333,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-Wd8cVgw/1/M4J9v3n2tT9pQzhnbPXxPmkb5spG7fqxdT5kGHSPv/M/_ANA4940-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-Wd8cVgw/1/NCJ3TwnwFX7Lq9fKg9CkhWQZX9kWVk7Q9fhDpF6xX/S/_ANA4940-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "breath-before-war-black-white": 21
+    }
   },
   {
     "id": "i-cC29XgQ",
@@ -2134,7 +2379,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-cC29XgQ/0/MDzF6VVR9qnxxRk89x3bWk2nb5NKVgpzcFntDBXZ2/M/_OL30279-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-cC29XgQ/0/MXS3CHdvw8sPxWjD27DQRGdLr2TtHQ9ntvW67Ft4D/S/_OL30279-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 31,
+      "hold-the-line-war-black-white": 13
+    }
   },
   {
     "id": "i-vWJbD8P",
@@ -2177,7 +2426,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-vWJbD8P/0/KVSR7NsGWNTPTNJ3xznvM9DsV7q9LdxjJmnD2PdH5/M/_OL30373-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-vWJbD8P/0/M7ThX9fD3ZSWDq9zrZXzP7cWHD6XqjpdtnSRknW5V/S/_OL30373-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "smoke-steel-war-black-white": 18
+    }
   },
   {
     "id": "i-TFGwMrt",
@@ -2220,7 +2472,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-TFGwMrt/1/NZRWZkHVnWXF3xnnCzCvcm42G8ks79zJQrvNRz9jk/M/_OL31657-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-TFGwMrt/1/NGsbrfwGCdrZpvnpX9CZQ2kcs4mmnP7jRKznZSnBc/S/_OL31657-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 32,
+      "hold-the-line-war-black-white": 14,
+      "smoke-steel-war-black-white": 19
+    }
   },
   {
     "id": "i-pzzqZGt",
@@ -2263,7 +2520,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-pzzqZGt/0/Mhm5kJrmbm9TshtcQkrtb4GK4dnsqcJR6fLFW5FPB/M/_OL31684-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-pzzqZGt/0/LVPj4hCSPXNqT5CC7ZGhwpJcHwS5nTtrKLMWNBr3D/S/_OL31684-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 15,
+      "smoke-steel-war-black-white": 20,
+      "breath-before-war-black-white": 22
+    }
   },
   {
     "id": "i-3Cd579Z",
@@ -2306,7 +2568,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-3Cd579Z/0/LjTRRxJj5ChFm4TDb9cD666TXPmKxPR9XdcTR86XN/M/_OL32116-Enhanced-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-3Cd579Z/0/KhpgWsJP8SQz4mF7SdCzV9FGKWL6bj38PCDKVpc4N/S/_OL32116-Enhanced-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 16,
+      "smoke-steel-war-black-white": 21
+    }
   },
   {
     "id": "i-Vh94vfV",
@@ -2349,7 +2615,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-Vh94vfV/0/K2B9VH5K2F4rs2w6cQPDCRd6Lhqq4HBw3nxN2KvXn/L/_OL32320-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-Vh94vfV/0/MTZPZH9J5gJGjHJZfp786r3fDtPVVFM4LN333GkMg/S/_OL32320-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 14
+    }
   },
   {
     "id": "i-NBppNcg",
@@ -2393,7 +2662,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-NBppNcg/0/KxrTBbZtCRSvvxVjWPt8j6MzbrQkMS73j3NmtksmD/M/_OL37673-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-NBppNcg/0/K9SPT9fGx42qvhxbLrsw7dm5cJhcJHVN6rxNJLPZj/S/_OL37673-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 17,
+      "smoke-steel-war-black-white": 22
+    }
   },
   {
     "id": "i-ZCbRRsN",
@@ -2436,7 +2709,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-ZCbRRsN/0/MWG4ghB7pF7fXbM364KsbXdjvngVHpBJPp4dVcrMF/M/_ANA6168-Enhanced-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-ZCbRRsN/0/NFcQMn9VwWPRJ9npBdf3Q4HFLP7DzSW8P86pqKFsf/S/_ANA6168-Enhanced-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-landing-war-black-white": 27,
+      "into-the-fire-war-black-white": 33,
+      "hold-the-line-war-black-white": 18
+    }
   },
   {
     "id": "i-srT6jwR",
@@ -2479,7 +2757,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-srT6jwR/0/Lt6GcFfC6KPJZ7xFpxpGt7n2TPsdP4HsNBFCg6hNF/M/_ANA6199-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-srT6jwR/0/Ljb462Rbkd9JdBHmrwQTLvQLP9nGDwfvPt9Nq2fp9/S/_ANA6199-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 34,
+      "carry-him-home-war-black-white": 15
+    }
   },
   {
     "id": "i-H5XJjj2",
@@ -2522,7 +2804,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-H5XJjj2/0/LmWMD5XmtNTK4JTX83rfs7TkQsTPX5PFpGDGpjsVt/M/_ANA6214-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-H5XJjj2/0/NJLrVdBSRCMZd2LpccgTBfskmbqKZkMLJ3nwSQr6g/S/_ANA6214-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 35
+    }
   },
   {
     "id": "i-dkfbg4H",
@@ -2565,7 +2850,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-dkfbg4H/0/K5JRCP8FssxBL8XCSJ86BJBcCSVFpMvsJQp8mzL57/M/_ANA6222-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-dkfbg4H/0/KHnvC3RKxGncdsNgNsmF6snLXWFh6x2Bcfn2Dqkfs/S/_ANA6222-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 16
+    }
   },
   {
     "id": "i-tQWBXvt",
@@ -2608,7 +2896,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-tQWBXvt/0/MFW4VWLQhfv2L8bxncmnkQQNrTnrZqrxX25kn6TD6/M/_ANA6239-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-tQWBXvt/0/NbsgCRnCTnJxrmKB5xtW4jvzFn5htMPRs6LQrMk77/S/_ANA6239-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 19
+    }
   },
   {
     "id": "i-VNXbdGD",
@@ -2651,7 +2942,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2022-D-Day-Conneaut-Reenactment/i-VNXbdGD/0/L8W8g6t3s9BbpsZXxfJPz4wcmvdMXQBS4MrTKBhNg/M/_O1H1176-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2022-D-Day-Conneaut-Reenactment/i-VNXbdGD/0/NKfD32tFxS2g7pM3Tf9vvL8fQRgZRZb72P824CFWM/S/_O1H1176-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 36,
+      "hold-the-line-war-black-white": 20,
+      "smoke-steel-war-black-white": 23
+    }
   },
   {
     "id": "i-Gt24qgS",
@@ -2694,7 +2990,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2022-D-Day-Conneaut-Reenactment/i-Gt24qgS/0/KKKJk9jWH5TtMqsgZ9w57L8FwQrt7XqBLrq9pnWGr/M/_O1H1253-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2022-D-Day-Conneaut-Reenactment/i-Gt24qgS/0/KVw43pHSR2Mnpm3Qfk9P4gjgqNGRx5qzQWLDVDrfm/S/_O1H1253-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 17
+    }
   },
   {
     "id": "i-69rmhkz",
@@ -2737,7 +3036,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2022-D-Day-Conneaut-Reenactment/i-69rmhkz/0/NLgRCMjTM7FjG32ct9KzFpXCHzv59TZkRs6Pzp7jf/M/_O1H1314-Enhanced-Edit-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2022-D-Day-Conneaut-Reenactment/i-69rmhkz/0/LT3d677ZnG75M4Bv7S3GdSdpdcGmbnbfc7Lfp9zg7/S/_O1H1314-Enhanced-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 18,
+      "hold-the-line-war-black-white": 21
+    }
   },
   {
     "id": "i-TqwNVLm",
@@ -2780,7 +3083,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-TqwNVLm/0/L6Z98WBS67HVSr5mBhRqBn2s29n8wsxG4pcN6bN2d/M/_FWH5691-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-TqwNVLm/0/KQKfhQnSk25jxz2hGKCLJ9jrXWj65dTptpd6FXKdw/S/_FWH5691-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "smoke-steel-war-black-white": 24,
+      "breath-before-war-black-white": 23
+    }
   },
   {
     "id": "i-hSXXXmd",
@@ -2823,7 +3130,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-hSXXXmd/0/Nbt74WF8FScstjNwFhXCZHKH4wjxKCPJcB3H47Cw6/L/_O1H1498-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-hSXXXmd/0/MshCNzRmz2zwwdQvrTxjW8NVjKqrgtp9dKmCptDtq/S/_O1H1498-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 37
+    }
   },
   {
     "id": "i-M4Tzhkn",
@@ -2866,7 +3176,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-M4Tzhkn/0/LXdQQR8CjtGFfSkv5nKmrrzRSk7hxVsxxHHcvtFGB/M/_PEN0935-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-M4Tzhkn/0/LXBfTfFNbJcF27MFN4WdWLkcDcqd28q3kQrWnLqg5/S/_PEN0935-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 22
+    }
   },
   {
     "id": "i-LSqMCph",
@@ -2909,7 +3222,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-LSqMCph/0/KKM7h5jvpw7nPn5n7hNfKM7q6f9F8Xp5bL9BvvzQK/L/_FWH6318-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-LSqMCph/0/LhcMG2zskrnsNBNsBHn9mNCCrdQmtvpt7TgQHQhKs/S/_FWH6318-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "breath-before-war-black-white": 24
+    }
   },
   {
     "id": "i-RZn2tCT",
@@ -2952,7 +3268,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-RZn2tCT/0/MgWRTbthKfGXcnHzpd3zj4H8MSmZS8h3QW9jjkJP4/L/_FWH6362-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-RZn2tCT/0/MsdbJgXcWmJ43STbkfRSxWfLGsdgDNqSqZqgFRjMR/S/_FWH6362-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 23
+    }
   },
   {
     "id": "i-XkPp2M9",
@@ -2995,7 +3314,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-XkPp2M9/0/KLLvDX6HmktGMN2nQVWVS8XSsz8sS3DMTNtF8vFN2/L/_FWH6367-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-XkPp2M9/0/K9vdwLP7MQdVGBpTWjFSX78RNDz4f8QhXwbfbbBzf/S/_FWH6367-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 24
+    }
   },
   {
     "id": "i-kFB5dxv",
@@ -3038,7 +3360,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-kFB5dxv/0/LTXRLsRxkzWjrKVMjD53NZMQctM6rRX3FxnqwTSSN/M/_O2H8042-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-kFB5dxv/0/MPMJpj8kgVsfzVgGkh6nktTJSK5b5qvFHnd3WkfFr/S/_O2H8042-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-landing-war-black-white": 28,
+      "smoke-steel-war-black-white": 25
+    }
   },
   {
     "id": "i-752SgTm",
@@ -3081,7 +3407,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-752SgTm/0/L8Rnjg7sJrmFKC9Q3mS5FjWLtttG3XrP2spnFWhVD/M/_O2H8908-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-752SgTm/0/NWjm6tKqMg328bKKfBP9JgWgjN5SFf4zBzkbgZXPR/S/_O2H8908-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-landing-war-black-white": 29
+    }
   },
   {
     "id": "i-xwTrk8M",
@@ -3124,7 +3453,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-xwTrk8M/0/MTtpR5G5LC74t6x2BkJJP8n3jGwdHLDvwcZXzmw3X/M/_O2H0812-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-xwTrk8M/0/KnRVs2G2XQMR8MQ7c4btfMrV4r2L2bN8bnwkJv5Fv/S/_O2H0812-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 25
+    }
   },
   {
     "id": "i-GkpGWvT",
@@ -3167,7 +3499,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-GkpGWvT/0/MGJg8rm9D72kDhg7mVxgw4Cxngdg8wkvJZKSf8NS8/M/_O2H3676-Enhanced-NR-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-GkpGWvT/0/LBL8sSGPdbPTDnLmWJjdVQ9WjWx6KSNDpC43kgqKC/S/_O2H3676-Enhanced-NR-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "smoke-steel-war-black-white": 26
+    }
   },
   {
     "id": "i-fTGjHKh",
@@ -3210,7 +3545,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-fTGjHKh/0/MXnSLbqcpvgrvKTpxM35gCDVVkQ4QpskbbKWPfZst/M/_O2H3717-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-fTGjHKh/0/MscQqTHmDKkx95Z379W6MGDWNKf7V45Qr7TWSZgPz/S/_O2H3717-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 26,
+      "smoke-steel-war-black-white": 27
+    }
   },
   {
     "id": "i-wWwVmQG",
@@ -3253,7 +3592,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-wWwVmQG/0/M2KCDnRpRwvbPQqkX3k3mB3Qg8NHLhmB3SCDjkmHN/M/_O2H4042-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-wWwVmQG/0/Kc94N35wtn3Kh4Hcj4R4ZdR3s25RSbxRFLQ2LZJpN/S/_O2H4042-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 27
+    }
   },
   {
     "id": "i-3t683PB",
@@ -3296,7 +3638,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-3t683PB/0/LfMV8rddncsX6RQQ8V5XFfnn2r2QPPcdqFT4md5Vh/M/_O2H4137-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-3t683PB/0/Mj5HvCBhp6VwVRHjGSWLj3KdLpsmsnV7vCL8tw5kn/S/_O2H4137-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 28
+    }
   },
   {
     "id": "i-jgkD4tQ",
@@ -3339,7 +3684,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-jgkD4tQ/0/MwBHwGHZcV7q9K2h6nmDRRgdpSk8FLBrks3TF4D26/M/_O2H4145-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-jgkD4tQ/0/NKnTDTmwHFGPs9gCnwHsfvjfh7qL2TmS2N49X3R9h/S/_O2H4145-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 29,
+      "breath-before-war-black-white": 25
+    }
   },
   {
     "id": "i-JHF4Jfp",
@@ -3382,7 +3731,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-JHF4Jfp/0/KxGDBWbnMxG7k876PPqrq8n9gQj6rrjTXmkbCB3RK/M/_O2H4160-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-JHF4Jfp/0/LDCxFLhWWChtRtgh3Wh7qQHks99w6XkKZw4cmpN82/S/_O2H4160-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 30
+    }
   },
   {
     "id": "i-LwmWNNd",
@@ -3425,7 +3777,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-LwmWNNd/1/Mmx5kPZXzkJ4gLfqXc8BcmNqph3n43PXntKkNJRq4/M/_HF22791-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-LwmWNNd/1/MRVFZBCDkfJPQLWVJ8wsDHZV53TcGGmnPZVtMCZ7h/S/_HF22791-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 38,
+      "carry-him-home-war-black-white": 19
+    }
   },
   {
     "id": "i-pntwtPC",
@@ -3468,7 +3824,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-pntwtPC/0/LXSpgGhb9XWsJtbbSrPqMQnpxwgLGpRc4WzMHS6dv/M/_O2H1820-Enhanced-NR-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-pntwtPC/0/M2qmtQghKGffmFJ8QZ7WSRHM3N24KQBsLcwb6nr2f/S/_O2H1820-Enhanced-NR-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-landing-war-black-white": 30,
+      "hold-the-line-war-black-white": 31
+    }
   },
   {
     "id": "i-jVK5Lqc",
@@ -3511,7 +3871,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-jVK5Lqc/0/L73sBqmFM2P73cGL7CkNpgdmmgJMgFJNzRnXVqpfL/M/_O2H1221-Enhanced-NR-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-jVK5Lqc/0/M6QbtZJPWJ7J7KpVWhcmLRvjHSwV5z7SXRLLsqPSB/S/_O2H1221-Enhanced-NR-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-landing-war-black-white": 31,
+      "carry-him-home-war-black-white": 20
+    }
   },
   {
     "id": "i-MphpdF8",
@@ -3554,7 +3918,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-MphpdF8/0/M8xb6k44d5wDxKQrXzLvQGhQ8kbHgrHHp3jPhFPSP/M/_O2H1683-Enhanced-NR-Edit-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-MphpdF8/0/LFmnpCTsSJ2hLtfQdjswxBdTWX8qtWGQPbXsfVzWJ/S/_O2H1683-Enhanced-NR-Edit-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 21
+    }
   },
   {
     "id": "i-S8Z9pr4",
@@ -3597,7 +3964,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-S8Z9pr4/0/MXX5XWxtMNz9NnSw9TtJPP36mW7rtdbHdSMwGzQWm/L/_O1H0379-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-S8Z9pr4/0/KTJ25zP74hVJMppT6mDH2xGVtXpBpnGhBKJhspdmL/S/_O1H0379-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 32,
+      "breath-before-war-black-white": 26
+    }
   },
   {
     "id": "i-b2HzGZK",
@@ -3640,7 +4011,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-b2HzGZK/0/LJV36d5rDn9DqtDphGfxnWrhSh9LBDtGZDsmdDk9w/L/_O2H2181-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-b2HzGZK/0/NCqkP3Jh6PKpRcmnxhNk9GQ6rqC69pTHT4xrBkfZ9/S/_O2H2181-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "into-the-fire-war-black-white": 39,
+      "hold-the-line-war-black-white": 33
+    }
   },
   {
     "id": "i-74PzTjC",
@@ -3683,7 +4058,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-74PzTjC/0/KbbqwmGNwW9T8rMk6XgrBVLxsmd7qXCGhDPPvtdG6/M/_PEN0031-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-74PzTjC/0/LfnDLkT3FWBFMNfFwzGFhm9pNKnppKT7hXmtV9pZh/S/_PEN0031-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "breath-before-war-black-white": 27
+    }
   },
   {
     "id": "i-k3k976G",
@@ -3726,7 +4104,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-k3k976G/0/Kd2GCG26FNp6NsQNcZNSBSR2wH9X7mqtbt23ZMQpz/L/_HF25974-Editb-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-k3k976G/0/K4mbDvNZSBswmD372sBvFtRrdtmhJL9QDnp9LNLmw/S/_HF25974-Editb-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 22,
+      "smoke-steel-war-black-white": 28,
+      "breath-before-war-black-white": 28
+    }
   },
   {
     "id": "i-8JM8jfL",
@@ -3769,7 +4152,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2014/i-8JM8jfL/4/KFzbqBtdSFzTXxKpSMbvbgw4Xg3CKhZV8MrcBKZNk/M/_W3H3524-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2014/i-8JM8jfL/4/Ld7VscWCv28hWpC4TRtZLm6MPHTB4WQnWtQ7pfRbJ/S/_W3H3524-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 34
+    }
   },
   {
     "id": "i-PSjtQTf",
@@ -3812,7 +4198,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-PSjtQTf/2/MpNSB8gCjLdFMHjRvJbcNfSfhfxRpzgBV6737zqrr/L/_WHK0960-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-PSjtQTf/2/LHgkmM64wzFX5r2CC66rFCBG5HMKZRwj4h24x7C75/S/_WHK0960-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "smoke-steel-war-black-white": 29,
+      "breath-before-war-black-white": 29
+    }
   },
   {
     "id": "i-tBTrxTg",
@@ -3855,7 +4245,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-tBTrxTg/2/MLRLXjGFsmB6DhHJp4wPJ253F5gXMxbGsMGpxzvTF/L/_WHZ5134-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-tBTrxTg/2/NXxmdZRshPjrD2vh7WnBgCBwZB62Z6b2KvmWfgVZ7/S/_WHZ5134-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "breath-before-war-black-white": 30
+    }
   },
   {
     "id": "i-nkQQ5zR",
@@ -3898,7 +4291,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-nkQQ5zR/2/NKwxWdJnSvtg3dhGmpWmhWcMMWD9GXCbgKfpjvcz2/L/_WHZ5134-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-nkQQ5zR/2/KrgjrHkRQQSSLwZQWLqD6NNGRMsTw4qcdZ5rZG8HZ/S/_WHZ5134-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "breath-before-war-black-white": 31
+    }
   },
   {
     "id": "i-gVFkfHb",
@@ -3941,7 +4337,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-gVFkfHb/2/NJhrZDL3w3RjQts232f2KGDp6qVWZ7GW4JVkNPtz7/M/_WHK1395-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-gVFkfHb/2/L4TzxrmbWxS3J9mtNrdNSCWm8Gfgsb3ZPhwgNc4qq/S/_WHK1395-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "smoke-steel-war-black-white": 30,
+      "breath-before-war-black-white": 32
+    }
   },
   {
     "id": "i-5sGncG3",
@@ -3984,7 +4384,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-5sGncG3/2/MqQDJvS9PSN8HcMpwBvsJ5bRTZpvjLrTD4fNjKJkk/M/_WHK8903-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-5sGncG3/2/MFH3wgL94w5WpvkL526HzmhgBbvGhVJCt7jqgfpQw/S/_WHK8903-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-landing-war-black-white": 32,
+      "smoke-steel-war-black-white": 31,
+      "breath-before-war-black-white": 33
+    }
   },
   {
     "id": "i-ts3TQ3c",
@@ -4027,7 +4432,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-ts3TQ3c/2/K4Hqtnk4ZgZ9sCjRSBzDvRLzDjK5pmvFnLnnm86K3/L/_OWH0616-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-ts3TQ3c/2/K2GfXfhpKRBP5Bnmkwvc7DDvRFzwBbCrmNr27FdcM/S/_OWH0616-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 23,
+      "breath-before-war-black-white": 34
+    }
   },
   {
     "id": "i-dwCG8Mx",
@@ -4070,7 +4479,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-dwCG8Mx/2/LsnDLQpgj35tnJjzQhKLR3KWcq2R8FKXkKftz4N5H/M/_WHK6754-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-dwCG8Mx/2/KS9Gknk32hdQk3FFGBNdX7FQRNp4PXwgvns8MdgLP/S/_WHK6754-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 24
+    }
   },
   {
     "id": "i-648v5jr",
@@ -4113,7 +4525,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-648v5jr/1/Ngq88shqZ2KfXxJ2xwcvxwnTQm6Hn9qHrDn3f79Tf/M/_OL30373-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-648v5jr/1/MrdW5R2Zcc6fnsFd4q7ZK7K7dpr57xjGtv9FPbC6q/S/_OL30373-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 25,
+      "smoke-steel-war-black-white": 32,
+      "breath-before-war-black-white": 35
+    }
   },
   {
     "id": "i-sLVb5sJ",
@@ -4156,7 +4573,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-sLVb5sJ/1/LQ9V4N3nJcbts4dLn26tLHmRkkdvTQrvv2bhNMhPZ/M/_OL37500-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-sLVb5sJ/1/NZnCWkZFmRfKXQgMCWgMwzVZzB5scXVRHmGJJcnx8/S/_OL37500-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 26,
+      "hold-the-line-war-black-white": 35
+    }
   },
   {
     "id": "i-rmzHh2j",
@@ -4199,7 +4620,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-rmzHh2j/1/MVLrc5PKfRx8ZpjrFCHcz7pGbz6x9B7w5zk2pF7zp/M/_OL37443-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-rmzHh2j/1/NGPFdd8jgXxDLLR5SF4fgpRkRqsp5GQKmwdVCKsHw/S/_OL37443-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-landing-war-black-white": 33,
+      "carry-him-home-war-black-white": 27
+    }
   },
   {
     "id": "i-tgmq9D9",
@@ -4242,7 +4667,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-tgmq9D9/1/L7gWhkch3ChsBKZz7JmkqptgpwWcN2dJC24VNZTTr/M/_OL37508-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-tgmq9D9/1/KkRsph4HSDKGqgtRk8NR3QWV5LXM2nckzmBdKNdK9/S/_OL37508-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "hold-the-line-war-black-white": 36,
+      "smoke-steel-war-black-white": 33,
+      "breath-before-war-black-white": 36
+    }
   },
   {
     "id": "i-z3k6ZDH",
@@ -4285,7 +4715,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-z3k6ZDH/1/Mt27qDwh9JcvpkqNzfxnn59T7sDGzCpvQ3Kckrg7t/M/_OL38459-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-z3k6ZDH/1/L2MqK8nrGkh26JQRMhZg3XFf7Nk2sRPwgRc8X4FsV/S/_OL38459-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 28,
+      "breath-before-war-black-white": 37
+    }
   },
   {
     "id": "i-XZXJtMr",
@@ -4328,7 +4762,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-XZXJtMr/1/LsmrWX3Jbvq7TbtXQbrbZ6jZ6Pxp6sLbs7Z57vqLf/M/_OL38425-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-XZXJtMr/1/MGDRGDNMMFkvhKTvgbnQtRg2dnvzFkTQfTJW4vgSp/S/_OL38425-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-landing-war-black-white": 34,
+      "hold-the-line-war-black-white": 37,
+      "breath-before-war-black-white": 38
+    }
   },
   {
     "id": "i-4c55gCM",
@@ -4371,7 +4810,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-4c55gCM/1/M3Lkrnd4M2bwJ4DS26K2qBcPCCqwbwDPVfF2zqWGD/M/_OL32264-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-4c55gCM/1/K69jL5rNJfsJ5mg9srrkHf7KRFvqj6sC3q2WHMLJG/S/_OL32264-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "carry-him-home-war-black-white": 29
+    }
   },
   {
     "id": "i-Ztdkx4R",
@@ -4414,7 +4856,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-Ztdkx4R/1/LSVdtV2h6j5X4R9mtXFvhdRxW7df9GZ55PSvB8xVL/M/_OL39917-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White/i-Ztdkx4R/1/NHwrmqJP8kLmzqPVm7WjjLMHkmPVrN24w849bmBPV/S/_OL39917-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "breath-before-war-black-white": 39
+    }
   },
   {
     "id": "i-tdzdbQH",
@@ -4458,6 +4903,9 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-tdzdbQH/1/NDdXWM99JVTh4DSvjsSzMGgfxk52DrqCrz2Jd97gT/M/_OL30186-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-tdzdbQH/1/MmVnCcj43m6htPmMpxBb3gtvMRv3N58GcW23kwrBm/S/_OL30186-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "breath-before-war-black-white": 40
+    }
   }
 ];

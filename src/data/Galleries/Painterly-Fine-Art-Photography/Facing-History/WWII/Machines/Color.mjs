@@ -55,7 +55,8 @@ export const galleryData = [
     "sortOrder": 0,
 
     "themes": {
-      "tanks": 3
+      "tanks": 0,
+      "crew-machine-machines-color": 0
     },
 
     contentSource: "ai"
@@ -93,7 +94,7 @@ export const galleryData = [
     "sortOrder": 1,
 
     "themes": {
-      "tanks": 15
+      "tanks": 1
     },
 
     contentSource: "ai"
@@ -131,7 +132,9 @@ export const galleryData = [
     "sortOrder": 2,
 
     "themes": {
-      "tanks": 8
+      "tanks": 2,
+      "crew-machine-machines-color": 1,
+      "guns-fire-machines-color": 0
     },
 
     contentSource: "ai"
@@ -166,7 +169,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 3,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 0
+    }
   },
   {
     "id": "i-dgwZgpw",
@@ -198,7 +204,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 4,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 1
+    }
   },
   {
     "id": "i-RRNrLTb",
@@ -230,7 +239,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 5,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 2
+    }
   },
   {
     "id": "i-7r4cQqR",
@@ -265,7 +277,8 @@ export const galleryData = [
     "sortOrder": 6,
 
     "themes": {
-      "tanks": 9
+      "tanks": 3,
+      "crew-machine-machines-color": 2
     },
 
     contentSource: "ai"
@@ -300,7 +313,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 7,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 3
+    }
   },
   {
     "id": "i-Tfg5j96",
@@ -332,7 +348,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 8,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 4,
+      "crew-machine-machines-color": 3
+    }
   },
   {
     "id": "i-N9sBgRs",
@@ -364,7 +384,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 9,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 5,
+      "crew-machine-machines-color": 4
+    }
   },
   {
     "id": "i-x3ZPvH9",
@@ -396,7 +420,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 10,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 6
+    }
   },
   {
     "id": "i-Rb3fQ5d",
@@ -428,7 +455,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 11,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 7
+    }
   },
   {
     "id": "i-h6zMQW8",
@@ -460,7 +490,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 12,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 8
+    }
   },
   {
     "id": "i-vsx5t6W",
@@ -492,7 +525,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 13,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 9
+    }
   },
   {
     "id": "i-snvP87s",
@@ -526,7 +562,8 @@ export const galleryData = [
     "sortOrder": 14,
 
     "themes": {
-      "tanks": 10
+      "tanks": 4,
+      "guns-fire-machines-color": 1
     },
 
     contentSource: "ai"
@@ -564,7 +601,8 @@ export const galleryData = [
     "sortOrder": 15,
 
     "themes": {
-      "tanks": 11
+      "tanks": 5,
+      "guns-fire-machines-color": 2
     },
 
     contentSource: "ai"
@@ -602,7 +640,8 @@ export const galleryData = [
     "sortOrder": 16,
 
     "themes": {
-      "tanks": 12
+      "tanks": 6,
+      "guns-fire-machines-color": 3
     },
 
     contentSource: "ai"
@@ -640,7 +679,9 @@ export const galleryData = [
     "sortOrder": 17,
 
     "themes": {
-      "tanks": 13
+      "tanks": 7,
+      "crew-machine-machines-color": 5,
+      "guns-fire-machines-color": 4
     },
 
     contentSource: "ai"
@@ -678,7 +719,8 @@ export const galleryData = [
     "sortOrder": 18,
 
     "themes": {
-      "tanks": 1
+      "tanks": 8,
+      "guns-fire-machines-color": 5
     },
 
     contentSource: "ai"
@@ -713,7 +755,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 19,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "wings-overhead-machines-color": 0
+    }
   },
   {
     "id": "i-sr9WMcn",
@@ -745,7 +790,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 20,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "wings-overhead-machines-color": 1
+    }
   },
   {
     "id": "i-kX8Wksp",
@@ -779,7 +827,8 @@ export const galleryData = [
     "sortOrder": 21,
 
     "themes": {
-      "tanks": 5
+      "tanks": 9,
+      "guns-fire-machines-color": 6
     },
 
     contentSource: "ai"
@@ -816,7 +865,9 @@ export const galleryData = [
     "sortOrder": 22,
 
     "themes": {
-      "tanks": 0
+      "tanks": 10,
+      "crew-machine-machines-color": 6,
+      "guns-fire-machines-color": 7
     },
 
     contentSource: "ai"
@@ -851,7 +902,9 @@ export const galleryData = [
     "sortOrder": 23,
 
     "themes": {
-      "tanks": 7
+      "tanks": 11,
+      "crew-machine-machines-color": 7,
+      "guns-fire-machines-color": 8
     },
 
     contentSource: "ai"
@@ -886,7 +939,7 @@ export const galleryData = [
     "sortOrder": 24,
 
     "themes": {
-      "tanks": 14
+      "tanks": 12
     },
 
     contentSource: "ai"
@@ -921,7 +974,8 @@ export const galleryData = [
     "sortOrder": 25,
 
     "themes": {
-      "tanks": 2
+      "tanks": 13,
+      "crew-machine-machines-color": 8
     },
 
     contentSource: "ai"
@@ -956,7 +1010,8 @@ export const galleryData = [
     "sortOrder": 26,
 
     "themes": {
-      "tanks": 16
+      "tanks": 14,
+      "guns-fire-machines-color": 9
     },
 
     contentSource: "ai"
@@ -988,7 +1043,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 27,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 10,
+      "crew-machine-machines-color": 9
+    }
   },
   {
     "id": "i-BNVxGWx",
@@ -1017,7 +1076,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 28,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 11,
+      "crew-machine-machines-color": 10,
+      "guns-fire-machines-color": 10
+    }
   },
   {
     "id": "i-HwgrDkM",
@@ -1046,7 +1110,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 29,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 12
+    }
   },
   {
     "id": "i-NdnMjDd",
@@ -1075,7 +1142,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 30,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 13,
+      "guns-fire-machines-color": 11
+    }
   },
   {
     "id": "i-S3XQ9VZ",
@@ -1108,7 +1179,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 31,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 14,
+      "crew-machine-machines-color": 11
+    }
   },
   {
     "id": "i-X6D266B",
@@ -1140,7 +1215,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 32,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 15,
+      "crew-machine-machines-color": 12
+    }
   },
   {
     "id": "i-jwJCCdg",
@@ -1172,7 +1251,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 33,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 16
+    }
   },
   {
     "id": "i-8Sgjrk6",
@@ -1206,7 +1288,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 34,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 17,
+      "crew-machine-machines-color": 13
+    }
   },
   {
     "id": "i-NzVgz27",
@@ -1240,7 +1326,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 35,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 18,
+      "crew-machine-machines-color": 14
+    }
   },
   {
     "id": "i-kg2nPNc",
@@ -1272,7 +1362,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 36,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-color": 15
+    }
   },
   {
     "id": "i-8RsnRLj",
@@ -1305,7 +1398,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 37,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-color": 16
+    }
   },
   {
     "id": "i-B6rBNj5",
@@ -1336,7 +1432,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 38,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "wings-overhead-machines-color": 2
+    }
   },
   {
     "id": "i-jGXWq3f",
@@ -1369,7 +1468,9 @@ export const galleryData = [
     "sortOrder": 39,
 
     "themes": {
-      "tanks": 6
+      "tanks": 15,
+      "crew-machine-machines-color": 17,
+      "guns-fire-machines-color": 12
     },
 
     contentSource: "ai"
@@ -1405,7 +1506,7 @@ export const galleryData = [
     "sortOrder": 40,
 
     "themes": {
-      "tanks": 17
+      "guns-fire-machines-color": 13
     },
 
     contentSource: "ai"
@@ -1439,7 +1540,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 41,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-color": 18
+    }
   },
   {
     "id": "i-F9HpvdL",
@@ -1470,7 +1574,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 42,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-machine-machines-color": 19,
+      "guns-fire-machines-color": 14,
+      "wings-overhead-machines-color": 3
+    }
   },
   {
     "id": "i-8KVCjVK",
@@ -1501,7 +1610,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 43,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "wings-overhead-machines-color": 4
+    }
   },
   {
     "id": "i-M7RwTB4",
@@ -1534,7 +1646,8 @@ export const galleryData = [
     "sortOrder": 44,
 
     "themes": {
-      "tanks": 4
+      "guns-fire-machines-color": 15,
+      "wings-overhead-machines-color": 5
     },
 
     contentSource: "ai"
@@ -1570,7 +1683,9 @@ export const galleryData = [
     "sortOrder": 45,
 
     "themes": {
-      "tanks": 18
+      "tanks": 16,
+      "crew-machine-machines-color": 20,
+      "guns-fire-machines-color": 16
     },
 
     contentSource: "ai"
@@ -1604,7 +1719,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 46,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 19,
+      "crew-machine-machines-color": 21
+    }
   },
   {
     "id": "i-59zQzXC",
@@ -1635,7 +1754,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 47,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 20,
+      "crew-machine-machines-color": 22
+    }
   },
   {
     "id": "i-Dd5XSHd",
@@ -1666,7 +1789,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 48,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 21,
+      "crew-machine-machines-color": 23
+    }
   },
   {
     "id": "i-vZNLBNp",
@@ -1695,7 +1822,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 49,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 22
+    }
   },
   {
     "id": "i-rhM88g4",
@@ -1724,7 +1854,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 50,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 23,
+      "crew-machine-machines-color": 24,
+      "guns-fire-machines-color": 17
+    }
   },
   {
     "id": "i-GwTMZZK",
@@ -1753,6 +1888,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 51,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "from-the-sea-machines-color": 24,
+      "crew-machine-machines-color": 25
+    }
   }
 ];

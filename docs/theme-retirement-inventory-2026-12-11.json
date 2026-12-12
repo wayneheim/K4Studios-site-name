@@ -1,0 +1,658 @@
+[
+  {
+    "gallery": "Western Narratives B/W",
+    "name": "NA Narrative B/W Images",
+    "slug": "na-narrative-b-w-images",
+    "recordedCount": 15,
+    "publicCount": 15,
+    "action": "Keep stable slug; rename to Native Americans; refresh membership (22) and description",
+    "needsApproval": false,
+    "overlaps": [
+      {
+        "name": "Native Americans",
+        "common": 11
+      },
+      {
+        "name": "Flashpoint",
+        "common": 5
+      },
+      {
+        "name": "The Long Trail",
+        "common": 5
+      }
+    ],
+    "removedIds": [
+      "i-nZbDC9C",
+      "i-stm5tCK",
+      "i-7vSccct",
+      "i-tMGHpqv",
+      "i-8NsWqJQ",
+      "i-m3DqTjX",
+      "i-tfZTHXq",
+      "i-6vszqTK",
+      "i-FJWqP6b",
+      "i-7zpT5Hs",
+      "i-KG7ZwXT",
+      "i-phBP9Mt",
+      "i-5xcvjQJ",
+      "i-rR76nKr",
+      "i-BJWt4zd"
+    ],
+    "approval": "Retained or renamed according to packet"
+  },
+  {
+    "gallery": "Cowboy Portraits Color",
+    "name": "Cowboys & Horses",
+    "slug": "cowboys-and-horses",
+    "recordedCount": 9,
+    "publicCount": 9,
+    "action": "Keep stable slug; refresh membership (31) and description",
+    "needsApproval": false,
+    "overlaps": [
+      {
+        "name": "Cowboys & Horses",
+        "common": 8
+      },
+      {
+        "name": "The Long Watch",
+        "common": 3
+      },
+      {
+        "name": "Lawmen & Outlaws",
+        "common": 1
+      }
+    ],
+    "removedIds": [
+      "i-9Qt4nh7",
+      "i-3vxbnpZ",
+      "i-h6SnLK4",
+      "i-cnqWH7k",
+      "i-F6KMqpf",
+      "i-LWJjbct",
+      "i-PqtMvHt",
+      "i-cmH2bkC",
+      "i-NDnxRkx"
+    ],
+    "approval": "Retained or renamed according to packet"
+  },
+  {
+    "gallery": "Cowboy Portraits Color",
+    "name": "Hardship & Sorrow",
+    "slug": "hardship-sorrow",
+    "recordedCount": 17,
+    "publicCount": 17,
+    "action": "Retire the broad emotional grouping; strongest overlaps: The Old Guard / The Long Watch. No equivalent packet button.",
+    "needsApproval": true,
+    "overlaps": [
+      {
+        "name": "Frontier Women",
+        "common": 6
+      },
+      {
+        "name": "The Old Guard",
+        "common": 4
+      },
+      {
+        "name": "The Long Watch",
+        "common": 4
+      }
+    ],
+    "removedIds": [
+      "i-k4b6c5b",
+      "i-QWcX7JT",
+      "i-NKdPDCg",
+      "i-XR9PZT5",
+      "i-TQw7vC7",
+      "i-DK48RWj",
+      "i-pHhRGL6",
+      "i-fJmGF7N",
+      "i-Q3Qm4f2",
+      "i-Zp9288b",
+      "i-6wMDxdF",
+      "i-Zt47sk7",
+      "i-sLtTp4m",
+      "i-3Gjqpvz",
+      "i-cnqWH7k",
+      "i-qwPBrns",
+      "i-QxFK26w"
+    ],
+    "approval": "Approved by Wayne on 2026-12-11; applied locally"
+  },
+  {
+    "gallery": "Cowboy Portraits Color",
+    "name": "Frontier Women",
+    "slug": "frontier-women",
+    "recordedCount": 40,
+    "publicCount": 40,
+    "action": "Keep stable slug; refresh membership (59) and description",
+    "needsApproval": false,
+    "overlaps": [
+      {
+        "name": "Frontier Women",
+        "common": 28
+      },
+      {
+        "name": "The Long Watch",
+        "common": 11
+      },
+      {
+        "name": "Side by Side",
+        "common": 6
+      }
+    ],
+    "removedIds": [
+      "i-QWcX7JT",
+      "i-6Ffpw9t",
+      "i-jcLJT4J",
+      "i-NKdPDCg",
+      "i-Mm3jXFH",
+      "i-ZPmj5Wk",
+      "i-vGkvhmq",
+      "i-HHxxcsM",
+      "i-XR9PZT5",
+      "i-8VPQmkW",
+      "i-7K9GG9z",
+      "i-7V4VjNm",
+      "i-TgkwSbh",
+      "i-S5zV9h4",
+      "i-7RWxjz3",
+      "i-grM2LkC",
+      "i-GSPLsk9",
+      "i-Ns6ZkrF",
+      "i-JWGwQ7k",
+      "i-CFT7PJM",
+      "i-9Bpj29K",
+      "i-Q3Qm4f2",
+      "i-N8PLGR4",
+      "i-Zp9288b",
+      "i-KTGLfqc",
+      "i-Nm9DNhq",
+      "i-pcP7hcf",
+      "i-95vTrrv",
+      "i-CmScKnv",
+      "i-cKL7kjn",
+      "i-6wMDxdF",
+      "i-kNXVsdd",
+      "i-9DLx78V",
+      "i-5LnXk2k",
+      "i-zqZPZF6",
+      "i-73WFHzh",
+      "i-qwPBrns",
+      "i-gXvDSdm",
+      "i-w3JBvXs",
+      "i-NDnxRkx"
+    ],
+    "approval": "Retained or renamed according to packet"
+  },
+  {
+    "gallery": "Cowboy Portraits Color",
+    "name": "Law & Outlaws",
+    "slug": "law-outlaws",
+    "recordedCount": 29,
+    "publicCount": 29,
+    "action": "Keep stable slug; rename to Lawmen & Outlaws; refresh membership (21) and description",
+    "needsApproval": false,
+    "overlaps": [
+      {
+        "name": "Lawmen & Outlaws",
+        "common": 10
+      },
+      {
+        "name": "The Old Guard",
+        "common": 10
+      },
+      {
+        "name": "Standing Ground",
+        "common": 10
+      }
+    ],
+    "removedIds": [
+      "i-Dw6Z8ff",
+      "i-b3vCXwR",
+      "i-dwk4K8v",
+      "i-CgCxXGG",
+      "i-3ppJNtd",
+      "i-bFwNMZK",
+      "i-QWT3QZ4",
+      "i-X9h6sdw",
+      "i-5LTzhJ6",
+      "i-spjF4Zd",
+      "i-tWx3N8c",
+      "i-QGCQt7M",
+      "i-n8TX2qS",
+      "i-tVxgfZN",
+      "i-gs6X2P7",
+      "i-LVFgBBN",
+      "i-vcX6WLC",
+      "i-S2sZdJB",
+      "i-WCw4qpB",
+      "i-WD9ZmGH",
+      "i-GBvFP8Q",
+      "i-zH8SD79",
+      "i-xXQ3gDM",
+      "i-xNnJTSK",
+      "i-DGtgJJJ",
+      "i-8Ld2ZHQ",
+      "i-MF3xPCZ",
+      "i-DwVBJb3",
+      "i-7Jzf69b"
+    ],
+    "approval": "Retained or renamed according to packet"
+  },
+  {
+    "gallery": "Cowboy Portraits Color",
+    "name": "Firelight & Shadow",
+    "slug": "firelight-shadow",
+    "recordedCount": 18,
+    "publicCount": 18,
+    "action": "Retire the lighting grouping; Coffee & Smoke covers the quiet pause, while sitters also appear in the portrait-specific groups. No one-to-one replacement.",
+    "needsApproval": true,
+    "overlaps": [
+      {
+        "name": "Frontier Women",
+        "common": 7
+      },
+      {
+        "name": "The Long Watch",
+        "common": 5
+      },
+      {
+        "name": "The Old Guard",
+        "common": 3
+      }
+    ],
+    "removedIds": [
+      "i-3ppJNtd",
+      "i-XR9PZT5",
+      "i-bFwNMZK",
+      "i-TQw7vC7",
+      "i-S5zV9h4",
+      "i-PDVZhtZ",
+      "i-Ns6ZkrF",
+      "i-Nm9DNhq",
+      "i-pcP7hcf",
+      "i-95vTrrv",
+      "i-6wMDxdF",
+      "i-zqZPZF6",
+      "i-pZDmzdq",
+      "i-qwPBrns",
+      "i-Lk79jNj",
+      "i-QxFK26w",
+      "i-D5kv9Q6",
+      "i-pXs6Fhx"
+    ],
+    "approval": "Approved by Wayne on 2026-12-11; applied locally"
+  },
+  {
+    "gallery": "Cowboy Portraits Color",
+    "name": "Sketches of Legends",
+    "slug": "sketches-of-legends",
+    "recordedCount": 103,
+    "publicCount": 103,
+    "action": "Retire this broad character-study grouping; the packet splits portraits by subject and stance, especially Standing Ground / The Old Guard.",
+    "needsApproval": true,
+    "overlaps": [
+      {
+        "name": "The Long Watch",
+        "common": 24
+      },
+      {
+        "name": "The Old Guard",
+        "common": 23
+      },
+      {
+        "name": "Standing Ground",
+        "common": 23
+      }
+    ],
+    "removedIds": [
+      "i-ncFcHDM",
+      "i-k4b6c5b",
+      "i-3SxncXS",
+      "i-QWcX7JT",
+      "i-6xn5rMd",
+      "i-MvZxkQh",
+      "i-6Ffpw9t",
+      "i-jcLJT4J",
+      "i-Dw6Z8ff",
+      "i-8BbMZjs",
+      "i-T6bD4w7",
+      "i-b3vCXwR",
+      "i-Mm3jXFH",
+      "i-8zFZ3jn",
+      "i-vGkvhmq",
+      "i-Dthbn8K",
+      "i-8cXqSjj",
+      "i-D3HdMmb",
+      "i-dwk4K8v",
+      "i-J8Tr628",
+      "i-HHxxcsM",
+      "i-NBsQ59h",
+      "i-CgCxXGG",
+      "i-TtXPkVK",
+      "i-TVSQHzg",
+      "i-XR9PZT5",
+      "i-bFwNMZK",
+      "i-5BtMrfM",
+      "i-8VPQmkW",
+      "i-QWT3QZ4",
+      "i-sDLXtRZ",
+      "i-X9h6sdw",
+      "i-5LTzhJ6",
+      "i-7K9GG9z",
+      "i-bxsRc6q",
+      "i-d9znSwP",
+      "i-spjF4Zd",
+      "i-tWx3N8c",
+      "i-7mLbVvP",
+      "i-n8TX2qS",
+      "i-BtCH5S3",
+      "i-SBjhvGf",
+      "i-WzTZ6Jv",
+      "i-9q5B7FX",
+      "i-7RWxjz3",
+      "i-grM2LkC",
+      "i-GSPLsk9",
+      "i-MB2KXB3",
+      "i-5T9mQqT",
+      "i-gs6X2P7",
+      "i-76Fjxvs",
+      "i-RMTbDRs",
+      "i-PDVZhtZ",
+      "i-Ns6ZkrF",
+      "i-nXdBwJF",
+      "i-npgMCML",
+      "i-LVFgBBN",
+      "i-JWGwQ7k",
+      "i-CFT7PJM",
+      "i-DK48RWj",
+      "i-pHhRGL6",
+      "i-sVrtDx8",
+      "i-HhKWdh6",
+      "i-fJmGF7N",
+      "i-9Bpj29K",
+      "i-Q3Qm4f2",
+      "i-rTwWXgw",
+      "i-rdf8JpZ",
+      "i-kjWmdVL",
+      "i-7dQdHmC",
+      "i-Zp9288b",
+      "i-Vd5VW3L",
+      "i-qCNGgfg",
+      "i-KTGLfqc",
+      "i-vcX6WLC",
+      "i-Nm9DNhq",
+      "i-pcP7hcf",
+      "i-8pp9T7x",
+      "i-vc6XQPf",
+      "i-cKL7kjn",
+      "i-tKZ2wgt",
+      "i-6wMDxdF",
+      "i-Zt47sk7",
+      "i-KXLmcXW",
+      "i-sLtTp4m",
+      "i-73WFHzh",
+      "i-WvWvS7x",
+      "i-pZDmzdq",
+      "i-3Gjqpvz",
+      "i-F6KMqpf",
+      "i-c4xWGxj",
+      "i-qwPBrns",
+      "i-xMk6ZJ9",
+      "i-WD9ZmGH",
+      "i-GBvFP8Q",
+      "i-w3JBvXs",
+      "i-zH8SD79",
+      "i-xXQ3gDM",
+      "i-xNnJTSK",
+      "i-DGtgJJJ",
+      "i-MF3xPCZ",
+      "i-NDnxRkx",
+      "i-7Jzf69b"
+    ],
+    "approval": "Approved by Wayne on 2026-12-11; applied locally"
+  },
+  {
+    "gallery": "Cowboy Portraits Color",
+    "name": "Whispering & Reflection",
+    "slug": "whispering-reflection",
+    "recordedCount": 50,
+    "publicCount": 50,
+    "action": "Retire the broad contemplative grouping; The Long Watch covers waiting and watching. Membership is the packet selection, not an automatic transfer.",
+    "needsApproval": true,
+    "overlaps": [
+      {
+        "name": "Frontier Women",
+        "common": 16
+      },
+      {
+        "name": "The Long Watch",
+        "common": 16
+      },
+      {
+        "name": "The Old Guard",
+        "common": 11
+      }
+    ],
+    "removedIds": [
+      "i-k4b6c5b",
+      "i-3SxncXS",
+      "i-QWcX7JT",
+      "i-6xn5rMd",
+      "i-jcLJT4J",
+      "i-Dw6Z8ff",
+      "i-8BbMZjs",
+      "i-b3vCXwR",
+      "i-NKdPDCg",
+      "i-Mm3jXFH",
+      "i-vGkvhmq",
+      "i-CgCxXGG",
+      "i-TVSQHzg",
+      "i-XR9PZT5",
+      "i-5BtMrfM",
+      "i-8VPQmkW",
+      "i-7K9GG9z",
+      "i-7V4VjNm",
+      "i-7Kwv8vc",
+      "i-QGCQt7M",
+      "i-TQw7vC7",
+      "i-grM2LkC",
+      "i-5T9mQqT",
+      "i-CFT7PJM",
+      "i-DK48RWj",
+      "i-pHhRGL6",
+      "i-sVrtDx8",
+      "i-HhKWdh6",
+      "i-fJmGF7N",
+      "i-Q3Qm4f2",
+      "i-KTGLfqc",
+      "i-Nm9DNhq",
+      "i-pcP7hcf",
+      "i-rdJ6CV7",
+      "i-95vTrrv",
+      "i-6wMDxdF",
+      "i-sLtTp4m",
+      "i-zqZPZF6",
+      "i-73WFHzh",
+      "i-3Gjqpvz",
+      "i-S2sZdJB",
+      "i-c4xWGxj",
+      "i-qwPBrns",
+      "i-Lk79jNj",
+      "i-QxFK26w",
+      "i-sBDTm7k",
+      "i-xNnJTSK",
+      "i-DGtgJJJ",
+      "i-rMkQnM6",
+      "i-7Jzf69b"
+    ],
+    "approval": "Approved by Wayne on 2026-12-11; applied locally"
+  },
+  {
+    "gallery": "Cowboy Portraits Color",
+    "name": "Aces, Smoke & Whiskey",
+    "slug": "aces-smoke-whiskey",
+    "recordedCount": 18,
+    "publicCount": 18,
+    "action": "Retire the old saloon grouping; Coffee & Smoke and Smiles & Tales follow the actual portrait clusters. No automatic membership transfer.",
+    "needsApproval": true,
+    "overlaps": [
+      {
+        "name": "Lawmen & Outlaws",
+        "common": 6
+      },
+      {
+        "name": "The Old Guard",
+        "common": 6
+      },
+      {
+        "name": "Coffee & Smoke",
+        "common": 5
+      }
+    ],
+    "removedIds": [
+      "i-Dw6Z8ff",
+      "i-b3vCXwR",
+      "i-8zFZ3jn",
+      "i-3ppJNtd",
+      "i-bFwNMZK",
+      "i-bxsRc6q",
+      "i-PDVZhtZ",
+      "i-LVFgBBN",
+      "i-rdJ6CV7",
+      "i-pZDmzdq",
+      "i-QxFK26w",
+      "i-sBDTm7k",
+      "i-mJQCXmh",
+      "i-D5kv9Q6",
+      "i-pXs6Fhx",
+      "i-8Ld2ZHQ",
+      "i-DwVBJb3",
+      "i-7Jzf69b"
+    ],
+    "approval": "Approved by Wayne on 2026-12-11; applied locally"
+  },
+  {
+    "gallery": "Cowboy Portraits Color",
+    "name": "Love & Goodbye",
+    "slug": "love-goodbye",
+    "recordedCount": 14,
+    "publicCount": 14,
+    "action": "Retire this emotional grouping; Side by Side provides the packet’s paired-portrait door. No exact equivalent.",
+    "needsApproval": true,
+    "overlaps": [
+      {
+        "name": "Frontier Women",
+        "common": 8
+      },
+      {
+        "name": "The Long Watch",
+        "common": 8
+      },
+      {
+        "name": "The Young Ones",
+        "common": 2
+      }
+    ],
+    "removedIds": [
+      "i-jcLJT4J",
+      "i-NKdPDCg",
+      "i-Mm3jXFH",
+      "i-vGkvhmq",
+      "i-8VPQmkW",
+      "i-KTGLfqc",
+      "i-pcP7hcf",
+      "i-6wMDxdF",
+      "i-5LnXk2k",
+      "i-3Gjqpvz",
+      "i-qwPBrns",
+      "i-w3JBvXs",
+      "i-NDnxRkx",
+      "i-7Jzf69b"
+    ],
+    "approval": "Approved by Wayne on 2026-12-11; applied locally"
+  },
+  {
+    "gallery": "Cowboy Portraits Color",
+    "name": "The Chase",
+    "slug": "the-chase",
+    "recordedCount": 1,
+    "publicCount": 1,
+    "action": "Retire: one assigned public portrait cannot support a pursuit button. The frame remains in the gallery and in Cowboys & Horses.",
+    "needsApproval": true,
+    "overlaps": [
+      {
+        "name": "Cowboys & Horses",
+        "common": 1
+      }
+    ],
+    "removedIds": [
+      "i-LWJjbct"
+    ],
+    "approval": "Approved by Wayne on 2026-12-11; applied locally"
+  },
+  {
+    "gallery": "Cowboy Portraits B/W",
+    "name": "Cowboys & Horses B/W",
+    "slug": "cowboys-horses-b-w",
+    "recordedCount": 1,
+    "publicCount": 1,
+    "action": "Retire: only one currently tagged public portrait; packet identifies only two horse subjects in all 104. Replace row with six portrait themes.",
+    "needsApproval": true,
+    "overlaps": [
+      {
+        "name": "The Long Watch",
+        "common": 1
+      }
+    ],
+    "removedIds": [
+      "i-D2fQjDQ"
+    ],
+    "approval": "Approved by Wayne on 2026-12-11; applied locally"
+  },
+  {
+    "gallery": "WWII Machines (Men & Machines) Color",
+    "name": "Tanks",
+    "slug": "tanks",
+    "recordedCount": 19,
+    "publicCount": 19,
+    "action": "Keep stable slug; rename to Tanks & Armor; refresh membership (17) and description",
+    "needsApproval": false,
+    "overlaps": [
+      {
+        "name": "Tanks & Armor",
+        "common": 17
+      },
+      {
+        "name": "Guns & Fire",
+        "common": 14
+      },
+      {
+        "name": "Crew & Machine",
+        "common": 9
+      }
+    ],
+    "removedIds": [
+      "i-rBtrrtx",
+      "i-wRxHNc4",
+      "i-LMvspP9",
+      "i-7r4cQqR",
+      "i-snvP87s",
+      "i-Cwv4Sf2",
+      "i-GXrCDJh",
+      "i-Z6f9LZn",
+      "i-CzvL3Mk",
+      "i-kX8Wksp",
+      "i-pd3hvNk",
+      "i-ttDPKwH",
+      "i-TGwqTRB",
+      "i-S4sbv3n",
+      "i-65Xkcpk",
+      "i-jGXWq3f",
+      "i-FMDBqqF",
+      "i-M7RwTB4",
+      "i-FDHCvzp"
+    ],
+    "approval": "Retained or renamed according to packet"
+  }
+]

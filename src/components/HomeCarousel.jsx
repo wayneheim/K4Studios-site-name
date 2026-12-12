@@ -9,7 +9,8 @@
  * 3. #418 React hydration errors (client:only="react" in Astro)
  * 
  * Selection strategy:
- * - Western images occupy every odd-numbered position, starting with the hero
+ * - Open with random Western, fixed Lenore, random Western
+ * - Resume other/Western alternation from position four
  * - Alternate with three different collection pools for variety
  * - Use session storage to avoid showing same images on navigation
  */
@@ -92,10 +93,10 @@ function getImageAltText(image) {
 }
 
 // Select carousel slides from pools with variety
-// Three Western/other pairs keep odd positions Western, including across the loop.
-function selectSlides(pools) {
+// Keep the Western/other pairs; position two is an explicit opening override.
+function selectSlides(pools, openingOverride) {
   const slides = [];
-  const usedIds = new Set();
+  const usedIds = new Set(openingOverride?.id ? [openingOverride.id] : []);
   
   // Get recently used IDs from session storage to avoid repetition
   let recentlyUsed = [];
@@ -130,7 +131,12 @@ function selectSlides(pools) {
   for (const poolName of allPoolNames) {
     const other = pickFromPool(pools[poolName]);
     if (!other) continue;
-    const western = pickFromPool(pools.westernCowboy);
+    // The opening trio is specifically cowboy work; Native American guest
+    // frames remain eligible for the later Western rotation.
+    const westernPool = slides.length < 3
+      ? pools.westernCowboy?.filter(image => image.subject !== 'native')
+      : pools.westernCowboy;
+    const western = pickFromPool(westernPool);
     if (!western) break;
 
     // Add complete pairs so a sparse pool cannot shift the alternating order.
@@ -148,6 +154,16 @@ function selectSlides(pools) {
     if (slides.length === 6) break;
   }
   
+  // The fixed opening image bypasses recent-history filtering and cannot also
+  // be selected for either random Western slot. Later pairs retain their order.
+  if (openingOverride?.id && slides.length >= 2) {
+    slides[1] = {
+      ...openingOverride,
+      loading: 'lazy',
+      className: 'k4-home-carousel-img k4-home-carousel-img--2',
+    };
+  }
+
   // Save used IDs to session storage for next page load variety
   try {
     const newRecent = slides.map(s => s.id).slice(0, 12);
@@ -169,7 +185,7 @@ export default function HomeCarousel() {
     fetch('/carouselPools.json')
       .then(res => res.json())
       .then(data => {
-        const selected = selectSlides(data.pools);
+        const selected = selectSlides(data.pools, data.openingOverride);
         setSlides(selected);
         
         // Mark as ready for duplication (infinite scroll effect)

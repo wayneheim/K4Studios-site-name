@@ -53,7 +53,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-8zkKqtg/0/LvKdNSzC46cXdHqLnzwn5gGmR3FXMJdhnWRQrNBTV/L/12x18_O1H0006-Edit-2-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-8zkKqtg/0/LrsP2CGWPpdRwGbGNVSGcHp5ZCCK9LFPzBrVpVfcX/S/12x18_O1H0006-Edit-2-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-town-roaring-20s-portraits-color": 0,
+      "the-gentlemen-roaring-20s-portraits-color": 0
+    }
   },
   {
     "id": "i-WSh3Nqv",
@@ -85,7 +89,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-WSh3Nqv/0/KsQL3xf7PnbhnvJFTQ8wZVGbpV354hCpBprTkZ6XP/L/_DSF3071-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-WSh3Nqv/0/MHs2sGLV76Db4TRMFngqtzQBzFjzrVbj4dSkM4zcS/S/_DSF3071-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-order-roaring-20s-portraits-color": 0,
+      "porch-town-roaring-20s-portraits-color": 1
+    }
   },
   {
     "id": "i-KMhKvRb",
@@ -117,7 +125,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-KMhKvRb/0/Kg4nZqSFsvsjC3sNtCWJzndvXV72wDjVbwxkT7F7F/L/_DSF2686-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-KMhKvRb/0/NhS5XW6jGjtF86ZsDHSKp62j7z7pNrMQJwbCFbvzj/S/_DSF2686-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-order-roaring-20s-portraits-color": 1
+    }
   },
   {
     "id": "i-k9qB2jV",
@@ -149,7 +160,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-k9qB2jV/0/KR2CKB59VjncLLfJ5MfBnbdQzDvZWjHJDM56J9p22/L/_DSF3141-Edit-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-k9qB2jV/0/NLkN474cvKLZ7fWDXmdjSxxrJcDbsbTWjWRCHBJKV/S/_DSF3141-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-order-roaring-20s-portraits-color": 2,
+      "deals-in-shadow-roaring-20s-portraits-color": 0,
+      "the-gentlemen-roaring-20s-portraits-color": 1
+    }
   },
   {
     "id": "i-VqxgW5k",
@@ -181,7 +197,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-VqxgW5k/0/L6Z4nM23FHw2LDS3T8Z2VJ8GRwHf375VfVpK6FVHn/M/_DSF2500-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-VqxgW5k/0/KLm5WZX6m3f7HKtjkVzQ9gwSTMqF8DJXqgwKr23Nt/S/_DSF2500-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-town-roaring-20s-portraits-color": 2,
+      "the-gentlemen-roaring-20s-portraits-color": 2
+    }
   },
   {
     "id": "i-NVz5zk2",
@@ -213,7 +233,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-NVz5zk2/0/MhxrVjBbvB2SWTmWqVg4ksM2fGvKhpRGWJnCMMXLc/L/_DSF3125-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-NVz5zk2/0/KkLdww8vtFF7M5HkgdS9GvqnnJWWF72MKVcVHjj99/S/_DSF3125-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "deals-in-shadow-roaring-20s-portraits-color": 1,
+      "the-gentlemen-roaring-20s-portraits-color": 3
+    }
   },
   {
     "id": "i-9cZHdvB",
@@ -244,7 +268,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-9cZHdvB/0/NL7zBwzqvL9VfBJ5mmZDdcvqVqPFLD5Sfnmf2HPHr/L/_O1H0037-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-9cZHdvB/0/LcBwdzdM277wDMnSTsG3QPnK7sDMG7frLLwdKzwsn/S/_O1H0037-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-order-roaring-20s-portraits-color": 3,
+      "porch-town-roaring-20s-portraits-color": 3,
+      "deals-in-shadow-roaring-20s-portraits-color": 2
+    }
   },
   {
     "id": "i-zrVCpMP",
@@ -275,7 +304,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-zrVCpMP/0/KtCvwNk89mhHJTv9P9TzTFkVFWM3frhgmvPX6k86J/L/_DSF2514-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-zrVCpMP/0/LT9bLcXVwfHNV2pp5DCV2hZHbMGndZqQwTZbQw2bw/S/_DSF2514-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-town-roaring-20s-portraits-color": 4,
+      "the-gentlemen-roaring-20s-portraits-color": 4
+    }
   },
   {
     "id": "i-rxnpqCQ",
@@ -305,7 +338,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-rxnpqCQ/0/KmrVkrxd2H8wqFdbGVJNXdJ973dTJ83HW8PDHGNRT/L/_DSF2516-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-rxnpqCQ/0/LQnMDSCNP7drG774TNDrqbKg8q4XpTKKrSmXkGq7x/S/_DSF2516-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "deals-in-shadow-roaring-20s-portraits-color": 3,
+      "the-gentlemen-roaring-20s-portraits-color": 5
+    }
   },
   {
     "id": "i-qgJkNtv",
@@ -337,7 +374,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-qgJkNtv/0/LNxNp4kL9mbjKjS3HBsn7bT3HXTtDRmpNwMHmGzNX/L/_DSF2591-Enhanced-NR-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-qgJkNtv/0/NdQcg9MM4NckH8LR9kXzGnFnkzfSpSccpw6L435cC/S/_DSF2591-Enhanced-NR-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-order-roaring-20s-portraits-color": 4
+    }
   },
   {
     "id": "i-6NPsMpH",
@@ -369,7 +409,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-6NPsMpH/0/L6sqH2nMk9f72bM5NZ3pvTR2hsdrbXfDk8CmvqhcS/L/_DSF2766-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-6NPsMpH/0/K93gSFgJv6tZJXtJRf4W8qxwKTp4KrNjmnLqgND9n/S/_DSF2766-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-town-roaring-20s-portraits-color": 5
+    }
   },
   {
     "id": "i-5CcF5N4",
@@ -400,7 +443,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-5CcF5N4/0/LsxgZrCNSJtccRQG7G3zps749TM5hFpFMwKndq5QP/L/_O1H0938-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-5CcF5N4/0/NGfn7hmhwhgQ6H9NTjrmWG5bjvgNBPf5WH2sgZh5r/S/_O1H0938-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-order-roaring-20s-portraits-color": 5,
+      "porch-town-roaring-20s-portraits-color": 6
+    }
   },
   {
     "id": "i-mMXRvh4",
@@ -432,7 +479,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-mMXRvh4/8/Mh8xg95Thm8dpGggXTHfvDPFkwdmMWWn5VxSXgg47/M/_O1H0073-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-mMXRvh4/8/KXpdn3t4t878rdVfwj3TdjwXzknNDfLsNkm64zmsp/S/_O1H0073-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-order-roaring-20s-portraits-color": 6,
+      "porch-town-roaring-20s-portraits-color": 7,
+      "deals-in-shadow-roaring-20s-portraits-color": 4
+    }
   },
   {
     "id": "i-k2W3gQV",
@@ -463,7 +515,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-k2W3gQV/10/MNn3J9zDs6GtqQdxmLJQ3Hm7VdFcSqLTW92S3QzBB/L/_DSF2597-Enhanced-NR-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-k2W3gQV/10/MsccQZ565tjw9Vrv9g68SmRQJLvMhtLMNbFF9V6N6/S/_DSF2597-Enhanced-NR-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-order-roaring-20s-portraits-color": 7
+    }
   },
   {
     "id": "i-m7STjq2",
@@ -495,7 +550,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-m7STjq2/9/K6cn4cxPRdnFWNK5GdxZnTPGGBF6RFmCgGZz2Mzqw/L/_DSF2612-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-m7STjq2/9/NWv8qFW7bPDhQ3rvMVrnbNkjGFsFkPSvcQ97gdHX8/S/_DSF2612-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-order-roaring-20s-portraits-color": 8
+    }
   },
   {
     "id": "i-K6mDKMn",
@@ -526,7 +584,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-K6mDKMn/9/L394thszznqR8gKkp39h4r3RbhSQ4BwwFrRqNzX6q/L/_O1H0307-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-K6mDKMn/9/MtgJ4KXQMhgbCfsdDBRdHhhr5frbfbZCVwV56spsB/S/_O1H0307-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "deals-in-shadow-roaring-20s-portraits-color": 5,
+      "the-gentlemen-roaring-20s-portraits-color": 6
+    }
   },
   {
     "id": "i-QBKhZS2",
@@ -558,7 +620,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-QBKhZS2/3/MCNsQ76N6Rmg59VQR4fBjjLZ6C6FwfKCGWZMLFvpX/L/_DSF3076-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-QBKhZS2/3/KzwQZPjJkjkJqc3nwjPJWXF8hwsgjZNCLv9M2LLHM/S/_DSF3076-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-town-roaring-20s-portraits-color": 8,
+      "deals-in-shadow-roaring-20s-portraits-color": 6,
+      "the-gentlemen-roaring-20s-portraits-color": 7
+    }
   },
   {
     "id": "i-pqpdH2v",
@@ -590,7 +657,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-pqpdH2v/8/MX5pFZLMTP4ZgjtB9QBLk9M6T9SgLhhjBpTszm4s5/M/_DSF3175-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-pqpdH2v/8/MTQkpSLddLPwzHtVHqN2Zrh5kckjw8Vhjrf7vvcRX/S/_DSF3175-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-order-roaring-20s-portraits-color": 9,
+      "deals-in-shadow-roaring-20s-portraits-color": 7,
+      "the-gentlemen-roaring-20s-portraits-color": 8
+    }
   },
   {
     "id": "i-5bqK2s3",
@@ -621,7 +693,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-5bqK2s3/9/LX35st77RvR7j4BhxWShmNSM9tQZKvTSjLbK2L6GS/L/_DSF3362-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-5bqK2s3/9/LRSdnQqrW7bgn5bWdBvTCcT3rHmZgHg6GXVJrnXXg/S/_DSF3362-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "porch-town-roaring-20s-portraits-color": 9
+    }
   },
   {
     "id": "i-9mDvxMc",
@@ -652,7 +727,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-9mDvxMc/9/KZ8XbtJRbm9KKjbLqcMTSVJfjKbnXt2Fhp3tNG3TM/L/_O1H0933-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Roaring-20s/i-9mDvxMc/9/LpX4MPkNS2MQbKsFqLcNttjqvLmD45f6xcpmVMwwL/S/_O1H0933-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-order-roaring-20s-portraits-color": 10,
+      "porch-town-roaring-20s-portraits-color": 10
+    }
   },
   {
     "id": "i-PXj364M",
@@ -683,6 +762,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-PXj364M/2/NN7Lv5Hv2jQ72Fmk5c26mVq4WRzdHr7D26392s3Wv/M/_DSF2781-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-PXj364M/2/Mb2CQ6jQQzKLdQH79w64VjndqrLVKmhZLhHMnmstc/S/_DSF2781-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "law-order-roaring-20s-portraits-color": 11,
+      "deals-in-shadow-roaring-20s-portraits-color": 8,
+      "the-gentlemen-roaring-20s-portraits-color": 9
+    }
   }
 ];

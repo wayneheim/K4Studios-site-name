@@ -1,0 +1,1089 @@
+{
+  "publication": {
+    "id": "6b1c997fc75cc5e34c95691e",
+    "url": "https://www.k4studios.com",
+    "publishedAt": "2026-12-12T00:50:17.450Z",
+    "previousDeployId": "6b1c80afb5cefcb0a451736a",
+    "pages": [
+      "/",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+      "/The-Armature-Beneath-the-Legends"
+    ],
+    "allOtherPublishedPagesPreserved": true,
+    "functionCount": 29,
+    "newNetlifyFunctions": 0,
+    "newSchedules": 0,
+    "analyticsWorkerVersion": "f49cd11e-eec2-40d3-b46d-f5e418942fdf",
+    "buildSeconds": 166.3347728
+  },
+  "worker": {
+    "worker": "k4-analytics",
+    "versionId": "f49cd11e-eec2-40d3-b46d-f5e418942fdf",
+    "uploaded": true,
+    "deployed": true,
+    "verifiedAt": "2026-12-12T00:47:30.968Z",
+    "config": "cloudflare-worker/wrangler.analytics.toml",
+    "savedOAuthUsed": true,
+    "inheritedTokenClearedForProcessOnly": true,
+    "newRoutes": 0,
+    "newSchedules": 0
+  },
+  "workerRoute": {
+    "url": "https://edge.k4studios.com/__k4stats-v3",
+    "status": 401,
+    "cacheControl": "no-store",
+    "armaturePanelVisibleWithoutAuth": null
+  },
+  "preview": {
+    "origin": "https://6b1c997fc75cc5e34c95691e--k4studios.netlify.app",
+    "passed": true,
+    "results": [
+      {
+        "path": "/",
+        "width": 1440,
+        "status": 200,
+        "appearance": {
+          "compact": false
+        },
+        "captured": [
+          {
+            "event": "armature_widget_click",
+            "target": "/The-Armature-Beneath-the-Legends",
+            "source": "armature_widget_home_image_v1",
+            "page": "/",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_widget_click",
+            "target": "/The-Armature-Beneath-the-Legends",
+            "source": "armature_widget_home_cta_v1",
+            "page": "/",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_widget_press_click",
+            "target": "https://aotw.com/2026/02/painterly-photography/",
+            "source": "armature_widget_home_aotw_v1",
+            "page": "/",
+            "contentType": "text/plain;charset=UTF-8"
+          }
+        ],
+        "interceptedAnalyticsRequests": 4,
+        "browserErrors": []
+      },
+      {
+        "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+        "width": 1440,
+        "status": 200,
+        "appearance": {
+          "compact": true
+        },
+        "captured": [
+          {
+            "event": "armature_widget_click",
+            "target": "/The-Armature-Beneath-the-Legends",
+            "source": "armature_widget_wild_west_image_v1",
+            "page": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_widget_click",
+            "target": "/The-Armature-Beneath-the-Legends",
+            "source": "armature_widget_wild_west_cta_v1",
+            "page": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_widget_press_click",
+            "target": "https://aotw.com/2026/02/painterly-photography/",
+            "source": "armature_widget_wild_west_aotw_v1",
+            "page": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+            "contentType": "text/plain;charset=UTF-8"
+          }
+        ],
+        "interceptedAnalyticsRequests": 5,
+        "browserErrors": []
+      },
+      {
+        "path": "/The-Armature-Beneath-the-Legends",
+        "width": 1440,
+        "status": 200,
+        "appearance": {
+          "border": "rgb(122, 102, 94)",
+          "headerRule": "rgb(122, 102, 94)",
+          "shadow": "rgba(122, 102, 94, 0.12) 0px 6px 18px 0px",
+          "radius": "24px"
+        },
+        "captured": [
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_hero_image_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_hero_article_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/issue/winter-2027/",
+            "source": "armature_page_hero_issue_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_finale_cta_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_finale_cover_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-9BhX2Lj",
+            "source": "armature_page_artwork_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Other/Narrative-Vacuum",
+            "source": "armature_page_conversation_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Other/Bio",
+            "source": "armature_page_keep_going_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Narrative-Western-Art",
+            "source": "armature_page_doorway_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          }
+        ],
+        "interceptedAnalyticsRequests": 12,
+        "browserErrors": []
+      },
+      {
+        "path": "/",
+        "width": 390,
+        "status": 200,
+        "appearance": {
+          "compact": false
+        },
+        "captured": [
+          {
+            "event": "armature_widget_click",
+            "target": "/The-Armature-Beneath-the-Legends",
+            "source": "armature_widget_home_image_v1",
+            "page": "/",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_widget_click",
+            "target": "/The-Armature-Beneath-the-Legends",
+            "source": "armature_widget_home_cta_v1",
+            "page": "/",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_widget_press_click",
+            "target": "https://aotw.com/2026/02/painterly-photography/",
+            "source": "armature_widget_home_aotw_v1",
+            "page": "/",
+            "contentType": "text/plain;charset=UTF-8"
+          }
+        ],
+        "interceptedAnalyticsRequests": 4,
+        "browserErrors": []
+      },
+      {
+        "path": "/The-Armature-Beneath-the-Legends",
+        "width": 390,
+        "status": 200,
+        "appearance": {
+          "border": "rgb(122, 102, 94)",
+          "headerRule": "rgb(122, 102, 94)",
+          "shadow": "rgba(122, 102, 94, 0.12) 0px 6px 18px 0px",
+          "radius": "24px"
+        },
+        "captured": [
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_hero_image_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_hero_article_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/issue/winter-2027/",
+            "source": "armature_page_hero_issue_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_finale_cta_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_finale_cover_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-9BhX2Lj",
+            "source": "armature_page_artwork_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Other/Narrative-Vacuum",
+            "source": "armature_page_conversation_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Other/Bio",
+            "source": "armature_page_keep_going_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Narrative-Western-Art",
+            "source": "armature_page_doorway_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          }
+        ],
+        "interceptedAnalyticsRequests": 12,
+        "browserErrors": []
+      }
+    ],
+    "allTestAnalyticsIntercepted": true,
+    "productionAnalyticsTestWrites": 0,
+    "adminStatus": 200,
+    "existingCartStatus": 410
+  },
+  "live": {
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "results": [
+      {
+        "path": "/",
+        "width": 1440,
+        "status": 200,
+        "appearance": {
+          "compact": false
+        },
+        "captured": [
+          {
+            "event": "armature_widget_click",
+            "target": "/The-Armature-Beneath-the-Legends",
+            "source": "armature_widget_home_image_v1",
+            "page": "/",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_widget_click",
+            "target": "/The-Armature-Beneath-the-Legends",
+            "source": "armature_widget_home_cta_v1",
+            "page": "/",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_widget_press_click",
+            "target": "https://aotw.com/2026/02/painterly-photography/",
+            "source": "armature_widget_home_aotw_v1",
+            "page": "/",
+            "contentType": "text/plain;charset=UTF-8"
+          }
+        ],
+        "interceptedAnalyticsRequests": 4,
+        "browserErrors": []
+      },
+      {
+        "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+        "width": 1440,
+        "status": 200,
+        "appearance": {
+          "compact": true
+        },
+        "captured": [
+          {
+            "event": "armature_widget_click",
+            "target": "/The-Armature-Beneath-the-Legends",
+            "source": "armature_widget_wild_west_image_v1",
+            "page": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_widget_click",
+            "target": "/The-Armature-Beneath-the-Legends",
+            "source": "armature_widget_wild_west_cta_v1",
+            "page": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_widget_press_click",
+            "target": "https://aotw.com/2026/02/painterly-photography/",
+            "source": "armature_widget_wild_west_aotw_v1",
+            "page": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+            "contentType": "text/plain;charset=UTF-8"
+          }
+        ],
+        "interceptedAnalyticsRequests": 5,
+        "browserErrors": []
+      },
+      {
+        "path": "/The-Armature-Beneath-the-Legends",
+        "width": 1440,
+        "status": 200,
+        "appearance": {
+          "border": "rgb(122, 102, 94)",
+          "headerRule": "rgb(122, 102, 94)",
+          "shadow": "rgba(122, 102, 94, 0.12) 0px 6px 18px 0px",
+          "radius": "24px"
+        },
+        "captured": [
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_hero_image_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_hero_article_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/issue/winter-2027/",
+            "source": "armature_page_hero_issue_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_finale_cta_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_finale_cover_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-9BhX2Lj",
+            "source": "armature_page_artwork_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Other/Narrative-Vacuum",
+            "source": "armature_page_conversation_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Other/Bio",
+            "source": "armature_page_keep_going_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Narrative-Western-Art",
+            "source": "armature_page_doorway_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          }
+        ],
+        "interceptedAnalyticsRequests": 12,
+        "browserErrors": []
+      },
+      {
+        "path": "/",
+        "width": 390,
+        "status": 200,
+        "appearance": {
+          "compact": false
+        },
+        "captured": [
+          {
+            "event": "armature_widget_click",
+            "target": "/The-Armature-Beneath-the-Legends",
+            "source": "armature_widget_home_image_v1",
+            "page": "/",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_widget_click",
+            "target": "/The-Armature-Beneath-the-Legends",
+            "source": "armature_widget_home_cta_v1",
+            "page": "/",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_widget_press_click",
+            "target": "https://aotw.com/2026/02/painterly-photography/",
+            "source": "armature_widget_home_aotw_v1",
+            "page": "/",
+            "contentType": "text/plain;charset=UTF-8"
+          }
+        ],
+        "interceptedAnalyticsRequests": 4,
+        "browserErrors": []
+      },
+      {
+        "path": "/The-Armature-Beneath-the-Legends",
+        "width": 390,
+        "status": 200,
+        "appearance": {
+          "border": "rgb(122, 102, 94)",
+          "headerRule": "rgb(122, 102, 94)",
+          "shadow": "rgba(122, 102, 94, 0.12) 0px 6px 18px 0px",
+          "radius": "24px"
+        },
+        "captured": [
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_hero_image_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_hero_article_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/issue/winter-2027/",
+            "source": "armature_page_hero_issue_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_finale_cta_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_magazine_click",
+            "target": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+            "source": "armature_page_finale_cover_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-9BhX2Lj",
+            "source": "armature_page_artwork_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Other/Narrative-Vacuum",
+            "source": "armature_page_conversation_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Other/Bio",
+            "source": "armature_page_keep_going_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          },
+          {
+            "event": "armature_internal_click",
+            "target": "/Narrative-Western-Art",
+            "source": "armature_page_doorway_v1",
+            "page": "/The-Armature-Beneath-the-Legends",
+            "contentType": "text/plain;charset=UTF-8"
+          }
+        ],
+        "interceptedAnalyticsRequests": 12,
+        "browserErrors": []
+      }
+    ],
+    "allTestAnalyticsIntercepted": true,
+    "productionAnalyticsTestWrites": 0,
+    "adminStatus": 403,
+    "existingCartStatus": 410
+  },
+  "menu": {
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "reports": [
+      {
+        "width": 1440,
+        "text": "The Armature - M.O. '26",
+        "lines": 1,
+        "visible": "visible",
+        "clipped": false,
+        "browserErrors": []
+      },
+      {
+        "width": 390,
+        "text": "The Armature - M.O. '26",
+        "lines": 1,
+        "visible": "visible",
+        "clipped": false,
+        "browserErrors": []
+      }
+    ],
+    "approvedSentenceRemoved": true
+  },
+  "fileAudit": {
+    "id": "6b1c997fc75cc5e34c95691e",
+    "url": "https://6b1c997fc75cc5e34c95691e--k4studios.netlify.app",
+    "baselineId": "6b1c80afb5cefcb0a451736a",
+    "state": "ready",
+    "functionCount": 29,
+    "existingFunctionNamesRoutesAndRuntimesPreserved": true,
+    "changed": [
+      "/index.html",
+      "/the-armature-beneath-the-legends/index.html",
+      "/galleries/painterly-fine-art-photography/facing-history/wild-west/index.html",
+      "/.netlify/internal/edge-functions/manifest.json"
+    ],
+    "added": [
+      "/_astro/commerce.dzajk75w.js",
+      "/_astro/armaturetracking.c84k8wob.js",
+      "/_astro/analytics.c7yr2sfe.js",
+      "/_astro/zoomoverlay.ddmyyzwr.js",
+      "/_astro/zoneh1text.astro_astro_type_script_index_0_lang.d9ki0lgr.js",
+      "/_astro/videomodalcta.dardwaft.js",
+      "/_astro/themeblock.cxr1qj2f.js",
+      "/_astro/themeblock.bknletuk.js",
+      "/_astro/the-armature-beneath-the-legends.astro_astro_type_script_index_0_lang.chdm5qh0.js",
+      "/_astro/the-armature-beneath-the-legends.blphrdm4.css",
+      "/_astro/storyslider.dmfp-hn-.js",
+      "/_astro/storyslider.c6t0zryl.js",
+      "/_astro/seriesordermodal.dxz0mn07.js",
+      "/_astro/seriesinfopopup.cyhed5rn.js",
+      "/_astro/rebuiltscrollgrid.duugiuow.js",
+      "/_astro/pictureshowbase.cb7tdwgp.js",
+      "/_astro/nativecartpage.bixjulxd.js",
+      "/_astro/likebutton.bikft3qd.js",
+      "/_astro/imagebar2.dnvv3wh1.js",
+      "/_astro/imagebar2.cvvnsier.js",
+      "/_astro/imagebar2.cpyzw0zt.js",
+      "/_astro/hybridbookcarousel.clecbn8c.js",
+      "/_astro/gridoimpopup.astro_astro_type_script_index_0_lang.d9k2_z5q.js",
+      "/_astro/galleryinfo.dwe3neyb.js",
+      "/_astro/gallery-slideshow.d4tooual.js",
+      "/_astro/expeditionordermodal.cyzj6dho.js",
+      "/_astro/expeditionlikebutton.mrtuy4qh.js",
+      "/_astro/engrainedordermodal.xh0qds1e.js",
+      "/_astro/editorialwidget.astro_astro_type_script_index_0_lang.chdm5qh0.js",
+      "/_astro/collectionordermodal.qtzedj7i.js",
+      "/_astro/chaptergallerydirect.cezojyo1.js",
+      "/_astro/chaptergallerybase.cuogrvar.js",
+      "/_astro/chapter-westernnarrativescolor.dfuzf7lw.js",
+      "/_astro/chapter-westernnarrativesbw.dp2zt2ud.js",
+      "/_astro/chapter-wwiiwarcolor.a1we0htj.js",
+      "/_astro/chapter-wwiiwarbw.cjqk6am_.js",
+      "/_astro/chapter-wwiiportraitscolor.deytb88i.js",
+      "/_astro/chapter-wwiiportraitsbw.d_j9eaty.js",
+      "/_astro/chapter-wwiimachinescolor.brrbcekj.js",
+      "/_astro/chapter-wwiimachinesbw.d9-dwtsr.js",
+      "/_astro/chapter-transportation-trains-traditional.dsrtwyph.js",
+      "/_astro/chapter-transportation-trains-color.b1xeqedu.js",
+      "/_astro/chapter-transportation-trains-black-white.dimnabuc.js",
+      "/_astro/chapter-transportation-trains-black-white-traditional.reulsmez.js",
+      "/_astro/chapter-transportation-planes-traditional.bjxmugkw.js",
+      "/_astro/chapter-transportation-military-traditional.b0tfcgn2.js",
+      "/_astro/chapter-transportation-cars.b5r44rbe.js",
+      "/_astro/chapter-transportation-cars-traditional.bmyf82fn.js",
+      "/_astro/chapter-transportation-boats-traditional.ko4roqml.js",
+      "/_astro/chapter-roaring20scolor.b_v3kf5d.js",
+      "/_astro/chapter-roaring20sbw.dccloigx.js",
+      "/_astro/chapter-portraits-reenactors-traditional.bpzqvkza.js",
+      "/_astro/chapter-portraits-color-traditional.cd3vdsjk.js",
+      "/_astro/chapter-portraits-black-white-traditional.7ndk2tts.js",
+      "/_astro/chapter-nativeamericanscolor.dgod5sm3.js",
+      "/_astro/chapter-nativeamericansbw.bu1gruee.js",
+      "/_astro/chapter-nativeamericannarrativescolor.b8nvu-v8.js",
+      "/_astro/chapter-nativeamericannarrativesbw.bpcdycwh.js",
+      "/_astro/chapter-miscportraits.cmtbt7sq.js",
+      "/_astro/chapter-misc-wildlife-traditional.brzyheqn.js",
+      "/_astro/chapter-misc-reenactments-traditional.d2ne3zwe.js",
+      "/_astro/chapter-misc-pets-traditional.bdu8kx8-.js",
+      "/_astro/chapter-landscapes-theme-water.chd21jnv.js",
+      "/_astro/chapter-landscapes-theme-water-traditional.680pcaio.js",
+      "/_astro/chapter-landscapes-theme-sunsets.ctfwa2yr.js",
+      "/_astro/chapter-landscapes-theme-sunsets-traditional.c-ci4ezp.js",
+      "/_astro/chapter-landscapes-theme-mountains.bglevryr.js",
+      "/_astro/chapter-landscapes-theme-mountains-traditional.ijvi8ytt.js",
+      "/_astro/chapter-landscapes-theme-color-traditional.btkugfvi.js",
+      "/_astro/chapter-landscapes-theme-black-white-traditional.bn363jnp.js",
+      "/_astro/chapter-landscapes-location-west.phd-94hk.js",
+      "/_astro/chapter-landscapes-location-west-traditional.cor4lsuy.js",
+      "/_astro/chapter-landscapes-location-south.crupzqgt.js",
+      "/_astro/chapter-landscapes-location-south-traditional.cfaidamc.js",
+      "/_astro/chapter-landscapes-location-northeast.uebhw8pa.js",
+      "/_astro/chapter-landscapes-location-northeast-traditional.mhdrk6ul.js",
+      "/_astro/chapter-landscapes-location-midwest._ccuyvx8.js",
+      "/_astro/chapter-landscapes-location-midwest-traditional.clajn411.js",
+      "/_astro/chapter-landscapes-location-international.bsov1kgs.js",
+      "/_astro/chapter-landscapes-location-international-the-faroe-islands-traditional.bd-qrnlp.js",
+      "/_astro/chapter-landscapes-location-international-newfoundland-traditional.bdnc3peu.js",
+      "/_astro/chapter-landscapes-location-international-iceland-traditional.cydh9xgo.js",
+      "/_astro/chapter-landscapes-location-international-canada-western-traditional.bu45rpzx.js",
+      "/_astro/chapter-engrained-series.doxgq01c.js",
+      "/_astro/chapter-cowboycolor.b-w5eusm.js",
+      "/_astro/chapter-cowboybw.btu-zemf.js",
+      "/_astro/chapter-civilwarcolor.cfzryusr.js",
+      "/_astro/chapter-civilwarbw.b4xjvusf.js",
+      "/_astro/chapter-archive.dbpbpgay.js",
+      "/_astro/chapter-architecture-traditional.b8c6e6pe.js",
+      "/_astro/baselayout.astro_astro_type_script_index_2_lang.chatbco-.js"
+    ],
+    "allOtherPublishedPagesPreserved": true,
+    "published": false
+  },
+  "purge": {
+    "startedAt": "2026-12-12T00:50:19.4185106Z",
+    "status": "passed",
+    "requestedUrls": 5,
+    "urls": [
+      "https://www.k4studios.com/",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/",
+      "https://www.k4studios.com/The-Armature-Beneath-the-Legends",
+      "https://www.k4studios.com/The-Armature-Beneath-the-Legends/"
+    ],
+    "batches": [
+      {
+        "urls": 5,
+        "success": true,
+        "completedAt": "2026-12-12T00:50:19.7170865Z"
+      }
+    ],
+    "credentialStorage": "Windows DPAPI, current user; Git-ignored .netlify directory",
+    "plaintextImportRemoved": false,
+    "cachePolicyChanges": 0,
+    "newFunctions": 0,
+    "newSchedules": 0,
+    "completedAt": "2026-12-12T00:50:19.7190865Z"
+  },
+  "build": {
+    "runId": "1f7461f7-039c-4790-8097-989e950f6c87",
+    "startedAt": "2026-12-12T00:43:29.150Z",
+    "jobs": 4,
+    "resources": {
+      "cpuLimit": 32,
+      "memoryLimitMiB": 97987,
+      "availableMiB": 45709,
+      "heapMiB": 8192,
+      "generatorJobs": 4,
+      "htmlWorkers": 4,
+      "astroConcurrency": 8,
+      "uvThreads": 16,
+      "heapExplicit": false
+    },
+    "logicalCpus": 32,
+    "steps": [
+      {
+        "id": "gen:master-data",
+        "dependencies": [],
+        "command": "node src/scripts/generateMasterGalleryData.cjs",
+        "startedSeconds": 0.007370900000000002,
+        "seconds": 1.2898089,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:chapter-doorway-links",
+        "dependencies": [
+          "gen:master-data"
+        ],
+        "command": "node scripts/generate-chapter-doorway-assignments.mjs",
+        "startedSeconds": 1.3011161000000002,
+        "seconds": 0.3832087999999999,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:image-filename-slugs",
+        "dependencies": [
+          "gen:chapter-doorway-links"
+        ],
+        "command": "node scripts/generate-image-filename-slugs.cjs",
+        "startedSeconds": 1.6898414,
+        "seconds": 0.2737346,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:image-id-map",
+        "dependencies": [
+          "gen:image-filename-slugs"
+        ],
+        "command": "node scripts/generate-image-id-map.cjs",
+        "startedSeconds": 1.9664080000000002,
+        "seconds": 0.16282120000000008,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:image-manifest",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "gen:image-id-map"
+        ],
+        "command": "node scripts/generate-image-manifest.cjs",
+        "startedSeconds": 2.1323422,
+        "seconds": 0.5059904999999999,
+        "exitCode": 0
+      },
+      {
+        "id": "reconcile:images",
+        "dependencies": [
+          "gen:image-manifest",
+          "gen:image-id-map"
+        ],
+        "command": "node scripts/prepare-image-imports.mjs",
+        "startedSeconds": 2.6416934000000003,
+        "seconds": 0.29095379999999976,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:prefetch-map",
+        "dependencies": [
+          "gen:master-data",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-gallery-prefetch-map.cjs",
+        "startedSeconds": 2.9802440000000003,
+        "seconds": 0.16353499999999985,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:artwork-routes",
+        "dependencies": [
+          "gen:master-data",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-artwork-routes.mjs",
+        "startedSeconds": 2.9867342000000003,
+        "seconds": 0.5438246999999997,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:story-slider",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-story-slider-data.cjs",
+        "startedSeconds": 2.9926429000000003,
+        "seconds": 0.10679049999999961,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:carousel-pools",
+        "dependencies": [
+          "gen:image-id-map",
+          "gen:image-manifest",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-carousel-pools.cjs && node scripts/audit-carousel-pools.mjs",
+        "startedSeconds": 2.9998523,
+        "seconds": 1.5766913000000005,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:commerce-fulfillment-links",
+        "dependencies": [
+          "gen:image-manifest",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-commerce-fulfillment-links.mjs",
+        "startedSeconds": 3.1231911,
+        "seconds": 0.2551181999999999,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:commerce-collector-notes",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-commerce-collector-notes.mjs",
+        "startedSeconds": 3.1701485000000003,
+        "seconds": 0.7513161,
+        "exitCode": 0
+      },
+      {
+        "id": "copy:pricing",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "npx cpx \"src/data/pricingConfig.json\" public/",
+        "startedSeconds": 3.4449066000000004,
+        "seconds": 2.4397130000000002,
+        "exitCode": 0
+      },
+      {
+        "id": "refresh:promotional-images",
+        "dependencies": [
+          "gen:artwork-routes",
+          "reconcile:images"
+        ],
+        "command": "node scripts/refresh-promotional-images.mjs",
+        "startedSeconds": 3.5363103000000002,
+        "seconds": 0.6020004999999996,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:merchant-products",
+        "dependencies": [
+          "gen:master-data",
+          "gen:image-filename-slugs",
+          "gen:artwork-routes",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-merchant-products.mjs",
+        "startedSeconds": 4.0003836,
+        "seconds": 1.0793194,
+        "exitCode": 0
+      },
+      {
+        "id": "copy:series-data",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-public-series-registry.mjs",
+        "startedSeconds": 4.1900171,
+        "seconds": 0.1951277999999993,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:engrained-data",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-engrained-data.mjs",
+        "startedSeconds": 4.3905642,
+        "seconds": 0.1359965999999995,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:artwork-search",
+        "dependencies": [
+          "gen:master-data",
+          "gen:image-filename-slugs",
+          "gen:chapter-doorway-links",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-artwork-search-index.mjs",
+        "startedSeconds": 4.5313105,
+        "seconds": 1.1294048000000003,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:image-sitemaps",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "gen:merchant-products",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-image-sitemaps.mjs",
+        "startedSeconds": 5.0834909,
+        "seconds": 4.8317043,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:sitemap",
+        "dependencies": [
+          "gen:master-data",
+          "gen:chapter-doorway-links",
+          "gen:image-filename-slugs",
+          "gen:prefetch-map",
+          "gen:image-id-map",
+          "gen:artwork-routes",
+          "refresh:promotional-images",
+          "gen:image-sitemaps",
+          "gen:merchant-products",
+          "gen:story-slider",
+          "gen:image-manifest",
+          "gen:carousel-pools",
+          "reconcile:images",
+          "gen:commerce-fulfillment-links",
+          "gen:commerce-collector-notes",
+          "copy:pricing",
+          "copy:series-data",
+          "gen:engrained-data",
+          "gen:artwork-search"
+        ],
+        "command": "node scripts/generate-sitemap-data.mjs",
+        "startedSeconds": 9.9184388,
+        "seconds": 3.2547845,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:sitemap:matches",
+        "dependencies": [
+          "gen:sitemap",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-sitemap-matches.mjs",
+        "startedSeconds": 13.1771722,
+        "seconds": 0.14019450000000142,
+        "exitCode": 0
+      },
+      {
+        "id": "build:astro:fast",
+        "dependencies": [
+          "gen:master-data",
+          "gen:chapter-doorway-links",
+          "gen:image-filename-slugs",
+          "gen:prefetch-map",
+          "gen:image-id-map",
+          "gen:artwork-routes",
+          "refresh:promotional-images",
+          "gen:image-sitemaps",
+          "gen:merchant-products",
+          "gen:sitemap",
+          "gen:sitemap:matches",
+          "gen:story-slider",
+          "gen:image-manifest",
+          "gen:carousel-pools",
+          "reconcile:images",
+          "gen:commerce-fulfillment-links",
+          "gen:commerce-collector-notes",
+          "copy:pricing",
+          "copy:series-data",
+          "gen:engrained-data",
+          "gen:artwork-search"
+        ],
+        "command": "node scripts/build-astro-fast.mjs",
+        "startedSeconds": 13.3216451,
+        "seconds": 114.223579,
+        "exitCode": 0
+      },
+      {
+        "id": "copy:redirects",
+        "dependencies": [
+          "build:astro:fast"
+        ],
+        "command": "npx cpx \"_redirects\" dist/",
+        "startedSeconds": 127.5498193,
+        "seconds": 1.8322922999999864,
+        "exitCode": 0
+      },
+      {
+        "id": "sanitize:public-output",
+        "dependencies": [
+          "copy:redirects"
+        ],
+        "command": "node scripts/sanitize-public-output-fast.mjs --concurrency=16",
+        "startedSeconds": 129.38608969999999,
+        "seconds": 8.461311099999993,
+        "exitCode": 0
+      },
+      {
+        "id": "audit:image-imports",
+        "dependencies": [
+          "sanitize:public-output"
+        ],
+        "command": "node scripts/audit-image-imports.mjs",
+        "startedSeconds": 137.8515513,
+        "seconds": 0.25437899999998625,
+        "exitCode": 0
+      },
+      {
+        "id": "audit:canonical-host",
+        "dependencies": [
+          "audit:image-imports"
+        ],
+        "command": "node scripts/audit-canonical-host.mjs",
+        "startedSeconds": 138.10998,
+        "seconds": 6.220432900000015,
+        "exitCode": 0
+      },
+      {
+        "id": "audit:public-smugmug-links",
+        "dependencies": [
+          "audit:canonical-host"
+        ],
+        "command": "node scripts/audit-public-smugmug-links.mjs",
+        "startedSeconds": 144.3343345,
+        "seconds": 5.9132872000000205,
+        "exitCode": 0
+      },
+      {
+        "id": "guard:deploy:ssr",
+        "dependencies": [
+          "audit:canonical-host",
+          "audit:public-smugmug-links"
+        ],
+        "command": "node scripts/assert-ssr-deploy-artifact.mjs",
+        "startedSeconds": 150.2521558,
+        "seconds": 16.06960190000001,
+        "exitCode": 0
+      }
+    ],
+    "status": "passed",
+    "productionDeployed": false,
+    "completedAt": "2026-12-12T00:46:15.479Z",
+    "completedStages": 28,
+    "expectedStages": 28,
+    "feedSha256": "93e747d00118fe48ee7248a76c3794c7c4bd4285014eb73a9154a8d928cea73c",
+    "seconds": 166.3347728
+  }
+}

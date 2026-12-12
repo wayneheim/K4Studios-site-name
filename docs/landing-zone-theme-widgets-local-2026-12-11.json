@@ -1,0 +1,198 @@
+{
+  "checkedAt": "2026-12-11T17:57:47.125Z",
+  "zones": [
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits",
+      "count": 10,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+      "count": 36,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "existing behavior",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits",
+      "count": 19,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "existing behavior",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+      "count": 9,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+      "count": 60,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "existing behavior",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits",
+      "count": 8,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War",
+      "count": 13,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines",
+      "count": 10,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits",
+      "count": 19,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII",
+      "count": 42,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+      "count": 120,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location",
+      "count": 5,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme",
+      "count": 1,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes",
+      "count": 6,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Transportation",
+      "count": 4,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous",
+      "count": 4,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography",
+      "count": 134,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Galleries",
+      "count": 134,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    },
+    {
+      "route": "/Other/K4-Select-Series/Engrained",
+      "count": 1,
+      "scopedLinks": true,
+      "titleOnly": true,
+      "palette": true,
+      "more": true,
+      "mobile": "verified",
+      "structuredData": true
+    }
+  ],
+  "errors": [],
+  "productionDeployed": false,
+  "passed": true
+}

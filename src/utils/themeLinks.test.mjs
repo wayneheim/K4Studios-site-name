@@ -1,11 +1,36 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { themeMatchesGallery, getThemeWidgetThemes, getThemeWidgetUrl } from './themeLinks.mjs';
+import { themeMatchesGallery, getThemeWidgetThemes, getThemeWidgetUrl, getThemeGalleryTone } from './themeLinks.mjs';
 import { themes } from '../data/themes/themes.mjs';
 
 const facing = '/Galleries/Painterly-Fine-Art-Photography/Facing-History';
 const portraits = `${facing}/Western-Cowboy-Portraits`;
 const narrative = `${facing}/Wild-West/Western-Narratives`;
+
+test('widget tone follows source gallery for nested and hyphenated editions, independently of title and display zone', () => {
+  for (const [source, expected] of [
+    [`${narrative}/Color`, 'color'],
+    [`${narrative}/Black-White`, 'black-white'],
+    [`${facing}/Wild-West/Native-Americans/NA-Narratives-Color`, 'color'],
+    [`${facing}/Wild-West/Native-Americans/NA-Narratives-Black-White`, 'black-white'],
+    ['/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White', 'black-white'],
+    ['/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme/Water/Water', 'color'],
+  ]) {
+    for (const name of ['Unique title', 'Same title', 'Black and White']) {
+      assert.equal(getThemeGalleryTone({dataset: `src/data${source}.mjs`, name}), expected, source);
+    }
+  }
+});
+
+test('gallery widgets can include every local filter without importing other galleries themes', () => {
+  const native = `${facing}/Wild-West/Native-Americans`;
+  for (const [path, count] of [[`${narrative}/Color`,17], [`${narrative}/Black-White`,15], [`${native}/NA-Narratives-Color`,4], [`${native}/NA-Narratives-Black-White`,0]]) {
+    const selected=getThemeWidgetThemes(themes,path,{includeGalleryThemes:true});
+    assert.equal(selected.length,count,path);
+    assert.ok(selected.every(theme=>theme.dataset===`src/data${path}.mjs`));
+    assert.ok(selected.every(theme=>getThemeWidgetUrl(theme,{galleryKey:path,useAllBrowser:true})===`${path}/all?theme=${theme.slug}&view=grid`));
+  }
+});
 
 test('every ancestor zone collects its descendant /all themes without changing gallery entrance visibility', () => {
   const horse = themes.find(theme => theme.slug === 'cowboys-and-horses-narrative');
@@ -40,9 +65,10 @@ test('four-gallery narrative zone collects future Native American themes once an
   assert.equal(getThemeWidgetUrl(shared, {galleryKey: narrative, galleryPaths}), `${galleryPaths[2]}?theme=${shared.slug}&view=grid`);
 });
 
-test('Portrait horse theme stays local; Narrative horse theme is all-only', () => {
+test('Portrait and Narrative horse themes stay local and all-only', () => {
   const horseTheme = themes.find(theme => theme.slug === 'cowboys-and-horses');
-  assert.equal(themeMatchesGallery(horseTheme, `${portraits}/Color`), true);
+  assert.equal(themeMatchesGallery(horseTheme, `${portraits}/Color`), false);
+  assert.equal(themeMatchesGallery(horseTheme, `${portraits}/Color`, {surface: 'all'}), true);
   assert.equal(themeMatchesGallery(horseTheme, `${narrative}/Color`), false);
   assert.equal(themeMatchesGallery(horseTheme, `${narrative}/Black-White`), false);
   assert.equal(themeMatchesGallery(horseTheme, `${narrative}/Color-Other`), false);
@@ -60,9 +86,9 @@ test('Narrative Color landing keeps two doors and excludes portrait-only themes'
   assert.equal(themeMatchesGallery(themes.find(theme => theme.slug === 'hardship-sorrow'), `${narrative}/Color`), false);
 });
 
-test('additional black-and-white assignments appear only in the matching variant', () => {
+test('black-and-white landing shows only its three packet features', () => {
   assert.deepEqual(themes.filter(theme => themeMatchesGallery(theme, `${narrative}/Black-White`))
-    .map(theme => theme.slug), ['na-narrative-b-w-images']);
+    .map(theme => theme.name), ['Frontier Women', 'Flashpoint', 'Dust & Thunder']);
 });
 
 test('hidden themes stay hidden and home themes do not leak onto other collection landings', () => {
@@ -83,5 +109,5 @@ test('all-only themes appear on assigned /all pages and stay off individual gall
   assert.equal(themeMatchesGallery(theme, `${portraits}/Color`, {surface: 'all'}), true);
   assert.equal(themeMatchesGallery(theme, `${narrative}/Black-White`, {surface: 'all'}), false);
   assert.equal(themeMatchesGallery({...theme, visible: false}, `${narrative}/Color`, {surface: 'all'}), false);
-  assert.equal(themeMatchesGallery({...theme, allOnly: false}, `${portraits}/Color`), true);
+  assert.equal(themeMatchesGallery({...theme, allOnly: false, showOn: {section: true, gallery: true, all: true}}, `${portraits}/Color`), true);
 });

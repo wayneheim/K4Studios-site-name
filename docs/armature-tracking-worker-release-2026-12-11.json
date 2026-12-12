@@ -1,0 +1,12 @@
+{
+  "worker": "k4-analytics",
+  "versionId": "f49cd11e-eec2-40d3-b46d-f5e418942fdf",
+  "uploaded": true,
+  "deployed": true,
+  "verifiedAt": "2026-12-12T00:47:30.968Z",
+  "config": "cloudflare-worker/wrangler.analytics.toml",
+  "savedOAuthUsed": true,
+  "inheritedTokenClearedForProcessOnly": true,
+  "newRoutes": 0,
+  "newSchedules": 0
+}

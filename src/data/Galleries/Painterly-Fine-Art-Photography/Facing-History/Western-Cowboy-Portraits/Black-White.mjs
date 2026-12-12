@@ -59,7 +59,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 0
+    "sortOrder": 0,
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 0
+    }
   },
   {
     "id": "i-2GsTkqf",
@@ -98,7 +101,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 1,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 1
+    }
   },
   {
     "id": "i-W73hxx4",
@@ -136,7 +142,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 2
+    "sortOrder": 2,
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 0,
+      "smiles-tales-western-cowboy-portraits-black-white": 0
+    }
   },
   {
     "id": "i-727jVkX",
@@ -181,7 +191,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 3,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-black-white": 0,
+      "standing-ground-western-cowboy-portraits-black-white": 2
+    }
   },
   {
     "id": "i-KL9t3Xg",
@@ -219,7 +233,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 4
+    "sortOrder": 4,
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-black-white": 1
+    }
   },
   {
     "id": "i-5s8Zkrb",
@@ -255,7 +272,11 @@ export const galleryData = [
     "rating": 5,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 5
+    "sortOrder": 5,
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 1,
+      "the-long-watch-western-cowboy-portraits-black-white": 1
+    }
   },
   {
     "id": "i-NZLcBqN",
@@ -299,7 +320,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 6,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 2,
+      "the-long-watch-western-cowboy-portraits-black-white": 2
+    }
   },
   {
     "id": "i-rCpGGPk",
@@ -335,7 +360,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 7,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 3,
+      "smiles-tales-western-cowboy-portraits-black-white": 2
+    }
   },
   {
     "id": "i-x2xNvsM",
@@ -380,7 +409,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 8,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 4
+    }
   },
   {
     "id": "i-Sbr5tSx",
@@ -418,7 +450,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 9
+    "sortOrder": 9,
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 0,
+      "standing-ground-western-cowboy-portraits-black-white": 3
+    }
   },
   {
     "id": "i-RLZFsxp",
@@ -457,7 +493,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 10,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 1
+    }
   },
   {
     "id": "i-CdpCkV4",
@@ -494,7 +533,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 11
+    "sortOrder": 11,
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 2,
+      "the-long-watch-western-cowboy-portraits-black-white": 3
+    }
   },
   {
     "id": "i-R7VTGwJ",
@@ -537,7 +580,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 12
+    "sortOrder": 12,
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-black-white": 3
+    }
   },
   {
     "id": "i-MnBn4kW",
@@ -580,7 +626,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 13
+    "sortOrder": 13,
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 3
+    }
   },
   {
     "id": "i-BQw2kzC",
@@ -625,7 +674,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 14,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 4,
+      "the-long-watch-western-cowboy-portraits-black-white": 4
+    }
   },
   {
     "id": "i-D2fQjDQ",
@@ -666,7 +719,7 @@ export const galleryData = [
     "sortOrder": 15,
     "themes": {
       "cowboys-with-horses": 6,
-      "cowboys-horses-b-w": 6
+      "the-long-watch-western-cowboy-portraits-black-white": 5
     },
     "contentSource": "human"
   },
@@ -707,7 +760,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 16,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 5,
+      "smiles-tales-western-cowboy-portraits-black-white": 4
+    }
   },
   {
     "id": "i-7d3jWrb",
@@ -730,7 +787,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 17,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 5,
+      "standing-ground-western-cowboy-portraits-black-white": 4
+    }
   },
   {
     "id": "i-PSkctsq",
@@ -770,7 +831,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 18,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 5
+    }
   },
   {
     "id": "i-TpqkCVk",
@@ -809,7 +873,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 19,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-black-white": 6,
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 0
+    }
   },
   {
     "id": "i-8PxNHDD",
@@ -926,7 +994,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 22,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 6
+    }
   },
   {
     "id": "i-DQHK8FK",
@@ -966,7 +1037,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 23,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 1
+    }
   },
   {
     "id": "i-6z4gpF7",
@@ -1004,7 +1078,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 24
+    "sortOrder": 24,
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-black-white": 7,
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 2
+    }
   },
   {
     "id": "i-mBqL25r",
@@ -1042,7 +1120,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 25
+    "sortOrder": 25,
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 6,
+      "the-long-watch-western-cowboy-portraits-black-white": 8
+    }
   },
   {
     "id": "i-fP4DjwJ",
@@ -1081,7 +1163,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 26,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 7
+    }
   },
   {
     "id": "i-RdsBKX8",
@@ -1124,7 +1209,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 27
+    "sortOrder": 27,
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 7
+    }
   },
   {
     "id": "i-8NZ2XjP",
@@ -1162,7 +1250,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 28
+    "sortOrder": 28,
+    "themes": {
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 3
+    }
   },
   {
     "id": "i-dm5pNmb",
@@ -1206,7 +1297,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 29
+    "sortOrder": 29,
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 8,
+      "smiles-tales-western-cowboy-portraits-black-white": 5
+    }
   },
   {
     "id": "i-vHWM5g8",
@@ -1244,7 +1339,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 30
+    "sortOrder": 30,
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 9
+    }
   },
   {
     "id": "i-v3xhPgB",
@@ -1283,7 +1381,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 31,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 8,
+      "the-long-watch-western-cowboy-portraits-black-white": 9
+    }
   },
   {
     "id": "i-m8pgc8k",
@@ -1321,7 +1423,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 32
+    "sortOrder": 32,
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 9,
+      "the-long-watch-western-cowboy-portraits-black-white": 10
+    }
   },
   {
     "id": "i-SwhsL2h",
@@ -1360,7 +1466,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 33
+    "sortOrder": 33,
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 10,
+      "the-long-watch-western-cowboy-portraits-black-white": 11
+    }
   },
   {
     "id": "i-gKXZc84",
@@ -1404,7 +1514,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 34,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 11,
+      "the-old-guard-western-cowboy-portraits-black-white": 10
+    }
   },
   {
     "id": "i-TM27hkq",
@@ -1441,7 +1555,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 35,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-black-white": 6
+    }
   },
   {
     "id": "i-s5XTxBL",
@@ -1521,7 +1638,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 37,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 11,
+      "the-long-watch-western-cowboy-portraits-black-white": 12,
+      "standing-ground-western-cowboy-portraits-black-white": 6
+    }
   },
   {
     "id": "i-dTxwFN4",
@@ -1566,7 +1688,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 38
+    "sortOrder": 38,
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-black-white": 13,
+      "smiles-tales-western-cowboy-portraits-black-white": 7
+    }
   },
   {
     "id": "i-xsqsCKz",
@@ -1610,7 +1736,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 39
+    "sortOrder": 39,
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 12,
+      "the-long-watch-western-cowboy-portraits-black-white": 14
+    }
   },
   {
     "id": "i-grR3fmV",
@@ -1649,7 +1779,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 40,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-black-white": 8
+    }
   },
   {
     "id": "i-M95HTNH",
@@ -1693,7 +1826,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 41,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 13
+    }
   },
   {
     "id": "i-KgKZZxg",
@@ -1732,7 +1868,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 42
+    "sortOrder": 42,
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-black-white": 15,
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 4
+    }
   },
   {
     "id": "i-7SDqg5R",
@@ -1770,7 +1910,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 43,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 7,
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 5
+    }
   },
   {
     "id": "i-MTX8mmk",
@@ -1806,7 +1950,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 44
+    "sortOrder": 44,
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 8
+    }
   },
   {
     "id": "i-MFBcm7q",
@@ -1849,7 +1996,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 45
+    "sortOrder": 45,
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 9
+    }
   },
   {
     "id": "i-bLHTNNg",
@@ -1892,7 +2042,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 46
+    "sortOrder": 46,
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 12,
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 6
+    }
   },
   {
     "id": "i-xMjhQVd",
@@ -1926,7 +2080,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 47
+    "sortOrder": 47,
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 14,
+      "the-long-watch-western-cowboy-portraits-black-white": 16
+    }
   },
   {
     "id": "i-BQ2vH4C",
@@ -1965,7 +2123,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 48,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 15
+    }
   },
   {
     "id": "i-TJbNP4k",
@@ -2002,7 +2163,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 49,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 10
+    }
   },
   {
     "id": "i-sJDHsjN",
@@ -2079,7 +2243,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 51
+    "sortOrder": 51,
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 13,
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 7
+    }
   },
   {
     "id": "i-QhR6h4T",
@@ -2118,7 +2286,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 52
+    "sortOrder": 52,
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 16,
+      "the-long-watch-western-cowboy-portraits-black-white": 17
+    }
   },
   {
     "id": "i-QGW2q8p",
@@ -2155,7 +2327,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 53
+    "sortOrder": 53,
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 17,
+      "the-old-guard-western-cowboy-portraits-black-white": 14
+    }
   },
   {
     "id": "i-P5PB5p3",
@@ -2193,7 +2369,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 54,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 15,
+      "the-long-watch-western-cowboy-portraits-black-white": 18
+    }
   },
   {
     "id": "i-KDtv3wc",
@@ -2264,7 +2444,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 56,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 16
+    }
   },
   {
     "id": "i-45kXhng",
@@ -2297,7 +2480,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 57,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 18
+    }
   },
   {
     "id": "i-k2GK8bz",
@@ -2338,7 +2524,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 58,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 19,
+      "smiles-tales-western-cowboy-portraits-black-white": 9
+    }
   },
   {
     "id": "i-5rV2pQS",
@@ -2372,7 +2562,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 59
+    "sortOrder": 59,
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 20
+    }
   },
   {
     "id": "i-8KsLSkd",
@@ -2410,7 +2603,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 60
+    "sortOrder": 60,
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 21,
+      "smiles-tales-western-cowboy-portraits-black-white": 10
+    }
   },
   {
     "id": "i-QsNP7mR",
@@ -2447,7 +2644,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 61,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 17,
+      "standing-ground-western-cowboy-portraits-black-white": 11,
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 8
+    }
   },
   {
     "id": "i-H8VZWJM",
@@ -2521,7 +2723,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 63,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 12,
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 9
+    }
   },
   {
     "id": "i-8DfVtth",
@@ -2556,7 +2762,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 64,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 22,
+      "the-long-watch-western-cowboy-portraits-black-white": 19
+    }
   },
   {
     "id": "i-s5VRFGH",
@@ -2592,7 +2802,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 65,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 23,
+      "smiles-tales-western-cowboy-portraits-black-white": 11
+    }
   },
   {
     "id": "i-pdW6WgR",
@@ -2631,7 +2845,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 66,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 13
+    }
   },
   {
     "id": "i-w3rxmgg",
@@ -2664,7 +2881,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 67,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 14
+    }
   },
   {
     "id": "i-f47g8KM",
@@ -2703,7 +2923,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 68,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 24
+    }
   },
   {
     "id": "i-wdDHfpn",
@@ -2736,7 +2959,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 69,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 15
+    }
   },
   {
     "id": "i-fhnpqP8",
@@ -2761,7 +2987,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 70,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 18,
+      "standing-ground-western-cowboy-portraits-black-white": 16
+    }
   },
   {
     "id": "i-Bpq96Kr",
@@ -2794,7 +3024,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 71,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 17
+    }
   },
   {
     "id": "i-RHD6KVc",
@@ -2832,7 +3065,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 72,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 19,
+      "standing-ground-western-cowboy-portraits-black-white": 18
+    }
   },
   {
     "id": "i-B2H9fFs",
@@ -2863,7 +3100,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 73,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 19
+    }
   },
   {
     "id": "i-28HMKqF",
@@ -2940,7 +3180,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 75,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 25,
+      "the-old-guard-western-cowboy-portraits-black-white": 20
+    }
   },
   {
     "id": "i-vc6XQPf",
@@ -3054,7 +3298,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 78,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-black-white": 20
+    }
   },
   {
     "id": "i-6Mqqssm",
@@ -3089,7 +3336,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 79
+    "sortOrder": 79,
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 20
+    }
   },
   {
     "id": "i-R4vHvjb",
@@ -3128,7 +3378,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 80,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 10
+    }
   },
   {
     "id": "i-Zfp4KwJ",
@@ -3163,7 +3416,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 81,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 26
+    }
   },
   {
     "id": "i-xH6DsjR",
@@ -3202,7 +3458,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 82,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 21
+    }
   },
   {
     "id": "i-qVVVQPH",
@@ -3239,7 +3498,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 83,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-black-white": 21
+    }
   },
   {
     "id": "i-Tv9qCJB",
@@ -3278,7 +3540,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 84,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-black-white": 12
+    }
   },
   {
     "id": "i-X8DBDJS",
@@ -3351,7 +3616,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 86
+    "sortOrder": 86,
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 22
+    }
   },
   {
     "id": "i-xZdZmQs",
@@ -3388,7 +3656,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 87,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-black-white": 13
+    }
   },
   {
     "id": "i-crv6h7r",
@@ -3427,7 +3698,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 88,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 27
+    }
   },
   {
     "id": "i-BLhK5vz",
@@ -3464,7 +3738,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 89,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 28,
+      "the-long-watch-western-cowboy-portraits-black-white": 22
+    }
   },
   {
     "id": "i-FXNxqTK",
@@ -3501,7 +3779,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 90
+    "sortOrder": 90,
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 23,
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 11
+    }
   },
   {
     "id": "i-HjTFKJ7",
@@ -3541,7 +3823,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 91,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 29
+    }
   },
   {
     "id": "i-LrfWmg7",
@@ -3584,7 +3869,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 92
+    "sortOrder": 92,
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 24
+    }
   },
   {
     "id": "i-C9Q7sKR",
@@ -3627,7 +3915,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 93,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 30
+    }
   },
   {
     "id": "i-Z7G9xfp",
@@ -3671,7 +3962,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 94
+    "sortOrder": 94,
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 25
+    }
   },
   {
     "id": "i-5fQjwcv",
@@ -3709,7 +4003,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 95
+    "sortOrder": 95,
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 26
+    }
   },
   {
     "id": "i-Z34Lmz4",
@@ -3745,7 +4042,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 96,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 31
+    }
   },
   {
     "id": "i-rKDPWRZ",
@@ -3784,7 +4084,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 97,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-black-white": 23
+    }
   },
   {
     "id": "i-NcQTPBp",
@@ -3823,7 +4126,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 98,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 32
+    }
   },
   {
     "id": "i-p6nks3C",
@@ -3859,7 +4165,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 99,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 33
+    }
   },
   {
     "id": "i-QJR63LW",
@@ -3897,7 +4206,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 100,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-black-white": 21,
+      "lawmen-outlaws-western-cowboy-portraits-black-white": 12
+    }
   },
   {
     "id": "i-RRw2Tfr",
@@ -3941,7 +4254,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 101,
 
-    "themes": {},
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-black-white": 14
+    },
 
     contentSource: "human"
   },
@@ -3979,7 +4294,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 102,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-cowboy-portraits-black-white": 34
+    }
   },
   {
     "id": "i-8CMjLL3",
@@ -4027,6 +4345,9 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 103,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-black-white": 27
+    }
   }
 ];

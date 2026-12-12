@@ -100,7 +100,7 @@ const handleTrackedNavigation = (event, href, tracker) => {
  * 
  * On each page load, picks a random subset from the pool for display.
  */
-export default function LandingRightImages({ heading = "", images = [], displayCount, dynamicSpacing = true, showTitles = false, desktopOnly = false }) {
+export default function LandingRightImages({ heading = "", images = [], displayCount, dynamicSpacing = true, showTitles = false, desktopOnly = false, fillHeight = false }) {
   // Client-side: pick random subset from pool on mount
   const [displayImages, setDisplayImages] = useState([]);
   
@@ -115,11 +115,12 @@ export default function LandingRightImages({ heading = "", images = [], displayC
   }, [images, displayCount, desktopOnly]);
 
   return (
-    <aside className="sidebar-thumbnails" data-dynamic-sidebar={dynamicSpacing ? true : undefined}>
+    <aside className={fillHeight ? "sidebar-thumbnails sidebar-thumbnails--fill" : "sidebar-thumbnails"} data-dynamic-sidebar={dynamicSpacing ? true : undefined}>
       <div className="thumb-heading-wrapper">
         <h3 className="thumb-heading">{heading}</h3>
       </div>
 
+      <div className="sidebar-image-list">
       {displayImages.map(({ href, id, alt, title, story, description, galleryPath }, index) => {
         // Get ID from prop or extract from href
         const imageId = id || extractIdFromHref(href);
@@ -154,6 +155,7 @@ export default function LandingRightImages({ heading = "", images = [], displayC
           </a>
         );
       })}
+      </div>
 
       {dynamicSpacing && (
         <script dangerouslySetInnerHTML={{ __html: `

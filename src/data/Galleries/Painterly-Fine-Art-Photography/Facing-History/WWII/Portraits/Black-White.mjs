@@ -53,7 +53,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 0,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 0,
+      "word-from-home-portraits-black-white": 0,
+      "sea-sky-portraits-black-white": 0
+    }
   },
   {
     "id": "i-LhVX3Qt",
@@ -83,7 +88,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 1,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 1,
+      "the-watch-portraits-black-white": 0
+    }
   },
   {
     "id": "i-3kHSr6x",
@@ -115,7 +124,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 2,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 0,
+      "the-long-wait-portraits-black-white": 2
+    }
   },
   {
     "id": "i-JB8X7Dx",
@@ -147,7 +160,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 3,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 1,
+      "the-long-wait-portraits-black-white": 3
+    }
   },
   {
     "id": "i-B29WDb2",
@@ -180,7 +197,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 4,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 4,
+      "faces-of-command-portraits-black-white": 0
+    }
   },
   {
     "id": "i-ZcXGsW3",
@@ -212,7 +233,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 5,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 5,
+      "the-watch-portraits-black-white": 1
+    }
   },
   {
     "id": "i-7wHMjmx",
@@ -245,7 +270,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 6,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 0
+    }
   },
   {
     "id": "i-KHwLvpT",
@@ -277,7 +305,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 7,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "faces-of-command-portraits-black-white": 1
+    }
   },
   {
     "id": "i-6JwKG4S",
@@ -309,7 +340,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 8,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 6,
+      "faces-of-command-portraits-black-white": 2,
+      "the-watch-portraits-black-white": 2
+    }
   },
   {
     "id": "i-jFZMg3C",
@@ -341,7 +377,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 9,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 1,
+      "the-long-wait-portraits-black-white": 7,
+      "faces-of-command-portraits-black-white": 3
+    }
   },
   {
     "id": "i-WgTb7t4",
@@ -373,7 +414,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 10,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 0
+    }
   },
   {
     "id": "i-qfPmmsJ",
@@ -405,7 +449,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 11,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 0,
+      "the-long-wait-portraits-black-white": 8
+    }
   },
   {
     "id": "i-sphS8CJ",
@@ -442,7 +490,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 12,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 1,
+      "the-long-wait-portraits-black-white": 9
+    }
   },
   {
     "id": "i-qxWjPP3",
@@ -482,7 +534,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 13,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 2,
+      "word-from-home-portraits-black-white": 1
+    }
   },
   {
     "id": "i-fLNLCcT",
@@ -524,7 +580,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 14,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "sea-sky-portraits-black-white": 1,
+      "the-watch-portraits-black-white": 3
+    }
   },
   {
     "id": "i-9zZ6HjL",
@@ -564,7 +624,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 15,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 3,
+      "called-to-care-portraits-black-white": 0,
+      "the-watch-portraits-black-white": 4
+    }
   },
   {
     "id": "i-mLhqPHZ",
@@ -598,7 +663,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 16,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 10
+    }
   },
   {
     "id": "i-pBMmvMZ",
@@ -632,7 +700,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 17,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 2,
+      "the-long-wait-portraits-black-white": 11
+    }
   },
   {
     "id": "i-tz4T7z9",
@@ -666,7 +738,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 18,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "word-from-home-portraits-black-white": 2,
+      "sea-sky-portraits-black-white": 2
+    }
   },
   {
     "id": "i-drvkqnM",
@@ -700,7 +776,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 19,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-watch-portraits-black-white": 5
+    }
   },
   {
     "id": "i-CQvXKFW",
@@ -733,7 +812,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 20,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 4,
+      "camp-life-portraits-black-white": 3
+    }
   },
   {
     "id": "i-kK4P2Zq",
@@ -766,7 +849,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 21,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 2
+    }
   },
   {
     "id": "i-5vBKDbF",
@@ -799,7 +885,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 22,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 5,
+      "camp-life-portraits-black-white": 4
+    }
   },
   {
     "id": "i-5GP6fLt",
@@ -832,7 +922,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 23,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 5,
+      "the-long-wait-portraits-black-white": 12
+    }
   },
   {
     "id": "i-8ZC4vFq",
@@ -865,7 +959,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 24,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 13,
+      "faces-of-command-portraits-black-white": 4
+    }
   },
   {
     "id": "i-Bjdz3R9",
@@ -898,7 +996,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 25,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 14,
+      "word-from-home-portraits-black-white": 4
+    }
   },
   {
     "id": "i-tKfhjQv",
@@ -930,7 +1032,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 26,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 3,
+      "the-long-wait-portraits-black-white": 15
+    }
   },
   {
     "id": "i-M9DgWmr",
@@ -962,7 +1068,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 27,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 4
+    }
   },
   {
     "id": "i-7twk4TT",
@@ -994,7 +1103,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 28,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-watch-portraits-black-white": 6
+    }
   },
   {
     "id": "i-Pqw7qmk",
@@ -1026,7 +1138,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 29,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-watch-portraits-black-white": 7
+    }
   },
   {
     "id": "i-L75dcxk",
@@ -1058,7 +1173,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 30,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 6,
+      "the-long-wait-portraits-black-white": 16
+    }
   },
   {
     "id": "i-WbwZqng",
@@ -1090,7 +1209,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 31,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "faces-of-command-portraits-black-white": 5
+    }
   },
   {
     "id": "i-BBHzSFk",
@@ -1122,7 +1244,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 32,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 6,
+      "the-long-wait-portraits-black-white": 17,
+      "sea-sky-portraits-black-white": 3
+    }
   },
   {
     "id": "i-6sP3zMj",
@@ -1154,7 +1281,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 33,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 5,
+      "camp-life-portraits-black-white": 7,
+      "the-long-wait-portraits-black-white": 18
+    }
   },
   {
     "id": "i-5jcG5nN",
@@ -1186,7 +1318,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 34,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 19
+    }
   },
   {
     "id": "i-KZzHbBS",
@@ -1218,7 +1353,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 35,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 20
+    }
   },
   {
     "id": "i-ZR76b36",
@@ -1250,7 +1388,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 36,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 21,
+      "the-watch-portraits-black-white": 8
+    }
   },
   {
     "id": "i-SJwvSNZ",
@@ -1281,7 +1423,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 37,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 7,
+      "word-from-home-portraits-black-white": 5
+    }
   },
   {
     "id": "i-mtJrXvg",
@@ -1313,7 +1459,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 38,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 8,
+      "the-long-wait-portraits-black-white": 22
+    }
   },
   {
     "id": "i-csmfwWw",
@@ -1345,7 +1495,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 39,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "word-from-home-portraits-black-white": 6
+    }
   },
   {
     "id": "i-QXLhzGj",
@@ -1377,7 +1530,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 40,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 9,
+      "word-from-home-portraits-black-white": 7
+    }
   },
   {
     "id": "i-mdfNg9Z",
@@ -1410,7 +1567,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 41,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 23,
+      "sea-sky-portraits-black-white": 4
+    }
   },
   {
     "id": "i-PFt82WZ",
@@ -1442,7 +1603,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 42,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 10,
+      "camp-life-portraits-black-white": 8
+    }
   },
   {
     "id": "i-8b8wbkc",
@@ -1474,7 +1639,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 43,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 11,
+      "called-to-care-portraits-black-white": 1,
+      "the-long-wait-portraits-black-white": 24
+    }
   },
   {
     "id": "i-j5WQwdQ",
@@ -1506,7 +1676,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 44,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "called-to-care-portraits-black-white": 2,
+      "the-long-wait-portraits-black-white": 25
+    }
   },
   {
     "id": "i-tpBwQzL",
@@ -1539,7 +1713,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 45,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "word-from-home-portraits-black-white": 8,
+      "the-watch-portraits-black-white": 9
+    }
   },
   {
     "id": "i-Q5V5cks",
@@ -1572,7 +1750,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 46,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 6,
+      "called-to-care-portraits-black-white": 3
+    }
   },
   {
     "id": "i-nPhWxjq",
@@ -1605,7 +1787,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 47,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 9
+    }
   },
   {
     "id": "i-Lwg8bsX",
@@ -1638,7 +1823,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 48,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 10,
+      "the-long-wait-portraits-black-white": 26
+    }
   },
   {
     "id": "i-sLQtWvL",
@@ -1671,7 +1860,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 49,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 11,
+      "word-from-home-portraits-black-white": 9
+    }
   },
   {
     "id": "i-RxjLXGM",
@@ -1711,7 +1904,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 50,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 7,
+      "camp-life-portraits-black-white": 12
+    }
   },
   {
     "id": "i-54Q8sSJ",
@@ -1751,7 +1948,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 51,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 8
+    }
   },
   {
     "id": "i-V6Z49XZ",
@@ -1794,7 +1994,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 52,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 9,
+      "the-long-wait-portraits-black-white": 27,
+      "sea-sky-portraits-black-white": 5
+    }
   },
   {
     "id": "i-7zPV4QX",
@@ -1834,7 +2039,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 53,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 1
+    }
   },
   {
     "id": "i-Rg252Nw",
@@ -1874,7 +2082,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 54,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 13,
+      "faces-of-command-portraits-black-white": 6
+    }
   },
   {
     "id": "i-QCrGgX8",
@@ -1914,7 +2126,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 55,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 10,
+      "the-long-wait-portraits-black-white": 28
+    }
   },
   {
     "id": "i-RQDpTBd",
@@ -1955,7 +2171,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 56,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 11,
+      "faces-of-command-portraits-black-white": 7
+    }
   },
   {
     "id": "i-3VCCKd2",
@@ -1995,7 +2215,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 57,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 2
+    }
   },
   {
     "id": "i-LkpNVPS",
@@ -2036,7 +2259,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 58,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 3
+    }
   },
   {
     "id": "i-FfQhchB",
@@ -2077,7 +2303,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 59,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 29,
+      "faces-of-command-portraits-black-white": 8
+    }
   },
   {
     "id": "i-8wkL7qZ",
@@ -2117,7 +2347,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 60,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 12,
+      "brothers-in-arms-portraits-black-white": 12
+    }
   },
   {
     "id": "i-3VnsXB3",
@@ -2160,7 +2394,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 61,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 13,
+      "camp-life-portraits-black-white": 14,
+      "sea-sky-portraits-black-white": 6
+    }
   },
   {
     "id": "i-GfnGfKK",
@@ -2202,7 +2441,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 62,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 14,
+      "word-from-home-portraits-black-white": 10
+    }
   },
   {
     "id": "i-sFKZj53",
@@ -2246,7 +2489,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 63,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "word-from-home-portraits-black-white": 11
+    }
   },
   {
     "id": "i-wpDJ7Zg",
@@ -2287,7 +2533,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 64,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 15,
+      "the-long-wait-portraits-black-white": 30,
+      "word-from-home-portraits-black-white": 12
+    }
   },
   {
     "id": "i-CnJvwVq",
@@ -2329,7 +2580,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 65,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 15,
+      "the-watch-portraits-black-white": 10
+    }
   },
   {
     "id": "i-CwZ2zTV",
@@ -2371,7 +2626,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 66,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 16,
+      "the-long-wait-portraits-black-white": 31
+    }
   },
   {
     "id": "i-vKxJbtv",
@@ -2413,7 +2672,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 67,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 32,
+      "the-watch-portraits-black-white": 11
+    }
   },
   {
     "id": "i-7kBK9mH",
@@ -2453,7 +2716,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 68,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "word-from-home-portraits-black-white": 13
+    }
   },
   {
     "id": "i-2BM6trD",
@@ -2494,7 +2760,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 69,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 17,
+      "camp-life-portraits-black-white": 16
+    }
   },
   {
     "id": "i-gzc77Jk",
@@ -2538,7 +2808,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 70,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 18,
+      "word-from-home-portraits-black-white": 14
+    }
   },
   {
     "id": "i-nPPzdkT",
@@ -2581,7 +2855,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 71,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 33,
+      "word-from-home-portraits-black-white": 15
+    }
   },
   {
     "id": "i-XRrdhGn",
@@ -2625,7 +2903,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 72,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 19,
+      "camp-life-portraits-black-white": 17,
+      "word-from-home-portraits-black-white": 16
+    }
   },
   {
     "id": "i-3KQX5zn",
@@ -2669,7 +2952,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 73,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "sea-sky-portraits-black-white": 7
+    }
   },
   {
     "id": "i-6RrzKF3",
@@ -2713,7 +2999,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 74,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 18
+    }
   },
   {
     "id": "i-pTT7Zcr",
@@ -2757,7 +3046,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 75,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 13
+    }
   },
   {
     "id": "i-LBzsXH4",
@@ -2802,7 +3094,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 76,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 4
+    }
   },
   {
     "id": "i-7vJM8T5",
@@ -2846,7 +3141,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 77,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 20,
+      "camp-life-portraits-black-white": 19
+    }
   },
   {
     "id": "i-Jbt8KCd",
@@ -2889,7 +3188,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 78,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 14,
+      "faces-of-command-portraits-black-white": 9
+    }
   },
   {
     "id": "i-TsQBmws",
@@ -2932,7 +3235,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 79,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 21,
+      "called-to-care-portraits-black-white": 4,
+      "the-long-wait-portraits-black-white": 34
+    }
   },
   {
     "id": "i-Z3xcgPq",
@@ -2975,7 +3283,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 80,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 22,
+      "brothers-in-arms-portraits-black-white": 15,
+      "camp-life-portraits-black-white": 20
+    }
   },
   {
     "id": "i-5PbVZPJ",
@@ -3019,7 +3332,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 81,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 23,
+      "brothers-in-arms-portraits-black-white": 16
+    }
   },
   {
     "id": "i-djZrQxQ",
@@ -3065,7 +3382,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 82,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 17,
+      "camp-life-portraits-black-white": 21
+    }
   },
   {
     "id": "i-xZqZvVd",
@@ -3109,7 +3430,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 83,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 24,
+      "faces-of-command-portraits-black-white": 10
+    }
   },
   {
     "id": "i-dppZCKv",
@@ -3152,7 +3477,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 84,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 25,
+      "brothers-in-arms-portraits-black-white": 18
+    }
   },
   {
     "id": "i-fb9Ds9r",
@@ -3193,7 +3522,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 85,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 26,
+      "faces-of-command-portraits-black-white": 11
+    }
   },
   {
     "id": "i-jCkmncD",
@@ -3231,7 +3564,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 86,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 19,
+      "the-long-wait-portraits-black-white": 35,
+      "faces-of-command-portraits-black-white": 12
+    }
   },
   {
     "id": "i-D23Vxtk",
@@ -3273,7 +3611,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 87,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "called-to-care-portraits-black-white": 5,
+      "the-long-wait-portraits-black-white": 36
+    }
   },
   {
     "id": "i-Lkb22VB",
@@ -3315,7 +3657,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 88,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 27,
+      "the-long-wait-portraits-black-white": 37
+    }
   },
   {
     "id": "i-XBTNVg3",
@@ -3359,7 +3705,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 89,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 28,
+      "brothers-in-arms-portraits-black-white": 20
+    }
   },
   {
     "id": "i-tJfJDvb",
@@ -3402,7 +3752,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 90,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 22,
+      "the-long-wait-portraits-black-white": 38,
+      "word-from-home-portraits-black-white": 17
+    }
   },
   {
     "id": "i-7SHGcw8",
@@ -3447,7 +3802,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 91,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 5
+    }
   },
   {
     "id": "i-fKf5KdW",
@@ -3492,7 +3850,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 92,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 29,
+      "called-to-care-portraits-black-white": 6,
+      "the-watch-portraits-black-white": 12
+    }
   },
   {
     "id": "i-WWLsQd9",
@@ -3538,7 +3901,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 93,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-watch-portraits-black-white": 13
+    }
   },
   {
     "id": "i-fX3D9ZP",
@@ -3583,7 +3949,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 94,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 6
+    }
   },
   {
     "id": "i-bqvwkKT",
@@ -3627,7 +3996,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 95,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-command-portraits-black-white": 13
+    }
   },
   {
     "id": "i-PJKbV3h",
@@ -3673,7 +4045,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 96,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 21,
+      "sea-sky-portraits-black-white": 8
+    }
   },
   {
     "id": "i-MZNSN6J",
@@ -3717,7 +4093,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 97,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 23,
+      "faces-of-command-portraits-black-white": 14
+    }
   },
   {
     "id": "i-9rr8bpL",
@@ -3761,7 +4141,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 98,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 39,
+      "word-from-home-portraits-black-white": 18,
+      "the-watch-portraits-black-white": 14
+    }
   },
   {
     "id": "i-gvqmdxw",
@@ -3805,7 +4190,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 99,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 24,
+      "the-long-wait-portraits-black-white": 40,
+      "word-from-home-portraits-black-white": 19
+    }
   },
   {
     "id": "i-xcS3GZ7",
@@ -3851,7 +4241,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 100,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 25,
+      "called-to-care-portraits-black-white": 7
+    }
   },
   {
     "id": "i-NT6Fg22",
@@ -3896,7 +4290,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 101,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 7
+    }
   },
   {
     "id": "i-dDS7hMj",
@@ -3940,7 +4337,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 102,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 22,
+      "the-long-wait-portraits-black-white": 41,
+      "the-watch-portraits-black-white": 15
+    }
   },
   {
     "id": "i-xKtpTz7",
@@ -3985,7 +4387,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 103,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 42,
+      "sea-sky-portraits-black-white": 9
+    }
   },
   {
     "id": "i-FC5fGtD",
@@ -4029,7 +4435,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 104,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 26,
+      "word-from-home-portraits-black-white": 20
+    }
   },
   {
     "id": "i-Qhffvx2",
@@ -4074,7 +4484,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 105,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 27
+    }
   },
   {
     "id": "i-LM9wCk4",
@@ -4119,7 +4532,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 106,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 23,
+      "sea-sky-portraits-black-white": 10,
+      "the-watch-portraits-black-white": 16
+    }
   },
   {
     "id": "i-Zwr4qQH",
@@ -4162,7 +4580,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 107,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 28,
+      "sea-sky-portraits-black-white": 11,
+      "faces-of-command-portraits-black-white": 15
+    }
   },
   {
     "id": "i-gFJb9TS",
@@ -4206,7 +4629,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 108,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 8
+    }
   },
   {
     "id": "i-9zQS8ns",
@@ -4251,7 +4677,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 109,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 9
+    }
   },
   {
     "id": "i-7SVHXLH",
@@ -4295,7 +4724,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 110,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 24,
+      "called-to-care-portraits-black-white": 8
+    }
   },
   {
     "id": "i-HppD7nm",
@@ -4342,7 +4775,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 111,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 29,
+      "called-to-care-portraits-black-white": 9
+    }
   },
   {
     "id": "i-F9S3P6r",
@@ -4384,7 +4821,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 112,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 10
+    }
   },
   {
     "id": "i-nKHdrd2",
@@ -4429,7 +4869,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 113,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 30
+    }
   },
   {
     "id": "i-SQVsGPT",
@@ -4476,7 +4919,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 114,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-watch-portraits-black-white": 17
+    }
   },
   {
     "id": "i-GJv5z55",
@@ -4520,7 +4966,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 115,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 30
+    }
   },
   {
     "id": "i-W4QXPzk",
@@ -4565,7 +5014,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 116,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 31
+    }
   },
   {
     "id": "i-QrmnBcM",
@@ -4610,7 +5062,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 117,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 31,
+      "camp-life-portraits-black-white": 32,
+      "word-from-home-portraits-black-white": 21
+    }
   },
   {
     "id": "i-dspFjtV",
@@ -4653,7 +5110,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 118,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 32,
+      "the-long-wait-portraits-black-white": 43
+    }
   },
   {
     "id": "i-4SS593J",
@@ -4697,7 +5158,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 119,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 33,
+      "camp-life-portraits-black-white": 33
+    }
   },
   {
     "id": "i-gmq8Bt5",
@@ -4741,7 +5206,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 120,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 34,
+      "the-watch-portraits-black-white": 18
+    }
   },
   {
     "id": "i-Q7JSC7M",
@@ -4786,7 +5255,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 121,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 35,
+      "word-from-home-portraits-black-white": 22
+    }
   },
   {
     "id": "i-F6c4Dcc",
@@ -4831,7 +5304,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 122,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 34
+    }
   },
   {
     "id": "i-SD38LDB",
@@ -4877,7 +5353,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 123,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "word-from-home-portraits-black-white": 23
+    }
   },
   {
     "id": "i-wzQLFp3",
@@ -4922,7 +5401,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 124,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 35
+    }
   },
   {
     "id": "i-JW9jZPK",
@@ -4967,7 +5449,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 125,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-long-wait-portraits-black-white": 44
+    }
   },
   {
     "id": "i-wmrTJdX",
@@ -5013,7 +5498,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 126,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "called-to-care-portraits-black-white": 10
+    }
   },
   {
     "id": "i-4wW9DCc",
@@ -5060,7 +5548,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 127,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 25
+    }
   },
   {
     "id": "i-fTTQjZQ",
@@ -5104,7 +5595,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 128,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-command-portraits-black-white": 16
+    }
   },
   {
     "id": "i-drxhXH8",
@@ -5150,7 +5644,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 129,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "called-to-care-portraits-black-white": 11
+    }
   },
   {
     "id": "i-Lt7xx85",
@@ -5194,7 +5691,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 130,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 26
+    }
   },
   {
     "id": "i-w8M7GcW",
@@ -5240,7 +5740,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 131,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 27,
+      "camp-life-portraits-black-white": 36,
+      "the-watch-portraits-black-white": 19
+    }
   },
   {
     "id": "i-jjMqqvv",
@@ -5287,7 +5792,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 132,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-command-portraits-black-white": 17
+    }
   },
   {
     "id": "i-qcS6nhz",
@@ -5332,7 +5840,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 133,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 28
+    }
   },
   {
     "id": "i-qqJ8Q8M",
@@ -5378,7 +5889,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 134,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 29,
+      "camp-life-portraits-black-white": 37
+    }
   },
   {
     "id": "i-gPXTRxR",
@@ -5424,7 +5939,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 135,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-command-portraits-black-white": 18
+    }
   },
   {
     "id": "i-cRFJSxJ",
@@ -5469,7 +5987,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 136,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 38
+    }
   },
   {
     "id": "i-5s2jXNd",
@@ -5516,7 +6037,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 137,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 39,
+      "the-watch-portraits-black-white": 20
+    }
   },
   {
     "id": "i-Tz34hmg",
@@ -5561,7 +6086,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 138,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 30,
+      "camp-life-portraits-black-white": 40
+    }
   },
   {
     "id": "i-BtMwcTh",
@@ -5608,7 +6137,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 139,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 36,
+      "the-watch-portraits-black-white": 21
+    }
   },
   {
     "id": "i-6VtVvBq",
@@ -5645,7 +6178,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 140,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 37,
+      "brothers-in-arms-portraits-black-white": 31,
+      "camp-life-portraits-black-white": 41
+    }
   },
   {
     "id": "i-6sQRCPh",
@@ -5682,7 +6220,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 141,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 38,
+      "called-to-care-portraits-black-white": 12
+    }
   },
   {
     "id": "i-vzSJdcp",
@@ -5719,7 +6261,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 142,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 39,
+      "camp-life-portraits-black-white": 42
+    }
   },
   {
     "id": "i-tHZG2Md",
@@ -5757,7 +6303,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 143,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 32
+    }
   },
   {
     "id": "i-3PknXD8",
@@ -5796,7 +6345,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 144,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "word-from-home-portraits-black-white": 24
+    }
   },
   {
     "id": "i-hZ3rsGq",
@@ -5833,7 +6385,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 145,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 40,
+      "faces-of-command-portraits-black-white": 19
+    }
   },
   {
     "id": "i-4LZ6Bkr",
@@ -5870,7 +6426,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 146,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 33
+    }
   },
   {
     "id": "i-VRP9HFP",
@@ -5907,7 +6466,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 147,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 41,
+      "called-to-care-portraits-black-white": 13,
+      "the-watch-portraits-black-white": 22
+    }
   },
   {
     "id": "i-zKMhfHj",
@@ -5942,7 +6506,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 148,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 42,
+      "camp-life-portraits-black-white": 43
+    }
   },
   {
     "id": "i-Gx8hKbS",
@@ -5977,7 +6545,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 149,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 43
+    }
   },
   {
     "id": "i-sNBhnGX",
@@ -6013,7 +6584,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 150,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 44,
+      "called-to-care-portraits-black-white": 14
+    }
   },
   {
     "id": "i-fhZkRZ5",
@@ -6049,7 +6624,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 151,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 34
+    }
   },
   {
     "id": "i-Tn7p8x4",
@@ -6084,7 +6662,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 152,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-command-portraits-black-white": 20
+    }
   },
   {
     "id": "i-dqCtL9c",
@@ -6122,7 +6703,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 153,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 45,
+      "faces-of-command-portraits-black-white": 21
+    }
   },
   {
     "id": "i-4mHkJZh",
@@ -6159,7 +6744,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 154,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "word-from-home-portraits-black-white": 25
+    }
   },
   {
     "id": "i-Ht39nrT",
@@ -6197,7 +6785,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 155,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "word-from-home-portraits-black-white": 26
+    }
   },
   {
     "id": "i-7vjjbpb",
@@ -6234,7 +6825,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 156,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-command-portraits-black-white": 22
+    }
   },
   {
     "id": "i-mf7kXJg",
@@ -6269,7 +6863,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 157,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 44
+    }
   },
   {
     "id": "i-2Hp8xBf",
@@ -6304,7 +6901,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 158,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 45
+    }
   },
   {
     "id": "i-tC8JFrK",
@@ -6339,7 +6939,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 159,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 46
+    }
   },
   {
     "id": "i-6TwpvFD",
@@ -6376,7 +6979,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 160,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 35,
+      "called-to-care-portraits-black-white": 15
+    }
   },
   {
     "id": "i-xJ4RNCj",
@@ -6411,7 +7018,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 161,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 36,
+      "the-watch-portraits-black-white": 23
+    }
   },
   {
     "id": "i-P3gPGJW",
@@ -6448,7 +7059,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 162,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 11
+    }
   },
   {
     "id": "i-4Rk9G7c",
@@ -6484,7 +7098,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 163,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 37,
+      "camp-life-portraits-black-white": 47
+    }
   },
   {
     "id": "i-q9Rj7kr",
@@ -6520,7 +7138,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 164,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 12
+    }
   },
   {
     "id": "i-64L2Z7p",
@@ -6555,7 +7176,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 165,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 38
+    }
   },
   {
     "id": "i-w8h5fnF",
@@ -6629,7 +7253,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 167,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 46
+    }
   },
   {
     "id": "i-KM6s4g2",
@@ -6666,7 +7293,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 168,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 47
+    }
   },
   {
     "id": "i-KmgzqNw",
@@ -6703,7 +7333,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 169,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 39,
+      "camp-life-portraits-black-white": 48
+    }
   },
   {
     "id": "i-S4Wxx5b",
@@ -6740,7 +7374,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 170,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 48
+    }
   },
   {
     "id": "i-FVMGJbM",
@@ -6777,7 +7414,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 171,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 49
+    }
   },
   {
     "id": "i-R8kLR6g",
@@ -6814,7 +7454,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 172,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "called-to-care-portraits-black-white": 16,
+      "the-watch-portraits-black-white": 24
+    }
   },
   {
     "id": "i-hzjckz3",
@@ -6850,7 +7494,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 173,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 49
+    }
   },
   {
     "id": "i-9tmPQjd",
@@ -6885,7 +7532,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 174,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 40
+    }
   },
   {
     "id": "i-nSHQRnQ",
@@ -6922,7 +7572,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 175,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "word-from-home-portraits-black-white": 28,
+      "faces-of-command-portraits-black-white": 23
+    }
   },
   {
     "id": "i-nL2TWFX",
@@ -6959,7 +7613,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 176,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "called-to-care-portraits-black-white": 17,
+      "the-long-wait-portraits-black-white": 45
+    }
   },
   {
     "id": "i-Q7N8Pfj",
@@ -6997,7 +7655,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 177,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 50,
+      "called-to-care-portraits-black-white": 18
+    }
   },
   {
     "id": "i-8qH4gfS",
@@ -7034,7 +7696,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 178,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 51,
+      "called-to-care-portraits-black-white": 19
+    }
   },
   {
     "id": "i-GmBz5Ng",
@@ -7071,7 +7737,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 179,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 52,
+      "called-to-care-portraits-black-white": 20
+    }
   },
   {
     "id": "i-rLdK3vp",
@@ -7109,7 +7779,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 180,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 41,
+      "called-to-care-portraits-black-white": 21
+    }
   },
   {
     "id": "i-kNDX8tK",
@@ -7183,7 +7857,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 182,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-watch-portraits-black-white": 25
+    }
   },
   {
     "id": "i-DGWhPFx",
@@ -7220,7 +7897,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 183,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 13
+    }
   },
   {
     "id": "i-pWNqV2x",
@@ -7257,7 +7937,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 184,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 42
+    }
   },
   {
     "id": "i-dgqm4xT",
@@ -7295,7 +7978,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 185,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "called-to-care-portraits-black-white": 22
+    }
   },
   {
     "id": "i-pQ7JG3f",
@@ -7330,7 +8016,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 186,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 50
+    }
   },
   {
     "id": "i-ZWc3HmC",
@@ -7367,7 +8056,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 187,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 53
+    }
   },
   {
     "id": "i-wgF5ZwK",
@@ -7404,7 +8096,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 188,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 43
+    }
   },
   {
     "id": "i-hx3GrK5",
@@ -7441,7 +8136,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 189,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-watch-portraits-black-white": 26
+    }
   },
   {
     "id": "i-pDFnK3V",
@@ -7477,7 +8175,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 190,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-command-portraits-black-white": 24
+    }
   },
   {
     "id": "i-MTTCDmz",
@@ -7512,7 +8213,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 191,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 51
+    }
   },
   {
     "id": "i-JMRX9q6",
@@ -7551,7 +8255,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 192,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 54,
+      "faces-of-command-portraits-black-white": 25
+    }
   },
   {
     "id": "i-PbcZFSf",
@@ -7588,7 +8296,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 193,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 55,
+      "camp-life-portraits-black-white": 52
+    }
   },
   {
     "id": "i-NdrPvnQ",
@@ -7627,7 +8339,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 194,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 56,
+      "word-from-home-portraits-black-white": 30
+    }
   },
   {
     "id": "i-qm9X87m",
@@ -7664,7 +8380,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 195,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-watch-portraits-black-white": 27
+    }
   },
   {
     "id": "i-2Q7wvmR",
@@ -7701,7 +8420,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 196,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 53
+    }
   },
   {
     "id": "i-7693ncN",
@@ -7738,7 +8460,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 197,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-war-portraits-black-white": 14
+    }
   },
   {
     "id": "i-bgGp5rk",
@@ -7774,7 +8499,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 198,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "sea-sky-portraits-black-white": 12
+    }
   },
   {
     "id": "i-mWjnFH2",
@@ -7811,7 +8539,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 199,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 57,
+      "camp-life-portraits-black-white": 54
+    }
   },
   {
     "id": "i-htL8XNB",
@@ -7847,7 +8579,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 200,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 44,
+      "the-long-wait-portraits-black-white": 46
+    }
   },
   {
     "id": "i-M9cq3qz",
@@ -7887,7 +8623,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 201,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-black-white": 58
+    }
   },
   {
     "id": "i-nfM7qLs",
@@ -7924,7 +8663,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 202,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "faces-of-command-portraits-black-white": 26
+    }
   },
   {
     "id": "i-zqzcBZm",
@@ -7959,7 +8701,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 203,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-black-white": 55
+    }
   },
   {
     "id": "i-CJmshF2",
@@ -7997,7 +8742,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 204,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-black-white": 45
+    }
   },
   {
     "id": "i-bnJtpBX",

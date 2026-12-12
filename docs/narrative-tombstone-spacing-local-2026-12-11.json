@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-11T17:18:00.253Z",
+  "page": "Western Narratives",
+  "spacing": [
+    {
+      "width": 1440,
+      "introTopPadding": "48px",
+      "dividerGap": 64,
+      "pageWidth": 1440
+    },
+    {
+      "width": 390,
+      "introTopPadding": "48px",
+      "dividerGap": 64,
+      "pageWidth": 390
+    }
+  ],
+  "scope": "Page-local CSS only",
+  "deployed": false,
+  "adjustment": "Added 16px above intro title and above divider at Wayne request"
+}

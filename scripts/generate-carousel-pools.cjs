@@ -18,6 +18,12 @@ const vm = require('vm');
 
 const WESTERN_POOL_LIMIT = 100;
 const OTHER_POOL_LIMIT = 50;
+const OPENING_OVERRIDE = {
+  id: 'i-9BhX2Lj',
+  galleryHref: '/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color',
+};
+let nativeImageIds = new Set();
+let nativeThemeSlugs = new Set();
 
 function sampleImages(images, limit) {
   const shuffled = [...images];
@@ -217,6 +223,9 @@ function normalizeImage(img, galleryHref) {
     width: img.width || 0,
     height: img.height || 0,
     rating: Number(img.rating) || 0,
+    ...(isWesternGalleryHref(resolvedGalleryHref) ? {
+      subject: nativeImageIds.has(img.id) || Object.keys(img.themes || {}).some(slug => nativeThemeSlugs.has(slug)) ? 'native' : 'cowboy'
+    } : {}),
     href: `${resolvedGalleryHref}/${img.id}`
   };
 }
@@ -247,15 +256,24 @@ function buildPool(sources, excludeIds = new Set()) {
 /**
  * Main function
  */
-function main() {
+async function main() {
   console.log('🎠 Generating carousel pools...\n');
   
   // Parse siteNav
   console.log('Parsing siteNav.ts...');
   const siteNav = parseSiteNav();
   console.log('  ✓ Parsed successfully\n');
+  nativeImageIds = new Set(findGallerySourcesByCollection(siteNav, [WESTERN_POOL_PATHS[1] + '/Native-Americans'])
+    .flatMap(source => readGalleryMjs(hrefToFilePath(source.href)).filter(isPublicVisibleImage).map(image => image.id)));
+  const {themes} = await import('../src/data/themes/themes.mjs');
+  nativeThemeSlugs = new Set(themes.filter(theme => theme.name === 'Native Americans').map(theme => theme.slug));
   
-  const usedIds = new Set();
+  // Resolve the fixed second slide directly, independent of random sampling.
+  const openingImage = readGalleryMjs(hrefToFilePath(OPENING_OVERRIDE.galleryHref))
+    .find(image => image.id === OPENING_OVERRIDE.id && isPublicVisibleImage(image));
+  if (!openingImage) throw new Error('Homepage opening override must be public in its gallery.');
+  const openingOverride = normalizeImage(openingImage, OPENING_OVERRIDE.galleryHref);
+  const usedIds = new Set([openingOverride.id]);
   const pools = {};
   
   // Define collection paths for each pool category
@@ -297,7 +315,8 @@ function main() {
     console.log(`  Found ${sources.length} gallery-source entries`);
     
     const candidates = buildPool(sources, usedIds);
-    const limit = poolName === 'westernCowboy' ? WESTERN_POOL_LIMIT : OTHER_POOL_LIMIT;
+    // The fixed Western image occupies one of the existing 100 Western slots.
+    const limit = poolName === 'westernCowboy' ? WESTERN_POOL_LIMIT - 1 : OTHER_POOL_LIMIT;
     pools[poolName] = sampleImages(candidates, limit);
     
     // Mark used IDs so other pools don't duplicate
@@ -311,6 +330,7 @@ function main() {
     generated: new Date().toISOString(),
     heroIds: HERO_IDS,
     heroWebpSrcs: HERO_WEBP_SRCS,
+    openingOverride,
     pools
   };
   
@@ -324,6 +344,8 @@ function main() {
   // Summary
   const totalImages = Object.values(pools).reduce((sum, pool) => sum + pool.length, 0);
   console.log(`   Total images across all pools: ${totalImages}`);
+  const {generateSectionCarouselPools} = await import('./generate-section-carousel-pools.mjs');
+  await generateSectionCarouselPools();
 }
 
-main();
+main().catch(error => { console.error(error.message); process.exitCode = 1; });

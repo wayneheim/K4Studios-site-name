@@ -1,5 +1,6 @@
 ---
 export const prerender = true;
+import LandingZoneThemes from '@/components/LandingZoneThemes.astro';
 import BaseLayout         from '../layouts/BaseLayout.astro';
 import LandingHeader      from '../components/Landing-HeaderHome.jsx';
 import ImageBar2          from '../components/ImageBar2Home.jsx';
@@ -106,7 +107,7 @@ const faqStructuredData = getFAQPageStructuredData(facingFAQ, `https://www.k4stu
       {/* --- Carousel/Animated Hero (revealed after overlay fades ) --- */}
       <div style="position:relative;z-index:1;">
         <div class="carousel-fade">
-          <ImageBar2 client:load />
+          <ImageBar2 client:only="react" />
         </div>
       </div>
     </div>
@@ -126,6 +127,7 @@ const faqStructuredData = getFAQPageStructuredData(facingFAQ, `https://www.k4stu
       <TombstoneNav items={landingWestern.tombstones} />
     </div>
 
+    <LandingZoneThemes galleryKey="/Galleries" />
     <section class="story-layout">
       <div class="text-column">
         <section class="story-section">

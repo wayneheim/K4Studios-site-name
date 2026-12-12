@@ -1,4 +1,7 @@
 # Native American landing and new physical narrative galleries: one full day.
+/section-carousel-pools/*
+  Cache-Control: public, max-age=86400, must-revalidate
+
 /Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans
   Cache-Control: public, max-age=86400, must-revalidate
 

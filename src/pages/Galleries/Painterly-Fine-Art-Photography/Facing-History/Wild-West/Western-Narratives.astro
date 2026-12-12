@@ -42,8 +42,8 @@ import '@/styles/oneupheader.css';
 
 const pagePath = "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives";
 const dataSectionPath = "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives";
-// The four entrance tiles define the narrative collection, including the
-// Native American galleries whose URLs are outside this page's prefix.
+// Match the four narrative gallery entrances, including the NA galleries
+// whose public paths sit outside this section's URL prefix.
 const themeGalleryPaths = landingWestern.tombstones.map(stone => stone.href);
 
 // Filter gallery data for StorySlider (reduce payload)
@@ -69,6 +69,10 @@ const galleryPaths = [
 ];
 
 const galleryDatas = [cowboyColorDataFull, cowboyBWDataFull];
+const narrativeDefinitionParagraphs = [
+  `Narrative Western photography is Western photography that tells a story. Rather than simply recording a subject, a narrative Western photograph presents a moment inside a larger story — implying what happened before the frame and what may come after it — and leaves that story unfinished, so the viewer steps inside the moment and finishes it.`,
+  `Wayne Heim practices narrative Western photography as camera-based painterly fine art: real photographs, created with living historians and finished with painterly handling, each built as a One-Image Movie — a single interrupted moment that carries the pressure of everything around it.`,
+];
 
 const headingCount = westernStory.filter((block, i) => i > 0 && block.subhead).length;
 // Pool 3x more images for client-side rotation variety
@@ -173,14 +177,15 @@ if (!landingMeta.twitterUrl) landingMeta.twitterUrl = `https://www.k4studios.com
       </div>
     </section>
 
-    <section class="story-section story-block" aria-labelledby="narrative-western-definition">
+    <section class="story-section story-block narrative-definition" aria-labelledby="narrative-western-definition">
       <h2 id="narrative-western-definition">What Is Narrative Western Photography?</h2>
-      <p>Narrative Western photography is Western photography that tells a story. Rather than simply recording a subject, a narrative Western photograph presents a moment inside a larger story — implying what happened before the frame and what may come after it — and leaves that story unfinished, so the viewer steps inside the moment and finishes it.</p>
-      <p>Wayne Heim practices narrative Western photography as camera-based painterly fine art: real photographs, created with living historians and finished with painterly handling, each built as a One-Image Movie — a single interrupted moment that carries the pressure of everything around it.</p>
+      {narrativeDefinitionParagraphs.map(para => (
+        <p set:html={autoLinkKeywordsInText(para, galleryDatas, featheredImages, galleryPaths, cowboySemantic, Astro.url.pathname)} />
+      ))}
     </section>
 
-    <div class="py-5">
-      <TombstoneNav client:load items={landingWestern.tombstones} />
+    <div class="narrative-gallery-doors">
+      <TombstoneNav client:load items={landingWestern.tombstones} dividerMaxWidth="1040px" />
     </div>
 
     <section class="story-layout">
@@ -517,6 +522,7 @@ ul li::marker {
 
     .section-heading .page-title {
       font-size: 2rem;
+      letter-spacing: -0.025em;
       margin-bottom: .4rem;
     }
 
@@ -537,6 +543,29 @@ ul li::marker {
 
     .story-block {
       margin-bottom: 2.5rem;
+    }
+
+    .story-section.narrative-definition {
+      max-width: 1040px;
+      padding-top: 3rem;
+      padding-bottom: 0.5rem;
+      margin-bottom: 0;
+    }
+
+    .narrative-definition > p:last-child {
+      margin-bottom: 0;
+    }
+
+    .narrative-gallery-doors {
+      padding: 3.25rem 0 1.25rem;
+    }
+
+    .narrative-gallery-doors :global(.tombstone-nav) {
+      padding-top: 0;
+    }
+
+    .narrative-gallery-doors :global(.tile-grid) {
+      max-width: 800px;
     }
 
     .story-block h2 {

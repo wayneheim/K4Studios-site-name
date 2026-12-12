@@ -1,0 +1,15 @@
+{
+  "id": "6b1ca98e00f4841780893396",
+  "url": "https://www.k4studios.com",
+  "publishedAt": "2026-12-12T01:57:39.778Z",
+  "previousDeployId": "6b1c997fc75cc5e34c95691e",
+  "pages": [
+    "/"
+  ],
+  "allOtherPublishedPagesPreserved": true,
+  "functionCount": 29,
+  "newNetlifyFunctions": 0,
+  "newSchedules": 0,
+  "analyticsWorkerUnchanged": true,
+  "buildSeconds": 174.5327777
+}

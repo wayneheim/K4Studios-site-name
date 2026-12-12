@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-11T17:54:43.142Z",
+  "results": [
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits",
+      "brown": 4,
+      "gray": 4
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color",
+      "brown": 4,
+      "gray": 0
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White",
+      "brown": 0,
+      "gray": 4
+    }
+  ],
+  "passed": true,
+  "deployed": false
+}

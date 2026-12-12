@@ -1,6 +1,7 @@
 ---
 export const prerender = true;
 import BaseLayout         from '@/layouts/BaseLayout.astro';
+import ArmatureInboundLink from '@/components/ArmatureInboundLink.astro';
 import { getSemanticImageUrl, normalizeImageSrc } from "@/utils/imageProxy.js";
 import LandingHeader      from '@/components/Landing-Header.jsx';
 import TombstoneNav       from '@/components/TombstoneNav.jsx';
@@ -475,6 +476,7 @@ const tombstonesWithThumbs = landingNarrativeWesternArt.tombstones.map((stone: a
           Narrative Western Art — Definition, Meaning, and Examples
         </p>
         <h2 class="page-subtitle fade-in reveal-on-scroll">{landingNarrativeWesternArt.subtitle}</h2>
+        <ArmatureInboundLink currentStatement />
         <div class="page-summary fade-in reveal-on-scroll">
           {openingDefinition.map((paragraph) => (
             <p>{paragraph}</p>

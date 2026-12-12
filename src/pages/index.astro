@@ -7,6 +7,7 @@ import HomeCarousel       from '../components/HomeCarousel.jsx';
 import TombstoneNav       from '../components/TombstoneNav.jsx';
 import LandingRightImages from '../components/LandingRightImages.jsx';
 import FeaturedCollection from '../components/FeaturedCollection.astro';
+import EditorialWidget    from '../components/EditorialWidget.astro';
 import FAQAccordion       from '../components/FAQAccordion.jsx';
 import SiteFooter         from '../components/Footer.astro';
 import MobileStoryImages  from '../components/MobileStoryImages.jsx';
@@ -219,7 +220,7 @@ if (!meta.twitterUrl) meta.twitterUrl = "https://www.k4studios.com/";
       />
     </section>
 
-    <div class="story-layout">
+    <div class="story-layout home-story-layout">
       <div class="text-column">
         <div class="story-section">
           {painterlyStory.map((section, index) => (
@@ -258,6 +259,10 @@ if (!meta.twitterUrl) meta.twitterUrl = "https://www.k4studios.com/";
 
         <MobileStoryImages client:only="react" images={sanitizeForClient(featheredImages)} displayCount={headingCount} />
 
+        <div class="home-editorial-mobile">
+          <EditorialWidget />
+        </div>
+
         <section class="home-picture-shows-mobile" aria-label="Picture Shows link">
           <div class="home-picture-shows-mobile__inner">
             <span class="home-picture-shows-mobile__eyebrow">Picture Shows</span>
@@ -267,9 +272,9 @@ if (!meta.twitterUrl) meta.twitterUrl = "https://www.k4studios.com/";
         </section>
       </div>
 
-      <div class="sidebar-column hidden md:block">
+      <div class="sidebar-column home-sidebar hidden md:block">
         <!-- Western collection CTA -->
-        <div class="reveal-on-scroll" style="margin-top: 1.5rem; margin-bottom: 6rem;">
+        <div class="reveal-on-scroll" style="margin-top: 1.5rem; margin-bottom: 2.5rem;">
           <FeaturedCollection
             image={featuredCowboyImage}
             title="Western Cowboy Collection"
@@ -282,13 +287,19 @@ if (!meta.twitterUrl) meta.twitterUrl = "https://www.k4studios.com/";
           />
         </div>
 
-        <div class="sample-fade reveal-on-scroll">
+        <div class="reveal-on-scroll" style="margin-bottom: 2rem;">
+          <EditorialWidget />
+        </div>
+
+        <div class="sample-fade home-theme-images reveal-on-scroll">
           <LandingRightImages
             client:load
             heading="Explore Other Themes"
             images={sanitizeForClient(featheredImages)}
             displayCount={6}
             desktopOnly={true}
+            dynamicSpacing={false}
+            fillHeight={true}
           />
         </div>
 

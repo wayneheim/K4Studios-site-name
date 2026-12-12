@@ -52,7 +52,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 0
+    "sortOrder": 0,
+    "themes": {
+      "on-horseback-native-americans-na-color": 0,
+      "in-regalia-native-americans-na-color": 0
+    }
   },
   {
     "id": "i-CGgQbpL",
@@ -96,7 +100,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 1,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-women-native-americans-na-color": 0
+    }
   },
   {
     "id": "i-gdmkLfh",
@@ -137,7 +144,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 2,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 0
+    }
   },
   {
     "id": "i-4Hz6D7k",
@@ -167,7 +177,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 3,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "in-regalia-native-americans-na-color": 1
+    }
   },
   {
     "id": "i-CDWDNGQ",
@@ -216,7 +229,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 4,
     "first_seen": "2026-12-08",
-    contentSource: "human"
+    contentSource: "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 1,
+      "in-regalia-native-americans-na-color": 2
+    }
   },
   {
     "id": "i-WfRwfpM",
@@ -252,7 +269,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 5,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-women-native-americans-na-color": 1
+    }
   },
   {
     "id": "i-KVG74h3",
@@ -301,7 +321,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 6,
     "first_seen": "2026-12-08",
-    contentSource: "human"
+    contentSource: "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 2
+    }
   },
   {
     "id": "i-sDZFJ6t",
@@ -332,7 +355,10 @@ export const galleryData = [
     "rating": 5,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 7
+    "sortOrder": 7,
+    "themes": {
+      "native-women-native-americans-na-color": 2
+    }
   },
   {
     "id": "i-bvn9Rmz",
@@ -363,7 +389,10 @@ export const galleryData = [
     "rating": 3,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 8
+    "sortOrder": 8,
+    "themes": {
+      "in-regalia-native-americans-na-color": 3
+    }
   },
   {
     "id": "i-69qsFwx",
@@ -398,7 +427,12 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 9
+    "sortOrder": 9,
+    "themes": {
+      "bow-rifle-native-americans-na-color": 3,
+      "in-regalia-native-americans-na-color": 4,
+      "by-the-water-native-americans-na-color": 0
+    }
   },
   {
     "id": "i-MbtLmTk",
@@ -441,7 +475,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 10,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 4
+    }
   },
   {
     "id": "i-NgkC4Zt",
@@ -471,7 +508,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 11,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "in-regalia-native-americans-na-color": 5
+    }
   },
   {
     "id": "i-Hh389tf",
@@ -515,7 +555,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 12,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "on-horseback-native-americans-na-color": 1,
+      "in-regalia-native-americans-na-color": 6
+    }
   },
   {
     "id": "i-RSJ5xX8",
@@ -554,7 +598,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 13,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 5
+    }
   },
   {
     "id": "i-kVgHxsx",
@@ -597,7 +644,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 14,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "in-regalia-native-americans-na-color": 7
+    }
   },
   {
     "id": "i-nCx27XD",
@@ -645,7 +695,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 15,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "on-horseback-native-americans-na-color": 2,
+      "in-regalia-native-americans-na-color": 8
+    }
   },
   {
     "id": "i-qLzRgbS",
@@ -711,7 +765,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 17,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-women-native-americans-na-color": 3
+    }
   },
   {
     "id": "i-mKKzXgK",
@@ -754,7 +811,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 18,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "on-horseback-native-americans-na-color": 3,
+      "in-regalia-native-americans-na-color": 9
+    }
   },
   {
     "id": "i-87mwd9t",
@@ -798,7 +859,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 19,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "on-horseback-native-americans-na-color": 4,
+      "bow-rifle-native-americans-na-color": 6,
+      "in-regalia-native-americans-na-color": 10
+    }
   },
   {
     "id": "i-zt2btJ7",
@@ -831,7 +897,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 20,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "in-regalia-native-americans-na-color": 11
+    }
   },
   {
     "id": "i-rkvTsCG",
@@ -875,7 +944,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 21,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 7
+    }
   },
   {
     "id": "i-qrgr2Sr",
@@ -919,7 +991,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 22,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "on-horseback-native-americans-na-color": 5,
+      "in-regalia-native-americans-na-color": 12
+    }
   },
   {
     "id": "i-r4vtqRZ",
@@ -959,7 +1035,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 23,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-women-native-americans-na-color": 4,
+      "bow-rifle-native-americans-na-color": 8
+    }
   },
   {
     "id": "i-4Wsxmqv",
@@ -994,7 +1074,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 24
+    "sortOrder": 24,
+    "themes": {
+      "on-horseback-native-americans-na-color": 6
+    }
   },
   {
     "id": "i-2Zb65RB",
@@ -1033,7 +1116,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 25,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 9
+    }
   },
   {
     "id": "i-w5qVTLZ",
@@ -1071,7 +1157,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 26,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-women-native-americans-na-color": 5,
+      "bow-rifle-native-americans-na-color": 10
+    }
   },
   {
     "id": "i-gQmqxZJ",
@@ -1103,7 +1193,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 27,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "in-regalia-native-americans-na-color": 13
+    }
   },
   {
     "id": "i-kVr4LnG",
@@ -1139,7 +1232,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 28,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "on-horseback-native-americans-na-color": 7
+    }
   },
   {
     "id": "i-fCSxt3j",
@@ -1170,7 +1266,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 29
+    "sortOrder": 29,
+    "themes": {
+      "on-horseback-native-americans-na-color": 8
+    }
   },
   {
     "id": "i-4kjL5dN",
@@ -1216,7 +1315,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 30,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "on-horseback-native-americans-na-color": 9,
+      "in-regalia-native-americans-na-color": 14
+    }
   },
   {
     "id": "i-WkSzw97",
@@ -1258,7 +1361,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 31,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 11
+    }
   },
   {
     "id": "i-7CjNq8p",
@@ -1289,7 +1395,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 32,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 12
+    }
   },
   {
     "id": "i-B3mmMvb",
@@ -1327,7 +1436,10 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "show",
-    "sortOrder": 33
+    "sortOrder": 33,
+    "themes": {
+      "in-regalia-native-americans-na-color": 15
+    }
   },
   {
     "id": "i-vP6ZvBw",
@@ -1352,7 +1464,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 34,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "on-horseback-native-americans-na-color": 10,
+      "in-regalia-native-americans-na-color": 16
+    }
   },
   {
     "id": "i-ckkf2x2",
@@ -1425,7 +1541,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 36,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 13
+    }
   },
   {
     "id": "i-Z8pZLnt",
@@ -1457,7 +1576,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 37,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 14
+    }
   },
   {
     "id": "i-JbWnV3V",
@@ -1488,7 +1610,10 @@ export const galleryData = [
     "rating": 2,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 38
+    "sortOrder": 38,
+    "themes": {
+      "in-regalia-native-americans-na-color": 17
+    }
   },
   {
     "id": "i-9FCHdBp",
@@ -1520,7 +1645,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 39,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "on-horseback-native-americans-na-color": 11,
+      "in-regalia-native-americans-na-color": 18
+    }
   },
   {
     "id": "i-v8JKwBT",
@@ -1557,7 +1686,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 40,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-women-native-americans-na-color": 6
+    }
   },
   {
     "id": "i-thpSjMG",
@@ -1592,7 +1724,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 41,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-women-native-americans-na-color": 7
+    }
   },
   {
     "id": "i-MgfHLmJ",
@@ -1630,7 +1765,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 42,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-women-native-americans-na-color": 8
+    }
   },
   {
     "id": "i-LmpRvHw",
@@ -1788,7 +1926,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 47,
-    "themes": {}
+    "themes": {
+      "by-the-water-native-americans-na-color": 1
+    }
   },
   {
     "id": "i-h679dhn",
@@ -1819,7 +1959,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 48,
-    "themes": {},
+    "themes": {
+      "native-women-native-americans-na-color": 9,
+      "by-the-water-native-americans-na-color": 2
+    },
     "contentSource": "human"
   },
   {
@@ -1850,8 +1993,7 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 49,
-    "themes": {}
+    "sortOrder": 49
   },
   {
     "id": "i-567K6d3",
@@ -1886,7 +2028,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 50,
-    "themes": {}
+    "themes": {
+      "by-the-water-native-americans-na-color": 3
+    }
   },
   {
     "id": "i-jWFcDHr",
@@ -1921,7 +2065,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 51,
-    "themes": {}
+    "themes": {
+      "bow-rifle-native-americans-na-color": 15
+    }
   },
   {
     "id": "i-qnRRJK2",
@@ -1955,7 +2101,9 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 52,
-    "themes": {}
+    "themes": {
+      "bow-rifle-native-americans-na-color": 16
+    }
   },
   {
     "id": "i-LwWLjbH",
@@ -1990,7 +2138,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 53,
-    "themes": {}
+    "themes": {
+      "bow-rifle-native-americans-na-color": 17,
+      "by-the-water-native-americans-na-color": 4
+    }
   },
   {
     "id": "i-7hD9CCh",
@@ -2026,7 +2177,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 54,
-    "themes": {},
+    "themes": {
+      "native-women-native-americans-na-color": 10,
+      "bow-rifle-native-americans-na-color": 18,
+      "by-the-water-native-americans-na-color": 5
+    },
     "contentSource": "human"
   },
   {
@@ -2060,7 +2215,9 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 55,
-    "themes": {}
+    "themes": {
+      "native-women-native-americans-na-color": 11
+    }
   },
   {
     "id": "i-zjtVmT8",
@@ -2094,7 +2251,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 56,
-    "themes": {}
+    "themes": {
+      "on-horseback-native-americans-na-color": 12
+    }
   },
   {
     "id": "i-zZJbbHG",
@@ -2124,7 +2283,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 57,
-    "themes": {},
+    "themes": {
+      "native-women-native-americans-na-color": 12
+    },
     "contentSource": "human"
   },
   {
@@ -2157,7 +2318,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 58,
-    "themes": {}
+    "themes": {
+      "bow-rifle-native-americans-na-color": 19,
+      "by-the-water-native-americans-na-color": 6
+    }
   },
   {
     "id": "i-bxDjH9c",
@@ -2188,7 +2352,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 59,
-    "themes": {}
+    "themes": {
+      "bow-rifle-native-americans-na-color": 20
+    }
   },
   {
     "id": "i-whbHxkn",
@@ -2222,7 +2388,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 60,
-    "themes": {},
+    "themes": {
+      "native-women-native-americans-na-color": 13,
+      "by-the-water-native-americans-na-color": 7
+    },
     "contentSource": "human"
   },
   {
@@ -2256,7 +2425,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 61,
-    "themes": {}
+    "themes": {
+      "on-horseback-native-americans-na-color": 13
+    }
   },
   {
     "id": "i-Ns73cwK",
@@ -2287,7 +2458,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 62,
-    "themes": {}
+    "themes": {
+      "by-the-water-native-americans-na-color": 8
+    }
   },
   {
     "id": "i-6NQ6hQZ",
@@ -2318,7 +2491,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 63,
-    "themes": {},
+    "themes": {
+      "bow-rifle-native-americans-na-color": 21,
+      "in-regalia-native-americans-na-color": 19
+    },
     "contentSource": "ai"
   },
   {
@@ -2356,7 +2532,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 64,
-    "themes": {}
+    "themes": {
+      "bow-rifle-native-americans-na-color": 22
+    }
   },
   {
     "id": "i-sGW55ch",
@@ -2388,7 +2566,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 65,
-    "themes": {}
+    "themes": {
+      "on-horseback-native-americans-na-color": 14
+    }
   },
   {
     "id": "i-vJgKthL",
@@ -2429,7 +2609,9 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 66,
-    "themes": {}
+    "themes": {
+      "in-regalia-native-americans-na-color": 20
+    }
   },
   {
     "id": "i-R7jg62J",
@@ -2462,7 +2644,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 67,
-    "themes": {}
+    "themes": {
+      "by-the-water-native-americans-na-color": 9
+    }
   },
   {
     "id": "i-7VSrLtw",
@@ -2502,7 +2686,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 68,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "on-horseback-native-americans-na-color": 15,
+      "by-the-water-native-americans-na-color": 10
+    }
   },
   {
     "id": "i-GCKgRn2",
@@ -2542,7 +2730,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 69,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "in-regalia-native-americans-na-color": 21
+    }
   },
   {
     "id": "i-dzbLJ9N",
@@ -2586,7 +2777,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 70,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "on-horseback-native-americans-na-color": 16,
+      "native-women-native-americans-na-color": 14
+    }
   },
   {
     "id": "i-wBqCvQv",
@@ -2629,7 +2824,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 71,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-women-native-americans-na-color": 15
+    }
   },
   {
     "id": "i-dKHZnG8",
@@ -2671,7 +2869,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 72,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 23
+    }
   },
   {
     "id": "i-XMNrMRs",
@@ -2712,7 +2913,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 73,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 24
+    }
   },
   {
     "id": "i-Lxjtx2V",
@@ -2749,6 +2953,9 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 74,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "bow-rifle-native-americans-na-color": 25
+    }
   }
 ];

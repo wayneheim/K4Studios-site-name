@@ -54,7 +54,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-834cDZ8/1/LRtPHptffhJ6RW6swwXnSwX7N9HPq6r4WhmGfqFjX/M/_O2H6854-Enhanced-NR-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-834cDZ8/1/Lprmhh9b6xbv7rvMwqDMkK2Tg6KgS6CCK8cH2bfdK/S/_O2H6854-Enhanced-NR-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "after-the-smoke-civil-war-portraits-black-white": 0,
+      "the-old-guard-civil-war-portraits-black-white": 0
+    }
   },
   {
     "id": "i-GqDJLmF",
@@ -88,7 +92,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-GqDJLmF/0/MZc9M6JhfbbsfpCbhpZx5T2tBmwdJP6vsmrnv2rkz/L/_HF21069-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-GqDJLmF/0/NMRDP3QwJqZhPPJbdcZ2ndq4ntm6F8m8nNXLr8B6x/S/_HF21069-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-counsel-civil-war-portraits-black-white": 0
+    }
   },
   {
     "id": "i-vQXXDRJ",
@@ -122,7 +129,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-vQXXDRJ/0/MdC78W5G7v6LqDMwTQrmszVnrzhfk698fvDpnhxX5/L/_HF20969-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-vQXXDRJ/0/L8kn4TgTLZQMWWz2xLrt9tH7qGrT3WHRjLBDNJ4gJ/S/_HF20969-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "after-the-smoke-civil-war-portraits-black-white": 1,
+      "camp-counsel-civil-war-portraits-black-white": 1
+    }
   },
   {
     "id": "i-TkBf43K",
@@ -156,7 +167,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-TkBf43K/0/MjTDQ5QS9FTG3mgbpkKBbZMB6pzbXGZLNrQrgjw9D/M/_HF20983-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-TkBf43K/0/M7fmGgSrkQrLxM35kdXmdgxPdd4sqWn7gVgPgXV32/S/_HF20983-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-counsel-civil-war-portraits-black-white": 2
+    }
   },
   {
     "id": "i-ShbbBcz",
@@ -190,7 +204,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-ShbbBcz/0/LwbcSH82ZR6fNSSgX3xSMN89R4ngt6bJNmRnQcnrT/L/_HF20980-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-ShbbBcz/0/NNXDHvTzNHbmtqW34gBXM8g2QpSWBL29K9FfBPXQQ/S/_HF20980-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 0
+    }
   },
   {
     "id": "i-mDZn7Xx",
@@ -224,7 +241,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-mDZn7Xx/0/LT98SGtP2ZM3Cv6TgkvZXtJBQ7zp6hQWb789Pd59Z/L/_HF21116-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-mDZn7Xx/0/LnCNc9FRVsZG2RZc5T8VRNb5qdGj5Hmp7LnD6wJKL/S/_HF21116-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 1,
+      "the-old-guard-civil-war-portraits-black-white": 1
+    }
   },
   {
     "id": "i-dWHn77W",
@@ -258,7 +279,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-dWHn77W/0/MX9WvX8sDwfvmPZQBLPw2xmhBPzVsHNfP62vNqV7T/M/_O2H0296-Enhanced-NR-Edit-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-dWHn77W/0/KgHQWtmLcg5nDLdS3PHgHXPc5rQ3HpdfC4g3G3zZ8/S/_O2H0296-Enhanced-NR-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-counsel-civil-war-portraits-black-white": 3
+    }
   },
   {
     "id": "i-5jfqH53",
@@ -292,7 +316,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/i-5jfqH53/0/KRh3kzd62kQxvzch6XdDZpTXwZCHgjkvx5KKgkz7K/M/_HF22111-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Black-White/i-5jfqH53/0/KwhhSFnRvJXmwb8XmW9xRtWqRg8J2Tccd2BDBqhct/S/_HF22111-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 2
+    }
   },
   {
     "id": "i-qSgZ7zD",
@@ -326,7 +353,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-qSgZ7zD/0/KmpCmQN9T4M9MM4vrt35vH8TzTBc9VLmjD8kzzX5g/M/_HF21095-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-qSgZ7zD/0/L4qPzfZP7D7HP24D9zfXRZs2XWfwtnwWh8Fv8NBx9/S/_HF21095-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-counsel-civil-war-portraits-black-white": 4
+    }
   },
   {
     "id": "i-qkhr8Nv",
@@ -360,7 +390,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-qkhr8Nv/0/MqvcqTphRwDpHXR347VVhX6pNfCh5PFrcxpcTCdfs/M/_HF20924-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-qkhr8Nv/0/LBFmKwrvfn5drQKQ5vXN3fJXcXJPGXWcttKdDNmLx/S/_HF20924-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-counsel-civil-war-portraits-black-white": 5,
+      "the-old-guard-civil-war-portraits-black-white": 2
+    }
   },
   {
     "id": "i-tHwDWLC",
@@ -394,7 +428,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-tHwDWLC/0/LhhP9QxNmSm5kGTXDtqVZz3qhpXgttkVMrpf7mN4r/M/_HF21376-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-tHwDWLC/0/MfBCQPDsgwfv5T4Zrfp56TQF2c7P8gXLkRRw8WK6h/S/_HF21376-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 3,
+      "camp-counsel-civil-war-portraits-black-white": 6
+    }
   },
   {
     "id": "i-2rXwHbt",
@@ -428,7 +466,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-2rXwHbt/0/Ks8F8mfZ6Zphxq7V5js58BqwgB8B6JmVSkgFwZmHQ/M/_O2H0028-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-2rXwHbt/0/MqJGTrhgW2SPkBmx4J2ZFL9WcsxpGGWXM2MnnwTWB/S/_O2H0028-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 4
+    }
   },
   {
     "id": "i-jHxmb55",
@@ -462,7 +503,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-jHxmb55/0/L7ZRmZmDbkzzTcRn2QrXNHqjzvPkKm5b92PSgNJxC/L/_O2H0365-Enhanced-NR-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-jHxmb55/0/NjdpVkdbWzC7N9xZkWV8sMzqQZb6CBDRNXfGmrjjP/S/_O2H0365-Enhanced-NR-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 5
+    }
   },
   {
     "id": "i-7PMTVGg",
@@ -496,7 +540,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-7PMTVGg/0/M5ZPgzhmLKXPCdn5Ggsg9xqXpwwjmw97Nvj2xgCq3/M/_HF21108-Edit-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-7PMTVGg/0/KP9NMJ3w7wpdGqTPP68p6DPC4K27zjxm2MTDVJfxf/S/_HF21108-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 6,
+      "the-old-guard-civil-war-portraits-black-white": 3
+    }
   },
   {
     "id": "i-4xLxQpk",
@@ -530,7 +578,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-4xLxQpk/0/LKr8m66bDmqBC6HSvKtnz9bBFJkMs9tppkXs7znzV/M/_HF21158-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-4xLxQpk/0/Nd8k6wFzjzBnPqLWw2Bcb5LPfJTcfSDHqbMxG7WWp/S/_HF21158-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 7,
+      "the-old-guard-civil-war-portraits-black-white": 4
+    }
   },
   {
     "id": "i-gF8ZqQS",
@@ -564,7 +616,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-gF8ZqQS/0/K7kpTbzP4f4C5pX6DPjLrhPkHPmgKhgxcdq8ddH3t/M/_HF21237-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-gF8ZqQS/0/L3hHctcXjbXGnBLwkXM9P6R7mcz6Xmt2KhLw3QV4k/S/_HF21237-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 8
+    }
   },
   {
     "id": "i-bcHKgfx",
@@ -598,7 +653,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-bcHKgfx/1/KFK3N5DgWRnhbmsBf9Qr72wx8vMvP4LZjWnBsn5NX/M/_O2H6798-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-bcHKgfx/1/KZ8rRsXXgBCXCDp6mgPLsTsCDGSfZkwKj4mnRWsRb/S/_O2H6798-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "after-the-smoke-civil-war-portraits-black-white": 2,
+      "the-old-guard-civil-war-portraits-black-white": 5
+    }
   },
   {
     "id": "i-bCzTRRB",
@@ -632,7 +691,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-bCzTRRB/1/MvB3RpDKPJBLQPzF4gR96pbzgDTcWmfrRbs6JWp3S/M/_O2H6866-Enhanced-NR-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-bCzTRRB/1/LSP4sX46skPz6csxBxRL84kXjdQq7gfXrshqhvxdC/S/_O2H6866-Enhanced-NR-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "after-the-smoke-civil-war-portraits-black-white": 3,
+      "the-old-guard-civil-war-portraits-black-white": 6
+    }
   },
   {
     "id": "i-QW5C48m",
@@ -666,7 +729,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-QW5C48m/0/MGgvndzkjHQ7GQwcrrbqND6WBbK6gQ4GSRLSzxkKf/M/_O2H6871-Enhanced-NR-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-QW5C48m/0/M5PCxpJg4v9kLMWcCwdtG3cWfqkgT8CpNzL9sB249/S/_O2H6871-Enhanced-NR-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "after-the-smoke-civil-war-portraits-black-white": 4,
+      "the-old-guard-civil-war-portraits-black-white": 7
+    }
   },
   {
     "id": "i-xKnSff2",
@@ -700,7 +767,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-xKnSff2/0/Kqf5sHpkBZbZ39zm2VM98skdhCHXzp5WQLcDhQVLN/M/_HF21359-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-xKnSff2/0/K7WBbkRWsVSVBV4CfQcjLjrBNfThjjCmfTLhq8PNh/S/_HF21359-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 9
+    }
   },
   {
     "id": "i-vztmrNx",
@@ -734,7 +804,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-vztmrNx/0/L58WdX9qfLXJ7QBQNSbhgWxFrBsxTzFRWwsLC45fL/M/_HF21543-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-vztmrNx/0/L3jcRbz8dGC5Xjm7kFTHdPNJ4GFnWRCKX7P9dKdKC/S/_HF21543-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-old-guard-civil-war-portraits-black-white": 8
+    }
   },
   {
     "id": "i-vRTfLrV",
@@ -769,7 +842,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-vRTfLrV/0/KT8L4dRzZtQGqN6DD8MRjXnq6bRF3Qc4TfKtrCgCW/M/_HF21366-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-vRTfLrV/0/NWJgcsfcvL9pTXT9WDkCTSX6CDd2Z7cQH3vn2szc7/S/_HF21366-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "after-the-smoke-civil-war-portraits-black-white": 5,
+      "camp-counsel-civil-war-portraits-black-white": 7
+    }
   },
   {
     "id": "i-q5tM4bH",
@@ -803,7 +880,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-q5tM4bH/0/MDh4Z2vDkw5PQf6TbpWPwnrTpvLBkmLhhR22mDKTz/L/_HF21450-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-q5tM4bH/0/MkPzcZnTrNnm8TkdDdg7rQbJW3HFXQVfJ44Dd6QP2/S/_HF21450-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "after-the-smoke-civil-war-portraits-black-white": 6,
+      "camp-counsel-civil-war-portraits-black-white": 8
+    }
   },
   {
     "id": "i-WDPZRGD",
@@ -837,7 +918,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-WDPZRGD/0/LqkR2V2tCdXqnjW6txN23rZnvVSP4w3PFQZ4wgBfF/M/_O2H6822-Edit-Edit-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-WDPZRGD/0/MbbkXhPZtvp6snQRXfSvXgqzLJnmM248wFztGC4mC/S/_O2H6822-Edit-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 10
+    }
   },
   {
     "id": "i-ScfTV48",
@@ -871,7 +955,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-ScfTV48/0/Kw25qKJRd9KZB8snjbRZXvg9ghzpgfSpcdPfSJdzL/L/_HF20914-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-ScfTV48/0/MgS5xpB2RVgBMCRWpz3WjCnWkK3K7h3N3DNbMLqXH/S/_HF20914-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "after-the-smoke-civil-war-portraits-black-white": 7,
+      "camp-counsel-civil-war-portraits-black-white": 9
+    }
   },
   {
     "id": "i-CvnVxzQ",
@@ -905,7 +993,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Tennessee/Bulletfest-2015/i-CvnVxzQ/2/NDh63CQDJgfNN9JDmgJVch6nb8tRgMWQbhHMrBGcL/M/_WHZ6811-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Tennessee/Bulletfest-2015/i-CvnVxzQ/2/K9CfBqGc8FFbxzfHtdh3KqdhZ6t9Rj7NvdvgXFN6s/S/_WHZ6811-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 11
+    }
   },
   {
     "id": "i-m5CqBfM",
@@ -940,7 +1031,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-m5CqBfM/0/K2n7SfhbpzdPJT5FFnstnNf7hKCfcpL45SZqqVStT/M/_O2H1564-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-m5CqBfM/0/MNHvL4JV7CnRPLwq2jCjFqQ7wNL3nGXPpkhTVwgp4/S/_O2H1564-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-line-civil-war-portraits-black-white": 12
+    }
   },
   {
     "id": "i-JdswJLd",
@@ -974,7 +1068,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-JdswJLd/0/MtZkGZSDLLHjNdXd7GhxZNMrgxrXQXnKXrnn6g6KJ/M/_O2H6749-Enhanced-NR-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2024-Hale-Farm/i-JdswJLd/0/KRwk2FbPgf68h7K89hN6zC2dVPzctCLWmGbxbZDWm/S/_O2H6749-Enhanced-NR-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "after-the-smoke-civil-war-portraits-black-white": 8,
+      "the-old-guard-civil-war-portraits-black-white": 9
+    }
   },
   {
     "id": "i-N3945FQ",
@@ -1008,7 +1106,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Tennessee/Bulletfest-2015/i-N3945FQ/2/MRSmS5q8kzsJW4PGrnHLvLMJkxRQ8CZ38djLZQFpm/M/_W3H4013b-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Tennessee/Bulletfest-2015/i-N3945FQ/2/KVVV9FhmZnq3gWLDZKM4Dc4rG3RFhd2Hjhb7bN7mn/S/_W3H4013b-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "after-the-smoke-civil-war-portraits-black-white": 9,
+      "the-old-guard-civil-war-portraits-black-white": 10
+    }
   },
   {
     "id": "i-gd64pg2",
@@ -1042,6 +1144,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Tennessee/Bulletfest-2015/i-gd64pg2/3/KfVM5nhNHz4Q3tpKfMV3mrhc4hSjw8TfTB3BGBfMQ/M/_W3H4016b-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Tennessee/Bulletfest-2015/i-gd64pg2/3/Lfx5M5rjjz46nBh8hvcp8BNXQ8SSg65dTF4Z8fDV5/S/_W3H4016b-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "after-the-smoke-civil-war-portraits-black-white": 10,
+      "the-old-guard-civil-war-portraits-black-white": 11
+    }
   }
 ];

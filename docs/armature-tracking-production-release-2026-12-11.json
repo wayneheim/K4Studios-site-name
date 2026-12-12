@@ -1,0 +1,17 @@
+{
+  "id": "6b1c997fc75cc5e34c95691e",
+  "url": "https://www.k4studios.com",
+  "publishedAt": "2026-12-12T00:50:17.450Z",
+  "previousDeployId": "6b1c80afb5cefcb0a451736a",
+  "pages": [
+    "/",
+    "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+    "/The-Armature-Beneath-the-Legends"
+  ],
+  "allOtherPublishedPagesPreserved": true,
+  "functionCount": 29,
+  "newNetlifyFunctions": 0,
+  "newSchedules": 0,
+  "analyticsWorkerVersion": "f49cd11e-eec2-40d3-b46d-f5e418942fdf",
+  "buildSeconds": 166.3347728
+}

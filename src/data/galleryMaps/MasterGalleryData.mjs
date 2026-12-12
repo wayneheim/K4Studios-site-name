@@ -19246,7 +19246,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-7wSnzbn/2/MM4mwrCDBQjG4GVvbDwjvK9QdkBD3Wcgh8pvTgGTm/L/_OLY8280-Edit-2-L.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-7wSnzbn/2/KxfMBsmjK5ssdvXpqTB8Ccfg6QR2NzZm6xVcRzfRj/XL/_OLY8280-Edit-2-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-7wSnzbn/2/MfHW5x3ZL83GvZXLfhrQ538LsT548TL7Gw8Rm23XR/S/_OLY8280-Edit-2-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -19285,7 +19285,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-dMQWS6q/3/L9kLWnngBBCxz46RfCWvSHWJ4bXhfW67qVZfhT5Km/L/_OLY7916-Edit-L.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-dMQWS6q/3/M6MF2DBtfQKQQKpghvQDsSctTLTkXjCzHbcSzJDS4/XL/_OLY7916-Edit-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-dMQWS6q/3/Kg372cjJQWFhMsgRgTD9K6j22kJ3HhrscsPG8G6cm/S/_OLY7916-Edit-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -19298,7 +19298,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-3X9JbcF/3/KXNMFGbRcJ5CCNZfwCZrkJwhJkx4mCDNfpKdCTd68/XL/_OLY0947-Edit-XL.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-3X9JbcF/3/KXNMFGbRcJ5CCNZfwCZrkJwhJkx4mCDNfpKdCTd68/XL/_OLY0947-Edit-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-3X9JbcF/3/KgjZqMw868RKtm7dq5DScm3596h7JJBH5JVDXmnqc/S/_OLY0947-Edit-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -19636,7 +19636,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-tNfpL4T/1/NR2zRFPRf4f7rn9mqbnBQBrGLRqkRk9bKnQPDXszG/L/_OLY2237-Edit-3-2-L.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-tNfpL4T/1/LDzh6gFrrLqJhMgF2N69W6GBPJbhNBxdpPqWS96Rd/XL/_OLY2237-Edit-3-2-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-tNfpL4T/1/MwDBdj3P6X6mKpkVGxjq36Qb8VqbjhsJ3PPDbHPv2/S/_OLY2237-Edit-3-2-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -19779,7 +19779,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-KH4Mqv3/2/M9wMdwtqZtmMThzg8VkpjgMb9hGQj2pVPkmMLmgj2/L/_OLY8537-Edit-L.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-KH4Mqv3/2/MNBCz7tsW3XHk4KFHShcxWShbWLbwQLKfx6jgjqXX/XL/_OLY8537-Edit-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-KH4Mqv3/2/LpqWTVRmhqnr797FcQT9RVPmCx9GwRC3nBcr8XZrp/S/_OLY8537-Edit-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -19805,7 +19805,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-hHVDKC9/3/KGSwLtNxnBJ3zjT4nxRwKR7zjkLhwpJdgjQCCDr2L/L/_OLY8702-Edit-L.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-hHVDKC9/3/KJfhCQWRfzsJSpbqjT7bDX8B7RR3DjCDHzR7qq3VW/XL/_OLY8702-Edit-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-hHVDKC9/3/KFWdNPSj5XDmPjXVqxG68FnDj7BmCB4Mp9ThzB3wb/S/_OLY8702-Edit-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -19831,7 +19831,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-V695Dp6/3/KsPMcmmwpzvLhPphbxmHmXB532c93LxhmcjxVLfGt/L/_OLY8725-Edit-L.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-V695Dp6/3/LhL5sbR9b9kbKcpmrjF2LvmH9jKgRgfVfCD4J4CQZ/XL/_OLY8725-Edit-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-V695Dp6/3/NFbTC5NQn8CcRLtQrpDP8Bb5R4tQNQK5kjNZBLgSf/S/_OLY8725-Edit-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -19844,7 +19844,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-kJd5ZV5/2/Lb2qxf64b5K5tDSR6cwp9tNzsZR2HnjK9kwKNKzv9/L/_OLY8775-Edit-2-L.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-kJd5ZV5/2/K4jJ5rd4NS85DGXXK6J4qQqWLqfSz799mZdKV3C2T/XL/_OLY8775-Edit-2-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-kJd5ZV5/2/M3dZX2rL53qcd9RPmgP9kvgQBk8Tn6DwZGGcRQtHF/S/_OLY8775-Edit-2-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -21731,7 +21731,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-2010/i-p8JdtJM/5/M82Vfx6sNxXP7TMrvRrNKkNBBJTwHRgrMNW7JzH7C/L/_IGP6535-Edit-L.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-2010/i-p8JdtJM/5/MGgzs6hq6mrWcjJz8zrmhw8rPnbqVg2TDsxNR3H9b/XL/_IGP6535-Edit-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-2010/i-p8JdtJM/5/NgGsLDRCxJh7pWkr4BXHrctpQ7h8B8BrxhT4ndbjt/S/_IGP6535-Edit-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -21744,7 +21744,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-F33M327/3/KFB2r4JPD5BhhNQdCwgdnrD7LN5XJKRVC9nf7tgLf/L/_IMG8831-L.jpg",
       "srcXL": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-F33M327/3/KMwv69QVtBJPTz2sH7mWBGRGZDw5htJ6B6kVb2Gq2/XL/_IMG8831-XL.jpg",
       "src": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-F33M327/3/KGrWj5TFk8MwQ8pVdHkDNCMvBb5m25v2JBVsddmXj/S/_IMG8831-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -21952,7 +21952,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-pBsM4NR/2/M97nKmp3Jq5wQfMrMSHHcC5CBQFJZzbqNKwz3ZgcV/XL/_OWH0699-Edit-2-XL.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-pBsM4NR/2/M97nKmp3Jq5wQfMrMSHHcC5CBQFJZzbqNKwz3ZgcV/XL/_OWH0699-Edit-2-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-pBsM4NR/2/NFh6QtsW6CCzwFWs4C2Qz7KcR4srd8wn39WjMfQ6k/S/_OWH0699-Edit-2-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -22043,7 +22043,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-VCqzrtn/2/MHGfNwgcncWnRPHC9jgbkr5SH22f2RpW3WQHxRfGF/L/_WHK9845-L.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-VCqzrtn/2/KHq7zGj8njKNwwZxzWLHnTjRXm38KnPzQ35vkFLVb/XL/_WHK9845-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-VCqzrtn/2/L5bRvTBbF8SxNDxDfNQ5zwpgpbSwWTrCwWV2QsMJc/S/_WHK9845-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -22134,7 +22134,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-3Cq3WxQ/1/MpSPPfFMHH2VkMkTbvR8zH4VP2Qg4rfMHhh8zTwFr/L/_WHK1109-L.jpg",
       "srcXL": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-3Cq3WxQ/1/LKw9kXwfpzC8Fcxdmw9C8xC4vBbD3SjHJKhWms8mB/XL/_WHK1109-XL.jpg",
       "src": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-3Cq3WxQ/1/LzSVFrqST6G5FZJPM2z6Dnj6zx3cs5V2NjbJMNdM2/S/_WHK1109-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -22225,7 +22225,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-fnsQQdz/3/KbLzxB9NfCH3VC5gfgFRmNK3SbzKZMNx7sgGxzWrS/L/P8191726-Edit-L.jpg",
       "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-fnsQQdz/3/MsPnqVFQTCmg772LpD4BhcVR2Zt7Qmz8kRkjrLSKC/XL/P8191726-Edit-XL.jpg",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-fnsQQdz/3/LgwwJcXg2KKzJkQ4vppRVfMkH8BwTRr6QpsnNrDKR/S/P8191726-Edit-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -22368,7 +22368,7 @@ export const galleryDataMap   = {
       "srcL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-fLNLCcT/1/KmcMHxdFFVTzg3Fj3qPLWzP9LBTqkQLLbnS6LJtxq/L/_PEN0798-Edit-Edit-L.jpg",
       "srcXL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-fLNLCcT/1/Kh2mZHMTN5LGD3grrw7CVGvbwFRHSXcjTnxnpmz7N/XL/_PEN0798-Edit-Edit-XL.jpg",
       "src": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-fLNLCcT/1/NVL9phLNXMtTLBVpvRVrjHGPTRvpL2LHWHjTx2Znw/S/_PEN0798-Edit-Edit-S.jpg",
-      "rating": 4,
+      "rating": 5,
       "visibility": "show",
       "galleries": [
         "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -74733,7 +74733,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-7wSnzbn/2/MM4mwrCDBQjG4GVvbDwjvK9QdkBD3Wcgh8pvTgGTm/L/_OLY8280-Edit-2-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-7wSnzbn/2/KxfMBsmjK5ssdvXpqTB8Ccfg6QR2NzZm6xVcRzfRj/XL/_OLY8280-Edit-2-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-7wSnzbn/2/MfHW5x3ZL83GvZXLfhrQ538LsT548TL7Gw8Rm23XR/S/_OLY8280-Edit-2-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -74772,7 +74772,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-dMQWS6q/3/L9kLWnngBBCxz46RfCWvSHWJ4bXhfW67qVZfhT5Km/L/_OLY7916-Edit-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-dMQWS6q/3/M6MF2DBtfQKQQKpghvQDsSctTLTkXjCzHbcSzJDS4/XL/_OLY7916-Edit-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-dMQWS6q/3/Kg372cjJQWFhMsgRgTD9K6j22kJ3HhrscsPG8G6cm/S/_OLY7916-Edit-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -74785,7 +74785,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-3X9JbcF/3/KXNMFGbRcJ5CCNZfwCZrkJwhJkx4mCDNfpKdCTd68/XL/_OLY0947-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-3X9JbcF/3/KXNMFGbRcJ5CCNZfwCZrkJwhJkx4mCDNfpKdCTd68/XL/_OLY0947-Edit-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-3X9JbcF/3/KgjZqMw868RKtm7dq5DScm3596h7JJBH5JVDXmnqc/S/_OLY0947-Edit-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -75123,7 +75123,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-tNfpL4T/1/NR2zRFPRf4f7rn9mqbnBQBrGLRqkRk9bKnQPDXszG/L/_OLY2237-Edit-3-2-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-tNfpL4T/1/LDzh6gFrrLqJhMgF2N69W6GBPJbhNBxdpPqWS96Rd/XL/_OLY2237-Edit-3-2-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-tNfpL4T/1/MwDBdj3P6X6mKpkVGxjq36Qb8VqbjhsJ3PPDbHPv2/S/_OLY2237-Edit-3-2-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -75266,7 +75266,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-KH4Mqv3/2/M9wMdwtqZtmMThzg8VkpjgMb9hGQj2pVPkmMLmgj2/L/_OLY8537-Edit-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-KH4Mqv3/2/MNBCz7tsW3XHk4KFHShcxWShbWLbwQLKfx6jgjqXX/XL/_OLY8537-Edit-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-KH4Mqv3/2/LpqWTVRmhqnr797FcQT9RVPmCx9GwRC3nBcr8XZrp/S/_OLY8537-Edit-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -75292,7 +75292,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-hHVDKC9/3/KGSwLtNxnBJ3zjT4nxRwKR7zjkLhwpJdgjQCCDr2L/L/_OLY8702-Edit-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-hHVDKC9/3/KJfhCQWRfzsJSpbqjT7bDX8B7RR3DjCDHzR7qq3VW/XL/_OLY8702-Edit-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-hHVDKC9/3/KFWdNPSj5XDmPjXVqxG68FnDj7BmCB4Mp9ThzB3wb/S/_OLY8702-Edit-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -75318,7 +75318,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-V695Dp6/3/KsPMcmmwpzvLhPphbxmHmXB532c93LxhmcjxVLfGt/L/_OLY8725-Edit-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-V695Dp6/3/LhL5sbR9b9kbKcpmrjF2LvmH9jKgRgfVfCD4J4CQZ/XL/_OLY8725-Edit-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-V695Dp6/3/NFbTC5NQn8CcRLtQrpDP8Bb5R4tQNQK5kjNZBLgSf/S/_OLY8725-Edit-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -75331,7 +75331,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-kJd5ZV5/2/Lb2qxf64b5K5tDSR6cwp9tNzsZR2HnjK9kwKNKzv9/L/_OLY8775-Edit-2-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-kJd5ZV5/2/K4jJ5rd4NS85DGXXK6J4qQqWLqfSz799mZdKV3C2T/XL/_OLY8775-Edit-2-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-kJd5ZV5/2/M3dZX2rL53qcd9RPmgP9kvgQBk8Tn6DwZGGcRQtHF/S/_OLY8775-Edit-2-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color"
@@ -77216,7 +77216,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-2010/i-p8JdtJM/5/M82Vfx6sNxXP7TMrvRrNKkNBBJTwHRgrMNW7JzH7C/L/_IGP6535-Edit-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-2010/i-p8JdtJM/5/MGgzs6hq6mrWcjJz8zrmhw8rPnbqVg2TDsxNR3H9b/XL/_IGP6535-Edit-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-2010/i-p8JdtJM/5/NgGsLDRCxJh7pWkr4BXHrctpQ7h8B8BrxhT4ndbjt/S/_IGP6535-Edit-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -77229,7 +77229,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-F33M327/3/KFB2r4JPD5BhhNQdCwgdnrD7LN5XJKRVC9nf7tgLf/L/_IMG8831-L.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-F33M327/3/KMwv69QVtBJPTz2sH7mWBGRGZDw5htJ6B6kVb2Gq2/XL/_IMG8831-XL.jpg",
     "src": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-F33M327/3/KGrWj5TFk8MwQ8pVdHkDNCMvBb5m25v2JBVsddmXj/S/_IMG8831-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -77437,7 +77437,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-pBsM4NR/2/M97nKmp3Jq5wQfMrMSHHcC5CBQFJZzbqNKwz3ZgcV/XL/_OWH0699-Edit-2-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-pBsM4NR/2/M97nKmp3Jq5wQfMrMSHHcC5CBQFJZzbqNKwz3ZgcV/XL/_OWH0699-Edit-2-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-pBsM4NR/2/NFh6QtsW6CCzwFWs4C2Qz7KcR4srd8wn39WjMfQ6k/S/_OWH0699-Edit-2-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -77528,7 +77528,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-VCqzrtn/2/MHGfNwgcncWnRPHC9jgbkr5SH22f2RpW3WQHxRfGF/L/_WHK9845-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-VCqzrtn/2/KHq7zGj8njKNwwZxzWLHnTjRXm38KnPzQ35vkFLVb/XL/_WHK9845-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2016/i-VCqzrtn/2/L5bRvTBbF8SxNDxDfNQ5zwpgpbSwWTrCwWV2QsMJc/S/_WHK9845-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -77619,7 +77619,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-3Cq3WxQ/1/MpSPPfFMHH2VkMkTbvR8zH4VP2Qg4rfMHhh8zTwFr/L/_WHK1109-L.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-3Cq3WxQ/1/LKw9kXwfpzC8Fcxdmw9C8xC4vBbD3SjHJKhWms8mB/XL/_WHK1109-XL.jpg",
     "src": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Miscellaneous/Reenactments/i-3Cq3WxQ/1/LzSVFrqST6G5FZJPM2z6Dnj6zx3cs5V2NjbJMNdM2/S/_WHK1109-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -77710,7 +77710,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-fnsQQdz/3/KbLzxB9NfCH3VC5gfgFRmNK3SbzKZMNx7sgGxzWrS/L/P8191726-Edit-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-fnsQQdz/3/MsPnqVFQTCmg772LpD4BhcVR2Zt7Qmz8kRkjrLSKC/XL/P8191726-Edit-XL.jpg",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-fnsQQdz/3/LgwwJcXg2KKzJkQ4vppRVfMkH8BwTRr6QpsnNrDKR/S/P8191726-Edit-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"
@@ -77853,7 +77853,7 @@ export const allImages        = [
     "srcL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-fLNLCcT/1/KmcMHxdFFVTzg3Fj3qPLWzP9LBTqkQLLbnS6LJtxq/L/_PEN0798-Edit-Edit-L.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-fLNLCcT/1/Kh2mZHMTN5LGD3grrw7CVGvbwFRHSXcjTnxnpmz7N/XL/_PEN0798-Edit-Edit-XL.jpg",
     "src": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/i-fLNLCcT/1/NVL9phLNXMtTLBVpvRVrjHGPTRvpL2LHWHjTx2Znw/S/_PEN0798-Edit-Edit-S.jpg",
-    "rating": 4,
+    "rating": 5,
     "visibility": "show",
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Black-White"

@@ -1,0 +1,97 @@
+[
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits",
+    "expectedCount": 10,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+    "expectedCount": 36,
+    "existing": true
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits",
+    "expectedCount": 19,
+    "existing": true
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans",
+    "expectedCount": 9,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+    "expectedCount": 60,
+    "existing": true
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits",
+    "expectedCount": 8,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War",
+    "expectedCount": 13,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines",
+    "expectedCount": 10,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits",
+    "expectedCount": 19,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII",
+    "expectedCount": 42,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History",
+    "expectedCount": 120,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location",
+    "expectedCount": 5,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Theme",
+    "expectedCount": 1,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Landscapes",
+    "expectedCount": 6,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Transportation",
+    "expectedCount": 4,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography/Miscellaneous",
+    "expectedCount": 4,
+    "existing": false
+  },
+  {
+    "route": "/Galleries/Painterly-Fine-Art-Photography",
+    "expectedCount": 134,
+    "existing": false
+  },
+  {
+    "route": "/Galleries",
+    "expectedCount": 134,
+    "existing": false
+  },
+  {
+    "route": "/Other/K4-Select-Series/Engrained",
+    "expectedCount": 1,
+    "existing": false
+  }
+]

@@ -69,8 +69,8 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 0,
-      "humor": 9
+      "two-worlds-meet-native-americans-na-narratives-color": 0,
+      "native-women-native-americans-na-narratives-color": 0
     }
   },
   {
@@ -122,7 +122,8 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 1
+      "two-worlds-meet-native-americans-na-narratives-color": 1,
+      "native-women-native-americans-na-narratives-color": 1
     }
   },
   {
@@ -168,7 +169,7 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 2
+      "native-women-native-americans-na-narratives-color": 2
     }
   },
   {
@@ -220,7 +221,7 @@ export const galleryData = [
     "first_seen": "2026-12-08",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 3
+      "hunters-native-americans-na-narratives-color": 0
     }
   },
   {
@@ -260,10 +261,6 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 4,
-    "themes": {
-      "horses": 6,
-      "na-narrative-color-images": 4
-    },
     "contentSource": "human"
   },
   {
@@ -314,7 +311,7 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 5,
     "themes": {
-      "na-narrative-color-images": 5
+      "hunters-native-americans-na-narratives-color": 1
     },
     "contentSource": "human"
   },
@@ -370,7 +367,8 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 6
+      "two-worlds-meet-native-americans-na-narratives-color": 2,
+      "around-the-fire-native-americans-na-narratives-color": 0
     }
   },
   {
@@ -405,7 +403,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 7,
     "themes": {
-      "na-narrative-color-images": 7
+      "hunters-native-americans-na-narratives-color": 2
     }
   },
   {
@@ -445,9 +443,6 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 8,
-    "themes": {
-      "na-narrative-color-images": 8
-    },
     "contentSource": "ai"
   },
   {
@@ -498,8 +493,7 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "horses": 12,
-      "na-narrative-color-images": 9
+      "two-worlds-meet-native-americans-na-narratives-color": 3
     }
   },
   {
@@ -538,8 +532,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 10,
     "themes": {
-      "frontier-women-narrative": 53,
-      "na-narrative-color-images": 10
+      "two-worlds-meet-native-americans-na-narratives-color": 4,
+      "native-women-native-americans-na-narratives-color": 3
     },
     "contentSource": "human"
   },
@@ -579,7 +573,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 11,
     "themes": {
-      "na-narrative-color-images": 11
+      "around-the-fire-native-americans-na-narratives-color": 1
     },
     "contentSource": "human"
   },
@@ -638,9 +632,7 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "campfire-nights": 38,
-      "the-old-guard": 28,
-      "na-narrative-color-images": 12
+      "around-the-fire-native-americans-na-narratives-color": 2
     }
   },
   {
@@ -700,8 +692,7 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "campfire-nights": 39,
-      "na-narrative-color-images": 13
+      "around-the-fire-native-americans-na-narratives-color": 3
     }
   },
   {
@@ -756,8 +747,7 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "campfire-nights": 40,
-      "na-narrative-color-images": 14
+      "around-the-fire-native-americans-na-narratives-color": 4
     }
   },
   {
@@ -812,7 +802,8 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 15
+      "two-worlds-meet-native-americans-na-narratives-color": 5,
+      "native-women-native-americans-na-narratives-color": 4
     }
   },
   {
@@ -864,9 +855,7 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "flashpoint": 31,
-      "campfire-nights": 41,
-      "na-narrative-color-images": 16
+      "hunters-native-americans-na-narratives-color": 3
     }
   },
   {
@@ -918,7 +907,8 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 17
+      "around-the-fire-native-americans-na-narratives-color": 5,
+      "native-women-native-americans-na-narratives-color": 5
     }
   },
   {
@@ -965,7 +955,7 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 18
+      "two-worlds-meet-native-americans-na-narratives-color": 6
     }
   },
   {
@@ -1009,7 +999,8 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 19
+      "hunters-native-americans-na-narratives-color": 4,
+      "around-the-fire-native-americans-na-narratives-color": 6
     }
   },
   {
@@ -1051,7 +1042,7 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 20
+      "hunters-native-americans-na-narratives-color": 5
     }
   },
   {
@@ -1100,7 +1091,7 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 21
+      "two-worlds-meet-native-americans-na-narratives-color": 7
     }
   },
   {
@@ -1144,7 +1135,7 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 22
+      "around-the-fire-native-americans-na-narratives-color": 7
     }
   },
   {
@@ -1179,7 +1170,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 23,
     "themes": {
-      "na-narrative-color-images": 23
+      "around-the-fire-native-americans-na-narratives-color": 8
     }
   },
   {
@@ -1214,7 +1205,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 24,
     "themes": {
-      "na-narrative-color-images": 24
+      "hunters-native-americans-na-narratives-color": 6
     },
     "contentSource": "ai"
   },
@@ -1262,7 +1253,8 @@ export const galleryData = [
     "first_seen": "2026-12-01",
     "contentSource": "human",
     "themes": {
-      "na-narrative-color-images": 25
+      "two-worlds-meet-native-americans-na-narratives-color": 8,
+      "native-women-native-americans-na-narratives-color": 6
     }
   },
   {
@@ -1301,7 +1293,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 26,
     "themes": {
-      "na-narrative-color-images": 26
+      "hunters-native-americans-na-narratives-color": 7
     }
   },
   {
@@ -1336,7 +1328,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 27,
     "themes": {
-      "na-narrative-color-images": 27
+      "native-women-native-americans-na-narratives-color": 7
     },
     "contentSource": "human"
   },
@@ -1377,7 +1369,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 28,
     "themes": {
-      "na-narrative-color-images": 28
+      "native-women-native-americans-na-narratives-color": 8
     },
     "contentSource": "human"
   },
@@ -1413,9 +1405,6 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color"
     ],
     "visibility": "show",
-    "sortOrder": 29,
-    "themes": {
-      "na-narrative-color-images": 29
-    }
+    "sortOrder": 29
   }
 ];

@@ -700,6 +700,13 @@ export const siteNav = [
       "type": "collection",
       "children": [
         {
+          "label": "The Armature - M.O. '26",
+          "href": "/The-Armature-Beneath-the-Legends",
+          "code": "O-S5e-SsArmature",
+          "slug": "the-armature-beneath-the-legends",
+          "type": "section"
+        },
+        {
           "label": "Who's Playing Whom?",
           "href": "/Other/Whos-Playing-Whom",
           "code": "O-S5e-SsWpW",

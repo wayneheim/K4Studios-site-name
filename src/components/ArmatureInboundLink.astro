@@ -1,0 +1,14 @@
+---
+const { currentStatement = false } = Astro.props;
+---
+
+<p class="armature-inbound-link">
+  {currentStatement ? 'The argument, most recently: ' : 'Continued in '}
+  <a href="/The-Armature-Beneath-the-Legends">'The Armature Beneath the Legends,' Mountain Outlaw, Winter 2027 <span aria-hidden="true">→</span></a>
+</p>
+
+<style>
+  .armature-inbound-link { max-width: 900px; margin: 1.25rem auto; padding: .9rem 1.1rem; border-left: 2px solid #9c754c; background: #faf8f5; color: #443b34; font-family: 'Glegoo', serif; font-size: .9rem; line-height: 1.8; }
+  .armature-inbound-link a { color: #7c4b2d; text-decoration: underline; text-underline-offset: .2em; }
+  .armature-inbound-link a:hover { color: #442819; }
+</style>

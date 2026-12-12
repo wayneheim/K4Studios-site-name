@@ -628,9 +628,6 @@ const compactBreadcrumbHtml = breadcrumbHtml
           <h2 id="catalog-themes-heading">Browse by theme</h2>
           <button type="button" class="catalog-themes-clear" data-theme-clear disabled>Clear all</button>
         </div>
-        {collectionThemes.filter(theme => theme.collectionHref).map(theme => (
-          <p class="catalog-full-collection"><a href={theme.collectionHref}>Explore the full Native American Narratives color gallery</a></p>
-        ))}
         <div class="catalog-theme-cells" role="group" aria-label="Filter collection by theme">
           {collectionThemeGrid.map((entry) => {
             const isPicks = entry.kind === 'picks';

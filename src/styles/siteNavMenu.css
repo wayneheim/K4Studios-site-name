@@ -17,6 +17,20 @@
   box-shadow: inset 3px 0 #63816a;
 }
 
+.nav-wrapper a.menu-link[href="/The-Armature-Beneath-the-Legends"] {
+  white-space: nowrap;
+}
+@media (min-width: 1025px) {
+  .nav-wrapper .nav-item:has(> .menu-row > a[href="/Other/Essays-Writings"]) > .submenu {
+    min-width: 270px;
+  }
+}
+@media (max-width: 1024px) {
+  .nav-wrapper a.menu-link[href="/The-Armature-Beneath-the-Legends"] {
+    padding-right: .25rem;
+  }
+}
+
 .nav-wrapper a.menu-link[href="/Other/Expeditions"] {
   background: transparent;
   color: #365a40;

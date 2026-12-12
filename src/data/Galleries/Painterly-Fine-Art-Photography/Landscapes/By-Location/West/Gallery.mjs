@@ -60,7 +60,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 0,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 0,
+      "open-country-west-gallery": 0
+    }
   },
   {
     "id": "i-5BJh8BQ",
@@ -102,7 +106,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 1,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 1,
+      "what-remains-west-gallery": 0
+    }
   },
   {
     "id": "i-zwwCqFz",
@@ -144,7 +152,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 2,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 0,
+      "weather-light-west-gallery": 0
+    }
   },
   {
     "id": "i-SNtZNVm",
@@ -190,7 +202,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 3,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 1
+    }
   },
   {
     "id": "i-g7SCMTD",
@@ -231,7 +246,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 4,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 1,
+      "weather-light-west-gallery": 1
+    }
   },
   {
     "id": "i-jWDDpC4",
@@ -268,7 +287,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 5,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 2,
+      "weather-light-west-gallery": 2
+    }
   },
   {
     "id": "i-6PzCQW9",
@@ -308,7 +331,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 6,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "what-remains-west-gallery": 1
+    }
   },
   {
     "id": "i-N226DMX",
@@ -347,7 +373,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 7,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 2,
+      "rivers-lakes-west-gallery": 2
+    }
   },
   {
     "id": "i-NHkKNbH",
@@ -383,7 +413,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 8,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "what-remains-west-gallery": 2
+    }
   },
   {
     "id": "i-Q2NXpjG",
@@ -418,7 +451,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 9,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 3,
+      "weather-light-west-gallery": 3
+    }
   },
   {
     "id": "i-C2w6Kpb",
@@ -452,7 +489,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 10,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "what-remains-west-gallery": 3
+    }
   },
   {
     "id": "i-Lk8jWT3",
@@ -493,7 +533,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 11,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "what-remains-west-gallery": 4
+    }
   },
   {
     "id": "i-7hz5LWz",
@@ -572,7 +615,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 13,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 4
+    }
   },
   {
     "id": "i-WfrdxRR",
@@ -611,7 +657,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 14,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 3,
+      "rivers-lakes-west-gallery": 5
+    }
   },
   {
     "id": "i-HzFGjBR",
@@ -657,7 +707,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 15,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 4
+    }
   },
   {
     "id": "i-7SvxcWm",
@@ -695,7 +748,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 16,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 6,
+      "open-country-west-gallery": 3
+    }
   },
   {
     "id": "i-9zwL895",
@@ -732,7 +789,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 17,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 7,
+      "open-country-west-gallery": 4
+    }
   },
   {
     "id": "i-pSpnB4w",
@@ -773,7 +834,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 18,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 8
+    }
   },
   {
     "id": "i-6VQKFs5",
@@ -814,7 +878,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 19,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 5,
+      "what-remains-west-gallery": 5
+    }
   },
   {
     "id": "i-DxV8pJ9",
@@ -855,7 +923,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 20,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 6,
+      "what-remains-west-gallery": 6
+    }
   },
   {
     "id": "i-ZsFmtdj",
@@ -894,7 +966,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 21,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 7,
+      "what-remains-west-gallery": 7
+    }
   },
   {
     "id": "i-52czKPJ",
@@ -930,7 +1006,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 22,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 9
+    }
   },
   {
     "id": "i-cqrzRwc",
@@ -966,7 +1045,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 23,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 8,
+      "weather-light-west-gallery": 4
+    }
   },
   {
     "id": "i-QHBqC4b",
@@ -1006,7 +1089,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 24,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 9
+    }
   },
   {
     "id": "i-tZnxLz8",
@@ -1052,7 +1138,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 25,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 10
+    }
   },
   {
     "id": "i-gdbdH5Z",
@@ -1094,7 +1183,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 26,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 11
+    }
   },
   {
     "id": "i-LPkbrS9",
@@ -1135,7 +1227,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 27,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 12,
+      "weather-light-west-gallery": 5
+    }
   },
   {
     "id": "i-B2Jj4gG",
@@ -1177,7 +1273,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 28,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 13,
+      "weather-light-west-gallery": 6
+    }
   },
   {
     "id": "i-hwnwhJT",
@@ -1219,7 +1319,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 29,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 10,
+      "weather-light-west-gallery": 7
+    }
   },
   {
     "id": "i-GNWVmdp",
@@ -1262,7 +1366,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 30,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 11,
+      "weather-light-west-gallery": 8
+    }
   },
   {
     "id": "i-H4dtMQ5",
@@ -1303,7 +1411,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 31,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 5,
+      "rivers-lakes-west-gallery": 12,
+      "weather-light-west-gallery": 9
+    }
   },
   {
     "id": "i-qL6vZqs",
@@ -1345,7 +1458,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 32,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 6,
+      "rivers-lakes-west-gallery": 13
+    }
   },
   {
     "id": "i-xjQDB2L",
@@ -1388,7 +1505,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 33,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 7,
+      "rivers-lakes-west-gallery": 14
+    }
   },
   {
     "id": "i-9Zv7LRm",
@@ -1436,7 +1557,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 34,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 8,
+      "what-remains-west-gallery": 8
+    }
   },
   {
     "id": "i-4NMzs5D",
@@ -1481,7 +1606,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 35,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 15,
+      "what-remains-west-gallery": 9
+    }
   },
   {
     "id": "i-Hk9TrCX",
@@ -1528,7 +1657,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 36,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 16,
+      "what-remains-west-gallery": 10
+    }
   },
   {
     "id": "i-JqwF5sW",
@@ -1573,7 +1706,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 37,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 17,
+      "what-remains-west-gallery": 11
+    }
   },
   {
     "id": "i-n5Kt6x3",
@@ -1613,7 +1750,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 38,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 14,
+      "weather-light-west-gallery": 10
+    }
   },
   {
     "id": "i-shVs3RQ",
@@ -1653,7 +1794,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 39,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 15,
+      "weather-light-west-gallery": 11
+    }
   },
   {
     "id": "i-MmtQ2p8",
@@ -1693,7 +1838,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 40,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 16,
+      "weather-light-west-gallery": 12
+    }
   },
   {
     "id": "i-fnq8Gdv",
@@ -1731,7 +1880,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 41,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 9
+    }
   },
   {
     "id": "i-wmGnV8N",
@@ -1771,7 +1923,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 42,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 10
+    }
   },
   {
     "id": "i-Xhgr9rF",
@@ -1813,7 +1968,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 43,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 18
+    }
   },
   {
     "id": "i-3bKfhW8",
@@ -1855,7 +2013,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 44,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 19
+    }
   },
   {
     "id": "i-73H3wLV",
@@ -1895,7 +2056,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 45,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "weather-light-west-gallery": 13
+    }
   },
   {
     "id": "i-zk7zXP3",
@@ -1936,7 +2100,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 46,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 11
+    }
   },
   {
     "id": "i-b2hZptn",
@@ -1971,7 +2138,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 47,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 12,
+      "weather-light-west-gallery": 14
+    }
   },
   {
     "id": "i-HCm7ssN",
@@ -2010,7 +2181,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 48,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 13
+    }
   },
   {
     "id": "i-QrnZzRW",
@@ -2126,7 +2300,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 51,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 14
+    }
   },
   {
     "id": "i-ZDgVWFr",
@@ -2205,7 +2382,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 53,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 17,
+      "weather-light-west-gallery": 15
+    }
   },
   {
     "id": "i-fvR6xh7",
@@ -2246,7 +2427,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 54,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 20
+    }
   },
   {
     "id": "i-b6dRFxv",
@@ -2287,7 +2471,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 55,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "tetons-peaks-west-gallery": 15
+    }
   },
   {
     "id": "i-KKkLwvR",
@@ -2327,7 +2514,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 56,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "what-remains-west-gallery": 12
+    }
   },
   {
     "id": "i-n7ZKsw5",
@@ -2372,7 +2562,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 57,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "what-remains-west-gallery": 13
+    }
   },
   {
     "id": "i-zncBGq4",
@@ -2414,7 +2607,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 58,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "what-remains-west-gallery": 14
+    }
   },
   {
     "id": "i-3g75V8v",
@@ -2454,7 +2650,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 59,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "open-country-west-gallery": 18,
+      "weather-light-west-gallery": 16
+    }
   },
   {
     "id": "i-RBTGb7k",
@@ -2496,7 +2696,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 60,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "what-remains-west-gallery": 15
+    }
   },
   {
     "id": "i-RwCs5gt",
@@ -2534,7 +2737,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 61,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "what-remains-west-gallery": 16
+    }
   },
   {
     "id": "i-r3Kq9B4",
@@ -2580,6 +2786,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 62,
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "rivers-lakes-west-gallery": 21,
+      "weather-light-west-gallery": 17
+    }
   }
 ];

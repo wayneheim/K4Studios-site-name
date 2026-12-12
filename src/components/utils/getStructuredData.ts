@@ -1053,7 +1053,7 @@ export function getFAQPageStructuredData(items: FAQItem[] = [], pageUrl?: string
 export function getThemeItemListStructuredData(galleryKey: string, name = "Gallery Themes", pageUrl = galleryKey, options: { galleryPaths?: string[] } = {}): string {
   if (!galleryKey) return "";
 
-  const galleryThemes = getThemeWidgetThemes(themes, galleryKey, options);
+  const galleryThemes = getThemeWidgetThemes(themes, galleryKey, {includeGalleryThemes: true, ...options});
 
   if (!galleryThemes.length) return "";
 
@@ -1070,7 +1070,7 @@ export function getThemeItemListStructuredData(galleryKey: string, name = "Galle
         position: index + 1,
         name: theme.name,
         description: theme.description || `Explore the ${theme.name} theme.`,
-        url: normalizeK4Url(getThemeWidgetUrl(theme, { ...options, galleryKey })),
+        url: normalizeK4Url(getThemeWidgetUrl(theme, { ...options, galleryKey, useAllBrowser: true })),
       };
     }),
   });

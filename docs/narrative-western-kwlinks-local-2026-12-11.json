@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-12-11T17:12:06.779Z",
+  "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+  "links": [
+    {
+      "text": "Narrative Western photography",
+      "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-CD6rgtF"
+    },
+    {
+      "text": "Western photography",
+      "href": "/Western-Cowboy-Photography"
+    },
+    {
+      "text": "narrative Western photography",
+      "href": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-CD6rgtF"
+    },
+    {
+      "text": "One-Image Movie",
+      "href": "/Other/One-Image-Movie"
+    }
+  ],
+  "targetStatuses": [
+    {
+      "path": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-CD6rgtF",
+      "status": 200
+    },
+    {
+      "path": "/Other/One-Image-Movie",
+      "status": 200
+    }
+  ],
+  "verification": {
+    "keywordLinkClass": true,
+    "noAuthoredAnchorsAdded": true,
+    "offZoneKeepsLandingTarget": true,
+    "oneImageMovieTrademarkVariants": true,
+    "noNestedAnchors": true,
+    "existingRegressionTestsPassed": 6
+  },
+  "productionDeployment": false
+}

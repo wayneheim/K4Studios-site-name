@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-11T17:43:24.809Z",
+  "measurements": [
+    {
+      "viewport": 1580,
+      "text": "Cowboy Fine Art Photography\nWestern Cowboy Portraits in Painterly Fine Art",
+      "breaks": 1,
+      "lines": 2,
+      "width": 1200,
+      "scrollWidth": 1200,
+      "link": "/Cowboy-Fine-Art-Photography"
+    },
+    {
+      "viewport": 1440,
+      "text": "Cowboy Fine Art Photography\nWestern Cowboy Portraits in Painterly Fine Art",
+      "breaks": 1,
+      "lines": 2,
+      "width": 1200,
+      "scrollWidth": 1200,
+      "link": "/Cowboy-Fine-Art-Photography"
+    },
+    {
+      "viewport": 1280,
+      "text": "Cowboy Fine Art Photography\nWestern Cowboy Portraits in Painterly Fine Art",
+      "breaks": 1,
+      "lines": 2,
+      "width": 1200,
+      "scrollWidth": 1200,
+      "link": "/Cowboy-Fine-Art-Photography"
+    },
+    {
+      "viewport": 390,
+      "text": "Cowboy Fine Art Photography\nWestern Cowboy Portraits in Painterly Fine Art",
+      "breaks": 1,
+      "lines": 5,
+      "width": 358,
+      "scrollWidth": 358,
+      "link": "/Cowboy-Fine-Art-Photography"
+    }
+  ],
+  "deployed": false,
+  "lineSpacing": {
+    "lineHeight": "38.4px",
+    "fontSize": "32px",
+    "breaks": 1
+  }
+}

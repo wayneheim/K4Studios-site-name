@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-11T17:22:21.590Z",
+  "narrative": {
+    "count": 36,
+    "galleries": [
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
+    ],
+    "exactLinks": true,
+    "moreExpands": true,
+    "obsoleteShortcut": false
+  },
+  "wildWest": {
+    "count": 60
+  },
+  "scope": "Narrative widget and structured data restored to its four tombstone galleries",
+  "deployed": false
+}

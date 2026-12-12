@@ -1,4 +1,5 @@
 import { normalizeCollectionControl } from './collectionControlEvent.mjs';
+import { ARMATURE_EVENT_TYPES } from './armatureEvents.mjs';
 
 /**
  * K4 Analytics - Client-side tracking helper
@@ -662,7 +663,7 @@ function sendTrackingPayload(payloadJson: string, debugLabel?: string): void {
   const sendViaFetch = () => fetch(TRACK_ENDPOINT, {
     method: 'POST',
     body: payloadJson,
-    headers: { 'Content-Type': debugLabel === 'collection_control' ? 'text/plain;charset=UTF-8' : 'application/json' },
+    headers: { 'Content-Type': debugLabel === 'collection_control' || ARMATURE_EVENT_TYPES.includes(debugLabel || '') ? 'text/plain;charset=UTF-8' : 'application/json' },
     keepalive: true,
     cache: 'no-store',
     mode: 'cors',

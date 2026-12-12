@@ -1,0 +1,216 @@
+---
+interface Props {
+  class?: string;
+  variant?: 'standard' | 'compact';
+}
+
+const { class: className, variant = 'standard' } = Astro.props;
+const armatureUrl = '/The-Armature-Beneath-the-Legends';
+const artOfTheWestUrl = 'https://aotw.com/2026/02/painterly-photography/';
+---
+
+<aside class:list={['editorial-widget', { 'editorial-widget--compact': variant === 'compact' }, className]} data-armature-widget={variant} aria-label="In print and in conversation">
+  <p class="editorial-widget__ribbon">In print &amp; in conversation</p>
+  <a class="editorial-widget__image-link" data-armature-link="image" href={armatureUrl} aria-label="Explore The Armature Beneath the Legends">
+    <img
+      src="/images/MO-home.webp"
+      width="288"
+      height="157"
+      alt="The Armature Beneath the Legends, Wayne Heim’s Mountain Outlaw essay"
+      loading="lazy"
+      decoding="async"
+    />
+    <span class="editorial-widget__byline">By Wayne Heim</span>
+  </a>
+  <p class="editorial-widget__issue">
+    <em class="editorial-widget__publication">Mountain Outlaw</em>
+    <span class="editorial-widget__date">{variant === 'compact' ? 'Winter 2027' : "Winter '27 Edition"}</span>
+  </p>
+  <div class="editorial-widget__conversation">
+    {variant !== 'compact' && <>
+      <h3>Narrative Western Art</h3>
+      <p>What more might it ask of us?</p>
+    </>}
+    <a class="editorial-widget__cta" data-armature-link="cta" href={armatureUrl}>{variant === 'compact' ? 'Explore' : 'Explore the Conversation'} <span aria-hidden="true">→</span></a>
+  </div>
+  <a class="editorial-widget__also" data-armature-link="aotw" href={artOfTheWestUrl}>
+    <span class="editorial-widget__also-label">Also featured</span>
+    <span class="editorial-widget__publication">Art of the West</span>
+    <span class="editorial-widget__date">{variant === 'compact' ? 'March/April 2026' : "March/April '26"} <span aria-hidden="true">↗</span></span>
+  </a>
+</aside>
+
+<script>
+  import { initArmatureTracking } from '@/utils/armatureTracking';
+  initArmatureTracking();
+</script>
+
+<style>
+  .editorial-widget {
+    position: relative;
+    width: 100%;
+    max-width: 360px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: .8rem .65rem .9rem;
+    border: 2px solid #e2d6c5;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #fcf8f0, #f7f0e5);
+    box-shadow: 0 3px 12px rgb(117 88 62 / 11%);
+    text-align: center;
+    color: #493323;
+  }
+  .editorial-widget a { color: inherit; text-decoration: none; }
+  .editorial-widget__ribbon {
+    position: relative;
+    z-index: 1;
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: -1rem auto -.9rem;
+    padding: .45rem .8rem;
+    background: #a47b39;
+    color: #fffaf2;
+    font: 700 .7rem/1.25 Arial, sans-serif;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    box-shadow: 0 2px 4px rgb(71 43 20 / 15%);
+  }
+  .editorial-widget__image-link {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 6px;
+    background: #453120;
+  }
+  .editorial-widget__byline {
+    position: absolute;
+    right: .55rem;
+    bottom: .4rem;
+    color: #fffaf2;
+    font-family: Arial, sans-serif;
+    font-size: .65rem;
+    font-weight: 600;
+    font-style: italic;
+    letter-spacing: -.035em;
+    opacity: .75;
+    line-height: 1.3;
+    text-shadow: 0 1px 3px rgb(0 0 0 / 85%);
+    pointer-events: none;
+  }
+  .editorial-widget__image-link img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform .8s ease;
+  }
+  .editorial-widget__image-link:hover img { transform: scale(1.025); }
+  .editorial-widget__issue {
+    display: grid;
+    gap: .2rem;
+    margin: .55rem 0 .65rem;
+  }
+  .editorial-widget__conversation {
+    margin: 0 .6rem;
+    padding: .8rem 0 .95rem;
+    border-block: 1px solid #c9bdab;
+  }
+  .editorial-widget__conversation h3 {
+    margin: 0 0 .3rem;
+    font-family: 'Glegoo', serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #704626;
+  }
+  .editorial-widget__conversation p {
+    margin: 0 auto .85rem;
+    max-width: 27ch;
+    font-size: 1rem;
+    line-height: 1.35;
+    font-style: italic;
+  }
+  .editorial-widget a.editorial-widget__cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .55rem;
+    padding: .48rem .6rem;
+    border: 1px solid #a55e2c;
+    border-radius: 24px;
+    background: #93400f;
+    box-shadow: 0 2px 5px rgb(96 49 17 / 16%);
+    color: #fffaf2;
+    font-size: 1.05rem;
+    font-style: italic;
+    line-height: 1.3;
+    transition: background .2s ease, box-shadow .2s ease;
+  }
+  .editorial-widget a.editorial-widget__cta:hover {
+    background: #74300c;
+    box-shadow: 0 3px 8px rgb(96 49 17 / 24%);
+  }
+  .editorial-widget__also { display: grid; gap: .2rem; padding: .7rem .2rem 0; }
+  .editorial-widget__also-label { font: 700 .65rem/1.3 Arial, sans-serif; text-transform: uppercase; letter-spacing: .1em; }
+  .editorial-widget__publication { font-family: Georgia, serif; font-size: 1.65rem; line-height: 1.2; font-style: italic; font-weight: 700; }
+  .editorial-widget__date { font: 600 .75rem/1.4 Arial, sans-serif; }
+  .editorial-widget__also:hover .editorial-widget__publication { color: #93400f; text-decoration: underline; text-underline-offset: .2em; }
+  .editorial-widget a:focus-visible { outline: 2px solid #93400f; outline-offset: 4px; }
+  .editorial-widget[data-armature-widget="standard"] { padding-bottom: .65rem; }
+  [data-armature-widget="standard"] .editorial-widget__publication { font-size: 1.3rem; line-height: 1.1; }
+  [data-armature-widget="standard"] .editorial-widget__issue { gap: .1rem; margin: .35rem 0 .4rem; }
+  [data-armature-widget="standard"] .editorial-widget__conversation { padding: .5rem 0; }
+  [data-armature-widget="standard"] .editorial-widget__conversation h3 { margin-bottom: .15rem; font-size: 1rem; line-height: 1.1; }
+  [data-armature-widget="standard"] .editorial-widget__conversation p { margin-bottom: .4rem; font-size: .85rem; line-height: 1.2; }
+  [data-armature-widget="standard"] a.editorial-widget__cta { margin-block: 0; padding-block: .35rem; line-height: 1.15; }
+  [data-armature-widget="standard"] .editorial-widget__also { gap: .1rem; padding-top: .45rem; }
+  [data-armature-widget="standard"] .editorial-widget__date { font-weight: 400; line-height: 1.2; }
+  .editorial-widget--compact {
+    max-width: 250px;
+    padding: .65rem .55rem;
+    border-color: #e8e0d5;
+    border-radius: 7px;
+    background: linear-gradient(135deg, #fcf8f0, #f7f0e5);
+    box-shadow: none;
+  }
+  .editorial-widget--compact .editorial-widget__ribbon {
+    margin: -1rem auto -.9rem;
+    padding: .45rem .6rem;
+    font-size: .6rem;
+    letter-spacing: .065em;
+  }
+  .editorial-widget--compact .editorial-widget__issue {
+    gap: .1rem;
+    margin: .3rem 0;
+  }
+  .editorial-widget--compact .editorial-widget__conversation {
+    margin: 0 .2rem;
+    padding: .4rem 0 .45rem;
+    border-color: #e8e0d5;
+  }
+  .editorial-widget--compact .editorial-widget__conversation h3 { margin-bottom: .15rem; font-size: .95rem; line-height: 1.1; }
+  .editorial-widget--compact .editorial-widget__conversation p {
+    margin-bottom: .4rem;
+    font-size: .85rem;
+    line-height: 1.2;
+  }
+  .editorial-widget--compact a.editorial-widget__cta {
+    width: fit-content;
+    margin-inline: auto;
+    padding: .35rem 1rem;
+    border-color: #cbb299;
+    background: transparent;
+    box-shadow: none;
+    color: #8b451e;
+    font-size: .85rem;
+  }
+  .editorial-widget--compact a.editorial-widget__cta:hover { background: #f5ece0; }
+  .editorial-widget--compact .editorial-widget__also { gap: .1rem; padding-top: .4rem; }
+  .editorial-widget--compact .editorial-widget__also-label { font-size: .55rem; color: #806746; }
+  .editorial-widget--compact .editorial-widget__publication { font-size: 1rem; }
+  .editorial-widget--compact .editorial-widget__date { font-size: .64rem; font-weight: 400; }
+  @media (prefers-reduced-motion: reduce) {
+    .editorial-widget__image-link img, .editorial-widget__cta { transition: none; }
+    .editorial-widget__image-link:hover img { transform: none; }
+  }
+</style>

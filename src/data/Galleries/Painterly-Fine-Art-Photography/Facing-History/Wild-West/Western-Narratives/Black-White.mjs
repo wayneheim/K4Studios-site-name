@@ -57,7 +57,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 0,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 0,
+      "frontier-home-western-narratives-black-white": 0
+    }
   },
   {
     "id": "i-HfQ5NVR",
@@ -92,7 +96,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 1
+    "sortOrder": 1,
+    "themes": {
+      "coffee-tales-western-narratives-black-white": 0,
+      "campfire-nights-western-narratives-black-white": 0
+    }
   },
   {
     "id": "i-nZbDC9C",
@@ -125,7 +133,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 2,
     "themes": {
-      "na-narrative-b-w-images": 5
+      "the-old-guard-western-narratives-black-white": 0,
+      "na-narrative-b-w-images": 0
     },
     "contentSource": "human"
   },
@@ -162,7 +171,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 3
+    "sortOrder": 3,
+    "themes": {
+      "flashpoint-western-narratives-black-white": 1
+    }
   },
   {
     "id": "i-Ld6kTtM",
@@ -199,7 +211,10 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 4
+    "sortOrder": 4,
+    "themes": {
+      "gunfights-western-narratives-black-white": 0
+    }
   },
   {
     "id": "i-rqk5Kdk",
@@ -237,7 +252,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 5
+    "sortOrder": 5,
+    "themes": {
+      "the-old-guard-western-narratives-black-white": 1
+    }
   },
   {
     "id": "i-kp5NHNw",
@@ -272,7 +290,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 6
+    "sortOrder": 6,
+    "themes": {
+      "gunfights-western-narratives-black-white": 1
+    }
   },
   {
     "id": "i-Txh4c8k",
@@ -307,7 +328,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 7
+    "sortOrder": 7,
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 0
+    }
   },
   {
     "id": "i-dZKzBBQ",
@@ -345,7 +369,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 8
+    "sortOrder": 8,
+    "themes": {
+      "gunfights-western-narratives-black-white": 2
+    }
   },
   {
     "id": "i-GSk4JS8",
@@ -378,7 +405,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 9
+    "sortOrder": 9,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 0
+    }
   },
   {
     "id": "i-cGDk6Nc",
@@ -416,7 +446,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 10
+    "sortOrder": 10,
+    "themes": {
+      "gunfights-western-narratives-black-white": 3,
+      "flashpoint-western-narratives-black-white": 2
+    }
   },
   {
     "id": "i-qwFCjLp",
@@ -454,7 +488,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 11
+    "sortOrder": 11,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 1,
+      "cowboys-at-work-western-narratives-black-white": 1
+    }
   },
   {
     "id": "i-rsPNzJr",
@@ -490,7 +528,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 12
+    "sortOrder": 12,
+    "themes": {
+      "gunfights-western-narratives-black-white": 4
+    }
   },
   {
     "id": "i-JvnhWXr",
@@ -528,7 +569,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 13
+    "sortOrder": 13,
+    "themes": {
+      "flashpoint-western-narratives-black-white": 3,
+      "lawmen-outlaws-western-narratives-black-white": 0
+    }
   },
   {
     "id": "i-zTWQkqD",
@@ -566,7 +611,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 14
+    "sortOrder": 14,
+    "themes": {
+      "flashpoint-western-narratives-black-white": 4,
+      "frontier-home-western-narratives-black-white": 1
+    }
   },
   {
     "id": "i-hrx5g4S",
@@ -610,7 +659,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 15,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "lawmen-outlaws-western-narratives-black-white": 1
+    }
   },
   {
     "id": "i-dLDF4Q6",
@@ -648,7 +700,12 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 16
+    "sortOrder": 16,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 2,
+      "frontier-home-western-narratives-black-white": 2,
+      "love-farewells-western-narratives-black-white": 0
+    }
   },
   {
     "id": "i-ffzG95X",
@@ -692,7 +749,12 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 17
+    "sortOrder": 17,
+    "themes": {
+      "flashpoint-western-narratives-black-white": 5,
+      "frontier-home-western-narratives-black-white": 3,
+      "the-old-guard-western-narratives-black-white": 2
+    }
   },
   {
     "id": "i-FnZ68h3",
@@ -730,7 +792,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 18
+    "sortOrder": 18,
+    "themes": {
+      "flashpoint-western-narratives-black-white": 6,
+      "frontier-home-western-narratives-black-white": 4
+    }
   },
   {
     "id": "i-2VTWJ3R",
@@ -770,7 +836,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 19
+    "sortOrder": 19,
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 2
+    }
   },
   {
     "id": "i-tbctTrL",
@@ -809,7 +878,12 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 20
+    "sortOrder": 20,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 3,
+      "frontier-home-western-narratives-black-white": 5,
+      "love-farewells-western-narratives-black-white": 1
+    }
   },
   {
     "id": "i-stm5tCK",
@@ -849,7 +923,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 21,
     "themes": {
-      "na-narrative-b-w-images": 10
+      "horses-western-narratives-black-white": 0,
+      "the-long-trail-western-narratives-black-white": 0
     },
     "contentSource": "human"
   },
@@ -886,7 +961,12 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 22
+    "sortOrder": 22,
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 0,
+      "horses-western-narratives-black-white": 1,
+      "dust-thunder-western-narratives-black-white": 0
+    }
   },
   {
     "id": "i-M95HTNH",
@@ -930,7 +1010,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 23,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 4
+    }
   },
   {
     "id": "i-TzGJNJz",
@@ -965,7 +1048,10 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 24,
     "themes": {
-      "cowboys-with-horses": 2
+      "cowboys-with-horses": 2,
+      "cowboys-horses-western-narratives-black-white": 1,
+      "dust-thunder-western-narratives-black-white": 1,
+      "the-long-trail-western-narratives-black-white": 1
     },
     "contentSource": "human"
   },
@@ -1002,7 +1088,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 25,
     "themes": {
-      "cowboys-with-horses": 0
+      "cowboys-with-horses": 0,
+      "horses-western-narratives-black-white": 2,
+      "flashpoint-western-narratives-black-white": 7
     }
   },
   {
@@ -1040,7 +1128,10 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 26,
     "themes": {
-      "cowboys-with-horses": 5
+      "cowboys-with-horses": 5,
+      "cowboys-horses-western-narratives-black-white": 2,
+      "lawmen-outlaws-western-narratives-black-white": 2,
+      "dust-thunder-western-narratives-black-white": 2
     },
     "contentSource": "human"
   },
@@ -1081,7 +1172,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 27
+    "sortOrder": 27,
+    "themes": {
+      "dust-thunder-western-narratives-black-white": 3,
+      "campfire-nights-western-narratives-black-white": 1
+    }
   },
   {
     "id": "i-dFdV442",
@@ -1116,7 +1211,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 28
+    "sortOrder": 28,
+    "themes": {
+      "flashpoint-western-narratives-black-white": 8
+    }
   },
   {
     "id": "i-KgKZZxg",
@@ -1155,7 +1253,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 29
+    "sortOrder": 29,
+    "themes": {
+      "lawmen-outlaws-western-narratives-black-white": 3,
+      "campfire-nights-western-narratives-black-white": 2
+    }
   },
   {
     "id": "i-dTxwFN4",
@@ -1200,7 +1302,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 30
+    "sortOrder": 30,
+    "themes": {
+      "coffee-tales-western-narratives-black-white": 1,
+      "campfire-nights-western-narratives-black-white": 3
+    }
   },
   {
     "id": "i-DJMTZ8z",
@@ -1239,7 +1345,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 31
+    "sortOrder": 31,
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 3
+    }
   },
   {
     "id": "i-kp6HLCx",
@@ -1278,7 +1387,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 32
+    "sortOrder": 32,
+    "themes": {
+      "frontier-home-western-narratives-black-white": 6
+    }
   },
   {
     "id": "i-4s2pK5Z",
@@ -1321,7 +1433,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 33
+    "sortOrder": 33,
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 4
+    }
   },
   {
     "id": "i-RK9HRjR",
@@ -1358,7 +1473,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 34,
     "themes": {
-      "cowboys-with-horses": 3
+      "cowboys-with-horses": 3,
+      "cowboys-horses-western-narratives-black-white": 3,
+      "the-long-trail-western-narratives-black-white": 2
     }
   },
   {
@@ -1403,7 +1520,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 35
+    "sortOrder": 35,
+    "themes": {
+      "lawmen-outlaws-western-narratives-black-white": 4
+    }
   },
   {
     "id": "i-RMdScDd",
@@ -1443,7 +1563,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 36,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 9
+    }
   },
   {
     "id": "i-hXKvJHC",
@@ -1480,7 +1603,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 37
+    "sortOrder": 37,
+    "themes": {
+      "flashpoint-western-narratives-black-white": 10
+    }
   },
   {
     "id": "i-wS6x5S5",
@@ -1519,7 +1645,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 38
+    "sortOrder": 38,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 5,
+      "flashpoint-western-narratives-black-white": 11
+    }
   },
   {
     "id": "i-7vSccct",
@@ -1551,7 +1681,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 39,
     "themes": {
-      "na-narrative-b-w-images": 0
+      "flashpoint-western-narratives-black-white": 12,
+      "na-narrative-b-w-images": 1
     }
   },
   {
@@ -1596,7 +1727,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 40
+    "sortOrder": 40,
+    "themes": {
+      "flashpoint-western-narratives-black-white": 13,
+      "lawmen-outlaws-western-narratives-black-white": 5
+    }
   },
   {
     "id": "i-BBZjZD6",
@@ -1641,7 +1776,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 41,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 5
+    }
   },
   {
     "id": "i-xfqTp8K",
@@ -1684,7 +1822,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 42
+    "sortOrder": 42,
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 6
+    }
   },
   {
     "id": "i-hMJZN2m",
@@ -1728,7 +1869,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 43
+    "sortOrder": 43,
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 7,
+      "the-long-trail-western-narratives-black-white": 3
+    }
   },
   {
     "id": "i-bvbHPHN",
@@ -1772,7 +1917,12 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 44
+    "sortOrder": 44,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 6,
+      "the-long-trail-western-narratives-black-white": 4,
+      "love-farewells-western-narratives-black-white": 2
+    }
   },
   {
     "id": "i-wpFH7zn",
@@ -1816,7 +1966,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 45
+    "sortOrder": 45,
+    "themes": {
+      "flashpoint-western-narratives-black-white": 14,
+      "lawmen-outlaws-western-narratives-black-white": 6
+    }
   },
   {
     "id": "i-W5d8Ss8",
@@ -1859,7 +2013,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 46
+    "sortOrder": 46,
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 4,
+      "frontier-women-western-narratives-black-white": 7
+    }
   },
   {
     "id": "i-MnBn4kW",
@@ -1902,7 +2060,12 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 47
+    "sortOrder": 47,
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 8,
+      "campfire-nights-western-narratives-black-white": 4,
+      "the-old-guard-western-narratives-black-white": 3
+    }
   },
   {
     "id": "i-BQw2kzC",
@@ -1947,7 +2110,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 48,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights-western-narratives-black-white": 5,
+      "the-old-guard-western-narratives-black-white": 4
+    }
   },
   {
     "id": "i-N3S92fb",
@@ -1985,7 +2152,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 49,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home-western-narratives-black-white": 7
+    }
   },
   {
     "id": "i-PvHHPSq",
@@ -2019,7 +2189,10 @@ export const galleryData = [
     "rating": 5,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 50
+    "sortOrder": 50,
+    "themes": {
+      "frontier-home-western-narratives-black-white": 8
+    }
   },
   {
     "id": "i-d7DbWRC",
@@ -2056,7 +2229,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 51,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 9,
+      "coffee-tales-western-narratives-black-white": 2
+    }
   },
   {
     "id": "i-Vpmx6ck",
@@ -2095,7 +2272,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 52
+    "sortOrder": 52,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 8,
+      "cowboys-at-work-western-narratives-black-white": 10
+    }
   },
   {
     "id": "i-PfVhxQT",
@@ -2137,7 +2318,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 53
+    "sortOrder": 53,
+    "themes": {
+      "coffee-tales-western-narratives-black-white": 3,
+      "campfire-nights-western-narratives-black-white": 6
+    }
   },
   {
     "id": "i-tpLxDbH",
@@ -2181,7 +2366,12 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 54
+    "sortOrder": 54,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 9,
+      "coffee-tales-western-narratives-black-white": 4,
+      "campfire-nights-western-narratives-black-white": 7
+    }
   },
   {
     "id": "i-53b8wQ2",
@@ -2221,7 +2411,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 55
+    "sortOrder": 55,
+    "themes": {
+      "coffee-tales-western-narratives-black-white": 5,
+      "campfire-nights-western-narratives-black-white": 8
+    }
   },
   {
     "id": "i-Bfms6gj",
@@ -2259,7 +2453,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 56
+    "sortOrder": 56,
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 11,
+      "the-old-guard-western-narratives-black-white": 5
+    }
   },
   {
     "id": "i-6mQrB7h",
@@ -2294,7 +2492,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 57,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 10,
+      "frontier-home-western-narratives-black-white": 9
+    }
   },
   {
     "id": "i-KWLFPL9",
@@ -2338,7 +2540,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 58
+    "sortOrder": 58,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 11,
+      "frontier-home-western-narratives-black-white": 10
+    }
   },
   {
     "id": "i-nd3Wr3d",
@@ -2375,7 +2581,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 59
+    "sortOrder": 59,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 12,
+      "coffee-tales-western-narratives-black-white": 6
+    }
   },
   {
     "id": "i-zShFkKV",
@@ -2412,7 +2622,11 @@ export const galleryData = [
     "rating": 3,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 60
+    "sortOrder": 60,
+    "themes": {
+      "frontier-home-western-narratives-black-white": 11,
+      "love-farewells-western-narratives-black-white": 3
+    }
   },
   {
     "id": "i-tMGHpqv",
@@ -2451,7 +2665,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 61,
     "themes": {
-      "na-narrative-b-w-images": 1
+      "cowboys-horses-western-narratives-black-white": 5,
+      "frontier-women-western-narratives-black-white": 13,
+      "the-long-trail-western-narratives-black-white": 5
     },
     "contentSource": "human"
   },
@@ -2492,7 +2708,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 62,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 12
+    }
   },
   {
     "id": "i-8NsWqJQ",
@@ -2518,7 +2737,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 63,
     "themes": {
-      "na-narrative-b-w-images": 4
+      "flashpoint-western-narratives-black-white": 15,
+      "na-narrative-b-w-images": 2
     },
     "contentSource": "ai"
   },
@@ -2556,7 +2776,10 @@ export const galleryData = [
     "rating": 3,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 64
+    "sortOrder": 64,
+    "themes": {
+      "gunfights-western-narratives-black-white": 5
+    }
   },
   {
     "id": "i-2tXvL9T",
@@ -2592,7 +2815,10 @@ export const galleryData = [
     "rating": 3,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 65
+    "sortOrder": 65,
+    "themes": {
+      "gunfights-western-narratives-black-white": 6
+    }
   },
   {
     "id": "i-863RbPv",
@@ -2627,7 +2853,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 66,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights-western-narratives-black-white": 7
+    }
   },
   {
     "id": "i-Pd3vWBk",
@@ -2664,7 +2893,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 67,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 14,
+      "frontier-home-western-narratives-black-white": 12
+    }
   },
   {
     "id": "i-Bq4p96c",
@@ -2703,7 +2936,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 68,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 15,
+      "love-farewells-western-narratives-black-white": 4
+    }
   },
   {
     "id": "i-vgJmVxZ",
@@ -2738,7 +2975,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 69
+    "sortOrder": 69,
+    "themes": {
+      "coffee-tales-western-narratives-black-white": 7
+    }
   },
   {
     "id": "i-pdW6WgR",
@@ -2816,7 +3056,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 71,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 16
+    }
   },
   {
     "id": "i-m3DqTjX",
@@ -2853,7 +3096,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 72,
     "themes": {
-      "na-narrative-b-w-images": 2
+      "horses-western-narratives-black-white": 3,
+      "na-narrative-b-w-images": 3
     }
   },
   {
@@ -2891,7 +3135,10 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "show",
-    "sortOrder": 73
+    "sortOrder": 73,
+    "themes": {
+      "horses-western-narratives-black-white": 4
+    }
   },
   {
     "id": "i-L29gZ2Q",
@@ -2929,7 +3176,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 74
+    "sortOrder": 74,
+    "themes": {
+      "flashpoint-western-narratives-black-white": 17
+    }
   },
   {
     "id": "i-Gqw3s5s",
@@ -2968,7 +3218,12 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 75,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 18,
+      "frontier-home-western-narratives-black-white": 13,
+      "the-old-guard-western-narratives-black-white": 6
+    }
   },
   {
     "id": "i-7kjvcxD",
@@ -3005,7 +3260,10 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 76
+    "sortOrder": 76,
+    "themes": {
+      "coffee-tales-western-narratives-black-white": 8
+    }
   },
   {
     "id": "i-QsNP7mR",
@@ -3042,7 +3300,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 77,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "lawmen-outlaws-western-narratives-black-white": 7,
+      "the-old-guard-western-narratives-black-white": 7
+    }
   },
   {
     "id": "i-nnV6qtS",
@@ -3080,7 +3342,10 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 78,
     "themes": {
-      "cowboys-with-horses": 15
+      "cowboys-with-horses": 15,
+      "cowboys-horses-western-narratives-black-white": 6,
+      "horses-western-narratives-black-white": 5,
+      "the-long-trail-western-narratives-black-white": 6
     },
     "contentSource": "human"
   },
@@ -3115,7 +3380,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 79,
     "themes": {
-      "na-narrative-b-w-images": 13
+      "flashpoint-western-narratives-black-white": 19,
+      "na-narrative-b-w-images": 4
     },
     "contentSource": "human"
   },
@@ -3156,7 +3422,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 80,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-trail-western-narratives-black-white": 7
+    }
   },
   {
     "id": "i-cxmJsHf",
@@ -3195,7 +3464,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 81,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses-western-narratives-black-white": 6
+    }
   },
   {
     "id": "i-dTzLRVW",
@@ -3232,7 +3504,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 82,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights-western-narratives-black-white": 8
+    }
   },
   {
     "id": "i-KNRMjjD",
@@ -3270,7 +3545,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 83
+    "sortOrder": 83,
+    "themes": {
+      "gunfights-western-narratives-black-white": 9
+    }
   },
   {
     "id": "i-6vszqTK",
@@ -3306,7 +3584,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 84,
     "themes": {
-      "na-narrative-b-w-images": 7
+      "the-long-trail-western-narratives-black-white": 8,
+      "na-narrative-b-w-images": 5
     }
   },
   {
@@ -3339,7 +3618,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 85
+    "sortOrder": 85,
+    "themes": {
+      "flashpoint-western-narratives-black-white": 20
+    }
   },
   {
     "id": "i-qJLHBWD",
@@ -3372,7 +3654,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 86,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 21,
+      "lawmen-outlaws-western-narratives-black-white": 8
+    }
   },
   {
     "id": "i-FJWqP6b",
@@ -3405,7 +3691,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 87,
     "themes": {
-      "na-narrative-b-w-images": 14
+      "flashpoint-western-narratives-black-white": 22,
+      "na-narrative-b-w-images": 6
     }
   },
   {
@@ -3439,7 +3726,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 88,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights-western-narratives-black-white": 10
+    }
   },
   {
     "id": "i-4sbVfhW",
@@ -3472,7 +3762,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 89,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 23
+    }
   },
   {
     "id": "i-7zpT5Hs",
@@ -3508,7 +3801,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 90,
     "themes": {
-      "na-narrative-b-w-images": 12
+      "the-long-trail-western-narratives-black-white": 9,
+      "na-narrative-b-w-images": 7
     }
   },
   {
@@ -3544,7 +3838,10 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 91,
     "themes": {
-      "cowboys-with-horses": 14
+      "cowboys-with-horses": 14,
+      "cowboys-horses-western-narratives-black-white": 7,
+      "horses-western-narratives-black-white": 7,
+      "the-long-trail-western-narratives-black-white": 10
     }
   },
   {
@@ -3582,7 +3879,12 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 92
+    "sortOrder": 92,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 16,
+      "campfire-nights-western-narratives-black-white": 9,
+      "frontier-home-western-narratives-black-white": 14
+    }
   },
   {
     "id": "i-8rx6BzZ",
@@ -3619,7 +3921,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 93
+    "sortOrder": 93,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 17,
+      "frontier-home-western-narratives-black-white": 15
+    }
   },
   {
     "id": "i-bhb655B",
@@ -3652,7 +3958,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 94,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coffee-tales-western-narratives-black-white": 9,
+      "campfire-nights-western-narratives-black-white": 10
+    }
   },
   {
     "id": "i-G7vCDcw",
@@ -3689,7 +3999,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 95,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 18,
+      "campfire-nights-western-narratives-black-white": 11
+    }
   },
   {
     "id": "i-RKgJWdw",
@@ -3730,7 +4044,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 96
+    "sortOrder": 96,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 19,
+      "campfire-nights-western-narratives-black-white": 12
+    }
   },
   {
     "id": "i-sGtzTtH",
@@ -3769,7 +4087,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 97,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 13
+    }
   },
   {
     "id": "i-shXMJQg",
@@ -3807,7 +4128,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 98
+    "sortOrder": 98,
+    "themes": {
+      "lawmen-outlaws-western-narratives-black-white": 9
+    }
   },
   {
     "id": "i-gvxp8b8",
@@ -3840,7 +4164,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 99,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "lawmen-outlaws-western-narratives-black-white": 10,
+      "the-old-guard-western-narratives-black-white": 8
+    }
   },
   {
     "id": "i-CT5ds2V",
@@ -3875,7 +4203,10 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 100,
     "themes": {
-      "cowboys-with-horses": 7
+      "cowboys-with-horses": 7,
+      "horses-western-narratives-black-white": 8,
+      "cowboys-at-work-western-narratives-black-white": 14,
+      "the-long-trail-western-narratives-black-white": 11
     },
     "contentSource": "human"
   },
@@ -3911,7 +4242,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 101
+    "sortOrder": 101,
+    "themes": {
+      "love-farewells-western-narratives-black-white": 5
+    }
   },
   {
     "id": "i-Q9hVLPk",
@@ -3943,7 +4277,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 102,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 20,
+      "frontier-home-western-narratives-black-white": 16
+    }
   },
   {
     "id": "i-pqcmRth",
@@ -3975,7 +4313,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 103,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 21,
+      "frontier-home-western-narratives-black-white": 17
+    }
   },
   {
     "id": "i-6wdPMth",
@@ -4010,7 +4352,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 104
+    "sortOrder": 104,
+    "themes": {
+      "frontier-home-western-narratives-black-white": 18
+    }
   },
   {
     "id": "i-GtR9WBH",
@@ -4042,7 +4387,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 105,
     "themes": {
-      "cowboys-with-horses": 8
+      "cowboys-with-horses": 8,
+      "horses-western-narratives-black-white": 9,
+      "the-long-trail-western-narratives-black-white": 12
     }
   },
   {
@@ -4082,7 +4429,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 106,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 24
+    }
   },
   {
     "id": "i-FKmvVCn",
@@ -4121,7 +4471,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 107,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 25
+    }
   },
   {
     "id": "i-KG7ZwXT",
@@ -4157,7 +4510,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 108,
     "themes": {
-      "na-narrative-b-w-images": 6
+      "the-long-trail-western-narratives-black-white": 13,
+      "na-narrative-b-w-images": 8
     }
   },
   {
@@ -4195,7 +4549,10 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 109,
     "themes": {
-      "cowboys-with-horses": 10
+      "cowboys-with-horses": 10,
+      "cowboys-horses-western-narratives-black-white": 8,
+      "horses-western-narratives-black-white": 10,
+      "the-old-guard-western-narratives-black-white": 9
     },
     "contentSource": "human"
   },
@@ -4233,7 +4590,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 110,
     "themes": {
-      "na-narrative-b-w-images": 3
+      "frontier-women-western-narratives-black-white": 22,
+      "frontier-home-western-narratives-black-white": 19
     }
   },
   {
@@ -4265,7 +4623,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 111
+    "sortOrder": 111,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 23,
+      "frontier-home-western-narratives-black-white": 20
+    }
   },
   {
     "id": "i-5xcvjQJ",
@@ -4302,7 +4664,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 112,
     "themes": {
-      "na-narrative-b-w-images": 9
+      "frontier-women-western-narratives-black-white": 24,
+      "love-farewells-western-narratives-black-white": 6
     },
     "contentSource": "human"
   },
@@ -4340,7 +4703,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 113
+    "sortOrder": 113,
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 9,
+      "flashpoint-western-narratives-black-white": 26
+    }
   },
   {
     "id": "i-6xL8p7Z",
@@ -4378,7 +4745,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 114,
     "themes": {
-      "cowboys-with-horses": 11
+      "cowboys-with-horses": 11,
+      "the-long-trail-western-narratives-black-white": 14
     }
   },
   {
@@ -4415,7 +4783,10 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 115,
     "themes": {
-      "cowboys-with-horses": 1
+      "cowboys-with-horses": 1,
+      "horses-western-narratives-black-white": 11,
+      "dust-thunder-western-narratives-black-white": 4,
+      "the-long-trail-western-narratives-black-white": 15
     }
   },
   {
@@ -4454,7 +4825,10 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 116,
     "themes": {
-      "cowboys-with-horses": 12
+      "cowboys-with-horses": 12,
+      "cowboys-horses-western-narratives-black-white": 10,
+      "horses-western-narratives-black-white": 12,
+      "the-long-trail-western-narratives-black-white": 16
     },
     "contentSource": "human"
   },
@@ -4492,7 +4866,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 117,
     "themes": {
-      "na-narrative-b-w-images": 11
+      "flashpoint-western-narratives-black-white": 27,
+      "na-narrative-b-w-images": 9
     }
   },
   {
@@ -4532,7 +4907,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 118,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses-western-narratives-black-white": 13
+    }
   },
   {
     "id": "i-58vzHcQ",
@@ -4569,7 +4947,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 119
+    "sortOrder": 119,
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 15
+    }
   },
   {
     "id": "i-vnbxvkh",
@@ -4608,7 +4989,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 120,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-trail-western-narratives-black-white": 17
+    }
   },
   {
     "id": "i-NrDBPzM",
@@ -4646,7 +5030,10 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 121
+    "sortOrder": 121,
+    "themes": {
+      "campfire-nights-western-narratives-black-white": 13
+    }
   },
   {
     "id": "i-sh8X4Vg",
@@ -4682,7 +5069,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 122
+    "sortOrder": 122,
+    "themes": {
+      "flashpoint-western-narratives-black-white": 28
+    }
   },
   {
     "id": "i-pmdsNRZ",
@@ -4717,7 +5107,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 123
+    "sortOrder": 123,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 25,
+      "flashpoint-western-narratives-black-white": 29
+    }
   },
   {
     "id": "i-t79qS8x",
@@ -4760,7 +5154,12 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 124
+    "sortOrder": 124,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 26,
+      "campfire-nights-western-narratives-black-white": 14,
+      "frontier-home-western-narratives-black-white": 21
+    }
   },
   {
     "id": "i-CcZtSGv",
@@ -4794,7 +5193,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 125
+    "sortOrder": 125,
+    "themes": {
+      "the-old-guard-western-narratives-black-white": 10
+    }
   },
   {
     "id": "i-Q3ZbWvV",
@@ -4832,7 +5234,10 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 126
+    "sortOrder": 126,
+    "themes": {
+      "frontier-home-western-narratives-black-white": 22
+    }
   },
   {
     "id": "i-vc6XQPf",
@@ -4869,7 +5274,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 127,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 30
+    }
   },
   {
     "id": "i-BJWt4zd",
@@ -4895,7 +5303,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 128,
     "themes": {
-      "na-narrative-b-w-images": 8
+      "na-narrative-b-w-images": 10
     },
     "contentSource": "ai"
   },
@@ -4931,7 +5339,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 129
+    "sortOrder": 129,
+    "themes": {
+      "love-farewells-western-narratives-black-white": 7
+    }
   },
   {
     "id": "i-MTX8mmk",
@@ -4967,7 +5378,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 130
+    "sortOrder": 130,
+    "themes": {
+      "frontier-home-western-narratives-black-white": 23
+    }
   },
   {
     "id": "i-xsqsCKz",
@@ -5011,7 +5425,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 131
+    "sortOrder": 131,
+    "themes": {
+      "frontier-women-western-narratives-black-white": 27
+    }
   },
   {
     "id": "i-hM67hBK",
@@ -5049,7 +5466,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 132,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-trail-western-narratives-black-white": 18
+    }
   },
   {
     "id": "i-FqBfMJG",
@@ -5086,7 +5506,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 133,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 28,
+      "frontier-home-western-narratives-black-white": 24
+    }
   },
   {
     "id": "i-xMCZJNR",
@@ -5125,7 +5549,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 134,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home-western-narratives-black-white": 25,
+      "the-old-guard-western-narratives-black-white": 11
+    }
   },
   {
     "id": "i-KHf6d46",
@@ -5163,7 +5591,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 135
+    "sortOrder": 135,
+    "themes": {
+      "coffee-tales-western-narratives-black-white": 10
+    }
   },
   {
     "id": "i-tZhtz8w",
@@ -5200,7 +5631,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 136,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 11,
+      "horses-western-narratives-black-white": 14,
+      "the-long-trail-western-narratives-black-white": 19
+    }
   },
   {
     "id": "i-nKHmkvM",
@@ -5239,7 +5675,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 137,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "lawmen-outlaws-western-narratives-black-white": 11
+    }
   },
   {
     "id": "i-9vczZrF",
@@ -5277,7 +5716,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 138,
     "themes": {
-      "cowboys-with-horses": 9
+      "cowboys-with-horses": 9,
+      "cowboys-horses-western-narratives-black-white": 12,
+      "dust-thunder-western-narratives-black-white": 5
     },
     "contentSource": "human"
   },
@@ -5314,7 +5755,11 @@ export const galleryData = [
     "rating": 3,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 139
+    "sortOrder": 139,
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 13,
+      "the-long-trail-western-narratives-black-white": 20
+    }
   },
   {
     "id": "i-fvTqCvv",
@@ -5350,7 +5795,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 140,
     "themes": {
-      "cowboys-with-horses": 4
+      "cowboys-with-horses": 4,
+      "cowboys-horses-western-narratives-black-white": 14,
+      "dust-thunder-western-narratives-black-white": 6
     }
   },
   {
@@ -5389,7 +5836,12 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "show",
-    "sortOrder": 141
+    "sortOrder": 141,
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 15,
+      "horses-western-narratives-black-white": 15,
+      "dust-thunder-western-narratives-black-white": 7
+    }
   },
   {
     "id": "i-VNxbb8k",
@@ -5414,7 +5866,11 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 142,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "horses-western-narratives-black-white": 16,
+      "the-long-trail-western-narratives-black-white": 21
+    }
   },
   {
     "id": "i-7d3jWrb",
@@ -5437,7 +5893,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 143,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-old-guard-western-narratives-black-white": 12
+    }
   },
   {
     "id": "i-fhnpqP8",
@@ -5462,7 +5921,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 144,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-old-guard-western-narratives-black-white": 13
+    }
   },
   {
     "id": "i-99sTMBF",
@@ -5489,7 +5951,11 @@ export const galleryData = [
     "contentSource": "ai",
     "first_seen": "2026-07-14",
     "autoGenerated": true,
-    "autoTitle": false
+    "autoTitle": false,
+    "themes": {
+      "the-long-trail-western-narratives-black-white": 22,
+      "na-narrative-b-w-images": 11
+    }
   },
   {
     "id": "i-8Gs57P9",
@@ -5516,7 +5982,10 @@ export const galleryData = [
     "contentSource": "ai",
     "first_seen": "2026-07-14",
     "autoGenerated": true,
-    "autoTitle": false
+    "autoTitle": false,
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 16
+    }
   },
   {
     "id": "i-vmMfszQ",
@@ -5543,7 +6012,11 @@ export const galleryData = [
     "contentSource": "ai",
     "first_seen": "2026-07-14",
     "autoGenerated": true,
-    "autoTitle": false
+    "autoTitle": false,
+    "themes": {
+      "coffee-tales-western-narratives-black-white": 11,
+      "campfire-nights-western-narratives-black-white": 15
+    }
   },
   {
     "id": "i-kKcx52H",
@@ -5588,7 +6061,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 148,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 29
+    }
   },
   {
     "id": "i-7Z2rczf",
@@ -5633,7 +6109,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 149,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 30,
+      "the-long-trail-western-narratives-black-white": 23
+    }
   },
   {
     "id": "i-vDwX3B8",
@@ -5681,7 +6161,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 150,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 17,
+      "gunfights-western-narratives-black-white": 11,
+      "the-long-trail-western-narratives-black-white": 24
+    }
   },
   {
     "id": "i-4NBJjDX",
@@ -5728,7 +6213,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 151,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses-western-narratives-black-white": 17,
+      "dust-thunder-western-narratives-black-white": 8,
+      "the-long-trail-western-narratives-black-white": 25
+    }
   },
   {
     "id": "i-5csGp2n",
@@ -5772,7 +6262,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 152,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 31
+    }
   },
   {
     "id": "i-wG2H7zm",
@@ -5823,7 +6316,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 153,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 32
+    }
   },
   {
     "id": "i-j3RgBNG",
@@ -5864,7 +6360,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 154,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-narratives-black-white": 14
+    }
   },
   {
     "id": "i-9xnQbpJ",
@@ -5913,7 +6412,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 155,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights-western-narratives-black-white": 16
+    }
   },
   {
     "id": "i-wvg9ZKg",
@@ -5961,7 +6463,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 156,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 18,
+      "horses-western-narratives-black-white": 18,
+      "dust-thunder-western-narratives-black-white": 9
+    }
   },
   {
     "id": "i-KfBpfF6",
@@ -6015,7 +6522,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 157,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 19,
+      "horses-western-narratives-black-white": 19,
+      "flashpoint-western-narratives-black-white": 33
+    }
   },
   {
     "id": "i-SbND2kk",
@@ -6065,7 +6577,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 158,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 20,
+      "horses-western-narratives-black-white": 20
+    }
   },
   {
     "id": "i-b94MfwV",
@@ -6122,7 +6638,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 159,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses-western-narratives-black-white": 21,
+      "dust-thunder-western-narratives-black-white": 10,
+      "the-long-trail-western-narratives-black-white": 26
+    }
   },
   {
     "id": "i-Mw2qHrj",
@@ -6171,7 +6692,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 160,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-b-w-images": 12
+    }
   },
   {
     "id": "i-SWgzjbr",
@@ -6217,7 +6741,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 161,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 31,
+      "the-old-guard-western-narratives-black-white": 15,
+      "na-narrative-b-w-images": 13
+    }
   },
   {
     "id": "i-Wf6JT6Z",
@@ -6263,7 +6792,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 162,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 34,
+      "lawmen-outlaws-western-narratives-black-white": 12
+    }
   },
   {
     "id": "i-b2ctkGC",
@@ -6313,7 +6846,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 163,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 35
+    }
   },
   {
     "id": "i-NK73FJ9",
@@ -6362,7 +6898,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 164,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 32,
+      "love-farewells-western-narratives-black-white": 8,
+      "na-narrative-b-w-images": 14
+    }
   },
   {
     "id": "i-Pz3rfmR",
@@ -6411,7 +6952,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 165,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coffee-tales-western-narratives-black-white": 12
+    }
   },
   {
     "id": "i-BRh4835",
@@ -6455,7 +6999,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 166,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-trail-western-narratives-black-white": 27,
+      "frontier-home-western-narratives-black-white": 26
+    }
   },
   {
     "id": "i-R5K27Hv",
@@ -6500,7 +7048,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 167,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 21,
+      "horses-western-narratives-black-white": 22
+    }
   },
   {
     "id": "i-QzcBW9G",
@@ -6551,7 +7103,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 168,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 33,
+      "na-narrative-b-w-images": 15
+    }
   },
   {
     "id": "i-dbK9xpf",
@@ -6600,7 +7156,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 169,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights-western-narratives-black-white": 12
+    }
   },
   {
     "id": "i-MQfFD3X",
@@ -6647,7 +7206,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 170,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 36
+    }
   },
   {
     "id": "i-QjxSGFd",
@@ -6698,7 +7260,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 171,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 34
+    }
   },
   {
     "id": "i-gVpntH9",
@@ -6750,7 +7315,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 172,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses-western-narratives-black-white": 23,
+      "love-farewells-western-narratives-black-white": 9,
+      "na-narrative-b-w-images": 16
+    }
   },
   {
     "id": "i-4m4P5PB",
@@ -6804,7 +7374,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 173,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coffee-tales-western-narratives-black-white": 13,
+      "love-farewells-western-narratives-black-white": 10
+    }
   },
   {
     "id": "i-qpFsCT6",
@@ -6839,7 +7413,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 174,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 35,
+      "love-farewells-western-narratives-black-white": 11
+    }
   },
   {
     "id": "i-cGN4m2x",
@@ -6893,7 +7471,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 175,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights-western-narratives-black-white": 13,
+      "dust-thunder-western-narratives-black-white": 11,
+      "the-long-trail-western-narratives-black-white": 28
+    }
   },
   {
     "id": "i-c8KvSxs",
@@ -6948,7 +7531,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 176,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses-western-narratives-black-white": 24,
+      "dust-thunder-western-narratives-black-white": 12
+    }
   },
   {
     "id": "i-nTkWVjB",
@@ -7001,7 +7588,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 177,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses-western-narratives-black-white": 25
+    }
   },
   {
     "id": "i-htQtDrk",
@@ -7055,7 +7645,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 178,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights-western-narratives-black-white": 14,
+      "lawmen-outlaws-western-narratives-black-white": 13
+    }
   },
   {
     "id": "i-nDVf27H",
@@ -7105,7 +7699,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 179,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-home-western-narratives-black-white": 27,
+      "love-farewells-western-narratives-black-white": 12
+    }
   },
   {
     "id": "i-nzJgHZH",
@@ -7151,7 +7749,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 180,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 36,
+      "flashpoint-western-narratives-black-white": 37,
+      "coffee-tales-western-narratives-black-white": 14
+    }
   },
   {
     "id": "i-HRVmWkS",
@@ -7202,7 +7805,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 181,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coffee-tales-western-narratives-black-white": 15,
+      "the-old-guard-western-narratives-black-white": 16
+    }
   },
   {
     "id": "i-tN2bchq",
@@ -7245,7 +7852,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 182,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 16
+    }
   },
   {
     "id": "i-StGvkhK",
@@ -7286,7 +7896,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 183,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "love-farewells-western-narratives-black-white": 13
+    }
   },
   {
     "id": "i-p8t3Jrv",
@@ -7328,7 +7941,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 184,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "lawmen-outlaws-western-narratives-black-white": 14
+    }
   },
   {
     "id": "i-7LQJtqD",
@@ -7373,7 +7989,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 185,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 17,
+      "coffee-tales-western-narratives-black-white": 16
+    }
   },
   {
     "id": "i-zhz33Wx",
@@ -7415,7 +8035,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 186,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights-western-narratives-black-white": 15
+    }
   },
   {
     "id": "i-bmR6Cq9",
@@ -7456,7 +8079,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 187,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "flashpoint-western-narratives-black-white": 38,
+      "the-old-guard-western-narratives-black-white": 17
+    }
   },
   {
     "id": "i-zCk6kBX",
@@ -7503,7 +8130,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 188,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 37,
+      "frontier-home-western-narratives-black-white": 28
+    }
   },
   {
     "id": "i-J5t9JbH",
@@ -7548,7 +8179,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 189,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "love-farewells-western-narratives-black-white": 14
+    }
   },
   {
     "id": "i-XMNrMRs",
@@ -7590,7 +8224,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 190,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-b-w-images": 17
+    }
   },
   {
     "id": "i-fCtJFdX",
@@ -7632,7 +8269,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 191,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 38,
+      "frontier-home-western-narratives-black-white": 29
+    }
   },
   {
     "id": "i-pPwW7Tm",
@@ -7670,7 +8311,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 192,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 39
+    }
   },
   {
     "id": "i-KdgTXhF",
@@ -7711,7 +8355,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 193,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "na-narrative-b-w-images": 18
+    }
   },
   {
     "id": "i-kmQBbfs",
@@ -7752,7 +8399,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 194,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-narratives-black-white": 18,
+      "na-narrative-b-w-images": 19
+    }
   },
   {
     "id": "i-qK9fkwj",
@@ -7795,7 +8446,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 195,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "horses-western-narratives-black-white": 26,
+      "cowboys-at-work-western-narratives-black-white": 18,
+      "the-long-trail-western-narratives-black-white": 29
+    }
   },
   {
     "id": "i-6hk4gXz",
@@ -7838,7 +8494,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 196,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "campfire-nights-western-narratives-black-white": 17
+    }
   },
   {
     "id": "i-gn2RzqJ",
@@ -7881,7 +8540,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 197,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women-western-narratives-black-white": 40
+    }
   },
   {
     "id": "i-8DsWgJq",
@@ -7922,7 +8584,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 198,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-narratives-black-white": 19,
+      "na-narrative-b-w-images": 20
+    }
   },
   {
     "id": "i-5QrNNHt",
@@ -7963,7 +8629,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 199,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-narratives-black-white": 19,
+      "na-narrative-b-w-images": 21
+    }
   },
   {
     "id": "i-LtrNcdT",
@@ -8009,7 +8679,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 200,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-trail-western-narratives-black-white": 30
+    }
   },
   {
     "id": "i-jhHLhDj",
@@ -8053,7 +8726,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 201,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "gunfights-western-narratives-black-white": 16,
+      "dust-thunder-western-narratives-black-white": 13
+    }
   },
   {
     "id": "i-jF6NGMV",
@@ -8105,6 +8782,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 202,
     "first_seen": "2026-12-08",
-    contentSource: "human"
+    contentSource: "human",
+    "themes": {
+      "cowboys-horses-western-narratives-black-white": 22,
+      "cowboys-at-work-western-narratives-black-white": 20,
+      "dust-thunder-western-narratives-black-white": 14
+    }
   }
 ];

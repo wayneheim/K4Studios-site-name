@@ -1,0 +1,117 @@
+{
+  "checkedAt": "2026-12-11T21:19:15.781Z",
+  "origin": "https://6b1c687dab25978f7e0d1dff--k4studios.netlify.app",
+  "passed": true,
+  "rows": [
+    {
+      "route": "/Other/Bio",
+      "status": 200,
+      "exactHref": "/The-Armature-Beneath-the-Legends",
+      "copyVerified": true
+    },
+    {
+      "route": "/Narrative-Western-Art",
+      "status": 200,
+      "exactHref": "/The-Armature-Beneath-the-Legends",
+      "copyVerified": true
+    },
+    {
+      "route": "/Contemporary-Western-Art",
+      "status": 200,
+      "exactHref": "/The-Armature-Beneath-the-Legends",
+      "copyVerified": true
+    },
+    {
+      "route": "/Other/Narrative-Vacuum",
+      "status": 200,
+      "exactHref": "/The-Armature-Beneath-the-Legends",
+      "copyVerified": true
+    },
+    {
+      "route": "/Other/Seeing",
+      "status": 200,
+      "exactHref": "/The-Armature-Beneath-the-Legends",
+      "copyVerified": true
+    },
+    {
+      "route": "/Other/Better-Mousetrap",
+      "status": 200,
+      "exactHref": "/The-Armature-Beneath-the-Legends",
+      "copyVerified": true
+    },
+    {
+      "route": "/One-Image-Movie",
+      "status": 200,
+      "exactHref": "/The-Armature-Beneath-the-Legends",
+      "copyVerified": true
+    },
+    {
+      "route": "/News-Awards",
+      "status": 200,
+      "exactHref": "/The-Armature-Beneath-the-Legends",
+      "copyVerified": true
+    },
+    {
+      "route": "/Other/Essays-Writings",
+      "status": 200,
+      "exactHref": "/The-Armature-Beneath-the-Legends",
+      "copyVerified": true
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "route": "/api/cart/quote",
+      "status": 410,
+      "expected": 410
+    },
+    {
+      "route": "/admin/GalleryDataSwapper",
+      "status": 200,
+      "expected": 200
+    }
+  ],
+  "metadata": {
+    "title": "The Armature Beneath the Legends — Wayne Heim in Mountain Outlaw | K4 Studios",
+    "robots": "index, follow, max-image-preview:large",
+    "descriptions": [
+      "There was a time when art asked more from the viewer than pure admiration. Wayne Heim's Mountain Outlaw essay on Russell, Remington, and the unnamed lives beneath the Western legends.",
+      "There was a time when art asked more from the viewer than pure admiration. Wayne Heim's Mountain Outlaw essay on Russell, Remington, and the unnamed lives beneath the Western legends.",
+      "There was a time when art asked more from the viewer than pure admiration. Wayne Heim's Mountain Outlaw essay on Russell, Remington, and the unnamed lives beneath the Western legends."
+    ],
+    "schemaDescriptions": [
+      "There was a time when art asked more from the viewer than pure admiration. Wayne Heim's Mountain Outlaw essay on Russell, Remington, and the unnamed lives beneath the Western legends.",
+      "There was a time when art asked more from the viewer than pure admiration. Wayne Heim's Mountain Outlaw essay on Russell, Remington, and the unnamed lives beneath the Western legends."
+    ],
+    "citation": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+    "isBasedOn": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+    "datePublished": "2026-12-11",
+    "redCTA": "rgb(163, 33, 24)",
+    "ctaFontSize": "14.9333px",
+    "ctaParentFontSize": "13.6px",
+    "quoteBoxes": 4,
+    "photographs": [
+      {
+        "loaded": true,
+        "src": "/img/i-9BhX2Lj/lenore-western-cowboy-art.webp?__k4delivery=r2-20261129"
+      },
+      {
+        "loaded": true,
+        "src": "/img/i-LL2Gp5r/special-delivery-western-cowboy-art.webp?__k4delivery=r2-20261129"
+      },
+      {
+        "loaded": true,
+        "src": "/img/i-HBRmWg4/cough-and-covenant-western-cowboy-art.webp?__k4delivery=r2-20261129"
+      }
+    ]
+  },
+  "menu": {
+    "text": "The Armature - M.O. '26",
+    "lines": 1
+  },
+  "mobileMenuLines": 1,
+  "browserErrors": [],
+  "publicFunctionRequests": []
+}

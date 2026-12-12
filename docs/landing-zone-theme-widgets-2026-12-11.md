@@ -1,0 +1,19 @@
+# Landing-zone Featured Themes rollout - 2026-12-11
+
+Current palette rule: all Color/unsplit gallery themes use muted warm brown #805139; all B/W gallery themes use cool gray #52616f. One shared source-gallery resolver and stylesheet control every widget. The duplicate-name styling toggle, fallback colors and multi-gallery teal override have been removed. No per-page color configuration remains. See [shared widget audit](gallery-theme-widgets-2026-12-11.md).
+
+Later gallery-landing policy update: [gallery theme widgets](gallery-theme-widgets-2026-12-11.md). Wayne subsequently requested those widgets also show every own-gallery theme; that supersedes the earlier featured-subset statement below. Zone scopes remain unchanged.
+
+Implemented locally at Wayne's request. Nineteen existing landing zones have themes: three existing widgets updated and sixteen missing widgets added. Routes and expected counts are recorded in [the inventory](landing-zone-theme-widget-inventory-2026-12-11.json).
+
+Widgets include only their zone's galleries. Western Narratives retains its explicit four-tombstone scope (36 themes); Wild West has its full eight-gallery scope (60 themes). /Galleries aggregates both public gallery trees and excludes Other/Engrained. Individual gallery entrances show every own-gallery theme under Wayne's later instruction.
+
+Visible entries contain only the theme title. All Color editions use muted earth brown #805139; all B/W editions use cool gray #52616f. Hover descriptions remain authored DOM text, and duplicate source context remains in accessible labels. Featured Themes headings use slightly darker #786858. The obsolete Native American full-gallery shortcut remains removed. More expands all remaining themes without duplicates or membership changes.
+
+New widgets render from the shared LandingZoneThemes component, with one build-rendered widget and one ItemList per page. The widget moves to the story sidebar on desktop and its original in-flow accordion on mobile; it does not render two copies. Pages without themes receive no widget. Existing zone placement remains intact.
+
+[Browser verification](landing-zone-theme-widgets-local-2026-12-11.json) passed on all 19 routes after the shared palette audit: exact counts and scoped URLs, titles only, colors checked independently against each theme's source dataset, obsolete-shortcut removal, More, structured data and the 16 new mobile accordions. Zero page errors in the final run. All 48 relevant theme tests passed. The heading color was also measured in the browser. An existing random-carousel hydration mismatch on /Galleries was resolved by mounting that carousel client-only, consistent with the homepage carousel; the surrounding page remains prerendered.
+
+No production build, deployment or purge was performed. Local preview clearance is still required before publication.
+
+Serving inventory: all 19 source pages retain prerender=true and will produce physical HTML at build time. No new SSR route, function, request-time API, schedule, cache policy or transactional render. Added Netlify browsing invocations/day: 0; added Netlify transaction invocations/day: 0; added ongoing Cloudflare invocations/day: 0. Existing administration remains one live-data lane: /admin/GalleryDataSwapper, /admin/gallerydataswapper, /admin/print/certificate/:certificateId and its lowercase alias; existing cache behavior remains (recorded Data Swapper no-cache; certificates without an explicit source cache override). Prior Dec 8 partial 24-hour accounting observed zero admin markers across 29 functions, not a complete daily rate or hard cap; it was not remeasured here. Existing /api/cart/quote remains SSR, cache: no-store, with zero expected active-checkout calls/day because checkout uses Cloudflare commerce; direct traffic remains unmeasured.

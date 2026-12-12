@@ -6,6 +6,7 @@ import LandingHeader from "@/components/Landing-Header.jsx";
 import SiteFooter from "@/components/Footer.astro";
 import WesternDefinitions from "@/components/blog/WesternDefinitions.astro";
 import EssayClusterLinks from "@/components/EssayClusterLinks.astro";
+import ArmatureInboundLink from '@/components/ArmatureInboundLink.astro';
 import { getStructuredData } from "@/components/utils/getStructuredData.ts";
 import { getSemanticImageUrl } from "@/utils/imageProxy.js";
 import { storyData as loreSamples } from "@/data/Other/Stories/Lore-and-Legacy-Show.mjs";
@@ -455,6 +456,7 @@ const breadcrumb = "Other > The Better Mousetrap";
     </article>
 
     <aside class="bm-related-callout">
+      <ArmatureInboundLink />
       <p><strong>More about the artist:</strong> Read <a href="/Other/Bio">Wayne Heim's full bio</a>.</p>
       <p><strong>Related:</strong> <a href="/Other/One-Image-Movie">What Is a One-Image Movie&trade;?</a> &middot; <a href="/Other/Narrative-Vacuum">The Narrative Vacuum</a></p>
     </aside>

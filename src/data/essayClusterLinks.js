@@ -12,7 +12,7 @@ export const essayClusterPages = {
   "/Other/Bio": {
     title: "Wayne Heim Bio",
     description: "The artist background behind K4 Studios, from Star Valley roots to medical illustration and narrative fine art photography.",
-    related: ["/Other/Better-Mousetrap", "/Blog/armature-beneath-the-legend", "/Blog/paying-forward-through-story"],
+    related: ["/Other/Better-Mousetrap", "/Blog/paying-forward-through-story"],
   },
   "/Other/Better-Mousetrap": {
     title: "The Better Mousetrap",
@@ -27,7 +27,7 @@ export const essayClusterPages = {
   "/Other/Narrative-Vacuum": {
     title: "The Narrative Vacuum",
     description: "A critical framework for story, Western art, unresolved images, and viewer participation.",
-    related: ["/Other/One-Image-Movie", "/Other/Better-Mousetrap", "/Blog/armature-beneath-the-legend"],
+    related: ["/Other/One-Image-Movie", "/Other/Better-Mousetrap"],
   },
   "/Blog/armature-beneath-the-legend": {
     title: "Armature Beneath the Legend",

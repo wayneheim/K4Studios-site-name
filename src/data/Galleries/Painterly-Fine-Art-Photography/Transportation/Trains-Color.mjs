@@ -60,7 +60,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-VzhZFL7/0/LBjtC4wZXZjsbwRTn74Ld9D2ZM9NKvQcZkcffgHng/M/_HF26382-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-VzhZFL7/0/KLzVv6VsxbhhcwfG59WzPLqsS65wvZ6DXG2KdRthz/S/_HF26382-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 0
+    }
   },
   {
     "id": "i-L9qJ9K3",
@@ -207,7 +210,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-PZMQcjb/1/LhsBZckH3z4QSvWngSW5C9TXvgd79JXxKj8xPcRKv/L/_O1H0049-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-PZMQcjb/1/MCFVqk22fsB6vnWcJr8bZSG7Wxtn8BSks9Rvf3b7m/S/_O1H0049-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 1,
+      "crew-at-work-transportation-trains-color": 0
+    }
   },
   {
     "id": "i-3FrzPRt",
@@ -247,7 +254,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-3FrzPRt/1/LnQ5SDq7G2PfQQ8gZtMmGvHCgMjBXWqH8LFKBw2Pq/L/_O1H0078-Enhanced-NR-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-3FrzPRt/1/MWQwqgTnRxkQTwfGPbtTnsRWH6n7HDppfP8S36jZs/S/_O1H0078-Enhanced-NR-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 2,
+      "crew-at-work-transportation-trains-color": 1
+    }
   },
   {
     "id": "i-DgSG4Ht",
@@ -282,7 +293,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-DgSG4Ht/2/KSz4N6RjVnnW6hGkJgcmq3JxwxKRPkQG5VqWjzQdz/L/_O1H0172-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-DgSG4Ht/2/KQzJgDxqG35SgvNF56PrJtnDj54GP27XsRQsVLcsD/S/_O1H0172-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-at-work-transportation-trains-color": 2
+    }
   },
   {
     "id": "i-rP2QhwJ",
@@ -317,7 +331,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-rP2QhwJ/1/KtXJ6HpF8qRLZCfccq8Mp4nvPPSJmCNrp9htFTZjj/M/_O1H0176-Enhanced-NR-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-rP2QhwJ/1/NQGxbj5Fbc5LBx7rQCKZsVbRfjtmL72P7DcBJjdHW/S/_O1H0176-Enhanced-NR-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-at-work-transportation-trains-color": 3
+    }
   },
   {
     "id": "i-PT5GqfP",
@@ -357,7 +374,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-PT5GqfP/2/Ks7JJWR8CzshPvqncX88Sd96Czt7M25QRmrvM6QZF/L/_DSF0339-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-PT5GqfP/2/M67cL2CdqcDdnb7JrDdczb52TPqHTf9MzFGbXPLL4/S/_DSF0339-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 3,
+      "platform-waits-transportation-trains-color": 0
+    }
   },
   {
     "id": "i-9SSNHdh",
@@ -397,7 +418,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-9SSNHdh/1/L6WNs97xL8gP4qWXqbDZxBJMkfwLvx3G5mz9MFK8S/L/_DSF0411-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-9SSNHdh/1/MrtmVM9CC8ssQ7XzkHJCgXN29D65jbZkksBkhDBfH/S/_DSF0411-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 4,
+      "crew-at-work-transportation-trains-color": 4
+    }
   },
   {
     "id": "i-VzGp35Z",
@@ -433,7 +458,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-VzGp35Z/0/KcvGS5DM3qB4P4FxTCKZrV3DP6bRqwQZGrN22wQmN/L/_DSF0415-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-VzGp35Z/0/KZ6tqFmcDK4gq8hMpVzMJ6f5bjz6qJp6hZFJW97PB/S/_DSF0415-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 5,
+      "crew-at-work-transportation-trains-color": 5
+    }
   },
   {
     "id": "i-qQHjwDz",
@@ -469,7 +498,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-qQHjwDz/0/LKXkGLQN9CWJpdw2mV3SfcQSVnJRF8HftfZPrKJQT/L/_O1H0253-Enhanced-NR-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-qQHjwDz/0/MpqPxDSssBHBncw6jfNVwthWxx8SfP5q7H9Pnwb3W/S/_O1H0253-Enhanced-NR-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-at-work-transportation-trains-color": 6
+    }
   },
   {
     "id": "i-sxshHx9",
@@ -509,7 +541,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-sxshHx9/0/LzVKdJZwPRW69B6DVz9KxZfSsX6CWMZMGVBf5KzC6/L/_O1H0413-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-sxshHx9/0/LsTjhhFr9MjQ9xgg8PBcMxPJRj4zvFFT5PNqJjL2J/S/_O1H0413-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 6
+    }
   },
   {
     "id": "i-8VgD3bQ",
@@ -545,7 +580,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-8VgD3bQ/0/KQjtFxz67fQJ3FN4QsT3zTmB6VrCh4dhw4Dmk4BWZ/L/_O1H0424-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-8VgD3bQ/0/LXCX5vhpHcS4h8HkpvG8w795SP5NRKwf4ZMrbzwF8/S/_O1H0424-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 7
+    }
   },
   {
     "id": "i-C6DBCqz",
@@ -585,7 +623,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-C6DBCqz/0/MK6V9CG57WHLDwhCqXMKL92QPSGRxq2NmwmxLqQbd/M/_DSF0650-Enhanced-NR-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-C6DBCqz/0/L5KssZ22qLRpmQFfJxXTfcJjHkLXmC73MKtkSczTf/S/_DSF0650-Enhanced-NR-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 8
+    }
   },
   {
     "id": "i-jsGFv5C",
@@ -621,7 +662,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-jsGFv5C/0/NMMtrTFfwJTntTRcHMDrrt3J4MQwsqwHWBb9Kh57t/L/_DSF0852-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-jsGFv5C/0/KxmPjSkMkSXbBtRxWdP3NSqfvCwbR73V2htjdHB32/S/_DSF0852-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 9
+    }
   },
   {
     "id": "i-dSBHv7x",
@@ -658,7 +702,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-dSBHv7x/0/Mgz6pGrcpRGFg7cBjSp95Xbsg3C3x8H8NM69sBJ8J/L/_DSF1066-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-dSBHv7x/0/LkbwJ3GKZdwFk6M3pBfxN8xBcR8KM4z2MjCf34cmh/S/_DSF1066-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 10,
+      "crew-at-work-transportation-trains-color": 7
+    }
   },
   {
     "id": "i-tThTG6j",
@@ -693,7 +741,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-tThTG6j/0/MFnrNtvCBPr543Nh2VfZqBL8qkg8gzQwNg8ZP8jF2/M/_DSF1077-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-tThTG6j/0/MHc6DnhLPStVWk9CsFcFsPhdwzLLbK3nxsLQKWFgs/S/_DSF1077-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-at-work-transportation-trains-color": 8
+    }
   },
   {
     "id": "i-Dqn5vGG",
@@ -728,7 +779,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-Dqn5vGG/0/MMmxBkf9QR675rfpF33KQgsKDWCNZcwhRzMtqWkFW/L/_DSF1096-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-Dqn5vGG/0/MKZkMBnPf4cxhDRXzXrjGVZz7fXGLHhrvwV5DNDVp/S/_DSF1096-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 11,
+      "platform-waits-transportation-trains-color": 1
+    }
   },
   {
     "id": "i-JS2Z6HT",
@@ -768,7 +823,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-JS2Z6HT/1/KWT3jBZZKm6BhSP86kcjkwWdWTz8chG5s2wnbFKmX/M/_O1H0808-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-JS2Z6HT/1/KLFCbwQMS2djbp4dJxQPkD7tQd8Cd6CsVx4wn8RSg/S/_O1H0808-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 12,
+      "platform-waits-transportation-trains-color": 2
+    }
   },
   {
     "id": "i-wnGkKGj",
@@ -808,7 +867,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-wnGkKGj/0/KpsVF35cJjRw7ZCF3V8Zz83RpdSBtLc8SZLNV5zvq/M/_O1H0853-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-wnGkKGj/0/LwfCtQdG7r5t76ZfwnKsfpNfzHz24V2VN3HGXNXBf/S/_O1H0853-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 13,
+      "platform-waits-transportation-trains-color": 3
+    }
   },
   {
     "id": "i-VRjSsM6",
@@ -843,7 +906,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-VRjSsM6/0/K55HHn9ZHjW32dMCrRS6W5L9dFQQFTGTbrhRz6J9j/M/_DSF1449-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-VRjSsM6/0/MkC9btDwjZXcLVTSPkhBGwK9M4snWFjxR3dbf5QDF/S/_DSF1449-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "platform-waits-transportation-trains-color": 4
+    }
   },
   {
     "id": "i-6CqjzJ3",
@@ -879,7 +945,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-6CqjzJ3/0/LxcN5m7XFSbmnW4wp9TmVh9NXnXjfTmmTswJnw8kf/L/_O1H1227-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-6CqjzJ3/0/KqXS33CN5ZdjcKbJpnXMFXgMcc2r4gMswM7ztn6Xf/S/_O1H1227-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-at-work-transportation-trains-color": 9,
+      "platform-waits-transportation-trains-color": 5
+    }
   },
   {
     "id": "i-86HKcF6",
@@ -916,7 +986,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-86HKcF6/0/K3BtbKp8BPKZvZSj3ZrwTSCsqg23Vhb59hHtgJxsk/M/_O1H1235-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-86HKcF6/0/M5n3tMF4S968gTWMRvX3MPrZjcrGB49xx6VhVVphn/S/_O1H1235-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 14,
+      "crew-at-work-transportation-trains-color": 10
+    }
   },
   {
     "id": "i-vDCmHDx",
@@ -952,7 +1026,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-vDCmHDx/1/KDNNwzBsFPp3dBtF2Kd5sMVb6HL9TXK6dppzZKQgf/M/_O1H1310-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-vDCmHDx/1/LdtZz6sqPvgxfmSZCXzWsT8FwnZ4RWjKQBqpVZjxN/S/_O1H1310-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 15
+    }
   },
   {
     "id": "i-38H7pXm",
@@ -992,7 +1069,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-38H7pXm/0/MPwSCMPxXg7gfBV7tkRKFbdLgvFSRKBnQm3vR2Wdr/L/_O1H1398-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-38H7pXm/0/LN6Xwhtp6hzsxJ8x3R735M42KF79fhxsnzv4VCLk4/S/_O1H1398-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 16
+    }
   },
   {
     "id": "i-KKFK79v",
@@ -1028,7 +1108,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-KKFK79v/0/NRdgpC5fwdxjF3N3VTdXhnvB4vTkGtQHjQSP7bgWC/M/_O1H1447-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-KKFK79v/0/KHsdPJmzqMxZS4Mqv9hHpQqKcrfd56bNTCghBTNgg/S/_O1H1447-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 17
+    }
   },
   {
     "id": "i-NHQCG6K",
@@ -1064,7 +1147,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-NHQCG6K/0/L38kZvctQzQ78qVKZ6g4TkPMh65tPVCZfR8cB6cSv/M/_DSF1802-Edit-3-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-NHQCG6K/0/K4j2c33XH7qqH967BvTMJZNj7GkFZBW8hjC4R3psj/S/_DSF1802-Edit-3-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 18,
+      "platform-waits-transportation-trains-color": 6
+    }
   },
   {
     "id": "i-BHcNR9T",
@@ -1099,7 +1186,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-BHcNR9T/0/KNwqptnbPzrsvqXnw6x5HBqqrffbJvfcW7nzjG49Z/L/_DSF1803-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-BHcNR9T/0/NTBqQ9k367Tt9vdJ9f6SMkVJdFKtTN78KQtGJprnd/S/_DSF1803-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 19,
+      "platform-waits-transportation-trains-color": 7
+    }
   },
   {
     "id": "i-DsKrDFM",
@@ -1136,7 +1227,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-DsKrDFM/0/MD6QtWBfbsdFWmJhZwB73KpcWWzvXtRsbhg8XsTGK/M/_DSF1838-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-DsKrDFM/0/NSRbsjhqfWzt6V4qf6P2G5TqFNkhHjvNpHcK64dkn/S/_DSF1838-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 20,
+      "crew-at-work-transportation-trains-color": 11
+    }
   },
   {
     "id": "i-5S7fJtQ",
@@ -1173,7 +1268,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-5S7fJtQ/1/KXGtjS8rF2bRbbFB5V8r8LFHCGQ5zMSvpVD32BBhk/M/_DSF1849-Enhanced-NR-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/East-Broad-Top-RR-Rockhill-PA/i-5S7fJtQ/1/KK3x8d3RSdm392XRR95ZRLGh2JmjFrrZxdzW8pNLP/S/_DSF1849-Enhanced-NR-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 21
+    }
   },
   {
     "id": "i-679fHqX",
@@ -1209,7 +1307,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-679fHqX/0/MZQxxTnpk7QMV38G78KvKxL6PrtxDpkcxnvGHwj9S/M/_ANA1271-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-679fHqX/0/NHc5wVM9KLTkWnfzjsrL4TKZLtK83vrFQmDj38GMR/S/_ANA1271-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-at-work-transportation-trains-color": 12
+    }
   },
   {
     "id": "i-45tHJJR",
@@ -1245,7 +1346,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-45tHJJR/0/L2PzZzqwbSk5GbJdKWDQfzqHRbdJDRHMR3gCdmRCz/L/_ANA1360-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-45tHJJR/0/LfZqmXcRPStZPKRQc6WCLdpTDDqKPrZTnb2gdNNGG/S/_ANA1360-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-at-work-transportation-trains-color": 13,
+      "platform-waits-transportation-trains-color": 8
+    }
   },
   {
     "id": "i-z3ZNhdg",
@@ -1281,7 +1386,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-z3ZNhdg/1/NHP3CXR9mrpf5RBfcQ6dBLMpD85kdJhRJJdcH2s37/L/_ANA1529-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-z3ZNhdg/1/KjBG6PkZZsfJnq466tbdP4m3bH99GtXh8TKWCGzKf/S/_ANA1529-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 22,
+      "platform-waits-transportation-trains-color": 9
+    }
   },
   {
     "id": "i-DQXK7gB",
@@ -1316,7 +1425,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-DQXK7gB/0/NXrHtghGqtvTt2Nsm9qDKw8C38HRkJwjgWBkktprc/M/_ANA1782-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-DQXK7gB/0/LSpNvNV6qv7pMD9DmRQZWWfcFnGJKQxfc8t83DkTf/S/_ANA1782-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 23,
+      "platform-waits-transportation-trains-color": 10
+    }
   },
   {
     "id": "i-jGCc9n4",
@@ -1351,7 +1464,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-jGCc9n4/1/KLWdTMxN8jFmHgWz6w87ChkvMCtS4jXRMzsdwB8M6/L/_ANA1873-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-jGCc9n4/1/MJBrVP67kBDV6mTszVg3VmKBR8zt5Jd3ZxX5hPzhF/S/_ANA1873-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "crew-at-work-transportation-trains-color": 14
+    }
   },
   {
     "id": "i-FLtxbvc",
@@ -1391,7 +1507,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-FLtxbvc/0/Mh3NdRfKwtbrDK9WbmP8vVGbsm9Mrng7TqMXGtMLs/M/_ANA1965-Enhanced-NR-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-FLtxbvc/0/M3N8rgz7bmj6tjZxdDdh5633MRTrQFBp7Mt7LmLdL/S/_ANA1965-Enhanced-NR-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 24,
+      "crew-at-work-transportation-trains-color": 15
+    }
   },
   {
     "id": "i-3nPnmnQ",
@@ -1427,7 +1547,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-3nPnmnQ/0/M6kDKVWxVtstdxhJMvZGdWXm3BWjTvJ3bJHZsTwpH/M/_ANA1970-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-3nPnmnQ/0/Mj8VrRMrSJg6XrtKSWVktJMMRPDrj5vJJqBk963Tv/S/_ANA1970-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 25,
+      "platform-waits-transportation-trains-color": 11
+    }
   },
   {
     "id": "i-srgN25v",
@@ -1467,7 +1591,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-srgN25v/0/Ng6vZ3WLvjXXxwHRf4ZSfD6bn3H4WDmPRxB868jSn/M/_ANA1970-Edit-3-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-srgN25v/0/Kd3cfD7gFtFKML8r39Cc7sPNzvQMLc8L9DMMQ7B6S/S/_ANA1970-Edit-3-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 26,
+      "platform-waits-transportation-trains-color": 12
+    }
   },
   {
     "id": "i-BkcSBK6",
@@ -1504,7 +1632,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-BkcSBK6/0/MrXHC6bBn4MkzGXXHnt9Z8SMpP3R28VDNV5gcJcC9/M/_ANA2010-Enhanced-NR-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-BkcSBK6/0/MJQKJhpjF4LKb3ZbgmcbgzGMhV4pJ9GPc3dzTnxhC/S/_ANA2010-Enhanced-NR-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 27
+    }
   },
   {
     "id": "i-6zk8Vt5",
@@ -1541,7 +1672,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-6zk8Vt5/0/NRws4d6MNNspPMdQND3zBtrd6C5F7Zk4NWGfVTv8S/M/_HF25398-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-6zk8Vt5/0/NVHKh7nx39RdjvFwbNwZwC4HVTqvb6p82g3PjkM57/S/_HF25398-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "platform-waits-transportation-trains-color": 13
+    }
   },
   {
     "id": "i-W27q59Q",
@@ -1581,7 +1715,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-W27q59Q/0/MLwQjTPN6VHTqXxs96xzfx4rhjVgr94Gd4SX4Cpc6/M/_HF25580-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-W27q59Q/0/L5nvKm7N9XpLJ5pkH74SNDh7dnNrmNDHVqCM4Jm6r/S/_HF25580-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 28
+    }
   },
   {
     "id": "i-ZGNLtgd",
@@ -1618,7 +1755,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-ZGNLtgd/0/NF9cmBCWq7Zwg3p5RGsBCXdZnbzx9GN2RHMDZMqtB/M/_HF26139-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-ZGNLtgd/0/MK4h7k3mwgsJm3zJ8DJdP492rCJxkfD7dhLVgXMtQ/S/_HF26139-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 29
+    }
   },
   {
     "id": "i-ZcRmL6x",
@@ -1655,7 +1795,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-ZcRmL6x/0/KgqpVZbRjNN5NLjvVp5TkGHHCvdfnFCTpWxLPqsv4/M/_HF26257-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-ZcRmL6x/0/Kjp3thskW2pSLxZWhsP7kCPLFfQtPJsPTGs23BpRb/S/_HF26257-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 30
+    }
   },
   {
     "id": "i-zHjwCg7",
@@ -1695,6 +1838,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-zHjwCg7/0/MjFVbpCcQCPkBc8w5mFTr4FnXCZPcQPkTG9bZgDnz/M/_HF26272-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Easst-Broad-Top-Railroad-Fall-23/i-zHjwCg7/0/LL3qhp5wMKdWhHDVTSNfLwXnhwHTMVQt4FbmgvPpC/S/_HF26272-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "steam-smoke-transportation-trains-color": 31,
+      "platform-waits-transportation-trains-color": 14
+    }
   }
 ];

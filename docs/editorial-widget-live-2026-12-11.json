@@ -1,0 +1,655 @@
+{
+  "publication": {
+    "id": "6b1c80afb5cefcb0a451736a",
+    "url": "https://www.k4studios.com",
+    "publishedAt": "2026-12-11T23:03:04.984Z",
+    "previousDeployId": "6b1c712ea88ee99e75e12ea3",
+    "pages": [
+      "/",
+      "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West"
+    ],
+    "allOtherPublishedPagesPreserved": true,
+    "functionCount": 29,
+    "newFunctions": 0,
+    "newSchedules": 0,
+    "workersChanged": false,
+    "buildSeconds": 165.6458725
+  },
+  "preview": {
+    "origin": "https://6b1c80afb5cefcb0a451736a--k4studios.netlify.app",
+    "passed": true,
+    "results": [
+      {
+        "route": "/",
+        "width": 1440,
+        "status": 200,
+        "compact": false,
+        "appearance": {
+          "width": 289.625,
+          "publications": [
+            {
+              "size": "26.4px",
+              "weight": "700",
+              "family": "Georgia, serif"
+            },
+            {
+              "size": "26.4px",
+              "weight": "700",
+              "family": "Georgia, serif"
+            }
+          ],
+          "border": "2px",
+          "background": "linear-gradient(135deg, rgb(252, 248, 240), rgb(247, 240, 229))",
+          "bylineOpacity": "0.75",
+          "ribbonOverlapsTop": true,
+          "imageDecoded": true
+        },
+        "browserErrors": []
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+        "width": 1440,
+        "status": 200,
+        "compact": true,
+        "appearance": {
+          "width": 250,
+          "publications": [
+            {
+              "size": "16px",
+              "weight": "700",
+              "family": "Georgia, serif"
+            },
+            {
+              "size": "16px",
+              "weight": "700",
+              "family": "Georgia, serif"
+            }
+          ],
+          "border": "2px",
+          "background": "linear-gradient(135deg, rgb(252, 248, 240), rgb(247, 240, 229))",
+          "bylineOpacity": "0.75",
+          "ribbonOverlapsTop": true,
+          "imageDecoded": true
+        },
+        "browserErrors": []
+      },
+      {
+        "route": "/",
+        "width": 390,
+        "status": 200,
+        "compact": false,
+        "appearance": {
+          "width": 326,
+          "publications": [
+            {
+              "size": "26.4px",
+              "weight": "700",
+              "family": "Georgia, serif"
+            },
+            {
+              "size": "26.4px",
+              "weight": "700",
+              "family": "Georgia, serif"
+            }
+          ],
+          "border": "2px",
+          "background": "linear-gradient(135deg, rgb(252, 248, 240), rgb(247, 240, 229))",
+          "bylineOpacity": "0.75",
+          "ribbonOverlapsTop": true,
+          "imageDecoded": true
+        },
+        "browserErrors": []
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+        "width": 390,
+        "status": 200,
+        "mobileSidebarHidden": true
+      }
+    ],
+    "adminStatus": 200,
+    "existingCartStatus": 410,
+    "articlePreserved": true
+  },
+  "live": {
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "results": [
+      {
+        "route": "/",
+        "width": 1440,
+        "status": 200,
+        "compact": false,
+        "appearance": {
+          "width": 289.625,
+          "publications": [
+            {
+              "size": "26.4px",
+              "weight": "700",
+              "family": "Georgia, serif"
+            },
+            {
+              "size": "26.4px",
+              "weight": "700",
+              "family": "Georgia, serif"
+            }
+          ],
+          "border": "2px",
+          "background": "linear-gradient(135deg, rgb(252, 248, 240), rgb(247, 240, 229))",
+          "bylineOpacity": "0.75",
+          "ribbonOverlapsTop": true,
+          "imageDecoded": true
+        },
+        "browserErrors": []
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+        "width": 1440,
+        "status": 200,
+        "compact": true,
+        "appearance": {
+          "width": 250,
+          "publications": [
+            {
+              "size": "16px",
+              "weight": "700",
+              "family": "Georgia, serif"
+            },
+            {
+              "size": "16px",
+              "weight": "700",
+              "family": "Georgia, serif"
+            }
+          ],
+          "border": "2px",
+          "background": "linear-gradient(135deg, rgb(252, 248, 240), rgb(247, 240, 229))",
+          "bylineOpacity": "0.75",
+          "ribbonOverlapsTop": true,
+          "imageDecoded": true
+        },
+        "browserErrors": []
+      },
+      {
+        "route": "/",
+        "width": 390,
+        "status": 200,
+        "compact": false,
+        "appearance": {
+          "width": 326,
+          "publications": [
+            {
+              "size": "26.4px",
+              "weight": "700",
+              "family": "Georgia, serif"
+            },
+            {
+              "size": "26.4px",
+              "weight": "700",
+              "family": "Georgia, serif"
+            }
+          ],
+          "border": "2px",
+          "background": "linear-gradient(135deg, rgb(252, 248, 240), rgb(247, 240, 229))",
+          "bylineOpacity": "0.75",
+          "ribbonOverlapsTop": true,
+          "imageDecoded": true
+        },
+        "browserErrors": []
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+        "width": 390,
+        "status": 200,
+        "mobileSidebarHidden": true
+      }
+    ],
+    "adminStatus": 403,
+    "existingCartStatus": 410,
+    "articlePreserved": true
+  },
+  "menu": {
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "reports": [
+      {
+        "width": 1440,
+        "text": "The Armature - M.O. '26",
+        "lines": 1,
+        "visible": "visible",
+        "clipped": false,
+        "browserErrors": []
+      },
+      {
+        "width": 390,
+        "text": "The Armature - M.O. '26",
+        "lines": 1,
+        "visible": "visible",
+        "clipped": false,
+        "browserErrors": []
+      }
+    ],
+    "approvedSentenceRemoved": true
+  },
+  "fileAudit": {
+    "id": "6b1c80afb5cefcb0a451736a",
+    "url": "https://6b1c80afb5cefcb0a451736a--k4studios.netlify.app",
+    "baselineId": "6b1c712ea88ee99e75e12ea3",
+    "state": "ready",
+    "functionCount": 29,
+    "existingFunctionNamesRoutesAndRuntimesPreserved": true,
+    "changed": [
+      "/index.html",
+      "/galleries/painterly-fine-art-photography/facing-history/wild-west/index.html",
+      "/.netlify/internal/edge-functions/manifest.json"
+    ],
+    "added": [
+      "/images/mo-home.webp",
+      "/_astro/sitenavmenu.dm3woep-.js",
+      "/_astro/index.baa3c92p.css",
+      "/_astro/_id_.nbut8niy.css",
+      "/_astro/wild-west.bnah9caa.css",
+      "/_astro/landingrightimages.opwsn29_.js",
+      "/_astro/landingrightimages.bbnkjdzm.js",
+      "/_astro/landingrightimages.bwoy3b8q.js",
+      "/_astro/landing-headerhome.dzkxc3fi.js",
+      "/_astro/landing-header.aw2qnda0.js",
+      "/_astro/landing-header.db2mns34.js",
+      "/_astro/landing-header.dasr6hb_.js",
+      "/_astro/imagebar2.sfyifrqn.js",
+      "/_astro/imagebar2.d86fglxi.js",
+      "/_astro/imagebar2.cmdlohve.js",
+      "/_astro/gallery-landingheader.9stbed1e.js",
+      "/_astro/galleries.c_iscy-i.css"
+    ],
+    "allOtherPublishedPagesPreserved": true,
+    "published": false
+  },
+  "purge": {
+    "startedAt": "2026-12-11T23:03:06.8724925Z",
+    "status": "passed",
+    "requestedUrls": 3,
+    "urls": [
+      "https://www.k4studios.com/",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West",
+      "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/"
+    ],
+    "batches": [
+      {
+        "urls": 3,
+        "success": true,
+        "completedAt": "2026-12-11T23:03:07.1505874Z"
+      }
+    ],
+    "credentialStorage": "Windows DPAPI, current user; Git-ignored .netlify directory",
+    "plaintextImportRemoved": false,
+    "cachePolicyChanges": 0,
+    "newFunctions": 0,
+    "newSchedules": 0,
+    "completedAt": "2026-12-11T23:03:07.1525869Z"
+  },
+  "build": {
+    "runId": "ee7e20c2-9de3-4e14-9c7e-622d54787414",
+    "startedAt": "2026-12-11T22:57:36.934Z",
+    "jobs": 4,
+    "resources": {
+      "cpuLimit": 32,
+      "memoryLimitMiB": 97987,
+      "availableMiB": 42199,
+      "heapMiB": 8192,
+      "generatorJobs": 4,
+      "htmlWorkers": 4,
+      "astroConcurrency": 8,
+      "uvThreads": 16,
+      "heapExplicit": false
+    },
+    "logicalCpus": 32,
+    "steps": [
+      {
+        "id": "gen:master-data",
+        "dependencies": [],
+        "command": "node src/scripts/generateMasterGalleryData.cjs",
+        "startedSeconds": 0.004511799999999997,
+        "seconds": 1.1957427,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:chapter-doorway-links",
+        "dependencies": [
+          "gen:master-data"
+        ],
+        "command": "node scripts/generate-chapter-doorway-assignments.mjs",
+        "startedSeconds": 1.2035638999999998,
+        "seconds": 0.30711570000000005,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:image-filename-slugs",
+        "dependencies": [
+          "gen:chapter-doorway-links"
+        ],
+        "command": "node scripts/generate-image-filename-slugs.cjs",
+        "startedSeconds": 1.5138589,
+        "seconds": 0.29336159999999994,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:image-id-map",
+        "dependencies": [
+          "gen:image-filename-slugs"
+        ],
+        "command": "node scripts/generate-image-id-map.cjs",
+        "startedSeconds": 1.810097,
+        "seconds": 0.16809569999999985,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:image-manifest",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "gen:image-id-map"
+        ],
+        "command": "node scripts/generate-image-manifest.cjs",
+        "startedSeconds": 1.9823335,
+        "seconds": 0.5125099,
+        "exitCode": 0
+      },
+      {
+        "id": "reconcile:images",
+        "dependencies": [
+          "gen:image-manifest",
+          "gen:image-id-map"
+        ],
+        "command": "node scripts/prepare-image-imports.mjs",
+        "startedSeconds": 2.4979393,
+        "seconds": 0.3778634999999999,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:prefetch-map",
+        "dependencies": [
+          "gen:master-data",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-gallery-prefetch-map.cjs",
+        "startedSeconds": 2.9033628000000005,
+        "seconds": 0.16326059999999962,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:artwork-routes",
+        "dependencies": [
+          "gen:master-data",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-artwork-routes.mjs",
+        "startedSeconds": 2.9146677,
+        "seconds": 0.34584760000000003,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:story-slider",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-story-slider-data.cjs",
+        "startedSeconds": 2.9249913000000003,
+        "seconds": 0.24941339999999992,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:carousel-pools",
+        "dependencies": [
+          "gen:image-id-map",
+          "gen:image-manifest",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-carousel-pools.cjs && node scripts/audit-carousel-pools.mjs",
+        "startedSeconds": 2.9476004000000002,
+        "seconds": 1.3614536999999995,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:commerce-fulfillment-links",
+        "dependencies": [
+          "gen:image-manifest",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-commerce-fulfillment-links.mjs",
+        "startedSeconds": 3.0914339,
+        "seconds": 0.2749276,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:commerce-collector-notes",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-commerce-collector-notes.mjs",
+        "startedSeconds": 3.239908,
+        "seconds": 0.4646960000000004,
+        "exitCode": 0
+      },
+      {
+        "id": "refresh:promotional-images",
+        "dependencies": [
+          "gen:artwork-routes",
+          "reconcile:images"
+        ],
+        "command": "node scripts/refresh-promotional-images.mjs",
+        "startedSeconds": 3.3403036999999998,
+        "seconds": 0.49890880000000015,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:merchant-products",
+        "dependencies": [
+          "gen:master-data",
+          "gen:image-filename-slugs",
+          "gen:artwork-routes",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-merchant-products.mjs",
+        "startedSeconds": 3.3757667000000002,
+        "seconds": 1.0365656999999997,
+        "exitCode": 0
+      },
+      {
+        "id": "copy:pricing",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "npx cpx \"src/data/pricingConfig.json\" public/",
+        "startedSeconds": 3.7652949000000002,
+        "seconds": 2.7165614999999996,
+        "exitCode": 0
+      },
+      {
+        "id": "copy:series-data",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-public-series-registry.mjs",
+        "startedSeconds": 3.8607304,
+        "seconds": 0.21927869999999985,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:engrained-data",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-engrained-data.mjs",
+        "startedSeconds": 4.0880108,
+        "seconds": 0.1020670999999993,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:artwork-search",
+        "dependencies": [
+          "gen:master-data",
+          "gen:image-filename-slugs",
+          "gen:chapter-doorway-links",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-artwork-search-index.mjs",
+        "startedSeconds": 4.193633,
+        "seconds": 1.2298788999999997,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:image-sitemaps",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "gen:merchant-products",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-image-sitemaps.mjs",
+        "startedSeconds": 4.4180363,
+        "seconds": 5.3118688999999994,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:sitemap",
+        "dependencies": [
+          "gen:master-data",
+          "gen:chapter-doorway-links",
+          "gen:image-filename-slugs",
+          "gen:prefetch-map",
+          "gen:image-id-map",
+          "gen:artwork-routes",
+          "refresh:promotional-images",
+          "gen:image-sitemaps",
+          "gen:merchant-products",
+          "gen:story-slider",
+          "gen:image-manifest",
+          "gen:carousel-pools",
+          "reconcile:images",
+          "gen:commerce-fulfillment-links",
+          "gen:commerce-collector-notes",
+          "copy:pricing",
+          "copy:series-data",
+          "gen:engrained-data",
+          "gen:artwork-search"
+        ],
+        "command": "node scripts/generate-sitemap-data.mjs",
+        "startedSeconds": 9.7342885,
+        "seconds": 3.2477505999999994,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:sitemap:matches",
+        "dependencies": [
+          "gen:sitemap",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-sitemap-matches.mjs",
+        "startedSeconds": 12.9861501,
+        "seconds": 0.14877930000000014,
+        "exitCode": 0
+      },
+      {
+        "id": "build:astro:fast",
+        "dependencies": [
+          "gen:master-data",
+          "gen:chapter-doorway-links",
+          "gen:image-filename-slugs",
+          "gen:prefetch-map",
+          "gen:image-id-map",
+          "gen:artwork-routes",
+          "refresh:promotional-images",
+          "gen:image-sitemaps",
+          "gen:merchant-products",
+          "gen:sitemap",
+          "gen:sitemap:matches",
+          "gen:story-slider",
+          "gen:image-manifest",
+          "gen:carousel-pools",
+          "reconcile:images",
+          "gen:commerce-fulfillment-links",
+          "gen:commerce-collector-notes",
+          "copy:pricing",
+          "copy:series-data",
+          "gen:engrained-data",
+          "gen:artwork-search"
+        ],
+        "command": "node scripts/build-astro-fast.mjs",
+        "startedSeconds": 13.1386006,
+        "seconds": 112.6133339,
+        "exitCode": 0
+      },
+      {
+        "id": "copy:redirects",
+        "dependencies": [
+          "build:astro:fast"
+        ],
+        "command": "npx cpx \"_redirects\" dist/",
+        "startedSeconds": 125.75616900000001,
+        "seconds": 1.8519738999999973,
+        "exitCode": 0
+      },
+      {
+        "id": "sanitize:public-output",
+        "dependencies": [
+          "copy:redirects"
+        ],
+        "command": "node scripts/sanitize-public-output-fast.mjs --concurrency=16",
+        "startedSeconds": 127.6120997,
+        "seconds": 8.698205499999997,
+        "exitCode": 0
+      },
+      {
+        "id": "audit:image-imports",
+        "dependencies": [
+          "sanitize:public-output"
+        ],
+        "command": "node scripts/audit-image-imports.mjs",
+        "startedSeconds": 136.31451370000002,
+        "seconds": 0.2600457999999926,
+        "exitCode": 0
+      },
+      {
+        "id": "audit:canonical-host",
+        "dependencies": [
+          "audit:image-imports"
+        ],
+        "command": "node scripts/audit-canonical-host.mjs",
+        "startedSeconds": 136.57942540000002,
+        "seconds": 6.607106,
+        "exitCode": 0
+      },
+      {
+        "id": "audit:public-smugmug-links",
+        "dependencies": [
+          "audit:canonical-host"
+        ],
+        "command": "node scripts/audit-public-smugmug-links.mjs",
+        "startedSeconds": 143.1908409,
+        "seconds": 5.986986499999999,
+        "exitCode": 0
+      },
+      {
+        "id": "guard:deploy:ssr",
+        "dependencies": [
+          "audit:canonical-host",
+          "audit:public-smugmug-links"
+        ],
+        "command": "node scripts/assert-ssr-deploy-artifact.mjs",
+        "startedSeconds": 149.1819173,
+        "seconds": 16.451380999999994,
+        "exitCode": 0
+      }
+    ],
+    "status": "passed",
+    "productionDeployed": false,
+    "completedAt": "2026-12-11T23:00:22.575Z",
+    "completedStages": 28,
+    "expectedStages": 28,
+    "feedSha256": "93e747d00118fe48ee7248a76c3794c7c4bd4285014eb73a9154a8d928cea73c",
+    "seconds": 165.6458725
+  }
+}

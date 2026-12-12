@@ -71,7 +71,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 0,
     "themes": {
-      "sketches-of-legends": 0
+      "the-long-watch-western-cowboy-portraits-color": 0,
+      "standing-ground-western-cowboy-portraits-color": 0
     }
   },
   {
@@ -116,9 +117,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 1,
     "themes": {
-      "hardship-sorrow": 6,
-      "sketches-of-legends": 17,
-      "whispering-reflection": 15
+      "the-old-guard-western-cowboy-portraits-color": 0
     }
   },
   {
@@ -164,8 +163,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 2,
     "themes": {
-      "sketches-of-legends": 5,
-      "whispering-reflection": 7
+      "the-old-guard-western-cowboy-portraits-color": 1
     }
   },
   {
@@ -211,10 +209,7 @@ export const galleryData = [
     "sortOrder": 3,
     "themes": {
       "women-of-the-west": 55,
-      "frontier-women": 104,
-      "hardship-sorrow": 42,
-      "sketches-of-legends": 133,
-      "whispering-reflection": 103
+      "frontier-women": 0
     }
   },
   {
@@ -263,8 +258,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 4,
     "themes": {
-      "sketches-of-legends": 10,
-      "whispering-reflection": 14
+      "the-old-guard-western-cowboy-portraits-color": 2,
+      "the-long-watch-western-cowboy-portraits-color": 1
     }
   },
   {
@@ -307,7 +302,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 5,
     "themes": {
-      "sketches-of-legends": 9
+      "standing-ground-western-cowboy-portraits-color": 1
     }
   },
   {
@@ -355,8 +350,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 6,
     "themes": {
-      "frontier-women": 6,
-      "sketches-of-legends": 27
+      "frontier-women": 1,
+      "smiles-tales-western-cowboy-portraits-color": 0
     }
   },
   {
@@ -402,10 +397,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 7,
     "themes": {
-      "frontier-women": 32,
-      "love-goodbye": 22,
-      "sketches-of-legends": 44,
-      "whispering-reflection": 46
+      "frontier-women": 2,
+      "the-long-watch-western-cowboy-portraits-color": 2
     }
   },
   {
@@ -470,10 +463,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 8,
     "themes": {
-      "aces-smoke-whiskey": 17,
-      "law-outlaws": 21,
-      "sketches-of-legends": 20,
-      "whispering-reflection": 28
+      "the-long-watch-western-cowboy-portraits-color": 3,
+      "standing-ground-western-cowboy-portraits-color": 2
     }
   },
   {
@@ -533,8 +524,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 9,
     "themes": {
-      "sketches-of-legends": 28,
-      "whispering-reflection": 35
+      "cowboys-at-work-western-cowboy-portraits-color": 0,
+      "the-old-guard-western-cowboy-portraits-color": 3
     }
   },
   {
@@ -579,7 +570,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 10,
     "themes": {
-      "sketches-of-legends": 30
+      "the-old-guard-western-cowboy-portraits-color": 4,
+      "the-long-watch-western-cowboy-portraits-color": 4
     }
   },
   {
@@ -639,10 +631,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 11,
     "themes": {
-      "aces-smoke-whiskey": 24,
-      "law-outlaws": 33,
-      "sketches-of-legends": 33,
-      "whispering-reflection": 37
+      "law-outlaws": 0,
+      "the-long-watch-western-cowboy-portraits-color": 5
     }
   },
   {
@@ -684,10 +674,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 12,
     "themes": {
-      "frontier-women": 22,
-      "hardship-sorrow": 14,
-      "love-goodbye": 14,
-      "whispering-reflection": 31
+      "frontier-women": 3,
+      "the-long-watch-western-cowboy-portraits-color": 6
     },
     "contentSource": "human"
   },
@@ -749,10 +737,8 @@ export const galleryData = [
     "sortOrder": 13,
     "themes": {
       "women-of-the-west": 36,
-      "frontier-women": 18,
-      "love-goodbye": 16,
-      "sketches-of-legends": 29,
-      "whispering-reflection": 34
+      "frontier-women": 4,
+      "the-long-watch-western-cowboy-portraits-color": 7
     }
   },
   {
@@ -813,7 +799,7 @@ export const galleryData = [
     "sortOrder": 14,
     "themes": {
       "women-of-the-west": 37,
-      "frontier-women": 24
+      "frontier-women": 5
     }
   },
   {
@@ -864,8 +850,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 15,
     "themes": {
-      "aces-smoke-whiskey": 2,
-      "sketches-of-legends": 39
+      "coffee-smoke-western-cowboy-portraits-color": 0
     }
   },
   {
@@ -916,10 +901,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 16,
     "themes": {
-      "frontier-women": 30,
-      "love-goodbye": 18,
-      "sketches-of-legends": 37,
-      "whispering-reflection": 41
+      "the-long-watch-western-cowboy-portraits-color": 8
     }
   },
   {
@@ -969,7 +951,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 17,
     "themes": {
-      "sketches-of-legends": 43
+      "the-young-ones-western-cowboy-portraits-color": 0
     }
   },
   {
@@ -1018,7 +1000,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 18,
     "themes": {
-      "sketches-of-legends": 36
+      "smiles-tales-western-cowboy-portraits-color": 1
     }
   },
   {
@@ -1061,7 +1043,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 19,
     "themes": {
-      "sketches-of-legends": 40
+      "the-long-watch-western-cowboy-portraits-color": 9,
+      "standing-ground-western-cowboy-portraits-color": 3
     }
   },
   {
@@ -1098,8 +1081,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 20,
     "themes": {
-      "law-outlaws": 47,
-      "sketches-of-legends": 52
+      "down-the-barrel-western-cowboy-portraits-color": 0,
+      "standing-ground-western-cowboy-portraits-color": 4
     }
   },
   {
@@ -1136,7 +1119,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 21,
     "themes": {
-      "sketches-of-legends": 42
+      "down-the-barrel-western-cowboy-portraits-color": 1,
+      "the-young-ones-western-cowboy-portraits-color": 1
     }
   },
   {
@@ -1184,7 +1168,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 22
+    "sortOrder": 22,
+    "themes": {
+      "side-by-side-western-cowboy-portraits-color": 0
+    }
   },
   {
     "id": "i-HHxxcsM",
@@ -1224,8 +1211,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 23,
     "themes": {
-      "frontier-women": 37,
-      "sketches-of-legends": 47
+      "frontier-women": 6
     }
   },
   {
@@ -1264,9 +1250,6 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 24,
-    "themes": {
-      "sketches-of-legends": 55
-    },
     "contentSource": "human"
   },
   {
@@ -1316,9 +1299,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 25,
     "themes": {
-      "law-outlaws": 48,
-      "sketches-of-legends": 53,
-      "whispering-reflection": 47
+      "the-old-guard-western-cowboy-portraits-color": 5,
+      "standing-ground-western-cowboy-portraits-color": 5
     }
   },
   {
@@ -1358,7 +1340,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 26,
     "themes": {
-      "sketches-of-legends": 45
+      "smiles-tales-western-cowboy-portraits-color": 2,
+      "coffee-smoke-western-cowboy-portraits-color": 1
     }
   },
   {
@@ -1408,8 +1391,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 27,
     "themes": {
-      "sketches-of-legends": 54,
-      "whispering-reflection": 48
+      "the-old-guard-western-cowboy-portraits-color": 6,
+      "the-long-watch-western-cowboy-portraits-color": 10,
+      "standing-ground-western-cowboy-portraits-color": 6
     },
     "contentSource": "human"
   },
@@ -1470,9 +1454,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 28,
     "themes": {
-      "aces-smoke-whiskey": 30,
-      "firelight-shadow": 37,
-      "law-outlaws": 49
+      "the-old-guard-western-cowboy-portraits-color": 7
     }
   },
   {
@@ -1518,11 +1500,8 @@ export const galleryData = [
     "sortOrder": 29,
     "themes": {
       "women-of-the-west": 25,
-      "firelight-shadow": 44,
-      "frontier-women": 46,
-      "hardship-sorrow": 24,
-      "sketches-of-legends": 61,
-      "whispering-reflection": 56
+      "frontier-women": 7,
+      "the-long-watch-western-cowboy-portraits-color": 11
     }
   },
   {
@@ -1566,10 +1545,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 30,
     "themes": {
-      "aces-smoke-whiskey": 43,
-      "firelight-shadow": 78,
-      "law-outlaws": 84,
-      "sketches-of-legends": 134
+      "law-outlaws": 1,
+      "the-old-guard-western-cowboy-portraits-color": 8
     }
   },
   {
@@ -1609,8 +1586,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 31,
     "themes": {
-      "sketches-of-legends": 64,
-      "whispering-reflection": 60
+      "the-old-guard-western-cowboy-portraits-color": 9,
+      "the-long-watch-western-cowboy-portraits-color": 12
     }
   },
   {
@@ -1671,10 +1648,8 @@ export const galleryData = [
     "sortOrder": 32,
     "themes": {
       "women-of-the-west": 38,
-      "frontier-women": 23,
-      "love-goodbye": 13,
-      "sketches-of-legends": 26,
-      "whispering-reflection": 32
+      "frontier-women": 8,
+      "the-long-watch-western-cowboy-portraits-color": 13
     }
   },
   {
@@ -1718,7 +1693,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 33
+    "sortOrder": 33,
+    "themes": {
+      "coffee-smoke-western-cowboy-portraits-color": 2
+    }
   },
   {
     "id": "i-QWT3QZ4",
@@ -1766,8 +1744,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 34,
     "themes": {
-      "law-outlaws": 57,
-      "sketches-of-legends": 58
+      "smiles-tales-western-cowboy-portraits-color": 3
     }
   },
   {
@@ -1810,7 +1787,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 35,
     "themes": {
-      "sketches-of-legends": 59
+      "the-long-watch-western-cowboy-portraits-color": 14,
+      "coffee-smoke-western-cowboy-portraits-color": 3
     },
     "contentSource": "human"
   },
@@ -1857,8 +1835,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 36,
     "themes": {
-      "law-outlaws": 58,
-      "sketches-of-legends": 60
+      "standing-ground-western-cowboy-portraits-color": 7,
+      "coffee-smoke-western-cowboy-portraits-color": 4
     },
     "contentSource": "human"
   },
@@ -1902,8 +1880,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 37,
     "themes": {
-      "law-outlaws": 59,
-      "sketches-of-legends": 63
+      "the-old-guard-western-cowboy-portraits-color": 10,
+      "standing-ground-western-cowboy-portraits-color": 8
     },
     "contentSource": "human"
   },
@@ -1947,9 +1925,7 @@ export const galleryData = [
     "sortOrder": 38,
     "themes": {
       "women-of-the-west": 21,
-      "frontier-women": 53,
-      "sketches-of-legends": 65,
-      "whispering-reflection": 61
+      "frontier-women": 9
     },
     "contentSource": "human"
   },
@@ -1992,8 +1968,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 39,
     "themes": {
-      "aces-smoke-whiskey": 35,
-      "sketches-of-legends": 62
+      "coffee-smoke-western-cowboy-portraits-color": 5
     },
     "contentSource": "human"
   },
@@ -2077,9 +2052,6 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 41,
-    "themes": {
-      "sketches-of-legends": 68
-    },
     "contentSource": "human"
   },
   {
@@ -2120,7 +2092,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 42,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-cowboy-portraits-color": 1,
+      "standing-ground-western-cowboy-portraits-color": 9
+    }
   },
   {
     "id": "i-vTp98Z6",
@@ -2158,7 +2134,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 43,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "down-the-barrel-western-cowboy-portraits-color": 2,
+      "standing-ground-western-cowboy-portraits-color": 10
+    }
   },
   {
     "id": "i-spjF4Zd",
@@ -2205,8 +2185,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 44,
     "themes": {
-      "law-outlaws": 68,
-      "sketches-of-legends": 75
+      "law-outlaws": 2,
+      "the-old-guard-western-cowboy-portraits-color": 11,
+      "standing-ground-western-cowboy-portraits-color": 11
     },
     "contentSource": "human"
   },
@@ -2246,8 +2227,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 45,
     "themes": {
-      "law-outlaws": 62,
-      "sketches-of-legends": 71
+      "law-outlaws": 3,
+      "the-old-guard-western-cowboy-portraits-color": 12,
+      "smiles-tales-western-cowboy-portraits-color": 4
     }
   },
   {
@@ -2288,7 +2270,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 46,
     "themes": {
-      "sketches-of-legends": 92
+      "the-old-guard-western-cowboy-portraits-color": 13
     }
   },
   {
@@ -2328,8 +2310,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 47,
     "themes": {
-      "frontier-women": 56,
-      "whispering-reflection": 62
+      "frontier-women": 10
     }
   },
   {
@@ -2369,7 +2350,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 48,
     "themes": {
-      "whispering-reflection": 65
+      "law-outlaws": 4,
+      "the-old-guard-western-cowboy-portraits-color": 14,
+      "standing-ground-western-cowboy-portraits-color": 12
     },
     "contentSource": "human"
   },
@@ -2407,10 +2390,6 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 49,
-    "themes": {
-      "law-outlaws": 67,
-      "whispering-reflection": 64
-    },
     "contentSource": "human"
   },
   {
@@ -2447,7 +2426,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 50
+    "sortOrder": 50,
+    "themes": {
+      "cowboys-at-work-western-cowboy-portraits-color": 2
+    }
   },
   {
     "id": "i-n8TX2qS",
@@ -2488,8 +2470,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 51,
     "themes": {
-      "law-outlaws": 66,
-      "sketches-of-legends": 73
+      "law-outlaws": 5
     },
     "contentSource": "human"
   },
@@ -2531,7 +2512,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 52,
     "themes": {
-      "law-outlaws": 65
+      "the-young-ones-western-cowboy-portraits-color": 2
     },
     "contentSource": "human"
   },
@@ -2572,7 +2553,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 53,
     "themes": {
-      "frontier-women": 59
+      "cowboys-at-work-western-cowboy-portraits-color": 3
     },
     "contentSource": "human"
   },
@@ -2614,7 +2595,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 54,
     "themes": {
-      "sketches-of-legends": 87
+      "standing-ground-western-cowboy-portraits-color": 13
     },
     "contentSource": "human"
   },
@@ -2659,11 +2640,6 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 55,
-    "themes": {
-      "firelight-shadow": 38,
-      "hardship-sorrow": 21,
-      "whispering-reflection": 54
-    },
     "contentSource": "human"
   },
   {
@@ -2705,8 +2681,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 56,
     "themes": {
-      "firelight-shadow": 51,
-      "frontier-women": 55
+      "frontier-women": 11,
+      "the-long-watch-western-cowboy-portraits-color": 15,
+      "coffee-smoke-western-cowboy-portraits-color": 6
     }
   },
   {
@@ -2745,7 +2722,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 57,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "down-the-barrel-western-cowboy-portraits-color": 3,
+      "the-long-watch-western-cowboy-portraits-color": 16
+    }
   },
   {
     "id": "i-SBjhvGf",
@@ -2785,7 +2766,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 58,
     "themes": {
-      "sketches-of-legends": 79
+      "the-long-watch-western-cowboy-portraits-color": 17
     },
     "contentSource": "human"
   },
@@ -2826,7 +2807,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 59,
     "themes": {
-      "sketches-of-legends": 80
+      "the-long-watch-western-cowboy-portraits-color": 18
     },
     "contentSource": "human"
   },
@@ -2865,7 +2846,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 60,
     "themes": {
-      "sketches-of-legends": 78
+      "the-old-guard-western-cowboy-portraits-color": 15,
+      "standing-ground-western-cowboy-portraits-color": 14
     }
   },
   {
@@ -2904,8 +2886,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 61,
     "themes": {
-      "frontier-women": 60,
-      "sketches-of-legends": 76
+      "smiles-tales-western-cowboy-portraits-color": 5
     },
     "contentSource": "human"
   },
@@ -2947,9 +2928,8 @@ export const galleryData = [
     "sortOrder": 62,
     "themes": {
       "women-of-the-west": 18,
-      "frontier-women": 58,
-      "sketches-of-legends": 74,
-      "whispering-reflection": 66
+      "frontier-women": 12,
+      "the-young-ones-western-cowboy-portraits-color": 3
     }
   },
   {
@@ -2991,7 +2971,10 @@ export const galleryData = [
     "rating": 3,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 63
+    "sortOrder": 63,
+    "themes": {
+      "cowboys-at-work-western-cowboy-portraits-color": 4
+    }
   },
   {
     "id": "i-GSPLsk9",
@@ -3030,8 +3013,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 64,
     "themes": {
-      "frontier-women": 61,
-      "sketches-of-legends": 77
+      "frontier-women": 13
     },
     "contentSource": "human"
   },
@@ -3072,7 +3054,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 65,
     "themes": {
-      "sketches-of-legends": 83
+      "the-old-guard-western-cowboy-portraits-color": 16,
+      "standing-ground-western-cowboy-portraits-color": 15
     },
     "contentSource": "human"
   },
@@ -3120,8 +3103,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 66,
     "themes": {
-      "sketches-of-legends": 90,
-      "whispering-reflection": 73
+      "cowboys-at-work-western-cowboy-portraits-color": 5
     }
   },
   {
@@ -3162,8 +3144,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 67,
     "themes": {
-      "law-outlaws": 63,
-      "sketches-of-legends": 72
+      "standing-ground-western-cowboy-portraits-color": 16
     }
   },
   {
@@ -3207,7 +3188,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 68,
     "themes": {
-      "sketches-of-legends": 81
+      "law-outlaws": 6,
+      "standing-ground-western-cowboy-portraits-color": 17
     },
     "contentSource": "human"
   },
@@ -3249,10 +3231,7 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 69,
-    "themes": {
-      "sketches-of-legends": 89
-    }
+    "sortOrder": 69
   },
   {
     "id": "i-PDVZhtZ",
@@ -3291,9 +3270,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 70,
     "themes": {
-      "aces-smoke-whiskey": 36,
-      "firelight-shadow": 49,
-      "sketches-of-legends": 70
+      "the-old-guard-western-cowboy-portraits-color": 17
     }
   },
   {
@@ -3334,9 +3311,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 71,
     "themes": {
-      "firelight-shadow": 61,
-      "frontier-women": 66,
-      "sketches-of-legends": 93
+      "frontier-women": 14
     }
   },
   {
@@ -3376,7 +3351,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 72,
     "themes": {
-      "sketches-of-legends": 88
+      "law-outlaws": 7
     }
   },
   {
@@ -3418,7 +3393,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 73,
     "themes": {
-      "sketches-of-legends": 95
+      "the-young-ones-western-cowboy-portraits-color": 4
     }
   },
   {
@@ -3464,9 +3439,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 74,
     "themes": {
-      "aces-smoke-whiskey": 39,
-      "law-outlaws": 74,
-      "sketches-of-legends": 98
+      "law-outlaws": 8,
+      "the-old-guard-western-cowboy-portraits-color": 18,
+      "standing-ground-western-cowboy-portraits-color": 18
     },
     "contentSource": "human"
   },
@@ -3507,7 +3482,12 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "show",
-    "sortOrder": 75
+    "sortOrder": 75,
+    "themes": {
+      "cowboys-at-work-western-cowboy-portraits-color": 6,
+      "the-long-watch-western-cowboy-portraits-color": 19,
+      "standing-ground-western-cowboy-portraits-color": 19
+    }
   },
   {
     "id": "i-JWGwQ7k",
@@ -3549,8 +3529,7 @@ export const galleryData = [
     "sortOrder": 76,
     "themes": {
       "women-of-the-west": 15,
-      "frontier-women": 69,
-      "sketches-of-legends": 94
+      "frontier-women": 15
     },
     "contentSource": "human"
   },
@@ -3592,9 +3571,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 77,
     "themes": {
-      "frontier-women": 74,
-      "sketches-of-legends": 105,
-      "whispering-reflection": 81
+      "frontier-women": 16
     }
   },
   {
@@ -3636,9 +3613,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 78,
     "themes": {
-      "hardship-sorrow": 29,
-      "sketches-of-legends": 102,
-      "whispering-reflection": 78
+      "the-long-watch-western-cowboy-portraits-color": 20
     }
   },
   {
@@ -3683,9 +3658,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 79,
     "themes": {
-      "hardship-sorrow": 31,
-      "sketches-of-legends": 103,
-      "whispering-reflection": 80
+      "the-old-guard-western-cowboy-portraits-color": 19,
+      "standing-ground-western-cowboy-portraits-color": 20
     },
     "contentSource": "human"
   },
@@ -3727,8 +3701,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 80,
     "themes": {
-      "sketches-of-legends": 100,
-      "whispering-reflection": 77
+      "the-old-guard-western-cowboy-portraits-color": 20
     },
     "contentSource": "human"
   },
@@ -3769,10 +3742,6 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 81,
-    "themes": {
-      "sketches-of-legends": 99,
-      "whispering-reflection": 76
-    },
     "contentSource": "human"
   },
   {
@@ -3813,7 +3782,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 82,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-color": 6
+    }
   },
   {
     "id": "i-zqZBdJF",
@@ -3851,7 +3823,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 83
+    "sortOrder": 83,
+    "themes": {
+      "side-by-side-western-cowboy-portraits-color": 1
+    }
   },
   {
     "id": "i-fJmGF7N",
@@ -3885,9 +3860,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 84,
     "themes": {
-      "hardship-sorrow": 35,
-      "sketches-of-legends": 116,
-      "whispering-reflection": 90
+      "standing-ground-western-cowboy-portraits-color": 21
     }
   },
   {
@@ -3926,8 +3899,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 85,
     "themes": {
-      "frontier-women": 72,
-      "sketches-of-legends": 96
+      "frontier-women": 17,
+      "down-the-barrel-western-cowboy-portraits-color": 4
     },
     "contentSource": "human"
   },
@@ -3975,7 +3948,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 86,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-cowboy-portraits-color": 7
+    }
   },
   {
     "id": "i-XLXGHT9",
@@ -4021,9 +3997,6 @@ export const galleryData = [
     "galleries": [],
     "visibility": "",
     "sortOrder": 87,
-    "themes": {
-      "sketches-of-legends": 113
-    },
     "contentSource": "human"
   },
   {
@@ -4071,7 +4044,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 88,
     "themes": {
-      "cowboys-and-horses": 38
+      "cowboys-and-horses": 0,
+      "the-long-watch-western-cowboy-portraits-color": 21
     },
     "contentSource": "human"
   },
@@ -4115,7 +4089,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 89,
     "themes": {
-      "cowboys-and-horses": 50
+      "cowboys-and-horses": 1,
+      "the-long-watch-western-cowboy-portraits-color": 22
     },
     "contentSource": "human"
   },
@@ -4151,10 +4126,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 90,
     "themes": {
-      "frontier-women": 79,
-      "hardship-sorrow": 34,
-      "sketches-of-legends": 111,
-      "whispering-reflection": 88
+      "frontier-women": 18
     },
     "contentSource": "human"
   },
@@ -4189,7 +4161,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 91,
     "themes": {
-      "sketches-of-legends": 119
+      "the-old-guard-western-cowboy-portraits-color": 21,
+      "standing-ground-western-cowboy-portraits-color": 22
     },
     "contentSource": "human"
   },
@@ -4228,7 +4201,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 92,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-color": 23
+    }
   },
   {
     "id": "i-rdf8JpZ",
@@ -4262,7 +4238,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 93,
     "themes": {
-      "sketches-of-legends": 112
+      "standing-ground-western-cowboy-portraits-color": 24,
+      "coffee-smoke-western-cowboy-portraits-color": 7
     }
   },
   {
@@ -4296,9 +4273,6 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 94,
-    "themes": {
-      "sketches-of-legends": 97
-    },
     "contentSource": "human"
   },
   {
@@ -4335,7 +4309,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 95,
     "themes": {
-      "cowboys-and-horses": 57
+      "cowboys-and-horses": 2
     }
   },
   {
@@ -4372,7 +4346,7 @@ export const galleryData = [
     "sortOrder": 96,
     "themes": {
       "women-of-the-west": 44,
-      "frontier-women": 85
+      "side-by-side-western-cowboy-portraits-color": 2
     }
   },
   {
@@ -4405,7 +4379,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 97,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 3,
+      "cowboys-at-work-western-cowboy-portraits-color": 8
+    }
   },
   {
     "id": "i-5XC2cj5",
@@ -4444,9 +4422,6 @@ export const galleryData = [
     ],
     "visibility": "",
     "sortOrder": 98,
-    "themes": {
-      "sketches-of-legends": 118
-    },
     "contentSource": "human"
   },
   {
@@ -4485,11 +4460,7 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "",
-    "sortOrder": 99,
-    "themes": {
-      "law-outlaws": 81,
-      "sketches-of-legends": 122
-    }
+    "sortOrder": 99
   },
   {
     "id": "i-QHN52S6",
@@ -4539,7 +4510,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 100,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 4,
+      "the-old-guard-western-cowboy-portraits-color": 22
+    }
   },
   {
     "id": "i-7dQdHmC",
@@ -4590,7 +4565,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 101,
     "themes": {
-      "sketches-of-legends": 125
+      "coffee-smoke-western-cowboy-portraits-color": 8
     }
   },
   {
@@ -4642,9 +4617,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 102,
     "themes": {
-      "frontier-women": 92,
-      "hardship-sorrow": 38,
-      "sketches-of-legends": 126
+      "frontier-women": 19
     },
     "contentSource": "human"
   },
@@ -4696,9 +4669,6 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 103,
-    "themes": {
-      "sketches-of-legends": 127
-    },
     "contentSource": "human"
   },
   {
@@ -4749,10 +4719,7 @@ export const galleryData = [
     "rating": 3,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 104,
-    "themes": {
-      "sketches-of-legends": 137
-    }
+    "sortOrder": 104
   },
   {
     "id": "i-3HM43Zv",
@@ -4802,11 +4769,7 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "",
-    "sortOrder": 105,
-    "themes": {
-      "aces-smoke-whiskey": 41,
-      "sketches-of-legends": 120
-    }
+    "sortOrder": 105
   },
   {
     "id": "i-KTGLfqc",
@@ -4861,10 +4824,8 @@ export const galleryData = [
     "sortOrder": 106,
     "themes": {
       "women-of-the-west": 35,
-      "frontier-women": 26,
-      "love-goodbye": 17,
-      "sketches-of-legends": 35,
-      "whispering-reflection": 39
+      "frontier-women": 20,
+      "the-long-watch-western-cowboy-portraits-color": 23
     },
     "contentSource": "human"
   },
@@ -4901,8 +4862,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 107,
     "themes": {
-      "law-outlaws": 42,
-      "sketches-of-legends": 46
+      "law-outlaws": 9
     }
   },
   {
@@ -4937,10 +4897,7 @@ export const galleryData = [
     "sortOrder": 108,
     "themes": {
       "women-of-the-west": 61,
-      "firelight-shadow": 84,
-      "frontier-women": 109,
-      "sketches-of-legends": 136,
-      "whispering-reflection": 108
+      "frontier-women": 21
     },
     "contentSource": "human"
   },
@@ -4976,11 +4933,7 @@ export const galleryData = [
     "sortOrder": 109,
     "themes": {
       "women-of-the-west": 2,
-      "firelight-shadow": 5,
-      "frontier-women": 11,
-      "love-goodbye": 2,
-      "sketches-of-legends": 6,
-      "whispering-reflection": 8
+      "frontier-women": 22
     },
     "contentSource": "human"
   },
@@ -5015,7 +4968,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 110
+    "sortOrder": 110,
+    "themes": {
+      "cowboys-and-horses": 5
+    }
   },
   {
     "id": "i-rdJ6CV7",
@@ -5049,11 +5005,7 @@ export const galleryData = [
     "rating": 3,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 111,
-    "themes": {
-      "aces-smoke-whiskey": 38,
-      "whispering-reflection": 75
-    }
+    "sortOrder": 111
   },
   {
     "id": "i-95vTrrv",
@@ -5089,9 +5041,7 @@ export const galleryData = [
     "sortOrder": 112,
     "themes": {
       "women-of-the-west": 13,
-      "firelight-shadow": 74,
-      "frontier-women": 91,
-      "whispering-reflection": 95
+      "side-by-side-western-cowboy-portraits-color": 3
     }
   },
   {
@@ -5128,7 +5078,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 113,
     "themes": {
-      "frontier-women": 90
+      "side-by-side-western-cowboy-portraits-color": 4
     }
   },
   {
@@ -5170,7 +5120,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 114,
     "themes": {
-      "sketches-of-legends": 109
+      "the-long-watch-western-cowboy-portraits-color": 24
     }
   },
   {
@@ -5208,9 +5158,6 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 115,
-    "themes": {
-      "sketches-of-legends": 129
-    },
     "contentSource": "human"
   },
   {
@@ -5252,8 +5199,8 @@ export const galleryData = [
     "sortOrder": 116,
     "themes": {
       "women-of-the-west": 50,
-      "frontier-women": 97,
-      "sketches-of-legends": 131
+      "frontier-women": 23,
+      "the-young-ones-western-cowboy-portraits-color": 5
     },
     "contentSource": "human"
   },
@@ -5297,9 +5244,6 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 117,
-    "themes": {
-      "sketches-of-legends": 108
-    },
     "contentSource": "human"
   },
   {
@@ -5341,7 +5285,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 118,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-cowboy-portraits-color": 9
+    }
   },
   {
     "id": "i-3Wh6vt9",
@@ -5381,7 +5328,10 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 119
+    "sortOrder": 119,
+    "themes": {
+      "down-the-barrel-western-cowboy-portraits-color": 5
+    }
   },
   {
     "id": "i-KKncPg5",
@@ -5417,7 +5367,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 120,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 23,
+      "standing-ground-western-cowboy-portraits-color": 25
+    }
   },
   {
     "id": "i-qvg23gW",
@@ -5456,7 +5410,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 121,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-color": 26
+    }
   },
   {
     "id": "i-3nZvZTj",
@@ -5497,7 +5454,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 122,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-color": 27
+    }
   },
   {
     "id": "i-w6bDSqM",
@@ -5531,7 +5491,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 123,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-color": 28
+    }
   },
   {
     "id": "i-jqZzRpS",
@@ -5566,7 +5529,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 124
+    "sortOrder": 124,
+    "themes": {
+      "standing-ground-western-cowboy-portraits-color": 29,
+      "side-by-side-western-cowboy-portraits-color": 5
+    }
   },
   {
     "id": "i-459nCWS",
@@ -5606,7 +5573,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 125,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 24,
+      "side-by-side-western-cowboy-portraits-color": 6
+    }
   },
   {
     "id": "i-6wMDxdF",
@@ -5648,12 +5619,8 @@ export const galleryData = [
     "sortOrder": 126,
     "themes": {
       "women-of-the-west": 14,
-      "firelight-shadow": 65,
-      "frontier-women": 78,
-      "hardship-sorrow": 33,
-      "love-goodbye": 45,
-      "sketches-of-legends": 107,
-      "whispering-reflection": 84
+      "frontier-women": 25,
+      "the-young-ones-western-cowboy-portraits-color": 6
     }
   },
   {
@@ -5692,7 +5659,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 127,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 24
+    }
   },
   {
     "id": "i-nbvxtrR",
@@ -5736,9 +5706,7 @@ export const galleryData = [
     "visibility": "",
     "sortOrder": 128,
     "themes": {
-      "women-of-the-west": 64,
-      "frontier-women": 113,
-      "sketches-of-legends": 139
+      "women-of-the-west": 64
     },
     "contentSource": "human"
   },
@@ -5780,7 +5748,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 129,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 26,
+      "cowboys-and-horses": 6,
+      "the-young-ones-western-cowboy-portraits-color": 7
+    }
   },
   {
     "id": "i-DWW5wHT",
@@ -5817,7 +5790,10 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 130
+    "sortOrder": 130,
+    "themes": {
+      "frontier-women": 27
+    }
   },
   {
     "id": "i-3Mj4gtS",
@@ -5860,7 +5836,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 131,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 7,
+      "cowboys-at-work-western-cowboy-portraits-color": 10
+    }
   },
   {
     "id": "i-kNXVsdd",
@@ -5902,7 +5882,7 @@ export const galleryData = [
     "sortOrder": 132,
     "themes": {
       "women-of-the-west": 63,
-      "frontier-women": 111
+      "side-by-side-western-cowboy-portraits-color": 7
     }
   },
   {
@@ -5942,8 +5922,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 133,
     "themes": {
-      "hardship-sorrow": 37,
-      "sketches-of-legends": 117
+      "the-old-guard-western-cowboy-portraits-color": 25
     },
     "contentSource": "human"
   },
@@ -5982,7 +5961,7 @@ export const galleryData = [
     "sortOrder": 134,
     "themes": {
       "women-of-the-west": 47,
-      "frontier-women": 94
+      "frontier-women": 28
     },
     "contentSource": "human"
   },
@@ -6022,8 +6001,7 @@ export const galleryData = [
     "sortOrder": 135,
     "themes": {
       "women-of-the-west": 60,
-      "frontier-women": 108,
-      "love-goodbye": 57
+      "side-by-side-western-cowboy-portraits-color": 8
     }
   },
   {
@@ -6066,13 +6044,7 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "",
-    "sortOrder": 136,
-    "themes": {
-      "firelight-shadow": 86,
-      "hardship-sorrow": 49,
-      "sketches-of-legends": 142,
-      "whispering-reflection": 112
-    }
+    "sortOrder": 136
   },
   {
     "id": "i-4pVqPVw",
@@ -6117,10 +6089,6 @@ export const galleryData = [
     ],
     "visibility": "",
     "sortOrder": 137,
-    "themes": {
-      "sketches-of-legends": 141,
-      "whispering-reflection": 111
-    },
     "contentSource": "human"
   },
   {
@@ -6153,9 +6121,6 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 138,
-    "themes": {
-      "sketches-of-legends": 110
-    },
     "contentSource": "human"
   },
   {
@@ -6205,9 +6170,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 139,
     "themes": {
-      "hardship-sorrow": 30,
-      "sketches-of-legends": 104,
-      "whispering-reflection": 79
+      "the-old-guard-western-cowboy-portraits-color": 26
     },
     "contentSource": "human"
   },
@@ -6246,9 +6209,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 140,
     "themes": {
-      "firelight-shadow": 63,
-      "frontier-women": 75,
-      "whispering-reflection": 83
+      "frontier-women": 29
     }
   },
   {
@@ -6291,7 +6252,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 141,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 27
+    }
   },
   {
     "id": "i-73WFHzh",
@@ -6335,9 +6299,7 @@ export const galleryData = [
     "sortOrder": 142,
     "themes": {
       "women-of-the-west": 41,
-      "frontier-women": 82,
-      "sketches-of-legends": 115,
-      "whispering-reflection": 89
+      "the-long-watch-western-cowboy-portraits-color": 25
     },
     "contentSource": "human"
   },
@@ -6379,7 +6341,11 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 143
+    "sortOrder": 143,
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 28,
+      "standing-ground-western-cowboy-portraits-color": 30
+    }
   },
   {
     "id": "i-WvWvS7x",
@@ -6412,7 +6378,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 144,
     "themes": {
-      "sketches-of-legends": 140
+      "the-long-watch-western-cowboy-portraits-color": 26
     },
     "contentSource": "human"
   },
@@ -6453,10 +6419,7 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
     "visibility": "hidden",
-    "sortOrder": 145,
-    "themes": {
-      "sketches-of-legends": 145
-    }
+    "sortOrder": 145
   },
   {
     "id": "i-r9xCmwz",
@@ -6560,9 +6523,6 @@ export const galleryData = [
     ],
     "visibility": "hidden",
     "sortOrder": 147,
-    "themes": {
-      "sketches-of-legends": 143
-    },
     "contentSource": "human"
   },
   {
@@ -6612,9 +6572,6 @@ export const galleryData = [
     ],
     "visibility": "hidden",
     "sortOrder": 148,
-    "themes": {
-      "sketches-of-legends": 101
-    },
     "contentSource": "human"
   },
   {
@@ -6663,7 +6620,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
     ],
     "visibility": "show",
-    "sortOrder": 149
+    "sortOrder": 149,
+    "themes": {
+      "cowboys-at-work-western-cowboy-portraits-color": 11
+    }
   },
   {
     "id": "i-krwBhd8",
@@ -6699,7 +6659,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 150,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 30
+    }
   },
   {
     "id": "i-6GcghXb",
@@ -6866,7 +6829,12 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 154,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "law-outlaws": 10,
+      "the-old-guard-western-cowboy-portraits-color": 29,
+      "standing-ground-western-cowboy-portraits-color": 31
+    }
   },
   {
     "id": "i-pZDmzdq",
@@ -6915,9 +6883,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 155,
     "themes": {
-      "aces-smoke-whiskey": 42,
-      "firelight-shadow": 73,
-      "sketches-of-legends": 124
+      "the-long-watch-western-cowboy-portraits-color": 27
     },
     "contentSource": "human"
   },
@@ -6970,10 +6936,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 156,
     "themes": {
-      "hardship-sorrow": 40,
-      "love-goodbye": 48,
-      "sketches-of-legends": 128,
-      "whispering-reflection": 96
+      "standing-ground-western-cowboy-portraits-color": 32
     },
     "contentSource": "human"
   },
@@ -7026,8 +6989,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 157,
     "themes": {
-      "cowboys-and-horses": 81,
-      "hardship-sorrow": 48
+      "cowboys-and-horses": 8
     },
     "contentSource": "human"
   },
@@ -7081,8 +7043,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 158,
     "themes": {
-      "cowboys-and-horses": 73,
-      "sketches-of-legends": 130
+      "cowboys-and-horses": 9
     }
   },
   {
@@ -7135,9 +7096,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 159,
     "themes": {
-      "cowboys-and-horses": 68,
       "the-chaise": 16,
-      "the-chase": 16
+      "cowboys-and-horses": 10
     },
     "contentSource": "human"
   },
@@ -7175,7 +7135,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 160,
     "themes": {
-      "cowboys-and-horses": 75
+      "cowboys-and-horses": 11
     }
   },
   {
@@ -7215,7 +7175,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 161,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 12
+    }
   },
   {
     "id": "i-S2sZdJB",
@@ -7253,8 +7216,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 162,
     "themes": {
-      "law-outlaws": 64,
-      "whispering-reflection": 63
+      "standing-ground-western-cowboy-portraits-color": 33
     }
   },
   {
@@ -7294,7 +7256,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 163,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-color": 34
+    }
   },
   {
     "id": "i-7DDFpHQ",
@@ -7327,7 +7292,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 164
+    "sortOrder": 164,
+    "themes": {
+      "down-the-barrel-western-cowboy-portraits-color": 6
+    }
   },
   {
     "id": "i-JvkzcpM",
@@ -7365,7 +7333,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 165
+    "sortOrder": 165,
+    "themes": {
+      "coffee-smoke-western-cowboy-portraits-color": 9
+    }
   },
   {
     "id": "i-tLfLDqk",
@@ -7401,7 +7372,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 166,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "law-outlaws": 11,
+      "the-old-guard-western-cowboy-portraits-color": 30
+    }
   },
   {
     "id": "i-jZ8xKwR",
@@ -7440,7 +7415,10 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 167
+    "sortOrder": 167,
+    "themes": {
+      "standing-ground-western-cowboy-portraits-color": 35
+    }
   },
   {
     "id": "i-43NQChd",
@@ -7481,7 +7459,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 168,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-color": 36
+    }
   },
   {
     "id": "i-HbGN76v",
@@ -7519,7 +7500,10 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 169,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-color": 28
+    }
   },
   {
     "id": "i-xZsZzd9",
@@ -7559,7 +7543,11 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 170
+    "sortOrder": 170,
+    "themes": {
+      "down-the-barrel-western-cowboy-portraits-color": 7,
+      "the-long-watch-western-cowboy-portraits-color": 29
+    }
   },
   {
     "id": "i-2t65dGM",
@@ -7599,7 +7587,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 171,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-color": 30
+    }
   },
   {
     "id": "i-67qk8zR",
@@ -7636,7 +7627,11 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 172
+    "sortOrder": 172,
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 31,
+      "the-long-watch-western-cowboy-portraits-color": 31
+    }
   },
   {
     "id": "i-KtmPcCf",
@@ -7671,7 +7666,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 173,
-    "themes": {}
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 0
+    }
   },
   {
     "id": "i-V96Rgmj",
@@ -7706,7 +7703,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 174,
-    "themes": {}
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 1,
+      "the-long-watch-western-cowboy-portraits-color": 32,
+      "standing-ground-western-cowboy-portraits-color": 37
+    }
   },
   {
     "id": "i-cNbW8wV",
@@ -7736,7 +7737,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 175,
-    "themes": {},
+    "themes": {
+      "frontier-women": 31
+    },
     "contentSource": "human"
   },
   {
@@ -7760,7 +7763,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 176,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "frontier-women": 32,
+      "cowboys-and-horses": 13
+    }
   },
   {
     "id": "i-JbWnV3V",
@@ -7798,7 +7805,6 @@ export const galleryData = [
     "galleries": [],
     "visibility": "hidden",
     "sortOrder": 177,
-    "themes": {},
     "contentSource": "human"
   },
   {
@@ -7836,7 +7842,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 178,
-    "themes": {}
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 2
+    }
   },
   {
     "id": "i-Z8pZLnt",
@@ -7859,7 +7867,9 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 179,
-    "themes": {},
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 3
+    },
     "contentSource": "human"
   },
   {
@@ -7901,7 +7911,11 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "normal",
-    "sortOrder": 180
+    "sortOrder": 180,
+    "themes": {
+      "frontier-women": 33,
+      "cowboys-and-horses": 14
+    }
   },
   {
     "id": "i-vrMcKJj",
@@ -7940,7 +7954,10 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "normal",
-    "sortOrder": 181
+    "sortOrder": 181,
+    "themes": {
+      "standing-ground-western-cowboy-portraits-color": 38
+    }
   },
   {
     "id": "i-B3mmMvb",
@@ -7965,7 +7982,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 182,
-    "themes": {},
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 4,
+      "standing-ground-western-cowboy-portraits-color": 39
+    },
     "contentSource": "ai"
   },
   {
@@ -8006,7 +8026,11 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 183,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 15,
+      "the-long-watch-western-cowboy-portraits-color": 33
+    }
   },
   {
     "id": "i-c4xWGxj",
@@ -8049,8 +8073,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 184,
     "themes": {
-      "sketches-of-legends": 138,
-      "whispering-reflection": 110
+      "standing-ground-western-cowboy-portraits-color": 40
     },
     "contentSource": "human"
   },
@@ -8090,7 +8113,11 @@ export const galleryData = [
     "rating": 0,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 185
+    "sortOrder": 185,
+    "themes": {
+      "frontier-women": 34,
+      "cowboys-and-horses": 16
+    }
   },
   {
     "id": "i-vRBRpfk",
@@ -8113,7 +8140,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 186,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-young-ones-western-cowboy-portraits-color": 8,
+      "side-by-side-western-cowboy-portraits-color": 9
+    }
   },
   {
     "id": "i-TWsj2NX",
@@ -8136,7 +8167,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 187,
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "frontier-women": 35,
+      "cowboys-and-horses": 17
+    }
   },
   {
     "id": "i-QkvssHD",
@@ -8159,7 +8194,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 188,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 5,
+      "the-young-ones-western-cowboy-portraits-color": 9
+    }
   },
   {
     "id": "i-c2JW8XZ",
@@ -8184,7 +8223,10 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 189,
-    "themes": {},
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 6,
+      "the-young-ones-western-cowboy-portraits-color": 10
+    },
     "contentSource": "human"
   },
   {
@@ -8224,7 +8266,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 190,
-    "themes": {},
+    "themes": {
+      "cowboys-and-horses": 18,
+      "native-americans-western-cowboy-portraits-color": 7
+    },
     "contentSource": "human"
   },
   {
@@ -8261,7 +8306,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 191,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 36,
+      "cowboys-and-horses": 19
+    }
   },
   {
     "id": "i-psMRwPB",
@@ -8301,7 +8350,10 @@ export const galleryData = [
       "Other/Photo-Shoots/South-Dakota"
     ],
     "visibility": "show",
-    "sortOrder": 192
+    "sortOrder": 192,
+    "themes": {
+      "cowboys-and-horses": 20
+    }
   },
   {
     "id": "i-nqxJWx3",
@@ -8341,7 +8393,10 @@ export const galleryData = [
       "Other/Photo-Shoots/Pennsylvannia"
     ],
     "visibility": "show",
-    "sortOrder": 193
+    "sortOrder": 193,
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-color": 34
+    }
   },
   {
     "id": "i-cmH2bkC",
@@ -8393,7 +8448,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 194,
     "themes": {
-      "cowboys-and-horses": 76
+      "cowboys-and-horses": 21
     }
   },
   {
@@ -8429,12 +8484,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 195,
     "themes": {
-      "firelight-shadow": 53,
-      "frontier-women": 63,
-      "hardship-sorrow": 26,
-      "love-goodbye": 38,
-      "sketches-of-legends": 82,
-      "whispering-reflection": 69
+      "the-long-watch-western-cowboy-portraits-color": 35
     },
     "contentSource": "human"
   },
@@ -8469,7 +8519,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 196,
     "themes": {
-      "frontier-women": 71
+      "cowboys-at-work-western-cowboy-portraits-color": 12,
+      "side-by-side-western-cowboy-portraits-color": 10
     }
   },
   {
@@ -8507,7 +8558,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 197,
     "themes": {
-      "sketches-of-legends": 85
+      "law-outlaws": 12,
+      "down-the-barrel-western-cowboy-portraits-color": 8
     },
     "contentSource": "human"
   },
@@ -8546,8 +8598,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 198,
     "themes": {
-      "firelight-shadow": 50,
-      "whispering-reflection": 67
+      "the-long-watch-western-cowboy-portraits-color": 36
     }
   },
   {
@@ -8592,7 +8643,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 199,
     "themes": {
-      "law-outlaws": 56
+      "down-the-barrel-western-cowboy-portraits-color": 9
     },
     "contentSource": "human"
   },
@@ -8638,8 +8689,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 200,
     "themes": {
-      "law-outlaws": 60,
-      "sketches-of-legends": 66
+      "law-outlaws": 13,
+      "the-old-guard-western-cowboy-portraits-color": 32
     },
     "contentSource": "human"
   },
@@ -8683,8 +8734,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 201,
     "themes": {
-      "law-outlaws": 61,
-      "sketches-of-legends": 67
+      "down-the-barrel-western-cowboy-portraits-color": 10
     }
   },
   {
@@ -8721,7 +8771,10 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
     ],
     "visibility": "show",
-    "sortOrder": 202
+    "sortOrder": 202,
+    "themes": {
+      "down-the-barrel-western-cowboy-portraits-color": 11
+    }
   },
   {
     "id": "i-tgzR5Rh",
@@ -8763,7 +8816,11 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color"
     ],
     "visibility": "show",
-    "sortOrder": 203
+    "sortOrder": 203,
+    "themes": {
+      "cowboys-at-work-western-cowboy-portraits-color": 13,
+      "coffee-smoke-western-cowboy-portraits-color": 10
+    }
   },
   {
     "id": "i-QxFK26w",
@@ -8813,10 +8870,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 204,
     "themes": {
-      "aces-smoke-whiskey": 34,
-      "firelight-shadow": 43,
-      "hardship-sorrow": 22,
-      "whispering-reflection": 59
+      "coffee-smoke-western-cowboy-portraits-color": 11
     }
   },
   {
@@ -8865,9 +8919,7 @@ export const galleryData = [
     "sortOrder": 205,
     "themes": {
       "women-of-the-west": 29,
-      "frontier-women": 36,
-      "love-goodbye": 25,
-      "sketches-of-legends": 48
+      "frontier-women": 37
     }
   },
   {
@@ -8905,8 +8957,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 206,
     "themes": {
-      "law-outlaws": 46,
-      "sketches-of-legends": 51
+      "down-the-barrel-western-cowboy-portraits-color": 12
     }
   },
   {
@@ -8966,8 +9017,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 207,
     "themes": {
-      "law-outlaws": 40,
-      "sketches-of-legends": 41
+      "down-the-barrel-western-cowboy-portraits-color": 13
     }
   },
   {
@@ -9012,8 +9062,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 208,
     "themes": {
-      "aces-smoke-whiskey": 28,
-      "whispering-reflection": 44
+      "law-outlaws": 14
     },
     "contentSource": "ai"
   },
@@ -9057,7 +9106,10 @@ export const galleryData = [
     "rating": 4,
     "galleries": [],
     "visibility": "show",
-    "sortOrder": 209
+    "sortOrder": 209,
+    "themes": {
+      "down-the-barrel-western-cowboy-portraits-color": 14
+    }
   },
   {
     "id": "i-xNnJTSK",
@@ -9099,9 +9151,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 210,
     "themes": {
-      "law-outlaws": 38,
-      "sketches-of-legends": 38,
-      "whispering-reflection": 43
+      "smiles-tales-western-cowboy-portraits-color": 7
     },
     "contentSource": "human"
   },
@@ -9162,7 +9212,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 211,
     "themes": {
-      "aces-smoke-whiskey": 32
+      "coffee-smoke-western-cowboy-portraits-color": 12
     }
   },
   {
@@ -9212,9 +9262,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 212,
     "themes": {
-      "law-outlaws": 50,
-      "sketches-of-legends": 56,
-      "whispering-reflection": 51
+      "standing-ground-western-cowboy-portraits-color": 41
     }
   },
   {
@@ -9262,8 +9310,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 213,
     "themes": {
-      "aces-smoke-whiskey": 6,
-      "firelight-shadow": 31
+      "smiles-tales-western-cowboy-portraits-color": 8
     },
     "contentSource": "human"
   },
@@ -9315,7 +9362,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 214,
     "themes": {
-      "whispering-reflection": 36
+      "cowboys-at-work-western-cowboy-portraits-color": 14
     }
   },
   {
@@ -9360,8 +9407,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 215,
     "themes": {
-      "aces-smoke-whiskey": 5,
-      "firelight-shadow": 77
+      "coffee-smoke-western-cowboy-portraits-color": 13
     }
   },
   {
@@ -9410,8 +9456,9 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 216,
     "themes": {
-      "aces-smoke-whiskey": 29,
-      "law-outlaws": 41
+      "law-outlaws": 15,
+      "down-the-barrel-western-cowboy-portraits-color": 15,
+      "the-old-guard-western-cowboy-portraits-color": 33
     }
   },
   {
@@ -9457,8 +9504,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 217,
     "themes": {
-      "law-outlaws": 25,
-      "sketches-of-legends": 22
+      "down-the-barrel-western-cowboy-portraits-color": 16
     }
   },
   {
@@ -9518,8 +9564,8 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 218,
     "themes": {
-      "aces-smoke-whiskey": 9,
-      "law-outlaws": 27
+      "law-outlaws": 16,
+      "the-old-guard-western-cowboy-portraits-color": 34
     },
     "contentSource": "ai"
   },
@@ -9568,10 +9614,8 @@ export const galleryData = [
     "sortOrder": 219,
     "themes": {
       "women-of-the-west": 19,
-      "cowboys-and-horses": 77,
-      "frontier-women": 99,
-      "love-goodbye": 51,
-      "sketches-of-legends": 132
+      "law-outlaws": 17,
+      "the-long-watch-western-cowboy-portraits-color": 37
     },
     "contentSource": "human"
   },
@@ -9620,7 +9664,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 220,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 38
+    }
   },
   {
     "id": "i-fHHC5b7",
@@ -9656,7 +9703,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 221,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 39,
+      "the-young-ones-western-cowboy-portraits-color": 11,
+      "side-by-side-western-cowboy-portraits-color": 11
+    }
   },
   {
     "id": "i-jfcqxFP",
@@ -9698,7 +9750,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 222,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 8
+    }
   },
   {
     "id": "i-74QNFqc",
@@ -9746,7 +9801,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 223,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coffee-smoke-western-cowboy-portraits-color": 14
+    }
   },
   {
     "id": "i-49n73fN",
@@ -9798,7 +9856,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 224,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 22,
+      "the-young-ones-western-cowboy-portraits-color": 12
+    }
   },
   {
     "id": "i-cMx8dwr",
@@ -9850,7 +9912,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 225,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 23,
+      "smiles-tales-western-cowboy-portraits-color": 9
+    }
   },
   {
     "id": "i-gx44F9F",
@@ -9907,7 +9973,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 226,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 24,
+      "down-the-barrel-western-cowboy-portraits-color": 17
+    }
   },
   {
     "id": "i-Kg4HCtT",
@@ -9963,7 +10033,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 227,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 25,
+      "down-the-barrel-western-cowboy-portraits-color": 18
+    }
   },
   {
     "id": "i-f5dsHNq",
@@ -10017,7 +10091,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 228,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "down-the-barrel-western-cowboy-portraits-color": 19
+    }
   },
   {
     "id": "i-QQSmgZx",
@@ -10063,7 +10140,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 229,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 9
+    }
   },
   {
     "id": "i-LZWqqWP",
@@ -10108,7 +10188,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 230,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 10
+    }
   },
   {
     "id": "i-CzgNDds",
@@ -10154,7 +10237,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 231,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "down-the-barrel-western-cowboy-portraits-color": 20
+    }
   },
   {
     "id": "i-7dwkDgT",
@@ -10199,7 +10285,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 232,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 11
+    }
   },
   {
     "id": "i-3Hq2CMD",
@@ -10244,7 +10333,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 233,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 12
+    }
   },
   {
     "id": "i-r992mSD",
@@ -10288,7 +10380,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 234,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 13
+    }
   },
   {
     "id": "i-KpcJwCN",
@@ -10332,7 +10427,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 235,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 35
+    }
   },
   {
     "id": "i-GF8K2NQ",
@@ -10375,7 +10473,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 236,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 36
+    }
   },
   {
     "id": "i-VhKPJF8",
@@ -10420,7 +10521,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 237,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 14
+    }
   },
   {
     "id": "i-C5Wf55X",
@@ -10467,7 +10571,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 238,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "standing-ground-western-cowboy-portraits-color": 42
+    }
   },
   {
     "id": "i-RPrQXKL",
@@ -10520,7 +10627,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 239,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 26,
+      "cowboys-at-work-western-cowboy-portraits-color": 15,
+      "the-old-guard-western-cowboy-portraits-color": 37
+    }
   },
   {
     "id": "i-fzrsjDB",
@@ -10610,7 +10722,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 241,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 15
+    }
   },
   {
     "id": "i-T6z8J3m",
@@ -10657,7 +10772,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 242,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 16
+    }
   },
   {
     "id": "i-mZ8G94s",
@@ -10703,7 +10821,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 243,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 17
+    }
   },
   {
     "id": "i-TWPrPbv",
@@ -10747,7 +10868,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 244,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 27
+    }
   },
   {
     "id": "i-JxWgV2f",
@@ -10837,7 +10961,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 246,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 40
+    }
   },
   {
     "id": "i-Np88MRH",
@@ -10885,7 +11012,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 247,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 28
+    }
   },
   {
     "id": "i-TPNKMMJ",
@@ -10931,7 +11061,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 248,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 41
+    }
   },
   {
     "id": "i-xpz3DMq",
@@ -10977,7 +11110,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 249,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 29
+    }
   },
   {
     "id": "i-tRNTj7q",
@@ -11027,7 +11163,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 250,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 42
+    }
   },
   {
     "id": "i-9bXDW8t",
@@ -11075,7 +11214,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 251,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coffee-smoke-western-cowboy-portraits-color": 15
+    }
   },
   {
     "id": "i-ZDpsxMD",
@@ -11120,7 +11262,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 252,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-cowboy-portraits-color": 16
+    }
   },
   {
     "id": "i-2CL9vVL",
@@ -11167,7 +11312,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 253,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-color": 10,
+      "side-by-side-western-cowboy-portraits-color": 12
+    }
   },
   {
     "id": "i-qN3R6n3",
@@ -11214,7 +11363,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 254,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 18,
+      "the-young-ones-western-cowboy-portraits-color": 13
+    }
   },
   {
     "id": "i-nrQv6QQ",
@@ -11259,7 +11412,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 255,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 43,
+      "side-by-side-western-cowboy-portraits-color": 13
+    }
   },
   {
     "id": "i-NGpmQGM",
@@ -11306,7 +11463,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 256,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 44
+    }
   },
   {
     "id": "i-tGNNdWW",
@@ -11355,7 +11515,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 257,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 19
+    }
   },
   {
     "id": "i-QSD8DFn",
@@ -11405,7 +11568,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 258,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 20
+    }
   },
   {
     "id": "i-9rhrBLc",
@@ -11450,7 +11616,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 259,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-color": 38
+    }
   },
   {
     "id": "i-hzL3WfH",
@@ -11498,7 +11667,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 260,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-color": 11
+    }
   },
   {
     "id": "i-J4WBBkT",
@@ -11549,7 +11721,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 261,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "down-the-barrel-western-cowboy-portraits-color": 21
+    }
   },
   {
     "id": "i-xvT3ks8",
@@ -11586,7 +11761,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 262,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 38
+    }
   },
   {
     "id": "i-4LZwPRM",
@@ -11631,7 +11809,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 263,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 45
+    }
   },
   {
     "id": "i-SvMvqZg",
@@ -11675,7 +11856,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 264,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "law-outlaws": 18
+    }
   },
   {
     "id": "i-xftSz6m",
@@ -11727,7 +11911,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 265,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "down-the-barrel-western-cowboy-portraits-color": 22
+    }
   },
   {
     "id": "i-83btwtJ",
@@ -11774,7 +11961,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 266,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 39
+    }
   },
   {
     "id": "i-Pxn5Tmc",
@@ -11865,7 +12055,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 268,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 40
+    }
   },
   {
     "id": "i-BJSXZm2",
@@ -11915,7 +12108,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 269,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "law-outlaws": 19,
+      "the-old-guard-western-cowboy-portraits-color": 41
+    }
   },
   {
     "id": "i-q5tPNKs",
@@ -11963,7 +12160,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 270,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "side-by-side-western-cowboy-portraits-color": 14
+    }
   },
   {
     "id": "i-tPMW8nM",
@@ -12012,7 +12212,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 271,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-color": 39,
+      "the-young-ones-western-cowboy-portraits-color": 14
+    }
   },
   {
     "id": "i-8fktWwm",
@@ -12060,7 +12264,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 272,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-color": 12
+    }
   },
   {
     "id": "i-Mmx4PKD",
@@ -12154,7 +12361,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 274,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "law-outlaws": 20
+    }
   },
   {
     "id": "i-r3Mt3c3",
@@ -12202,7 +12412,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 275,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-color": 13
+    }
   },
   {
     "id": "i-FGnS8fd",
@@ -12246,7 +12459,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 276,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-color": 14
+    }
   },
   {
     "id": "i-bqMPwdJ",
@@ -12290,7 +12506,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 277,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-long-watch-western-cowboy-portraits-color": 40
+    }
   },
   {
     "id": "i-GLQNz3L",
@@ -12336,7 +12555,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 278,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 42
+    }
   },
   {
     "id": "i-3CxTJ8M",
@@ -12383,7 +12605,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 279,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 43
+    }
   },
   {
     "id": "i-jjkpM3B",
@@ -12429,7 +12654,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 280,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 46
+    }
   },
   {
     "id": "i-5hf4MzH",
@@ -12477,7 +12705,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 281,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-cowboy-portraits-color": 17
+    }
   },
   {
     "id": "i-dKHZnG8",
@@ -12519,7 +12750,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 282,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 21
+    }
   },
   {
     "id": "i-tTsGM4D",
@@ -12561,7 +12795,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 283,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 47,
+      "the-young-ones-western-cowboy-portraits-color": 15
+    }
   },
   {
     "id": "i-hvxrCcc",
@@ -12602,7 +12840,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 284,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-young-ones-western-cowboy-portraits-color": 16
+    }
   },
   {
     "id": "i-8xDTQMC",
@@ -12649,7 +12890,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 285,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 44
+    }
   },
   {
     "id": "i-9JC9K3k",
@@ -12687,7 +12931,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 286,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 48,
+      "the-young-ones-western-cowboy-portraits-color": 17
+    }
   },
   {
     "id": "i-XVhV6Jr",
@@ -12731,7 +12979,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 287,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coffee-smoke-western-cowboy-portraits-color": 16
+    }
   },
   {
     "id": "i-HpwP9Qt",
@@ -12778,7 +13029,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 288,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "smiles-tales-western-cowboy-portraits-color": 15
+    }
   },
   {
     "id": "i-Lxjtx2V",
@@ -12815,7 +13069,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 289,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 22,
+      "the-young-ones-western-cowboy-portraits-color": 18
+    }
   },
   {
     "id": "i-PCKpb83",
@@ -12864,7 +13122,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 290,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 49
+    }
   },
   {
     "id": "i-kVgHxsx",
@@ -12907,7 +13168,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 291,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 23
+    }
   },
   {
     "id": "i-NgZFtd5",
@@ -12954,7 +13218,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 292,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "coffee-smoke-western-cowboy-portraits-color": 17
+    }
   },
   {
     "id": "i-vHgzTrB",
@@ -13001,7 +13268,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 293,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 50
+    }
   },
   {
     "id": "i-2Zb65RB",
@@ -13040,7 +13310,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 294,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 24
+    }
   },
   {
     "id": "i-GTRWHk8",
@@ -13089,7 +13362,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 295,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "native-americans-western-cowboy-portraits-color": 25
+    }
   },
   {
     "id": "i-nftNHC6",
@@ -13140,7 +13416,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 296,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 51,
+      "the-young-ones-western-cowboy-portraits-color": 19
+    }
   },
   {
     "id": "i-h67C7BC",
@@ -13186,7 +13466,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 297,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-young-ones-western-cowboy-portraits-color": 20
+    }
   },
   {
     "id": "i-NxMcXSf",
@@ -13282,7 +13565,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 299,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 52,
+      "the-young-ones-western-cowboy-portraits-color": 21
+    }
   },
   {
     "id": "i-JLcsMmx",
@@ -13329,7 +13616,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 300,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 53,
+      "the-young-ones-western-cowboy-portraits-color": 22
+    }
   },
   {
     "id": "i-qcvcxJ2",
@@ -13367,7 +13658,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 301,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-young-ones-western-cowboy-portraits-color": 23,
+      "side-by-side-western-cowboy-portraits-color": 15
+    }
   },
   {
     "id": "i-dJ48mgz",
@@ -13460,7 +13755,10 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 303,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-at-work-western-cowboy-portraits-color": 18
+    }
   },
   {
     "id": "i-zbzV9Vs",
@@ -13509,7 +13807,12 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 304,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 54,
+      "smiles-tales-western-cowboy-portraits-color": 16,
+      "the-young-ones-western-cowboy-portraits-color": 24
+    }
   },
   {
     "id": "i-t8L7vRk",
@@ -13553,7 +13856,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 305,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 55,
+      "the-young-ones-western-cowboy-portraits-color": 25
+    }
   },
   {
     "id": "i-9BbQphG",
@@ -13871,7 +14178,11 @@ export const galleryData = [
     "visibility": "normal",
     "sortOrder": 312,
     "first_seen": "2026-12-01",
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 56,
+      "the-young-ones-western-cowboy-portraits-color": 26
+    }
   },
   {
     "id": "i-hS4nH7p",
@@ -13914,7 +14225,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 313,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "cowboys-and-horses": 30
+    }
   },
   {
     "id": "i-Jn5Jd8S",
@@ -13939,7 +14253,10 @@ export const galleryData = [
     ],
     "visibility": "normal",
     "sortOrder": 314,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "down-the-barrel-western-cowboy-portraits-color": 23
+    }
   },
   {
     "id": "i-N9XLKc8",
@@ -13977,7 +14294,11 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 315,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "the-old-guard-western-cowboy-portraits-color": 45,
+      "standing-ground-western-cowboy-portraits-color": 43
+    }
   },
   {
     "id": "i-tXGTbNp",
@@ -14014,7 +14335,10 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 316,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 57
+    }
   },
   {
     "id": "i-KBXKqD5",
@@ -14051,7 +14375,11 @@ export const galleryData = [
     "galleries": [],
     "visibility": "show",
     "sortOrder": 317,
-    "contentSource": "human"
+    "contentSource": "human",
+    "themes": {
+      "frontier-women": 58,
+      "down-the-barrel-western-cowboy-portraits-color": 24
+    }
   },
   {
     "id": "i-7Jzf69b",
@@ -14110,11 +14438,7 @@ export const galleryData = [
     "visibility": "show",
     "sortOrder": 318,
     "themes": {
-      "aces-smoke-whiskey": 23,
-      "law-outlaws": 30,
-      "love-goodbye": 15,
-      "sketches-of-legends": 31,
-      "whispering-reflection": 33
+      "the-young-ones-western-cowboy-portraits-color": 27
     }
   }
 ];

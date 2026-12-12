@@ -1,5 +1,6 @@
 ---
 export const prerender = true;
+import LandingZoneThemes from '@/components/LandingZoneThemes.astro';
 import BaseLayout         from '../../../layouts/BaseLayout.astro';
 import LandingHeader      from '../../../components/Landing-Header.jsx';
 import ImageBar2          from '../../../components/ImageBar2.jsx';
@@ -89,7 +90,8 @@ const pageMeta = {
         <TombstoneNav items={landingWestern.tombstones} />
       </div>
 
-      <section class="story-layout">
+      <LandingZoneThemes galleryKey="/Other/K4-Select-Series/Engrained" />
+    <section class="story-layout">
         <div class="text-column">
           <section class="story-section">
             {westernStory.map((section, index) => (

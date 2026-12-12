@@ -14,7 +14,7 @@ const generators=[
  ['gen:sitemap:matches',['gen:sitemap'],'src/data/sitemapMatches.ts'],
  ['gen:story-slider',['gen:image-filename-slugs'],'src/data/storySliderData.ts'],
  ['gen:image-manifest',['gen:image-filename-slugs','gen:image-id-map'],'public/image-manifest.json'],
- ['gen:carousel-pools',['gen:image-id-map','gen:image-manifest'],'public/carouselPools.json (includes its audit, which reads image-manifest.json)'],
+ ['gen:carousel-pools',['gen:image-id-map','gen:image-manifest'],'public/carouselPools.json; public/section-carousel-pools; src/data/sectionCarouselFiles.generated.json (includes homepage pool audit)'],
  ['reconcile:images',['gen:image-manifest','gen:image-id-map'],'Trust prepared ImageKeys; prepare/verify only new importer-log additions'],
  ['gen:commerce-fulfillment-links',['gen:image-manifest'],'src/data/commerce/smugmugFulfillmentLinks.generated.json'],
  ['gen:commerce-collector-notes',['gen:image-filename-slugs'],'src/data/commerce/collectorNotes.generated.json'],

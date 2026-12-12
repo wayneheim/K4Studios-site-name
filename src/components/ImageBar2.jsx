@@ -2,6 +2,10 @@ import { useEffect, useRef, useState, useCallback } from "react";
 import "../styles/ImageBar2.css";
 import { buildContextualAlt, getPageContext } from "../utils/buildContextualAlt";
 import { getSemanticImageSrcset, getSemanticImageUrl } from "@/utils/imageProxy.js";
+import sectionCarouselFiles from '../data/sectionCarouselFiles.generated.json';
+import { selectSectionCarousel } from '../utils/sectionCarousel.mjs';
+
+const EMPTY_SLIDES = [];
 
 /**
  * Carousel image sizing:
@@ -70,7 +74,7 @@ const allCarousels = import.meta.glob([
 /**
  * @param {{ slides?: any[]; pageContext?: any }} props
  */
-export default function ImageBar2({ slides = [], pageContext: propPageContext = null } = {}) {
+export default function ImageBar2({ slides = EMPTY_SLIDES, pageContext: propPageContext = null } = {}) {
   const trackRef = useRef(null);
   const [finalSlides, setFinalSlides] = useState(slides ?? []);
   // Duplicate slides for infinite scroll effect - done in React state, not DOM manipulation
@@ -81,6 +85,7 @@ export default function ImageBar2({ slides = [], pageContext: propPageContext = 
   const [loadedImages, setLoadedImages] = useState({});
   // Carousel ready to reveal (enough images loaded)
   const [carouselReady, setCarouselReady] = useState(false);
+  const [sectionPending, setSectionPending] = useState(false);
 
   const handleImageLoad = useCallback((index) => {
     setLoadedImages(prev => ({ ...prev, [index]: true }));
@@ -109,6 +114,7 @@ export default function ImageBar2({ slides = [], pageContext: propPageContext = 
   // First effect: match current path to a carousel file and load slides
   useEffect(() => {
     const currentPath = window.location.pathname.replace(/\/$/, '').toLowerCase(); // normalize: no trailing slash, lowercase
+    let cancelled = false;
     
     // Auto-resolve page context if not passed as prop
     if (!propPageContext) {
@@ -118,6 +124,23 @@ export default function ImageBar2({ slides = [], pageContext: propPageContext = 
       }
     }
     
+    const poolFile = sectionCarouselFiles[currentPath];
+    if (poolFile) {
+      setSectionPending(true);
+      // These are physical build-time files served by the CDN. No API or
+      // function is called to select a fresh section mix on each visit.
+      fetch(poolFile).then(response => {
+        if (!response.ok) throw new Error('Section carousel data returned ' + response.status);
+        return response.json();
+      }).then(data => {
+        if (!cancelled) setFinalSlides(selectSectionCarousel(data));
+      }).catch(error => {
+        console.error('Could not load section carousel:', error);
+        if (!cancelled && slides.length) setFinalSlides(slides);
+      }).finally(() => { if (!cancelled) setSectionPending(false); });
+      return () => { cancelled = true; };
+    }
+
     if (!slides || slides.length === 0) {
 
       const matchKey = Object.keys(allCarousels).find((key) => {
@@ -142,7 +165,7 @@ export default function ImageBar2({ slides = [], pageContext: propPageContext = 
         console.warn("No matching carousel file found for path:", currentPath);
       }
     }
-  }, [slides]);
+  }, [slides, propPageContext]);
 
   // Second effect: mark slides as duplicated for infinite scroll effect
   // Also only reveal once duplicated to avoid track width shift
@@ -152,7 +175,7 @@ export default function ImageBar2({ slides = [], pageContext: propPageContext = 
     }
   }, [finalSlides, duplicated]);
 
-  if (!finalSlides.length || !duplicated) return null;
+  if (sectionPending || !finalSlides.length || !duplicated) return null;
 
   // Double the slides for infinite scroll effect
   const displaySlides = [...finalSlides, ...finalSlides];

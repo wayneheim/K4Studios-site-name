@@ -52,10 +52,7 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 0,
-    "themes": {
-      "na-narrative-b-w-images": 0
-    }
+    "sortOrder": 0
   },
   {
     "id": "i-tMGHpqv",
@@ -93,9 +90,6 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 1,
-    "themes": {
-      "na-narrative-b-w-images": 1
-    },
     "contentSource": "human"
   },
   {
@@ -133,10 +127,7 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 2,
-    "themes": {
-      "na-narrative-b-w-images": 2
-    }
+    "sortOrder": 2
   },
   {
     "id": "i-phBP9Mt",
@@ -172,10 +163,7 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 3,
-    "themes": {
-      "na-narrative-b-w-images": 3
-    }
+    "sortOrder": 3
   },
   {
     "id": "i-8NsWqJQ",
@@ -200,9 +188,6 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 4,
-    "themes": {
-      "na-narrative-b-w-images": 4
-    },
     "contentSource": "ai"
   },
   {
@@ -237,9 +222,6 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 5,
-    "themes": {
-      "na-narrative-b-w-images": 5
-    },
     "contentSource": "human"
   },
   {
@@ -276,10 +258,7 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 6,
-    "themes": {
-      "na-narrative-b-w-images": 6
-    }
+    "sortOrder": 6
   },
   {
     "id": "i-6vszqTK",
@@ -315,10 +294,7 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 7,
-    "themes": {
-      "na-narrative-b-w-images": 7
-    }
+    "sortOrder": 7
   },
   {
     "id": "i-BJWt4zd",
@@ -343,9 +319,6 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 8,
-    "themes": {
-      "na-narrative-b-w-images": 8
-    },
     "contentSource": "ai"
   },
   {
@@ -384,9 +357,6 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 9,
-    "themes": {
-      "na-narrative-b-w-images": 9
-    },
     "contentSource": "human"
   },
   {
@@ -426,9 +396,6 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 10,
-    "themes": {
-      "na-narrative-b-w-images": 10
-    },
     "contentSource": "human"
   },
   {
@@ -465,10 +432,7 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 11,
-    "themes": {
-      "na-narrative-b-w-images": 11
-    }
+    "sortOrder": 11
   },
   {
     "id": "i-7zpT5Hs",
@@ -504,10 +468,7 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 12,
-    "themes": {
-      "na-narrative-b-w-images": 12
-    }
+    "sortOrder": 12
   },
   {
     "id": "i-tfZTHXq",
@@ -541,9 +502,6 @@ export const galleryData = [
     ],
     "visibility": "show",
     "sortOrder": 13,
-    "themes": {
-      "na-narrative-b-w-images": 13
-    },
     "contentSource": "human"
   },
   {
@@ -577,9 +535,6 @@ export const galleryData = [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Black-White"
     ],
     "visibility": "show",
-    "sortOrder": 14,
-    "themes": {
-      "na-narrative-b-w-images": 14
-    }
+    "sortOrder": 14
   }
 ];

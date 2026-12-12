@@ -1,5 +1,6 @@
 ---
 export const prerender = true;
+import LandingZoneThemes from '@/components/LandingZoneThemes.astro';
 import BaseLayout         from '@/layouts/BaseLayout.astro';
 import { getSemanticImageUrl } from "@/utils/imageProxy.js";
 import LandingHeader      from '@/components/Landing-Header.jsx';
@@ -161,6 +162,7 @@ const faqStructuredData = getFAQPageStructuredData(westernFAQ, `https://www.k4st
       <TombstoneNav items={landingWestern.tombstones} />
     </div>
 
+    <LandingZoneThemes galleryKey="/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits" />
     <section class="story-layout">
       <div class="text-column">
         <section class="story-section">

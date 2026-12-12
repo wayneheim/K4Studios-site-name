@@ -1,0 +1,11 @@
+{
+  "id": "6b1c687dab25978f7e0d1dff",
+  "url": "https://www.k4studios.com",
+  "publishedAt": "2026-12-11T21:20:17.734Z",
+  "previousDeployId": "6b1c3b85607d6a6fca282776",
+  "homepageUnchanged": true,
+  "functions": 29,
+  "existingFunctionNamesRoutesAndRuntimesPreserved": true,
+  "remoteBuild": false,
+  "workersChanged": false
+}

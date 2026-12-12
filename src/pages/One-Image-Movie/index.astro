@@ -4,6 +4,7 @@ export const prerender = true;
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import LandingHeader from '@/components/Landing-Header.jsx';
 import SiteFooter from '@/components/Footer.astro';
+import ArmatureInboundLink from '@/components/ArmatureInboundLink.astro';
 import HybridBookCarousel from '@/components/hybrid/HybridBookCarousel.jsx';
 import TombstoneNav from '@/components/TombstoneNav.jsx';
 import { sanitizeCarouselForClient } from '@/components/utils/normalizeImage.ts';
@@ -157,6 +158,7 @@ const pageBreadcrumb = `Home › <a href='/Narrative-Western-Art' style='color: 
         </div>
       </div>
     </section>
+    <ArmatureInboundLink />
     <SiteFooter class="pt-8 pb-12" />
   </main>
 

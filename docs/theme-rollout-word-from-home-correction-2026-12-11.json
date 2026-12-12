@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-11T16:36:05.067Z",
+  "scope": "Local preview; owner correction to packet membership",
+  "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Black-White/all",
+  "theme": "Word from Home",
+  "slug": "word-from-home-portraits-black-white",
+  "removedIds": [
+    "i-kNDX8tK",
+    "i-w8h5fnF",
+    "i-drvkqnM"
+  ],
+  "previousCount": 31,
+  "count": 28,
+  "fullGalleryCount": 205,
+  "verification": {
+    "automatedTestsPassed": 30,
+    "browserCount": 28,
+    "removedIdsAbsentFromTheme": true,
+    "allThreePresentAfterClear": true,
+    "pageErrors": []
+  },
+  "deployment": "None; awaiting Scout preview clearance"
+}

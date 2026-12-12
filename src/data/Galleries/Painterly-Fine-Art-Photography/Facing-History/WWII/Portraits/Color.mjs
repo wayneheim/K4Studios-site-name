@@ -51,7 +51,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-8QXD4Cq/4/NPDCVNmPFC9M7QSDMrftN2QsNG8wHtJ9Bz4D8n7nn/M/_ANA3428-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-8QXD4Cq/4/K6M6BcsmwgJnzpRN97bpbt96ZrtgRJk3QDjw55qLX/S/_ANA3428-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 0,
+      "the-long-wait-portraits-color": 0
+    }
   },
   {
     "id": "i-JnmQDPd",
@@ -83,7 +87,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-JnmQDPd/1/NJcMW89nH4Srx3PXVNmJcPTqC3kgNsSZXD4NWjtjQ/L/_ANA3483-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-JnmQDPd/1/Lb8pcM3dCR7CwdMLZDdqHnFZsWSQrkpKJxSt2ksFp/S/_ANA3483-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 0,
+      "the-long-wait-portraits-color": 1
+    }
   },
   {
     "id": "i-wFV22SQ",
@@ -115,7 +123,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-wFV22SQ/2/NbSX9wrTnrRzPrV9Q9B4GDbJHHssgBNMvnRGmsM4F/L/_ANA3533-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-wFV22SQ/2/LfbJqBQmRq24Kjn9Lp3kFcpQQrWWDHjvr53bshsKv/S/_ANA3533-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 1,
+      "faces-of-command-portraits-color": 0
+    }
   },
   {
     "id": "i-KBvWrXf",
@@ -147,7 +159,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-KBvWrXf/1/MxjJbNcRJqjTv4HvdXKv5KVTtVVCX85zk5fQCpHRj/L/_ANA3559-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-KBvWrXf/1/LpzTWJmP584v2gqqVsmg3WnSP3pBMrkRB2Q6LxJQQ/S/_ANA3559-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 0,
+      "word-from-home-portraits-color": 0,
+      "the-watch-portraits-color": 0
+    }
   },
   {
     "id": "i-NzVgz27",
@@ -179,7 +196,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-NzVgz27/2/KhQqthNGcCmpfrq73G7tfCBqMpMVVSN723xtzS8rp/M/_ANA4673-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-NzVgz27/2/MgDxds45ZZ9TWMsjTpW58HSZvwXrXPpTtVF33x8JZ/S/_ANA4673-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 1,
+      "the-long-wait-portraits-color": 2
+    }
   },
   {
     "id": "i-spgGWcn",
@@ -211,7 +232,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-spgGWcn/0/K2KMq5SWTWHjvNPW52NBDj69q8gpSmWBQ77tTLbg9/L/_ANA5778-Edit-2-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-spgGWcn/0/LSrG2TgFr8wzTmMVvWHWPX6nx7KtJhGxpwjFLztjz/S/_ANA5778-Edit-2-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 1,
+      "the-long-wait-portraits-color": 3
+    }
   },
   {
     "id": "i-qD8wNrk",
@@ -243,7 +268,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-qD8wNrk/2/Mn5jcppgQkCJWFjBTpDZ7T4dDBJgjZ9mV6LvRN7kZ/L/_ANA6462-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-qD8wNrk/2/KkWSDf64BRsrBVt3XHCsDztgBdMqVTFhfBd8CVQgT/S/_ANA6462-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-color": 4,
+      "faces-of-command-portraits-color": 1
+    }
   },
   {
     "id": "i-BWMJW2Z",
@@ -275,7 +304,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-BWMJW2Z/1/K7rLMMBTTn53k9LsRpcWpWW3Fbtr7V6WWJ5KKbsMn/L/_ANA6466-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-BWMJW2Z/1/KmBVdZqjW6LwNrT4kpcXsVgxHTKZs7Xcb7f86Jwtp/S/_ANA6466-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 2,
+      "the-long-wait-portraits-color": 5,
+      "the-watch-portraits-color": 1
+    }
   },
   {
     "id": "i-H6jtL93",
@@ -307,7 +341,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-H6jtL93/0/L5v2w88prF7VmJTkx7TLRv8rMhFQdKqt2FLQ9j4nP/L/_DSF3798-Edit-Edit-2-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-H6jtL93/0/NfkXSpQwGHKXxP63VqBrq6dhCMfLtZZxVMwXNF9tp/S/_DSF3798-Edit-Edit-2-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "sea-sky-portraits-color": 0,
+      "faces-of-command-portraits-color": 2
+    }
   },
   {
     "id": "i-LcWVBPt",
@@ -339,7 +377,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-LcWVBPt/1/K426FKcQv44MJ99vMCPpFz2bd6vPzTxcrgLn8JrmF/L/_DSF3803-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-LcWVBPt/1/KGZKphtxxKFhGWsq6gF65km5gFCxrbFh4VTzrjDDK/S/_DSF3803-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-color": 6,
+      "faces-of-command-portraits-color": 3
+    }
   },
   {
     "id": "i-RPHDKxF",
@@ -371,7 +413,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-RPHDKxF/1/L5Q55J85xQqkZDBxhp7XQ7HHKVPwmhDbfVt9cKppX/M/_DSF3868-Edit-Edit-Edit-5-Edit-Edit-2-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-RPHDKxF/1/Ks54f9bR8JHhZNj63rSJ3T9WFwBsPh8CbbQLRjKPN/S/_DSF3868-Edit-Edit-Edit-5-Edit-Edit-2-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 2
+    }
   },
   {
     "id": "i-pX6JVNs",
@@ -403,7 +448,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-pX6JVNs/1/NBT2hBQMfkdZJtQT9vhXfwM9BqbGhTwPKJx4Rnq7L/M/_DSF3889-Edit-Edit-4-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-pX6JVNs/1/KxRxdfcnjwmRXB9JLzWf4GmqGR5mp2RDTL56bHPW6/S/_DSF3889-Edit-Edit-4-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 3
+    }
   },
   {
     "id": "i-sGQLsK8",
@@ -435,7 +483,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-sGQLsK8/1/L97vqGxFf468DBL96SSDK9fDqJcfF94NSPTDfRTfH/M/_DSF3899-Edit-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-sGQLsK8/1/MZb9JZVQqQqKX48TrrCVf7Bxmspw7cs7BVFnTsd2N/S/_DSF3899-Edit-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-color": 7,
+      "sea-sky-portraits-color": 1
+    }
   },
   {
     "id": "i-Gz4Jq9R",
@@ -468,7 +520,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-Gz4Jq9R/0/NF2v52hTvnjbhQNFzqCT9MhMpbhxvfZd6cjbqmL9q/L/_FWH5511-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-Gz4Jq9R/0/MfJHhWSxW32fKX3Cg8NxpJ76XxjZPKDdTHMz656FS/S/_FWH5511-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 2,
+      "the-watch-portraits-color": 2
+    }
   },
   {
     "id": "i-TCM54GK",
@@ -501,7 +557,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-TCM54GK/0/LPbxMbWSpGFQQtGKP73gR4sndsdNzQ4MxZ5Wj99bs/L/_FWH5915-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-TCM54GK/0/MzDwJvvtm5Vg56RPz86Nr7xhkpQgFgmZK8tV8bt6B/S/_FWH5915-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 3,
+      "the-watch-portraits-color": 3
+    }
   },
   {
     "id": "i-jrpB3bj",
@@ -533,7 +593,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-jrpB3bj/0/M4NFC5kcdXRfKdCvgP5XSHpXb6ChkrsvZtMgHX7jT/L/_FWH5927-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-jrpB3bj/0/KqPxk32RRv22z3KTFwGT3sT3F7MgKZPJm2xxNmzKP/S/_FWH5927-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 4,
+      "camp-life-portraits-color": 4
+    }
   },
   {
     "id": "i-t9XL2ZG",
@@ -565,7 +629,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-t9XL2ZG/0/MVDp3ScrKZMmpGTVwqDTNwhxQHCXRsT9v7FwtSKnq/L/_FWH6096-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-t9XL2ZG/0/MwHbt8szZtK7fJ2NM28q5tL2DpxFgHRvn2L98hFcr/S/_FWH6096-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 5,
+      "camp-life-portraits-color": 5,
+      "the-long-wait-portraits-color": 8
+    }
   },
   {
     "id": "i-V5dwLbs",
@@ -597,7 +666,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-V5dwLbs/0/NVsGS6D9LcJDLRvNZhnjzv6k73zKCN4btXTZRdq7r/L/_FWH6143-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-V5dwLbs/0/KP7CNjb2pqz9K3jhknbxB8BHgzRKcH7JN3CKZ6JBN/S/_FWH6143-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 6,
+      "the-watch-portraits-color": 4
+    }
   },
   {
     "id": "i-mtXJmf8",
@@ -628,7 +701,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-mtXJmf8/0/Lv2Z4F4JrsXFm67V8N5DdFjZBsqzBDNWpx2HrL8jS/L/_FWH6146-Edit-2-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-mtXJmf8/0/KXHBXNFVtmbnntLWz2P7RpGJNgQrCmzDzB4NNwFc9/S/_FWH6146-Edit-2-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 7,
+      "the-watch-portraits-color": 5
+    }
   },
   {
     "id": "i-3NCLt4s",
@@ -660,7 +737,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-3NCLt4s/0/KqPDJhsVXBWK6vPjGCCmwS4nVh69dCNGbmKdstZdh/L/_FWH6177-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-3NCLt4s/0/KXjKKMFK3SbQHNcHz4sZk8kPk25pb63zs9Rg3Dcs6/S/_FWH6177-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 8,
+      "the-watch-portraits-color": 6
+    }
   },
   {
     "id": "i-kFMq3s4",
@@ -691,7 +772,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-kFMq3s4/0/LhGV3G5fgR7msSXhGkTrfg9bhRH67hb6vntdx4Bx4/L/_FWH6216-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-kFMq3s4/0/NdNqmKCX4wnSjHRJZnjkKxHdQf9h2djGF8d7kmCD9/S/_FWH6216-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 9,
+      "the-long-wait-portraits-color": 9,
+      "the-watch-portraits-color": 7
+    }
   },
   {
     "id": "i-kFDzhBL",
@@ -724,7 +810,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-kFDzhBL/0/Kr75M2LhDfXtqKqs5dLMTFSRKBDkJLDnKHqZ3xgKn/L/_FWH6223-Enhanced-NR-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-kFDzhBL/0/KNPRs9s7jZ6dsVS5zMgDQtBD3mkBS7CQrfxfJNvtz/S/_FWH6223-Enhanced-NR-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 6,
+      "the-long-wait-portraits-color": 10,
+      "faces-of-command-portraits-color": 4
+    }
   },
   {
     "id": "i-F75PGSb",
@@ -756,7 +847,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-F75PGSb/0/Mgcxp5G8WpfJkwF9zZhhf98fwBnvB7J9vJ99Cj5tn/L/_FWH6305-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-F75PGSb/0/K3zkHXWgfCMw97fT8wCFj9ZnjxmhZRfPfdtK2ndrT/S/_FWH6305-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-color": 11,
+      "the-watch-portraits-color": 8
+    }
   },
   {
     "id": "i-qkT6tbt",
@@ -787,7 +882,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-qkT6tbt/0/LMD49FCQTqJ79jzMNKsnBQ8286b4Xm4HhXwsDLHT5/L/_HF21578-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-qkT6tbt/0/KfGFvtbNbnG7dsMMwqZxM7cvg397NBtHRZ45f9Brc/S/_HF21578-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 7,
+      "the-long-wait-portraits-color": 12
+    }
   },
   {
     "id": "i-KMsgzd3",
@@ -818,7 +917,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-KMsgzd3/0/LbqC66qmfKV2Q2LFFHpTQwShpVhcXGnWgQkBxSR3k/M/_HF21589-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-KMsgzd3/0/LRCJ7fQwnb6wXhFN9jvB44Td2wf4C2gRfWRXwKHtT/S/_HF21589-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 8,
+      "camp-life-portraits-color": 10
+    }
   },
   {
     "id": "i-jzFxhks",
@@ -849,7 +952,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-jzFxhks/0/MKPDvJcwNkPKDzCPJ7TwdHRBXTb9HcRFHpPW6nvvq/L/_HF21617-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-jzFxhks/0/MHKRLcK3g4fL5Ms8xStKXgSd9Rw5hXV4n8fNndXjM/S/_HF21617-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 11,
+      "the-long-wait-portraits-color": 13
+    }
   },
   {
     "id": "i-CFxRg4Q",
@@ -880,7 +987,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-CFxRg4Q/0/KXhntgPvwktPtMFDnKVjMgN7JT4qjzHsqKCNRxv2v/L/_HF21618-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-CFxRg4Q/0/MJTtJkfjSLLLH87FDN63ddHCkddWQwLkKKZG8dxbk/S/_HF21618-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 3
+    }
   },
   {
     "id": "i-NB2VdMF",
@@ -911,7 +1021,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-NB2VdMF/0/KXCvzs3W3Q3X38NRk8vv666wbts7PXbqgC8fHNsps/M/_HF21621-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-NB2VdMF/0/KrRQKkLFCgLWsxwSzwgDpqFQzxBDxCFvwVh2StVWv/S/_HF21621-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 9,
+      "called-to-care-portraits-color": 0
+    }
   },
   {
     "id": "i-SVVwgdB",
@@ -942,7 +1056,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-SVVwgdB/0/NftpXTDVcGHkZqd8H9wS4mzmdCMjMBJc2LPdmWLwR/L/_HF21640-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-SVVwgdB/0/LNvWDHsVMPdT7vnP8XmqLzXG8ZBHx6pdgnkVs4M5r/S/_HF21640-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 12,
+      "sea-sky-portraits-color": 2
+    }
   },
   {
     "id": "i-4KGPqXG",
@@ -973,7 +1091,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-4KGPqXG/0/MXMwvs22H86gXvzxLhtfwcpgq3LGKRSDb4rJ8t4nt/L/_HF22411-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-4KGPqXG/0/L3jFDT5ppFhzppnRn6r5msH62jJKdhQFwFB2JJ2DV/S/_HF22411-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 13
+    }
   },
   {
     "id": "i-NPK8xZj",
@@ -1004,7 +1125,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-NPK8xZj/1/M5txbTQnxJW9gKbPVhLbDpM3KN7CLW64qrzHwvD4Z/L/_HF22969-Enhanced-NR-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-NPK8xZj/1/NSxFK9p257m7wFm5tMNg5MZPRpFPnhswJpqjLxhx6/S/_HF22969-Enhanced-NR-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 10,
+      "called-to-care-portraits-color": 1
+    }
   },
   {
     "id": "i-TVzzS9r",
@@ -1035,7 +1160,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-TVzzS9r/0/KhGXPrKJX4rXJHq5KjXtRgKs3fmFNpW7wWLZjsqKv/L/_HF23015-Edit-2-Edit-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-TVzzS9r/0/M2BvRwfxjPW9Q3ztFkncv5NXkXxHdj7ckDc656cht/S/_HF23015-Edit-2-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 11,
+      "called-to-care-portraits-color": 2
+    }
   },
   {
     "id": "i-G6zt5mq",
@@ -1066,7 +1195,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-G6zt5mq/0/Lz6DfQHnGW8Pr82Qnn8rPnMDkfztkm5pqQdh6gQfD/L/_HF23124-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-G6zt5mq/0/NWhg2FfjS2L96TGsv78mXgCHV3N6hDNkbpq6mWgRf/S/_HF23124-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 12,
+      "called-to-care-portraits-color": 3,
+      "the-watch-portraits-color": 9
+    }
   },
   {
     "id": "i-rpdHJRT",
@@ -1097,7 +1231,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-rpdHJRT/0/KfF5gKdqFnJ8JFtG8TPKcqWrSFHnjRHsppzJtt2VJ/L/_HF23182-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-rpdHJRT/0/K6z2HLsJMRp5DKJFr5HPHnkqRT9dPWBrQ6zMFQ8W5/S/_HF23182-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "called-to-care-portraits-color": 4,
+      "the-long-wait-portraits-color": 14
+    }
   },
   {
     "id": "i-bmNF7xF",
@@ -1128,7 +1266,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-bmNF7xF/0/MWdHmvSqLsJBQLMhgjZRGCHLB3VZpVwnz5dgjKgZ4/M/_HF23236-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-bmNF7xF/0/MscvVKkZ25QbHfrKkLLXbvmCRtcS2gXh4rjKnDm2L/S/_HF23236-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 13,
+      "called-to-care-portraits-color": 5
+    }
   },
   {
     "id": "i-8GPzCR2",
@@ -1159,7 +1301,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-8GPzCR2/0/KVrhqK7WvJq2PTCTxzPW6gnsjwT4Tp7WLK38wbdnz/L/_HF23409-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-8GPzCR2/0/M4qN2LpjhtTgj2f3TXsJRT3x3m93346B4PNZ7pLbS/S/_HF23409-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 4,
+      "camp-life-portraits-color": 14
+    }
   },
   {
     "id": "i-4RqT5V2",
@@ -1190,7 +1336,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-4RqT5V2/0/MrVgXck3jgwXP5Z2Wt4hm2LfcM2jRxnRFxfMxWrdM/M/_HF23526-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-4RqT5V2/0/MPwG38q7frrJ4gV5ttSQkW2CGCj4Cxb7dXL8BpChv/S/_HF23526-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 14,
+      "the-long-wait-portraits-color": 15
+    }
   },
   {
     "id": "i-KJRfSX6",
@@ -1221,7 +1371,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-KJRfSX6/0/NRdCznpLVTrVKqB35mRFS8c3KjXW6Vqr5wXX5nNZC/L/_HF23639-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-KJRfSX6/0/MTVVwS7xbxGb9kNDNffH3GMmzfcxQRvSJNzzW4Ph8/S/_HF23639-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 5,
+      "the-long-wait-portraits-color": 16
+    }
   },
   {
     "id": "i-DdQNwSd",
@@ -1252,7 +1406,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-DdQNwSd/1/LJCsknvGvpbnznTBG6392Jgrg8zGh5wrfxZMLr2PH/M/_HF23710-Edit-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-DdQNwSd/1/LMktZzCgL22GWXDF7gFx9GBrWHxTmpgLsXH4T8xh2/S/_HF23710-Edit-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 15,
+      "camp-life-portraits-color": 15
+    }
   },
   {
     "id": "i-DBKtchF",
@@ -1283,7 +1441,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-DBKtchF/0/L9pcmPMhPtbWC5jc2jMrXLtDmXHb49gpcXjqzfvXb/M/_HF23738-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-DBKtchF/0/NRxwvFCRVfGF4qGVbs3fwxXfS796RXxtktJzNMM38/S/_HF23738-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 16,
+      "faces-of-command-portraits-color": 5
+    }
   },
   {
     "id": "i-JjdvrPP",
@@ -1314,7 +1476,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-JjdvrPP/0/KpHNCkbRmSPRWTnSRgzWRxNKB9cddR5cD5PHQkGPm/L/_HF23820-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-JjdvrPP/0/Kk8dTkJKgqkXRFjff9CtSBQ5HkFxxzgpJpGfvj2NB/S/_HF23820-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 16
+    }
   },
   {
     "id": "i-g7XMbW7",
@@ -1345,7 +1510,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-g7XMbW7/0/M38dW4CXbRTSfFX2qpJRPG2Ps6K4FvmLtbHKGKw53/L/_HF23836-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-g7XMbW7/0/LsXD75sB3pVfTrh8ShBVgNbCwdXsFMHdXGX7PjCbj/S/_HF23836-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 17,
+      "sea-sky-portraits-color": 3
+    }
   },
   {
     "id": "i-bmQp8CX",
@@ -1376,7 +1545,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-bmQp8CX/0/MmVGVk7hTFDnwbDg2bGxqZwthmx2tgVRdsd9wWFf2/L/_HF23902-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-bmQp8CX/0/NWXX8xFdCGxdLXC4WHGRBnbq7jnvWqhCD8VTKZszr/S/_HF23902-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 17,
+      "word-from-home-portraits-color": 1
+    }
   },
   {
     "id": "i-Zz2XVGJ",
@@ -1407,7 +1580,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-Zz2XVGJ/0/MwmDKxW5dcDFxNxVFSC3cCF5TPDrq8cc97LbXkCgw/M/_HF23987-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-Zz2XVGJ/0/MPggN28GNMnWc7tKPqBmN4DthZrBMDKdPg6ns9V54/S/_HF23987-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 18
+    }
   },
   {
     "id": "i-9Cz4fTQ",
@@ -1438,7 +1614,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-9Cz4fTQ/0/NfGzPkCwQRtnxzGQLs7Bj9bW5V5CDGQRwBW5WmsVQ/L/_HF24168-Edit-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-9Cz4fTQ/0/LZqWPX7HmDDQgqZMM93svKkpMqBfmrrNTLm8QSpJH/S/_HF24168-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "camp-life-portraits-color": 19
+    }
   },
   {
     "id": "i-7q5zrqn",
@@ -1468,7 +1647,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-7q5zrqn/0/Kw3BVQCWZCh4sWKnGPcSfXHX6WLWJFNzMgQ8v5g5W/L/_HF24198-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-7q5zrqn/0/NQpXx37JGrzP4BwpPsv3Tds8PxW5jrPDD68xFmgWg/S/_HF24198-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 6,
+      "camp-life-portraits-color": 20
+    }
   },
   {
     "id": "i-wVWVrJ3",
@@ -1499,7 +1682,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-wVWVrJ3/0/MTBVxXR2xWdczLLDWzhB99GgJrLVQshGMmW3p8qcx/L/_HF24223-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-wVWVrJ3/0/MwBG5T9jqvDfmcVnwm2bxcJcKqtFjpNRLGCJD77t7/S/_HF24223-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-color": 17
+    }
   },
   {
     "id": "i-fmx3qJx",
@@ -1530,7 +1716,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-fmx3qJx/0/Lpd98GTx35LMcwrdNMKkrsq68gXkw2LzZd8gLpPfg/L/_HF24242-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-fmx3qJx/0/MmwLMh6rGgvm8nkgwkRHDNpL42hvXc96xDTRRvFZW/S/_HF24242-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "the-long-wait-portraits-color": 18
+    }
   },
   {
     "id": "i-kGV7mcx",
@@ -1561,7 +1750,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-kGV7mcx/0/LVVWXpDkQPPRRfdLrdrTgJBGdppFTNc6zRs8qX3Bv/L/_HF24647-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-kGV7mcx/0/MpKkWtMMmMcz8J8wtQfjcpzgzTVQCq5GWLZbq5KHZ/S/_HF24647-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 18,
+      "word-from-home-portraits-color": 2
+    }
   },
   {
     "id": "i-tjk6VD8",
@@ -1592,7 +1785,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-tjk6VD8/0/MctPX36T3ZF7jxTr8RJ9xjPBntKX4TVbxBnGcvw5Z/L/_HF24651-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-tjk6VD8/0/LxxK27hrtbndfhM22Z2TSMRRdnf8ZjxQrKfF3hBJS/S/_HF24651-Edit-S.jpg",
     "srcOriginal": "",
-    "contentSource": "ai"
+    "contentSource": "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 19,
+      "the-long-wait-portraits-color": 19
+    }
   },
   {
     "id": "i-LbxWb4H",
@@ -1633,7 +1830,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-LbxWb4H/0/LmpXZWqvSgdhSgz5DrjW73rDzGXRncfXhPsKmBVQ8/L/_HF24856-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-LbxWb4H/0/MzzTMJRHk2nDKm5h3x6mddnRh4BMVLfJJFkZtbt4k/S/_HF24856-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 20,
+      "camp-life-portraits-color": 21,
+      "the-watch-portraits-color": 10
+    }
   },
   {
     "id": "i-tW6nVS9",
@@ -1674,7 +1876,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-tW6nVS9/0/MgxP4T5Cs9XWsF32cLD6knJbdsqqX7Xw4nRjTZhw7/L/_HF24863-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-tW6nVS9/0/MkZMbX3Qpdxg5TVGBdTDMQCPsVcBtHSnPnmv3qNph/S/_HF24863-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 21,
+      "camp-life-portraits-color": 22,
+      "called-to-care-portraits-color": 6
+    }
   },
   {
     "id": "i-HHFdrzt",
@@ -1714,7 +1921,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-HHFdrzt/0/Kg8vGg8jrkpdvhdcBckdBsThfwDqczfVHVBktTmSg/L/_HF24918-Edit-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-HHFdrzt/0/Lb7wp5J6HKdbPGzxkCjb9SKmvFNVnHLdXsMXF7hfr/S/_HF24918-Edit-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-color": 23,
+      "the-long-wait-portraits-color": 20
+    }
   },
   {
     "id": "i-S94kvfs",
@@ -1756,7 +1967,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-S94kvfs/0/M2QNC93WvqK2fs7t2q2MRhxT7crtnfjwqc2JNkHt6/L/_HF24923-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-S94kvfs/0/NP6CVb3KVHx7BSmnz8JppZChDRhBV4kf25bMj48LV/S/_HF24923-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "sea-sky-portraits-color": 4
+    }
   },
   {
     "id": "i-LmDzb7p",
@@ -1797,7 +2011,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-LmDzb7p/0/LBmd6tRBG6QSR2zTk9WfgH3QQG25VXwb6SG42kvdx/L/_HF25166-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-LmDzb7p/0/MtdzGGQvhWPQktsjCkvxzpqgwpbhSg34zmhKRqR8C/S/_HF25166-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 22,
+      "called-to-care-portraits-color": 7
+    }
   },
   {
     "id": "i-VnJvN8G",
@@ -1837,7 +2055,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-VnJvN8G/0/KKQnSctC6Cg2SC7ZNHC35fwhSzgcTJpvVVssJTxWN/L/_HF25315-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-VnJvN8G/0/LVJ6HdmpCjBkchfKMgVK5TFD8wJ7ktDGwF7s3JmRH/S/_HF25315-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "called-to-care-portraits-color": 8,
+      "the-long-wait-portraits-color": 21
+    }
   },
   {
     "id": "i-xfJd8hh",
@@ -1879,7 +2101,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-xfJd8hh/0/KSj74hMHBxfZgRJrrhJpbK7Lfb6sZmzbbzFQgHsFJ/M/_HF25370-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-xfJd8hh/0/MmmWwQx6RV5qNvRgRsB9vRcf42xTqKC4TkTGNBR36/S/_HF25370-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 23,
+      "called-to-care-portraits-color": 9
+    }
   },
   {
     "id": "i-CDWgXBG",
@@ -1920,7 +2146,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-CDWgXBG/0/NV4NTKVmrDMdhqhTGT3rq5CCBcGM5CsTQzf6QtVGM/L/_HF25411-Edit-2-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-CDWgXBG/0/KwX4ZPwfdW3hcTXL8LJPQQFvhk6s2tFPNNVqMqMVf/S/_HF25411-Edit-2-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 24,
+      "called-to-care-portraits-color": 10,
+      "the-long-wait-portraits-color": 22
+    }
   },
   {
     "id": "i-RWPzxRs",
@@ -1960,7 +2191,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-RWPzxRs/0/MGwrLLWPDq3xm9vDGJPJFr7S8thTZjsPRfm8TDHBF/L/_HF25474-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-RWPzxRs/0/LTs22vcN2jJPpHq3J5QW69Rfnvf53vVqSNMScd9n5/S/_HF25474-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "called-to-care-portraits-color": 11,
+      "the-long-wait-portraits-color": 23
+    }
   },
   {
     "id": "i-xqk3VG4",
@@ -2000,7 +2235,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-xqk3VG4/0/KJFPn62SwJcMDctGZfhK8HSpTT6gfQ4xfNMv5vwbK/M/_HF25493-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-xqk3VG4/0/NBDr2fb884W83TX6V6B98P3DdBPW66Qd35xxkbPDm/S/_HF25493-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "called-to-care-portraits-color": 12,
+      "the-long-wait-portraits-color": 24
+    }
   },
   {
     "id": "i-PxMMkLH",
@@ -2041,7 +2280,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-PxMMkLH/0/MCWk6zFXjwcs8swc2t8HL2bW4SQvvVg2VzHQhHFDs/L/_HF25610-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-PxMMkLH/0/LD5rDsgfMSsGLfrnJ47fw85ZC2bTSMhvV7sHBkWJh/S/_HF25610-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 25,
+      "called-to-care-portraits-color": 13
+    }
   },
   {
     "id": "i-vX9NGw2",
@@ -2082,7 +2325,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-vX9NGw2/0/LxmcPbf9vt4TRLSm9chSdM4qwnqsvqpkXbgP6TGrB/M/_HF25936-Pano-Edit%20b-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-vX9NGw2/0/KbS8Pt8vV5Gpv3VrWJfqfQvffGMnZgKH9LQmmSPPx/S/_HF25936-Pano-Edit%20b-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "sea-sky-portraits-color": 5
+    }
   },
   {
     "id": "i-WD9SJzR",
@@ -2122,7 +2368,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-WD9SJzR/1/MkrBWtz7nR58G8zkCpQt2fbNwh5fGtqvVJs6R2MFs/L/_HF26106-Edit-2-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-WD9SJzR/1/M8mTrTzTsLPkNSSqMjjkHp7KQjCNCKPGvGF99KWQX/S/_HF26106-Edit-2-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 7,
+      "camp-life-portraits-color": 24
+    }
   },
   {
     "id": "i-hMc8Dk7",
@@ -2162,7 +2412,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-hMc8Dk7/0/Mm8PGGKKM6V8NFjZQS7JgZkrqpMFHgm93n7vLJFbz/L/_HF26125-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-hMc8Dk7/0/KpLL7vVxTbQ4nTk5M3gqHj2jsj3pns4svwkDbsKDv/S/_HF26125-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 8
+    }
   },
   {
     "id": "i-3WPhnsq",
@@ -2202,7 +2455,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-3WPhnsq/0/Mdcb86tkZq8bDnf2cznMXvG285K2dSwp7cbwXQb2S/L/_HF26128-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-3WPhnsq/0/Ks5q56qV3DfL5f5MNhkSPJXfKVgWw6vFSwCb8TFbd/S/_HF26128-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 9,
+      "camp-life-portraits-color": 25,
+      "word-from-home-portraits-color": 3
+    }
   },
   {
     "id": "i-gkTrvFt",
@@ -2243,7 +2501,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-gkTrvFt/0/MWJkjq4CKC4PtZc9C2JjNtLckrkXcdCjbRBVrPZNT/L/_HF26137-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-gkTrvFt/0/Mx6rjDqCm2D5GnkmmvDwkP6fbhnhznPt9C2zN36wh/S/_HF26137-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 10,
+      "called-to-care-portraits-color": 14
+    }
   },
   {
     "id": "i-6bPGKw2",
@@ -2283,7 +2545,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-6bPGKw2/0/MsS3Z2t9f2FSXMLH4KFBcJgZv7XdCtjwQb68m3wKH/L/_HF26145-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-6bPGKw2/0/K8GVkn4QCqKhXWw2v4KNmh2X4BckTBQffCNQQ4MPM/S/_HF26145-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-color": 26,
+      "faces-of-command-portraits-color": 6,
+      "the-watch-portraits-color": 11
+    }
   },
   {
     "id": "i-MG2RBSQ",
@@ -2324,7 +2591,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-MG2RBSQ/0/NRcN2HBbJ32DWtMqBVMxBV7ZHG9ksHBNjdVCsnqHp/L/_K1W0867-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-MG2RBSQ/0/NMX7jL5GDhjRK7Kqrct5HMJqPzdcb2xJxbw4rK755/S/_K1W0867-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 11,
+      "the-long-wait-portraits-color": 25,
+      "faces-of-command-portraits-color": 7
+    }
   },
   {
     "id": "i-nVVdKFm",
@@ -2363,7 +2635,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-nVVdKFm/1/NGxDsgjpNhJSDMZhW6d5DQFvtzKm5Bg5hFbnwFxF4/L/_K1W1423-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Fine-Art-Photography/Portraits/Reenactors/i-nVVdKFm/1/KV2VZwh3F4L9ZmL7mRw3pKF2dpJgrqD6DrR8TrQZg/S/_K1W1423-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 26,
+      "the-long-wait-portraits-color": 26
+    }
   },
   {
     "id": "i-53X9RW4",
@@ -2403,7 +2679,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-53X9RW4/0/KhdmCm2PGvLCzBvLcf9WGM8jCQWn44Vw2b9nwkF2v/M/_O1H0166-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-53X9RW4/0/KwF7KM7xwSTpxPbJ9n3Jdr7ZQrX5J3mxqCf2q69SP/S/_O1H0166-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-long-wait-portraits-color": 27,
+      "faces-of-command-portraits-color": 8
+    }
   },
   {
     "id": "i-W7kVgL8",
@@ -2444,7 +2724,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-W7kVgL8/0/MXVnt6VCcGqBvnfbNSdL3sT682wZ7hgp6C3djczkN/M/_O1H1254-Enhanced-NR-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-W7kVgL8/0/KnB4w4Hj5qSJ9DFv38bzBdRHGnVCXvrBzRmM3S3c3/S/_O1H1254-Enhanced-NR-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 27,
+      "the-long-wait-portraits-color": 28,
+      "word-from-home-portraits-color": 4
+    }
   },
   {
     "id": "i-zV72KG6",
@@ -2486,7 +2771,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-zV72KG6/0/MdMWS75xDfmBdKqT8c4VRkSh3P6jBPsWM7GfTmHBF/M/_O1H2405-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-zV72KG6/0/MxTNVVZGmKvqpgPrQcZnfSv5s3dKG2nk3SW7QXBJZ/S/_O1H2405-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-color": 27,
+      "the-long-wait-portraits-color": 29,
+      "word-from-home-portraits-color": 5
+    }
   },
   {
     "id": "i-ZTS4KNs",
@@ -2527,7 +2817,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-ZTS4KNs/0/KTQsJZcrSPHmFtFBdLQdSZz8pgKwXR42TCkHWZVxK/L/_O2H0025-Edit-2-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-ZTS4KNs/0/LJSntvrSFftJBDBz3k6ZGFL4H9VCh2NggJcttnvN6/S/_O2H0025-Edit-2-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 28,
+      "the-long-wait-portraits-color": 30
+    }
   },
   {
     "id": "i-Q8VN9bH",
@@ -2568,7 +2862,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-Q8VN9bH/0/NR7377qBtkNrKwfDXQt8LpB3zvbTG5vBrdc5hWdSL/M/_O2H1641-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-Q8VN9bH/0/MCqZGpkskGXTtjdCGszMdfJdGPjxm3fm4PCVkr3bQ/S/_O2H1641-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "word-from-home-portraits-color": 6
+    }
   },
   {
     "id": "i-T98FKCW",
@@ -2608,7 +2905,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-T98FKCW/0/MXMKd6BKtrRXTcLnP6wW7wH9WvQxnSw7FX2vWMkbc/M/_O2H1647-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-T98FKCW/0/MzmGTNRVnTN634FgNZ7bKZc5QkQG8GZ5hmBX5ftQw/S/_O2H1647-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-long-wait-portraits-color": 31
+    }
   },
   {
     "id": "i-szkNqt6",
@@ -2649,7 +2949,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-szkNqt6/0/NWNDLhQJ5KTdHtQrPQDDJVw2fwPgSHd93Q57rcqGs/M/_O2H1657-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-szkNqt6/0/NTnGLtg9hsJJrM23XxbXQXSdtgNtgskT96hfqWNSg/S/_O2H1657-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-color": 28,
+      "sea-sky-portraits-color": 6
+    }
   },
   {
     "id": "i-T5fkjsj",
@@ -2690,7 +2994,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-T5fkjsj/1/Kvv5BKsmhzCXx7s4N8DZwmMgXGf8d4Bfjj5jc6bBZ/M/_OL32482-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-T5fkjsj/1/KTkQskrNnCw45jcnzT4thPdTpZ5VZw6dccp67bb7v/S/_OL32482-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "sea-sky-portraits-color": 7
+    }
   },
   {
     "id": "i-M7RwTB4",
@@ -2731,7 +3038,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/i-M7RwTB4/2/KxKcKRCjSJ5B84wfj59LLGDvt9mSdL7fMBXdG6R29/M/_OL33272-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/i-M7RwTB4/2/K4XdsfMLT5fMD5CgNSMvRPM3HpbsJr5kqjMkfkzxN/S/_OL33272-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 12,
+      "the-long-wait-portraits-color": 32,
+      "word-from-home-portraits-color": 7
+    }
   },
   {
     "id": "i-r9F7JCH",
@@ -2772,7 +3084,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-r9F7JCH/1/KJj8TTXXhnjVhfmHpBMCzvM2d9xQZ68fmPPSdGKdg/M/_OL35824-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-r9F7JCH/1/KmZ4qNWCLFKs8LhKdRMb3z6rLJwVnfCfjX4PKL3bV/S/_OL35824-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 13,
+      "the-watch-portraits-color": 12
+    }
   },
   {
     "id": "i-7cKv55q",
@@ -2813,7 +3129,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-7cKv55q/2/Ms3t42jp4qLftDrvqpqRpnLpPGkJ5td8M6RvWXtq4/M/_OL36322-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-7cKv55q/2/MHZ3RhKkmpZBSZcSx5DpFdxKVjgQP432cZ8thR4nQ/S/_OL36322-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 14
+    }
   },
   {
     "id": "i-3mqSKTD",
@@ -2855,7 +3174,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-3mqSKTD/0/K3KZt9z2LHgFr74qFJ9MNZBK7ghDtVHzDrWbfHvf6/L/_OL36452-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-3mqSKTD/0/KwrLkNSq3M6Sn6BtMqvR7B9ZBwZL9skbkNCV7XLbF/S/_OL36452-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "sea-sky-portraits-color": 8
+    }
   },
   {
     "id": "i-2nrKDf9",
@@ -2897,7 +3219,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-2nrKDf9/2/LMzSNgNBsNqpvzcQMkd8gfgnbcM7PC3zznP5MRpsx/M/_OL38459-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-2nrKDf9/2/L3wBSDn2CLzgnGKjk5jkp8KwMw22hT5gh9wfNSPmp/S/_OL38459-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 15
+    }
   },
   {
     "id": "i-NF88vKd",
@@ -2935,7 +3260,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-NF88vKd/0/L3pPTpgJbgHtPx9NjFZL8QWVmXVFmH6Bk7r98LrS9/M/_OL38761-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-NF88vKd/0/Knwz52Fq53MnK2bBMT3WvDChNKPCgcvj7RkhxWsD2/S/_OL38761-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 16,
+      "the-long-wait-portraits-color": 33,
+      "the-watch-portraits-color": 13
+    }
   },
   {
     "id": "i-rh4WHJh",
@@ -2973,7 +3303,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-rh4WHJh/2/L25fRfHMKcZxHKhRn93chWfGQdtsxWxFSbvcxw6m7/M/_OL38907-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-rh4WHJh/2/LD7hfb67fwVwzSjwpMrV4gGWCwQjQw92CTSVB5S86/S/_OL38907-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 29,
+      "the-watch-portraits-color": 14
+    }
   },
   {
     "id": "i-2smx37v",
@@ -3012,7 +3346,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-2smx37v/1/LMhSWf2xRXFtKMTRgTHtJ6jCsvGtH7b7L2sjhGjmV/L/_OL39201-Enhanced-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-2smx37v/1/KVxm969s2RLrMCJm3xDwqVrVZ3H42m6TLp6H7knfX/S/_OL39201-Enhanced-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 30,
+      "word-from-home-portraits-color": 8
+    }
   },
   {
     "id": "i-N95cmmJ",
@@ -3050,7 +3388,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-N95cmmJ/3/MhqwKM48BbxWPXCWL4fMK5tMtGjMpGbwpGwSrJw5d/L/_OLY0959-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-N95cmmJ/3/MZCmhq2RbszbTWWbsFqXjPN9LhVBQrHHvqrqJTtCz/S/_OLY0959-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 17
+    }
   },
   {
     "id": "i-G4zzN4T",
@@ -3088,7 +3429,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-G4zzN4T/3/NTnrvDwwbCZk84jT5vRCq98HmDDdK7JTVJpkRFFXw/L/_OLY1572-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-G4zzN4T/3/NhWkKZd69HHr2rhmPDrhZ6FDBhG9pBxwj9f3pmjd4/S/_OLY1572-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 31,
+      "sea-sky-portraits-color": 9,
+      "faces-of-command-portraits-color": 9
+    }
   },
   {
     "id": "i-tNfpL4T",
@@ -3127,7 +3473,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-tNfpL4T/1/K3mdWB8x2cjzDDVm2W9txCNtHFwvCwqJwcP59Dkj4/M/_OLY2237-Edit-3-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-tNfpL4T/1/MwDBdj3P6X6mKpkVGxjq36Qb8VqbjhsJ3PPDbHPv2/S/_OLY2237-Edit-3-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "called-to-care-portraits-color": 15,
+      "the-long-wait-portraits-color": 34
+    }
   },
   {
     "id": "i-S5mtbjv",
@@ -3165,7 +3515,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-S5mtbjv/2/LpWBRbcWTq2FsQ7K7xDMqB3Bcd5v9BFLHxXZwLNbB/M/_OLY2851-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-S5mtbjv/2/KjBvjNQxbpnG6bh7TRQTTf5K2NWwtFt4ZtX79b5dn/S/_OLY2851-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 32,
+      "word-from-home-portraits-color": 9,
+      "the-watch-portraits-color": 15
+    }
   },
   {
     "id": "i-tw6hmdK",
@@ -3203,7 +3558,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-tw6hmdK/0/KM7T2z2Js5qJRR9bsR9VVJDBBJXdTGqHGcwZRDw6h/M/_OLY6289-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-tw6hmdK/0/KFWck7FgKKxJCmmJNk2W6VBSQ7WB7zr4gWKrsVK3w/S/_OLY6289-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 18,
+      "camp-life-portraits-color": 29,
+      "the-long-wait-portraits-color": 35
+    }
   },
   {
     "id": "i-T8K9XHN",
@@ -3240,7 +3600,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-T8K9XHN/1/KznxSnph7pJpbMjdvBMtGBDmDJ2FFTVPwx4J5HbD7/L/_OLY7508-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-T8K9XHN/1/MbMjbR7cxQtpsQzrZZXkBg3knZPSS3KXbpBfzc7Vb/S/_OLY7508-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-long-wait-portraits-color": 36
+    }
   },
   {
     "id": "i-8PsVxCC",
@@ -3277,7 +3640,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-8PsVxCC/2/MqXxqjvfpQLx3kr3gWzWdWZqxw9zfsNDQMbVVpfQ5/M/_OLY7599-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-8PsVxCC/2/LH939Dd79R8QdMgrz63bDwkMZ8pWp4qWRfnhhTzsf/S/_OLY7599-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 19,
+      "the-long-wait-portraits-color": 37
+    }
   },
   {
     "id": "i-7wSnzbn",
@@ -3316,7 +3683,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-7wSnzbn/2/K6cTT3FT2RrBNC9ScbpkjttwVJ45xtSVzS5Zk4f96/M/_OLY8280-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-7wSnzbn/2/MfHW5x3ZL83GvZXLfhrQ538LsT548TL7Gw8Rm23XR/S/_OLY8280-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-watch-portraits-color": 16
+    }
   },
   {
     "id": "i-PXRF9TX",
@@ -3355,7 +3725,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-PXRF9TX/2/K4XN5f5B3hmMqvSbSrG8HfhKvdz3MWVSbTWgfjdgc/L/_OLY8776-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-PXRF9TX/2/LJW8N49BgCLRVRdQpFcTCr9GjkSJv5RVwLN4Tb4GR/S/_OLY8776-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 20,
+      "the-long-wait-portraits-color": 38,
+      "the-watch-portraits-color": 17
+    }
   },
   {
     "id": "i-kFG6fSc",
@@ -3394,7 +3769,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-kFG6fSc/2/M3XHNHSwT844HCnj2xW37ZzPXc8smCH9vbFkmsKH5/M/_OLY9032-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-kFG6fSc/2/Lgwd2WkwpHNwJw7cZXXCDkmRqSmNJQqGHsHbX6jfp/S/_OLY9032-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-long-wait-portraits-color": 39,
+      "faces-of-command-portraits-color": 10,
+      "the-watch-portraits-color": 18
+    }
   },
   {
     "id": "i-CDBgVRL",
@@ -3431,7 +3811,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-CDBgVRL/1/Ls9ZTcWhmzvGCKmJx45sjh27BTsFpqGBLK2344kBw/M/_OLY9382-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-CDBgVRL/1/MtFKnL53GhDwjL8c4NCJ5M2Z7kjz6wR2xZ76pbPpS/S/_OLY9382-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-long-wait-portraits-color": 40,
+      "word-from-home-portraits-color": 10,
+      "the-watch-portraits-color": 19
+    }
   },
   {
     "id": "i-CMNk3QP",
@@ -3468,7 +3853,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-CMNk3QP/1/NPSWDdPK36VpLfFzNnCdxKLBd4R3ZV4ZTXSPRGRTz/L/_PEN0048-Edit-2-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-CMNk3QP/1/LQMj4WfvnqKXZVzVh5jGpNgkjMwr8c2qvBJM2TtJD/S/_PEN0048-Edit-2-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-color": 30,
+      "the-long-wait-portraits-color": 41
+    }
   },
   {
     "id": "i-gkmPx9g",
@@ -3542,7 +3931,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-Nd7Vrz3/1/LTWnPNqQccqWnNXmS4rTDpndXFmrFGGJk77Jr9hvB/L/_PEN0173-Edit-3-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-Nd7Vrz3/1/Lz7MQPJDH32WsZCDbhzTXBNzkMn3rb4DDKmhjHbgF/S/_PEN0173-Edit-3-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-color": 31,
+      "word-from-home-portraits-color": 11
+    }
   },
   {
     "id": "i-d2r8RCH",
@@ -3581,7 +3974,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-d2r8RCH/1/KRgGCNxfCNHn5BXT9fm786rtcCq4M3B5cws5n4jWX/L/_PEN0230-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-d2r8RCH/1/NKjjrm9xVQLQzkzKXCXwBCXkkM84rPq937VBD7szr/S/_PEN0230-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 33,
+      "word-from-home-portraits-color": 12,
+      "faces-of-command-portraits-color": 11
+    }
   },
   {
     "id": "i-JHFfSb5",
@@ -3619,7 +4017,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-JHFfSb5/1/NjJRxrFxRGsXT7gJKLBQVDp27TQt2F9g2C2JJ245p/L/_PEN0289-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-JHFfSb5/1/M8NCf4H3Rf86trJ68JDk7mpsv4zbj9MnNRKkvwS6c/S/_PEN0289-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-color": 32,
+      "sea-sky-portraits-color": 10
+    }
   },
   {
     "id": "i-pW5QhL2",
@@ -3657,7 +4059,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-pW5QhL2/0/LwMg4fKtnBzXG52R454Rqh2VgdMGWC36Jw4VZpD6H/L/_PEN0370-Edit-2-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-pW5QhL2/0/KNDwCHZm87vwdRMskPfRNKq8DNr38sFC2pq8PPLMj/S/_PEN0370-Edit-2-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 34,
+      "called-to-care-portraits-color": 16
+    }
   },
   {
     "id": "i-DPRFwvB",
@@ -3696,7 +4102,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-DPRFwvB/0/Nbfm6GvvHhvqMR2FmTsxcL3pWv28m6Lj8hJpR6ZGR/L/_PEN0499-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-DPRFwvB/0/MfRj5MPjwx5Xp9MTpbK9FxS98gB5cfzPHrL4gMhbm/S/_PEN0499-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 35,
+      "called-to-care-portraits-color": 17
+    }
   },
   {
     "id": "i-KZktr3T",
@@ -3734,7 +4144,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-KZktr3T/0/K4qQbrmvmVL8tGjX39ZWQgxHWwMGhDrVgbncR8MC6/M/_PEN0506-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-KZktr3T/0/K52JCh2Jcg5bSnjTnWdBQvCxrLTvSJGxkMHdRTJxD/S/_PEN0506-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 36
+    }
   },
   {
     "id": "i-JxqZP9Z",
@@ -3772,7 +4185,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-JxqZP9Z/1/NbGpNfMGWGhVSLjW5z42dfXqHnPjLxxw5pzn5w94K/M/_PEN0545-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-JxqZP9Z/1/MbrpRLhRc5tnD42SZH8PtSWF5GSTmW5qNZ7DZxpnN/S/_PEN0545-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 21
+    }
   },
   {
     "id": "i-G3KWqmX",
@@ -3809,7 +4225,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-G3KWqmX/1/LF6kjGzhZQkFZ7fjkJTxn9j5Ldwrwjrwbh8STXHVT/L/_PEN0545-Enhanced-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-G3KWqmX/1/KsSXXrrCJnmrTdgD8dbSG4BtqB86jW4p9gv97Xv8L/S/_PEN0545-Enhanced-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 37,
+      "the-long-wait-portraits-color": 42,
+      "faces-of-command-portraits-color": 12
+    }
   },
   {
     "id": "i-rbD26QQ",
@@ -3848,7 +4269,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-rbD26QQ/1/LcCVgcwdJdZ5xzGppQNKk8ds9ZL5Pr6xk4nXwKRdK/M/_PEN0565-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-rbD26QQ/1/KGmm9cFLSQmMMnhwxKsCTMhnRQhT6t2xH2HJMpp2T/S/_PEN0565-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-color": 33
+    }
   },
   {
     "id": "i-r55b7nc",
@@ -3926,7 +4350,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-4cLQTsM/0/LDq8jnSNf3KmcZr5F7ZfDTFwSMtPXmKTr46rDBd5d/M/_PEN0583-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-4cLQTsM/0/MfSkrMvPkjT8W6rtqn57nPkPwbbZzQ6Mv8DZbN2wC/S/_PEN0583-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 38,
+      "called-to-care-portraits-color": 18
+    }
   },
   {
     "id": "i-jtPB9ts",
@@ -3965,7 +4393,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-jtPB9ts/1/L6cwgX4Q2TLC6X8N5q9xWWXnMJg4Rrdsj7W5Wf8Fn/L/_PEN0600-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-jtPB9ts/1/Kdjhh7Xz7Q9dXBMXnGSFp3d6kqNQWJ5xfkrBhP7H2/S/_PEN0600-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 22,
+      "sea-sky-portraits-color": 11
+    }
   },
   {
     "id": "i-gDXQwBF",
@@ -4003,7 +4435,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-gDXQwBF/0/Lfn699cC9G8vLJgxqSTrmZBwBk5SK3t4P2hGT52vQ/M/_PEN0625-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-gDXQwBF/0/MZQLqvFqJm6XV7xDCDcvQk2WxQRNNqMJftSC3Rp6J/S/_PEN0625-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 39
+    }
   },
   {
     "id": "i-LN2cNjt",
@@ -4040,7 +4475,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-LN2cNjt/1/LPGdt56WDgJ7wcxf3cxrHxqXBZJgKqS8WWwqVHsqM/L/_PEN0654-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-LN2cNjt/1/MMSJkKCMwvwRFtNxKVvs7GTcsmRnspgmjKcfmkWf7/S/_PEN0654-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-color": 34,
+      "the-watch-portraits-color": 20
+    }
   },
   {
     "id": "i-zwkXbps",
@@ -4075,7 +4514,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-zwkXbps/1/MhHznBFMHLkdDQQTGF8W7rWQRjNr2RVcFDtWfGQXf/L/_PEN0701-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-zwkXbps/1/NGG2qkK7fhK3PCKjqCDmTz6T5MG2R8MSMv7sDSsHd/S/_PEN0701-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "word-from-home-portraits-color": 13,
+      "faces-of-command-portraits-color": 13
+    }
   },
   {
     "id": "i-9fL2VZG",
@@ -4113,7 +4556,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-9fL2VZG/0/Kc2zn97djDvxbSt6jmSshqSjT799MRsbJvdprZsds/M/_PEN0739-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/2021-D-day-Conneaut-Reenactment/i-9fL2VZG/0/L9CW3KbVfjP8VHvxXbRs6BpTxvFT97rpNG55hkHNM/S/_PEN0739-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "the-watch-portraits-color": 21
+    }
   },
   {
     "id": "i-DZ3rJcP",
@@ -4151,7 +4597,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-DZ3rJcP/2/K3MbZvDNZcm5C9xzm9JNtZ9hXZS5hVqdhzcX3XgXc/M/_PEN0740-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-DZ3rJcP/2/M9dnP2tQpkBvfwgm6R5BsLXxQbbw4DXsLSJkWV9kw/S/_PEN0740-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "word-from-home-portraits-color": 14
+    }
   },
   {
     "id": "i-Tfg5j96",
@@ -4190,7 +4639,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-Tfg5j96/3/MjtNnJjZj7jSSCrHHSNwvCZs6rFjwrPFM84bB92vz/L/_PEN0783-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-Tfg5j96/3/KL5Z66dcM2gxqCZ4SvPZ84rZqjh97HnX6ZqxzD7fd/S/_PEN0783-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "sea-sky-portraits-color": 12,
+      "the-watch-portraits-color": 22
+    }
   },
   {
     "id": "i-327k6C2",
@@ -4270,7 +4723,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-N9sBgRs/3/KxZf8ZJ6X9xxWx93KVNjtZf9MKd4mjfb8chgg75Bd/M/_PEN0798-Edit-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-N9sBgRs/3/LRjZ95GQXSNRjDXhcd6fF2SBCJrpLLNJPqtdgtj9q/S/_PEN0798-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "word-from-home-portraits-color": 15,
+      "sea-sky-portraits-color": 13
+    }
   },
   {
     "id": "i-59zQzXC",
@@ -4312,7 +4769,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/i-59zQzXC/2/L3m9zCbJhjPMF5mhZHp28xmHxZ2PnvSqwkBmM88Pm/M/_PEN0808-Edit-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/i-59zQzXC/2/M26T93Zf7rt7wz3PLqfkWMhB9gWhW35k8z78PNphF/S/_PEN0808-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "sea-sky-portraits-color": 14
+    }
   },
   {
     "id": "i-Dd5XSHd",
@@ -4352,7 +4812,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/i-Dd5XSHd/3/NLZP8KfpWMHNXSvq6qtGMR9xqFF6bGHwRqbTxcCtT/M/_PEN0830-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Color/i-Dd5XSHd/3/M6gg7vtr4PHRR74DNJmJ7g7BLnBXQR8C8XNn88FxW/S/_PEN0830-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "sea-sky-portraits-color": 15
+    }
   },
   {
     "id": "i-MLg7CFF",
@@ -4390,7 +4853,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-MLg7CFF/1/LQgKn5ZXFRh2Bcm86VftBKJrgm86gpxTQPSDHBNms/M/_PEN0931-Edit-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-MLg7CFF/1/NN9fJPQCC9VB9h9w5qJwCk9CJWkjMw6DLZhTGBgsd/S/_PEN0931-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 23,
+      "camp-life-portraits-color": 35
+    }
   },
   {
     "id": "i-LwBQW6J",
@@ -4426,7 +4893,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-LwBQW6J/1/MG4fbqNXqb86cVgxRg9xHvHHN2qFM7fSC2kvcpKGP/M/_PEN0938-Edit-2-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-LwBQW6J/1/Ms68JCz67fM3JRjktVJq5vrwS8KCkrm5qD6kPV9Zm/S/_PEN0938-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 24,
+      "word-from-home-portraits-color": 16
+    }
   },
   {
     "id": "i-Vkqbqq8",
@@ -4464,7 +4935,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-Vkqbqq8/0/NCM5pMBPJ4kDsPVWqcSNNCRvjPm7Sr6zLn2rBFZtF/L/_PEN0979-Edit-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-Vkqbqq8/0/M8kxDHx7JqkLg8P4nDkLBMFbtk976nqz2z3v29Zs5/S/_PEN0979-Edit-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 25,
+      "camp-life-portraits-color": 36,
+      "word-from-home-portraits-color": 17
+    }
   },
   {
     "id": "i-Rn9tGXF",
@@ -4501,7 +4977,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-Rn9tGXF/0/KW8FtWQMzmcJwGLKCQ85tMhg6htQXjgr8tS6m4wtg/L/_PEN0981-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-Rn9tGXF/0/MFjhNfnvD8mbZ8tx3grDKcSkjJGXv8gT2xQJNsvCc/S/_PEN0981-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 40
+    }
   },
   {
     "id": "i-6PQn4rC",
@@ -4540,7 +5019,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-6PQn4rC/1/MmSS7QV2phnPThgcsWxsV6CVKqKMMVXsWq9BZkv8H/M/_PEN1631-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-6PQn4rC/1/KjJ44JHNc2Z6SX6DcMtrL5HSLjbQNWdZcfMD8jvnm/S/_PEN1631-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-color": 37,
+      "faces-of-command-portraits-color": 14
+    }
   },
   {
     "id": "i-svkZFbM",
@@ -4578,7 +5061,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-svkZFbM/0/MbKvmbxbcJqGT4pHLjJgMH9bPMjMTmbCR2nNv2W8L/M/_PEN1711-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-svkZFbM/0/MNfZGDz95RQv7QjfmFhQTxknLmFZqnRbr4zVnNwcc/S/_PEN1711-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 26,
+      "camp-life-portraits-color": 38
+    }
   },
   {
     "id": "i-x93RMKM",
@@ -4616,7 +5103,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-x93RMKM/1/NGmLkBCbD9kFXCztgJfZpvSpR8QcRQtMc3dmbzhpC/L/_WHZ1995-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-x93RMKM/1/NKKHtNfrf8nLgpCJqj4zxXmrRzWT7BZDz6jsvnTQL/S/_WHZ1995-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "sea-sky-portraits-color": 16
+    }
   },
   {
     "id": "i-JkxBMK9",
@@ -4655,7 +5145,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-JkxBMK9/1/Kv3k4ssqRz4pQKJnfkrkX8ZcbxVmThWb59P8bmqNw/L/_WHZ2166-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-JkxBMK9/1/Lf83CGGqNbBZ3xQbcxL9xm5ZnnP8PjhgG2Kwv2TfG/S/_WHZ2166-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 41,
+      "camp-life-portraits-color": 39
+    }
   },
   {
     "id": "i-zp32Q9X",
@@ -4694,7 +5188,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-zp32Q9X/1/KmRXG99xDG8MSdg67xHqDmZpKzP5KkSbvkdNtJSjp/L/_WHZ2176-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-zp32Q9X/1/MdVLbcfqb4gxrgCggxk4zJXTv7V7qZtbHWQZBR33S/S/_WHZ2176-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 42,
+      "camp-life-portraits-color": 40
+    }
   },
   {
     "id": "i-CHKFmcm",
@@ -4734,7 +5232,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-CHKFmcm/1/Mb4zn6RGVgzJwrbhzkXZq9CcP2tWPXGjwWgq27BMv/M/_WHZ2197-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-CHKFmcm/1/NFNsmJtct25thBcd7F62VfdcbFWFpXvGgRB3mRXKH/S/_WHZ2197-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 27,
+      "camp-life-portraits-color": 41
+    }
   },
   {
     "id": "i-wNDx72f",
@@ -4774,7 +5276,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-wNDx72f/1/LC9Fb29ZSLNCHV7DrqjvhqhVSSsWBF9NRbkPL96pS/L/_WHZ2262-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-wNDx72f/1/MdsvBjfGcD8JtD6ntNh7vW7Jwv7T5dPrx6mPM2jD7/S/_WHZ2262-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 43,
+      "camp-life-portraits-color": 42,
+      "faces-of-command-portraits-color": 15
+    }
   },
   {
     "id": "i-CnjSw7v",
@@ -4813,7 +5320,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-CnjSw7v/1/MRxbDJcpjcwhMQ54NdgbRbqcxs458zb6tG7Gd92wg/L/_WHZ2270-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-CnjSw7v/1/MXNmJWXsRQBRLbBWVrPfdwdcnFzkj5RnJJpgJ8QgW/S/_WHZ2270-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 44,
+      "camp-life-portraits-color": 43
+    }
   },
   {
     "id": "i-Rwv26QJ",
@@ -4853,7 +5364,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-Rwv26QJ/1/LFhnSNfTnsv3wcjBx6nTf6C53HN5gkH8sF7qxNR8C/L/_WHZ2290-Edit-3-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2019/i-Rwv26QJ/1/LCV9ghk7vvkHPNS8p9Rmf7K7hGxDSKFG3wS9BvTFQ/S/_WHZ2290-Edit-3-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 45,
+      "camp-life-portraits-color": 44
+    }
   },
   {
     "id": "i-z7KjFGj",
@@ -4893,7 +5408,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-z7KjFGj/1/KF4hDs6b5p2HgPBmzcd8nvqRgP2FhwZBFd5Fg7Tsn/L/_WHZ5717-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits/Color/i-z7KjFGj/1/KFf8z4nw84ZzRGck9Q5tx9Ksnk3G3CFnJWHjCJjGH/S/_WHZ5717-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 46,
+      "brothers-in-arms-portraits-color": 28
+    }
   },
   {
     "id": "i-dznf8sd",
@@ -4928,7 +5447,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-dznf8sd/1/LfWjBq98f9m8V2z9mxvrSsfw8kMf8QDs62w7J8Qgx/L/_WHZ5744-Edit_pp-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-dznf8sd/1/LjRs8362SPCzxXVzx3qL7NqfVGVb3JNZ2hWNtQpJk/S/_WHZ5744-Edit_pp-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 47,
+      "the-long-wait-portraits-color": 43
+    }
   },
   {
     "id": "i-w4HzscL",
@@ -4965,7 +5488,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-w4HzscL/1/M7Vjcnbw9JjLwHch68ZhmHnzCTrd9LZkj5P3PF65v/L/_WHZ5747-Edit_pp-Edit-3-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-w4HzscL/1/M8v53T2c3FpxsrdFx33QFPH8RPsPZv7RNXX68QmSn/S/_WHZ5747-Edit_pp-Edit-3-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 48,
+      "camp-life-portraits-color": 45
+    }
   },
   {
     "id": "i-3G3qWpd",
@@ -5001,7 +5528,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-3G3qWpd/1/L6HS7FQK4fmdh3LtXbJH2V9LPM4KBjpmZK3VZ9G33/L/_WHZ5748-Edit_pp-Edit-4-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-3G3qWpd/1/LrR4MR54GnfjMDxqGjrqbkwtJgQpvtRQZDvz6tr4H/S/_WHZ5748-Edit_pp-Edit-4-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 49,
+      "brothers-in-arms-portraits-color": 29,
+      "camp-life-portraits-color": 46
+    }
   },
   {
     "id": "i-KS6JFX5",
@@ -5037,7 +5569,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-KS6JFX5/1/MczjCJRkf3Dq4QQwXbk6fHTcJLKfKHgK9k4mPs6GK/L/_WHZ5758-Edit_pp-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-KS6JFX5/1/LW2g945ZCM4SKgNtbncbVbdFGV2fbDLVKzZzh9RnJ/S/_WHZ5758-Edit_pp-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 50,
+      "brothers-in-arms-portraits-color": 30
+    }
   },
   {
     "id": "i-6FXcvLm",
@@ -5074,7 +5610,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-6FXcvLm/1/Lqc866gPZR75LwDkMgjWsPCnRSBhFVztMWPc4JRKq/L/_WHZ5796-Edit_pp-Edit-3-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-6FXcvLm/1/M9VMw4d4BCt7463Q3Kp2Ft8c65jZMgL5FhkBM4Xgs/S/_WHZ5796-Edit_pp-Edit-3-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 51,
+      "brothers-in-arms-portraits-color": 31
+    }
   },
   {
     "id": "i-6gKnQzb",
@@ -5111,7 +5651,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-6gKnQzb/1/MLxhrwmFTZSzw54kfRQ3g8ZSmZzMZps3wnQmNRH75/L/_WHZ5821-Edit-2-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-6gKnQzb/1/KZNXRbd5TtmTCSrGdfGcxmbV54HRxPDswwQPFTTsH/S/_WHZ5821-Edit-2-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 32,
+      "the-long-wait-portraits-color": 44,
+      "faces-of-command-portraits-color": 16
+    }
   },
   {
     "id": "i-qkB8tqZ",
@@ -5148,7 +5693,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-qkB8tqZ/1/LPJBLJJFtT4Qp3NLtSvc7R7Q3nhK97GSrJKqjzCcJ/L/_WHZ5823-Edit-2-L.jpg",
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Miscellaneous/Portraits/i-qkB8tqZ/1/KFgRsGv3qxj3FpPVWx6FZ388fZ9RLXCwpxX5H2jGM/S/_WHZ5823-Edit-2-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "camp-life-portraits-color": 47,
+      "the-watch-portraits-color": 23
+    }
   },
   {
     "id": "i-XNN4GPQ",
@@ -5188,7 +5737,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/FIG-2016/i-XNN4GPQ/3/Lqkt8Z6btnTgJbCQbzZZdCbDNXwj2m2TLLLsNnLV7/L/_WHZ8084-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/FIG-2016/i-XNN4GPQ/3/Mc2dm8M44Rf98kr2FPD6S2tmsWWBNNxB2nZzhS3D5/S/_WHZ8084-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 33
+    }
   },
   {
     "id": "i-4p3fBxJ",
@@ -5229,7 +5781,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/FIG-2016/i-4p3fBxJ/3/MmZtFQcMnmHTcXJdWjjMNf5V56PJBzgWW4xkPwkBT/L/_whz8497x2-edit-4-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/FIG-2016/i-4p3fBxJ/3/L35k5V7H4kC9TTQ78KzrXCKm6tdqwFMWxXt68jqq5/S/_whz8497x2-edit-4-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 34
+    }
   },
   {
     "id": "i-JdHWZBD",
@@ -5268,7 +5823,10 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-JdHWZBD/3/NVp98LPCPW68v9zNqFZD3crmS5G524dBVhRP2dTZg/M/P8170257-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-JdHWZBD/3/Kgr5QjMC6xv9P4Sm9n6wWHzM5wk42LcDQVksJTKBH/S/P8170257-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 35
+    }
   },
   {
     "id": "i-nrtRrhM",
@@ -5307,7 +5865,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-nrtRrhM/4/KWqJ2J8phCHDx3HcrtCszhkmjTDmBQDZj9G39bw4x/M/P8180283-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-nrtRrhM/4/LSXdqPKCDKxXvxCkdNjTwZMvTj49nhdnFvvW8FkR8/S/P8180283-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 52,
+      "word-from-home-portraits-color": 18
+    }
   },
   {
     "id": "i-J5P7HTB",
@@ -5345,7 +5907,11 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-J5P7HTB/3/KrRFVkxs7tXZTmrzJdJ3j26hGkFHQW5MmvTQhRrPk/L/P8180307-Edit-L.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-J5P7HTB/3/M2MpLFk9T7GCPXdqKB5rQRH9tqrKQ252vWBFR86pw/S/P8180307-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "women-in-uniform-portraits-color": 53,
+      "camp-life-portraits-color": 48
+    }
   },
   {
     "id": "i-sLWpzr4",
@@ -5384,7 +5950,12 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-sLWpzr4/4/KHZ86Q4W4VxsmRMPGQnG7Jd4ZmPKVbC53xxhHb2Mg/M/P8180482-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-sLWpzr4/4/Lgmr9MX9x4mKXQbKgZqKnwSVDHF9n3tTTHfXfb79F/S/P8180482-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 36,
+      "the-long-wait-portraits-color": 45,
+      "faces-of-command-portraits-color": 17
+    }
   },
   {
     "id": "i-fK4qZB4",
@@ -5424,6 +5995,9 @@ export const galleryData = [
     "srcM": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-fK4qZB4/5/M6gnTzQpXRQcsrQC5qmHH9HtVSMVwNrc2pdf3XvCc/M/P8191330-Edit-M.jpg",
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Miscellaneous-Collections/Historic-Reenactments/D-Day-Conneaut-2017/i-fK4qZB4/5/MrS68vR4dhsDKsjXfsF3DpGZMsnL6pffnwb9MbcRR/S/P8191330-Edit-S.jpg",
     "srcOriginal": "",
-    contentSource: "ai"
+    contentSource: "ai",
+    "themes": {
+      "brothers-in-arms-portraits-color": 37
+    }
   }
 ];

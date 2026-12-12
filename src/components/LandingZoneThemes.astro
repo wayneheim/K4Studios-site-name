@@ -1,0 +1,38 @@
+---
+import ThemeBlock from './ThemeBlock.jsx';
+import {getThemeItemListStructuredData} from './utils/getStructuredData.ts';
+const {galleryKey}=Astro.props;
+const schema=getThemeItemListStructuredData(galleryKey,'Gallery Themes',Astro.url.pathname);
+---
+{schema && <>
+  <script type="application/ld+json" set:html={schema} />
+  <div class="zone-theme-home" data-zone-theme-home>
+    <details class="zone-theme-widget" data-zone-theme-widget>
+      <summary>Featured Themes</summary>
+      <ThemeBlock client:load galleryKey={galleryKey} />
+    </details>
+  </div>
+</>}
+
+<script>
+  function placeZoneThemes() {
+    for(const home of document.querySelectorAll('[data-zone-theme-home]')) {
+      const widget=home.querySelector('[data-zone-theme-widget]') || document.querySelector('[data-zone-theme-widget]');
+      const sidebar=document.querySelector('.story-layout .sidebar-column');
+      if(!(widget instanceof HTMLDetailsElement))continue;
+      const desktop=window.matchMedia('(min-width: 768px)').matches&&sidebar;
+      if(desktop){ sidebar.prepend(widget);widget.open=true; }
+      else if(widget.parentElement!==home){home.append(widget);widget.open=false;}
+    }
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',placeZoneThemes,{once:true});
+  else placeZoneThemes();
+  window.addEventListener('resize',placeZoneThemes,{passive:true});
+</script>
+
+<style>
+  .zone-theme-home {max-width:22rem;margin:0.75rem auto;padding:0 1rem;}
+  .zone-theme-widget {position:relative;overflow:visible;margin:0 auto 1.5rem;width:100%;}
+  .zone-theme-widget>summary {cursor:pointer;text-align:center;font-size:.85rem;color:#786858;letter-spacing:.05em;padding:.6rem 0;border-block:1px solid #d8d0c8;}
+  @media(min-width:768px){.zone-theme-home{margin:0;padding:0}.zone-theme-widget>summary{display:none}.zone-theme-widget{max-width:16rem}}
+</style>

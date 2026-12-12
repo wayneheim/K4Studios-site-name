@@ -28,6 +28,31 @@ Entry-to-first-image hops are intentionally deferred. Calculating them
 correctly across cursor batches needs additional session-path state, and the
 other requested reports provide more value for substantially less storage.
 
+## Armature
+
+The **Armature** panel counts article page views, editorial-widget entries,
+widget clicks to Art of the West, Mountain Outlaw click-throughs, and onward
+links to other K4 pages. Its expanded detail separates homepage and Wild West
+widget image/button clicks, the top and closing magazine links, and next K4
+destinations. Counts include repeated clicks; they are not unique people or
+an attributed conversion funnel. Historical clicks are unavailable.
+
+The site emits `armature_widget_click`, `armature_widget_press_click`,
+`armature_magazine_click`, and `armature_internal_click` through the existing
+collector, with destination in `gallery_id` and placement in `source_layer`.
+Destination queries and fragments are omitted. Same-page anchors, downloads,
+email links and unrelated external links are excluded. Localhost review skips
+these new events. Ctrl-clicks and middle-clicks retain normal browser behavior.
+
+Publish the analytics Worker before the site so V3 recognizes the new events
+before its cursor processes them. No migration, summary reset, new route,
+pixel request, background job, or timer is needed. The existing manual update
+button consumes new rows; the dashboard reads the four compact Armature
+dimensions, not raw history. Netlify browsing invocations added: zero. Each
+eligible tracked click adds at most one existing Cloudflare collector POST.
+Tests: `node cloudflare-worker/scripts/test-analytics-v3-armature.mjs` and
+`node --test scripts/armature-tracking.test.mjs` from the repository root.
+
 ## Core population
 
 The **See on Wall** panel counts `wall_preview_open` browser events by print size

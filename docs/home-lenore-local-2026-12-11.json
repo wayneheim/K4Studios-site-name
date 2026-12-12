@@ -1,0 +1,106 @@
+{
+  "checkedAt": "2026-12-11T17:00:10.290Z",
+  "origin": "http://localhost:8888",
+  "visits": [
+    {
+      "hrefs": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/i-qpFsCT6",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-9BhX2Lj",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-Z3sHLGx",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits/Color/i-DJKJkMb",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/i-stm5tCK",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-jQCkBDs"
+      ],
+      "pattern": [
+        "random Western",
+        "Lenore",
+        "random Western",
+        "non-Western",
+        "Western",
+        "non-Western"
+      ]
+    },
+    {
+      "hrefs": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-JKnW497",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-9BhX2Lj",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-5TtHV8g",
+        "/Galleries/Fine-Art-Photography/Architecture/Gallery/i-SCWP4NP",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-wN86CBv",
+        "/Galleries/Painterly-Fine-Art-Photography/Transportation/Cars/i-QgkMVvX"
+      ],
+      "pattern": [
+        "random Western",
+        "Lenore",
+        "random Western",
+        "non-Western",
+        "Western",
+        "non-Western"
+      ]
+    },
+    {
+      "hrefs": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-8KsLSkd",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-9BhX2Lj",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-p8tcGNm",
+        "/Galleries/Painterly-Fine-Art-Photography/Landscapes/By-Location/Midwest/Gallery/i-zXsjXwN",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-dDtNsQN",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Color/i-zrVCpMP"
+      ],
+      "pattern": [
+        "random Western",
+        "Lenore",
+        "random Western",
+        "non-Western",
+        "Western",
+        "non-Western"
+      ]
+    },
+    {
+      "hrefs": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White/i-7d3jWrb",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-9BhX2Lj",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM",
+        "/Galleries/Fine-Art-Photography/Transportation/Boats/i-qXc8XpL",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-RdTR7GD",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines/Black-White/i-f8W25wQ"
+      ],
+      "pattern": [
+        "random Western",
+        "Lenore",
+        "random Western",
+        "non-Western",
+        "Western",
+        "non-Western"
+      ]
+    },
+    {
+      "hrefs": [
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-RT474Nz",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-9BhX2Lj",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White/i-wvg9ZKg",
+        "/Galleries/Fine-Art-Photography/Architecture/Gallery/i-Hk6CHqx",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-S9PzB6d",
+        "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits/Black-White/i-QmjZvHF"
+      ],
+      "pattern": [
+        "random Western",
+        "Lenore",
+        "random Western",
+        "non-Western",
+        "Western",
+        "non-Western"
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "image": {
+    "src": "http://localhost:8888/img/i-9BhX2Lj/m/lenore-western-cowboy-art.webp?__k4delivery=r2-20261129",
+    "width": 450,
+    "height": 600,
+    "alt": "Painterly Western image of a bearded gunslinger lowering his head in golden light, hand resting near his holstered revolver as smoke rises around him."
+  },
+  "mobilePinned": true,
+  "passed": true,
+  "deployment": "Local only; awaiting preview clearance"
+}

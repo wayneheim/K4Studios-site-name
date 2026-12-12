@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-11T16:40:12.334Z",
+  "gallery": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War/Color/all",
+  "change": "Owner selected eight rating-5 favorites",
+  "ids": [
+    "i-dMQWS6q",
+    "i-7wSnzbn",
+    "i-tNfpL4T",
+    "i-KH4Mqv3",
+    "i-hHVDKC9",
+    "i-V695Dp6",
+    "i-kJd5ZV5",
+    "i-3X9JbcF"
+  ],
+  "rating": 5,
+  "previousFavoritesCount": 0,
+  "favoritesCount": 8,
+  "fullGalleryCount": 194,
+  "verification": {
+    "onlyEightRatingsChanged": true,
+    "exactBrowserFavorites": true,
+    "clearRestoresGallery": true,
+    "pageErrors": []
+  },
+  "deployment": "None; local preview only"
+}

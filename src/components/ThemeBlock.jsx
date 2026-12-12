@@ -2,12 +2,12 @@ import { useState } from "react";
 import "../styles/theme-block.css";
 import { themes } from "@/data/themes/themes.mjs";
 import { trackEvent } from "../utils/analytics";
-import { getThemeWidgetThemes, getThemeWidgetUrl } from "../utils/themeLinks.mjs";
+import { getThemeWidgetThemes, getThemeWidgetUrl, getThemeGalleryPath, getThemeGalleryTone } from "../utils/themeLinks.mjs";
 import { getThemeScope } from '../utils/themeModel.mjs';
 
 /**
  * ThemeBlock - displays themes available for a gallery
- * Shows up to 4 themes initially, with "More..." to expand
+ * Shows up to 5 themes initially, with "More..." to expand
  * ALL themes remain in DOM for SEO (hidden via CSS, not removed)
  * Theme JSON-LD is injected at the page level so mobile/desktop renders
  * do not duplicate the same ItemList.
@@ -15,6 +15,16 @@ import { getThemeScope } from '../utils/themeModel.mjs';
  * @param {string} galleryKey - The gallery identifier (e.g., "/Galleries/Painterly-.../Western-Cowboy-Portraits")
  * @param {string[]} galleryPaths - Optional gallery entrances belonging to a zone outside its URL prefix.
  */
+function galleryLabel(theme) {
+  const path = getThemeGalleryPath(theme);
+  const tone = getThemeGalleryTone(theme) === 'black-white' ? 'B/W' : 'Color';
+  if (path.includes('/Native-Americans/NA-Narratives-')) return `Native American Narratives · ${tone}`;
+  if (path.includes('/Native-Americans/NA-')) return `Native American Portraits · ${tone}`;
+  if (path.includes('/Western-Cowboy-Portraits/')) return `Cowboy Portraits · ${tone}`;
+  if (path.includes('/Western-Narratives/')) return `Western Narratives · ${tone}`;
+  return path.split('/').slice(-2).join(' · ').replaceAll('-', ' ');
+}
+
 export default function ThemeBlock({ galleryKey, galleryPaths = [] }) {
   const [active, setActive] = useState(null);
   const [expanded, setExpanded] = useState(false);
@@ -23,8 +33,8 @@ export default function ThemeBlock({ galleryKey, galleryPaths = [] }) {
   const VISIBLE_COUNT = 5;
 
   // A relocated theme can retain its place in an existing gallery's theme list.
-  const galleryThemes = getThemeWidgetThemes(themes, galleryKey, { galleryPaths });
-  const hasSharedThemes = galleryThemes.some(theme => getThemeScope(theme) === 'shared');
+  const galleryThemes = getThemeWidgetThemes(themes, galleryKey, { galleryPaths, includeGalleryThemes: true });
+  const duplicateNames = new Set(galleryThemes.filter(theme => galleryThemes.some(other => other.slug !== theme.slug && other.name === theme.name)).map(theme => theme.name));
 
   if (!galleryThemes.length) return null;
 
@@ -60,7 +70,7 @@ export default function ThemeBlock({ galleryKey, galleryPaths = [] }) {
             paddingBottom: "0.4rem",
             borderBottom: "1px solid #d8d0c8",
             textTransform: "uppercase",
-            color: "#928176",
+            color: "#786858",
             fontWeight: 600,
             fontFamily: "'Glegoo', serif",
             margin: 0,
@@ -68,9 +78,6 @@ export default function ThemeBlock({ galleryKey, galleryPaths = [] }) {
         >
           Featured Themes
         </h3>
-        {hasSharedThemes && <p style={{fontSize: '0.65rem', color: '#356b61', margin: '0.3rem 0 0'}}>
-          Multi-gallery themes in teal
-        </p>}
 
         {/* --- THEME GRID --- */}
         {/* ALL themes are in DOM for SEO - hidden ones use CSS visibility */}
@@ -93,9 +100,10 @@ export default function ThemeBlock({ galleryKey, galleryPaths = [] }) {
           }}>
           {galleryThemes.map((t, index) => {
             const shared = getThemeScope(t) === 'shared';
+            const duplicate = duplicateNames.has(t.name);
             // Build the theme URL - navigate to grid view with theme filter
             // Shows collection overview with theme name, description, and all images
-            const themeUrl = getThemeWidgetUrl(t, { galleryKey, galleryPaths });
+            const themeUrl = getThemeWidgetUrl(t, { galleryKey, galleryPaths, useAllBrowser: true });
             
             // Determine if this theme should be visually hidden (but still in DOM for SEO)
             // When expanded, show all; when collapsed, hide after VISIBLE_COUNT
@@ -105,7 +113,9 @@ export default function ThemeBlock({ galleryKey, galleryPaths = [] }) {
               <a
                 key={t.slug}
                 data-theme-scope={getThemeScope(t)}
-                aria-label={shared ? `${t.name} — multi-gallery theme` : undefined}
+                data-theme-tone={getThemeGalleryTone(t)}
+                data-active={active === t.slug ? 'true' : undefined}
+                aria-label={shared ? `${t.name} — multi-gallery theme` : duplicate ? `${t.name} — ${galleryLabel(t)}` : undefined}
                 href={themeUrl}
                 onMouseEnter={() => setActive(t.slug)}
                 onMouseLeave={() => setActive(null)}
@@ -121,8 +131,6 @@ export default function ThemeBlock({ galleryKey, galleryPaths = [] }) {
                 }}
                 style={{
                   cursor: "pointer",
-                  color: shared ? (active === t.slug ? '#234a43' : '#356b61')
-                    : active === t.slug ? "#5a4c3d" : "#8a7563",
                   textDecoration: active === t.slug ? "underline" : "none",
                   transition: "0.15s",
                   fontSize: "0.8rem",
@@ -149,11 +157,6 @@ export default function ThemeBlock({ galleryKey, galleryPaths = [] }) {
             );
           })}
           
-          {galleryThemes.filter(theme => theme.collectionHref).map(theme => (
-            <a key={theme.slug + '-collection'} href={theme.collectionHref} style={{fontSize: '.75rem', textDecoration: 'underline', color: '#85644b'}}>
-              Full Native American Narratives color gallery
-            </a>
-          ))}
           {/* "More..." / "Less" toggle button */}
           {needsExpansion && (
             <button
@@ -214,7 +217,7 @@ export default function ThemeBlock({ galleryKey, galleryPaths = [] }) {
           {t.description}
           {/* Mobile prompt - tap again to navigate */}
           <a
-            href={getThemeWidgetUrl(t, { galleryKey, galleryPaths })}
+            href={getThemeWidgetUrl(t, { galleryKey, galleryPaths, useAllBrowser: true })}
             className="theme-tap-prompt"
             style={{
               display: "block",

@@ -5,6 +5,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import LandingHeader from "@/components/Landing-Header.jsx";
 import SiteFooter from "@/components/Footer.astro";
 import EssayClusterLinks from "@/components/EssayClusterLinks.astro";
+import ArmatureInboundLink from '@/components/ArmatureInboundLink.astro';
 import EssayContextLink from "@/components/EssayContextLink.astro";
 import { getStructuredData } from "@/components/utils/getStructuredData.ts";
 import { getLandingMeta } from "@/data/landingMeta.ts";
@@ -532,6 +533,7 @@ const breadcrumb = "Other > Narrative Vacuum";
       </aside>
 
       <div id="nv-bottom-sentinel" aria-hidden="true"></div>
+      <ArmatureInboundLink />
     </article>
 
     <EssayContextLink text="The companion philosophy behind shaping a raw capture until its emotional and narrative center is all that remains." />

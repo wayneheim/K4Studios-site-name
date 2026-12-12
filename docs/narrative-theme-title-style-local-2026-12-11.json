@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-11T17:34:37.245Z",
+  "narrativeThemeCount": 36,
+  "titleOnly": true,
+  "grayBwDuplicates": 14,
+  "grayTitles": [
+    "Cowboys & Horses",
+    "Frontier Women",
+    "Horses",
+    "Cowboys at Work",
+    "Gunfights",
+    "Flashpoint",
+    "Lawmen & Outlaws",
+    "Dust & Thunder",
+    "Campfire Nights",
+    "The Long Trail",
+    "Frontier Home",
+    "Love & Farewells",
+    "The Old Guard",
+    "Native Americans"
+  ],
+  "mouseoverDescriptions": true,
+  "deployed": false,
+  "duplicateTitleColors": {
+    "color": "#98451f",
+    "blackWhite": "#52616f"
+  },
+  "strongerColorEditionTintVerified": true,
+  "allBwTitlesGray": 15,
+  "uniqueBwTitleAlsoGray": true,
+  "unpairedTitlesGray": true,
+  "checkedTitles": [
+    "Coaches & Wagons",
+    "Whiskey & Tales"
+  ],
+  "titlePalette": {
+    "duplicateColor": "#98451f",
+    "bwAndUnpaired": "#52616f"
+  }
+}
