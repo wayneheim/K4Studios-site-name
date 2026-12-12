@@ -206,20 +206,6 @@ if (!meta.twitterUrl) meta.twitterUrl = "https://www.k4studios.com/";
       <TombstoneNav client:load items={landingWestern.tombstones} warmClickThrough={false} />
     </div>
 
-    <section class="home-cowboy-mobile" aria-label="Western Cowboy Collection">
-      <FeaturedCollection
-        image={featuredCowboyImage}
-        title="Western Cowboy Collection"
-        subtitle="Painterly portraits of the American West"
-        ctaText="Enter the Frontier"
-        ctaLink="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West"
-        collectionName="Wild West Collection"
-        trackingId="Cowboy_Jump_Home"
-        itemCount={250}
-        emitStructuredData={false}
-      />
-    </section>
-
     <div class="story-layout home-story-layout">
       <div class="text-column">
         <div class="story-section">
@@ -242,6 +228,26 @@ if (!meta.twitterUrl) meta.twitterUrl = "https://www.k4studios.com/";
                       />
                     )}
                     <p class="reveal-on-scroll" set:html={autoLinkKeywordsInText(para, galleryDatas, featheredImages, galleryPaths, k4Semantic, Astro.url.pathname)} />
+                    {index === 0 && i === 0 && (
+                      <section class="home-cowboy-mobile" aria-label="Western Cowboy Collection">
+                        <FeaturedCollection
+                          image={featuredCowboyImage}
+                          title="Western Cowboy Collection"
+                          subtitle="Painterly portraits of the American West"
+                          ctaText="Enter the Frontier"
+                          ctaLink="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West"
+                          collectionName="Wild West Collection"
+                          trackingId="Cowboy_Jump_Home"
+                          itemCount={250}
+                          emitStructuredData={false}
+                        />
+                      </section>
+                    )}
+                    {index === 0 && i === 1 && (
+                      <div class="home-editorial-mobile">
+                        <EditorialWidget />
+                      </div>
+                    )}
                   </>
                 ))}
                 {section.list && section.list.length > 0 && (
@@ -258,10 +264,6 @@ if (!meta.twitterUrl) meta.twitterUrl = "https://www.k4studios.com/";
         </div>
 
         <MobileStoryImages client:only="react" images={sanitizeForClient(featheredImages)} displayCount={headingCount} />
-
-        <div class="home-editorial-mobile">
-          <EditorialWidget />
-        </div>
 
         <section class="home-picture-shows-mobile" aria-label="Picture Shows link">
           <div class="home-picture-shows-mobile__inner">

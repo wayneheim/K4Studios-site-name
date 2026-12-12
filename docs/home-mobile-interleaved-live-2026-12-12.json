@@ -1,0 +1,601 @@
+{
+  "publication": {
+    "id": "6b1d578520d74f45c2d60bc9",
+    "url": "https://www.k4studios.com",
+    "publishedAt": "2026-12-12T14:19:45.155Z",
+    "previousDeployId": "6b1ca98e00f4841780893396",
+    "pages": [
+      "/"
+    ],
+    "allOtherPublishedPagesPreserved": true,
+    "functionCount": 29,
+    "newNetlifyFunctions": 0,
+    "newSchedules": 0,
+    "analyticsWorkerUnchanged": true,
+    "buildSeconds": 160.83308899999997
+  },
+  "preview": {
+    "origin": "https://6b1d578520d74f45c2d60bc9--k4studios.netlify.app",
+    "passed": true,
+    "results": [
+      {
+        "width": 390,
+        "mobile": true,
+        "structure": {
+          "firstPrevious": "There are photographs—then there are moments that refuse to sit still.",
+          "firstNext": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondPrevious": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondNext": "Wayne Heim creates narrative-driven fine art photography that explores the psychological lives of people, places, and time itself. From the American frontier to lesser-seen moments across history, each image is built to suggest more than what is seen.",
+          "hasParagraphBetween": true
+        },
+        "style": {
+          "heading": "16px",
+          "question": "13.6px",
+          "overflow": false
+        },
+        "errors": []
+      },
+      {
+        "width": 430,
+        "mobile": true,
+        "structure": {
+          "firstPrevious": "There are photographs—then there are moments that refuse to sit still.",
+          "firstNext": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondPrevious": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondNext": "Wayne Heim creates narrative-driven fine art photography that explores the psychological lives of people, places, and time itself. From the American frontier to lesser-seen moments across history, each image is built to suggest more than what is seen.",
+          "hasParagraphBetween": true
+        },
+        "style": {
+          "heading": "16px",
+          "question": "13.6px",
+          "overflow": false
+        },
+        "errors": []
+      },
+      {
+        "width": 768,
+        "mobile": true,
+        "structure": {
+          "firstPrevious": "There are photographs—then there are moments that refuse to sit still.",
+          "firstNext": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondPrevious": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondNext": "Wayne Heim creates narrative-driven fine art photography that explores the psychological lives of people, places, and time itself. From the American frontier to lesser-seen moments across history, each image is built to suggest more than what is seen.",
+          "hasParagraphBetween": true
+        },
+        "style": {
+          "heading": "16px",
+          "question": "13.6px",
+          "overflow": false
+        },
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "mobile": false,
+        "structure": {
+          "firstPrevious": "There are photographs—then there are moments that refuse to sit still.",
+          "firstNext": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondPrevious": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondNext": "Wayne Heim creates narrative-driven fine art photography that explores the psychological lives of people, places, and time itself. From the American frontier to lesser-seen moments across history, each image is built to suggest more than what is seen.",
+          "hasParagraphBetween": true
+        },
+        "style": {
+          "heading": "16px",
+          "question": "13.6px",
+          "overflow": false
+        },
+        "errors": []
+      }
+    ],
+    "adminStatus": 200,
+    "existingCartStatus": 410
+  },
+  "live": {
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "results": [
+      {
+        "width": 390,
+        "mobile": true,
+        "structure": {
+          "firstPrevious": "There are photographs—then there are moments that refuse to sit still.",
+          "firstNext": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondPrevious": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondNext": "Wayne Heim creates narrative-driven fine art photography that explores the psychological lives of people, places, and time itself. From the American frontier to lesser-seen moments across history, each image is built to suggest more than what is seen.",
+          "hasParagraphBetween": true
+        },
+        "style": {
+          "heading": "16px",
+          "question": "13.6px",
+          "overflow": false
+        },
+        "errors": []
+      },
+      {
+        "width": 430,
+        "mobile": true,
+        "structure": {
+          "firstPrevious": "There are photographs—then there are moments that refuse to sit still.",
+          "firstNext": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondPrevious": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondNext": "Wayne Heim creates narrative-driven fine art photography that explores the psychological lives of people, places, and time itself. From the American frontier to lesser-seen moments across history, each image is built to suggest more than what is seen.",
+          "hasParagraphBetween": true
+        },
+        "style": {
+          "heading": "16px",
+          "question": "13.6px",
+          "overflow": false
+        },
+        "errors": []
+      },
+      {
+        "width": 768,
+        "mobile": true,
+        "structure": {
+          "firstPrevious": "There are photographs—then there are moments that refuse to sit still.",
+          "firstNext": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondPrevious": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondNext": "Wayne Heim creates narrative-driven fine art photography that explores the psychological lives of people, places, and time itself. From the American frontier to lesser-seen moments across history, each image is built to suggest more than what is seen.",
+          "hasParagraphBetween": true
+        },
+        "style": {
+          "heading": "16px",
+          "question": "13.6px",
+          "overflow": false
+        },
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "mobile": false,
+        "structure": {
+          "firstPrevious": "There are photographs—then there are moments that refuse to sit still.",
+          "firstNext": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondPrevious": "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
+          "secondNext": "Wayne Heim creates narrative-driven fine art photography that explores the psychological lives of people, places, and time itself. From the American frontier to lesser-seen moments across history, each image is built to suggest more than what is seen.",
+          "hasParagraphBetween": true
+        },
+        "style": {
+          "heading": "16px",
+          "question": "13.6px",
+          "overflow": false
+        },
+        "errors": []
+      }
+    ],
+    "adminStatus": 403,
+    "existingCartStatus": 410
+  },
+  "fileAudit": {
+    "id": "6b1d578520d74f45c2d60bc9",
+    "url": "https://6b1d578520d74f45c2d60bc9--k4studios.netlify.app",
+    "baselineId": "6b1ca98e00f4841780893396",
+    "state": "ready",
+    "functionCount": 29,
+    "existingFunctionNamesRoutesAndRuntimesPreserved": true,
+    "changed": [
+      "/index.html",
+      "/.netlify/internal/edge-functions/manifest.json"
+    ],
+    "added": [
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__transportation.a5233c14f327.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__miscellaneous.d0de66fee5f6.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__landscapes__by-theme.f4cc0a725196.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__landscapes__by-location.92bde25ca7e1.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__landscapes.304020abc930.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__facing-history__wwii__war.bc2c81e83937.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__facing-history__wwii__portraits.1003c95ca08f.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__facing-history__wwii__machines.cc8d82b0b100.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__facing-history__wwii.8561b0065384.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__facing-history__wild-west__western-narratives.897531a9d5a7.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__facing-history__wild-west__native-americans.abb95c583819.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__facing-history__wild-west.30c24de84383.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__facing-history__western-cowboy-portraits.fc6f949cfb98.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__facing-history__roaring-20s-portraits.ae4f9fcde6c0.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__facing-history__civil-war-portraits.c4ab154c714a.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography__facing-history.4be93416e2af.json",
+      "/section-carousel-pools/galleries__painterly-fine-art-photography.46bd06d7df71.json",
+      "/section-carousel-pools/galleries__fine-art-photography__transportation.e199a7eb8f34.json",
+      "/section-carousel-pools/galleries__fine-art-photography__portraits.d66eb182c24a.json",
+      "/section-carousel-pools/galleries__fine-art-photography__miscellaneous.2b6a19ffec71.json",
+      "/section-carousel-pools/galleries__fine-art-photography__landscapes__by-theme.c1d6b232f85b.json",
+      "/section-carousel-pools/galleries__fine-art-photography__landscapes__by-location__international.dfb1362ce930.json",
+      "/section-carousel-pools/galleries__fine-art-photography__landscapes__by-location.f9664f032e47.json",
+      "/section-carousel-pools/galleries__fine-art-photography__landscapes.6860a5daf427.json",
+      "/section-carousel-pools/galleries__fine-art-photography__architecture.f23da7d3171d.json",
+      "/section-carousel-pools/galleries__fine-art-photography.d7756b96049a.json",
+      "/_astro/index.ccsavboy.css",
+      "/_astro/imagebar2.vcyzd-qa.js",
+      "/_astro/imagebar2.ci6uyysb.js",
+      "/_astro/imagebar2.bkv2rwrk.js"
+    ],
+    "allOtherPublishedPagesPreserved": true,
+    "published": false
+  },
+  "purge": {
+    "startedAt": "2026-12-12T14:19:47.1201778Z",
+    "status": "passed",
+    "requestedUrls": 1,
+    "urls": [
+      "https://www.k4studios.com/"
+    ],
+    "batches": [
+      {
+        "urls": 1,
+        "success": true,
+        "completedAt": "2026-12-12T14:19:47.4632226Z"
+      }
+    ],
+    "credentialStorage": "Windows DPAPI, current user; Git-ignored .netlify directory",
+    "plaintextImportRemoved": false,
+    "cachePolicyChanges": 0,
+    "newFunctions": 0,
+    "newSchedules": 0,
+    "completedAt": "2026-12-12T14:19:47.4652224Z"
+  },
+  "build": {
+    "runId": "6d71cf80-7cff-4a84-994d-fc5044d74a2d",
+    "startedAt": "2026-12-12T14:13:41.870Z",
+    "jobs": 4,
+    "resources": {
+      "cpuLimit": 32,
+      "memoryLimitMiB": 97987,
+      "availableMiB": 60601,
+      "heapMiB": 8192,
+      "generatorJobs": 4,
+      "htmlWorkers": 4,
+      "astroConcurrency": 8,
+      "uvThreads": 16,
+      "heapExplicit": false
+    },
+    "logicalCpus": 32,
+    "steps": [
+      {
+        "id": "gen:master-data",
+        "dependencies": [],
+        "command": "node src/scripts/generateMasterGalleryData.cjs",
+        "startedSeconds": 0.006607699999999998,
+        "seconds": 1.1686103,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:chapter-doorway-links",
+        "dependencies": [
+          "gen:master-data"
+        ],
+        "command": "node scripts/generate-chapter-doorway-assignments.mjs",
+        "startedSeconds": 1.1790295000000002,
+        "seconds": 0.2564945,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:image-filename-slugs",
+        "dependencies": [
+          "gen:chapter-doorway-links"
+        ],
+        "command": "node scripts/generate-image-filename-slugs.cjs",
+        "startedSeconds": 1.4387273,
+        "seconds": 0.2845232000000001,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:image-id-map",
+        "dependencies": [
+          "gen:image-filename-slugs"
+        ],
+        "command": "node scripts/generate-image-id-map.cjs",
+        "startedSeconds": 1.7268571,
+        "seconds": 0.1625953000000002,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:image-manifest",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "gen:image-id-map"
+        ],
+        "command": "node scripts/generate-image-manifest.cjs",
+        "startedSeconds": 1.8926106,
+        "seconds": 0.4771109999999999,
+        "exitCode": 0
+      },
+      {
+        "id": "reconcile:images",
+        "dependencies": [
+          "gen:image-manifest",
+          "gen:image-id-map"
+        ],
+        "command": "node scripts/prepare-image-imports.mjs",
+        "startedSeconds": 2.3737675,
+        "seconds": 0.40195299999999995,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:prefetch-map",
+        "dependencies": [
+          "gen:master-data",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-gallery-prefetch-map.cjs",
+        "startedSeconds": 2.8245584,
+        "seconds": 0.27789699999999995,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:artwork-routes",
+        "dependencies": [
+          "gen:master-data",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-artwork-routes.mjs",
+        "startedSeconds": 2.8471267000000005,
+        "seconds": 0.44081349999999975,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:story-slider",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-story-slider-data.cjs",
+        "startedSeconds": 2.8532552,
+        "seconds": 0.3232318,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:carousel-pools",
+        "dependencies": [
+          "gen:image-id-map",
+          "gen:image-manifest",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-carousel-pools.cjs && node scripts/audit-carousel-pools.mjs",
+        "startedSeconds": 2.8619331000000003,
+        "seconds": 1.4628278999999997,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:commerce-fulfillment-links",
+        "dependencies": [
+          "gen:image-manifest",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-commerce-fulfillment-links.mjs",
+        "startedSeconds": 3.1465382,
+        "seconds": 0.1938004000000001,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:commerce-collector-notes",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-commerce-collector-notes.mjs",
+        "startedSeconds": 3.2261074,
+        "seconds": 0.3601174000000001,
+        "exitCode": 0
+      },
+      {
+        "id": "refresh:promotional-images",
+        "dependencies": [
+          "gen:artwork-routes",
+          "reconcile:images"
+        ],
+        "command": "node scripts/refresh-promotional-images.mjs",
+        "startedSeconds": 3.3254377,
+        "seconds": 0.3834360999999999,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:merchant-products",
+        "dependencies": [
+          "gen:master-data",
+          "gen:image-filename-slugs",
+          "gen:artwork-routes",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-merchant-products.mjs",
+        "startedSeconds": 3.3472406,
+        "seconds": 1.0387266999999998,
+        "exitCode": 0
+      },
+      {
+        "id": "copy:pricing",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "npx cpx \"src/data/pricingConfig.json\" public/",
+        "startedSeconds": 3.6532294000000003,
+        "seconds": 2.4583627999999993,
+        "exitCode": 0
+      },
+      {
+        "id": "copy:series-data",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-public-series-registry.mjs",
+        "startedSeconds": 3.7299513,
+        "seconds": 0.33780939999999965,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:engrained-data",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-engrained-data.mjs",
+        "startedSeconds": 4.072268,
+        "seconds": 0.09655569999999988,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:artwork-search",
+        "dependencies": [
+          "gen:master-data",
+          "gen:image-filename-slugs",
+          "gen:chapter-doorway-links",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-artwork-search-index.mjs",
+        "startedSeconds": 4.1726190999999995,
+        "seconds": 1.1371878999999998,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:image-sitemaps",
+        "dependencies": [
+          "gen:image-filename-slugs",
+          "gen:merchant-products",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-image-sitemaps.mjs",
+        "startedSeconds": 4.404990199999999,
+        "seconds": 5.0267634,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:sitemap",
+        "dependencies": [
+          "gen:master-data",
+          "gen:chapter-doorway-links",
+          "gen:image-filename-slugs",
+          "gen:prefetch-map",
+          "gen:image-id-map",
+          "gen:artwork-routes",
+          "refresh:promotional-images",
+          "gen:image-sitemaps",
+          "gen:merchant-products",
+          "gen:story-slider",
+          "gen:image-manifest",
+          "gen:carousel-pools",
+          "reconcile:images",
+          "gen:commerce-fulfillment-links",
+          "gen:commerce-collector-notes",
+          "copy:pricing",
+          "copy:series-data",
+          "gen:engrained-data",
+          "gen:artwork-search"
+        ],
+        "command": "node scripts/generate-sitemap-data.mjs",
+        "startedSeconds": 9.4354972,
+        "seconds": 3.245908300000001,
+        "exitCode": 0
+      },
+      {
+        "id": "gen:sitemap:matches",
+        "dependencies": [
+          "gen:sitemap",
+          "reconcile:images"
+        ],
+        "command": "node scripts/generate-sitemap-matches.mjs",
+        "startedSeconds": 12.6849795,
+        "seconds": 0.15497669999999925,
+        "exitCode": 0
+      },
+      {
+        "id": "build:astro:fast",
+        "dependencies": [
+          "gen:master-data",
+          "gen:chapter-doorway-links",
+          "gen:image-filename-slugs",
+          "gen:prefetch-map",
+          "gen:image-id-map",
+          "gen:artwork-routes",
+          "refresh:promotional-images",
+          "gen:image-sitemaps",
+          "gen:merchant-products",
+          "gen:sitemap",
+          "gen:sitemap:matches",
+          "gen:story-slider",
+          "gen:image-manifest",
+          "gen:carousel-pools",
+          "reconcile:images",
+          "gen:commerce-fulfillment-links",
+          "gen:commerce-collector-notes",
+          "copy:pricing",
+          "copy:series-data",
+          "gen:engrained-data",
+          "gen:artwork-search"
+        ],
+        "command": "node scripts/build-astro-fast.mjs",
+        "startedSeconds": 12.8439267,
+        "seconds": 108.54061130000001,
+        "exitCode": 0
+      },
+      {
+        "id": "copy:redirects",
+        "dependencies": [
+          "build:astro:fast"
+        ],
+        "command": "npx cpx \"_redirects\" dist/",
+        "startedSeconds": 121.3885426,
+        "seconds": 1.910845300000001,
+        "exitCode": 0
+      },
+      {
+        "id": "sanitize:public-output",
+        "dependencies": [
+          "copy:redirects"
+        ],
+        "command": "node scripts/sanitize-public-output-fast.mjs --concurrency=16",
+        "startedSeconds": 123.3032377,
+        "seconds": 8.419724100000007,
+        "exitCode": 0
+      },
+      {
+        "id": "audit:image-imports",
+        "dependencies": [
+          "sanitize:public-output"
+        ],
+        "command": "node scripts/audit-image-imports.mjs",
+        "startedSeconds": 131.7277011,
+        "seconds": 0.2590082000000111,
+        "exitCode": 0
+      },
+      {
+        "id": "audit:canonical-host",
+        "dependencies": [
+          "audit:image-imports"
+        ],
+        "command": "node scripts/audit-canonical-host.mjs",
+        "startedSeconds": 131.99091989999997,
+        "seconds": 6.8825850999999965,
+        "exitCode": 0
+      },
+      {
+        "id": "audit:public-smugmug-links",
+        "dependencies": [
+          "audit:canonical-host"
+        ],
+        "command": "node scripts/audit-public-smugmug-links.mjs",
+        "startedSeconds": 138.87787089999998,
+        "seconds": 5.903452400000009,
+        "exitCode": 0
+      },
+      {
+        "id": "guard:deploy:ssr",
+        "dependencies": [
+          "audit:canonical-host",
+          "audit:public-smugmug-links"
+        ],
+        "command": "node scripts/assert-ssr-deploy-artifact.mjs",
+        "startedSeconds": 144.78633709999997,
+        "seconds": 16.03544320000001,
+        "exitCode": 0
+      }
+    ],
+    "status": "passed",
+    "productionDeployed": false,
+    "completedAt": "2026-12-12T14:16:22.698Z",
+    "completedStages": 28,
+    "expectedStages": 28,
+    "feedSha256": "93e747d00118fe48ee7248a76c3794c7c4bd4285014eb73a9154a8d928cea73c",
+    "seconds": 160.83308899999997
+  }
+}
