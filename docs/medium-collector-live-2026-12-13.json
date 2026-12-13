@@ -1,0 +1,71 @@
+{
+  "checkedAt": "2026-12-13T23:43:12.640Z",
+  "origin": "https://www.k4studios.com",
+  "passed": true,
+  "verbatimSections": 2,
+  "visibleSchemaExactNewFaqs": 3,
+  "exactBodyLinks": 4,
+  "editionNumbersMatch": true,
+  "results": [
+    {
+      "route": "/Engrained",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "newFaqs": 1,
+      "descriptionsUnchanged": true,
+      "pricingUnchanged": true,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/Other/Series",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "newFaqs": 1,
+      "descriptionsUnchanged": true,
+      "pricingUnchanged": true,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/Blog/what-is-contemporary-western-art",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "newFaqs": 1,
+      "descriptionsUnchanged": true,
+      "pricingUnchanged": true,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/Contemporary-Western-Art",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "newFaqs": 0,
+      "descriptionsUnchanged": true,
+      "pricingUnchanged": true,
+      "realPhotosDecoded": 3
+    }
+  ],
+  "homepageStatus": 200,
+  "existingSSR": {
+    "route": "/admin/GalleryDataSwapper",
+    "status": 403,
+    "cache": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0"
+  },
+  "browserErrors": [
+    {
+      "route": "/Engrained",
+      "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    }
+  ],
+  "inheritedBrowserErrors": [
+    {
+      "route": "/Engrained",
+      "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    }
+  ],
+  "newBrowserErrors": [],
+  "publicNetlifyFunctionRequests": []
+}

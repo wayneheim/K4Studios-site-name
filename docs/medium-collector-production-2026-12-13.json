@@ -1,0 +1,32 @@
+{
+  "id": "6b1f2c8b2e72bd45b0707d9f",
+  "url": "https://www.k4studios.com",
+  "publishedAt": "2026-12-13T23:42:43.216Z",
+  "previousDeployId": "6b1f290654b0670a77824212",
+  "changedHTML": [
+    "/Engrained",
+    "/Other/Series",
+    "/Blog/what-is-contemporary-western-art",
+    "/Contemporary-Western-Art"
+  ],
+  "physicalBuildGeneratedHTML": true,
+  "onlyApprovedContentFragmentsChanged": true,
+  "allOtherPublishedFilesPreserved": true,
+  "addedAssets": 0,
+  "functions": 29,
+  "existingFunctionCodeHashesAndConfigurationPreserved": true,
+  "edgeBundlesUnchanged": true,
+  "newFunctions": 0,
+  "newSchedules": 0,
+  "newNetlifyBrowsingInvocationsPerDay": 0,
+  "newNetlifyTransactionInvocationsPerDay": 0,
+  "newCloudflareInvocationsPerDay": 0,
+  "workersChanged": false,
+  "ssrRoutes": [
+    "/admin/GalleryDataSwapper",
+    "/admin/gallerydataswapper",
+    "/admin/print/certificate/:certificateId",
+    "/admin/print/certificate/:certificateid",
+    "/api/cart/quote"
+  ]
+}

@@ -78,6 +78,11 @@ const featheredImages = getSideImages({
   poolMultiplier: 3
 });
 
+const collectorFaq = {
+  question: "How are K4 Studios limited editions structured?",
+  answer: "Each size carries its own declared edition pool: Chronicle 11×17 max is 40 plus 1 artist proof, 16×20 is 30, and 20×24 is 20; Legend 30×40 is 15 and 40×60 is 5; Engrained Baltic birch is 5 plus 1 artist proof. A piece is never open and limited edition at the same time.",
+};
+
 // Build FAQ items from series sections for structured data
 const faqItems = [
   {
@@ -103,7 +108,8 @@ const faqItems = [
   {
     question: "How do images evolve at K4 Studios?",
     answer: "Images at K4 Studios are curated upward based on their narrative strength and presence. Some remain intimate, while others prove they can carry scale and hold attention over time. Evolution is refinement, not revision."
-  }
+  },
+  collectorFaq,
 ];
 
 const structuredData = getStructuredData({
@@ -151,6 +157,7 @@ const structuredData = getStructuredData({
       <div class="text-column">
         <section class="story-section">
           {seriesStory.map((section: StorySection, index: number) => (
+            <>
             <article class="story-block">
               {section.title && <h2 class="slide-in-left" set:html={autoLinkKeywordsInText(section.title, galleryDatas, featheredImages, galleryPaths, k4Semantic, Astro.url.pathname)} />}
               {section.subhead && <h3 class="slide-in-left" set:html={autoLinkKeywordsInText(section.subhead, galleryDatas, featheredImages, galleryPaths, k4Semantic, Astro.url.pathname)} />}
@@ -166,7 +173,28 @@ const structuredData = getStructuredData({
                 </ul>
               )}
             </article>
+            {index === 0 && (
+              <article class="story-block" aria-labelledby="limited-edition-western-art-prints">
+                <h2 id="limited-edition-western-art-prints">Limited Edition Western Art Prints</h2>
+                <p>Limited edition Western art prints at K4 Studios are editioned by size, not by series name alone. Each size carries its own declared pool, and when that pool is gone, that size is closed. A piece is never offered as open and limited edition at the same time.</p>
+                <ul>
+                  <li>Chronicle: 11×17 max, edition of 40 plus 1 artist proof; 16×20, edition of 30; 20×24, edition of 20.</li>
+                  <li>Legend: 30×40, edition of 15; 40×60, edition of 5.</li>
+                  <li>Engrained: Baltic birch, edition of 5 plus 1 artist proof.</li>
+                </ul>
+                <p>Editions step down as sizes step up. Limited editions are signed and numbered, with a certificate of authenticity. If a new size is ever added, its pool is declared before its first sale and the aggregate is updated — sold pieces are never diluted after the fact.</p>
+                <p>Read how the work begins as <a href="/Blog/what-is-contemporary-western-art#photo-based-western-art">photo-based Western art</a>.</p>
+              </article>
+            )}
+            </>
           ))}
+          <article class="story-block" aria-labelledby="collector-faq-heading">
+            <h2 id="collector-faq-heading">Collector Questions</h2>
+            <details>
+              <summary>{collectorFaq.question}</summary>
+              <p>{collectorFaq.answer}</p>
+            </details>
+          </article>
         </section>
 
         <MobileStoryImages client:only="react" images={sanitizeForClient(featheredImages)} displayCount={headingCount} />

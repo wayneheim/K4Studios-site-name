@@ -31,6 +31,27 @@ import {
 
 import { galleryData as engrainedGallery }
   from '@/data/Other/K4-Select-Series/Engrained/Engrained-Series.mjs';
+
+const birchParagraphs = [
+  "Baltic birch art, in Wayne Heim's Engrained series, is not a photograph mounted on wood and not an image printed over it. The image is printed into hand-selected Baltic birch in a five-layer UV process, with the white underlayer controlled so the natural grain shows through where the story needs it.",
+  "That makes the wood a participant, not a substrate. The grain's own timeline — years of growth carried in the panel — becomes part of the image's timeline, so no two Engrained pieces are identical even inside the same edition. Each Engrained work is a limited edition of five, plus one artist proof, signed and numbered.",
+];
+const paragraphStyle = 'margin:0 0 1rem;font-size:1.05rem;line-height:1.75;color:#3f3228';
+// Keep this addition local to the page. The existing renderer opens/closes <p>;
+// these boundaries insert balanced rich copy after the last intro paragraph.
+const birchDefinition = [
+  '</p><h2 id="baltic-birch-art" style="margin:1.5rem 0 .9rem;font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.3;font-weight:600;color:#50301f">Baltic Birch Art, Printed Into the Wood</h2>',
+  ...birchParagraphs.map(paragraph => `<p style="${paragraphStyle}">${paragraph}</p>`),
+  `<p style="${paragraphStyle}">Explore the declared pools for <a href="/Other/Series#limited-edition-western-art-prints">limited edition Western art prints</a>.`,
+].join('');
+const pageStoryBlocks = storyBlocks.map((block, index) => index === 0 ? {
+  ...block,
+  paragraphs: [...block.paragraphs.slice(0, -1), block.paragraphs.at(-1) + birchDefinition],
+} : block);
+const pageFaqItems = [...faqItems, {
+  q: 'What is Baltic birch art?',
+  a: ["Baltic birch art is artwork made with Baltic birch panels as part of the image itself. In Wayne Heim's Engrained series, the image is printed into the wood in a five-layer UV process and the natural grain is allowed to show through, so the material carries part of the story and every piece is unique."],
+}];
 ---
 
 <KeywordLandingPage
@@ -41,8 +62,8 @@ import { galleryData as engrainedGallery }
   galleryDatasOverride={galleryDatasOverride}
   landing={landing}
   breadcrumbItems={breadcrumbItems}
-  storyBlocks={storyBlocks}
-  faqItems={faqItems}
+  storyBlocks={pageStoryBlocks}
+  faqItems={pageFaqItems}
   explorationIntro="Engrained Routes"
   explorationPaths={explorationPaths}
   featuredReadingTitle={featuredReadingTitle}

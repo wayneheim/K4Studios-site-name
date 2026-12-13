@@ -1,0 +1,131 @@
+{
+  "editionPreflight": {
+    "checkedAt": "2026-12-13T23:32:37.380Z",
+    "source": "Current published physical /Other/Series HTML, verified against deployment file hash",
+    "numberedPoolsMatchPacket": true,
+    "existingEditionItems": [
+      "11×17: edition of 40 + 1 AP",
+      "16×20: edition of 30 + 1 AP",
+      "20×24: edition of 20 + 1 AP",
+      "30×40: edition of 15 + 1 AP",
+      "40×60: edition of 5 + 1 AP",
+      "Limited edition of 5 per image (+1 Artist Proof)"
+    ],
+    "artistProofNote": "Existing page specifies one artist proof in every offered paper size; packet explicitly mentions it for Chronicle 11×17 and Engrained and does not say the other paper sizes have zero proofs. Existing proof disclosures are preserved.",
+    "numberConflicts": [],
+    "existingPolicyCodeUnchanged": true
+  },
+  "staleCopyGuard": {
+    "checkedAt": "2026-12-13T23:38:29.854Z",
+    "scope": "Four-page source build plus every HTML/JS/MJS/JSON/XML/CSS/TXT file in the final deployment manifest, excluding private .netlify internals. Final-file bytes verified against manifest SHA-1. Report only; no content or canonical corrections.",
+    "previousDeploymentId": "6b1f290654b0670a77824212",
+    "sourceBuild": {
+      "label": "isolated four-page build",
+      "htmlFiles": 4,
+      "otherTextFiles": 287,
+      "findings": [],
+      "exemptions": [
+        {
+          "file": "Other/Series/index.html",
+          "kind": "visible/meta stale edition copy",
+          "line": 127,
+          "phrase": "editions of 50",
+          "excerpt": "Some legacy Engrained works were originally designated as editions of 50. Those editions have now been permanently closed early and capped at five numbered works per image. Existing /50 markings remain part of each wor"
+        }
+      ]
+    },
+    "finalDeployment": {
+      "label": "complete effective published artifact",
+      "htmlFiles": 4823,
+      "otherTextFiles": 2410,
+      "findings": [],
+      "exemptions": [
+        {
+          "file": "other/series/index.html",
+          "kind": "visible/meta stale edition copy",
+          "line": 134,
+          "phrase": "editions of 50",
+          "excerpt": "Some legacy Engrained works were originally designated as editions of 50. Those editions have now been permanently closed early and capped at five numbered works per image. Existing /50 markings remain part of each wor"
+        }
+      ]
+    },
+    "unavailable": [],
+    "modifiedStaleCopy": false,
+    "modifiedCanonicalURLs": false
+  },
+  "inheritedBrowserWarningComparison": {
+    "checkedAt": "2026-12-13T23:41:25.661Z",
+    "results": [
+      {
+        "origin": "https://6b1f290654b0670a77824212--k4studios.netlify.app",
+        "route": "/Engrained",
+        "status": 200,
+        "errors": [
+          "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+        ],
+        "functions": []
+      },
+      {
+        "origin": "https://6b1f290654b0670a77824212--k4studios.netlify.app",
+        "route": "/Other/Series",
+        "status": 200,
+        "errors": [],
+        "functions": []
+      },
+      {
+        "origin": "https://6b1f290654b0670a77824212--k4studios.netlify.app",
+        "route": "/Blog/what-is-contemporary-western-art",
+        "status": 200,
+        "errors": [],
+        "functions": []
+      },
+      {
+        "origin": "https://6b1f290654b0670a77824212--k4studios.netlify.app",
+        "route": "/Contemporary-Western-Art",
+        "status": 200,
+        "errors": [],
+        "functions": []
+      },
+      {
+        "origin": "https://6b1f2c8b2e72bd45b0707d9f--k4studios.netlify.app",
+        "route": "/Engrained",
+        "status": 200,
+        "errors": [
+          "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+        ],
+        "functions": []
+      },
+      {
+        "origin": "https://6b1f2c8b2e72bd45b0707d9f--k4studios.netlify.app",
+        "route": "/Other/Series",
+        "status": 200,
+        "errors": [],
+        "functions": []
+      },
+      {
+        "origin": "https://6b1f2c8b2e72bd45b0707d9f--k4studios.netlify.app",
+        "route": "/Blog/what-is-contemporary-western-art",
+        "status": 200,
+        "errors": [],
+        "functions": []
+      },
+      {
+        "origin": "https://6b1f2c8b2e72bd45b0707d9f--k4studios.netlify.app",
+        "route": "/Contemporary-Western-Art",
+        "status": 200,
+        "errors": [],
+        "functions": []
+      }
+    ]
+  },
+  "freshMobileProduction": {
+    "checkedAt": "2026-12-13T23:43:09.604Z",
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "freshMobileContext": true,
+    "pages": 2,
+    "horizontalOverflow": false,
+    "newFaqsOpenWithExactAnswers": true,
+    "publicNetlifyFunctionRequests": []
+  }
+}
