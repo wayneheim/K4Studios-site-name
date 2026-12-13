@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-12-13T23:08:44.426Z",
+  "origin": "https://www.k4studios.com",
+  "passed": true,
+  "amendmentPhraseOccurrences": 1,
+  "approvedCopyPreserved": true,
+  "faqWordForWord": true,
+  "results": [
+    {
+      "route": "/Blog/what-is-contemporary-western-art",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "descriptionsUnchanged": true,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/Contemporary-Western-Art",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "descriptionsUnchanged": true,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/western-storytelling-photography",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "descriptionsUnchanged": true,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/The-Armature-Beneath-the-Legends",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "descriptionsUnchanged": true,
+      "realPhotosDecoded": 3
+    }
+  ],
+  "homepageStatus": 200,
+  "existingSSR": {
+    "route": "/admin/GalleryDataSwapper",
+    "status": 403,
+    "cache": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0"
+  },
+  "browserErrors": [],
+  "publicNetlifyFunctionRequests": []
+}

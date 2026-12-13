@@ -4,6 +4,8 @@ Published Wayne's signed-off Hank packet at **4:34:46 p.m. EST on December 13**,
 
 [Live section](https://www.k4studios.com/Blog/what-is-contemporary-western-art#storytelling-in-contemporary-western-art) · [Deployment](https://app.netlify.com/projects/k4studios/deploys/6b1f0ea1d7461c7a03ac4215)
 
+The packet's later amendment was published at **6:08:20 p.m. EST**, adding “contemporary Western storytelling” once in the contrast paragraph. See the [amendment release and current deployment](storytelling-amendment-release-2026-12-13.md) for verification and the closing serving inventory.
+
 The definition post now carries the approved section verbatim, after its opening definition and before “Can photography be contemporary Western art?” Its stable H2 fragment is `storytelling-in-contemporary-western-art`. The existing canonical One-Image Movie page is `/Other/One-Image-Movie`. The Mountain Outlaw essay is linked; its text is not reproduced.
 
 The new FAQ follows “Does contemporary Western art abandon Western history?” One existing FAQ source supplies visible copy and FAQPage JSON-LD. The visible Updated date and Article dateModified both read December 13, 2026. Title/H1 and every existing meta, Open Graph, Twitter, and JSON-LD description remain unchanged. Each of Contemporary Western Art, Western Storytelling Photography, and Armature contains exactly one body link with the required lowercase anchor and fragment destination.

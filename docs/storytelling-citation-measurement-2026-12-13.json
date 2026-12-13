@@ -23,6 +23,20 @@
     "citationMovement": null,
     "note": "Immediate post-release vantage only; cannot establish post-recrawl citation movement. Baseline is Wayne-provided, not independently remeasured."
   },
+  "amendmentImmediateObservation": {
+    "observedAt": "2026-12-13T23:09:07.962Z",
+    "deploymentId": "6b1f2536262970c1c0294da7",
+    "query": "Storytelling in contemporary Western art",
+    "freshBrowserContext": true,
+    "signedIn": false,
+    "status": 200,
+    "blocked": true,
+    "aiOverviewPresent": false,
+    "postRecrawl": false,
+    "recrawlVerified": false,
+    "citationMovement": null,
+    "note": "After amendment deployment and targeted purge, a fresh signed-out browser again met Google's unusual-traffic challenge. No AI answer was observable; post-recrawl citation measurement remains pending."
+  },
   "postRecrawl": {
     "status": "pending",
     "leadDefinitionCitation": null,
