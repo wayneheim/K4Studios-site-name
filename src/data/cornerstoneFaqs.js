@@ -47,6 +47,7 @@ export const cornerstoneFaqs = {
     { q: 'What is contemporary Western art?', a: 'Contemporary Western art is present-day art that interprets the American West through current visual language, modern mediums, and contemporary authorship while remaining connected to Western subject matter, history, landscape, and myth.' },
     { q: 'Can photography be contemporary Western art?', a: 'Yes. Photography can become contemporary Western art through authorship, creative vision, composition, presentation, and the direction of the artist, beyond simply documenting an experienced moment.' },
     { q: 'Does contemporary Western art abandon Western history?', a: 'No. It can carry the historical subjects, emotional weight, and storytelling structures of the Western tradition into a living medium. Contemporary does not mean rootless.' },
+    { q: 'How does storytelling work in contemporary Western art?', a: "Storytelling in contemporary Western art works through an unresolved moment: a single image implies what happened before the frame and what may happen next, and the viewer steps inside and finishes the story. In Wayne Heim's One-Image Movies, title and short story open the door; the image withholds the outcome." },
     { q: 'What does Wayne Heim mean by re-imagining the West?', a: 'His approach returns to the narrative foundation beneath the legends: the struggles, losses, and forgotten stories of the people who built the West. Those stories give the inherited symbols their context and human weight.' },
   ],
 };

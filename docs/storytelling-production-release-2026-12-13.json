@@ -1,0 +1,30 @@
+{
+  "id": "6b1f0ea1d7461c7a03ac4215",
+  "url": "https://www.k4studios.com",
+  "publishedAt": "2026-12-13T21:34:46.126Z",
+  "previousDeployId": "6b1e05560c92b83ac2bea063",
+  "pages": [
+    "/Blog/what-is-contemporary-western-art",
+    "/Contemporary-Western-Art",
+    "/western-storytelling-photography",
+    "/The-Armature-Beneath-the-Legends"
+  ],
+  "physicalBuildGeneratedHTML": true,
+  "allOtherPublishedPublicFilesPreserved": true,
+  "homepageUnchanged": true,
+  "functions": 29,
+  "existingFunctionNamesRoutesRuntimesAndPoliciesPreserved": true,
+  "newFunctions": 0,
+  "newSchedules": 0,
+  "newNetlifyBrowsingInvocationsPerDay": 0,
+  "newNetlifyTransactionInvocationsPerDay": 0,
+  "newCloudflareInvocationsPerDay": 0,
+  "workersChanged": false,
+  "ssrRoutes": [
+    "/admin/GalleryDataSwapper",
+    "/admin/gallerydataswapper",
+    "/admin/print/certificate/:certificateId",
+    "/admin/print/certificate/:certificateid",
+    "/api/cart/quote"
+  ]
+}

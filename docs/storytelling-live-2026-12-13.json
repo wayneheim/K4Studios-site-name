@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-12-13T21:35:39.976Z",
+  "origin": "https://www.k4studios.com",
+  "passed": true,
+  "results": [
+    {
+      "route": "/Blog/what-is-contemporary-western-art",
+      "status": 200,
+      "passed": true,
+      "realPhotosDecoded": 3,
+      "cache": "public,max-age=3600,must-revalidate"
+    },
+    {
+      "route": "/Contemporary-Western-Art",
+      "status": 200,
+      "passed": true,
+      "realPhotosDecoded": 3,
+      "cache": "public,max-age=3600,must-revalidate"
+    },
+    {
+      "route": "/western-storytelling-photography",
+      "status": 200,
+      "passed": true,
+      "realPhotosDecoded": 3,
+      "cache": "public,max-age=3600,must-revalidate"
+    },
+    {
+      "route": "/The-Armature-Beneath-the-Legends",
+      "status": 200,
+      "passed": true,
+      "realPhotosDecoded": 3,
+      "cache": "public,max-age=3600,must-revalidate"
+    }
+  ],
+  "outboundLinks": [
+    {
+      "url": "https://www.k4studios.com/Other/One-Image-Movie",
+      "status": 200
+    },
+    {
+      "url": "https://www.k4studios.com/The-Armature-Beneath-the-Legends",
+      "status": 200
+    },
+    {
+      "url": "https://www.mtoutlaw.com/the-armature-beneath-the-legends/",
+      "status": 200
+    }
+  ],
+  "homepageStatus": 200,
+  "existingSSR": {
+    "route": "/admin/GalleryDataSwapper",
+    "status": 403,
+    "matchesBaseline": null,
+    "cache": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+    "note": "Existing production perimeter response; does not prove authenticated function execution"
+  },
+  "browserErrors": [],
+  "publicNetlifyFunctionRequests": []
+}

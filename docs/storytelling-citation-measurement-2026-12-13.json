@@ -1,0 +1,34 @@
+{
+  "baseline": {
+    "recordedAt": "2026-12-13",
+    "query": "Storytelling in contemporary Western art",
+    "source": "Wayne-approved Hank packet; Wayne screenshot search dated 2026-12-11",
+    "leadDefinitionCitation": "Altamira Fine Art New West taxonomy",
+    "k4Citations": [
+      "Cinematic In-Between Moments bullet",
+      "third in source rail"
+    ],
+    "independentlyRemeasured": false
+  },
+  "immediateObservation": {
+    "observedAt": "2026-12-13T21:36:01.247Z",
+    "query": "Storytelling in contemporary Western art",
+    "freshBrowserContext": true,
+    "signedIn": false,
+    "status": 200,
+    "blocked": true,
+    "aiOverviewPresent": false,
+    "postRecrawl": false,
+    "recrawlVerified": false,
+    "citationMovement": null,
+    "note": "Immediate post-release vantage only; cannot establish post-recrawl citation movement. Baseline is Wayne-provided, not independently remeasured."
+  },
+  "postRecrawl": {
+    "status": "pending",
+    "leadDefinitionCitation": null,
+    "k4CitationPositions": null,
+    "sourceRailMembership": null,
+    "reason": "Recrawl has not been verified. Fresh signed-out Google browser query met an unusual-traffic challenge; no AI answer was observable.",
+    "protocol": "After recrawl, observe the same query in a fresh signed-out window; record lead definition citation, all K4 positions, and source-rail membership. Confirm surprising movement in a second fresh window. SERP results are a vantage, not ground truth."
+  }
+}

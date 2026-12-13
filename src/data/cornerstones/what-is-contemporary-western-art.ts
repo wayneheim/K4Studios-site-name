@@ -33,7 +33,7 @@ export const structuredData = getStructuredData({
     copyrightNotice: "Copyright Wayne Heim",
     author: { "@type": "Person", name: "Wayne Heim" },
     datePublished: "2026-11-03",
-    dateModified: "2026-11-05",
+    dateModified: "2026-12-13",
     articleSection: "Western Art",
     definedTerm: { name: "Contemporary Western Art", description: pageDescription },
     keywords: ["contemporary Western art", "contemporary Western art definition", "modern Western art", "Western fine art", "Wayne Heim", "painterly photography"],
