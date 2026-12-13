@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-12-13T23:26:29.559Z",
+  "origin": "https://www.k4studios.com",
+  "passed": true,
+  "verbatimSections": 2,
+  "visibleSchemaExactNewFaqs": 3,
+  "exactBodyLinks": 4,
+  "results": [
+    {
+      "route": "/Blog/what-is-contemporary-western-art",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "descriptionsUnchanged": true,
+      "newFaqs": 2,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/western-storytelling-photography",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "descriptionsUnchanged": true,
+      "newFaqs": 1,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/The-Armature-Beneath-the-Legends",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "descriptionsUnchanged": true,
+      "newFaqs": 0,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/Contemporary-Western-Art",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "descriptionsUnchanged": true,
+      "newFaqs": 0,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "descriptionsUnchanged": true,
+      "newFaqs": 0,
+      "realPhotosDecoded": 3
+    }
+  ],
+  "homepageStatus": 200,
+  "existingSSR": {
+    "route": "/admin/GalleryDataSwapper",
+    "status": 403,
+    "cache": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0"
+  },
+  "browserErrors": [],
+  "publicNetlifyFunctionRequests": []
+}

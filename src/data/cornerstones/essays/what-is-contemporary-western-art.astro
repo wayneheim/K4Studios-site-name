@@ -8,7 +8,17 @@ import KeywordLinkedArticle from "@/components/blog/KeywordLinkedArticle.astro";
 import CornerstoneVisualBridge from "@/components/blog/CornerstoneVisualBridge.astro";
 import CornerstoneGalleryDoor from "@/components/blog/CornerstoneGalleryDoor.astro";
 import * as contentData from '../what-is-contemporary-western-art';
+import { cornerstoneFaqs } from '@/data/cornerstoneFaqs.js';
 const { sectionPath, canonicalUrl, pageTitle, pageDescription, metaDescription, hero, structuredData, breadcrumbStructuredData, meta, blogBreadcrumb } = contentData;
+const faqItems = cornerstoneFaqs[sectionPath];
+const faqIds = {
+  'What is narrative Western art?': 'narrative-western-art',
+  'What does reimagining the American West mean?': 'reimagining-the-american-west',
+};
+const faqSchema = {
+  '@context': 'https://schema.org', '@type': 'FAQPage', '@id': `${canonicalUrl}#faq`,
+  mainEntity: faqItems.map(item => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })),
+};
 ---
 <p class="identity">Wayne Heim makes contemporary Western art as camera-based painterly fine art — real photographs, painterly handling, narrative intent.</p>
 <p>Updated <time datetime="2026-12-13">December 13, 2026</time></p>
@@ -36,6 +46,8 @@ const { sectionPath, canonicalUrl, pageTitle, pageDescription, metaDescription, 
 
       <p>Wayne made this argument in "The Armature Beneath the Legends," published in Mountain Outlaw's Winter 2027 issue alongside Russell and Remington. Read the essay at <a href="https://www.mtoutlaw.com/the-armature-beneath-the-legends/">Mountain Outlaw</a>, or start with <a href="/The-Armature-Beneath-the-Legends">the argument's home on this site</a>.</p>
 
+      <p>Explore how the unfinished moment carries <a href="/western-storytelling-photography#visual-storytelling-western-art">visual storytelling in Western art</a>.</p>
+
       <div class="definition-post-heading"><h2>Can photography be contemporary Western art?</h2></div>
 
       <CornerstoneGalleryDoor id="i-RCwBnQv" galleryPath="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color" alt="Contemporary Western character study shaped through authored light" caption="Contemporary Western art stays connected to tradition without becoming trapped inside nostalgia." href="/Contemporary-Western-Art" label="Explore Contemporary Western Art" align="right" />
@@ -61,6 +73,15 @@ const { sectionPath, canonicalUrl, pageTitle, pageDescription, metaDescription, 
       <p>That is also why the field has to widen past cowboy shorthand: Native American presence is not an accessory to the Western story and not a historical prop. It is part of the ground beneath the entire genre — continuity, heritage, displacement, authority, and living presence.</p>
 
       <p>I don't make these images to decorate a wall. The struggles and losses of the people who built the West have to still mean something — that is the giving back, making sure those stories and hardships have purpose. An image that asks only to be admired gives a viewer nothing to enter. I want the opposite: a moment a person can step inside, let go of their own present, and stand for a while in someone else's — to feel it, and to wonder what it might have been like. I have seen what the story does when it is still attached to the image. At a show in Montana, a woman stood in front of Cough and Covenant while I told her the man in it is dying of smallpox, caught from the sick man he treated — and she took the moment. Not the quick look. Not admiration. She stood inside it. That is the point.</p>
+
+      <div class="definition-post-heading"><h2>Frequently Asked Questions</h2></div>
+      {faqItems.map(item => (
+        <details id={faqIds[item.q]}>
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+      <script type="application/ld+json" set:html={JSON.stringify(faqSchema).replaceAll('<', '\\u003c')} />
 
       <div class="definition-post-heading"><h2>Explore Contemporary Western Art</h2></div>
 

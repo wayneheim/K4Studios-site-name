@@ -1,0 +1,39 @@
+{
+  "baseline": {
+    "recordedAt": "2026-12-13",
+    "source": "Wayne-provided Hank packet 2, Definition-outright batch",
+    "independentlyRemeasured": false,
+    "vantageCaveat": "SERP readings are a vantage, not ground truth.",
+    "queries": [
+      { "query": "what is narrative Western art", "k4OrganicPositions": [4], "note": "Wrong-sense generic pages above" },
+      { "query": "visual storytelling Western art", "k4OrganicPositions": [3, 5] },
+      { "query": "Western art that tells a story", "k4OrganicPositions": [2], "note": "Dated Briscoe result above" },
+      { "query": "reimagining the American West", "k4OrganicPositions": [4], "note": "Hyphenated K4 framing" },
+      { "query": "cinematic cowboy art", "k4OrganicPositions": [], "note": "K4 absent in supplied vantage; decor canvas at #1" },
+      { "query": "cinematic Western art", "k4OrganicPositions": [], "note": "K4 absent in supplied vantage; museum show incumbent" }
+    ]
+  },
+  "immediateObservation": {
+    "observedAt": "2026-12-13T23:27:02.102Z",
+    "deploymentId": "6b1f290654b0670a77824212",
+    "query": "what is narrative Western art",
+    "freshBrowserContext": true,
+    "signedIn": false,
+    "status": 200,
+    "blocked": true,
+    "aiOverviewPresent": false,
+    "postRecrawl": false,
+    "recrawlVerified": false,
+    "citationMovement": null,
+    "note": "Google redirected the first query to its unusual-traffic challenge. No result set or AI answer was observable. The other five queries were not reobserved after this challenge. No movement is claimed."
+  },
+  "postRecrawl": {
+    "status": "pending",
+    "recrawlVerified": false,
+    "citationMovement": null,
+    "reason": "Recrawl is unverified, and the fresh signed-out Google vantage was blocked.",
+    "protocol": "After recrawl, reobserve all six exact queries in fresh signed-out windows. Record organic positions and definition/AI citations where present. Confirm surprising movement with a second fresh-window check. SERP readings are a vantage, not ground truth."
+  },
+  "newInstrumentation": false,
+  "newScheduledWork": false
+}
