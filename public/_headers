@@ -28,3 +28,10 @@
   Access-Control-Allow-Methods: GET, HEAD, OPTIONS
   Access-Control-Allow-Headers: Content-Type, Origin, Accept, Range
   Timing-Allow-Origin: *
+
+# New collector guide: physical HTML, one full day, no stale response policy.
+/Blog/how-to-collect-contemporary-western-art
+  Cache-Control: public, max-age=86400, must-revalidate
+
+/Blog/how-to-collect-contemporary-western-art/
+  Cache-Control: public, max-age=86400, must-revalidate

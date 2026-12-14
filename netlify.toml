@@ -925,3 +925,14 @@ force = true
   for = "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-*"
   [headers.values]
     Cache-Control = "public, max-age=86400, must-revalidate"
+
+# New collector guide: physical HTML follows the standing full-day policy.
+[[headers]]
+  for = "/Blog/how-to-collect-contemporary-western-art"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, must-revalidate"
+
+[[headers]]
+  for = "/Blog/how-to-collect-contemporary-western-art/"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, must-revalidate"

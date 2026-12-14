@@ -1,0 +1,166 @@
+{
+  "sourceIsolation": {
+    "trackedSupportFilesCopied": 1494,
+    "dirtySupportFilesInitiallyReadFromHEAD": 22,
+    "authorizedPageOverlays": [
+      "Blog/how-to-collect-contemporary-western-art.astro",
+      "Blog/what-is-contemporary-western-art.astro",
+      "Other/Series/index.astro",
+      "Contemporary-Western-Art/index.astro",
+      "Blog/collecting-fine-art-photography-beginners-guide.astro",
+      "Blog.astro"
+    ],
+    "authorizedEssayOverlay": "src/data/cornerstones/essays/what-is-contemporary-western-art.astro",
+    "unrelatedPendingEditsExcluded": true
+  },
+  "artifact": {
+    "newHTMLFiles": [
+      "blog/how-to-collect-contemporary-western-art/index.html"
+    ],
+    "newCompiledAssets": [
+      "_astro/blog.dmhwpvrf.css",
+      "_astro/what-is-contemporary-western-art.bthjugeu.css",
+      "_astro/landing-header.jwkizjst.js",
+      "_astro/sitenavmenu.bmuldpjq.js",
+      "_astro/sitenav.b_8f0t1p.js",
+      "_astro/chevron-right.btz386iq.js"
+    ],
+    "changedExistingFiles": [
+      "blog/what-is-contemporary-western-art/index.html",
+      "other/series/index.html",
+      "contemporary-western-art/index.html",
+      "blog/collecting-fine-art-photography-beginners-guide/index.html",
+      "blog/index.html",
+      "blog-sitemap.xml",
+      "sitemap-index.xml",
+      "netlify.toml"
+    ],
+    "allOtherPublishedFilesPreserved": true
+  },
+  "servingConfiguration": {
+    "publishedOriginalSHA1Verified": true,
+    "allOriginalRoutingAndOtherSettingsPreserved": true,
+    "allExistingHeaderRulesPreserved": true,
+    "newRules": [
+      {
+        "for": "/Blog/how-to-collect-contemporary-western-art",
+        "values": {
+          "Cache-Control": "public, max-age=86400, must-revalidate"
+        }
+      },
+      {
+        "for": "/Blog/how-to-collect-contemporary-western-art/",
+        "values": {
+          "Cache-Control": "public, max-age=86400, must-revalidate"
+        }
+      }
+    ],
+    "newFunctionOrSSRPatterns": 0,
+    "newSchedules": 0
+  },
+  "previewCache": {
+    "passed": true,
+    "rows": [
+      {
+        "path": "/Blog/how-to-collect-contemporary-western-art",
+        "status": 200,
+        "cache": "public,max-age=86400,must-revalidate"
+      },
+      {
+        "path": "/Blog/how-to-collect-contemporary-western-art/",
+        "status": 200,
+        "cache": "public,max-age=86400,must-revalidate"
+      },
+      {
+        "path": "/Blog/what-is-contemporary-western-art",
+        "status": 200,
+        "cache": "public,max-age=3600,must-revalidate"
+      },
+      {
+        "path": "/Other/Series",
+        "status": 200,
+        "cache": "public,max-age=3600,must-revalidate"
+      },
+      {
+        "path": "/",
+        "status": 200,
+        "cache": "public,max-age=3600,must-revalidate"
+      }
+    ]
+  },
+  "ordinaryPublicCache": {
+    "passed": true,
+    "origin": "https://www.k4studios.com",
+    "rows": [
+      {
+        "path": "/Blog/how-to-collect-contemporary-western-art",
+        "status": 200,
+        "cache": "public,max-age=86400,must-revalidate"
+      },
+      {
+        "path": "/Blog/how-to-collect-contemporary-western-art/",
+        "status": 200,
+        "cache": "public,max-age=86400,must-revalidate"
+      },
+      {
+        "path": "/Blog/what-is-contemporary-western-art",
+        "status": 200,
+        "cache": "public,max-age=3600,must-revalidate"
+      },
+      {
+        "path": "/Other/Series",
+        "status": 200,
+        "cache": "public,max-age=3600,must-revalidate"
+      },
+      {
+        "path": "/",
+        "status": 200,
+        "cache": "public,max-age=3600,must-revalidate"
+      }
+    ]
+  },
+  "freshMobileProduction": {
+    "checkedAt": "2026-12-14T01:50:19.383Z",
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "freshMobileContext": true,
+    "horizontalOverflow": false,
+    "realPhotographDecoded": true,
+    "faqControlsOpened": 3,
+    "browserErrors": [],
+    "publicNetlifyFunctionRequests": []
+  },
+  "newPageDescriptionCopies": {
+    "route": "/Blog/how-to-collect-contemporary-western-art",
+    "status": 200,
+    "cache": "public,max-age=86400,must-revalidate",
+    "passed": true,
+    "copyVerbatim": true,
+    "visibleSchemaExactFaqs": 3,
+    "metadataDescriptions": [
+      {
+        "key": "description",
+        "text": "How to collect contemporary Western art: judge the work, medium, edition structure, and buying route, with K4 Studios disclosed as artist-direct."
+      },
+      {
+        "key": "og:description",
+        "text": "How to collect contemporary Western art: judge the work, medium, edition structure, and buying route, with K4 Studios disclosed as artist-direct."
+      },
+      {
+        "key": "twitter:description",
+        "text": "How to collect contemporary Western art: judge the work, medium, edition structure, and buying route, with K4 Studios disclosed as artist-direct."
+      }
+    ],
+    "pageSchemaDescriptions": [
+      {
+        "type": "WebPage",
+        "text": "How to collect contemporary Western art: judge the work, medium, edition structure, and buying route, with K4 Studios disclosed as artist-direct."
+      },
+      {
+        "type": "BlogPosting",
+        "text": "How to collect contemporary Western art: judge the work, medium, edition structure, and buying route, with K4 Studios disclosed as artist-direct."
+      }
+    ],
+    "realPhotosDecoded": 1
+  }
+}

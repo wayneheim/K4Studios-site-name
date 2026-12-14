@@ -1,0 +1,89 @@
+{
+  "checkedAt": "2026-12-14T01:50:27.439Z",
+  "origin": "https://www.k4studios.com",
+  "passed": true,
+  "verbatimGuide": true,
+  "visibleSchemaExactFaqs": 3,
+  "requiredExactLinks": 8,
+  "reciprocalBeginnerGuideLink": true,
+  "collectorFieldNotesListing": true,
+  "results": [
+    {
+      "route": "/Blog/how-to-collect-contemporary-western-art",
+      "status": 200,
+      "cache": "public,max-age=86400,must-revalidate",
+      "passed": true,
+      "copyVerbatim": true,
+      "visibleSchemaExactFaqs": 3,
+      "metadataDescriptions": [
+        {
+          "key": "description",
+          "text": "How to collect contemporary Western art: judge the work, medium, edition structure, and buying route, with K4 Studios disclosed as artist-direct."
+        },
+        {
+          "key": "og:description",
+          "text": "How to collect contemporary Western art: judge the work, medium, edition structure, and buying route, with K4 Studios disclosed as artist-direct."
+        },
+        {
+          "key": "twitter:description",
+          "text": "How to collect contemporary Western art: judge the work, medium, edition structure, and buying route, with K4 Studios disclosed as artist-direct."
+        }
+      ],
+      "pageSchemaDescriptions": [
+        {
+          "type": "WebPage",
+          "text": "How to collect contemporary Western art: judge the work, medium, edition structure, and buying route, with K4 Studios disclosed as artist-direct."
+        },
+        {
+          "type": "BlogPosting",
+          "text": "How to collect contemporary Western art: judge the work, medium, edition structure, and buying route, with K4 Studios disclosed as artist-direct."
+        }
+      ],
+      "realPhotosDecoded": 1
+    },
+    {
+      "route": "/Blog/what-is-contemporary-western-art",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/Other/Series",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/Contemporary-Western-Art",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/Blog/collecting-fine-art-photography-beginners-guide",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "realPhotosDecoded": 3
+    },
+    {
+      "route": "/Blog",
+      "status": 200,
+      "cache": "public,max-age=3600,must-revalidate",
+      "passed": true,
+      "realPhotosDecoded": 3
+    }
+  ],
+  "homepageStatus": 200,
+  "existingSSR": {
+    "route": "/admin/GalleryDataSwapper",
+    "status": 403,
+    "cache": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0"
+  },
+  "browserErrors": [],
+  "publicNetlifyFunctionRequests": [],
+  "missingCompiledAssets": []
+}

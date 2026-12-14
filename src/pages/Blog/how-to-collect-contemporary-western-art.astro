@@ -1,0 +1,177 @@
+---
+export const prerender = true;
+
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import BlogJsonLd from '@/components/blog/BlogJsonLd.astro';
+import LandingHeader from '@/components/Landing-Header.jsx';
+import SiteFooter from '@/components/Footer.astro';
+import { getStructuredData, getBlogBreadcrumbList, getFAQPageStructuredData } from '@/components/utils/getStructuredData.ts';
+import { getSemanticImageUrl } from '@/utils/imageProxy.js';
+import '@/styles/global.css';
+
+const sectionPath = '/Blog/how-to-collect-contemporary-western-art';
+const canonicalUrl = `https://www.k4studios.com${sectionPath}`;
+const pageTitle = 'How to Collect Contemporary Western Art';
+const pageDescription = 'How to collect contemporary Western art: judge the work, medium, edition structure, and buying route, with K4 Studios disclosed as artist-direct.';
+const publishedDate = '2026-12-13';
+const heroImage = {
+  src: getSemanticImageUrl('i-RCwBnQv', {}, 'l'),
+  absoluteSrc: getSemanticImageUrl('i-RCwBnQv', {}, 'l', { absolute: true }),
+  href: '/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color/i-RCwBnQv',
+  alt: 'Two cowboys on a rocky outcrop under a stormy sky, one mounted on a pinto horse pointing forward and the other standing with a pistol in hand.',
+};
+const opening = `Collecting <a href="/Blog/what-is-contemporary-western-art">contemporary Western art</a> starts with one question: does the piece ask something of you, or does it only decorate the wall it hangs on? Everything else — medium, edition, price, where you buy it — comes after that.`;
+const introduction = `Contemporary Western art is Western art made now, in a present-day medium, about a West that is still being lived in and argued over. That includes painting and bronze, the traditional carriers. It also includes camera-based work, mixed media, and named mediums that did not exist a generation ago. Collecting it well means knowing which of those you are actually buying, and why.`;
+
+const sections = [
+  {
+    heading: 'Start With the Work, Not the Category',
+    id: 'start-with-the-work',
+    paragraphs: [
+      `Most collecting advice starts with categories: originals over prints, painting over photography, established names over new ones. Categories are a shortcut, and shortcuts are how walls end up full of resolved icons — a rider, a sunset, a longhorn — that told you everything they had to say the first time you saw them.`,
+      `A stronger test: stand in front of the piece and ask what it withholds. Narrative Western art — work built around an unresolved moment, a before and an after the image implies but does not show — keeps asking. Decor answers once. Neither is a moral failing; they are different purchases. Know which one you are making.`,
+    ],
+    linkNote: `Read the definition of <a href="/Blog/what-is-contemporary-western-art#narrative-western-art">narrative Western art</a>.`,
+  },
+  {
+    heading: 'Where to Buy Contemporary Western Art',
+    id: 'where-to-buy-contemporary-western-art',
+    paragraphs: [
+      `There are four honest routes, and each buys you something different.`,
+      `<strong>Galleries</strong> buy you curation and context: a roster someone has already argued for, work you can stand in front of, and a room that tells you how the piece behaves at scale. The contemporary Western galleries worth knowing sort by approach more than by town — some lead with the New West and fresh takes on classic motifs, some with traditional representational painting and bronze, some with photography and mixed media as headline mediums, some with named mediums invented by the artist. Walk in knowing which argument a gallery is making, and the roster reads clearly.`,
+      `<strong>Art shows and fairs</strong> buy you comparison at speed: dozens of artists, one weekend, real scale, real surfaces. Western Art Week in Great Falls is the type specimen — buyers already present, work seen in person, grain and scale judged with your own eyes instead of a thumbnail.`,
+      `<strong>Auctions</strong> buy you the secondary market: historical work, estates, and prices set by the room. They reward homework and punish impulse, and they rarely tell you anything about work being made now.`,
+      `<strong>Artist-direct</strong> buys you the source: the edition structure from the person who set it, the story from the person who wrote it, and no intermediary between the question and the answer. This guide is published by K4 Studios, Wayne Heim's own studio, so consider that disclosure made — the criteria below are the ones we would hand any collector, including one buying someone else's work.`,
+    ],
+  },
+  {
+    heading: 'Medium Is a Collecting Decision',
+    id: 'medium-is-a-collecting-decision',
+    paragraphs: [
+      `In contemporary Western art the medium is part of the argument, not just the delivery system. Oil and bronze carry the tradition. Camera-based painterly work carries a real moment, handled the way a painter handles paint. Named mediums — an artist's own process, defined and repeated — carry both.`,
+      `One example, disclosed as ours: <a href="/Engrained#baltic-birch-art">Engrained</a>, Wayne Heim's series printed into hand-selected Baltic birch, where the grain's own growth timeline becomes part of the image's timeline and no two pieces are identical inside the edition. Whether or not that medium is for your wall, the collecting question is the same for any named medium: is the process doing story work, or is it a surface looking for a subject?`,
+    ],
+  },
+  {
+    heading: 'Editions, Explained Plainly',
+    id: 'editions-explained-plainly',
+    paragraphs: [
+      `A <a href="/Other/Series#limited-edition-western-art-prints">limited edition</a> is a promise about scarcity, and the promise is only as good as its structure. Ask four questions of any edition, ours included. How many exist in total, across every size? Does the size hold its own edition, or is one pool stretched across sizes? Is the same image also sold open, which quietly empties the word "limited"? And is the number you are buying assigned and recorded when you buy it, or promised later?`,
+      `At K4 Studios the structure is declared per size — the series is the tier, the size holds the edition — and a piece is never offered open and limited at the same time. Whatever studio or gallery you buy from, a straight answer to those four questions is the difference between an edition and a print run with better marketing.`,
+    ],
+  },
+  {
+    heading: 'Santa Fe, Jackson, Scottsdale — and Everywhere Else',
+    id: 'collecting-geographies',
+    paragraphs: [
+      `Santa Fe contemporary Western art, Jackson Hole Western art, and Scottsdale Western art are real collecting geographies: dense gallery districts, serious rosters, and the pleasure of seeing work at scale in a town built for it. If you are there, go. Stand in front of things.`,
+      `But a gallery district is a route, not a requirement. Contemporary Western art is collected from studios, shows, and screens in every state now, and the criteria travel: unresolved or resolved, medium doing story work or not, edition structure declared or vague. K4 Studios is artist-direct — no Santa Fe, Jackson, or Scottsdale storefront is implied — and the work is made to be judged the same way wherever the wall is.`,
+    ],
+  },
+  {
+    heading: 'A Short Checklist Before You Buy',
+    id: 'collector-checklist',
+    list: [
+      `Does the piece withhold something — a before, an after, a decision still hanging — or does it resolve on first sight?`,
+      `Is the medium part of the story, or only the surface?`,
+      `Is the edition structure declared in total, per size, with no open-edition twin?`,
+      `Do you know which route you are buying through, and what that route does and does not guarantee?`,
+      `Will it still be asking you something in five years?`,
+    ],
+    closing: 'If the answers hold up, the category questions mostly answer themselves.',
+    linkNote: `For a medium-wide companion, read our guide to <a href="/Blog/collecting-fine-art-photography-beginners-guide">collecting fine art photography</a>.`,
+  },
+];
+
+const faqItems = [
+  {
+    q: 'How do you collect contemporary Western art?',
+    a: 'Start with the work, not the category: choose pieces that withhold something — an unresolved moment that keeps asking — over resolved icons that answer once. Then judge the medium, the edition structure, and the route you are buying through: gallery, show, auction, or artist-direct.',
+  },
+  {
+    q: 'Where is the best place to buy contemporary Western art?',
+    a: 'There is no single best place; each route buys something different. Galleries buy curation and scale, shows buy comparison in person, auctions buy the secondary market, and artist-direct buys the source — the edition structure and the story from the artist. The right route depends on which of those you value.',
+  },
+  {
+    q: 'What should you look for in a limited edition Western art print?',
+    a: 'A declared structure: how many exist in total across every size, whether each size holds its own edition, whether the same image is also sold open, and whether your number is assigned and recorded at purchase. A straight answer to all four is the difference between an edition and a print run.',
+  },
+];
+const structuredData = getStructuredData({
+  type: 'BlogPosting',
+  data: {
+    headline: pageTitle, description: pageDescription, url: canonicalUrl,
+    image: [heroImage.absoluteSrc], author: { '@type': 'Person', name: 'Wayne Heim' },
+    datePublished: publishedDate, dateModified: publishedDate,
+    articleSection: 'Collector Field Notes',
+    keywords: ['collecting contemporary Western art', 'how to collect Western art', 'where to buy contemporary Western art', 'Western art editions', 'Collector Field Notes'],
+  },
+  defaults: { copyrightNotice: 'Copyright Wayne Heim', license: 'https://www.k4studios.com/copyright', creditText: 'Wayne Heim', creatorName: 'Wayne Heim', creatorUrl: 'https://www.k4studios.com/' },
+});
+const meta = {
+  canonicalUrl, preserveTitleExact: true,
+  seoDescription: pageDescription, description: pageDescription, completeDescription: pageDescription, story: pageDescription,
+  ogTitle: pageTitle, ogDescription: pageDescription, ogUrl: canonicalUrl, ogType: 'article', ogImage: heroImage.absoluteSrc, ogImageAlt: heroImage.alt,
+  twitterTitle: pageTitle, twitterDescription: pageDescription, twitterUrl: canonicalUrl, twitterImage: heroImage.absoluteSrc, twitterCard: 'summary_large_image',
+};
+const breadcrumbsJSON = getBlogBreadcrumbList({ title: pageTitle, url: canonicalUrl });
+const faqSchema = getFAQPageStructuredData(faqItems, canonicalUrl);
+const blogBreadcrumb = `Other › <a href='/Blog' style='color:inherit;text-decoration:none'>Blog</a> › How to Collect Contemporary Western Art`;
+---
+
+<BaseLayout title={pageTitle} meta={meta} breadcrumbsJSON={breadcrumbsJSON} extraStructuredDataJSON={faqSchema}>
+  <main class="bg-white text-[#2c2c2c] min-h-screen overflow-x-hidden" style="font-family:'Glegoo',serif">
+    <div class="drawer-mode"><LandingHeader client:load breadcrumb={blogBreadcrumb} /></div>
+    <header class="collector-hero">
+      <p class="collector-kicker">Collector Field Notes</p>
+      <h1>{pageTitle}</h1>
+      <p class="collector-date">Published <time datetime={publishedDate}>December 13, 2026</time> · Wayne Heim</p>
+    </header>
+    <BlogJsonLd json={structuredData}>
+      <article class="collector-guide">
+        <div class="collector-article-wrap"><p class="collector-opening" set:html={opening} /></div>
+        <figure class="collector-top-image"><a href={heroImage.href}><img src={heroImage.src} alt={heroImage.alt} loading="eager" /></a></figure>
+        <div class="collector-article-wrap collector-article">
+          <p>{introduction}</p>
+          {sections.map(section => (
+            <section aria-labelledby={section.id}>
+              <h2 id={section.id}>{section.heading}</h2>
+              {section.paragraphs?.map(paragraph => <p set:html={paragraph} />)}
+              {section.list && <ul>{section.list.map(item => <li>{item}</li>)}</ul>}
+              {section.closing && <p>{section.closing}</p>}
+              {section.linkNote && <p class="collector-link-note" set:html={section.linkNote} />}
+            </section>
+          ))}
+          <section aria-labelledby="collector-guide-faq">
+            <h2 id="collector-guide-faq">Frequently Asked Questions</h2>
+            {faqItems.map(item => <details><summary>{item.q}</summary><p>{item.a}</p></details>)}
+          </section>
+        </div>
+      </article>
+    </BlogJsonLd>
+    <SiteFooter previewImages={[]} previewPath="/Galleries" title={pageTitle} label="Explore Galleries" class="pt-12 pb-12" />
+  </main>
+  <style>
+    .collector-hero{max-width:820px;margin:0 auto;padding:3rem 1rem 1.5rem;text-align:center}
+    .collector-kicker{color:#8e7a66;font-size:.76rem;font-weight:600;letter-spacing:.16em;margin:0 0 .75rem;text-transform:uppercase}
+    .collector-hero h1{font-size:clamp(2rem,5vw,3.15rem);font-weight:700;line-height:1.15;margin:0 0 1rem}
+    .collector-date{color:#777;font-size:.84rem;margin:0}
+    .collector-article-wrap{max-width:820px;margin:0 auto;padding:0 1rem}
+    .collector-opening{font-size:1.08rem;line-height:1.72;margin:0 0 1.5rem;color:#5f5b57}
+    .collector-top-image{max-width:900px;margin:0 auto 2rem;padding:0 1rem}
+    .collector-top-image img{border-radius:8px;display:block;height:auto;width:100%}
+    .collector-article{font-size:1.02rem;line-height:1.72}
+    .collector-article p{margin:0 0 1rem}
+    .collector-article h2{clear:both;color:#242424;display:flex;align-items:center;gap:.9rem;font-size:1.45rem;font-weight:700;line-height:1.35;margin:2.35rem 0 .85rem;text-align:left}
+    .collector-article h2::after{content:"";flex:1 1 2rem;height:1px;min-width:2rem;background:linear-gradient(to right,#d8d1c9,transparent)}
+    .collector-article ul{list-style:disc;padding-left:1.4rem;margin:0 0 1rem}
+    .collector-article li{margin-bottom:.55rem}
+    .collector-article a,.collector-opening a{color:#7a1f16;text-decoration:underline;text-underline-offset:.18em}
+    .collector-article a:hover,.collector-opening a:hover{color:#4f130e}
+    .collector-article a:focus-visible,.collector-opening a:focus-visible{outline:2px solid #7a1f16;outline-offset:3px}
+    .collector-article details{padding:.9rem 0;border-bottom:1px solid #e5ded5}
+    .collector-article summary{cursor:pointer;font-weight:600}
+    .collector-article details p{margin:.8rem 0 0}
+    @media(max-width:520px){.collector-hero{padding-top:2rem}.collector-article h2{gap:.65rem}.collector-article h2::after{min-width:1rem}}
+  </style>
+</BaseLayout>

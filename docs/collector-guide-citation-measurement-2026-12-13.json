@@ -1,0 +1,36 @@
+{
+  "baseline": {
+    "recordedAt": "2026-12-13",
+    "source": "Wayne-provided Hank packet 4, Collector guide",
+    "independentlyRemeasured": false,
+    "vantageCaveat": "SERP readings are a vantage, not ground truth.",
+    "queries": [
+      { "query": "how to collect Western art", "k4OrganicPositions": [], "note": "K4 absent in supplied vantage; Cody Old West bronze-led and Austin Gallery painting-led incumbents" },
+      { "query": "where to buy contemporary Western art", "k4OrganicPositions": null, "note": "Weak incumbents in supplied audit: marketplaces and thin lists; no exact K4 position supplied" },
+      { "query": "best contemporary Western art galleries", "k4OrganicPositions": null, "note": "Weak incumbents in supplied audit: marketplaces and thin lists; no exact K4 position supplied" }
+    ]
+  },
+  "immediateObservation": {
+    "observedAt": "2026-12-14T01:52:09.825Z",
+    "deploymentId": "6b1f49f2e745bc586b20a194",
+    "query": "how to collect Western art",
+    "freshBrowserContext": true,
+    "signedIn": false,
+    "status": 200,
+    "blocked": true,
+    "aiOverviewPresent": false,
+    "postRecrawl": false,
+    "recrawlVerified": false,
+    "citationMovement": null,
+    "note": "At 8:52 p.m. EST on December 13, Google redirected the first query to its unusual-traffic challenge. No result set or AI answer was observable. The other two queries were not reobserved after that challenge. No movement is claimed."
+  },
+  "postRecrawl": {
+    "status": "pending",
+    "recrawlVerified": false,
+    "citationMovement": null,
+    "reason": "Recrawl remains unverified and the fresh signed-out Google vantage was blocked.",
+    "protocol": "After recrawl, reobserve all three exact queries in fresh signed-out windows. Record positions and definition/AI citations where present. Confirm surprising movement in a second fresh window. SERP readings are a vantage, not ground truth."
+  },
+  "newInstrumentation": false,
+  "newScheduledWork": false
+}
