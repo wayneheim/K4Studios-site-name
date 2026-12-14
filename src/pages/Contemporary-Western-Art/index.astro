@@ -7,6 +7,10 @@ import { commercialIntentPages } from "@/data/doorway/commercialIntentPages.ts";
 const config = commercialIntentPages.contemporaryWesternArt;
 const pageConfig = {
   ...config,
+  faqItems: [...config.faqItems, {
+    q: 'Is contemporary Western art for sale at K4 Studios?',
+    a: ["Yes. Wayne Heim's contemporary Western art is sold artist-direct at K4 Studios in declared limited editions — the series is the tier, the size holds the edition — with Engrained Baltic birch pieces limited to five plus one artist proof. Prices and edition structure are stated on each piece and on the Editions & Series page."],
+  }],
   copy: {
     ...config.copy,
     conceptBlock1Copy: `${config.copy.conceptBlock1Copy}\n\nThe argument, most recently: '<a href="/The-Armature-Beneath-the-Legends">The Armature Beneath the Legends</a>,' Mountain Outlaw, Winter 2027 →\n\nThis contemporary work belongs to the broader <a href="/Western-Fine-Art">Western fine art collection</a> at K4 Studios. Explore how the held moment creates <a href="/western-storytelling-photography#cinematic-western-art">cinematic Western art</a>. Compare the declared pools for <a href="/Other/Series#limited-edition-western-art-prints">limited edition Western art prints</a>. Read <a href="/Blog/how-to-collect-contemporary-western-art">where to buy contemporary Western art</a> for a guide to the available routes.`,

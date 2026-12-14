@@ -42,6 +42,7 @@ const paragraphStyle = 'margin:0 0 1rem;font-size:1.05rem;line-height:1.75;color
 const birchDefinition = [
   '</p><h2 id="baltic-birch-art" style="margin:1.5rem 0 .9rem;font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.3;font-weight:600;color:#50301f">Baltic Birch Art, Printed Into the Wood</h2>',
   ...birchParagraphs.map(paragraph => `<p style="${paragraphStyle}">${paragraph}</p>`),
+  `<p style="${paragraphStyle}">Read <a href="/Blog/how-to-collect-contemporary-western-art#editions-explained-plainly">how to collect contemporary Western art</a> for an explanation of editions.</p>`,
   `<p style="${paragraphStyle}">Explore the declared pools for <a href="/Other/Series#limited-edition-western-art-prints">limited edition Western art prints</a>.`,
 ].join('');
 const pageStoryBlocks = storyBlocks.map((block, index) => index === 0 ? {

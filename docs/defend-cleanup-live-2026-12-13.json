@@ -1,0 +1,105 @@
+{
+  "checkedAt": "2026-12-14T02:20:32.751Z",
+  "passed": true,
+  "origin": "https://www.k4studios.com",
+  "results": [
+    {
+      "route": "/One-Image-Movie",
+      "status": 200,
+      "exactBodyLinks": 2,
+      "canonical": "https://www.k4studios.com/One-Image-Movie",
+      "cache": "public,max-age=3600,must-revalidate",
+      "xRobotsTag": null,
+      "realPhotographsDecoded": 2,
+      "metadataAndPricesPreserved": true
+    },
+    {
+      "route": "/Narrative-Western-Art",
+      "status": 200,
+      "exactBodyLinks": 1,
+      "canonical": "https://www.k4studios.com/Narrative-Western-Art",
+      "cache": "public,max-age=3600,must-revalidate",
+      "xRobotsTag": null,
+      "realPhotographsDecoded": 2,
+      "metadataAndPricesPreserved": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+      "status": 200,
+      "exactBodyLinks": 1,
+      "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+      "cache": "public,max-age=3600,must-revalidate",
+      "xRobotsTag": null,
+      "realPhotographsDecoded": 2,
+      "metadataAndPricesPreserved": true
+    },
+    {
+      "route": "/Engrained",
+      "status": 200,
+      "exactBodyLinks": 1,
+      "canonical": "https://www.k4studios.com/Engrained",
+      "cache": "public,max-age=3600,must-revalidate",
+      "xRobotsTag": null,
+      "realPhotographsDecoded": 2,
+      "metadataAndPricesPreserved": true
+    },
+    {
+      "route": "/Blog/how-to-collect-contemporary-western-art",
+      "status": 200,
+      "exactBodyLinks": 1,
+      "canonical": "https://www.k4studios.com/Blog/how-to-collect-contemporary-western-art",
+      "cache": "public,max-age=86400,must-revalidate",
+      "xRobotsTag": null,
+      "realPhotographsDecoded": 2,
+      "metadataAndPricesPreserved": true
+    },
+    {
+      "route": "/Contemporary-Western-Art",
+      "status": 200,
+      "exactBodyLinks": 0,
+      "canonical": "https://www.k4studios.com/Contemporary-Western-Art",
+      "cache": "public,max-age=3600,must-revalidate",
+      "xRobotsTag": null,
+      "realPhotographsDecoded": 2,
+      "metadataAndPricesPreserved": true
+    }
+  ],
+  "smoke": {
+    "homepage": 200,
+    "ssrRoute": "/admin/GalleryDataSwapper",
+    "ssrStatus": 403,
+    "ssrCache": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0"
+  },
+  "browserErrors": [
+    {
+      "route": "/One-Image-Movie",
+      "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    },
+    {
+      "route": "/Narrative-Western-Art",
+      "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    },
+    {
+      "route": "/Engrained",
+      "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    }
+  ],
+  "baselineBrowserErrors": [
+    {
+      "route": "/One-Image-Movie",
+      "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    },
+    {
+      "route": "/Narrative-Western-Art",
+      "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    },
+    {
+      "route": "/Engrained",
+      "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    }
+  ],
+  "introducedBrowserErrors": [],
+  "publicFunctionRequests": [],
+  "missingAssets": [],
+  "allSixDestinationsResolved": true
+}

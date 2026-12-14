@@ -1,0 +1,169 @@
+{
+  "baseline": {
+    "source": "Wayne-provided Hank packet 5",
+    "recordedAt": "2026-12-13",
+    "independentlyRemeasured": false,
+    "oneImageMovieSweepPosition": 5,
+    "previewDuplicates": "Reported ranking with stale Engrained edition copy; original URLs not supplied",
+    "vantageCaveat": "SERP = vantage, not ground truth."
+  },
+  "previousPacketBaselines": [
+    {
+      "packet": "storytelling",
+      "record": "./storytelling-citation-measurement-2026-12-13.json",
+      "baseline": {
+        "recordedAt": "2026-12-13",
+        "query": "Storytelling in contemporary Western art",
+        "source": "Wayne-approved Hank packet; Wayne screenshot search dated 2026-12-11",
+        "leadDefinitionCitation": "Altamira Fine Art New West taxonomy",
+        "k4Citations": [
+          "Cinematic In-Between Moments bullet",
+          "third in source rail"
+        ],
+        "independentlyRemeasured": false
+      }
+    },
+    {
+      "packet": "definition-outright",
+      "record": "./definition-outright-citation-measurement-2026-12-13.json",
+      "baseline": {
+        "recordedAt": "2026-12-13",
+        "source": "Wayne-provided Hank packet 2, Definition-outright batch",
+        "independentlyRemeasured": false,
+        "vantageCaveat": "SERP readings are a vantage, not ground truth.",
+        "queries": [
+          {
+            "query": "what is narrative Western art",
+            "k4OrganicPositions": [
+              4
+            ],
+            "note": "Wrong-sense generic pages above"
+          },
+          {
+            "query": "visual storytelling Western art",
+            "k4OrganicPositions": [
+              3,
+              5
+            ]
+          },
+          {
+            "query": "Western art that tells a story",
+            "k4OrganicPositions": [
+              2
+            ],
+            "note": "Dated Briscoe result above"
+          },
+          {
+            "query": "reimagining the American West",
+            "k4OrganicPositions": [
+              4
+            ],
+            "note": "Hyphenated K4 framing"
+          },
+          {
+            "query": "cinematic cowboy art",
+            "k4OrganicPositions": [],
+            "note": "K4 absent in supplied vantage; decor canvas at #1"
+          },
+          {
+            "query": "cinematic Western art",
+            "k4OrganicPositions": [],
+            "note": "K4 absent in supplied vantage; museum show incumbent"
+          }
+        ]
+      }
+    },
+    {
+      "packet": "medium-collector",
+      "record": "./medium-collector-citation-measurement-2026-12-13.json",
+      "baseline": {
+        "recordedAt": "2026-12-13",
+        "source": "Wayne-provided Hank packet 3, Medium & collector definitions",
+        "independentlyRemeasured": false,
+        "vantageCaveat": "SERP readings are a vantage, not ground truth.",
+        "queries": [
+          {
+            "query": "Baltic birch art",
+            "k4OrganicPositions": null,
+            "note": "Weak incumbents; packet supplies no exact K4 positions"
+          },
+          {
+            "query": "limited edition Western art prints",
+            "k4OrganicPositions": null,
+            "note": "Marketplace-led; packet supplies no exact K4 positions"
+          },
+          {
+            "query": "photo-based Western art",
+            "k4PositionRange": [
+              1,
+              4
+            ],
+            "note": "K4 #1–4 in supplied vantage; defend and define"
+          }
+        ]
+      }
+    },
+    {
+      "packet": "collector-guide",
+      "record": "./collector-guide-citation-measurement-2026-12-13.json",
+      "baseline": {
+        "recordedAt": "2026-12-13",
+        "source": "Wayne-provided Hank packet 4, Collector guide",
+        "independentlyRemeasured": false,
+        "vantageCaveat": "SERP readings are a vantage, not ground truth.",
+        "queries": [
+          {
+            "query": "how to collect Western art",
+            "k4OrganicPositions": [],
+            "note": "K4 absent in supplied vantage; Cody Old West bronze-led and Austin Gallery painting-led incumbents"
+          },
+          {
+            "query": "where to buy contemporary Western art",
+            "k4OrganicPositions": null,
+            "note": "Weak incumbents in supplied audit: marketplaces and thin lists; no exact K4 position supplied"
+          },
+          {
+            "query": "best contemporary Western art galleries",
+            "k4OrganicPositions": null,
+            "note": "Weak incumbents in supplied audit: marketplaces and thin lists; no exact K4 position supplied"
+          }
+        ]
+      }
+    }
+  ],
+  "immediateObservation": {
+    "observedAt": "2026-12-14T02:20:50.283Z",
+    "query": "One-Image Movie",
+    "freshBrowserContext": true,
+    "signedIn": false,
+    "status": 200,
+    "blocked": true,
+    "aiOverviewPresent": false,
+    "postRecrawl": false,
+    "recrawlVerified": false,
+    "sweepOrder": null,
+    "previewDuplicatePresence": null,
+    "citationMovement": null,
+    "note": "Immediate post-release vantage only. No result order or citation movement inferred before verified recrawl."
+  },
+  "secondarySearchTool": {
+    "queries": [
+      "site:netlify.app \"Engrained\" \"50\" \"k4studios\"",
+      "\"One-Image Movie\" Wayne Heim"
+    ],
+    "productionPageSurfaced": "https://www.k4studios.com/one-image-movie",
+    "stalePreviewURLIdentified": false,
+    "googleSweepRankInferred": false,
+    "postRecrawlMovementInferred": false
+  },
+  "postRecrawl": {
+    "status": "pending",
+    "recrawlVerified": false,
+    "sweepOrder": null,
+    "previewDuplicatePresence": null,
+    "aiCitationMovement": null,
+    "protocol": "After verified recrawl, use fresh signed-out windows for the One-Image Movie sweep, preview-duplicate checks, and packet 1–4 query/citation observations. Confirm surprising movement in a second fresh window. No movement is inferred from the blocked immediate query."
+  },
+  "newScheduledWork": false,
+  "newInstrumentation": false
+}

@@ -1,0 +1,1009 @@
+{
+  "initial": {
+    "baseline": "6b1f49f2e745bc586b20a194",
+    "links": [
+      {
+        "route": "/One-Image-Movie",
+        "href": "/Blog/what-is-contemporary-western-art#storytelling-in-contemporary-western-art",
+        "anchor": "storytelling in contemporary Western art",
+        "alreadyLive": 0
+      },
+      {
+        "route": "/One-Image-Movie",
+        "href": "/western-storytelling-photography#cinematic-western-art",
+        "anchor": "cinematic Western art",
+        "alreadyLive": 0
+      },
+      {
+        "route": "/Narrative-Western-Art",
+        "href": "/Blog/what-is-contemporary-western-art#narrative-western-art",
+        "anchor": "narrative Western art",
+        "alreadyLive": 0
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "href": "/western-storytelling-photography#visual-storytelling-western-art",
+        "anchor": "visual storytelling in Western art",
+        "alreadyLive": 0
+      },
+      {
+        "route": "/Engrained",
+        "href": "/Blog/how-to-collect-contemporary-western-art#editions-explained-plainly",
+        "anchor": "how to collect contemporary Western art",
+        "alreadyLive": 0
+      },
+      {
+        "route": "/Blog/how-to-collect-contemporary-western-art",
+        "href": "/One-Image-Movie",
+        "anchor": "One-Image Movie",
+        "alreadyLive": 0
+      }
+    ],
+    "surfaces": [
+      {
+        "kind": "production",
+        "url": "https://www.k4studios.com",
+        "route": "/One-Image-Movie",
+        "status": 200,
+        "xRobotsTag": null,
+        "canonical": [
+          "https://www.k4studios.com/One-Image-Movie"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": false
+      },
+      {
+        "kind": "production",
+        "url": "https://www.k4studios.com",
+        "route": "/Narrative-Western-Art",
+        "status": 200,
+        "xRobotsTag": null,
+        "canonical": [
+          "https://www.k4studios.com/Narrative-Western-Art"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": false
+      },
+      {
+        "kind": "production",
+        "url": "https://www.k4studios.com",
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "status": 200,
+        "xRobotsTag": null,
+        "canonical": [
+          "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": false
+      },
+      {
+        "kind": "production",
+        "url": "https://www.k4studios.com",
+        "route": "/Engrained",
+        "status": 200,
+        "xRobotsTag": null,
+        "canonical": [
+          "https://www.k4studios.com/Engrained"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "production",
+        "url": "https://www.k4studios.com",
+        "route": "/Blog/how-to-collect-contemporary-western-art",
+        "status": 200,
+        "xRobotsTag": null,
+        "canonical": [
+          "https://www.k4studios.com/Blog/how-to-collect-contemporary-western-art"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": false
+      },
+      {
+        "kind": "production",
+        "url": "https://www.k4studios.com",
+        "route": "/Contemporary-Western-Art",
+        "status": 200,
+        "xRobotsTag": null,
+        "canonical": [
+          "https://www.k4studios.com/Contemporary-Western-Art"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "current-deploy",
+        "url": "https://6b1f49f2e745bc586b20a194--k4studios.netlify.app",
+        "route": "/Engrained",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Engrained"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "current-deploy",
+        "url": "https://6b1f49f2e745bc586b20a194--k4studios.netlify.app",
+        "route": "/Western-Cowboy-Photography",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Western-Cowboy-Photography"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "current-deploy",
+        "url": "https://6b1f49f2e745bc586b20a194--k4studios.netlify.app",
+        "route": "/Contemporary-Western-Art",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Contemporary-Western-Art"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "historical-deploy",
+        "url": "https://6b1f48e84548b258c7e64a13--k4studios.netlify.app",
+        "route": "/Engrained",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Engrained"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "historical-deploy",
+        "url": "https://6b1f48e84548b258c7e64a13--k4studios.netlify.app",
+        "route": "/Western-Cowboy-Photography",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Western-Cowboy-Photography"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "historical-deploy",
+        "url": "https://6b1f48e84548b258c7e64a13--k4studios.netlify.app",
+        "route": "/Contemporary-Western-Art",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Contemporary-Western-Art"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "historical-deploy",
+        "url": "https://6b1f2c8b2e72bd45b0707d9f--k4studios.netlify.app",
+        "route": "/Engrained",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Engrained"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "historical-deploy",
+        "url": "https://6b1f2c8b2e72bd45b0707d9f--k4studios.netlify.app",
+        "route": "/Western-Cowboy-Photography",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Western-Cowboy-Photography"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "historical-deploy",
+        "url": "https://6b1f2c8b2e72bd45b0707d9f--k4studios.netlify.app",
+        "route": "/Contemporary-Western-Art",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Contemporary-Western-Art"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "historical-deploy",
+        "url": "https://6b1ca98e00f4841780893396--k4studios.netlify.app",
+        "route": "/Engrained",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Engrained"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "historical-deploy",
+        "url": "https://6b1ca98e00f4841780893396--k4studios.netlify.app",
+        "route": "/Western-Cowboy-Photography",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Western-Cowboy-Photography"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "historical-deploy",
+        "url": "https://6b1ca98e00f4841780893396--k4studios.netlify.app",
+        "route": "/Contemporary-Western-Art",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Contemporary-Western-Art"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "historical-deploy",
+        "url": "https://6b1afe3ffd4aa9601d81d693--k4studios.netlify.app",
+        "route": "/Engrained",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Engrained"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "historical-deploy",
+        "url": "https://6b1afe3ffd4aa9601d81d693--k4studios.netlify.app",
+        "route": "/Western-Cowboy-Photography",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Western-Cowboy-Photography"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      },
+      {
+        "kind": "historical-deploy",
+        "url": "https://6b1afe3ffd4aa9601d81d693--k4studios.netlify.app",
+        "route": "/Contemporary-Western-Art",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Contemporary-Western-Art"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "current50": false,
+        "fivePlusProof": true
+      }
+    ],
+    "sitemap": [
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/Contemporary-Western-Art",
+        "lastmod": "2026-12-11T21:00:08-05:00",
+        "changefreq": "monthly",
+        "priority": 0.8
+      },
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/Engrained",
+        "lastmod": "2026-12-13T02:28:04.455Z",
+        "changefreq": "monthly",
+        "priority": 0.8
+      },
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "lastmod": "2026-12-11T21:00:08-05:00",
+        "changefreq": "monthly",
+        "priority": 0.8
+      },
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/Narrative-Western-Art",
+        "lastmod": "2026-12-11T21:00:08-05:00",
+        "changefreq": "monthly",
+        "priority": 0.8
+      },
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/One-Image-Movie",
+        "lastmod": "2026-12-11T21:00:08-05:00",
+        "changefreq": "monthly",
+        "priority": 0.8
+      },
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/Other/Series",
+        "lastmod": "2026-12-01T11:07:42-05:00",
+        "changefreq": "monthly",
+        "priority": 0.6
+      },
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/western-storytelling-photography",
+        "lastmod": "2026-12-11T21:00:08-05:00",
+        "changefreq": "monthly",
+        "priority": 0.8
+      },
+      {
+        "file": "/blog-sitemap.xml",
+        "loc": "https://www.k4studios.com/Blog/collecting-fine-art-photography-beginners-guide",
+        "lastmod": "2026-12-08T11:54:09-05:00",
+        "changefreq": "monthly",
+        "priority": 0.7
+      },
+      {
+        "file": "/blog-sitemap.xml",
+        "loc": "https://www.k4studios.com/Blog/what-is-contemporary-western-art",
+        "lastmod": "2026-12-08T11:54:09-05:00",
+        "changefreq": "monthly",
+        "priority": 0.9
+      },
+      {
+        "file": "/blog-sitemap.xml",
+        "loc": "https://www.k4studios.com/Blog/how-to-collect-contemporary-western-art",
+        "lastmod": "2026-12-13",
+        "changefreq": "monthly",
+        "priority": 0.7
+      }
+    ]
+  },
+  "previewIndexing": {
+    "checkedAt": "2026-12-14T02:16:58.873Z",
+    "historyEntries": 100,
+    "previewSurfaces": [
+      {
+        "url": "https://k4studios.netlify.app",
+        "kind": "site-alias",
+        "route": "/Engrained",
+        "status": 200,
+        "xRobotsTag": null,
+        "canonical": [
+          "https://www.k4studios.com/Engrained"
+        ],
+        "current50": []
+      },
+      {
+        "url": "https://k4studios.netlify.app",
+        "kind": "site-alias",
+        "route": "/Western-Cowboy-Photography",
+        "status": 200,
+        "xRobotsTag": null,
+        "canonical": [
+          "https://www.k4studios.com/Western-Cowboy-Photography"
+        ],
+        "current50": []
+      },
+      {
+        "url": "https://k4studios.netlify.app",
+        "kind": "site-alias",
+        "route": "/Other/Series",
+        "status": 200,
+        "xRobotsTag": null,
+        "canonical": [
+          "https://www.k4studios.com/Other/Series"
+        ],
+        "current50": [
+          "it becomes part of it.Some legacy Engrained works were originally designated as editions of 50. Those editions have now been permanently closed early and capped at five numbered works per image. Existing /50 markings remain part of ea"
+        ]
+      },
+      {
+        "url": "https://6b0d19e4b36a46869ae6a181--k4studios.netlify.app",
+        "kind": "production",
+        "createdAt": "2026-11-30T06:38:28.967Z",
+        "branch": "main",
+        "route": "/Engrained",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Engrained"
+        ],
+        "current50": []
+      },
+      {
+        "url": "https://6b0d19e4b36a46869ae6a181--k4studios.netlify.app",
+        "kind": "production",
+        "createdAt": "2026-11-30T06:38:28.967Z",
+        "branch": "main",
+        "route": "/Western-Cowboy-Photography",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Western-Cowboy-Photography"
+        ],
+        "current50": []
+      },
+      {
+        "url": "https://6b0d19e4b36a46869ae6a181--k4studios.netlify.app",
+        "kind": "production",
+        "createdAt": "2026-11-30T06:38:28.967Z",
+        "branch": "main",
+        "route": "/Other/Series",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Other/Series"
+        ],
+        "current50": [
+          "it becomes part of it.Some legacy Engrained works were originally designated as editions of 50. Those editions have now been permanently closed early and capped at five numbered works per image. Existing /50 markings remain part of ea"
+        ]
+      },
+      {
+        "url": "https://6b1703cda443535259bfe374--k4studios.netlify.app",
+        "kind": "deploy-preview",
+        "createdAt": "2026-12-07T19:06:53.933Z",
+        "branch": "main",
+        "route": "/Engrained",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Engrained"
+        ],
+        "current50": []
+      },
+      {
+        "url": "https://6b1703cda443535259bfe374--k4studios.netlify.app",
+        "kind": "deploy-preview",
+        "createdAt": "2026-12-07T19:06:53.933Z",
+        "branch": "main",
+        "route": "/Western-Cowboy-Photography",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Western-Cowboy-Photography"
+        ],
+        "current50": []
+      },
+      {
+        "url": "https://6b1703cda443535259bfe374--k4studios.netlify.app",
+        "kind": "deploy-preview",
+        "createdAt": "2026-12-07T19:06:53.933Z",
+        "branch": "main",
+        "route": "/Other/Series",
+        "status": 200,
+        "xRobotsTag": "noindex",
+        "canonical": [
+          "https://www.k4studios.com/Other/Series"
+        ],
+        "current50": [
+          "it becomes part of it.Some legacy Engrained works were originally designated as editions of 50. Those editions have now been permanently closed early and capped at five numbered works per image. Existing /50 markings remain part of ea"
+        ]
+      }
+    ],
+    "production": [
+      {
+        "route": "/Engrained",
+        "status": 200,
+        "editionMentions": [
+          "cal grit to the speed, danger, and frontier energy. An ultra-limited edition of five, plus one artist proof, each piece unique.\",\"inLanguage\":\"en\",\"encodingFormat\":\"image/jpeg\",\"license\":\"https://www.k4studios.com/copyright\",\"creditText\":\"Wayne Heim\",\"copyrightNotice",
+          "manence suited to museum-quality WWII storytelling. An ultra-limited edition of five, plus one artist proof, each piece unique.\",\"inLanguage\":\"en\",\"encodingFormat\":\"image/jpeg\",\"license\":\"https://www.k4studios.com/copyright\",\"creditText\":\"Wayne Heim\",\"copyrightNotice",
+          " reinforce the image's weathered emotional surface. An ultra-limited edition of five, plus one artist proof, each piece unique.\",\"inLanguage\":\"en\",\"encodingFormat\":\"image/jpeg\",\"license\":\"https://www.k4studios.com/copyright\",\"creditText\":\"Wayne Heim\",\"copyrightNotice",
+          "ourning, faith, and endurance a tactile permanence. An ultra-limited edition of five, plus one artist proof, each piece unique.\",\"inLanguage\":\"en\",\"encodingFormat\":\"image/jpeg\",\"license\":\"https://www.k4studios.com/copyright\",\"creditText\":\"Wayne Heim\",\"copyrightNotice",
+          "ion the physical depth of photographic art on wood. An ultra-limited edition of five, plus one artist proof, each piece unique.\",\"inLanguage\":\"en\",\"encodingFormat\":\"image/jpeg\",\"license\":\"https://www.k4studios.com/copyright\",\"creditText\":\"Wayne Heim\",\"copyrightNotice",
+          "olor with natural grain and quiet rustic restraint. An ultra-limited edition of five, plus one artist proof, each piece unique.\",\"inLanguage\":\"en\",\"encodingFormat\":\"image/jpeg\",\"license\":\"https://www.k4studios.com/copyright\",\"creditText\":\"Wayne Heim\",\"copyrightNotice",
+          "re, endurance, and the land's permission to remain. An ultra-limited edition of five, plus one artist proof, each piece unique.\",\"inLanguage\":\"en\",\"encodingFormat\":\"image/jpeg\",\"license\":\"https://www.k4studios.com/copyright\",\"creditText\":\"Wayne Heim\",\"copyrightNotice",
+          "rengthening the sacred-rustic tension of the scene. An ultra-limited edition of five, plus one artist proof, each piece unique.\",\"inLanguage\":\"en\",\"encodingFormat\":\"image/jpeg\",\"license\":\"https://www.k4studios.com/copyright\",\"creditText\":\"Wayne Heim\",\"copyrightNotice",
+          "tical even inside the same edition. Each Engrained work is a limited edition of five, plus one artist proof, signed and numbered.Explore the declared pools for limited edition Western art prints. Why the material changes the story Many Western images gain force when they stop feeling sli"
+        ],
+        "xRobotsTag": null
+      },
+      {
+        "route": "/Other/Series",
+        "status": 200,
+        "editionMentions": [
+          "1 Artist Proof outside the numbered edition. Legacy works originally designated /50 have been permanently closed early; their original markings remain part of the documented edition history.\"}},{\"@type\":\"Question\",\"name\":\"How do images evolve ",
+          "it becomes part of it.Some legacy Engrained works were originally designated as editions of 50. Those editions have now been permanently closed early and capped at five numbered works per image. Existing /50 markings remain part of each work's documented"
+        ],
+        "xRobotsTag": null
+      },
+      {
+        "route": "/Other/K4-Select-Series/Engrained",
+        "status": 200,
+        "editionMentions": [],
+        "xRobotsTag": null
+      },
+      {
+        "route": "/Western-Cowboy-Photography",
+        "status": 200,
+        "editionMentions": [
+          "mited editions, with selected pieces in Engrained™, an Ultra-limited Edition of five plus one artist proof on natural wood. Image pages carry sizing and pricing; for lodge, hospitality, or multi-piece projects, contact the studio.\"}}]}]}@font-face {font-family:'Gleg",
+          "rt prints. Select works are offered in Engrained™ — an Ultra-limited Edition of five plus one artist proof, printed directly onto natural Baltic Birch so the wood's grain and texture become part of the story being told. Format, size, and edition details are on each ",
+          "mited editions, with selected pieces in Engrained™, an Ultra-limited Edition of five plus one artist proof on natural wood. Image pages carry sizing and pricing; for lodge, hospitality, or multi-piece projects, contact the studio. \"History, lives, and hidden moments"
+        ],
+        "xRobotsTag": null
+      }
+    ],
+    "configurationChanges": 0,
+    "legacy50RecordPreserved": true,
+    "scope": "Sampled current, historical deploy hosts and site alias; immutable historical deploys are not rewritten."
+  },
+  "final": {
+    "checkedAt": "2026-12-14T02:21:23.603Z",
+    "publishedId": "6b1f5160b484c271deb9179a",
+    "physicalFiles": 7431,
+    "onlyChangedFiles": [
+      "one-image-movie/index.html",
+      "narrative-western-art/index.html",
+      "galleries/painterly-fine-art-photography/facing-history/wild-west/western-narratives/index.html",
+      "engrained/index.html",
+      "blog/how-to-collect-contemporary-western-art/index.html",
+      "contemporary-western-art/index.html"
+    ],
+    "addedFiles": 0,
+    "configurationUnchanged": true,
+    "sitemapFilesUnchanged": true,
+    "slashURLs": [
+      {
+        "url": "https://www.k4studios.com/One-Image-Movie/",
+        "status": 200,
+        "cache": "public,max-age=3600,must-revalidate",
+        "productionIndexable": true
+      },
+      {
+        "url": "https://www.k4studios.com/Narrative-Western-Art/",
+        "status": 200,
+        "cache": "public,max-age=3600,must-revalidate",
+        "productionIndexable": true
+      },
+      {
+        "url": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/",
+        "status": 200,
+        "cache": "public,max-age=3600,must-revalidate",
+        "productionIndexable": true
+      },
+      {
+        "url": "https://www.k4studios.com/Engrained/",
+        "status": 200,
+        "cache": "public,max-age=3600,must-revalidate",
+        "productionIndexable": true
+      },
+      {
+        "url": "https://www.k4studios.com/Blog/how-to-collect-contemporary-western-art/",
+        "status": 200,
+        "cache": "public,max-age=86400,must-revalidate",
+        "productionIndexable": true
+      },
+      {
+        "url": "https://www.k4studios.com/Contemporary-Western-Art/",
+        "status": 200,
+        "cache": "public,max-age=3600,must-revalidate",
+        "productionIndexable": true
+      }
+    ],
+    "sitemap": [
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/Contemporary-Western-Art",
+        "lastmod": "2026-12-11T21:00:08-05:00",
+        "changefreq": "monthly",
+        "priority": 0.8
+      },
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/Engrained",
+        "lastmod": "2026-12-13T02:28:04.455Z",
+        "changefreq": "monthly",
+        "priority": 0.8
+      },
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "lastmod": "2026-12-11T21:00:08-05:00",
+        "changefreq": "monthly",
+        "priority": 0.8
+      },
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/Narrative-Western-Art",
+        "lastmod": "2026-12-11T21:00:08-05:00",
+        "changefreq": "monthly",
+        "priority": 0.8
+      },
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/One-Image-Movie",
+        "lastmod": "2026-12-11T21:00:08-05:00",
+        "changefreq": "monthly",
+        "priority": 0.8
+      },
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/Other/Series",
+        "lastmod": "2026-12-01T11:07:42-05:00",
+        "changefreq": "monthly",
+        "priority": 0.6
+      },
+      {
+        "file": "/sitemap.xml",
+        "loc": "https://www.k4studios.com/western-storytelling-photography",
+        "lastmod": "2026-12-11T21:00:08-05:00",
+        "changefreq": "monthly",
+        "priority": 0.8
+      },
+      {
+        "file": "/blog-sitemap.xml",
+        "loc": "https://www.k4studios.com/Blog/collecting-fine-art-photography-beginners-guide",
+        "lastmod": "2026-12-08T11:54:09-05:00",
+        "changefreq": "monthly",
+        "priority": 0.7
+      },
+      {
+        "file": "/blog-sitemap.xml",
+        "loc": "https://www.k4studios.com/Blog/what-is-contemporary-western-art",
+        "lastmod": "2026-12-08T11:54:09-05:00",
+        "changefreq": "monthly",
+        "priority": 0.9
+      },
+      {
+        "file": "/blog-sitemap.xml",
+        "loc": "https://www.k4studios.com/Blog/how-to-collect-contemporary-western-art",
+        "lastmod": "2026-12-13",
+        "changefreq": "monthly",
+        "priority": 0.7
+      }
+    ],
+    "collectorGuideIncluded": true,
+    "allPacketPagesFreshLastmod": false,
+    "sitemapAction": "Report only; preserved existing dates and structure as requested."
+  },
+  "fragments": [
+    {
+      "route": "/One-Image-Movie",
+      "patches": 1,
+      "allBytesOutsideApprovedFragmentsPreserved": true
+    },
+    {
+      "route": "/Narrative-Western-Art",
+      "patches": 1,
+      "allBytesOutsideApprovedFragmentsPreserved": true
+    },
+    {
+      "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+      "patches": 1,
+      "allBytesOutsideApprovedFragmentsPreserved": true
+    },
+    {
+      "route": "/Engrained",
+      "patches": 1,
+      "allBytesOutsideApprovedFragmentsPreserved": true
+    },
+    {
+      "route": "/Blog/how-to-collect-contemporary-western-art",
+      "patches": 2,
+      "allBytesOutsideApprovedFragmentsPreserved": true
+    },
+    {
+      "route": "/Contemporary-Western-Art",
+      "patches": 2,
+      "allBytesOutsideApprovedFragmentsPreserved": true
+    }
+  ],
+  "local": {
+    "checkedAt": "2026-12-14T02:19:10.644Z",
+    "passed": true,
+    "origin": null,
+    "results": [
+      {
+        "route": "/One-Image-Movie",
+        "status": 200,
+        "exactBodyLinks": 2,
+        "canonical": "https://www.k4studios.com/One-Image-Movie",
+        "cache": null,
+        "xRobotsTag": null,
+        "realPhotographsDecoded": 0,
+        "metadataAndPricesPreserved": true
+      },
+      {
+        "route": "/Narrative-Western-Art",
+        "status": 200,
+        "exactBodyLinks": 1,
+        "canonical": "https://www.k4studios.com/Narrative-Western-Art",
+        "cache": null,
+        "xRobotsTag": null,
+        "realPhotographsDecoded": 0,
+        "metadataAndPricesPreserved": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "status": 200,
+        "exactBodyLinks": 1,
+        "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "cache": null,
+        "xRobotsTag": null,
+        "realPhotographsDecoded": 0,
+        "metadataAndPricesPreserved": true
+      },
+      {
+        "route": "/Engrained",
+        "status": 200,
+        "exactBodyLinks": 1,
+        "canonical": "https://www.k4studios.com/Engrained",
+        "cache": null,
+        "xRobotsTag": null,
+        "realPhotographsDecoded": 0,
+        "metadataAndPricesPreserved": true
+      },
+      {
+        "route": "/Blog/how-to-collect-contemporary-western-art",
+        "status": 200,
+        "exactBodyLinks": 1,
+        "canonical": "https://www.k4studios.com/Blog/how-to-collect-contemporary-western-art",
+        "cache": null,
+        "xRobotsTag": null,
+        "realPhotographsDecoded": 0,
+        "metadataAndPricesPreserved": true
+      },
+      {
+        "route": "/Contemporary-Western-Art",
+        "status": 200,
+        "exactBodyLinks": 0,
+        "canonical": "https://www.k4studios.com/Contemporary-Western-Art",
+        "cache": null,
+        "xRobotsTag": null,
+        "realPhotographsDecoded": 0,
+        "metadataAndPricesPreserved": true
+      }
+    ],
+    "smoke": null,
+    "browserErrors": [],
+    "baselineBrowserErrors": [],
+    "introducedBrowserErrors": [],
+    "publicFunctionRequests": [],
+    "missingAssets": [],
+    "allSixDestinationsResolved": false
+  },
+  "preview": {
+    "checkedAt": "2026-12-14T02:18:38.371Z",
+    "passed": true,
+    "origin": "https://6b1f5160b484c271deb9179a--k4studios.netlify.app",
+    "results": [
+      {
+        "route": "/One-Image-Movie",
+        "status": 200,
+        "exactBodyLinks": 2,
+        "canonical": "https://www.k4studios.com/One-Image-Movie",
+        "cache": "public,max-age=3600,must-revalidate",
+        "xRobotsTag": "noindex",
+        "realPhotographsDecoded": 2,
+        "metadataAndPricesPreserved": true
+      },
+      {
+        "route": "/Narrative-Western-Art",
+        "status": 200,
+        "exactBodyLinks": 1,
+        "canonical": "https://www.k4studios.com/Narrative-Western-Art",
+        "cache": "public,max-age=3600,must-revalidate",
+        "xRobotsTag": "noindex",
+        "realPhotographsDecoded": 2,
+        "metadataAndPricesPreserved": true
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "status": 200,
+        "exactBodyLinks": 1,
+        "canonical": "https://www.k4studios.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "cache": "public,max-age=3600,must-revalidate",
+        "xRobotsTag": "noindex",
+        "realPhotographsDecoded": 2,
+        "metadataAndPricesPreserved": true
+      },
+      {
+        "route": "/Engrained",
+        "status": 200,
+        "exactBodyLinks": 1,
+        "canonical": "https://www.k4studios.com/Engrained",
+        "cache": "public,max-age=3600,must-revalidate",
+        "xRobotsTag": "noindex",
+        "realPhotographsDecoded": 2,
+        "metadataAndPricesPreserved": true
+      },
+      {
+        "route": "/Blog/how-to-collect-contemporary-western-art",
+        "status": 200,
+        "exactBodyLinks": 1,
+        "canonical": "https://www.k4studios.com/Blog/how-to-collect-contemporary-western-art",
+        "cache": "public,max-age=86400,must-revalidate",
+        "xRobotsTag": "noindex",
+        "realPhotographsDecoded": 2,
+        "metadataAndPricesPreserved": true
+      },
+      {
+        "route": "/Contemporary-Western-Art",
+        "status": 200,
+        "exactBodyLinks": 0,
+        "canonical": "https://www.k4studios.com/Contemporary-Western-Art",
+        "cache": "public,max-age=3600,must-revalidate",
+        "xRobotsTag": "noindex",
+        "realPhotographsDecoded": 2,
+        "metadataAndPricesPreserved": true
+      }
+    ],
+    "smoke": {
+      "homepage": 200,
+      "ssrRoute": "/admin/GalleryDataSwapper",
+      "ssrStatus": 200,
+      "ssrCache": "no-cache"
+    },
+    "browserErrors": [
+      {
+        "route": "/One-Image-Movie",
+        "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      },
+      {
+        "route": "/Narrative-Western-Art",
+        "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      },
+      {
+        "route": "/Engrained",
+        "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      }
+    ],
+    "baselineBrowserErrors": [
+      {
+        "route": "/One-Image-Movie",
+        "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      },
+      {
+        "route": "/Narrative-Western-Art",
+        "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      },
+      {
+        "route": "/Engrained",
+        "message": "Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      }
+    ],
+    "introducedBrowserErrors": [],
+    "publicFunctionRequests": [],
+    "missingAssets": [],
+    "allSixDestinationsResolved": true
+  },
+  "previewMobile": {
+    "checkedAt": "2026-12-14T02:18:08.804Z",
+    "origin": "https://6b1f5160b484c271deb9179a--k4studios.netlify.app",
+    "passed": true,
+    "freshMobileContext": true,
+    "results": [
+      {
+        "route": "/One-Image-Movie",
+        "horizontalOverflow": false
+      },
+      {
+        "route": "/Narrative-Western-Art",
+        "horizontalOverflow": false
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "horizontalOverflow": false
+      },
+      {
+        "route": "/Engrained",
+        "horizontalOverflow": false
+      },
+      {
+        "route": "/Blog/how-to-collect-contemporary-western-art",
+        "horizontalOverflow": false
+      },
+      {
+        "route": "/Contemporary-Western-Art",
+        "horizontalOverflow": false
+      }
+    ],
+    "buyFAQOpenedWithExactAnswer": true,
+    "publicFunctionRequests": []
+  },
+  "liveMobile": {
+    "checkedAt": "2026-12-14T02:20:28.615Z",
+    "origin": "https://www.k4studios.com",
+    "passed": true,
+    "freshMobileContext": true,
+    "results": [
+      {
+        "route": "/One-Image-Movie",
+        "horizontalOverflow": false
+      },
+      {
+        "route": "/Narrative-Western-Art",
+        "horizontalOverflow": false
+      },
+      {
+        "route": "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives",
+        "horizontalOverflow": false
+      },
+      {
+        "route": "/Engrained",
+        "horizontalOverflow": false
+      },
+      {
+        "route": "/Blog/how-to-collect-contemporary-western-art",
+        "horizontalOverflow": false
+      },
+      {
+        "route": "/Contemporary-Western-Art",
+        "horizontalOverflow": false
+      }
+    ],
+    "buyFAQOpenedWithExactAnswer": true,
+    "publicFunctionRequests": []
+  }
+}
