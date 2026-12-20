@@ -6,6 +6,19 @@ export const ENTRY_INTERACTIONS = Object.freeze([
   [128, 'Story'], [256, 'Gallery / grid']
 ]);
 
+export function entryNavigationCategory(row) {
+  if (!Number(row.continued || 0) && Number(row.graded || 0) > 0) return 'measured-stop';
+  if (!Number(row.continued || 0) && !Number(row.chapters || 0)) return 'unmeasured-stop';
+  return 'activity';
+}
+
+export function compareEntryNavigationRows(a, b) {
+  const priority = { activity: 0, 'measured-stop': 1, 'unmeasured-stop': 2 };
+  return priority[entryNavigationCategory(a)] - priority[entryNavigationCategory(b)]
+    || Number(b.entries || 0) - Number(a.entries || 0)
+    || String(a.label || '').localeCompare(String(b.label || ''));
+}
+
 export function entryActionMask(type) {
   if (['xl_zoom'].includes(type)) return 8;
   if (['series_info', 'more_info_open', 'collector_notes_open'].includes(type)) return 16;
@@ -77,6 +90,7 @@ export function entryVisit(row) {
     grade: gradeEntryEvidence(evidence),
     interactions: ENTRY_INTERACTIONS.filter(([bit]) => Number(evidence?.interactionMask || 0) & bit).map(([, label]) => label),
     source: row.entry_source || 'Unknown', device: row.site_device || row.image_device || 'Unknown',
+    pageViews: Number(row.page_view_count || 0),
     continued: Number(row.page_view_count || 0) >= 2,
     chapter: Boolean(row.image_device || row.image_geo) };
 }

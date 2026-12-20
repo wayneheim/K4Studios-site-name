@@ -43,7 +43,7 @@ assert.deepEqual(getArmatureDimensions({ event_type: 'armature_internal_click', 
 const db = new DatabaseSync(':memory:');
 db.exec(`CREATE TABLE raw_events (
   id INTEGER PRIMARY KEY,ts TEXT,event_type TEXT,target_id TEXT,page TEXT,session_id TEXT,visitor_id TEXT,
-  referer TEXT,entry_referrer TEXT,document_referrer TEXT,source TEXT,source_layer TEXT,country TEXT,
+  referer TEXT,entry_referrer TEXT,document_referrer TEXT,previous_page TEXT,source TEXT,source_layer TEXT,country TEXT,
   region TEXT,city TEXT,cf_asn INTEGER,ua TEXT,ip TEXT,ip_hash TEXT,utm_source TEXT,utm_medium TEXT,
   utm_campaign TEXT,page_instance_id TEXT,engaged_ms INTEGER
 ); CREATE INDEX idx_raw_events_ts ON raw_events(ts);`);

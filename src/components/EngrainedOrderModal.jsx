@@ -85,7 +85,7 @@ export default function EngrainedOrderModal({ isOpen, onClose, image, trackEvent
   useEffect(() => {
     let cancelled = false;
     setArtistProof(null);
-    if (isOpen && image?.id) fetch('/data/engrainedData.json', { cache: 'no-store' }).then(response => response.json()).then(data => {
+    if (isOpen && image?.id) fetch('/data/engrainedData.json').then(response => response.json()).then(data => {
       if (!cancelled) setArtistProof(data.items?.find(item => item.id === image.id)?.artistProof || null);
     }).catch(() => {});
     return () => { cancelled = true; };

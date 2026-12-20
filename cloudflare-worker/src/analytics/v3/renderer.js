@@ -3,6 +3,7 @@ import { renderOpenOrdersButton } from '../orders/renderer.js';
 import { renderImageManagerControl } from '../images/renderer.js';
 import { renderCollectionFilters } from './collection-controls.js';
 import { renderArmaturePanel } from './armature-panel.js';
+import { entryNavigationCategory, compareEntryNavigationRows } from './entry-engagement.js';
 
 function escapeHtml(value) {
   return String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;')
@@ -10,6 +11,24 @@ function escapeHtml(value) {
 }
 
 function formatNumber(value) { return Number(value || 0).toLocaleString('en-US'); }
+
+function renderRetention(status) {
+  if(!status)return '';
+  const bytes=Number.isFinite(status.sizeBytes)?status.sizeBytes:NaN,cap=500000000;
+  const storage=Number.isFinite(bytes)?`${(bytes/1e6).toFixed(2)} MB used · ${(Math.max(0,cap-bytes)/1e6).toFixed(2)} MB free`:'Storage reading unavailable';
+  const budget=status.budget;
+  const time=value=>value?escapeHtml(new Date(value).toLocaleString('en-US',{timeZone:'America/New_York'}))+' ET':'Not yet';
+  return `<details class="system retention-panel"><summary>Database cleanup · ${escapeHtml(status.status || 'Waiting for verification')}</summary>
+    <p${bytes>=450000000?' class="error"':''}>${escapeHtml(storage)}${bytes>=450000000?' · Above 90% storage warning level':''}</p>${Number.isFinite(bytes)?`<progress aria-label="Database storage used" max="${cap}" value="${bytes}"></progress>`:''}
+    <p class="fineprint">Last scheduled/manual check: ${time(status.checkedAt)}${status.stale?' · Check is overdue or has not run':''}<br>Last verified cleanup: ${time(status.lastSuccess)}<br>${status.deferUntil?'Next full usage check':'Next hourly check'}: ${time(status.nextCheck)}</p>
+    ${status.deferUntil?'<p class="fineprint">Waiting for the budget retry time. Hourly triggers only read the saved pause; they skip the usage API and cleanup work.</p>':''}
+    <p>Today’s reserved maintenance writes: <strong>${formatNumber(status.ledger?.writes_reserved)}</strong>${budget?` / ${formatNumber(budget.cap)} daily ceiling`:''} · Rows removed by this job: ${formatNumber(status.ledger?.deleted_rows)}</p>
+    ${budget?`<p class="fineprint">14 complete UTC days average ${formatNumber(budget.average)} ordinary writes/day. Uses at most 75% of normally unused writes; keeps ${formatNumber(budget.reserve)} extra writes in reserve. Latest account usage: ${formatNumber(budget.accountWrites)} writes, checked ${time(status.lastUsage?.checkedAt)}. Reported usage and all today’s cleanup reservations are both counted for safety.</p>`:''}
+    <p class="fineprint">Only detail outside the last 30 Eastern calendar days is eligible. IP/visitor identities are retained. Private backups are verified before deletion and expire after 90 days. One small batch per hourly run protects the Free plan’s CPU limit; the write ceiling is not a target. Missing usage, low headroom, or a failed backup pauses deletion.</p>
+    <p class="fineprint">Archive attempts today: ${formatNumber(status.ledger?.archive_batches)} · Reserved archive bytes: ${formatNumber(status.ledger?.archive_bytes)} · Retention reads reserved: ${formatNumber(status.ledger?.reads_reserved)} / 250,000.${status.hasPending?' An interrupted archive is waiting for safe recovery.':''}</p>
+    <button id="run-retention" type="button"${status.configured&&!status.deferUntil?'':' disabled'}>Run one cleanup batch now</button> <span id="retention-result" role="status"></span>
+  </details>`;
+}
 
 function compactPathLabel(value, maxLength = 0) {
   const path = String(value || '');
@@ -114,17 +133,18 @@ export function renderEntryVisits(visits) {
     const actions = visit.interactions?.length ? visit.interactions.join(', ') : 'None recorded';
     const gradeTitle = visit.grade == null ? 'Unknown engagement' : `Engagement ${visit.grade} of 3`;
     const timeLabel = visit.timingSource === 'legacy-validated' ? 'Visible time (legacy)' : 'Visible time';
-    return `<article class="entry-visit"><div class="entry-visit-heading">${engagementBadge(visit.grade, gradeTitle)}<strong>${escapeHtml(when)}</strong><span>${escapeHtml(visit.source)} &middot; ${escapeHtml(visit.device)}</span></div><div class="entry-visit-metrics"><span>${timeLabel}: <b>${time}</b></span><span>Scroll: <b>${scroll}</b></span><span>Actions: <b>${escapeHtml(actions)}</b></span><span>Continued: ${visit.continued ? 'Yes' : 'No'} &middot; Chapter: ${visit.chapter ? 'Yes' : 'No'}</span></div></article>`;
+    const pageLoads = Number(visit.pageViews || 0) > 0 ? formatNumber(visit.pageViews) : 'Unrecorded';
+    return `<article class="entry-visit"><div class="entry-visit-heading">${engagementBadge(visit.grade, gradeTitle)}<strong>${escapeHtml(when)}</strong><span>${escapeHtml(visit.source)} &middot; ${escapeHtml(visit.device)}</span></div><div class="entry-visit-metrics"><span>Page loads: <b>${pageLoads}</b></span><span>${timeLabel}: <b>${time}</b></span><span>Scroll: <b>${scroll}</b></span><span>Actions: <b>${escapeHtml(actions)}</b></span><span>Continued: ${visit.continued ? 'Yes' : 'No'} &middot; Chapter: ${visit.chapter ? 'Yes' : 'No'}</span></div></article>`;
   }).join('');
 }
 
 function renderEntryNavigation(rows) {
   const percent = (count, total) => total > 0 ? `${Math.round((count / total) * 100)}%` : '0%';
-  const body = rows?.length ? rows.map((row, index) => {
+  const body = rows?.length ? [...rows].sort(compareEntryNavigationRows).map((row, index) => {
     const label = String(row.label || '');
-    const stalledClass = Number(row.continued || 0) === 0 && Number(row.chapters || 0) === 0
-      ? ' class="entry-navigation-zero"'
-      : '';
+    const category = entryNavigationCategory(row);
+    const stalledClass = category === 'measured-stop' ? ' class="entry-navigation-measured"'
+      : category === 'unmeasured-stop' ? ' class="entry-navigation-zero"' : '';
     const displayLabel = compactPathLabel(label);
     const linkedLabel = label.startsWith('/')
       ? `<a class="page-link" href="https://www.k4studios.com${escapeHtml(label)}" target="_blank" rel="noopener noreferrer">${escapeHtml(displayLabel)}</a>`
@@ -134,7 +154,7 @@ function renderEntryNavigation(rows) {
     const title = `${average == null ? 'Unknown engagement' : `Average engagement ${average.toFixed(1)} of 3`}; ${graded} of ${row.entries} visits graded; ${Number(row.entries) - graded} unknown. Engagement evidence, not human probability.`;
     return `<tr${stalledClass}><td title="${escapeHtml(label)}"><div class="entry-label"><button type="button" class="entry-expand" aria-expanded="false" aria-controls="entry-visits-${index}" aria-label="Show visits for ${escapeHtml(label)}" data-entry-path="${escapeHtml(label)}">+</button>${linkedLabel}${engagementBadge(average, title)}</div></td><td>${formatNumber(row.entries)}</td><td title="${formatNumber(row.continued)} of ${formatNumber(row.entries)} entry sessions">${percent(row.continued, row.entries)}</td><td title="${formatNumber(row.chapters)} of ${formatNumber(row.entries)} entry sessions">${percent(row.chapters, row.entries)}</td></tr><tr id="entry-visits-${index}" class="entry-detail-row" hidden><td colspan="4"><div class="entry-visit-list" aria-live="polite"></div><button type="button" class="entry-load-more" hidden>Load more visits</button></td></tr>`;
   }).join('') : '<tr><td colspan="4" class="empty">No entry navigation activity in this window.</td></tr>';
-  return `<section class="panel accent-entry entry-navigation"><h2>Top 25 Entry Navigation</h2><table><colgroup><col><col class="entries-col"><col class="continued-col"><col class="chapter-col"></colgroup><thead><tr><th>Entry page</th><th>Entries</th><th title="Sessions with at least two tracked page loads">Continued</th><th title="Sessions that reached a chapter view">Chapter</th></tr></thead><tbody>${body}</tbody></table><p class="entry-grade-legend">Engagement: <span class="grade-low">1 limited</span> &middot; <span class="grade-medium">2 browsing</span> &middot; <span class="grade-high">3 strong</span> &middot; &mdash; unknown. Average excludes unknown visits. Expand + for details.</p></section>`;
+  return `<section class="panel accent-entry entry-navigation"><h2>Top 25 Entry Navigation</h2><p class="entry-row-legend">Row order: <span class="entry-row-white">white</span> &middot; <span class="entry-row-gray">gray: scored, no continuation</span> &middot; <span class="entry-row-pink">pink: unscored stop</span></p><table><colgroup><col><col class="entries-col"><col class="continued-col"><col class="chapter-col"></colgroup><thead><tr><th>Entry page</th><th>Entries</th><th title="Sessions with at least two tracked page loads, including reloads; not necessarily different pages">Continued</th><th title="Sessions that reached a chapter view, including direct chapter entries">Chapter</th></tr></thead><tbody>${body}</tbody></table><p class="entry-grade-legend">Engagement: <span class="grade-low">1 limited</span> &middot; <span class="grade-medium">2 browsing</span> &middot; <span class="grade-high">3 strong</span> &middot; &mdash; unknown. Average excludes unknown visits. Unknown means engagement was not measured, not that the visit was a bot. Expand + for details.</p></section>`;
 }
 
 function renderOimDomainFunnel(rows) {
@@ -245,9 +265,26 @@ function renderGeoVisitors(row) {
   return `<span class="geo-location-name">${escapeHtml(row.displayLabel)}</span>${shoppingBadge}<span class="geo-visitor-mix" title="${escapeHtml(description)}"><span class="geo-star-preview" role="img" aria-label="${escapeHtml(description)}">${preview}</span>${popup}</span>`;
 }
 
+function geoPageLabel(row) {
+  const pages = Number(row.pageViews || 0);
+  return pages > 0 ? `${formatNumber(pages)}${Number(row.unrecordedSessions || 0) > 0 ? '+' : ''}` : '&mdash;';
+}
+
+function renderGeoPageViews(row) {
+  if (!row.pageDepth?.length) return '<td class="geo-page-views" title="Page-load counts were not recorded">&mdash;</td>';
+  const labels = { new: 'new', returning: 'returning', unknown: 'unclassified' };
+  const groups = row.pageDepth.map(group => {
+    const visitors = Number(group.visitors || 0), pages = Number(group.pageViews || 0);
+    const pageLabel = pages > 0 ? `${formatNumber(pages)}${group.unrecordedSessions ? '+' : ''} page ${pages === 1 ? 'load' : 'loads'}${visitors > 1 ? ' each' : ''}` : 'Page loads unrecorded';
+    const sessions = Number(group.sessions || 0);
+    return `<div class="geo-page-group"><span class="geo-stars-${escapeHtml(group.status)}">${formatNumber(visitors)} ${labels[group.status] || 'unclassified'} ${visitors === 1 ? 'visitor' : 'visitors'}</span><b>${pageLabel}</b><small>${formatNumber(sessions)} ${sessions === 1 ? 'session' : 'sessions'}${visitors > 1 ? ' each' : ''}${group.unrecordedSessions ? `; ${formatNumber(group.unrecordedSessions)} without a page-load count` : ''}</small></div>`;
+  }).join('');
+  return `<td class="geo-page-views"><details class="geo-overflow geo-page-depth"><summary aria-label="Page loads per visitor in ${escapeHtml(row.displayLabel)}" title="Recorded page loads, including reloads. Open for counts per visitor.">${geoPageLabel(row)}</summary><div class="geo-visitor-popover"><strong>${escapeHtml(row.displayLabel)} &middot; page loads per visitor</strong><p>Counts cover the selected period and sessions attributed to this location.</p>${groups}<p>Page loads include reloads, not distinct pages. Counts alone do not establish a human visit.</p></div></details></td>`;
+}
+
 function renderGeography(title, rows, { imageViews = false } = {}) {
   if (!rows?.length) {
-    const columns = imageViews ? 3 : 2;
+    const columns = imageViews ? 4 : 3;
     return `<section class="panel"><h2>${escapeHtml(title)}</h2><table class="geo-table"><tbody><tr><td colspan="${columns}" class="empty">No activity in this window.</td></tr></tbody></table></section>`;
   }
 
@@ -258,6 +295,11 @@ function renderGeography(title, rows, { imageViews = false } = {}) {
     countries.get(row.countryCode).push(row);
   }
   const total = (items, field) => items.reduce((sum, row) => sum + Number(row[field] || 0), 0);
+  const pageSummary = items => {
+    const pages = total(items, 'pageViews');
+    return pages > 0 ? `${formatNumber(pages)}${total(items, 'unrecordedSessions') ? '+' : ''} page ${pages === 1 ? 'load' : 'loads'}` : 'page loads unrecorded';
+  };
+  const columns = imageViews ? 4 : 3;
   const countryGroups = [...countries].sort((a, b) => {
     if (a[0] === 'US') return -1;
     if (b[0] === 'US') return 1;
@@ -268,12 +310,12 @@ function renderGeography(title, rows, { imageViews = false } = {}) {
     const countryCount = total(countryRows, 'count');
     const countryImageViews = total(countryRows, 'imageViews');
     const countrySummary = imageViews
-      ? `${formatNumber(countryCount)} ${countryCount === 1 ? 'viewer' : 'viewers'} · ${formatNumber(countryImageViews)} ${countryImageViews === 1 ? 'image' : 'images'}`
-      : `${formatNumber(countryCount)} ${countryCount === 1 ? 'visitor' : 'visitors'}`;
-    const countryHeader = `<tr class="geo-country"><th>${escapeHtml(countryRows[0].countryName)} <span class="geo-group-total">${countrySummary}</span></th><th></th>${imageViews ? '<th></th>' : ''}</tr>`;
+      ? `${formatNumber(countryCount)} ${countryCount === 1 ? 'viewer' : 'viewers'} · ${pageSummary(countryRows)} · ${formatNumber(countryImageViews)} ${countryImageViews === 1 ? 'image' : 'images'}`
+      : `${formatNumber(countryCount)} ${countryCount === 1 ? 'visitor' : 'visitors'} · ${pageSummary(countryRows)}`;
+    const countryHeader = `<tr class="geo-country"><th colspan="${columns}">${escapeHtml(countryRows[0].countryName)} <span class="geo-group-total">${countrySummary}</span></th></tr>`;
     if (countryCode !== 'US') {
       return countryHeader + countryRows.sort((a, b) => (b.count - a.count) || a.label.localeCompare(b.label))
-        .map((row) => `<tr class="geo-row geo-international"><td title="${escapeHtml(row.label)}"><div class="geo-location">${renderGeoVisitors(row)}</div></td><td>${formatNumber(row.count)}</td>${imageViews ? `<td>${formatNumber(row.imageViews)}</td>` : ''}</tr>`).join('');
+        .map((row) => `<tr class="geo-row geo-international"><td title="${escapeHtml(row.label)}"><div class="geo-location">${renderGeoVisitors(row)}</div></td><td>${formatNumber(row.count)}</td>${renderGeoPageViews(row)}${imageViews ? `<td>${formatNumber(row.imageViews)}</td>` : ''}</tr>`).join('');
     }
 
     const states = new Map();
@@ -287,19 +329,19 @@ function renderGeography(title, rows, { imageViews = false } = {}) {
         const stateCount = total(stateRows, 'count');
         const stateImageViews = total(stateRows, 'imageViews');
         const stateSummary = imageViews
-          ? `${formatNumber(stateCount)} ${stateCount === 1 ? 'viewer' : 'viewers'} · ${formatNumber(stateImageViews)} ${stateImageViews === 1 ? 'image' : 'images'}`
-          : `${formatNumber(stateCount)} ${stateCount === 1 ? 'visitor' : 'visitors'}`;
-        const stateHeader = `<tr class="geo-state" style="--state-color:${color}"><th>${escapeHtml(state)} <span class="geo-group-total">${stateSummary}</span></th><th></th>${imageViews ? '<th></th>' : ''}</tr>`;
+          ? `${formatNumber(stateCount)} ${stateCount === 1 ? 'viewer' : 'viewers'} · ${pageSummary(stateRows)} · ${formatNumber(stateImageViews)} ${stateImageViews === 1 ? 'image' : 'images'}`
+          : `${formatNumber(stateCount)} ${stateCount === 1 ? 'visitor' : 'visitors'} · ${pageSummary(stateRows)}`;
+        const stateHeader = `<tr class="geo-state" style="--state-color:${color}"><th colspan="${columns}">${escapeHtml(state)} <span class="geo-group-total">${stateSummary}</span></th></tr>`;
         const locations = stateRows.sort((a, b) => (b.count - a.count) || a.label.localeCompare(b.label))
-          .map((row) => `<tr class="geo-row geo-us" style="--state-color:${color}"><td title="${escapeHtml(row.label)}"><div class="geo-location">${renderGeoVisitors(row)}</div></td><td>${formatNumber(row.count)}</td>${imageViews ? `<td>${formatNumber(row.imageViews)}</td>` : ''}</tr>`).join('');
+          .map((row) => `<tr class="geo-row geo-us" style="--state-color:${color}"><td title="${escapeHtml(row.label)}"><div class="geo-location">${renderGeoVisitors(row)}</div></td><td>${formatNumber(row.count)}</td>${renderGeoPageViews(row)}${imageViews ? `<td>${formatNumber(row.imageViews)}</td>` : ''}</tr>`).join('');
         return stateHeader + locations;
       }).join('');
   }).join('');
 
   const heading = imageViews
-    ? '<thead><tr><th>Location</th><th>Viewers</th><th>Images viewed</th></tr></thead>'
-    : '<thead><tr><th>Location</th><th>Visitors</th></tr></thead>';
-  return `<section class="panel geography-panel"><h2>${escapeHtml(title)}</h2><p class="geo-mix-legend"><span class="geo-stars-new">&#9733; New</span> <span class="geo-stars-returning">&#9733; Returning</span> <span class="geo-stars-unknown">&#9733; Unknown</span> <span style="color:#76a9ff">$ Cart</span> <span style="color:#f0cf63">$ Checkout / payment</span> <span style="color:#66dc82">$ Order completed</span></p><table class="geo-table">${heading}<tbody>${body}</tbody></table></section>`;
+    ? '<thead><tr><th>Location</th><th>Viewers</th><th>Page loads</th><th>Images viewed</th></tr></thead>'
+    : '<thead><tr><th>Location</th><th>Visitors</th><th>Page loads</th></tr></thead>';
+  return `<section class="panel geography-panel"><h2>${escapeHtml(title)}</h2><p class="geo-mix-legend"><span class="geo-stars-new">&#9733; New</span> <span class="geo-stars-returning">&#9733; Returning</span> <span class="geo-stars-unknown">&#9733; Unknown</span> <span style="color:#76a9ff">$ Cart</span> <span style="color:#f0cf63">$ Checkout / payment</span> <span style="color:#66dc82">$ Order completed</span></p><table class="geo-table${imageViews ? ' geo-image-table' : ''}">${heading}<tbody>${body}</tbody></table><p class="geo-page-note">Open a page-load count for the visitor breakdown. Includes reloads; + means incomplete counts; &mdash; means unrecorded.${imageViews ? ' Counts cover sessions with an image view.' : ''}</p></section>`;
 }
 
 function renderImages(title, rows) {
@@ -395,9 +437,23 @@ export function renderDashboardV3({ summary }) {
   .geo-mix-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:-4px 0 12px;font:11px/1.6 system-ui}.geo-stars-new{color:var(--new-accent)!important}.geo-stars-returning{color:var(--returning-accent)!important}.geo-stars-unknown{color:var(--muted)!important}.geo-table .geo-row td:first-child{overflow:visible;white-space:normal}.geo-location{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}.geo-location-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.geo-visitor-mix{display:inline-flex;align-items:center;gap:3px;flex:none}.geo-star-preview{display:inline-flex;align-items:center;font:14px/1.4 system-ui;letter-spacing:2px}.geo-overflow{position:relative;display:inline-block}.geo-overflow>summary{display:flex;align-items:center;justify-content:center;list-style:none;width:22px;height:22px;border:1px solid var(--line);border-radius:4px;background:#24291f;color:var(--text);cursor:pointer;font:16px/1 system-ui}.geo-overflow>summary::-webkit-details-marker{display:none}.geo-overflow>summary:focus-visible{outline:2px solid var(--site-accent);outline-offset:2px}.geo-overflow[open]>summary{border-color:var(--site-accent);color:var(--site-accent)}.geo-visitor-popover{position:absolute;z-index:20;right:0;top:100%;width:min(300px,calc(100vw - 55px));max-height:280px;overflow:auto;padding:12px;border:1px solid var(--site-accent);border-radius:7px;background:#151b18;box-shadow:0 8px 24px #0009;color:var(--text);font:12px/1.5 system-ui;text-align:left;white-space:normal}.geo-visitor-popover>strong{display:block;font-size:13px;overflow-wrap:anywhere}.geo-visitor-popover>p{margin:3px 0 9px;color:var(--muted)}.geo-visitor-group+.geo-visitor-group{margin-top:8px}.geo-full-stars{display:block;font:15px/1.6 system-ui;letter-spacing:3px;overflow-wrap:anywhere}
   .entry-label{display:flex;align-items:center;gap:6px;min-width:0}.entry-label .page-link{min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.entry-expand{flex:none;width:22px;height:23px;padding:0;border-radius:4px;line-height:1;font:16px system-ui;color:var(--entry-accent)}.entry-grade{flex:none;display:inline-block;min-width:35px;font:700 11px/1.5 system-ui;text-align:right;font-variant-numeric:tabular-nums}.grade-unknown{color:var(--muted)!important}.grade-low{color:#d8a36b!important}.grade-medium{color:#e8d67b!important}.grade-high{color:#75d876!important}.entry-grade-legend{margin:12px 0 0;color:var(--muted);font:11px/1.6 system-ui}.entry-detail-row[hidden]{display:none}.entry-navigation .entry-detail-row>td{padding:5px 8px 10px;white-space:normal;text-align:left;color:var(--text);overflow:visible}.entry-visit{padding:9px 0;border-bottom:1px solid var(--line);font:12px/1.5 system-ui}.entry-visit-heading{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.entry-visit-heading strong{font-weight:600}.entry-visit-heading>span:last-child{color:var(--muted)}.entry-visit-metrics{display:flex;flex-wrap:wrap;gap:3px 14px;margin-top:5px;color:var(--muted)}.entry-visit-metrics b{color:var(--text);font-weight:400}.entry-load-more{margin-top:9px;font-size:11px}.oim-domain-funnel{padding:0;align-self:start}.oim-domain-funnel>summary{padding:10px 14px;color:var(--entry-accent);background:#2b2130;border-radius:9px;cursor:pointer;font-size:17px;font-weight:700}.oim-domain-funnel[open]>summary{border-radius:9px 9px 0 0;border-bottom:1px solid var(--entry-accent)}.oim-empty{float:right;margin:4px 0 0 12px;color:var(--muted);font:11px/1.6 system-ui;font-weight:400}.oim-body{padding:12px 15px 15px}.oim-body>p{margin:0 0 11px;font-size:12px}
   .merchant-inspection{grid-column:1/-1;padding:0;border-color:#4285f4;background:#152238;box-shadow:inset 3px 0 #4285f4}.merchant-inspection>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 15px;color:#8ab4f8;font-weight:700;cursor:pointer;list-style:none}.merchant-inspection>summary::-webkit-details-marker{display:none}.merchant-inspection>summary:before{content:'>';margin-right:-4px;color:#8ab4f8;transition:transform .15s ease}.merchant-inspection[open]>summary:before{transform:rotate(90deg)}.merchant-inspection>summary>span{flex:1}.merchant-inspection-badge{display:inline-flex;align-items:center;gap:5px;min-width:42px;justify-content:center;padding:3px 8px;border:1px solid #557bb3;border-radius:999px;background:#1d3150;color:#d8b46a;font-size:13px}.merchant-inspection-badge i{font-style:normal}.merchant-inspection-body{padding:0 15px 15px;border-top:1px solid #29456d}.merchant-inspection-body>p{margin:11px 0 13px}.merchant-inspection-grid{display:grid;grid-template-columns:.7fr 1fr 1.6fr;gap:22px}.merchant-inspection-count{display:block;margin:-4px 0 14px;color:#8ab4f8;font-size:28px}.merchant-inspection h3{margin:7px 0 5px}@media(max-width:720px){.merchant-inspection-grid{grid-template-columns:1fr}}
+  .geo-table .geo-page-views{white-space:nowrap;vertical-align:top}.geo-page-depth>summary{color:var(--gold);text-decoration:underline dotted;text-underline-offset:4px;cursor:pointer}.geo-page-depth .geo-visitor-popover{text-align:left;white-space:normal}.geo-page-group{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:7px 0;border-top:1px solid var(--line)}.geo-page-group small{grid-column:1/-1;color:var(--muted)}.geo-page-note{color:var(--muted);font-size:11px;margin:12px 0 0}.geo-table th:not(:first-child){max-width:70px}
+  .geo-page-depth>summary{width:auto;min-width:28px;padding:2px 5px;font-size:14px}.geo-page-depth .geo-visitor-popover b{white-space:normal;text-align:right}.geo-page-depth .geo-visitor-popover small{white-space:normal}
+  .geography-panel{min-width:0}.geo-table{table-layout:fixed}.geo-table th:not(:first-child){width:66px;max-width:none}.geo-image-table th:not(:first-child){width:55px}
+  @media(max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}.grid .panel{min-width:0}.grid .panel>table{table-layout:fixed}.grid .panel:not(.entry-navigation)>table:not(.geo-table) td:last-child{width:52px}}
+  .entry-navigation .entry-navigation-measured td,.entry-navigation .entry-navigation-measured .page-link{color:#aab1b5}.entry-row-legend{font-size:11px;color:var(--muted);margin:0 0 10px}.entry-row-white{color:var(--text)}.entry-row-gray{color:#aab1b5}.entry-row-pink{color:var(--entry-zero)}
+  .entry-site-stack{align-self:start}.entry-site-stack>.panel{flex:none;min-width:0}
+  .retention-panel{border-color:#806044;background:#241e18}.retention-panel>summary{margin:-15px;padding:12px 15px;background:#60432d;color:#f2dfc6;border-radius:9px}.retention-panel[open]>summary{margin-bottom:12px;border-radius:9px 9px 0 0;border-bottom:1px solid #977149}.retention-panel progress{width:100%;height:12px;accent-color:#ad8051;background:#16120f;border:1px solid #806044;border-radius:6px;overflow:hidden}.retention-panel progress::-webkit-progress-bar{background:#16120f}.retention-panel progress::-webkit-progress-value{background:#ad8051}.retention-panel progress::-moz-progress-bar{background:#ad8051}
+  .stats-bottom-row{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}.stats-bottom-row>.panel{min-width:0}.stats-bottom-row .actions-panel{grid-column:auto}.stats-bottom-row .action-columns{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px}
+  @media(max-width:720px){.stats-bottom-row,.stats-bottom-row .action-columns{grid-template-columns:minmax(0,1fr)}}
   </style></head><body><main><header><div><h1>K4 Analytics V3</h1><div class="sub">${escapeHtml(window.label)} · confirmed browser activity</div></div><nav>${windows}</nav></header>
   <div class="update"><button class="primary" id="update-stats" type="button">Update with new rows</button>${renderOpenOrdersButton()}${renderImageManagerControl()}<span id="update-status" class="sub">Current through ${lastEvent} · row ${formatNumber(state.last_raw_event_id)}</span></div>
-  <div class="cards">${renderCards(summary?.counts || {}, window, summary?.visitorMix)}</div><div class="grid">${renderVisitorMixBreakdown(summary?.visitorMix, window)}${renderMerchantInspections(summary?.merchantInspections)}<div class="device-section">${renderDevices('Site visitor devices', summary?.siteDevices)}${renderDevices('Image viewer devices', summary?.imageDevices)}</div>${renderOimDomainFunnel(summary?.oimDomainFunnel)}${renderEntryNavigation(summary?.entryNavigation)}${renderTable('Top 25 site pages', summary?.topPages, { linkPaths: true, accent: 'site' })}<div class="entry-site-stack">${renderWallPreviews(summary?.wallPreviews)}${renderCollectionFilters(summary?.collectionFilters)}${renderCartFunnel(summary?.cartFunnel)}${summary?.checkoutIssues?.length ? renderTable('Checkout issues', summary.checkoutIssues) : ''}${renderHomepageWidgetClicks(summary?.counts)}${renderArmaturePanel(summary?.armature)}${renderTable('Expedition activity', summary?.expeditionActions)}${renderTable('Entry sources', summary?.acquisition)}</div>${renderImages(`Images accessed ${window.label.toLowerCase()}`, summary?.topImages)}${renderGeography('Visitor geography', summary?.visitorGeography)}${renderGeography('Image viewer geography', summary?.imageGeography, { imageViews: true })}${renderCoreActions(summary?.actionGroups, summary?.actions)}</div>
+  ${renderRetention(summary?.retention)}
+  <div class="cards">${renderCards(summary?.counts || {}, window, summary?.visitorMix)}</div><div class="grid">${renderVisitorMixBreakdown(summary?.visitorMix, window)}${renderMerchantInspections(summary?.merchantInspections)}<div class="device-section">${renderDevices('Site visitor devices', summary?.siteDevices)}${renderDevices('Image viewer devices', summary?.imageDevices)}</div>${renderOimDomainFunnel(summary?.oimDomainFunnel)}${renderEntryNavigation(summary?.entryNavigation)}${renderTable('Top 25 site pages', summary?.topPages, { linkPaths: true, accent: 'site' })}
+  <div class="entry-site-stack stats-left-column">${renderTable('Entry sources', summary?.acquisition)}${renderCollectionFilters(summary?.collectionFilters)}${summary?.checkoutIssues?.length ? renderTable('Checkout issues', summary.checkoutIssues) : ''}${renderTable('Expedition activity', summary?.expeditionActions)}${renderWallPreviews(summary?.wallPreviews)}</div>
+  <div class="entry-site-stack stats-right-column">${renderHomepageWidgetClicks(summary?.counts)}${renderImages(`Images accessed ${window.label.toLowerCase()}`, summary?.topImages)}${renderCartFunnel(summary?.cartFunnel)}</div>
+  ${renderGeography('Visitor geography', summary?.visitorGeography)}${renderGeography('Image viewer geography', summary?.imageGeography, { imageViews: true })}
+  <div class="stats-bottom-row">${renderCoreActions(summary?.actionGroups, summary?.actions)}${renderArmaturePanel(summary?.armature)}</div></div>
   <details class="system"><summary>System & bot diagnostics</summary><p class="sub">This section makes no database queries until you request it.</p><div class="system-controls"><button id="load-diagnostics" type="button">Load diagnostics</button><span id="diagnostic-status" class="sub"></span></div><div id="diagnostics"></div></details>
   <p class="fineprint">The owner IP is excluded before persistence and from existing rollups. Opening V3 reads only compact summaries; it does not scan raw event history.</p>
   <script>
@@ -411,5 +467,6 @@ export function renderDashboardV3({ summary }) {
   document.querySelectorAll('.entry-load-more').forEach(button=>button.addEventListener('click',function(){loadEntryVisits(this,this.closest('.entry-detail-row'),true);}));
   document.getElementById('update-stats').addEventListener('click',async function(){const b=this,s=document.getElementById('update-status');b.disabled=true;let total=0,d={hasMore:true};try{s.textContent='Catching up new rows…';const r=await fetch('/__k4stats-v3/update?maxRows=1000',{method:'POST',credentials:'same-origin',cache:'no-store'});if(!r.ok)throw new Error(await r.text());d=await r.json();total=Number(d.scanned||0);s.textContent='Current through '+(d.lastEventTs||'unknown')+' · '+total.toLocaleString()+' rows processed';if(d.hasMore){s.textContent+=' · more rows remain; click again to continue';b.disabled=false;}else{s.textContent+=' · caught up; reloading…';location.reload();}}catch(e){s.innerHTML='<span class="error">Update failed: '+esc(e.message||e)+'</span>';b.disabled=false;}});
   document.getElementById('load-diagnostics').addEventListener('click',async function(){const b=this,s=document.getElementById('diagnostic-status'),t=document.getElementById('diagnostics');b.disabled=true;s.textContent='Loading…';try{const r=await fetch('/__k4stats-v3/diagnostics?window=${encodeURIComponent(window.key)}',{credentials:'same-origin',cache:'no-store'});if(!r.ok)throw new Error(await r.text());t.innerHTML=await r.text();s.textContent='Loaded just now';}catch(e){s.textContent='';t.innerHTML='<p class="error">Could not load diagnostics: '+esc(e.message||e)+'</p>';b.disabled=false;}});
+  document.getElementById('run-retention')?.addEventListener('click',async function(){const b=this,s=document.getElementById('retention-result');b.disabled=true;s.textContent='Checking usage and archive…';try{const r=await fetch('/__k4stats-v3/retention',{method:'POST',credentials:'same-origin',cache:'no-store',headers:{'Content-Type':'application/json'},body:'{}'});const d=await r.json();s.textContent=d.status||'Check complete';if(d.ok&&d.deleted){location.reload();}}catch{s.textContent='Cleanup request stopped; refresh to check its saved status.';}finally{b.disabled=false;}});
   </script></main></body></html>`;
 }

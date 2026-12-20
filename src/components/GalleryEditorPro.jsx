@@ -988,7 +988,7 @@ function StarRating({ value = 0, onChange }) {
   );
 }
 
-function ContentClassificationButtons({ classification, scout = false, contentSource, onToggle, darkMode = false }) {
+function ContentClassificationButtons({ classification, scout = false, contentSource, onToggle, darkMode = false, saving = false, saveStatus }) {
   const isHuman = (contentSource || "human") === "human";
   const { isOim, isScout } = getContentReviewState({ classification, scout });
   const canToggleOim = isHuman || isScout || isOim;
@@ -1001,7 +1001,7 @@ function ContentClassificationButtons({ classification, scout = false, contentSo
       <button
         type="button"
         aria-pressed={isOim}
-        disabled={!canToggleOim}
+        disabled={!canToggleOim || saving}
         onClick={() => onToggle("oim")}
         className={`${base} ${
           !canToggleOim
@@ -1019,6 +1019,7 @@ function ContentClassificationButtons({ classification, scout = false, contentSo
       <button
         type="button"
         aria-pressed={isScout}
+        disabled={saving}
         onClick={() => onToggle("scout")}
         style={isScout ? { backgroundColor: scoutColor, borderColor: scoutColor, color: "#ffffff" } : undefined}
         className={`${base} ${
@@ -1032,6 +1033,9 @@ function ContentClassificationButtons({ classification, scout = false, contentSo
       >
         Scout
       </button>
+      <span role="status" className={`text-xs ${darkMode ? "text-gray-400" : "text-gray-500"}`}>
+        {saveStatus || (classification ? "Mark saved." : "Marks save immediately.")}
+      </span>
     </div>
   );
 }
@@ -1159,10 +1163,14 @@ export default function GalleryEditorPro() {
 
   // OIM/Scout live outside gallery .mjs files so gallery rewrite tools cannot discard them.
   const [contentClassifications, setContentClassifications] = useState({});
+  const [classificationSaveStatus, setClassificationSaveStatus] = useState(null);
+  const classificationSavingRef = useRef(false);
 
   useEffect(() => {
     let cancelled = false;
-    fetch("/.netlify/functions/contentClassificationRegistry", { cache: "no-store" })
+    // The editor tunnel's edge can retain a response despite no-store headers.
+    // A fresh URL is required for live admin reads, just like dataset imports.
+    fetch(`/.netlify/functions/contentClassificationRegistry?_t=${Date.now()}`, { cache: "no-store" })
       .then((res) => {
         if (!res.ok) throw new Error(`Classification registry returned ${res.status}`);
         return res.json();
@@ -1234,7 +1242,7 @@ export default function GalleryEditorPro() {
       const needsResaveIds = new Set();
       
       try {
-        const regRes = await fetch("/.netlify/functions/seriesRegistry");
+        const regRes = await fetch(`/.netlify/functions/seriesRegistry?_t=${Date.now()}`, { cache: "no-store" });
         if (regRes.ok) {
           const registry = await regRes.json();
           pricingRegistry = registry;
@@ -1470,13 +1478,16 @@ export default function GalleryEditorPro() {
   }
 
   async function toggleContentClassification(classification) {
-    if (!current || !backupMade) return;
+    if (!current || !backupMade || classificationSavingRef.current) return;
     const previousReview = currentReview;
     const nextReview = toggleContentReview(currentReview, classification);
     const contentSource = current.contentSource || "human";
 
     if (classification === "oim" && contentSource !== "human" && !currentIsScout && !currentIsOim) return;
 
+    classificationSavingRef.current = true;
+    const key = currentClassificationKey;
+    setClassificationSaveStatus({ key, saving: true, message: "Saving mark…" });
     try {
       await writeContentClassification(current.id, nextReview.classification, selectedPath);
 
@@ -1496,11 +1507,15 @@ export default function GalleryEditorPro() {
           item.id === current.id ? { ...item, contentSource: "human" } : item
         )));
       }
+      setClassificationSaveStatus({ key, saving: false, message: nextReview.classification ? `${nextReview.classification === "oim" ? "OIM" : "Scout"} saved.` : "Mark cleared and saved." });
     } catch (error) {
       try {
         await writeContentClassification(current.id, previousReview?.classification || null, selectedPath);
       } catch {}
+      setClassificationSaveStatus({ key, saving: false, message: "Mark save failed. Retry." });
       alert(`Classification could not be updated.\n\n${error.message}`);
+    } finally {
+      classificationSavingRef.current = false;
     }
   }
 
@@ -2009,14 +2024,13 @@ export default function GalleryEditorPro() {
       if (Object.keys(next).length) drafts[imageId] = next;
       else delete drafts[imageId];
       replacePricingDrafts(drafts);
-      const baseline = { ...sessionBaselinesRef.current.get(imageId) };
-      if (registered) baseline.availableSeries = image.availableSeries;
-      sessionBaselinesRef.current.set(imageId, baseline);
+      if (registered) clearSavedImageChanges(imageId, {}, image, true);
       setData(items => items.map(item => item.id === imageId ? {
         ...item,
         ...(Object.hasOwn(draft, 'yearCreated') ? { _registryYearCreated: draft.yearCreated } : {}),
         ...(Object.hasOwn(draft, 'excludeSizes') ? { _excludeSizes: draft.excludeSizes } : {}),
       } : item));
+      setLastAction(`Series data saved for ${imageId}.`);
       return true;
     } catch (error) {
       setLastAction(`Pricing changes remain queued: ${error.message}`);
@@ -2566,7 +2580,7 @@ export default function GalleryEditorPro() {
     
     try {
       // Fetch the series registry
-      const regRes = await fetch("/.netlify/functions/seriesRegistry");
+      const regRes = await fetch(`/.netlify/functions/seriesRegistry?_t=${Date.now()}`, { cache: "no-store" });
       if (!regRes.ok) throw new Error("Failed to fetch series registry");
       const registry = await regRes.json();
       
@@ -3096,6 +3110,8 @@ export default function GalleryEditorPro() {
                     scout={currentIsScout}
                     contentSource={current.contentSource}
                     onToggle={toggleContentClassification}
+                    saving={classificationSaveStatus?.key === currentClassificationKey && classificationSaveStatus.saving}
+                    saveStatus={classificationSaveStatus?.key === currentClassificationKey ? classificationSaveStatus.message : undefined}
                   />
                 </div>
               </div>
@@ -3319,6 +3335,8 @@ export default function GalleryEditorPro() {
                       scout={currentIsScout}
                       contentSource={current.contentSource}
                       onToggle={toggleContentClassification}
+                      saving={classificationSaveStatus?.key === currentClassificationKey && classificationSaveStatus.saving}
+                      saveStatus={classificationSaveStatus?.key === currentClassificationKey ? classificationSaveStatus.message : undefined}
                       darkMode={true}
                     />
                   </div>

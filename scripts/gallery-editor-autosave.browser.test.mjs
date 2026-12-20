@@ -12,6 +12,7 @@ async function setup(browser, { indexDelay = 0 } = {}) {
   let failAction = '';
   const records = [1, 2, 3].map(n => ({ id: `nav-${n}`, title: `Chapter ${n}`, alt: 'Saved alt', sortOrder: n, src: 'http://127.0.0.1:4321/test-nav-image.svg' }));
   const series = Object.fromEntries(records.map(item => [item.id, { tiers: ['sketch', 'foundation', 'chronicle'], excludeSizes: {}, yearCreated: '2024', editionData: {} }]));
+  const cachedRegistry = { images: Object.fromEntries(records.map(item => [`${item.id}:${dataset}`, item.id])), series: structuredClone(series) };
   page.on('pageerror', error => errors.push(error.message));
   page.on('dialog', dialog => dialog.accept());
   await page.route('**/*', async route => {
@@ -51,6 +52,7 @@ async function setup(browser, { indexDelay = 0 } = {}) {
       }
       if (endpoint === 'seriesRegistry') {
         const imageId = url.searchParams.get('imageId');
+        if (!imageId && !url.searchParams.has('_t')) return route.fulfill({ json: cachedRegistry });
         return route.fulfill({ json: imageId ? { series: series[imageId] } : { images: Object.fromEntries(records.map(item => [`${item.id}:${dataset}`, item.id])), series } });
       }
       return route.fulfill({ json: { images: {} } });
@@ -71,6 +73,45 @@ const waitForImage = (page, id) => page.waitForFunction(expected => document.que
 test('navigation saves pending Series & Status and AP edits, with failure protection', { timeout: 120000 }, async t => {
   const browser = await chromium.launch({ headless: true });
   try {
+    await t.test('Save Series Data acknowledges tiers and sizes without leaving a pending image', async () => {
+      const { page, errors } = await setup(browser);
+      try {
+        await page.getByText('Foundation', { exact: true }).click();
+        await page.getByRole('button', { name: '20" x 24"', exact: true }).click();
+        await page.getByRole('button', { name: 'Save All Changes (1)', exact: true }).waitFor();
+        await page.getByRole('button', { name: /Save Series Data/ }).click();
+        await page.getByRole('button', { name: 'Save All Changes (0)', exact: true }).waitFor({ timeout: 3000 });
+        assert.equal(await page.getByText('Unsaved changes', { exact: true }).count(), 0);
+        await page.reload();
+        await waitForImage(page, 'nav-1');
+        assert.equal(await page.getByRole('checkbox', { name: 'Foundation', exact: true }).isChecked(), false);
+        await page.getByTitle('20" x 24" is excluded — click to enable', { exact: true }).waitFor();
+        await page.getByRole('button', { name: 'Save All Changes (0)', exact: true }).waitFor();
+        assert.deepEqual(errors, []);
+      } finally { await page.close(); }
+    });
+    await t.test('series save retains pending copy, and single image save preserves Title and Story verbatim', async () => {
+      const { page, errors } = await setup(browser);
+      try {
+        const title = 'A "quoted" title — Wayne’s copy';
+        const story = 'First line.\n\nA second line with \\ and `literal` characters.';
+        const titleField = page.locator('label').filter({ hasText: /^Title$/ }).locator('..').locator('input');
+        const storyField = page.locator('label').filter({ hasText: /^The Story/ }).locator('..').locator('textarea');
+        await titleField.fill(title);
+        await storyField.fill(story);
+        await page.getByText('Foundation', { exact: true }).click();
+        await page.getByRole('button', { name: /Save Series Data/ }).click();
+        await page.getByText('Series data saved for nav-1.', { exact: true }).waitFor();
+        await page.getByRole('button', { name: 'Save All Changes (1)', exact: true }).waitFor();
+        await page.getByRole('button', { name: 'Save This Image', exact: true }).click();
+        await page.getByRole('button', { name: 'Save All Changes (0)', exact: true }).waitFor();
+        await page.reload();
+        await waitForImage(page, 'nav-1');
+        assert.equal(await titleField.inputValue(), title);
+        assert.equal(await storyField.inputValue(), story);
+        assert.deepEqual(errors, []);
+      } finally { await page.close(); }
+    });
     await t.test('queued pricing stays with each image through navigation and reload, then Save All saves both', async () => {
       const { page, writes, errors, year, auto, next } = await setup(browser);
       try {

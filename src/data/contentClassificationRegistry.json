@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-09T03:26:40.885Z"
+    "lastUpdated": "2026-12-20T04:22:08.362Z"
   },
   "images": {
     "i-FrDFN7V:/src/data/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White.mjs": {
@@ -11725,8 +11725,8 @@
       "updatedAt": "2026-11-18T07:06:24.549Z"
     },
     "i-6NQ6hQZ:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
-      "classification": "scout",
-      "updatedAt": "2026-11-18T07:08:12.611Z"
+      "classification": "oim",
+      "updatedAt": "2026-12-18T02:09:17.345Z"
     },
     "i-c98L2bs:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
       "classification": "scout",
@@ -13325,8 +13325,8 @@
       "updatedAt": "2026-12-08T07:17:28.943Z"
     },
     "i-TPbKRCS:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
-      "classification": "scout",
-      "updatedAt": "2026-12-08T07:18:40.987Z"
+      "classification": "oim",
+      "updatedAt": "2026-12-19T23:04:19.094Z"
     },
     "i-hwxftjK:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
       "classification": "scout",
@@ -13363,10 +13363,6 @@
     "i-MkT5KvX:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
       "classification": "scout",
       "updatedAt": "2026-12-08T07:29:24.165Z"
-    },
-    "i-DmX6WnR:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
-      "classification": "scout",
-      "updatedAt": "2026-12-08T07:30:34.987Z"
     },
     "i-8MWD9Zk:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
       "classification": "scout",
@@ -13509,8 +13505,8 @@
       "updatedAt": "2026-12-08T08:30:13.183Z"
     },
     "i-LJqNMfd:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
-      "classification": "scout",
-      "updatedAt": "2026-12-08T08:32:14.283Z"
+      "classification": "oim",
+      "updatedAt": "2026-12-19T22:05:42.925Z"
     },
     "i-H9WnQws:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
       "classification": "scout",
@@ -13585,8 +13581,8 @@
       "updatedAt": "2026-12-08T09:02:34.851Z"
     },
     "i-8Rhbq5s:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
-      "classification": "scout",
-      "updatedAt": "2026-12-08T09:03:46.896Z"
+      "classification": "oim",
+      "updatedAt": "2026-12-20T01:22:30.561Z"
     },
     "i-NHRmfkr:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
       "classification": "scout",
@@ -13689,8 +13685,8 @@
       "updatedAt": "2026-12-08T09:39:30.484Z"
     },
     "i-5gjnxXr:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
-      "classification": "scout",
-      "updatedAt": "2026-12-08T09:40:51.142Z"
+      "classification": "oim",
+      "updatedAt": "2026-12-20T01:15:54.275Z"
     },
     "i-BJjFTR7:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
       "classification": "scout",
@@ -14631,6 +14627,26 @@
     "i-dbK9xpf:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs": {
       "classification": "oim",
       "updatedAt": "2026-12-09T03:26:40.884Z"
+    },
+    "i-6NQ6hQZ:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": {
+      "classification": "oim",
+      "updatedAt": "2026-12-18T02:08:34.565Z"
+    },
+    "i-6NQ6hQZ:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs": {
+      "classification": "oim",
+      "updatedAt": "2026-12-18T02:07:55.286Z"
+    },
+    "i-DmX6WnR:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
+      "classification": "oim",
+      "updatedAt": "2026-12-19T22:06:03.030Z"
+    },
+    "i-ckkf2x2:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": {
+      "classification": "scout",
+      "updatedAt": "2026-12-20T01:21:10.407Z"
+    },
+    "i-ckkf2x2:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": {
+      "classification": "scout",
+      "updatedAt": "2026-12-20T04:22:08.362Z"
     }
   }
 }

@@ -16,7 +16,7 @@ export function legacyMerchantTarget(value,routing) {
 }
 export function canonicalMerchantLink(value,routing) {
   const url=new URL(value,'https://www.k4studios.com');
-  if(url.origin!=='https://www.k4studios.com'||/(?:^|\/)(?:Archive|Archives|Archived|Expeditions)(?:\/|$)/i.test(url.pathname))return value;
+  if(url.origin!=='https://www.k4studios.com'||/(?:^|\/)(?:Engrained|Archive|Archives|Archived|Expeditions)(?:\/|$)/i.test(url.pathname))return value;
   const legacy=legacyMerchantTarget(url.href,routing);if(legacy)return legacy;
   const match=url.pathname.match(/\/(i-[A-Za-z0-9]+)\/?$/);if(!match||!routing.canonicalById[match[1]])return value;
   url.pathname=routing.canonicalById[match[1]];

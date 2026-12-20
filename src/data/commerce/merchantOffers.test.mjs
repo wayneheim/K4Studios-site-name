@@ -53,6 +53,6 @@ test("canonical inventory has stable unique IDs, no APs, and strict limited/open
     index === 0 || seriesRank[series[index - 1]] <= seriesRank[key]
   ))));
   assert.ok(variants.some(({ offer }) => offer.lane === "limited"));
-  assert.ok(variants.some(({ offer }) => offer.lane === "engrained"));
+  assert.ok(variants.every(({ offer, galleryPath }) => offer.lane !== "engrained" && !galleryPath.includes('/Engrained/')));
 });
 

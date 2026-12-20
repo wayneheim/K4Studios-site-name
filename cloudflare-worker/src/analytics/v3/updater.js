@@ -58,7 +58,7 @@ async function initializeRetentionCursor(env, token) {
 async function readRawBatch(env, afterId, limit) {
   const result = await env.DB.prepare(`
     SELECT id, ts, event_type, target_id, page, session_id, visitor_id, referer,
-           entry_referrer, document_referrer, source, source_layer, visitor_status, country, region, city, cf_asn, ua, ip, ip_hash,
+           entry_referrer, document_referrer, previous_page, source, source_layer, visitor_status, country, region, city, cf_asn, ua, ip, ip_hash,
            utm_source, utm_medium, utm_campaign, page_instance_id, engaged_ms, engagement_meta
     FROM raw_events
     WHERE id > ?

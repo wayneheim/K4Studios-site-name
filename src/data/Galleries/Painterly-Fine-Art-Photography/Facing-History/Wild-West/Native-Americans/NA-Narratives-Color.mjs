@@ -1096,7 +1096,7 @@ export const galleryData = [
   },
   {
     "id": "i-ckkf2x2",
-    "title": "Two Generations",
+    "title": "What He Taught Me",
     "description": "A young Native American warrior with a single feather in his hair stands in the foreground at Fiddlers Green, South Dakota, a fringed buckskin shirt across his shoulders and a rifle in his hands, while behind him an elder with gray hair stands wrapped in a light blanket. The two face the camera together beneath a wide, misty sky, the younger man's steady gaze holding the frame and the elder's presence quiet behind him. The tall frame holds the pair close, the generations standing shoulder to shoulder in the pale light. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A young Native American warrior with a feather in his hair and a fringed buckskin shirt stands in front of an elder wrapped in a light blanket, beneath a wide misty sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-ckkf2x2/0/NBHGhs9LccCfK2t7b6QDfMxsrxChdMZ8MjFnthhRC/XL/_WHO1316-Edit-XL.jpg",
@@ -1124,7 +1124,7 @@ export const galleryData = [
       "South Dakota",
       "painterly photography"
     ],
-    "story": "If the elder speaks, the warrior listens. The rifle rests in the young hands, and the blanket rests on the old shoulders. The sky behind them is wide enough for both, and the mist does not choose a side. What comes next has not shown itself. The mist holds the rest.",
+    "story": "One begets the other. Generation gives way to generation, size to size, wisdom to wisdom — until what was behind is carried within, and the carrying goes on.",
     "notes": "The light is soft and pale, the mist washing the sky into a warm haze that leaves the two figures standing out in quiet relief. The composition is a tall vertical, the young warrior filling the lower frame with the elder rising behind him, the feather and the rifle giving vertical lines that carry the eye up into the open sky. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the pairing: no lone warrior, no chase, no standoff - two generations in a single frame, the story held between them. The effect is quiet and weighty; the viewer stands close to the pair, held in the stillness of a moment that belongs to both of them.",
     "rating": 4,
     "galleries": [
@@ -1175,7 +1175,7 @@ export const galleryData = [
   },
   {
     "id": "i-6NQ6hQZ",
-    "title": "High Ground Justice",
+    "title": "Change of Seasons",
     "description": "A figure raises a bow overhead, body turned and arm extended as light falls across painted skin, fur, and layered adornment. The background remains subdued, allowing the gesture and materials to carry the scene. Details in the headdress, face paint, and chest piece are clearly defined, holding the moment in tension and readiness. Captured within a Native American fine art photography context, the image emphasizes action held just before release.\n\n© Wayne Heim",
     "alt": "Native American warrior with face paint raising a bow overhead, wearing traditional headdress and chest piece in a painterly scene.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-6NQ6hQZ/0/LM599HhPqKD7B5LjM2ddv6PQCpW6xpL3hLCk7VcbQ/XL/_HF27324-Edit-XL.jpg",
@@ -1185,6 +1185,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-6NQ6hQZ/1/MGtzcDRG4J5ZqsWJwLLB4qPKJ7GpssFwzHXnnvZBs/S/_HF27362-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Native-Americans/n-3qSRW8/i-6NQ6hQZ/A",
+
     "keywords": [
       "Native American art prints",
       "Native American fine art photography",
@@ -1196,18 +1197,24 @@ export const galleryData = [
       "painterly Native American portraits",
       "spirit of the West"
     ],
-    "story": "From up here it doesn't look like justice. It looks like geometry.\n\nThat's the comfort of the high ground - it converts people into angles.\n\nThe men below are about to learn what the cliffs already know: every road in this canyon was drawn by somebody who meant it.",
+
+    "story": "Silence, sounds, and seasons.\nStrength of hunger gather within. Patience of song mistaken for slumber. Cold, isolated, protected and hidden. Time and how, rides in on mother's wind. Springing forward, a thaw brings rise. Hungry, now focused on season's change.",
     "notes": "Rather than depicting motion itself, this image holds at the threshold of it. The raised bow introduces a vertical force that directs the eye upward, while the grounded stance anchors the figure in place. This contrast creates a controlled tension, where the moment feels suspended rather than resolved. The surrounding restraint keeps attention on the figure's posture and intent, allowing the narrative to emerge through direction and readiness rather than action.",
     "rating": 4,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color"
     ],
+
     "visibility": "show",
     "sortOrder": 24,
+
     "themes": {
       "hunters-native-americans-na-narratives-color": 6
     },
-    "contentSource": "ai"
+
+    "contentSource": "human",
+    noSketch: true
   },
   {
     "id": "i-dzbLJ9N",

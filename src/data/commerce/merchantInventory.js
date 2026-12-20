@@ -1,10 +1,7 @@
 import { galleryDataMap } from "../galleryMaps/MasterGalleryData.mjs";
 import { preferredNativeNarrativePath } from '../../utils/nativeNarrativeRoutes.mjs';
-import { galleryData as engrainedGalleryData } from "../Other/K4-Select-Series/Engrained/Engrained-Series.mjs";
 import {
-  MERCHANT_ENGRAINED_GALLERY_PATH,
   MERCHANT_SITE_URL,
-  getEngrainedMerchantOffersForImage,
   getMerchantOffersForImage,
 } from "./merchantOffers.js";
 
@@ -67,14 +64,8 @@ export function listMerchantLandingVariants() {
     }
   }
 
-  for (const image of engrainedGalleryData || []) {
-    if (!visible(image)) continue;
-    const galleryPath = MERCHANT_ENGRAINED_GALLERY_PATH;
-    const chapterUrl = `${MERCHANT_SITE_URL}${galleryPath}/${image.id}`;
-    for (const offer of getEngrainedMerchantOffersForImage({ image, galleryPath, pageUrl: chapterUrl })) {
-      variants.push({ image, allImages: engrainedGalleryData, galleryPath, chapterUrl, variantPath: offer.variantPath, productKey: offer.productKey, offer });
-    }
-  }
+  // Engrained has its own artwork, individual pricing and storefront. It is
+  // intentionally excluded from Merchant feeds and shared paper-family routing.
 
   return variants;
 }

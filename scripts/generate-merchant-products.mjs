@@ -98,6 +98,7 @@ export function buildCandidateItems({ baselineItems, variants }) {
   const offerById = new Map();
   for (const record of variants) {
     const { offer } = record;
+    if (offer.seriesKey === "engrained" || /(?:^|\/)Engrained(?:\/|$)/i.test(record.galleryPath)) continue;
     if (offerById.has(offer.id)) throw new Error(`Duplicate Merchant offer id: ${offer.id}`);
     offerById.set(offer.id, offer);
     const exact = baselineById.get(offer.id);
@@ -194,7 +195,7 @@ export function buildDiffReport({ baselineItems, candidateItems, offerById, engr
       artistProofs: "Excluded. AP products are synthesized inventory, not approved catalog rungs for this feed flip.",
       limitedExclusivity: "Artwork with an actually offered Chronicle or Legend size has no Sketch or Foundation feed variants.",
       engrainedExclusivity: "A valid Engrained release is a limited offer for its linked artwork group; open paper feed variants are excluded even where the current paper-page filter still exposes them.",
-      engrainedInventory: "Visible priced Engrained records are included unless explicitly offline/sold-out. Declared zero inventory is emitted out_of_stock; missing inventory is treated as not declaring an offline state.",
+      engrainedInventory: "All Engrained wood editions are excluded from Merchant listings by Wayne's ruling. Dedicated gallery pages and individual storefront pricing remain available.",
       publicFeedSafety: "Candidate output only unless --publish is explicitly supplied.",
     },
   };
@@ -221,7 +222,7 @@ function getEngrainedExclusions(includedOfferIds) {
     id: image.id,
     visibility: image.visibility ?? null,
     availability: image.availability ?? null,
-    reason: !image.linkedImageId ? "missing-linked-paper-image" : !image.price ? "missing-price" : !image.imageSize ? "missing-size" : "hidden-or-offline",
+    reason: "engrained-excluded-by-policy",
   }));
 }
 

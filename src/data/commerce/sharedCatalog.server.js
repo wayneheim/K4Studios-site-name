@@ -6,7 +6,7 @@ import {getSizeCount} from '../editionPolicy.js';
 import {getK4MerchantReturnPolicy,getSketchOfferShippingDetails} from './merchantPolicies.mjs';
 import {buildSharedProductGroup} from '../../lib/commerce/sharedProductGroup.mjs';
 import architecture from './merchantArchitecture.json' with {type:'json'};
-export const excludedMerchantPath = value => /(?:^|\/)(?:Expeditions|Archive|Archives|Archived)(?:\/|$)/i.test(value);
+export const excludedMerchantPath = value => /(?:^|\/)(?:Engrained|Expeditions|Archive|Archives|Archived)(?:\/|$)/i.test(value);
 export const sharedMerchantEnabled = () => (process.env.K4_MERCHANT_ARCHITECTURE || architecture.mode) === 'shared';
 export const merchantQueryCompatibilityEnabled = () => process.env.K4_MERCHANT_QUERY_COMPAT === '1';
 let cached;

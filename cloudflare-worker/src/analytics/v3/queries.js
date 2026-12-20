@@ -1,7 +1,8 @@
 import { V3_DATACENTER_ASNS } from './model.js';
-import { entryVisit } from './entry-engagement.js';
+import { entryVisit, compareEntryNavigationRows } from './entry-engagement.js';
 import { SHOPPING_STAGES } from './shopping.js';
 import { getArmatureSummary } from '../../../../src/utils/armatureEvents.mjs';
+import { summarizeGeoPageDepth } from './geo-page-depth.js';
 
 const EASTERN_TIME_ZONE = 'America/New_York';
 const diagnosticAsnList = V3_DATACENTER_ASNS.join(',');
@@ -25,7 +26,7 @@ function shiftDay(day, offset) {
   return new Date(Date.UTC(year, month - 1, date + offset)).toISOString().slice(0, 10);
 }
 
-function easternDayStartSql(day) {
+export function easternDayStartSql(day) {
   const [year, month, date] = day.split('-').map(Number);
   const target = Date.UTC(year, month - 1, date);
   let candidate = target;
@@ -97,20 +98,22 @@ export async function getV3CoreSummary(env, { windowKey = 'today', now = new Dat
     `).bind(...bounds, ...bounds),
     env.DB.prepare(`
       WITH scoped AS MATERIALIZED (
-        SELECT landing_page,entry_source,visitor_id,visitor_status,visitor_geo,image_geo,site_device,image_device,page_view_count,entry_evidence,shopping_activity
+        SELECT session_id,landing_page,entry_source,visitor_id,visitor_status,visitor_geo,image_geo,site_device,image_device,page_view_count,entry_evidence,shopping_activity
         FROM analytics_v3_daily_sessions WHERE day BETWEEN ? AND ?
       ), visitor_statuses AS MATERIALIZED (
         SELECT visitor_id,MAX(CASE WHEN visitor_status='new' THEN 1 ELSE 0 END) saw_new,
           MAX(CASE WHEN visitor_status='returning' THEN 1 ELSE 0 END) saw_returning
         FROM scoped WHERE visitor_id IS NOT NULL AND visitor_id<>'' GROUP BY visitor_id
       ), geo_members AS (
-        SELECT 'visitor_geo' kind,COALESCE(visitor_geo,image_geo) label,visitor_id,shopping_activity
+        SELECT 'visitor_geo' kind,COALESCE(visitor_geo,image_geo) label,visitor_id,shopping_activity,page_view_count,session_id
         FROM scoped WHERE COALESCE(visitor_geo,image_geo) IS NOT NULL AND visitor_id IS NOT NULL AND visitor_id<>''
         UNION ALL
-        SELECT 'image_geo',image_geo,visitor_id,shopping_activity FROM scoped
+        SELECT 'image_geo',image_geo,visitor_id,shopping_activity,page_view_count,session_id FROM scoped
         WHERE image_geo IS NOT NULL AND visitor_id IS NOT NULL AND visitor_id<>''
       ), geo_visitors AS (
         SELECT kind,label,visitor_id,
+          SUM(COALESCE(page_view_count,0)) page_views,COUNT(DISTINCT session_id) sessions,
+          COUNT(DISTINCT CASE WHEN COALESCE(page_view_count,0)=0 THEN session_id END) unrecorded_sessions,
           MAX(CASE WHEN ${SHOPPING_STAGES.map(({ event }) => `COALESCE(json_extract(shopping_activity,'$.${event}'),0)>0`).join(' OR ')} THEN 1 ELSE 0 END) shopping_activity,
           ${SHOPPING_STAGES.map(({ event }) => `SUM(COALESCE(json_extract(shopping_activity,'$.${event}'),0)) ${event}`).join(',')}
         FROM geo_members GROUP BY kind,label,visitor_id
@@ -119,6 +122,9 @@ export async function getV3CoreSummary(env, { windowKey = 'today', now = new Dat
           'newVisitors',SUM(v.saw_new),
           'returningVisitors',SUM(CASE WHEN v.saw_new=0 AND v.saw_returning=1 THEN 1 ELSE 0 END),
           'unknownVisitors',SUM(CASE WHEN v.saw_new=0 AND v.saw_returning=0 THEN 1 ELSE 0 END),
+          'pageDepth',json_group_array(json_object(
+            'status',CASE WHEN v.saw_new=1 THEN 'new' WHEN v.saw_returning=1 THEN 'returning' ELSE 'unknown' END,
+            'pageViews',g.page_views,'sessions',g.sessions,'unrecordedSessions',g.unrecorded_sessions)),
           'shoppingVisitors',SUM(CASE WHEN g.shopping_activity>0 THEN 1 ELSE 0 END),
           'shoppingEvents',json_object(${SHOPPING_STAGES.map(({ event }) => `'${event}',SUM(g.${event})`).join(',')})
         ) visitor_mix FROM geo_visitors g JOIN visitor_statuses v USING(visitor_id)
@@ -232,8 +238,9 @@ export async function getV3CoreSummary(env, { windowKey = 'today', now = new Dat
   const topSession = (kind, limit) => sessionRows.filter((row) => row.kind === kind)
     .map((row) => ({ label: row.label, count: Number(row.count || 0),
       ...(row.visitor_mix ? (() => {
-        const { shoppingVisitors, shoppingEvents, ...visitorMix } = JSON.parse(row.visitor_mix);
-        return { visitorMix, ...(shoppingVisitors > 0 ? { shoppingVisitors, shoppingEvents } : {}) };
+        const { shoppingVisitors, shoppingEvents, pageDepth, ...visitorMix } = JSON.parse(row.visitor_mix);
+        return { visitorMix, ...summarizeGeoPageDepth(pageDepth),
+          ...(shoppingVisitors > 0 ? { shoppingVisitors, shoppingEvents } : {}) };
       })() : {}) }))
     .sort((a, b) => (b.count - a.count) || a.label.localeCompare(b.label)).slice(0, limit);
   const imageViewGeoCounts = new Map(top('image_geo_views', Number.MAX_SAFE_INTEGER)
@@ -256,7 +263,7 @@ export async function getV3CoreSummary(env, { windowKey = 'today', now = new Dat
       graded: Number(row.graded || 0),
       gradeTotal: Number(row.grade_total || 0)
     }))
-    .sort((a, b) => (b.entries - a.entries) || a.label.localeCompare(b.label))
+    .sort(compareEntryNavigationRows)
     .slice(0, 25);
   return {
     window,
@@ -290,9 +297,9 @@ export async function getV3CoreSummary(env, { windowKey = 'today', now = new Dat
       chapters: Number(row.chapters || 0)
     })),
     acquisition: topSession('entry_source', 10),
-    visitorGeography: topSession('visitor_geo', 20),
+    visitorGeography: topSession('visitor_geo', Number.MAX_SAFE_INTEGER),
     siteDevices: topSession('site_device', 5), imageDevices: topSession('image_device', 5),
-    imageGeography: topSession('image_geo', 20).map((row) => ({
+    imageGeography: topSession('image_geo', Number.MAX_SAFE_INTEGER).map((row) => ({
       ...row, imageViews: imageViewGeoCounts.get(row.label) || 0
     })),
     armature: getArmatureSummary(top),

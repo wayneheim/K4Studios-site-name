@@ -329,6 +329,7 @@ export async function handleTrackRequest(request, env, ctx) {
       pagePath: normalizedPagePath,
       entryReferrer: normalizedEntryReferrer,
       referrer: normalizedDocumentReferrer,
+      previousPage: normalizedPreviousPage,
       utmSource: normalizedUtmSource,
       utmMedium: normalizedUtmMedium,
       utmCampaign: normalizedUtmCampaign

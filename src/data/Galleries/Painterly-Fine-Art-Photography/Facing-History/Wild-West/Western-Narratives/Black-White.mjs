@@ -6222,7 +6222,7 @@ export const galleryData = [
   },
   {
     "id": "i-5csGp2n",
-    "title": "The Aim Comes at You",
+    "title": "Your Move",
     "description": "A man in a bowler hat and a dark coat aims a long rifle directly toward the camera, holding it with both hands, in a black-and-white close portrait made at Echoes of the West, Medora, North Dakota. The rifle barrel fills the frame, the man's face half-hidden behind it, the bowler low over his eyes and the dark coat closing the rest. The close frame holds the whole aim in a single glance — barrel, bowler, and mustache, the pale background taking the rest. This painterly narrative Western photograph is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A man in a bowler hat and a dark coat aims a long rifle directly toward the camera, holding it with both hands, in a black-and-white close portrait.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-5csGp2n/0/NQBbvPwJfsjBsPcDFtQBnhmQtRTxL6LHTCWrk8j7f/XL/_HF26044-XL.jpg",
@@ -6253,7 +6253,7 @@ export const galleryData = [
       "north dakota",
       "painterly photography"
     ],
-    "story": "The barrel comes at you, and the bowler stays where it is. The rifle fills the frame, and the face hides behind it. The mustache holds its line, and the coat holds the dark. The aim does not waver. The barrel does not turn — and the face does not come out from behind it.",
+    "story": "\"Well? I'm waiting on you now. I've said my piece without opening my mouth. Whatever happens next starts with you, and we both know it.\"",
     "notes": "The first formal fact is the barrel: the long rifle cuts diagonally across the frame, the muzzle at the upper left, the man's hands gripping it at the center. The second is the face, half-hidden behind the rifle, the bowler low over the eyes and the mustache the only clear line. The third is the gray itself — the monochrome treatment turning the dark coat into a mass of shadow, the pale background dissolving into soft light. In the lineage of the Pictorialist portrait, the image lets a single aim hold a whole frame, and it withholds what the aim is for. The non-traditional choice is the direction: the rifle points at the viewer, and the viewer is the thing being aimed at. The effect is confronting and held; the viewer stands where the barrel points, and the barrel does not turn away.",
     "rating": 4,
     "galleries": [
@@ -7887,7 +7887,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The hat stays low, and the two stay close. The plaid holds the light, and the trees hold the shade. Nothing has been said. The arms do not loosen — and the moment does not ask for more.",
+    "story": "I never believed this day would come. I willed it anyway — through thought, hope, prayer, and a little blind luck. How doesn't matter now. You're here. You're safe. That's the whole prayer answered.",
     "notes": "The first formal fact is the embrace: the two held close at the center, which gives the frame its shape and its stillness. The second is the hat, its wide brim low over their faces, which gives the kiss its privacy. The third is the gray itself — the monochrome treatment turning the soft trees into a field of tone, the light dissolving into shade behind the couple. In the lineage of the Pictorialist portrait, the image lets a single embrace hold a whole afternoon, and it withholds what was said before. The non-traditional choice is the quiet: no gesture is made for the camera, no face turns toward it, and the frame is about the holding, not the showing. The effect is tender and unhurried; the viewer stands outside the embrace, and the embrace does not open.",
     "rating": 4,
     "galleries": [
@@ -7997,7 +7997,7 @@ export const galleryData = [
   },
   {
     "id": "i-zhz33Wx",
-    "title": "The Hand on His Shoulder",
+    "title": "Say It Again",
     "description": "Three men struggle in a confrontation, one man grabbing another by the shoulder as the second raises a hand and a third reaches in from the side, in a black-and-white photograph made at Old Bedford Village, Pennsylvania. The grip holds the center man's shoulder, the raised hand holds the air, and the third man reaches in from the side while the wooden doorway holds the dark behind them. The close frame holds the whole struggle in a single glance — beard, brim, and the three hands at work — and lets the monochrome hold the tension on their faces. This painterly narrative Western photograph is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "Three men struggle in a confrontation, one man grabbing another by the shoulder as the second raises a hand and a third reaches in from the side, in a black-and-white photograph.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-2026/OBV-Wild-West-2026-Expedition/i-zhz33Wx/1/L4QSvQT3LHhphJZ9jKpbwZTZvfbkJ4BMNzCw38rwJ/XL/_HF22123-Edit-Edit-Edit-XL.jpg",
@@ -8026,7 +8026,7 @@ export const galleryData = [
       "pennsylvania",
       "painterly photography"
     ],
-    "story": "The grip stays on the shoulder, and the hand stays up. The doorway holds the dark, and the three hold the shape of it. Nothing has been settled. The hand does not drop — and the shoulder does not turn away.",
+    "story": "\"Take your hand off me and say it again. Go on. I want to hear how brave it sounds without somebody holding you up. That's what I thought. Now we understand each other.\"",
     "notes": "The first formal fact is the grip: the hand on the center man's shoulder, which gives the frame its pressure and its center. The second is the raised hand, held up in the air, which gives the struggle its pause. The third is the gray itself — the monochrome treatment turning the wooden doorway into a field of tone, the dark dissolving into shadow behind the three men. In the lineage of the Pictorialist portrait, the image lets a single grip hold a whole confrontation, and it withholds what was said before the hands went up. The non-traditional choice is the crowding: three men fill the frame, no one steps back, and the frame is about the pressure, not the punch. The effect is tight and held; the viewer stands in the doorway with them, and the grip does not let go.",
     "rating": 4,
     "galleries": [
@@ -8277,7 +8277,7 @@ export const galleryData = [
   },
   {
     "id": "i-pPwW7Tm",
-    "title": "She Turns",
+    "title": "Did You Call Me?",
     "description": "A black-and-white photograph of a young girl with long hair, wearing a light blouse and a patterned neckerchief, turning to look back over her shoulder at the camera against a soft, muted painterly background, made at Fiddlers Green, South Dakota. Her long hair falls over her shoulder as her face comes back toward the camera, the patterned neckerchief holding her throat while the soft light holds the rest of the frame. The close portrait holds the whole turn in a single glance — hair, neckerchief, and the face looking back — and lets the monochrome hold the soft light on her cheek. This painterly narrative Western photograph is a One-Image Movie — a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
     "alt": "A black-and-white photograph of a young girl with long hair, wearing a light blouse and a patterned neckerchief, turning to look back over her shoulder at the camera against a soft, muted painterly background.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-pPwW7Tm/0/NW5h3bns2h4492T9vmZT276bjhzDfvXFFtHPZ4KhX/XL/_HF28320-Edit-XL.jpg",
@@ -8302,7 +8302,7 @@ export const galleryData = [
       "south dakota",
       "painterly photography"
     ],
-    "story": "The hair falls long over the shoulder, and the face comes back with it. The neckerchief holds the throat, and the soft light holds the rest. The look does not come all the way around. The hair does not move — and the turn does not finish.",
+    "story": "I wasn't going to look back. I promised myself that at the gate. Then my name came over my shoulder like it still belonged to somebody else, and here I am, halfway turned, deciding all over again.",
     "notes": "The first formal fact is the turn: the face coming back over the shoulder, which gives the frame its shape and its tension. The second is the hair, the long hair falling over the shoulder, which gives the turn its softness. The third is the gray itself — the monochrome treatment turning the soft background into a field of tone, the light dissolving into shade behind the girl. In the lineage of the Pictorialist portrait, the image lets a single turn hold a whole afternoon, and it withholds what made her look back. The non-traditional choice is the incompleteness: the turn does not finish, the face does not come all the way around, and the frame is about the looking back, not the arriving. The effect is quiet and held; the viewer meets the look, and the look does not settle.",
     "rating": 4,
     "galleries": [

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import vm from 'node:vm';
 import ts from 'typescript';
+import { createRequire } from 'node:module';
 
 const source = await readFile(new URL('../../src/utils/analytics.ts', import.meta.url), 'utf8');
 const layout = await readFile(new URL('../../src/layouts/BaseLayout.astro', import.meta.url), 'utf8');
@@ -10,6 +11,7 @@ assert.ok(bridge, 'Identity bridge must execute inline before deferred analytics
 const code = ts.transpileModule(source, {
   compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 }
 }).outputText;
+const require = createRequire(new URL('../../src/utils/analytics.ts', import.meta.url));
 
 function browser({ visitorId, bridgeFirst = false, blocked = false } = {}) {
   let clock = Date.parse('2026-11-19T15:00:00Z');
@@ -45,7 +47,7 @@ function browser({ visitorId, bridgeFirst = false, blocked = false } = {}) {
     addEventListener() {}, removeEventListener() {}, scrollY: 0 };
   let context;
   const load = () => {
-    context = vm.createContext({ exports: {}, window, document, location, history: window.history,
+    context = vm.createContext({ exports: {}, require, window, document, location, history: window.history,
       localStorage, sessionStorage, Date: BrowserDate, URL, URLSearchParams, crypto: globalThis.crypto,
       performance: { getEntriesByType: () => [] }, console, Blob, queueMicrotask, setTimeout() {},
       navigator: { sendBeacon(_url, body) { payloads.push(body); return true; } },
@@ -91,6 +93,9 @@ for (const bridgeFirst of [false, true]) {
 
   const existing = browser({ bridgeFirst, visitorId: 'previously-seen-browser' });
   assert.equal((await existing.pageView()).visitor_status, 'returning');
+  existing.advance(31 * 24 * 60 * 60 * 1000);
+  existing.reload();
+  assert.equal((await existing.pageView()).visitor_status, 'returning', 'A browser returning after the raw retention window retains its identity');
 
   const laterPage = browser({ bridgeFirst });
   await laterPage.pageView();

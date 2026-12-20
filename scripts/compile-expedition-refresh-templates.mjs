@@ -20,6 +20,8 @@ for(const source of sources){const pages={},pageFolder=path.join(stage,'dist/Oth
   assert.ok(/^[A-Za-z0-9_-]+$/.test(firstKey||''),'Missing built card image key');
   let cardHTML=outer(html,card).replace(new RegExp(firstKey,'g'),'{{KEY}}').replace(/Image\s+\d+/g,'Image {{NUMBER}}');
   const cardNodes=document(cardHTML),button=cardNodes.find(n=>n.attributes['data-lightbox-open']!==undefined),img=cardNodes.find(n=>n.nodeName==='img'),frame=cardNodes.find(n=>has(n,'image-frame'));
+  const metadata=cardNodes.find(n=>has(n,'image-meta'));
+  assert.ok(metadata&&has(metadata.parentNode,'image-card'),'Image numbers and IDs must be outside the image button: '+source.slug+' page '+page);
   set(button,'data-large-src','{{LARGE}}');set(button,'data-image-id','{{KEY}}');set(img,'src','{{THUMB}}');set(img,'width','{{WIDTH}}');set(img,'height','{{HEIGHT}}');set(img,'loading','{{LOADING}}');set(frame,'style','--image-aspect: {{WIDTH}} / {{HEIGHT}};');
   // Serialize the modified card once during preparation, never per request.
   const modifiedCard=cardNodes.find(n=>has(n,'image-card'));cardHTML=serializeOuter(modifiedCard);

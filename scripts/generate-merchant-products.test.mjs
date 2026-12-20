@@ -48,13 +48,15 @@ test("feed render and parse preserve text metadata", () => {
   assert.deepEqual(parsed[0], baseline);
 });
 
-test("candidate links exactly match inventory, including Engrained's own wood route", () => {
+test("Merchant candidates exclude Engrained even if supplied by an old inventory", () => {
   const woodProduct = { productKey: "engrained-i-wood", seriesKey: "engrained", seriesLabel: "Engrained Series", size: '16" x 24"', medium: "Baltic Birch", unitPrice: 1650, currency: "USD", description: "Wood print." };
   const woodOffer = { id: "i-wood-engrained", groupId: "i-test", imageId: "i-wood", linkedImageId: "i-test", lane: "engrained", productKey: woodProduct.productKey, seriesKey: "engrained", seriesLabel: woodProduct.seriesLabel, size: woodProduct.size, material: woodProduct.medium, price: 1650, currency: "USD", availability: "in_stock", chapterUrl: "https://www.k4studios.com/Other/Engrained/i-wood", link: "https://www.k4studios.com/Other/Engrained/i-wood/print/engrained-i-wood", product: woodProduct };
-  const variants = [{ image: { id: "i-wood", title: "Wood" }, galleryPath: "/Other/Engrained", offer: woodOffer }];
-  const { items } = buildCandidateItems({ baselineItems: [baseline], variants });
-  assert.equal(items[0]["g:link"], woodOffer.link);
+  const variants = [variant("sketch-5x7-pearl", "i-test-sketch", 25), { image: { id: "i-wood", title: "Wood" }, galleryPath: "/Other/Engrained", offer: woodOffer }];
+  const { items, offerById } = buildCandidateItems({ baselineItems: [baseline, { ...baseline, "g:id": woodOffer.id, "g:link": woodOffer.link }], variants });
+  assert.equal(items.length, 1);
+  assert.equal(items[0]["g:id"], baseline["g:id"]);
+  assert.equal(offerById.has(woodOffer.id), false);
   assert.deepEqual(validateCandidateLinks(items, variants), []);
-  assert.match(renderProductSitemap(items, "2026-11-30T00:00:00.000Z"), /<loc>https:\/\/www\.k4studios\.com\/Other\/Engrained\/i-wood\/print\/engrained-i-wood<\/loc>/);
+  assert.doesNotMatch(renderProductSitemap(items, "2026-11-30T00:00:00.000Z"), /engrained/i);
 });
 

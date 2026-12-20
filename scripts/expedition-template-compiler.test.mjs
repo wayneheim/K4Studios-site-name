@@ -17,8 +17,8 @@ test('remote build templates use the downloaded pages and image keys without a l
     <div class="api-status">Showing images 1–24 of 48 from this gallery</div>${pager('top')}
     <section class="image-grid" data-expedition-slug="${slug}" data-astro-cid-fixture>
       <article class="image-card" data-astro-cid-fixture><button data-lightbox-open data-image-id="${seed}" data-large-src="old.jpg" aria-label="Image 48">
-        <span class="image-frame" data-astro-cid-fixture><img src="old.jpg" width="10" height="20" alt="Image 48"></span><span>i-${seed}</span>
-      </button></article>
+        <span class="image-frame" data-astro-cid-fixture><img src="old.jpg" width="10" height="20" alt="Image 48"></span>
+      </button><div class="image-meta"><span>Image 48</span><span>i-${seed}</span></div></article>
     </section>${pager('bottom')}
     <astro-island component-url="/_astro/ExpeditionLikeButton.js" renderer-url="/_astro/client.js" props="old-${seed}"></astro-island>
     </body>`;
@@ -41,4 +41,10 @@ test('remote build templates use the downloaded pages and image keys without a l
   assert.ok(html.includes('i-FreshPublicImage'));
   assert.ok(!html.includes('DifferentBuildKey0'));
   assert.ok(!html.includes('{{'));
+  // Refuse to republish older build HTML that puts selectable IDs in a button.
+  write(`Other/Expeditions/${sources[0].slug}/index.html`,
+    page(sources[0].slug,'OldBuildKey').replace('</button><div class="image-meta">','<div class="image-meta">').replace('</div></article>','</div></button></article>'));
+  assert.throws(()=>execFileSync(process.execPath,[path.resolve('scripts/compile-expedition-refresh-templates.mjs'),stage,'--asset-origin='+origin],{
+    cwd:root,env:{...process.env,DEPLOY_URL:''},stdio:['ignore','pipe','pipe'],
+  }),error=>/Image numbers and IDs must be outside the image button/.test(error.stderr.toString()));
 });

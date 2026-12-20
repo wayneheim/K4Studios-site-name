@@ -22,6 +22,10 @@ const DIRECT_MARKET_COUNTRIES = new Set(['US', 'CA', 'GB', 'AU', 'NZ']);
 const COORDINATED_CRAWL_CHROME_MAJORS = new Set([118, 119, 120]);
 const COORDINATED_CRAWL_FIREFOX_MAJORS = new Set([121]);
 const DEEP_CONTENT_PATH = /^\/(?:Galleries|Other)\//i;
+// Apply the observed signature to public page paths, including video pages
+// and future content sections. Private/API/tracking paths are not content.
+const OBSERVED_CRAWL_PAGE = /^\/(?!\/|_|(?:admin|api|track|edge-event)(?:\/|$))[^\s?#]*$/i;
+const DECEMBER_LINUX_CRAWL_UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36';
 
 // These are analytics events only. The commerce service remains authoritative
 // for carts, checkout, payment, and orders.
@@ -70,11 +74,36 @@ function hasObservedFrozenBrowserFingerprint(userAgent) {
     || COORDINATED_CRAWL_FIREFOX_MAJORS.has(firefoxMajor);
 }
 
+// December 13: 891 rotating IPs shared this exact Linux fingerprint, claimed
+// the homepage, and omitted the browser attribution our collector supplies.
+// Match the combined signature, never a consumer ASN or Linux alone.
+// Later crawl events can populate previous_page; that is not independent
+// browser-entry evidence and must not let a filtered visit reappear.
+export function isObservedLinuxHomepageCrawl(row = {}) {
+  return String(row.ua || '') === DECEMBER_LINUX_CRAWL_UA
+    && OBSERVED_CRAWL_PAGE.test(String(row.page || ''))
+    && isHomePageReferrer(row.referer)
+    && !row.entry_referrer && !row.document_referrer
+    && !row.utm_source && !row.utm_medium && !row.utm_campaign;
+}
+
 export function isCoordinatedProxyCrawlRequest(request, context = {}) {
   if (request?.cf?.botManagement?.verifiedBot) return false;
   if (headerValue(request, 'Cookie').split(';').some((part) => part.trim() === 'k4_activity_ok=1')) {
     return false;
   }
+
+  if (isObservedLinuxHomepageCrawl({
+    ua: context.userAgent || headerValue(request, 'User-Agent'),
+    page: context.pagePath,
+    referer: headerValue(request, 'Referer'),
+    entry_referrer: context.entryReferrer,
+    document_referrer: context.referrer,
+    previous_page: context.previousPage,
+    utm_source: context.utmSource,
+    utm_medium: context.utmMedium,
+    utm_campaign: context.utmCampaign,
+  })) return true;
 
   const country = String(request?.cf?.country || '').toUpperCase();
   if (!country || DIRECT_MARKET_COUNTRIES.has(country)) return false;

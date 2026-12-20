@@ -1,6 +1,8 @@
-import { mergeEntryEvidence, parseEntryEvidence } from './entry-engagement.js';
+import { mergeEntryEvidence, parseEntryEvidence, compareEntryNavigationRows } from './entry-engagement.js';
 import { SHOPPING_STAGES, shoppingTotal, mergeShoppingCounts, shoppingImageIds } from './shopping.js';
 import { isRotatingProxyCrawler } from '../../shared/rotating-proxy-crawl.js';
+import { isObservedLinuxHomepageCrawl, isCommerceAnalyticsEvent } from '../../shared/analytics-write-gate.js';
+import { summarizeGeoPageDepth } from './geo-page-depth.js';
 import {decodeCollectionControl,COLLECTION_ACTION_LABELS,COLLECTION_SERIES_LABELS} from '../../../../src/utils/collectionControlEvent.mjs';
 import { ARMATURE_EVENT_TYPES, ARMATURE_ACTION_LABELS, getArmatureDimensions, getArmatureSummary } from '../../../../src/utils/armatureEvents.mjs';
 
@@ -233,6 +235,7 @@ function isV3BrowserEvent(row) {
   const sourceIp = String(row?.ip || row?.ip_hash || '').trim();
   return Boolean(row && row.source === 'js' && row.session_id && row.visitor_id
     && !isRotatingProxyCrawler(row)
+    && !(isObservedLinuxHomepageCrawl(row) && !isCommerceAnalyticsEvent(row.event_type))
     && !V3_INTERNAL_IPS.has(sourceIp)
     && !V3_EXCLUDED_IPV4_PREFIXES.some((prefix) => sourceIp.startsWith(prefix))
     && !V3_DATACENTER_ASNS.includes(Number(row.cf_asn))
@@ -507,11 +510,25 @@ export function summarizeV3Rollup(batch, label = 'Archive sample') {
       merged.get(value).add(row.visitorId || row.sessionId);
     });
     return [...merged].map(([itemLabel, visitors]) => {
-      const shoppingSessions = batch.sessions.filter((row) => shoppingTotal(row.shoppingActivity) && predicate(row)
+      const matchingSessions = batch.sessions.filter((row) => predicate(row)
         && (typeof field === 'function' ? field(row) : row[field]) === itemLabel);
+      const shoppingSessions = matchingSessions.filter((row) => shoppingTotal(row.shoppingActivity));
       const shoppers = new Set(shoppingSessions.map((row) => row.visitorId || row.sessionId));
+      const pageVisitors = new Map();
+      if (includeMix) for (const row of matchingSessions) {
+        const id = row.visitorId || row.sessionId;
+        const mix = periodVisitors.get(id) || {};
+        const visitor = pageVisitors.get(id) || { status: mix.sawNew ? 'new' : mix.sawReturning ? 'returning' : 'unknown',
+          pageViews: 0, sessions: new Set(), unrecordedSessions: new Set() };
+        visitor.pageViews += Number(row.pageViewCount || 0);
+        visitor.sessions.add(row.sessionId);
+        if (!Number(row.pageViewCount || 0)) visitor.unrecordedSessions.add(row.sessionId);
+        pageVisitors.set(id, visitor);
+      }
       return { label: itemLabel, count: visitors.size,
         ...(includeMix ? { visitorMix: classifyVisitorMix([...visitors].map((id) => periodVisitors.get(id) || {})),
+          ...summarizeGeoPageDepth([...pageVisitors.values()].map(visitor => ({ ...visitor,
+            sessions: visitor.sessions.size, unrecordedSessions: visitor.unrecordedSessions.size }))),
           ...(shoppers.size ? { shoppingVisitors: shoppers.size,
             shoppingEvents: mergeShoppingCounts(shoppingSessions.map(row => row.shoppingActivity)) } : {}) } : {}) };
     })
@@ -537,7 +554,7 @@ export function summarizeV3Rollup(batch, label = 'Archive sample') {
       grouped.set(row.landingPage, item);
     });
     return [...grouped.values()]
-      .sort((a, b) => (b.entries - a.entries) || a.label.localeCompare(b.label))
+      .sort(compareEntryNavigationRows)
       .slice(0, 25);
   })();
   const oimDomainFunnel = (() => {
@@ -639,13 +656,13 @@ export function summarizeV3Rollup(batch, label = 'Archive sample') {
         .map(([day, visitors]) => ({ day, ...classifyVisitorMix(visitors) }))
     },
     acquisition: topSessionField('entrySource', 10),
-    visitorGeography: topDistinctVisitors((row) => row.visitorGeo || row.imageGeo, 20, () => true, true),
+    visitorGeography: topDistinctVisitors((row) => row.visitorGeo || row.imageGeo, Number.MAX_SAFE_INTEGER, () => true, true),
     siteDevices: topDistinctVisitors('siteDevice', 5, (row) => Boolean(row.siteDevice)),
     imageDevices: topDistinctVisitors('imageDevice', 5, (row) => Boolean(row.imageDevice)),
     imageGeography: (() => {
       const viewCounts = new Map(top('image_geo_views', Number.MAX_SAFE_INTEGER)
         .map((row) => [row.label, row.count]));
-      return topDistinctVisitors('imageGeo', 20, (row) => Boolean(row.imageGeo), true)
+      return topDistinctVisitors('imageGeo', Number.MAX_SAFE_INTEGER, (row) => Boolean(row.imageGeo), true)
         .map((row) => ({ ...row, imageViews: viewCounts.get(row.label) || 0 }));
     })(),
     armature: getArmatureSummary(top),

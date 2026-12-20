@@ -56,6 +56,23 @@ export const themes = [
     }
   },
   {
+    "name": "Landscapes",
+    "slug": "landscapes-engrained",
+    "dataset": "src/data/Other/K4-Select-Series/Engrained/Engrained-Series.mjs",
+    "description": "Landscapes from the Engrained Series.",
+    "visible": true,
+    "imageCount": 9,
+    "firstImage": "i-6rWZnHP",
+    "scope": "gallery",
+    "showOn": {
+      "section": true,
+      "gallery": true,
+      "all": true
+    },
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "updatedAt": "2026-12-12T00:00:00.000Z"
+  },
+  {
     "name": "Cowboys & Horses",
     "slug": "cowboys-and-horses-narrative",
     "dataset": "src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",

@@ -40,8 +40,6 @@ export function prepareMerchantReleaseInputs({root=process.cwd(),mode=sharedMerc
   for(const row of artworkRoutes.moved)if(row.archived)routing.retiredById[row.id]=row.to;
   for(const row of artworkRoutes.gone)routing.retiredById[row.id]=null;
   for(const [id,group] of catalog.byImageId)routing.canonicalById[id]=new URL(group.canonicalUrl).pathname;
-  for(const row of catalog.byOfferId.values())if(row.offer.seriesKey==='engrained'&&row.entry.image.id!==row.group.imageId)
-    routing.defaultPrintById[row.entry.image.id]=row.offer.productKey;
   const rules=[],exceptions=new Map(),galleries=new Set();
   for(const row of catalog.byOfferId.values()) {
     const old=new URL(row.entry.offer.link),canonical=new URL(row.group.canonicalUrl);

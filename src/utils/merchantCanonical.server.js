@@ -10,7 +10,7 @@ export function canonicalArtworkLink(value) {
 export function canonicalArtworkSitemapLink(value) {
  if(routing.mode!=='shared')return value;
  const url=new URL(value,'https://www.k4studios.com');
- if(/\/(?:Archive|Archives|Archived|Expeditions)(?:\/|$)/i.test(url.pathname))return value;
+ if(/\/(?:Engrained|Archive|Archives|Archived|Expeditions)(?:\/|$)/i.test(url.pathname))return value;
  const id=url.pathname.match(/\/(i-[A-Za-z0-9]+)(?:-sketch|\/print\/[^/]+)?\/?$/)?.[1];
  return id&&routing.canonicalById[id]?'https://www.k4studios.com'+routing.canonicalById[id]:value;
 }

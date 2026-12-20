@@ -28,6 +28,13 @@ routes = [
 [vars]
 CHECKOUT_ALERTS_ENABLED = "true"
 IMAGE_NATIVE_WAF_SYNC = "true"
+RETENTION_ENABLED = "true"
+RETENTION_ACCOUNT_ID = "c5ae1f4fcace74d8a47cae50fc60a198"
+
+# Approved hourly maintenance: 1 x 24 = 24 Cloudflare invocations/day;
+# zero Netlify calls. Missing usage secret or archive binding means no deletion.
+[triggers]
+crons = ["0 * * * *"]
 
 [[services]]
 binding = "K4_COMMERCE"
@@ -50,3 +57,7 @@ bucket_name = "k4-images"
 [[r2_buckets]]
 binding = "IMAGE_PUBLIC_DISPLAY"
 bucket_name = "k4-public-display"
+
+[[r2_buckets]]
+binding = "ANALYTICS_ARCHIVE"
+bucket_name = "k4-analytics-private-archive"

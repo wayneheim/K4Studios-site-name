@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildV3RollupBatch, getV3ActionLabel, getV3DeviceLabel, isV3CoreEvent, isV3GoogleScreenshotAutomation, summarizeV3Rollup } from '../src/analytics/v3/model.js';
 import { renderDashboardV3 } from '../src/analytics/v3/renderer.js';
+import { compareEntryNavigationRows } from '../src/analytics/v3/entry-engagement.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const archiveDir = path.resolve(here, '../d1-backups/purge-candidates-20260624-retention45-r2/raw_events');
@@ -224,7 +225,7 @@ assert.deepEqual(summary.cartFunnel.map((row) => row.count), [1, 1, 1, 1, 1, 1],
 assert.ok(html.indexOf('Top 25 Entry Navigation') < html.indexOf('Top 10 site pages'), 'entry navigation should render before site pages');
 assert.ok(html.includes('accent-entry') && html.includes('accent-site'), 'entry and site panels should use distinct header accents');
 assert.ok(summary.entryNavigation.length > 0 && summary.entryNavigation.length <= 25, 'entry navigation should contain at most 25 entry pages');
-assert.deepEqual(summary.entryNavigation.map((row) => row.label), summary.entryPages.map((row) => row.label), 'entry navigation should cover the same top 25 pages as entry ranking');
+assert.deepEqual(summary.entryNavigation, [...summary.entryNavigation].sort(compareEntryNavigationRows), 'entry navigation should prioritize white, gray and pink groups');
 assert.ok(html.includes('continued-col') && html.includes('chapter-col'), 'entry navigation should reserve fixed space for percentage columns');
 assert.ok(html.includes('entry-navigation-zero'), 'entry navigation rows with zero continued and chapter sessions should use the dark-pink text treatment');
 assert.ok(html.includes('title="/Galleries/Painterly-Fine-Art-Photography/Facing-History/'), 'truncated entry navigation labels should retain their full path tooltip');

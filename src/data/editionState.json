@@ -3,7 +3,7 @@
     "version": "1.0",
     "description": "Edition state database - source of truth for edition counts and sales",
     "warning": "DO NOT manually edit sold counts. Use EditorPro or admin tools.",
-    "lastUpdated": "2026-08-11T19:25:46.801Z"
+    "lastUpdated": "2026-12-13T02:06:18.574Z"
   },
   "i-ncFcHDM:chronicle": {
     "imageId": "i-ncFcHDM",
@@ -301,7 +301,7 @@
     "series": "engrained",
     "editionLimit": 5,
     "printed": 2,
-    "sold": 0,
+    "sold": 1,
     "released": true,
     "firstReleaseDate": "2026-01-22T00:00:00.000Z",
     "artistProof": {
@@ -369,7 +369,7 @@
     "series": "engrained",
     "editionLimit": 5,
     "printed": 1,
-    "sold": 0,
+    "sold": 1,
     "released": true,
     "firstReleaseDate": "2026-01-22T00:00:00.000Z",
     "artistProof": {

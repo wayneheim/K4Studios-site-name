@@ -328,6 +328,7 @@ export default {
     "/Other/K4-Select-Series/Engrained/Engrained-Series/all": {
       "component": "/src/pages/Other/K4-Select-Series/Engrained/Engrained-Series/all.astro",
       "themes": [
+        "landscapes-engrained",
         "lore-and-legacy"
       ]
     }

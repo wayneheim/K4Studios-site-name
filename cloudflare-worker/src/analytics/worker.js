@@ -7,6 +7,7 @@ import {
   handleDashboardV3Request,
   handleDashboardV3UpdateRequest,
   handleDashboardV3DiagnosticsRequest,
+  handleRetentionRequest,
   handleDashboardV3EntryVisitsRequest
 } from "./v3/route.js";
 import {
@@ -14,6 +15,7 @@ import {
   handleLegacyPatternOverrideRequest
 } from "./v2/legacy-patterns.js";
 import { shouldPersistAnalyticsEvent } from "../shared/analytics-write-gate.js";
+import {runRetention} from './retention.js';
 import { handleOrderTrackerRequest } from "./orders/route.js";
 import { handleImageManagerRequest } from "./images/route.js";
 import { syncNativeWaf } from "../images/native-waf-sync.js";
@@ -9803,6 +9805,7 @@ async function handleTrackRequest(request, env, ctx) {
       pagePath: normalizedPagePath,
       entryReferrer: normalizedEntryReferrer,
       referrer: normalizedDocumentReferrer,
+      previousPage: normalizedPreviousPage,
       utmSource: normalizedUtmSource,
       utmMedium: normalizedUtmMedium,
       utmCampaign: normalizedUtmCampaign
@@ -10735,6 +10738,10 @@ function requireAuth2() {
 __name(requireAuth2, "requireAuth2");
 __name2(requireAuth2, "requireAuth");
 var worker_default = {
+  async scheduled(controller,env,ctx) {
+    ctx.waitUntil(runRetention(env).then(result=>console.log(JSON.stringify({job:'analytics-retention',ok:result.ok,status:result.status,deleted:result.deleted||0})))
+      .catch(()=>console.error('Analytics retention stopped: usage or storage verification unavailable')));
+  },
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname.startsWith("/__k4stats")) {
@@ -10783,6 +10790,9 @@ var worker_default = {
     }
     if (url.pathname === "/__k4stats-v3/update" && request.method === "POST") {
       return handleDashboardV3UpdateRequest(request, env, ctx);
+    }
+    if (url.pathname === "/__k4stats-v3/retention") {
+      return handleRetentionRequest(request,env);
     }
     if (url.pathname === "/__k4stats-v3/diagnostics") {
       return handleDashboardV3DiagnosticsRequest(request, env, ctx);

@@ -5,8 +5,9 @@ compact daily rollups.
 
 ## Request behavior
 
-- `GET /__k4stats-v3` reads only V3 summary tables. It never reads `raw_events`
-  and never performs writes.
+- `GET /__k4stats-v3` reads compact V3 summary and maintenance tables, plus
+  current account usage when retention is configured. It never reads
+  `raw_events` and never performs writes.
 - `POST /__k4stats-v3/update` reads at most 5,000 raw rows after the saved
   `last_raw_event_id`, incrementally updates summaries, and advances the cursor.
 - `GET /__k4stats-v3/diagnostics` reads non-core raw traffic only after the
@@ -164,6 +165,27 @@ panels use the existing session-summary query; no event writes or raw reads are
 added. Run `node cloudflare-worker/scripts/test-analytics-v3-geo-mix.mjs` to
 verify deduplication, window semantics, and the five-star display limit.
 
+Both geography tables include **Page loads**. Open a count to see anonymous
+groups such as three new visitors with one page load each. Counts sum existing
+session `page_view_count` values per visitor/location for the selected window;
+the image-viewer table includes only sessions attributed to that image location.
+Repeated sessions are combined per visitor, and a session spanning midnight is
+counted once. Equal-depth visitors are grouped without sending visitor IDs to
+the browser. All returned locations are displayed; the old twenty-location
+display cutoff is removed.
+
+These are recorded page-load events, including reloads, not distinct URLs or
+human/bot scores. `—` means no page-load count was recorded; `+` indicates
+incomplete counts in a mixture of measured/unmeasured sessions. Image-only
+entries do not manufacture a one-page count. Entry visit details also show
+recorded page loads and explain that unknown engagement is unmeasured evidence.
+The same nine summary queries are used; no raw-event scan, added request,
+event write, schema migration, history rebuild, polling or schedule is needed.
+
+Regression checks: `node cloudflare-worker/scripts/test-analytics-v3-geo-mix.mjs`
+and the existing entry-engagement/visitor-mix suites. Browser checks cover
+desktop hover, touch expansion, viewport fit and zero requests on expansion.
+
 ## Entry engagement
 
 Apply `migrations/2026-11-16-add-entry-engagement.sql` before deploying the
@@ -175,6 +197,14 @@ reliable measurements remain unknown. No raw-history rebuild is required.
 Entry rows show the mean of known visit grades (1 limited, 2 browsing, 3 strong).
 Unknown visits are excluded from the mean and counted in the badge tooltip.
 These grades describe observed engagement, not human/bot probability:
+
+Entry rows with any measured score but no continuation are gray, including
+direct chapter entries that did not continue. Other existing activity rows
+remain white; unscored rows without continuation or chapter activity remain
+pink. Entry navigation is ordered white, gray, then pink before selecting
+25 paths, with entry count and path as tie-breakers. Score badges retain
+their existing grade colors. This presentation uses existing summary fields
+and does not alter visitor counts, grades, event writes or query count.
 
 - 1: measured visible time or scroll, without stronger evidence. Time alone
   stays at this level even if the tab was visible for a long time.
@@ -227,3 +257,28 @@ node cloudflare-worker/scripts/test-analytics-v3-archive.mjs --days=7
 
 The harness uses the saved June retention export. It verifies the core filter,
 rollup shape, manual diagnostics gate, and estimated incremental write cost.
+
+## Automatic detail retention
+
+Approved hourly retention lives in `../retention.js` and
+`../retention-usage.js`; deployment and setup details are in
+`docs/analytics-retention-function-impact-2026-12-13.md` at the repository root.
+The stats page shows live storage and an expandable cleanup status panel.
+The authenticated, same-origin JSON POST `/__k4stats-v3/retention` runs the
+same one-batch action as cron. No polling or cleanup occurs on dashboard open.
+
+Missing `RETENTION_USAGE_TOKEN` pauses background work without D1/R2 calls.
+Never substitute deployed personal Wrangler OAuth or other production tokens.
+Usage is measured account-wide, the complete 14-day baseline excludes only
+recorded maintenance, and reservations are durable before any archive/delete.
+The 75% write ceiling is a maximum; the Free CPU limit also restricts runs to
+one batch of at most 250 rows. A saved `defer_until` budget pause makes later
+hourly/manual runs return after one state read, skipping provider/API, archive
+and write work until retry. Daily stops wait for UTC reset; pacing stops wait
+for the next hour. The admin panel shows this retry time with brown accents.
+The 30-Eastern-day cutoff matches V3 reporting.
+Verified private Standard archives expire after 90 days; identity tuples and
+existing visitor/fraud/commerce/settings/SERP records are preserved. Run
+`node cloudflare-worker/scripts/test-analytics-retention.mjs` from the root
+for the recovery, budget, auth and exact-snapshot SQL integration checks.
+

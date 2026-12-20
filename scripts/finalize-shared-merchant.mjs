@@ -10,7 +10,7 @@ export async function canonicalizeMerchantSitemaps(root=process.cwd()) {
     const updated=original.replace(/<loc>([^<]+)<\/loc>/g,(match,value)=>{
       const url=new URL(value.replaceAll('&amp;','&'));
       const id=url.pathname.match(/\/(i-[A-Za-z0-9]+)(?:-sketch|\/print\/[^/]+)?\/?$/)?.[1];
-      if(!id||!routing.canonicalById[id]||/\/(?:Archive|Archives|Archived|Expeditions)(?:\/|$)/i.test(url.pathname))return match;
+      if(!id||!routing.canonicalById[id]||/\/(?:Engrained|Archive|Archives|Archived|Expeditions)(?:\/|$)/i.test(url.pathname))return match;
       const canonical='https://www.k4studios.com'+routing.canonicalById[id];
       if(canonical===url.href)return match;
       changedEntries++;return '<loc>'+canonical+'</loc>';

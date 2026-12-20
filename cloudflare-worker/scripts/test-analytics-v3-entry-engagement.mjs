@@ -3,6 +3,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { readFile, readdir, mkdir, writeFile } from 'node:fs/promises';
 import vm from 'node:vm';
 import ts from 'typescript';
+import { createRequire } from 'node:module';
 import { gradeEntryEvidence, mergeEntryEvidence } from '../src/analytics/v3/entry-engagement.js';
 import { buildV3RollupBatch } from '../src/analytics/v3/model.js';
 import { updateV3Rollups } from '../src/analytics/v3/updater.js';
@@ -43,7 +44,7 @@ assert.equal(buildV3RollupBatch([{ ...lifecycle(), cf_asn: 207990 }]).sessions.l
 const db = new DatabaseSync(':memory:');
 db.exec(`CREATE TABLE raw_events (
   id INTEGER PRIMARY KEY,ts TEXT,event_type TEXT,target_id TEXT,page TEXT,session_id TEXT,visitor_id TEXT,
-  referer TEXT,entry_referrer TEXT,document_referrer TEXT,source TEXT,source_layer TEXT,country TEXT,
+  referer TEXT,entry_referrer TEXT,document_referrer TEXT,previous_page TEXT,source TEXT,source_layer TEXT,country TEXT,
   region TEXT,city TEXT,cf_asn INTEGER,ua TEXT,ip TEXT,ip_hash TEXT,utm_source TEXT,utm_medium TEXT,
   utm_campaign TEXT,page_instance_id TEXT,engaged_ms INTEGER
 ); CREATE INDEX idx_raw_events_ts ON raw_events(ts);`);
@@ -190,6 +191,7 @@ const context = { exports: {}, window, document, location, history: window.histo
   navigator: { sendBeacon: (_url, blob) => { payloads.push(blob); return true; } }, Blob,
   fetch: async (_url, options) => { payloads.push(options.body); return { status: 204, ok: true }; },
   console, setTimeout() {}, queueMicrotask, Image: class {} };
+context.require = createRequire(new URL('../../src/utils/analytics.ts', import.meta.url));
 vm.runInNewContext(clientCode, context);
 context.exports.initScrollDepthTracking();
 const emitWindow = (type, event = {}) => (windowEvents.get(type) || []).forEach((callback) => callback(event));
@@ -283,3 +285,34 @@ assert.ok(renderDashboardV3({summary:{topImages:[thisOrder]}}).includes('<summar
 const refs = JSON.parse(db.prepare("SELECT shopping_activity FROM analytics_v3_daily_images WHERE image_id='i-options'").get().shopping_activity)._sessions;
 assert.deepEqual(refs,['session-1']);
 console.log('Image progress colors passed: other-image quotes/payments/orders stay blue; image-specific completion turns green.');
+
+// More than 25 entry paths ensure activity/scored rows survive the display cap.
+const colorDay=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York'}).format(now);
+function colorFixture(id,label,pages,grade,chapter=false){
+  db.prepare(`INSERT INTO analytics_v3_daily_sessions
+    (day,session_id,visitor_id,landing_page,page_view_count,entry_evidence,image_geo)
+    VALUES (?,?,?,?,?,?,?)`).run(colorDay,id,id,label,pages,grade===null?null:JSON.stringify({grade}),chapter?'Kent, Ohio, US':null);
+}
+for(let i=0;i<30;i++)for(let n=0;n<2;n++)colorFixture(`pink-${i}-${n}`,`/zz-pink-${String(i).padStart(2,'0')}`,1,null);
+colorFixture('white-continued','/category-white',2,2);
+colorFixture('white-chapter','/category-white-chapter',1,null,true);
+colorFixture('gray-stop','/category-gray',1,1);
+colorFixture('gray-chapter','/category-gray-chapter',1,2,true);
+statements.length=0;
+const colored=await getV3CoreSummary(env,{now});
+assert.equal(colored.entryNavigation.length,25);
+for(const label of ['/category-white','/category-white-chapter','/category-gray','/category-gray-chapter']){
+  assert.ok(colored.entryNavigation.some(r=>r.label===label),'Activity and scored rows must precede the unmeasured stops before the top-25 cutoff');
+}
+const positions=Object.fromEntries(colored.entryNavigation.map((r,i)=>[r.label,i]));
+assert.ok(positions['/category-white']<positions['/category-gray']);
+assert.ok(positions['/category-white-chapter']<positions['/category-gray']);
+assert.ok(positions['/category-gray']<positions['/zz-pink-00']);
+const coloredHtml=renderDashboardV3({summary:colored});
+assert.ok(coloredHtml.includes('<tr class="entry-navigation-measured"><td title="/category-gray"'));
+assert.ok(coloredHtml.includes('<tr class="entry-navigation-measured"><td title="/category-gray-chapter"'),'A score with no continuation is gray even when the entry is a chapter');
+assert.ok(coloredHtml.includes('<tr class="entry-navigation-zero"><td title="/zz-pink-00"'));
+assert.ok(coloredHtml.includes('gray: scored, no continuation'));
+assert.equal(statements.length,9);
+assert.ok(statements.every(sql=>!/\braw_events\b|\bINSERT\b|\bUPDATE\b|\bDELETE\b/i.test(sql)));
+console.log('Entry row colors/order passed: white then measured gray then unmeasured pink, including chapter entries and selection before the 25-row cap; same read-only summary batch.');

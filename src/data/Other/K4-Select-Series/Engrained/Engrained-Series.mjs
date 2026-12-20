@@ -2135,6 +2135,7 @@ export const galleryData = [
 
     "visibility": "show",
     "sortOrder": 19,
+    "themes": { "landscapes-engrained": 8 },
     "contentSource": "ai",
     "editionSize": 5,
     "imageSize": `40" × 22"`,
@@ -2191,6 +2192,7 @@ export const galleryData = [
 
     "visibility": "show",
     "sortOrder": 18,
+    "themes": { "landscapes-engrained": 7 },
     "editionSize": 5,
     "imageSize": `12" × 24"`,
     "price": "$1100",
@@ -2250,6 +2252,7 @@ export const galleryData = [
 
     "visibility": "show",
     "sortOrder": 17,
+    "themes": { "landscapes-engrained": 6 },
     "editionSize": 5,
     "imageSize": `20" × 30"`,
     "price": "$2200",
@@ -2307,6 +2310,7 @@ export const galleryData = [
 
     "visibility": "show",
     "sortOrder": 16,
+    "themes": { "landscapes-engrained": 5 },
     "editionSize": 5,
     "imageSize": `24" × 36"`,
     "price": "$3300",
@@ -2372,6 +2376,7 @@ export const galleryData = [
 
     "visibility": "show",
     "sortOrder": 15,
+    "themes": { "landscapes-engrained": 4 },
     "editionSize": 5,
     "imageSize": `24" × 36"`,
     "price": "$3000",
@@ -2429,6 +2434,7 @@ export const galleryData = [
 
     "visibility": "show",
     "sortOrder": 14,
+    "themes": { "landscapes-engrained": 3 },
     "editionSize": 5,
     "imageSize": `20" × 40"`,
     "price": "$2900",
@@ -2494,6 +2500,7 @@ export const galleryData = [
 
     "visibility": "show",
     "sortOrder": 13,
+    "themes": { "landscapes-engrained": 2 },
     "editionSize": 5,
     "imageSize": `12" × 24"`,
     "price": "$1100",
@@ -2553,6 +2560,7 @@ export const galleryData = [
 
     "visibility": "show",
     "sortOrder": 12,
+    "themes": { "landscapes-engrained": 1 },
     "editionSize": 5,
     "imageSize": `12" × 36"`,
     "price": "$1650",
@@ -2612,6 +2620,7 @@ export const galleryData = [
 
     "visibility": "show",
     "sortOrder": 11,
+    "themes": { "landscapes-engrained": 0 },
     "editionSize": 5,
     "imageSize": `40" × 24"`,
     "price": "$3200",

@@ -41,6 +41,10 @@ for (const turboMode of [false, true]) {
         const request = route.request(), url = new URL(request.url());
         if (url.origin !== origin) return route.abort();
         if (url.pathname.endsWith('/contentClassificationRegistry')) {
+          // Reproduce the editor tunnel's cached pre-edit registry response.
+          if (request.method() === 'GET' && !url.searchParams.has('_t')) {
+            return route.fulfill({ json: { images: { [key]: { classification: 'scout' } } } });
+          }
           const event = { httpMethod: request.method(), body: request.postData() };
           if (request.method() === 'POST') posts.push(request.postDataJSON());
           const response = await module.exports.handler(event);
@@ -79,9 +83,11 @@ for (const turboMode of [false, true]) {
       await oim.click();
       await expectState(true, false);
       await humanSave;
+      await page.getByText('OIM saved.', { exact: true }).last().waitFor();
       assert.equal((await api.readRecords())[0].contentSource, 'human');
       assert.equal(Object.hasOwn(JSON.parse(registry).images[key], 'scout'), false);
       await page.reload(); await expectState(true, false);
+      await page.getByText('Mark saved.', { exact: true }).last().waitFor();
       await scout.click(); await expectState(false, true);
       await page.reload(); await expectState(false, true);
       await scout.click(); await expectState(false, false);

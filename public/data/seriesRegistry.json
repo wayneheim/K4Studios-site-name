@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "2.0",
-    "lastUpdated": "2026-12-09T02:36:30.065Z",
+    "lastUpdated": "2026-12-19T22:06:38.975Z",
     "editionDataMigrated": "2025-12-27T01:58:37.244Z",
     "lastSyncFrom": "Engrained-Series.mjs",
     "oneImageMovieMarkedAt": "2026-06-05T16:24:54.142Z"
@@ -4689,7 +4689,9 @@
     "i-vDwX3B8:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs": "s-8FQRyhx",
     "i-49n73fN:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs": "s-x3tUPjB",
     "i-BzksKgR:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-PL6cNRe",
-    "i-DmX6WnR:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-dDwuhFB"
+    "i-DmX6WnR:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-dDwuhFB",
+    "i-6NQ6hQZ:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-wuwwYLw",
+    "i-6NQ6hQZ:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs": "s-wuwwYLw"
   },
   "series": {
     "s-BB65wHk": {
@@ -39078,21 +39080,31 @@
     "s-wuwwYLw": {
       "primaryImageId": "i-6NQ6hQZ",
       "tiers": [
-        "sketch",
-        "foundation",
         "chronicle"
       ],
-      "title": "High Ground Justice",
+      "title": "Change of Seasons",
       "src": "/img/i-6NQ6hQZ/l.jpg",
       "occurrences": [
         {
           "imageId": "i-6NQ6hQZ",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "High Ground Justice",
+          "title": "Change of Seasons",
+          "src": "/img/i-6NQ6hQZ/l.jpg"
+        },
+        {
+          "imageId": "i-6NQ6hQZ",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+          "title": "Change of Seasons",
+          "src": "/img/i-6NQ6hQZ/l.jpg"
+        },
+        {
+          "imageId": "i-6NQ6hQZ",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
+          "title": "Change of Seasons",
           "src": "/img/i-6NQ6hQZ/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 3,
       "excludeSizes": {},
       "createdAt": "2025-12-23T01:31:11.292Z",
       "editionData": {
@@ -104783,9 +104795,10 @@
       "primaryImageId": "i-LJqNMfd",
       "tiers": [
         "sketch",
-        "foundation"
+        "foundation",
+        "chronicle"
       ],
-      "title": "Under the Canopy",
+      "title": "Evening Conversation",
       "src": "/img/i-LJqNMfd/l.jpg",
       "occurrences": [
         {
@@ -104797,14 +104810,46 @@
         {
           "imageId": "i-LJqNMfd",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "Under the Canopy",
+          "title": "Evening Conversation",
           "src": "/img/i-LJqNMfd/l.jpg"
         }
       ],
       "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
-      "createdAt": "2026-12-02T01:18:21.807Z"
+      "createdAt": "2026-12-02T01:18:21.807Z",
+      "editionData": {
+        "chronicle": {
+          "soldBySize": {},
+          "printedBySize": {},
+          "artistProofsBySize": {
+            "11\" x 17\"": {
+              "printed": 0,
+              "sold": 0,
+              "availableForSale": false,
+              "price": null,
+              "reserved": 1,
+              "designation": "AP"
+            },
+            "20\" x 24\"": {
+              "printed": 0,
+              "sold": 0,
+              "availableForSale": false,
+              "price": null,
+              "reserved": 1,
+              "designation": "AP"
+            },
+            "16\" x 20\"": {
+              "printed": 0,
+              "sold": 0,
+              "availableForSale": false,
+              "price": null,
+              "reserved": 1,
+              "designation": "AP"
+            }
+          }
+        }
+      }
     },
     "s-dDwuhFB": {
       "primaryImageId": "i-DmX6WnR",
@@ -104812,7 +104857,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Lost and Found",
+      "title": "More Evening Conversation",
       "src": "/img/i-DmX6WnR/l.jpg",
       "occurrences": [
         {
@@ -104824,7 +104869,7 @@
         {
           "imageId": "i-DmX6WnR",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "Lost and Found",
+          "title": "More Evening Conversation",
           "src": "/img/i-DmX6WnR/l.jpg"
         }
       ],
