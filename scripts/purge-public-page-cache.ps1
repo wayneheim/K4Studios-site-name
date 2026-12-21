@@ -5,6 +5,7 @@ Purges an explicit list of K4 public page URLs using a dedicated Cloudflare toke
 Import a token from an ignored local file once. The saved token is protected by
 Windows DPAPI for the current Windows user; the plaintext import is removed.
 Later runs need only -UrlListFile. No environment or Wrangler login is changed.
+After the purge, re-fetches public URLs backed by build files and the published homepage's compiled stylesheets.
 .EXAMPLE
 npm run purge:pages -- -UrlListFile docs/gallery-landing-header-purge-urls-2026-12-10.txt -ImportTokenFile tmp/cloudflare-purge-token.txt
 .EXAMPLE
@@ -15,6 +16,7 @@ param(
     [Parameter(Mandatory = $true)][string]$UrlListFile,
     [string]$ImportTokenFile,
     [string]$ReportFile = '.netlify/public-page-cache-purge.json',
+    [string]$PublishDirectory = 'dist',
     [switch]$ValidateOnly
 )
 
@@ -32,6 +34,7 @@ function Get-ProjectPath([string]$relativePath) {
 
 $listPath = Get-ProjectPath $UrlListFile
 $reportPath = Get-ProjectPath $ReportFile
+$publishPath = Get-ProjectPath $PublishDirectory
 $urls = @(Get-Content -LiteralPath $listPath | ForEach-Object { $_.Trim() } | Where-Object { $_ } | Select-Object -Unique)
 if ($urls.Count -eq 0) { throw 'The URL list is empty.' }
 foreach ($value in $urls) {
@@ -63,12 +66,14 @@ foreach ($value in $urls) {
 }
 if ($ValidateOnly) { Write-Output "Validated $($urls.Count) public page URLs; no credential read or purge performed."; return }
 
+. (Join-Path $PSScriptRoot 'warm-purged-pages.ps1')
 $report = [ordered]@{
     startedAt = [DateTime]::UtcNow.ToString('o')
     status = 'running'
     requestedUrls = $urls.Count
     urls = $urls
     batches = @()
+    warm = @()
     credentialStorage = 'Windows DPAPI, current user; Git-ignored .netlify directory'
     plaintextImportRemoved = $false
     cachePolicyChanges = 0
@@ -76,6 +81,7 @@ $report = [ordered]@{
     newSchedules = 0
 }
 $importPath = $null
+$urlsPurged = 0
 try {
     if ($ImportTokenFile) {
         $importPath = Get-ProjectPath $ImportTokenFile
@@ -111,6 +117,7 @@ try {
             throw "Cloudflare cache purge failed (HTTP $httpStatus)."
         }
         if ($result.success -ne $true) { throw 'Cloudflare did not confirm the URL purge.' }
+        $urlsPurged += $batch.Count
         $report.batches += [ordered]@{ urls = $batch.Count; success = $true; completedAt = [DateTime]::UtcNow.ToString('o') }
     }
     $report.status = 'passed'
@@ -121,8 +128,27 @@ try {
     $cachePurgeToken = $null
     $headers = $null
     if ($secureToken) { $secureToken.Dispose() }
+    if ($urlsPurged -gt 0) {
+        try {
+            $report.warm = @(Invoke-PublicCacheWarm @($urls[0..($urlsPurged - 1)]) $publishPath)
+        } catch {
+            $report.warmError = 'The page warmer could not complete. The confirmed purge results above still apply.'
+        }
+        $warmIssues = @($report.warm | Where-Object { $_.status -ne 'fetched' }).Count
+        if ($report.warmError -or $warmIssues -gt 0) {
+            Write-Warning "Post-purge warming was incomplete. See $ReportFile for per-URL results."
+        }
+    }
     $report.completedAt = [DateTime]::UtcNow.ToString('o')
     [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($reportPath)) | Out-Null
     $report | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath $reportPath -Encoding UTF8
 }
-[ordered]@{ status = $report.status; urlsPurged = $urls.Count; batches = $report.batches.Count; plaintextImportRemoved = $report.plaintextImportRemoved; report = $ReportFile } | ConvertTo-Json -Compress
+[ordered]@{
+    status = $report.status
+    urlsPurged = $urlsPurged
+    batches = $report.batches.Count
+    urlsFetched = @($report.warm | Where-Object { $_.status -eq 'fetched' -and $_.url -cin $urls }).Count
+    stylesheetsFetched = @($report.warm | Where-Object { $_.status -eq 'fetched' -and $_.url -cmatch '^https://www\.k4studios\.com/_astro/.+\.css$' }).Count
+    plaintextImportRemoved = $report.plaintextImportRemoved
+    report = $ReportFile
+} | ConvertTo-Json -Compress

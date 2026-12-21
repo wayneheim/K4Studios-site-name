@@ -74,7 +74,8 @@ import { isPublishedOimImage } from '../data/publishedClassification.mjs';
 
 const SharedCollectionOrderModal = lazy(() => import('./commerce/CollectionOrderModal.jsx'));
 const ZoomOverlay = lazy(() => import("./ZoomOverlay.jsx"));
-const RebuiltScrollGrid = lazy(() => import("./RebuiltScrollGrid"));
+const loadChapterGrid = () => import("./RebuiltScrollGrid");
+const RebuiltScrollGrid = lazy(loadChapterGrid);
 const StoryShow = lazy(() => import("./Gallery-Slideshow.jsx"));
 const EngrainedOrderModal = lazy(() => import("./EngrainedOrderModal.jsx"));
 const SeriesOrderModal = lazy(() => import("./SeriesOrderModal.jsx"));
@@ -762,12 +763,26 @@ export default function ChapterGalleryBase({
   const [showNotes, setShowNotes] = useState(false);
   // Start hydration from the same mode SSR rendered; URL params switch this after mount.
   const [viewMode, setViewMode] = useState("flip");
+  const [gridStatus, setGridStatus] = useState("idle");
   const initialGridPendingRef = useRef(false);
   const [isZoomed, setIsZoomed] = useState(false);
   const [showArrowHint, setShowArrowHint] = useState(false);
   const [matColor, setMatColor] = useState("white");
   const [showMiniMenu, setShowMiniMenu] = useState(false);
   const [showArrows, setShowArrows] = useState(true);
+
+  const openGrid = async () => {
+    if (gridStatus === "loading") return;
+    setGridStatus("loading");
+    try {
+      await Promise.all([ensureFullGalleryLoaded(), loadChapterGrid()]);
+      setViewMode("grid");
+      setGridStatus("idle");
+      return true;
+    } catch {
+      setGridStatus("error");
+    }
+  };
 
   // 🔧 HYDRATION FIX: Enter chapters/grid mode on initial load if theme or view param is present
   // This runs after hydration to ensure URL params are respected on static pages
@@ -785,8 +800,7 @@ export default function ChapterGalleryBase({
     // Force grid view if theme or view=grid is present
     if ((hasTheme || hasViewGrid) && viewMode !== "grid") {
       initialGridPendingRef.current = true;
-      ensureFullGalleryLoaded().finally(() => {
-        setViewMode("grid");
+      openGrid().finally(() => {
         initialGridPendingRef.current = false;
       });
     }
@@ -1029,8 +1043,6 @@ export default function ChapterGalleryBase({
     document.documentElement.getAttribute("data-k4tour-open") === "1";
 
   // Nav handlers
-  const exitNavPendingRef = useRef(false);
-
   const goPrev = async (e) => {
     e?.stopPropagation();
     e?.preventDefault?.();
@@ -1076,30 +1088,20 @@ export default function ChapterGalleryBase({
     setCurrentIndex(newIndex);
   };
   const goGrid = async (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
     e?.stopPropagation();
     e?.preventDefault?.();
     if (tourOpen()) return;
     setShowNotes(false);
-    await ensureFullGalleryLoaded();
-    setViewMode("grid");
-    track("grid_open");
+    if (await openGrid()) track("grid_open");
   };
   const goExit = (e) => {
     e?.stopPropagation();
-    e?.preventDefault?.();
-    if (tourOpen() || !basePath || exitNavPendingRef.current) return;
-
     track("exit_to_gallery", {
       imageId: currentId || null,
       pageType: 'image',
       trigger: 'chapter_exit_button'
     });
-
-    exitNavPendingRef.current = true;
-    // Give keepalive/beacon dispatch a brief head start before hard navigation.
-    window.setTimeout(() => {
-      window.location.href = basePath;
-    }, 75);
   };
 
   // Enter chapters
@@ -2164,6 +2166,12 @@ export default function ChapterGalleryBase({
                       </div>
                     </div>
 
+                    {gridStatus !== "idle" && (
+                      <p role="status" className="text-center text-sm text-gray-600 my-2">
+                        {gridStatus === "loading" ? "Opening chapter index…" : "The chapter index could not load. Try the grid button again."}
+                      </p>
+                    )}
+
                     {/* Mobile Series Icons - row below toolbar, above Play Show */}
                     {isMobile && (() => {
                       const currentImage = galleryData[currentIndex];
@@ -2925,7 +2933,7 @@ export default function ChapterGalleryBase({
 
             {/* Grid View */}
             {viewMode === "grid" && (
-              <Suspense fallback={null}>
+              <Suspense fallback={<p role="status" className="text-center text-sm text-gray-600 my-2">Opening chapter index…</p>}>
                 <RebuiltScrollGrid
                   galleryData={galleryData}
                   galleryKey={basePath}

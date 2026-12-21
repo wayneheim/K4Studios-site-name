@@ -21,20 +21,25 @@ export default function ChapterGalleryDirect({
     throw new Error(`Missing direct gallery config for ${galleryPath}`);
   }
 
-  const loadFullGallery = () => {
+  const loadFullGallery = async () => {
     const loader = galleryLoaders[directConfig.galleryModulePath];
     if (!loader) {
       throw new Error(`Missing gallery module loader for ${directConfig.galleryModulePath}`);
     }
 
-    return loader().then(async (mod) => {
-      const images=mod.galleryData || [];
-      if(!productGroup)return images;
-      const response=await fetch('/merchant-canonical-paths.json');
-      if(!response.ok)throw Error('Canonical artwork navigation data unavailable');
-      const routes=await response.json();
-      return images.map(image=>({...image,canonicalArtworkPath:routes.canonicalById[image.id] || `${galleryPath}/${image.id}`}));
-    });
+    if (!productGroup) return (await loader()).galleryData || [];
+
+    const [{ galleryData = [] }, routes] = await Promise.all([
+      loader(),
+      fetch('/merchant-canonical-paths.json').then(response => {
+        if (!response.ok) throw new Error('Canonical artwork navigation data unavailable');
+        return response.json();
+      }),
+    ]);
+    return galleryData.map(image => ({
+      ...image,
+      canonicalArtworkPath: routes.canonicalById[image.id] || `${galleryPath}/${image.id}`,
+    }));
   };
 
   return (
