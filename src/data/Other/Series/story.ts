@@ -94,7 +94,7 @@ export const seriesStory = [
     title: "◈ Engrained Series — Where Story Meets Object",
     subhead: null,
     paragraphs: [
-      "Engrained works fuse image and material into a single object. Printed directly into hand-selected Baltic Birch using a custom 5-layer UV process, the grain of the wood becomes inseparable from the story itself.",
+      "Engrained works fuse image and material into a single object. Printed directly into hand-selected Birch using a custom 5-layer UV process, the grain of the wood becomes inseparable from the story itself.",
       "Unlike conventional wood prints that flatten or overpower with solid ink, the Engrained process selectively controls where white underlayer is applied — allowing the natural grain to show through and participate in the final composition. Each knot, swirl, and texture adds meaning and warmth, creating a visual and tactile dialogue between image and material.",
       "Because every panel carries its own unique grain pattern, no two Engrained pieces are ever truly identical — even within the same edition. The wood doesn't just hold the image; it becomes part of it.",
       "Some legacy Engrained works were originally designated as editions of 50. Those editions have now been permanently closed early and capped at five numbered works per image. Existing /50 markings remain part of each work's documented history and do not indicate that additional numbered works will be produced. One Artist Proof may exist outside the numbered edition."
@@ -127,7 +127,7 @@ export const seriesStory = [
     subhead: null,
     paragraphs: [
       "Materials are not selected à la carte. Each series is paired with papers, substrates, and production methods chosen to support its scale, intent, and longevity.",
-      "Chronicle and Legend works are produced on museum-grade fine art papers. Engrained works are fused directly into Baltic Birch, creating a finished object rather than a mounted print.",
+      "Chronicle and Legend works are produced on museum-grade fine art papers. Engrained works are fused directly into Birch, creating a finished object rather than a mounted print.",
       "In rare cases, alternate materials are available for institutional or large-scale placements. Contact us for details."
     ]
   }

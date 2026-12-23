@@ -53,7 +53,7 @@ export const painterlyStory = [
   {
     subhead: "Engrained Prints on Wood",
     paragraphs: [
-      "Experience art that merges with the natural texture of Baltic Birch. Wayne’s Engrained series fuses painterly photography and wood, creating dimensional pieces that are as tactile as they are visually striking."
+      "Experience art that merges with the natural texture of Birch. Wayne’s Engrained series fuses painterly photography and wood, creating dimensional pieces that are as tactile as they are visually striking."
     ]
   },
 

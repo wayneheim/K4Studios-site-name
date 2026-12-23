@@ -32,7 +32,7 @@ export const facingFAQ = [
     q: "Are prints available, and what makes the Engrained Series special?",
     a: [
       "Yes — every painterly image is available as an archival fine art print on paper, metal, or as part of the signature <a href='/Other/K4-Select-Series/Engrained'>Engrained Series</a> on wood.",
-      "The Engrained Series uses a unique UV printing process, allowing the natural Baltic Birch grain to show through selected areas, creating a tactile, one-of-a-kind piece ideal for collectors."
+      "The Engrained Series uses a unique UV printing process, allowing the natural Birch grain to show through selected areas, creating a tactile, one-of-a-kind piece ideal for collectors."
     ],
   },
   {

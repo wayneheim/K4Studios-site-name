@@ -354,7 +354,7 @@ export const faqItems = [
   {
     q: 'Can I compare print materials before choosing a landscape image?',
     a: [
-      'Yes. Every image page lists available substrates - archival paper and select wood presentations including the Engrained Series Baltic Birch panels. For landscape work specifically, wood substrates can complement the tonal range of mountain and water imagery particularly well. Material details and size options are inside each image page. Questions about a specific piece? Reach Wayne at <a href="mailto:wayne@k4studios.com">wayne@k4studios.com</a>.',
+      'Yes. Every image page lists available substrates - archival paper and select wood presentations including the Engrained Series Birch panels. For landscape work specifically, wood substrates can complement the tonal range of mountain and water imagery particularly well. Material details and size options are inside each image page. Questions about a specific piece? Reach Wayne at <a href="mailto:wayne@k4studios.com">wayne@k4studios.com</a>.',
     ],
   },
   {

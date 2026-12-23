@@ -67,7 +67,7 @@ export const cowboyFAQ = [
   {
     q: "Are cowboy fine art prints available for purchase?",
     a: [
-      "Yes. Cowboy photographs are available as archival fine art prints on museum-quality paper, as well as select works in the Engrained Series — printed directly onto Baltic Birch.",
+      "Yes. Cowboy photographs are available as archival fine art prints on museum-quality paper, as well as select works in the Engrained Series — printed directly onto Birch.",
       "In the Engrained Series, natural wood grain becomes part of the image, adding material depth that complements the rugged character of cowboy portraiture."
     ],
   },

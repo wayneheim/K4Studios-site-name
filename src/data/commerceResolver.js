@@ -94,7 +94,7 @@ function resolveStandardCommerce({ image, galleryPath, pageUrl, merchantSketch }
         label: "Engrained",
         title: "Also Available in Engrained Series",
         description:
-          "This image is also available as a stunning wood print on Baltic birch, featuring Wayne's signature UV layering process.",
+          "This image is also available as a stunning wood print on birch, featuring Wayne's signature UV layering process.",
         imageSize: engrained.imageSize || null,
         price: engrained.price || null,
         priceValue: moneyToNumber(engrained.price),

@@ -20,17 +20,20 @@ test('real browser transport uses one simple cross-origin POST per action, with 
   await page.evaluate(()=>{
    const selection={theme:null,horizontal:true,vertical:true,favorites:false,oim:true,series:'sketch',searchActive:true,query:'never record this'};
    for(const oim of [true,false])window.k4track('collection_control',{galleryId:'/Galleries/Test',pageType:'gallery',trigger:'oim',sourceLayer:'collection_control_oim_v1',collectionControl:{version:1,action:'oim',eventId:crypto.randomUUID(),selection:{...selection,oim},resultCount:oim?2:5}});
+   window.k4track('page_view');
   });
-  for(let attempt=0;attempt<100&&requests.length<2;attempt++)await new Promise(resolve=>setTimeout(resolve,20));
-  assert.equal(requests.length,2);assert.ok(requests.every(req=>req.method==='POST'));
+  for(let attempt=0;attempt<100&&requests.length<3;attempt++)await new Promise(resolve=>setTimeout(resolve,20));
+  assert.equal(requests.length,3);assert.ok(requests.every(req=>req.method==='POST'));
   assert.ok(requests.every(req=>req.headers['content-type'].startsWith('text/plain')));
-  assert.deepEqual(requests.map(req=>req.body.collection_control.selection.oim),[true,false]);
-  assert.deepEqual(requests.map(req=>req.body.collection_control.resultCount),[2,5]);
-  assert.deepEqual(requests.map(req=>req.body.event_order),[1,2]);
-  assert.equal(new Set(requests.map(req=>req.body.collection_control.eventId)).size,2);
-  assert.ok(requests.every(req=>req.body.event_ts_ms===req.body.collection_control.eventTsMs));
-  assert.ok(!JSON.stringify(requests).includes('never record this'));
-  assert.ok(!JSON.stringify(requests).includes('private-title'));
-  assert.ok(requests.every(req=>req.body.document_referrer==='https://www.k4studios.com/Galleries/Previous/all'));
+  assert.equal(requests.filter(req=>req.body.event==='page_view').length,1);
+  const controls=requests.filter(req=>req.body.event==='collection_control');
+  assert.deepEqual(controls.map(req=>req.body.collection_control.selection.oim),[true,false]);
+  assert.deepEqual(controls.map(req=>req.body.collection_control.resultCount),[2,5]);
+  assert.deepEqual(controls.map(req=>req.body.event_order),[1,2]);
+  assert.equal(new Set(controls.map(req=>req.body.collection_control.eventId)).size,2);
+  assert.ok(controls.every(req=>req.body.event_ts_ms===req.body.collection_control.eventTsMs));
+  assert.ok(!JSON.stringify(controls).includes('never record this'));
+  assert.ok(!JSON.stringify(controls).includes('private-title'));
+  assert.ok(controls.every(req=>req.body.document_referrer==='https://www.k4studios.com/Galleries/Previous/all'));
  }finally{await browser.close();server.closeAllConnections();await new Promise(resolve=>server.close(resolve));}
 });

@@ -64,7 +64,7 @@ function generateKeywords(title, description) {
   if (descLower.includes('native') || descLower.includes('indian')) keywords.push('Native American');
   
   // Engrained-specific
-  keywords.push('Engrained', 'baltic birch', 'wood print', 'fine art');
+  keywords.push('Engrained', 'birch', 'wood print', 'fine art');
   
   // Dedupe and return
   return [...new Set(keywords)];
@@ -79,15 +79,15 @@ function generateAlt(title, description) {
   const descLower = description.toLowerCase();
   
   if (descLower.includes('cowboy') && !alt.toLowerCase().includes('cowboy')) {
-    alt = `${alt} - Cowboy fine art on Baltic birch by Wayne Heim`;
+    alt = `${alt} - Cowboy fine art on birch by Wayne Heim`;
   } else if (descLower.includes('landscape') || descLower.includes('mountain')) {
-    alt = `${alt} - Painterly landscape on Baltic birch by Wayne Heim`;
+    alt = `${alt} - Painterly landscape on birch by Wayne Heim`;
   } else if (descLower.includes('wwii') || descLower.includes('world war')) {
-    alt = `${alt} - WWII fine art on Baltic birch by Wayne Heim`;
+    alt = `${alt} - WWII fine art on birch by Wayne Heim`;
   } else if (descLower.includes('civil war')) {
-    alt = `${alt} - Civil War fine art on Baltic birch by Wayne Heim`;
+    alt = `${alt} - Civil War fine art on birch by Wayne Heim`;
   } else {
-    alt = `${alt} - Fine art on Baltic birch by Wayne Heim`;
+    alt = `${alt} - Fine art on birch by Wayne Heim`;
   }
   
   return alt;

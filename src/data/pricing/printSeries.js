@@ -76,9 +76,9 @@ const SPECIALTY_SERIES = [
     symbol: "◈",
     label: "Engrained",
     name: "Engrained Series",
-    subtitle: "Baltic Birch wood-panel editions",
+    subtitle: "Birch wood-panel editions",
     description:
-      "Select works are available as Baltic Birch wood-panel editions using K4's five-layer UV process.",
+      "Select works are available as Birch wood-panel editions using K4's five-layer UV process.",
     href: "/Other/K4-Select-Series/Engrained",
     cta: "View Engrained Series →",
     showEdition: true,

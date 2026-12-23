@@ -80,7 +80,7 @@ export const painterlyStory = [
   {
     subhead: "The Engrained Series — Painterly Images Printed on Wood",
     paragraphs: [
-      "Select painterly images are translated into physical artifacts through the Engrained Series — printed directly onto Baltic Birch using a multi-layer UV process.",
+      "Select painterly images are translated into physical artifacts through the Engrained Series — printed directly onto Birch using a multi-layer UV process.",
       "The natural wood grain moves through the image like memory, adding tactile depth and quiet imperfection that reinforces historical and narrative weight."
     ]
   },

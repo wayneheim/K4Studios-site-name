@@ -57,7 +57,7 @@
   {
     subhead: "From Photograph to Artifact",
     paragraphs: [
-      "Select works are translated into tactile objects through the Engrained Series - printed directly onto Baltic Birch so the natural grain becomes part of the image.",
+      "Select works are translated into tactile objects through the Engrained Series - printed directly onto Birch so the natural grain becomes part of the image.",
       "In these pieces, material and image work together. The photograph does not sit on the surface - it inhabits it. <a href='/Other/K4-Select-Series/Engrained'>Explore the Engrained series</a>."
     ]
   },

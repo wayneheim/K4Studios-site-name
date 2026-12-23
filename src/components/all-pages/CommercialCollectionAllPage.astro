@@ -178,7 +178,7 @@ const seoDescription = formatCopy(copy.seoDescription || `Browse ${imageCount} $
 // ✅ Authoritative definition block (per Quill: scope, authorship, completeness)
 const indexDefinition = formatCopy(copy.indexDefinition || `This page presents the complete ${variantName.toLowerCase()} archive of ${collectionName} by Wayne Heim.`);
 const indexLinkNote = formatCopy(copy.indexLinkNote || `All ${imageCount} images link to individual image pages with full stories, metadata, and collector information.`);
-const printAvailabilityNote = formatCopy(copy.printAvailabilityNote || `All works are available as fine art prints from ${getFormattedLowestStandardPrintPrice()}. Select images are also available in the Engrained Series - printed on Baltic Birch using a five-layer UV process - with pricing specific to each image.`);
+const printAvailabilityNote = formatCopy(copy.printAvailabilityNote || `All works are available as fine art prints from ${getFormattedLowestStandardPrintPrice()}. Select images are also available in the Engrained Series - printed on Birch using a five-layer UV process - with pricing specific to each image.`);
 const commercialH1 = formatCopy(copy.commercialH1 || `${collectionName} Fine Art Series`);
 const commercialDeck = formatCopy(copy.commercialDeck || `A collection of painterly fine art photography by Wayne Heim.`);
 const catalogEntranceTitle = formatCopy(copy.catalogEntranceTitle || `Story-Driven Fine Art Prints by Wayne Heim`);
@@ -189,7 +189,7 @@ const collectionIntroParagraphs = collectionIntro
   .map((paragraph) => paragraph.trim())
   .filter(Boolean);
 const gatewayCollectionName = formatCopy(copy.gatewayCollectionName || collectionName);
-const gatewayIntroCopy = formatCopy(copy.gatewayIntroCopy || `${imageCount} painterly ${variantName.toLowerCase()} ${collectionName.toLowerCase()} fine art photographs by Wayne Heim, available as archival fine art prints from ${getFormattedLowestStandardPrintPrice()}. Four edition tiers - open-edition studies to ultra-limited signed collector works - on fine art paper and Baltic Birch wood panels.`);
+const gatewayIntroCopy = formatCopy(copy.gatewayIntroCopy || `${imageCount} painterly ${variantName.toLowerCase()} ${collectionName.toLowerCase()} fine art photographs by Wayne Heim, available as archival fine art prints from ${getFormattedLowestStandardPrintPrice()}. Four edition tiers - open-edition studies to ultra-limited signed collector works - on fine art paper and Birch wood panels.`);
 const gatewaySubhead = formatCopy(copy.gatewaySubhead || "");
 const gatewaySupportingCopy = formatCopy(copy.gatewaySupportingCopy || `Every image below is a complete story in a single frame. Click any work to read the narrative, explore collector notes, and view print details.`);
 const allPageDoorwayLink = getGalleryDoorwayLink(basePath);
@@ -458,7 +458,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
   <div class="gallery-index-wrapper" id="top">
     <!-- K4 Studios Catalog Entrance -->
     <section class="collection-gateway catalog-entrance" aria-labelledby="gateway-heading">
-      <a class="gateway-artwork" href={gatewayHeroHref} aria-label={`Open artwork detail for ${gatewayHeroTitle}`}>
+      <a class="gateway-artwork" href={gatewayHeroHref} data-gallery-artwork-path={!copy.gatewayHeroHref && gatewayHeroItem ? '' : undefined} aria-label={`Open artwork detail for ${gatewayHeroTitle}`}>
         <span class="gateway-artwork-mat">
           <img
             src={gatewayHeroSrc}
@@ -547,7 +547,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
     </header>
 
     <span id="collection-browser" class="collection-browser-anchor" aria-hidden="true"></span>
-    {isEngrainedCollection && <p class="print-options-heading">Ultra-Limited Signature Editions &middot; Printed into Baltic Birch</p>}
+    {isEngrainedCollection && <p class="print-options-heading">Ultra-Limited Signature Editions &middot; Printed into Birch</p>}
     {!isEngrainedCollection && <>
     <!-- Available Print Series -->
     <section class="print-options" aria-label="Available print series">
@@ -779,6 +779,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
                 href={linkUrl}
                 class="card-artwork-link"
                 data-collection-image-link
+                data-gallery-artwork-path
                 data-image-id={item.id}
                 data-gallery-id={contentBasePath}
                 data-artwork-number={idx + 1}
@@ -844,7 +845,7 @@ const compactBreadcrumbHtml = breadcrumbHtml
               <div class="collector-note-overlay" data-notes-overlay>
                 <p class="collector-note-kicker">Collector Note</p>
                 <p class="collector-note-teaser">{collectorNoteTeaser || "Collector note preview available for this artwork."}</p>
-                <a class="collector-note-link" href={collectorNotesHref}>View full collector notes &rarr;</a>
+                <a class="collector-note-link" href={collectorNotesHref} data-gallery-artwork-path>View full collector notes &rarr;</a>
               </div>
             </div>
           </>

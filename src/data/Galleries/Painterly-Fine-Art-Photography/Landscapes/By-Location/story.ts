@@ -55,7 +55,7 @@ export const westernStory = [
     subhead: "American West – Scale, Silence, and Painterly Adventure",
     paragraphs: [
       `The American West is myth and memory—towering peaks, desert storms, open plains, and small towns that feel suspended in time. Wayne’s painterly landscape photography brings that legend to life through cinematic tones and emotional restraint.`,
-      `From Utah’s red rock amphitheaters to Wyoming’s wind-swept grasslands, these landscapes embody scale, silence, and frontier spirit. Many pair beautifully with the Engrained Series, where Baltic birch grain amplifies the natural texture of Western light.`,
+      `From Utah’s red rock amphitheaters to Wyoming’s wind-swept grasslands, these landscapes embody scale, silence, and frontier spirit. Many pair beautifully with the Engrained Series, where birch grain amplifies the natural texture of Western light.`,
       `These prints are ideal for collectors seeking a cinematic breath of open space—or anyone who wants the rhythm of the frontier to live on their walls.`
     ],
     list: [

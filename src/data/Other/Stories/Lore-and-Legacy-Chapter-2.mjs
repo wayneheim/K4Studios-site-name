@@ -57,7 +57,7 @@ export const storyData = [
   {
     "id": "i-5VmRqpZ",
     "title": "Do you HEAR me now?!",
-    "description": "Wayne Heim's baltic birch wall art captures the spirit of baltic birch wall art in this photography printed on wood image. Featuring museum quality historical prints, historically inspired photo on wood, and baltic birch wall art, it's ideal for baltic birch wall art enthusiasts. Discover printed on birch in photography. © Wayne Heim",
+    "description": "Wayne Heim's birch wall art captures the spirit of birch wall art in this photography printed on wood image. Featuring museum quality historical prints, historically inspired photo on wood, and birch wall art, it's ideal for birch wall art enthusiasts. Discover printed on birch in photography. © Wayne Heim",
     "alt": "Painterly Western image of a woman holding a stick across a fence, facing a man in a suit while another man stands nearby, set on a rural homestead.",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-5VmRqpZ/0/KGL3sL8qcVKdp7Vq8nz4N92mK9PccZCj4m7jSmQ6Q/XL/Do%20you%20hear%20me%20now%2042%20x%2020%20copy-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-5VmRqpZ/0/KGL3sL8qcVKdp7Vq8nz4N92mK9PccZCj4m7jSmQ6Q/XL/Do%20you%20hear%20me%20now%2042%20x%2020%20copy-XL.jpg",
@@ -122,7 +122,7 @@ export const storyData = [
   {
     "id": "i-rxQn29x",
     "title": "Last Hand",
-    "description": "This photography printed on wood artwork by Wayne Heim showcases photo printed on wood panel in a photo printed on wood panel style. Reflecting wood panel art, photography printed on wood, and photography printed on wood, it's suited for admirers of photo printed on wood panel. With baltic birch wall art elements. © Wayne Heim",
+    "description": "This photography printed on wood artwork by Wayne Heim showcases photo printed on wood panel in a photo printed on wood panel style. Reflecting wood panel art, photography printed on wood, and photography printed on wood, it's suited for admirers of photo printed on wood panel. With birch wall art elements. © Wayne Heim",
     "alt": "Painterly Western image of three cowboys on horseback racing forward, guns drawn, in a cloud of dust on the open prairie.",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-rxQn29x/0/LLpP9qSxK6BhKrTTsbWcw5LRC46grLJwnm8vgLGHJ/XL/Last%20Hand%2042%20x%2030%20copy-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-rxQn29x/0/LLpP9qSxK6BhKrTTsbWcw5LRC46grLJwnm8vgLGHJ/XL/Last%20Hand%2042%20x%2030%20copy-XL.jpg",
@@ -183,7 +183,7 @@ export const storyData = [
   {
     "id": "i-svbQj25",
     "title": "Lifted",
-    "description": "Experience wood-mounted art through this evocative photography printed on wood from Wayne Heim's portfolio. This piece highlights wood-mounted art with photo printed on wood panel, while conveying baltic birch wall art, ideal for those who appreciate wood-mounted art. Explore museum quality historical prints in fine art. © Wayne Heim",
+    "description": "Experience wood-mounted art through this evocative photography printed on wood from Wayne Heim's portfolio. This piece highlights wood-mounted art with photo printed on wood panel, while conveying birch wall art, ideal for those who appreciate wood-mounted art. Explore museum quality historical prints in fine art. © Wayne Heim",
     "alt": "Painterly Western fine art photograph of a frontier woman on horseback paused on a hillside, eyes lifted toward morning light in quiet reflection",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-svbQj25/0/NBzdqPRZ8K5zNbb92f8B4cH9cTt7JXSHkVTL4Dq4s/XL/Lifted%2016%20x%2036%20copy-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-svbQj25/0/NBzdqPRZ8K5zNbb92f8B4cH9cTt7JXSHkVTL4Dq4s/XL/Lifted%2016%20x%2036%20copy-XL.jpg",
@@ -313,7 +313,7 @@ export const storyData = [
   {
     "id": "i-gFTwXkq",
     "title": "Loaded for Bear",
-    "description": "Discover the baltic birch wall art in this powerful photography printed on wood by Wayne Heim. A compelling work that embodies photography printed on wood, baltic birch wall art, and photo printed on wood panel. Featuring baltic birch wall art, perfect for art lovers seeking baltic birch wall art to enhance their collection. © Wayne Heim",
+    "description": "Discover the birch wall art in this powerful photography printed on wood by Wayne Heim. A compelling work that embodies photography printed on wood, birch wall art, and photo printed on wood panel. Featuring birch wall art, perfect for art lovers seeking birch wall art to enhance their collection. © Wayne Heim",
     "alt": "Painterly Western fine art photograph of a cowboy seated in a rustic cabin, loading a revolver by lamplight, rifle resting nearby, conveying tension and anticipation before conflict.",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-gFTwXkq/0/MMGs3tBxK5Bmf4r2bML7StkqHk9Dq5nQQR9L8Jctf/XL/Loaded%20for%20Bear%2016%20x%2020%20copy-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-gFTwXkq/0/MMGs3tBxK5Bmf4r2bML7StkqHk9Dq5nQQR9L8Jctf/XL/Loaded%20for%20Bear%2016%20x%2020%20copy-XL.jpg",
@@ -387,7 +387,7 @@ export const storyData = [
   {
     "id": "i-zdvVgqx",
     "title": "Lord Help Us All",
-    "description": "Discover the photo printed on wood panel in this powerful baltic birch wall art by Wayne Heim. A compelling work that embodies printed on birch, photo printed on wood panel, and museum quality historical prints. Featuring wood-mounted art, perfect for art lovers seeking photo printed on wood panel to enhance their collection. © Wayne Heim",
+    "description": "Discover the photo printed on wood panel in this powerful birch wall art by Wayne Heim. A compelling work that embodies printed on birch, photo printed on wood panel, and museum quality historical prints. Featuring wood-mounted art, perfect for art lovers seeking photo printed on wood panel to enhance their collection. © Wayne Heim",
     "alt": "Armed guardian stands watch outside an old church, coat billowing like a preacher, shotgun at the ready.",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-zdvVgqx/0/M4gGrdRkBhNhbvw2FPpQ6Hb4ZbMQ3snZ5VnCbnS72/XL/Lord%20Help%20Us%20All%2016%20x%2036%20copy-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-zdvVgqx/0/M4gGrdRkBhNhbvw2FPpQ6Hb4ZbMQ3snZ5VnCbnS72/XL/Lord%20Help%20Us%20All%2016%20x%2036%20copy-XL.jpg",
@@ -461,7 +461,7 @@ export const storyData = [
   {
     "id": "i-bVSh9xt",
     "title": "Justified — or Damned “A Claustrophobic Consequence of Decisions”",
-    "description": "Wayne Heim's printed on birch captures the spirit of baltic birch wall art in this photo printed on wood panel image. Featuring photography printed on wood, wood-mounted art, and printed on birch, it's ideal for baltic birch wall art enthusiasts. Discover museum quality historical prints in photography. © Wayne Heim",
+    "description": "Wayne Heim's printed on birch captures the spirit of birch wall art in this photo printed on wood panel image. Featuring photography printed on wood, wood-mounted art, and printed on birch, it's ideal for birch wall art enthusiasts. Discover museum quality historical prints in photography. © Wayne Heim",
     "alt": "Painterly fine-art photograph of three men caught in a standoff among rocky hills and sagebrush — a cinematic Western tableau exploring fate, consequence, and moral ambiguity in Wayne Heim’s Justified — or Damned.",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-bVSh9xt/0/L7hpJ3KDL5TQ3S44XDkZVKdN4HTsk6Z94sSWgVSTL/XL/Justified%20or%20Damned%2036%20x%2026%20c2%20copy-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-bVSh9xt/0/L7hpJ3KDL5TQ3S44XDkZVKdN4HTsk6Z94sSWgVSTL/XL/Justified%20or%20Damned%2036%20x%2026%20c2%20copy-XL.jpg",
@@ -522,7 +522,7 @@ export const storyData = [
   {
     "id": "i-vhmHCCM",
     "title": "Jane",
-    "description": "Wayne Heim's historically inspired photo on wood captures the spirit of wood panel art in this baltic birch wall art image. Featuring wood panel art, wood-mounted art, and historically inspired photo on wood, it's ideal for wood panel art enthusiasts. Discover baltic birch wall art in photography. © Wayne Heim",
+    "description": "Wayne Heim's historically inspired photo on wood captures the spirit of wood panel art in this birch wall art image. Featuring wood panel art, wood-mounted art, and historically inspired photo on wood, it's ideal for wood panel art enthusiasts. Discover birch wall art in photography. © Wayne Heim",
     "alt": "Smiling frontier woman in cowboy hat and vest, standing confidently beneath a wooden overhang, painterly Western portrait with historic atmosphere",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-vhmHCCM/0/M6r6tkggWScthhbqChbpvwTqQNxBhCvbFjsP9brt4/XL/Jane%2024%20x%2036%20copy-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-vhmHCCM/0/M6r6tkggWScthhbqChbpvwTqQNxBhCvbFjsP9brt4/XL/Jane%2024%20x%2036%20copy-XL.jpg",

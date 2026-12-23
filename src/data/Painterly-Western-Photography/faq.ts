@@ -50,7 +50,7 @@ export const facingFAQ = [
   {
     q: "Are prints available, and what is the Engrained Series?",
     a: [
-      "Yes. Painterly Western photographs are available as archival fine art prints on paper and as part of the Engrained Series — a limited selection of works printed directly onto Baltic Birch.",
+      "Yes. Painterly Western photographs are available as archival fine art prints on paper and as part of the Engrained Series — a limited selection of works printed directly onto Birch.",
       "In the Engrained Series, the natural wood grain becomes part of the image itself, adding physical depth and material presence that complements the narrative weight of the work."
     ],
   },

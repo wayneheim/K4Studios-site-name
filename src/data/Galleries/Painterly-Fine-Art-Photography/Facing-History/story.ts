@@ -88,7 +88,7 @@ export const facingHistoryStory = [
   {
     subhead: "The Engrained Series — When Story Meets Woodgrain",
     paragraphs: [
-      "Select Facing History images are offered as part of the Engrained Series—painterly historical portraits printed directly onto Baltic Birch using a proprietary five-layer UV process.",
+      "Select Facing History images are offered as part of the Engrained Series—painterly historical portraits printed directly onto Birch using a proprietary five-layer UV process.",
       "Natural wood grain interacts with image texture, deepening atmosphere and reinforcing the sense of artifact, permanence, and lived history.",
       "Many Engrained works intensify the <strong>One-Image Movie™</strong> experience, gaining tactile presence and mythic weight when story meets material."
     ],

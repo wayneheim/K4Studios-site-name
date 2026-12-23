@@ -26,6 +26,18 @@ const keyOf = (table,row) => table.keys.map(key => row[key]);
 const tuple = parts => parts.length === 1 ? parts[0] : `(${parts.join(',')})`;
 const snapshotValue = column => `json_extract(s.value,'$.${column}')`;
 const utcDay = date => date.toISOString().slice(0,10);
+const nextUtcDay = now => Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()+1);
+const CHECK_MINUTE = 58;
+
+export function nextRetentionCheck(now, deferUntil) {
+  const finalCheck = nextUtcDay(now) - (60-CHECK_MINUTE)*60000;
+  const hourly = Math.floor(now.getTime()/3600000)*3600000 + CHECK_MINUTE*60000;
+  const next = hourly > now ? hourly : hourly + 3600000;
+  if (!deferUntil) return new Date(next).toISOString();
+  const deferred = Date.parse(deferUntil);
+  if (deferred === nextUtcDay(now) && finalCheck > now) return new Date(finalCheck).toISOString();
+  return new Date(next + Math.max(0,Math.ceil((deferred-next)/3600000))*3600000).toISOString();
+}
 export function retentionRetryAt(budget,ledger,now=new Date()) {
   const dailyStop=budget.cap-Number(ledger.writes_reserved||0)<20
     || LIMITS.writes-budget.accountWrites-Number(ledger.writes_reserved||0)-budget.reserve<20
@@ -124,27 +136,39 @@ export async function getRetentionStatus(env,{now=new Date()}={}) {
   return {configured,status,deferUntil:deferred?state.defer_until:null,
     checkedAt:state.last_check,lastSuccess:state.last_success,sizeBytes:result.meta?.size_after ?? state.size_bytes,
     ledger,budget,lastUsage:usage,hasPending:Boolean(state.pending),
-    nextCheck:deferred?state.defer_until:new Date(Math.floor(now.getTime()/3600000)*3600000+3600000).toISOString(),
+    nextCheck:nextRetentionCheck(now,deferred?state.defer_until:null),
     stale:!deferred && (!state.last_check || now-new Date(state.last_check)>90*60000)};
 }
 
-export async function runRetention(env,{now=new Date(),usageReader=readRetentionUsage,maxBatches=1}={}) {
+export async function runRetention(env,{clock=()=>new Date(),now=clock(),usageReader=readRetentionUsage,maxBatches=1,finalScheduledTime}={}) {
   // No D1 mutations, archives or usage API calls while configuration is absent.
   if (env.RETENTION_ENABLED!=='true' || !env.RETENTION_USAGE_TOKEN || !env.ANALYTICS_ARCHIVE)
     return {ok:false,paused:true,status:'Waiting for scoped usage access / private archive'};
-  const started=Date.now(), day=utcDay(now), cutoff=retentionCutoff(now), db=metered(env.DB);
+  const finalRun = finalScheduledTime !== undefined;
+  const midnight = nextUtcDay(now), deadline = midnight-15000;
+  if (finalRun && (finalScheduledTime!==midnight-(60-CHECK_MINUTE)*60000 || now<finalScheduledTime || now>=deadline))
+    return {ok:false,paused:true,status:'Final cleanup skipped outside its UTC window'};
+  const started=clock().getTime(), day=utcDay(now), cutoff=retentionCutoff(now), db=metered(env.DB);
   let state=(await db.all('SELECT * FROM analytics_retention_state WHERE singleton=1')).results[0];
   if (!state) throw Error('Retention migration is not installed');
   if (state.blocked) return {ok:false,paused:true,status:state.blocked};
-  if(state.defer_until && new Date(state.defer_until)>now)
+  const deferred=Date.parse(state.defer_until);
+  if(deferred>now && !(finalRun && deferred===midnight))
     return {ok:false,paused:true,status:'Cleanup is paused until the budget retry time',retryAt:state.defer_until};
+  if(finalRun && Date.parse(state.last_check)>=finalScheduledTime)
+    return {ok:false,paused:true,status:'Final cleanup already checked for this UTC day'};
   if (state.lock_token && new Date(state.lock_until)>now) return {ok:false,paused:true,status:'Another cleanup is running'};
   let ledger=(await db.all('SELECT * FROM analytics_retention_days WHERE day=?',[day])).results[0] || {};
   const maintenance=(await db.all('SELECT day,writes_reserved FROM analytics_retention_days WHERE day>=? ORDER BY day LIMIT 32',
     [utcDay(new Date(now-15*86400000))])).results;
   const addMaintenance=usage=>({...usage,maintenanceByDay:Object.fromEntries(maintenance.map(row=>[row.day,row.writes_reserved]))});
   let usage=addMaintenance(await usageReader(env,{now}));
-  let budget=retentionBudget(usage,ledger,now);
+  if (finalRun && clock()>=deadline) return {ok:false,paused:true,status:'Final cleanup skipped at its UTC deadline'};
+  let budget=retentionBudget(usage,ledger,clock(),finalRun);
+  // A final pass with no room for bookkeeping and one candidate leaves the saved pause intact.
+  if (finalRun && (budget.available<20+32+1 || budget.availableReads<4096+READ_RESERVATION
+      || (ledger.archive_batches||0)>=LIMITS.batches || (ledger.archive_bytes||0)+LIMITS.compressedBytes>LIMITS.dailyArchiveBytes))
+    return {ok:false,paused:true,status:'Final cleanup skipped: time, quota or archive headroom exhausted'};
   if (budget.available < 20 || budget.availableReads < 4096) {
     const retryAt=retentionRetryAt(budget,ledger,now);
     // Save one pause marker, not repeated hourly usage requests. These two small
@@ -164,18 +188,25 @@ export async function runRetention(env,{now=new Date(),usageReader=readRetention
     }
     return {ok:false,paused:true,status:'Daily traffic reserve / cleanup budget reached',budget,retryAt};
   }
-  const token=crypto.randomUUID(), until=new Date(now.getTime()+10*60000).toISOString();
+  const token=crypto.randomUUID(), until=new Date(finalRun?deadline:now.getTime()+10*60000).toISOString();
+  const runWriteLimit=finalRun?budget.available:LIMITS.perRunWrites;
+  const scheduledAt=finalRun?new Date(finalScheduledTime).toISOString():null;
+  const finalDeadline=finalRun?until:null;
+  const savedPause=deferred>now?state.defer_until:null;
   const lock=await db.batch([
     ['INSERT OR IGNORE INTO analytics_retention_days(day) VALUES(?)',[day]],
-    [`UPDATE analytics_retention_state SET lock_token=?,lock_until=?,last_check=?,usage_snapshot=?,defer_until=NULL,status='Checking retention'
+    [`UPDATE analytics_retention_state SET lock_token=?,lock_until=?,last_check=?,usage_snapshot=?,defer_until=?,status='Checking retention'
       WHERE singleton=1 AND (lock_token IS NULL OR julianday(lock_until)<=julianday(?))
+      AND blocked IS NULL AND (? IS NULL OR last_check IS NULL OR julianday(last_check)<julianday(?))
+      AND (? IS NULL OR julianday(?)>julianday('now'))
       AND EXISTS (SELECT 1 FROM analytics_retention_days WHERE day=? AND writes_reserved=? AND reads_reserved=?)`,
-      [token,until,now.toISOString(),JSON.stringify(usage),now.toISOString(),day,ledger.writes_reserved||0,ledger.reads_reserved||0]],
+      [token,until,now.toISOString(),JSON.stringify(usage),savedPause,now.toISOString(),
+        scheduledAt,scheduledAt,finalDeadline,finalDeadline,day,ledger.writes_reserved||0,ledger.reads_reserved||0]],
     [`UPDATE analytics_retention_days SET writes_reserved=writes_reserved+20,reads_reserved=reads_reserved+4096,runs=runs+1
       WHERE day=? AND ${stateFence}`,[day,token]],
   ]);
   if (lock[1].meta.changes!==1) return {ok:false,paused:true,status:'Another cleanup won the maintenance lock'};
-  let runCharged=20, deleted=0, batches=0, status='No eligible detail found',deferredUntil=null;
+  let runCharged=20, deleted=0, batches=0, status='No eligible detail found',deferredUntil=savedPause;
   const progress=JSON.parse(state.progress || '{}');
   let tableIndex=Number(state.table_index || 0);
   async function saveProgress() {
@@ -184,10 +215,11 @@ export async function runRetention(env,{now=new Date(),usageReader=readRetention
   }
   try {
     for(let iteration=0;iteration<Math.min(1,maxBatches);iteration++) {
-      if (Date.now()-started>45000 || utcDay(new Date())!==day) {status='Paused at run time/day boundary';break;}
+      if (clock()-started>45000 || utcDay(clock())!==day || (finalRun && clock()>=deadline)) {status='Paused at run time/day boundary';break;}
       ledger=(await db.all('SELECT * FROM analytics_retention_days WHERE day=?',[day])).results[0];
-      usage=addMaintenance(await usageReader(env,{now:new Date()}));
-      budget=retentionBudget(usage,ledger,new Date());
+      usage=addMaintenance(await usageReader(env,{now:clock()}));
+      if (utcDay(clock())!==day || (finalRun && clock()>=deadline)) {status='Paused at run time/day boundary';break;}
+      budget=retentionBudget(usage,ledger,clock(),finalRun);
       state=(await db.all('SELECT * FROM analytics_retention_state WHERE singleton=1')).results[0];
       const pending=state.pending ? JSON.parse(state.pending) : null;
       const table=pending?RETENTION_TABLES.find(t=>t.name===pending.table):RETENTION_TABLES[tableIndex%RETENTION_TABLES.length];
@@ -196,7 +228,7 @@ export async function runRetention(env,{now=new Date(),usageReader=readRetention
       const indexes=(await db.all(`PRAGMA index_list(${quote(table.name)})`)).results;
       const triggers=(await db.all(`SELECT name FROM sqlite_master WHERE type='trigger' AND tbl_name=? LIMIT 1`,[table.name])).results;
       if (!columns.length || triggers.length || columns.some(c=>/BLOB/i.test(c.type))) throw Error('Unexpected retention schema/trigger; cleanup paused');
-      const allowance=Math.min(budget.available,LIMITS.perRunWrites-runCharged);
+      const allowance=Math.min(budget.available,runWriteLimit-runCharged);
       const multiplier=indexes.length+1+(table.identities?2:0);
       const batchRows=pending?pending.count:Math.min(BATCH_ROWS,Math.floor((allowance-32)/multiplier));
       const writeReservation=batchRows*multiplier+32;
@@ -209,7 +241,7 @@ export async function runRetention(env,{now=new Date(),usageReader=readRetention
         const dailyArchiveStop=ledger.archive_batches>=LIMITS.batches
           || ledger.archive_bytes+LIMITS.compressedBytes>LIMITS.dailyArchiveBytes;
         deferredUntil=dailyArchiveStop?new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()+1)).toISOString()
-          :retentionRetryAt(budget,ledger,new Date());
+          :retentionRetryAt(budget,ledger,clock());
         status='Paused: traffic reserve or maintenance/archive cap reached';break;
       }
       const before={...db.usage};
@@ -265,7 +297,8 @@ export async function runRetention(env,{now=new Date(),usageReader=readRetention
               || document.columns.join(',')!==columns.map(c=>c.name).join(',')
               || document.rows.some(row=>!eligible(table,row,cutoff,liveCursor)))
             throw Error('Archive manifest mismatch; nothing deleted');
-          if (utcDay(new Date())!==day) throw Error('UTC day changed; archived batch retained for next check');
+          if (utcDay(clock())!==day || (finalRun && clock()>=deadline))
+            throw Error('Cleanup deadline reached; archived batch retained for next check');
           const payload=JSON.stringify(document.rows), commands=[];
           if (table.identities) {
             const col=name=>columns.some(c=>c.name===name)?snapshotValue(name):'NULL';

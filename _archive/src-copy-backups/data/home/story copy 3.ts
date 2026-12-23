@@ -55,7 +55,7 @@ export const painterlyStory = [
   {
     subhead: "Engrained Prints on Wood",
     paragraphs: [
-      "Experience art that merges with the natural texture of Baltic Birch. Wayne Heim’s Engrained series fuses painterly photography and fine art wood prints, creating dimensional pieces that are as tactile as they are visually striking.",
+      "Experience art that merges with the natural texture of Birch. Wayne Heim’s Engrained series fuses painterly photography and fine art wood prints, creating dimensional pieces that are as tactile as they are visually striking.",
       "Each Engrained print is crafted with tone, texture, and narrative intention—layered, detailed, and a true collector’s piece that bridges fine art and storytelling."
     ]
   },

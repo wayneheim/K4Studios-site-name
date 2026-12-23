@@ -1,5 +1,83 @@
 # Automatic analytics retention — Function Impact Statement and release
 
+## December 23 trial and rollback
+
+Wayne approved the end-of-day trial. The analytics Worker uses one trigger,
+`58 * * * *`, because the account was already using its five Free cron slots.
+That moves the regular runs to minute 58 and keeps the total at **23 regular
+runs + 1 final run = 24 Cloudflare maintenance invocations/day** before retries.
+There are zero automatic retries and zero added Netlify, public browsing, or
+transaction invocations. The final run is at 23:58 UTC (6:58 p.m. Eastern in
+winter, 7:58 p.m. in summer).
+
+Wrangler uploaded the Worker and deployed `58 * * * *` on December 23 at
+20:56 UTC. Deployment status confirmed **100%** on version
+`ae9141f5-2aa9-4cfa-af04-14ca8d9cd22f`. Wrangler's dry run and the local
+retention integration tests passed. The first production 23:58 UTC run was
+still pending at release verification.
+
+The final run can recheck a budget pause that would otherwise last until
+midnight. It fetches current Cloudflare account analytics using the existing
+scoped credential, retains all of today's D1 cleanup reservations on top of
+reported usage, and sets aside another 5,000 writes for reporting lag and live
+traffic. It can budget up to 95% of the estimated remainder, with a 3,000-write
+limit and at most 250 candidate rows. The 5,000-write buffer is an operating
+margin. Analytics and concurrent account activity can still diverge from the
+estimate. The existing D1 read, Worker and R2 guards still apply, and private
+archive read-back and exact-snapshot checks precede deletion. The final lease
+expires at 23:59:45 UTC and the SQL deletion also requires the original UTC
+date. An archived batch left pending at the deadline goes through the existing
+recovery path. Manual cleanup uses the regular policy.
+
+The maintenance operation requires fresh account usage, so a build-time file
+cannot supply its decision. The final check makes up to two provider usage
+queries with no cached fallback, one archive upload and one verification read.
+Missing or insufficient usage, a protected pause, or expired time leaves
+remaining rows for later checks. Successful deletions take effect immediately
+without a site publish. Public freshness and cache policies are unaffected.
+
+For the first scheduled run, check Cloudflare's **Past Cron Events** and the
+`analytics-retention-final` Worker log for the status and `deleted` count.
+Compare the count with K4 Stats' cleanup ledger and check for D1 quota errors
+or Worker CPU failures. A zero count can mean the run lacked headroom or found
+no eligible records in the scanned batch.
+
+### Rollback procedure
+
+The previous live Worker version was `29df944d-d294-4689-a041-4095fa210c2a`.
+To restore both the previous Worker behavior and its top-of-hour schedule,
+reverse this trial's changes in `wrangler.analytics.toml`,
+`src/analytics/worker.js`, `src/analytics/retention.js`,
+`src/analytics/retention-usage.js`, and `src/analytics/v3/renderer.js` under
+`cloudflare-worker`. Restore the trial-only test changes in
+`scripts/test-analytics-retention.mjs` there as well. The pre-trial source is
+commit `051b81a3b60df7e9ea282f2285dc337df67e5a9b`. Preserve any later edits in
+those files. The restored cron entry is `crons = ["0 * * * *"]`.
+
+From `cloudflare-worker` in PowerShell, deploy the restored source with the
+saved Wrangler OAuth login and verify the uploaded/deployed messages, active
+version and `0 * * * *` schedule:
+
+```powershell
+$env:CLOUDFLARE_API_TOKEN = $null
+..\node_modules\.bin\wrangler.cmd deploy --config wrangler.analytics.toml
+..\node_modules\.bin\wrangler.cmd deployments status --config wrangler.analytics.toml
+```
+
+There is no database migration to reverse. Preserve the ledger, cleanup
+cursor, pending archive and private R2 objects. Rolling back the Worker leaves
+already-deleted rows in their verified archives. Use the separate D1 recovery
+procedure if those records must be restored.
+
+### December 23 serving inventory
+
+| Existing lane | Cache policy | Expected invocations/day |
+| --- | --- | --- |
+| Netlify live admin SSR: `/admin/GalleryDataSwapper`, `/admin/gallerydataswapper`, `/admin/print/certificate/:certificateId`, `/admin/print/certificate/:certificateid` | Data Swapper uses `no-cache`. Earlier perimeter checks also observed `private, no-store`. The certificate source has no explicit cache override. | One Wayne-only lane with zero added calls. Complete measured daily volume is unavailable. |
+| Netlify transaction SSR: `/api/cart/quote` | Source `no-store`. Earlier perimeter checks observed a 410 with a one-hour cache. | Zero expected from normal checkout, which uses Cloudflare commerce. Direct requests are unmeasured. |
+| Cloudflare K4 Stats live admin | `no-store, no-cache, must-revalidate`, TTL zero, with `Vary: Authorization`. | Owner visits and manual requests. Zero added calls and no complete measured daily volume. |
+| Cloudflare analytics maintenance | No response cache. Each full run fetches account usage. | **24/day** before retries, with zero automatic retries. |
+
 Status: Wayne approved proceeding on December 13, conditional on protecting
 usage and avoiding new costs. Implementation is complete. Wayne saved the
 dedicated runtime usage secret and deployed version

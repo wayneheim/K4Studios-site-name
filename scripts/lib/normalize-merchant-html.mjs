@@ -43,7 +43,8 @@ if(!force&&!needsCorrection(original))return {html:original,parsed:0,links:0};
             if(changed&&location?.startTag&&location?.endTag)replacements.push({start:location.startTag.endOffset,end:location.endTag.startOffset,text:JSON.stringify(updated).replace(/</g,'\\u003c')});
           } catch { /* Existing unrelated invalid JSON-LD is reported by its own page audit. */ }
         }
-        if(node.tagName==='a') {
+        // Collection links target the chapter belonging to that gallery.
+        if(node.tagName==='a'&&!node.attrs?.some(attr=>attr.name==='data-gallery-artwork-path')) {
           const attr=node.attrs?.find(attr=>attr.name==='href');
           if(attr&&/^\/(?:Galleries|Other)\/|^https:\/\/www\.k4studios\.com\/(?:Galleries|Other)\//.test(attr.value)) {
             const target=canonicalMerchantLink(attr.value,routing);

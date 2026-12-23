@@ -86,7 +86,7 @@ export const westernStory = [
 
       `Bring home a print that honors the Greatest Generation and invites reflection, conversation, and remembrance.`,
 
-      `Explore more of the WWII collection: <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War">Art of War</a> for battle scenes, <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines">Men & Machines</a> for the bond between soldiers and steel. For a tactile connection to history, discover the <a href="/Other/K4-Select-Series/Engrained">Engrained Series</a> — select WWII portraits printed on Baltic birch wood.`,
+      `Explore more of the WWII collection: <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War">Art of War</a> for battle scenes, <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Machines">Men & Machines</a> for the bond between soldiers and steel. For a tactile connection to history, discover the <a href="/Other/K4-Select-Series/Engrained">Engrained Series</a> — select WWII portraits printed on birch wood.`,
 
       `Or explore the full <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History">Facing History</a> collection — including <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits">Civil War Portraits</a> capturing valor and loss from America's defining conflict, and <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits">Roaring 20s Portraits</a> of flappers, bootleggers, and jazz age rebellion.`,
 

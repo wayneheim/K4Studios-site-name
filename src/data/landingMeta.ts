@@ -108,7 +108,7 @@ export const landingMetaDB: Record<string, LandingMetaEntry> = {
   "/Other/Print-Options": {
     ogTitle: "Print Options – Museum-Quality Fine Art Photography",
     ogDescription:
-      "Discover museum-quality print options for Wayne Heim's fine art photography—archival paper, Baltic birch wood prints, engraving textures, and premium collector finishes.",
+      "Discover museum-quality print options for Wayne Heim's fine art photography—archival paper, birch wood prints, engraving textures, and premium collector finishes.",
     ogImage: "/og/print-options.jpg",
     ogType: "website",
     twitterCard: "summary_large_image",
@@ -728,16 +728,16 @@ export const landingMetaDB: Record<string, LandingMetaEntry> = {
     ogTitle:
       "Engrained Series – Fine Art Wood Prints by Wayne Heim",
     ogDescription:
-      "Stories etched in wood: fine art photography printed on Baltic birch—tone, grain, and texture becoming part of the artwork’s atmosphere and story.",
+      "Stories etched in wood: fine art photography printed on birch—tone, grain, and texture becoming part of the artwork’s atmosphere and story.",
     ogImage: "/og/engrained.jpg",
     ogType: "website",
     twitterCard: "summary_large_image",
     twitterTitle:
       "Engrained Series – Fine Art Wood Prints",
     twitterDescription:
-      "Fine art photography printed on Baltic birch for rustic, museum-quality display.",
+      "Fine art photography printed on birch for rustic, museum-quality display.",
     twitterImage: "/og/engrained.jpg",
-    keywords: "wood prints, fine art wood prints, Baltic birch prints, Engrained series, rustic fine art, Western wood prints, Wayne Heim",
+    keywords: "wood prints, fine art wood prints, birch prints, Engrained series, rustic fine art, Western wood prints, Wayne Heim",
   },
 
   "/Galleries/Fine-Art-Photography": {
@@ -1153,7 +1153,7 @@ export const landingMetaDB: Record<string, LandingMetaEntry> = {
   "default": {
     ogTitle: "Wayne Heim Fine Art Photography",
     ogDescription:
-      "Painterly and traditional fine art photography—western, historical, and landscape storytelling crafted with cinematic and emotional depth. Collector prints available on paper or Baltic birch wood.",
+      "Painterly and traditional fine art photography—western, historical, and landscape storytelling crafted with cinematic and emotional depth. Collector prints available on paper or birch wood.",
     ogImage: "/og/default.jpg",
     ogType: "website",
     twitterCard: "summary_large_image",

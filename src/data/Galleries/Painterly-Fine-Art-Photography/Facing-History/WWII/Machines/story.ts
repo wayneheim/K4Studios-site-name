@@ -85,7 +85,7 @@ export const westernStory = [
     paragraphs: [
       `Men & Machines is one chapter in a broader narrative. Explore Wayne Heim's full WWII fine art photography collection, including <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/Portraits">WWII Portraits</a>, <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII/War">Art of War</a>, and the <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/WWII">WWII Main Gallery</a>.`,
       `Each gallery offers a different vantage point on the conflict — from the quiet resolve of the individual soldier to the monumental machinery that carried them through history.`,
-      `For a tactile connection to history, explore the <a href="/Other/K4-Select-Series/Engrained">Engrained Series</a> — select WWII images printed on Baltic birch wood panels, where grain and grit become part of the story.`,
+      `For a tactile connection to history, explore the <a href="/Other/K4-Select-Series/Engrained">Engrained Series</a> — select WWII images printed on birch wood panels, where grain and grit become part of the story.`,
       `Or discover more of the <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History">Facing History</a> collection — including <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Civil-War-Portraits">Civil War Portraits</a> capturing valor and loss from America's defining conflict, <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Roaring-20s-Portraits">Roaring 20s Portraits</a> of flappers, bootleggers, and jazz age rebellion, and <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits">Western Cowboy Portraits</a> of the American frontier.`
     ]
   }

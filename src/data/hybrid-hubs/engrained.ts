@@ -157,7 +157,7 @@ export const galleryDatasOverride = [engrainedGallery];
 
 export const landing = {
   title: 'Engrained Series',
-  subtitle: 'Engrained wood prints where Wayne Heim’s painterly Western imagery fuses with Baltic birch grain so the material itself becomes part of the story.',
+  subtitle: 'Engrained wood prints where Wayne Heim’s painterly Western imagery fuses with birch grain so the material itself becomes part of the story.',
   keywords: [
     'engrained',
     'engrained wood prints',
@@ -188,7 +188,7 @@ export const storyBlocks = [
     title: 'Engrained Series',
     subhead: 'Wood grain is not background here. It is part of the evidence.',
     paragraphs: [
-      'Engrained exists because some images want a material with memory already inside it. Printed on Baltic birch through Wayne Heim’s layered UV process, these works do not hide the wood grain. They recruit it. The grain becomes a natural roadmap running through the image like weather through a face, or history through an old story.',
+      'Engrained exists because some images want a material with memory already inside it. Printed on birch through Wayne Heim’s layered UV process, these works do not hide the wood grain. They recruit it. The grain becomes a natural roadmap running through the image like weather through a face, or history through an old story.',
       'That makes Engrained more than a print format. It is a specific visual idea: painterly Western imagery, vintage stories, rugged life, and landscape atmosphere meeting a surface that already carries age, texture, and imperfection before the image arrives.',
     ],
   },
@@ -345,7 +345,7 @@ export const faqItems = [
   {
     q: 'What is Engrained?',
     a: [
-      'Engrained is Wayne Heim’s wood-print presentation where painterly images are fused onto Baltic birch so the natural grain becomes part of the final visual language rather than being hidden beneath it.',
+      'Engrained is Wayne Heim’s wood-print presentation where painterly images are fused onto birch so the natural grain becomes part of the final visual language rather than being hidden beneath it.',
     ],
   },
   {
@@ -376,7 +376,7 @@ export const faqItems = [
 
 export const pageMeta = {
   title: 'Engrained Series | Western Art on Wood by Wayne Heim',
-  description: 'Engrained wood prints by Wayne Heim blending Baltic birch grain with painterly Western portraits, frontier stories, and atmospheric landscapes.',
+  description: 'Engrained wood prints by Wayne Heim blending birch grain with painterly Western portraits, frontier stories, and atmospheric landscapes.',
 };
 
 export const structuredAbout = [
@@ -391,7 +391,7 @@ export const webPageAbout = [
   'Engrained Series',
   'Western Wood Prints',
   'Wood Print Fine Art',
-  'Baltic Birch Art Panels',
+  'Birch Art Panels',
 ];
 
 export const genre = 'Western Art on Wood';

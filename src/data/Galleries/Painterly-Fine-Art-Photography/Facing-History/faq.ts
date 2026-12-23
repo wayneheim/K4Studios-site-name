@@ -28,14 +28,14 @@ export const facingFAQ = [
     q: "Can I order prints from the Civil War, WWII, or Roaring 20s collections?",
     a: [
       "Yes. Every series within Facing History is available as collector-grade fine art prints, including Civil War portraits, WWII imagery, and Roaring 20s themed photography.",
-      "Presentation options include archival paper prints and select works in the <strong>Engrained Series</strong> on Baltic Birch. Canvas, aluminum, and specialty substrates are available as custom orders."
+      "Presentation options include archival paper prints and select works in the <strong>Engrained Series</strong> on Birch. Canvas, aluminum, and specialty substrates are available as custom orders."
     ],
   },
 
   {
     q: "What makes the Engrained Series unique for historical prints?",
     a: [
-      "The Engrained Series uses a multi-layer UV printing process on Baltic Birch, allowing natural wood grain to subtly interact with the image.",
+      "The Engrained Series uses a multi-layer UV printing process on Birch, allowing natural wood grain to subtly interact with the image.",
       "This tactile presentation pairs especially well with historically themed artwork, reinforcing a sense of permanence, material presence, and hands-on authenticity."
     ],
   },

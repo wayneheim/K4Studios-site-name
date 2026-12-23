@@ -79,7 +79,7 @@ export const historicalFAQ = [
   {
     q: "How are historical Western art prints produced?",
     a: [
-      "Prints are produced using archival materials and museum-quality processes. Available formats include archival paper prints, face-mounted acrylic, and the Engrained Series — portraits printed directly onto Baltic Birch wood.",
+      "Prints are produced using archival materials and museum-quality processes. Available formats include archival paper prints, face-mounted acrylic, and the Engrained Series — portraits printed directly onto Birch wood.",
       "Each print is signed, produced in limited editions, and created for long-term display. <a href='/Other/K4-Select-Series/Engrained'>Learn more about Engrained wood prints</a>."
     ],
   },

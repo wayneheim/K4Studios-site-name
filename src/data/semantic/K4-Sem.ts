@@ -1766,7 +1766,7 @@ glossaryContemporaryWesternArt: {
     { phrase: "painterly Western images", rating: 5, use: true, link: "/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits" },
     { phrase: "Pictorialist tradition", rating: 5, use: true, link: "/Pictorialist-Photography" },
     { phrase: "narrative Western art", rating: 5, use: true, link: "/Narrative-Western-Art" },
-    { phrase: "Baltic Birch", rating: 4, use: true, link: "/Other/K4-Select-Series/Engrained" }
+    { phrase: "Birch", rating: 4, use: true, link: "/Other/K4-Select-Series/Engrained" }
   ]
 },
 
@@ -2186,7 +2186,7 @@ engrained: {
     { phrase: "photography printed on wood", rating: 5, use: true },
     { phrase: "wood panel art", rating: 4, use: true },
     { phrase: "printed on birch", rating: 4, use: true },
-    { phrase: "baltic birch wall art", rating: 3, use: true },
+    { phrase: "birch wall art", rating: 3, use: true },
     { phrase: "wood-mounted art", rating: 3, use: true },
     { phrase: "photo printed on wood panel", rating: 3, use: true },
     { phrase: "historically inspired photo on wood", rating: 3, use: true },
@@ -3075,8 +3075,8 @@ universal: {
     "engrained series": [
       "photography on wood", 
       "printed on birch", 
-      "baltic birch wall art", 
-      "photography on baltic birch"
+      "birch wall art",
+      "photography on birch"
     ],
 
     "painterly photography": [

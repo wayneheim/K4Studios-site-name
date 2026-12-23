@@ -40,7 +40,6 @@ function toDirectImage(entry, galleryPath) {
   const seriesRecord = seriesRegistry.series?.[findPublishedSeriesId(entry.id, galleryPath)];
   return {
     ...safeEntry,
-    ...(getSharedSelectionForChapter(entry.id,galleryPath) ? {canonicalArtworkPath:new URL(getSharedSelectionForChapter(entry.id,galleryPath).canonicalUrl).pathname} : {}),
     // Embed assignments for correct icons/prices before the client fetches the registry.
     availableSeries: getConfiguredSeries(entry, seriesRecord),
     _excludeSizes: seriesRecord?.excludeSizes || {},

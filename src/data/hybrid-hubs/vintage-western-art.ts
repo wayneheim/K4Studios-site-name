@@ -325,7 +325,7 @@ export const faqItems = [
   {
     q: 'What print formats are available for vintage western art?',
     a: [
-      'Every image is available as archival paper or select wood presentation - including the Engrained Series on Baltic Birch panels, which adds grain texture that complements the period atmosphere of the work. The Sketch Series opens at $25. Foundation, Chronicle, and Legend Series scale through open editions, signed limited editions, and ultra-limited collector works. Details are inside each image page.',
+      'Every image is available as archival paper or select wood presentation - including the Engrained Series on Birch panels, which adds grain texture that complements the period atmosphere of the work. The Sketch Series opens at $25. Foundation, Chronicle, and Legend Series scale through open editions, signed limited editions, and ultra-limited collector works. Details are inside each image page.',
     ],
   },
   {

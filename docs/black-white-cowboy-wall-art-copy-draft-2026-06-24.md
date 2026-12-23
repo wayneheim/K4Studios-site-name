@@ -98,7 +98,7 @@ The collection includes both open and limited editions. Sketch and Foundation Se
 
 ### Are paper or wood prints better for black and white cowboy wall art?
 
-Archival paper is the most flexible choice when the work will be framed or grouped with other prints. Engrained Baltic Birch wood panels work best when the room needs the print to feel more like an object: rustic, tactile, ready to hang, and connected to wood, leather, stone, or lodge-style materials.
+Archival paper is the most flexible choice when the work will be framed or grouped with other prints. Engrained Birch wood panels work best when the room needs the print to feel more like an object: rustic, tactile, ready to hang, and connected to wood, leather, stone, or lodge-style materials.
 
 ## Schema Notes
 

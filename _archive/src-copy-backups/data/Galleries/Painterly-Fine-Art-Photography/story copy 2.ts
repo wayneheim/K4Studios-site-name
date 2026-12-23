@@ -82,7 +82,7 @@ export const painterlyStory = [
   {
     subhead: "The Engrained Series: Photography Printed on Wood Panels",
     paragraphs: [
-      "In this limited-edition collection, painterly images are printed directly onto half-inch Baltic Birch wood panels using a unique five-layer UV process. The controlled white underlayer allows portions of the image to remain transparent, letting the wood’s natural grain breathe through.",
+      "In this limited-edition collection, painterly images are printed directly onto half-inch Birch wood panels using a unique five-layer UV process. The controlled white underlayer allows portions of the image to remain transparent, letting the wood’s natural grain breathe through.",
       "These fine art prints on wood aren’t just rustic—they’re museum quality historical prints, each as tactile as it is visual. Perfect for collectors seeking art with texture, warmth, and a handcrafted finish."
     ]
   },

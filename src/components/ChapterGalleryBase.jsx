@@ -1172,7 +1172,7 @@ export default function ChapterGalleryBase({
       ? `${basePath}/${imageId}/print/${encodeURIComponent(selectedMerchantProductKey)}`
       : `${basePath}/${imageId}${preserveMerchantVariant ? '-sketch' : ''}`;
     if (productGroup) {
-      const target = withBrowseContext(chapterNavigationUrl(window.location.href, galleryData[currentIndex]?.canonicalArtworkPath || `${basePath}/${imageId}`,
+      const target = withBrowseContext(chapterNavigationUrl(window.location.href, `${basePath}/${imageId}`,
         imageId.toLowerCase() === String(productGroup.imageId).toLowerCase()), browseContext);
       if (window.location.pathname + window.location.search + window.location.hash !== target)
         window.history.pushState(null, "", target);
@@ -3047,7 +3047,7 @@ export default function ChapterGalleryBase({
                 Engrained Series
               </h4>
               <div className="text-sm text-stone-600 leading-relaxed whitespace-pre-line">
-                The Engrained Series represents Wayne Heim's most distinctive collector offering—painterly fine art and Western photography uniquely printed on Baltic birch wood using a signature UV layering process.
+                The Engrained Series represents Wayne Heim's most distinctive collector offering—painterly fine art and Western photography uniquely printed on birch wood using a signature UV layering process.
 
 Each piece transforms the natural grain of the wood into an integral part of the artwork, creating depth and warmth impossible to achieve on traditional media. The result is a one-of-a-kind presentation where every grain tells its own story alongside Wayne's vision.
 

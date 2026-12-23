@@ -67,7 +67,7 @@ export const facingHistoryStory = [
   {
     subhead: "Engrained Series – Stories Etched in Wood",
     paragraphs: [
-      "Looking for texture, warmth, and a handcrafted finish? Wayne’s <strong>Engrained Series</strong> uses a five-layer UV process to print select images directly onto Baltic Birch. Controlled transparency lets the wood’s natural grain breathe through, making every photograph feel like a tactile relic—unique to your space.",
+      "Looking for texture, warmth, and a handcrafted finish? Wayne’s <strong>Engrained Series</strong> uses a five-layer UV process to print select images directly onto Birch. Controlled transparency lets the wood’s natural grain breathe through, making every photograph feel like a tactile relic—unique to your space.",
       "These <strong>fine art prints on wood</strong> aren’t just wall art. They’re collector-worthy, museum quality historical prints—ideal for anyone seeking stories etched in wood and a bridge between classic technique and <strong>history themed art</strong> with modern innovation."
     ],
     list: [

@@ -24,7 +24,7 @@ export const semantic = {
       "rustic wall art", "cabin decor", "lodge art", "heritage decor"
     ],
     "engrained series": [
-      "photography on wood", "printed on birch", "wood panel wall art", "baltic birch wall art"
+      "photography on wood", "printed on birch", "wood panel wall art", "birch wall art"
     ],
     "gold rush art": [
       "frontier wall art", "historic gold rush print", "prospector decor"
@@ -38,7 +38,7 @@ export const semantic = {
     "gold rush wall art",
     "black and white western photography",
     "historic reenactor cowboy prints",
-    "baltic birch wood art print",
+    "birch wood art print",
     "rustic decor for offices",
     "american frontier photography",
     "fine art prints for lodges",

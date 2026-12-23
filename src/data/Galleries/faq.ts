@@ -37,7 +37,7 @@ export const facingFAQ = [
     q: "Are prints available, and what makes the Engrained Series special?",
     a: [
       "Yes. Every painterly image is available as a museum-grade archival print, including paper, metal, and the signature <a href='/Other/K4-Select-Series/Engrained'>Engrained Series</a> printed on wood.",
-      "The Engrained Series features a proprietary multi-layer UV process printed directly onto Baltic Birch panels, allowing natural wood grain to interact with the image — creating tactile, dimensional fine art pieces prized by collectors."
+      "The Engrained Series features a proprietary multi-layer UV process printed directly onto Birch panels, allowing natural wood grain to interact with the image — creating tactile, dimensional fine art pieces prized by collectors."
     ],
   },
 

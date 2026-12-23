@@ -54,7 +54,7 @@ We analyzed three direct competitors in the Western/cowboy fine art photography 
 - Black and white cowboy photography (scattered, no hub)
 - Western wall art (not targeted)
 - Historical reenactment photography
-- Fine art on wood / Baltic Birch
+- Fine art on wood / Birch
 
 ---
 
@@ -144,7 +144,7 @@ We analyzed three direct competitors in the Western/cowboy fine art photography 
 ✅ **One-Image Movie™**: Trademarked concept no one else can claim  
 ✅ **Painterly Differentiation**: No competitor uses "painterly" as a style category  
 ✅ **Historical Breadth**: WWII, Civil War, Roaring 20s, Native American — no competitor covers this  
-✅ **Engrained Series**: Unique print product (Baltic Birch) with process education  
+✅ **Engrained Series**: Unique print product (Birch) with process education
 ✅ **Black & White Hub**: Dedicated `/Western-Black-and-White-Photography` (Hanley is only competitor with B&W focus, but animals-only)  
 ✅ **Multi-Hub Structure**: 6+ Western-themed hubs targeting different keyword clusters  
 
@@ -271,7 +271,7 @@ We analyzed three direct competitors in the Western/cowboy fine art photography 
 | Native American Fine Art Photography | ❌ None | ❌ None | ❌ None | ✅ **K4 OWNS** |
 | Horse Photography | ⚪ Some | ✅ Strong | ✅ Strong | ❌ Not K4's focus |
 | Bison Photography | ❌ None | ⚪ Some | ✅ Strong | ❌ Not K4's focus |
-| Fine Art on Wood / Baltic Birch | ❌ None | ❌ None | ❌ None | ✅ **K4 OWNS** |
+| Fine Art on Wood / Birch | ❌ None | ❌ None | ❌ None | ✅ **K4 OWNS** |
 | Train Photography | ❌ None | ❌ None | ❌ None | ✅ Growing (recently added) |
 
 ---

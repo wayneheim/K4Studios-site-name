@@ -29,7 +29,7 @@ function subjects(sections: FamilySection[], entries: [string, string, number[]]
 function makePage(path: string, heading: string, title: string, description: string, eyebrow: string, opening: string, technique: string, sections: FamilySection[], taxonomy: FamilySubject[]) {
   const faqItems = [
     { q: 'What is ' + heading.toLowerCase() + ' and how is it made?', a: [technique] },
-    { q: 'What print formats are available?', a: ['Works are available as archival paper prints. Where an individual artwork offers an <a href="/Engrained">Engrained Series</a> panel, it is printed directly onto Baltic Birch wood. Check each artwork page for its available materials, sizes, and editions.'] },
+    { q: 'What print formats are available?', a: ['Works are available as archival paper prints. Where an individual artwork offers an <a href="/Engrained">Engrained Series</a> panel, it is printed directly onto Birch wood. Check each artwork page for its available materials, sizes, and editions.'] },
     { q: 'Are limited editions signed and numbered?', a: ['Yes. Chronicle and Legend limited editions are individually signed and numbered and include a certificate of authenticity. Each artwork page identifies its available editions.'] },
     { q: 'How do I choose a size for my room?', a: ['Start with the wall dimensions and viewing distance. For sizing guidance or a complimentary room mockup, <a href="/Contact">contact Wayne Heim</a> with the wall dimensions and a room photo.'] },
   ];

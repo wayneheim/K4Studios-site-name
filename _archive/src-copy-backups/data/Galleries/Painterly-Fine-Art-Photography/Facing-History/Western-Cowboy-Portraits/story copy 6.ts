@@ -62,7 +62,7 @@ export const westernStory = [
     tagline: "When Story Becomes Artifact",
     paragraphs: [
       `Some stories should not live on paper. They deserve something older — something that has already lived a life.`,
-      `The Engrained Series prints select Western portraits directly onto Baltic Birch, allowing the grain to move through the image like memory through smoke.`,
+      `The Engrained Series prints select Western portraits directly onto Birch, allowing the grain to move through the image like memory through smoke.`,
       `Each piece is unique. Each carries variation, texture, and imperfection — not as effect, but as evidence.`
     ]
   },

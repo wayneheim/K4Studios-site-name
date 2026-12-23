@@ -441,7 +441,7 @@ export default function CollectionOrderModal({
                         </div>
 
                         <p className="mt-3 text-sm leading-relaxed text-stone-700">
-                          Printed directly on hand-selected Baltic Birch, where the natural wood grain becomes part of the finished artwork.
+                          Printed directly on hand-selected Birch, where the natural wood grain becomes part of the finished artwork.
                         </p>
                         <button
                           type="button"
@@ -454,7 +454,7 @@ export default function CollectionOrderModal({
 
                         {isExpanded && (
                           <div className="mt-3 border-t border-stone-400/20 pt-3 text-sm leading-relaxed text-stone-600">
-                            The Engrained Series is a highly limited special edition of only five works plus one artist proof for each image. Each Engrained creation marries the historic record of time uniquely encapsulated in the grain of Baltic Birch with K4's five-layer UV printing process, making every finished piece visually distinct. Each work is personally hand-signed and numbered by Wayne Heim.
+                            The Engrained Series is a highly limited special edition of only five works plus one artist proof for each image. Each Engrained creation marries the historic record of time uniquely encapsulated in the grain of Birch with K4's five-layer UV printing process, making every finished piece visually distinct. Each work is personally hand-signed and numbered by Wayne Heim.
                             {!engrainedPrimary && engrainedProduct.galleryUrl && (
                               <a href={engrainedProduct.galleryUrl} className="mt-2 block text-xs font-semibold underline" style={{ color: colors.accent }}>
                                 View this work in the Engrained gallery →

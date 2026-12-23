@@ -1767,7 +1767,7 @@ className="absolute bottom-3 right-3 w-6 h-6 flex items-center justify-center ro
                   <div className="p-4 rounded-lg" style={{ backgroundColor: "#cfd1c8ff" }}>
                     <h4 className="font-semibold mb-2" style={{ color: "#1b1a19" }}>About Engrained Series</h4>
                     <p className="text-sm" style={{ color: "#1b1a19" }}>
-                      Fine art printed on nature's canvas. Each piece is created using a custom 5-layer UV process on hand-selected Baltic Birch, where the wood's natural grain becomes part of the image. The result: rich depth, painterly texture, and a one-of-a-kind fusion of art and nature.
+                      Fine art printed on nature's canvas. Each piece is created using a custom 5-layer UV process on hand-selected Birch, where the wood's natural grain becomes part of the image. The result: rich depth, painterly texture, and a one-of-a-kind fusion of art and nature.
                     </p>
                   </div>
 

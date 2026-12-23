@@ -59,7 +59,7 @@ export const westernFAQ = [
       `<ul>
         <li>Archival photographic paper with traditional or deckled edges</li>
         <li>Aluminum panels for contemporary or commercial environments</li>
-        <li>Baltic Birch wood panels as part of the <a href="/Other/K4-Select-Series/Engrained">Engrained Series</a></li>
+        <li>Birch wood panels as part of the <a href="/Other/K4-Select-Series/Engrained">Engrained Series</a></li>
       </ul>`,
       `Each format is selected to preserve painterly detail, tonal depth, and material presence — reinforcing the physical weight of historically themed Western art.`
     ],
@@ -91,7 +91,7 @@ export const westernFAQ = [
   {
     q: "What types of Western artwork are included in the Engrained Series?",
     a: [
-      `The <a href="/Other/K4-Select-Series/Engrained">Engrained Series</a> features select Western portraits printed directly onto Baltic Birch using a multi-layer UV process.`,
+      `The <a href="/Other/K4-Select-Series/Engrained">Engrained Series</a> features select Western portraits printed directly onto Birch using a multi-layer UV process.`,
       `The natural wood grain interacts with the image, creating a tactile object that sits between photograph and artifact.`,
       `Both cowboy and <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans">Native American portraits</a> are offered in this series, reinforcing the historical and material weight of the work.`
     ],

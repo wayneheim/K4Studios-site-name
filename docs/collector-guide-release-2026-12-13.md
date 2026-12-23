@@ -14,7 +14,7 @@ The eight requested anchor/destination pairs are present once each in body copy:
 | --- | --- | --- |
 | New guide opening | contemporary Western art | `/Blog/what-is-contemporary-western-art` |
 | New guide | narrative Western art | `/Blog/what-is-contemporary-western-art#narrative-western-art` |
-| New guide medium section | Engrained | `/Engrained#baltic-birch-art` |
+| New guide medium section | Engrained | `/Engrained#birch-art` |
 | New guide editions section | limited edition | `/Other/Series#limited-edition-western-art-prints` |
 | New guide closing | collecting fine art photography | `/Blog/collecting-fine-art-photography-beginners-guide` |
 | Definition post storytelling section | how to collect contemporary Western art | New guide |

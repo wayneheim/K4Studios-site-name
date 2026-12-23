@@ -70,7 +70,7 @@ INSERT INTO serp_keywords (keyword, priority) VALUES
   ('civil war reenactment photography', 6),
   ('wwii reenactment photography', 6),
   ('fine art on wood prints', 6),
-  ('baltic birch fine art', 5),
+  ('birch fine art', 5),
   ('fine art roaring 20s', 5),
   ('vintage car photography art', 5);
 ```

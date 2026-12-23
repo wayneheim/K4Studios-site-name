@@ -497,7 +497,7 @@ export default function SeriesOrderModal({ isOpen, onClose, image, trackEvent, i
                   </div>
                 </div>
                 <p className="text-xs text-amber-700 mb-2 leading-relaxed">
-                  This image is also available as a stunning wood print on Baltic birch, featuring Wayne's signature UV layering process.
+                  This image is also available as a stunning wood print on birch, featuring Wayne's signature UV layering process.
                 </p>
                 
                 {/* Show size and price if available */}

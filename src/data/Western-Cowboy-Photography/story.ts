@@ -55,7 +55,7 @@
     subhead: "For Collectors",
     paragraphs: [
       "This collection is created for collectors who value depth over decoration—those drawn to cowboy art that carries emotional weight and narrative integrity rather than nostalgic cliché.",
-      "These works are produced with museum-quality materials and archival intent: numbering, signing, and hand-inspection for tonal fidelity. Whether on archival paper, premium canvas, or Wayne\u2019s proprietary <a href=\"/Other/K4-Select-Series/Engrained\">Engrained wood panel prints</a>—where the image is layered into Baltic birch using a five-layer UV process—every print is built to endure."
+      "These works are produced with museum-quality materials and archival intent: numbering, signing, and hand-inspection for tonal fidelity. Whether on archival paper, premium canvas, or Wayne\u2019s proprietary <a href=\"/Other/K4-Select-Series/Engrained\">Engrained wood panel prints</a>—where the image is layered into birch using a five-layer UV process—every print is built to endure."
     ]
   },
 

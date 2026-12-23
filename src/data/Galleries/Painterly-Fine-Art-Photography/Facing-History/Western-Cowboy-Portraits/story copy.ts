@@ -65,7 +65,7 @@ export const westernStory = [
     tagline: "When Story Becomes Artifact.",
     paragraphs: [
       `Some stories should not live on paper. They deserve material that already understands time.`,
-      `The Engrained Series prints select Western portraits directly onto Baltic Birch, allowing the natural grain to move through the image like memory through smoke. Each piece is singular — carrying variation, texture, and imperfection not as effect, but as evidence of material, history, and presence.`,
+      `The Engrained Series prints select Western portraits directly onto Birch, allowing the natural grain to move through the image like memory through smoke. Each piece is singular — carrying variation, texture, and imperfection not as effect, but as evidence of material, history, and presence.`,
       `For work built on hidden scaffolding, the Engrained treatment is especially powerful. The wood’s imperfection becomes part of the story’s framework — and the portrait gains the tactile weight of something unearthed rather than something printed. The legend’s bones finally have a surface that matches.`
     ]
   },

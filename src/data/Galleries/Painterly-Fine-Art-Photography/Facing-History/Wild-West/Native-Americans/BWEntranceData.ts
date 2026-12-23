@@ -33,7 +33,7 @@ export const entranceData = {
   details: `
     This monochrome gallery emphasizes form, presence, and emotional weight. Working with reenactors and cultural interpreters, Wayne builds each portrait with respect for attire, gesture, and setting, then shapes the final image through painterly toning and deliberate tonal contrast.<br><br>
 
-    These museum-quality prints are available on archival paper, acrylic, metal, and Baltic Birch wood. In black and white, the work becomes more architectural and interior, emphasizing structure, stillness, and expression over decorative color.<br><br>
+    These museum-quality prints are available on archival paper, acrylic, metal, and Birch wood. In black and white, the work becomes more architectural and interior, emphasizing structure, stillness, and expression over decorative color.<br><br>
 
     To experience the same section through fuller chromatic atmosphere, visit the companion <a href="/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color" style="color:#85644b; text-decoration:underline; transition:color 0.2s;" onmouseover="this.style.color='#a74219'" onmouseout="this.style.color='#85644b'">color Native American portraits gallery</a>.
   `,

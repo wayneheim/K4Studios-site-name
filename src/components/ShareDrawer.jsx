@@ -189,15 +189,15 @@ export default function ShareDrawer({ imageUrl: propImageUrl, pageTitle, pageDes
                 }}
               >
                 <img
-                  src={`https://cdn.simpleicons.org/X/${gray}`}
+                  src="/images/social/x.svg"
                   alt="Twitter"
                   width={iconSize}
                   height={iconSize}
                   onMouseEnter={(e) =>
-                    (e.currentTarget.src = `https://cdn.simpleicons.org/X/${red}`)
+                    (e.currentTarget.src = "/images/social/x-hover.svg")
                   }
                   onMouseLeave={(e) =>
-                    (e.currentTarget.src = `https://cdn.simpleicons.org/X/${gray}`)
+                    (e.currentTarget.src = "/images/social/x.svg")
                   }
                 />
                 <span style={{ fontSize: 13 }}>Twitter</span>
@@ -220,15 +220,15 @@ export default function ShareDrawer({ imageUrl: propImageUrl, pageTitle, pageDes
                 }}
               >
                 <img
-                  src={`https://cdn.simpleicons.org/facebook/${gray}`}
+                  src="/images/social/facebook.svg"
                   alt="Facebook"
                   width={iconSize}
                   height={iconSize}
                   onMouseEnter={(e) =>
-                    (e.currentTarget.src = `https://cdn.simpleicons.org/facebook/${red}`)
+                    (e.currentTarget.src = "/images/social/facebook-hover.svg")
                   }
                   onMouseLeave={(e) =>
-                    (e.currentTarget.src = `https://cdn.simpleicons.org/facebook/${gray}`)
+                    (e.currentTarget.src = "/images/social/facebook.svg")
                   }
                 />
                 <span style={{ fontSize: 13 }}>Facebook</span>
@@ -251,15 +251,15 @@ export default function ShareDrawer({ imageUrl: propImageUrl, pageTitle, pageDes
                 }}
               >
                 <img
-                  src={`https://cdn.simpleicons.org/pinterest/${gray}`}
+                  src="/images/social/pinterest.svg"
                   alt="Pinterest"
                   width={iconSize}
                   height={iconSize}
                   onMouseEnter={(e) =>
-                    (e.currentTarget.src = `https://cdn.simpleicons.org/pinterest/${red}`)
+                    (e.currentTarget.src = "/images/social/pinterest-hover.svg")
                   }
                   onMouseLeave={(e) =>
-                    (e.currentTarget.src = `https://cdn.simpleicons.org/pinterest/${gray}`)
+                    (e.currentTarget.src = "/images/social/pinterest.svg")
                   }
                 />
                 <span style={{ fontSize: 13 }}>Pinterest</span>
@@ -282,15 +282,15 @@ export default function ShareDrawer({ imageUrl: propImageUrl, pageTitle, pageDes
                 }}
               >
                 <img
-                  src={`https://cdn.simpleicons.org/gmail/${gray}`}
+                  src="/images/social/gmail.svg"
                   alt="Email"
                   width={iconSize}
                   height={iconSize}
                   onMouseEnter={(e) =>
-                    (e.currentTarget.src = `https://cdn.simpleicons.org/gmail/${red}`)
+                    (e.currentTarget.src = "/images/social/gmail-hover.svg")
                   }
                   onMouseLeave={(e) =>
-                    (e.currentTarget.src = `https://cdn.simpleicons.org/gmail/${gray}`)
+                    (e.currentTarget.src = "/images/social/gmail.svg")
                   }
                 />
                 <span style={{ fontSize: 13 }}>Email</span>

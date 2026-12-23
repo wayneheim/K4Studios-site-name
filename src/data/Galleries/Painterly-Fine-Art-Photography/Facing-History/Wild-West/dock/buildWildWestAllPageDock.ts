@@ -48,7 +48,7 @@ export type WildWestCurrentDockKey =
 type DockStone = Record<string, any>;
 
 type BuildDockOptions = {
-  currentKey: WildWestCurrentDockKey;
+  currentKey?: WildWestCurrentDockKey;
   currentHref?: string;
 };
 
@@ -114,7 +114,7 @@ const getDockLabelOverride = (key: string, stone: DockStone): { title: string; s
   return null;
 };
 
-export const buildWildWestAllPageDock = (options: BuildDockOptions) => {
+export const buildWildWestAllPageDock = (options: BuildDockOptions = {}) => {
   const { currentKey, currentHref } = options;
 
   const orderedDockItems = baseDockEntries.map(({ key, stone }) => {

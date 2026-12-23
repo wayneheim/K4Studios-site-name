@@ -83,7 +83,7 @@
         "vantageCaveat": "SERP readings are a vantage, not ground truth.",
         "queries": [
           {
-            "query": "Baltic birch art",
+            "query": "birch art",
             "k4OrganicPositions": null,
             "note": "Weak incumbents; packet supplies no exact K4 positions"
           },

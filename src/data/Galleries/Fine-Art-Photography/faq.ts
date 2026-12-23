@@ -33,7 +33,7 @@ export const facingFAQ = [
   {
     q: "Are prints available from the Traditional Fine Art gallery?",
     a: [
-      "Yes — all images are available as archival-quality fine art prints on paper or metal. Select pieces are also offered as part of <a href='/Other/K4-Select-Series/Engrained'>The Engrained Series</a>, printed directly on Baltic Birch wood panels for a tactile, rustic finish.",
+      "Yes — all images are available as archival-quality fine art prints on paper or metal. Select pieces are also offered as part of <a href='/Other/K4-Select-Series/Engrained'>The Engrained Series</a>, printed directly on Birch wood panels for a tactile, rustic finish.",
       "Each print is handled with care to ensure it reflects the integrity of the original scene."
     ],
   },

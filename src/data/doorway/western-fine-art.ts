@@ -45,7 +45,7 @@ export const faqItems = [
   { q: 'Can I buy the work shown on this page as prints?', a: ['Yes. Every image opens to its own page with story, sizing, edition, and collector details.'] },
   {
     q: 'What print formats are available?',
-    a: ['Images are available as archival paper prints and, where offered, as <a href="/Engrained">Engrained Series</a> panels printed directly onto Baltic Birch wood. Material, size, and edition options are listed inside each image\'s page.'],
+    a: ['Images are available as archival paper prints and, where offered, as <a href="/Engrained">Engrained Series</a> panels printed directly onto Birch wood. Material, size, and edition options are listed inside each image\'s page.'],
   },
   { q: 'Are limited editions signed and numbered?', a: ['Yes. Chronicle and Legend limited editions are individually signed and numbered, and each includes a certificate of authenticity documenting edition status and provenance.'] },
   {

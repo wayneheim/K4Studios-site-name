@@ -189,7 +189,7 @@ export default function ZoomOverlay({
     (matColor === "no-wood" || matColor === "white3")
       ? "Click the color icons above to view a selection matting/finishing ideas."
       : matColor === "wood"
-      ? "For an unforgetable presentation, order a custom 5-layer UV printed Maple / Baltic-Birch Wood Print"
+      ? "For an unforgetable presentation, order a custom 5-layer UV printed Maple / Birch Wood Print"
       : "Additional Finishing/Display Suggestions for your prints. *Matting not included.";
 
   const [displayContext, setDisplayContext] = useState(context);

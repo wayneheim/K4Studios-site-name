@@ -131,7 +131,7 @@ export const storyData = [
   {
     "id": "i-x6rrj3V",
     "title": "This Is Where I Stand",
-    "description": "Experience museum quality historical prints through this evocative wood panel art from Wayne Heim's portfolio. This piece highlights photography printed on wood with museum quality historical prints, while conveying wood-mounted art, ideal for those who appreciate museum quality historical prints. Explore baltic birch wall art in fine art. © Wayne Heim",
+    "description": "Experience museum quality historical prints through this evocative wood panel art from Wayne Heim's portfolio. This piece highlights photography printed on wood with museum quality historical prints, while conveying wood-mounted art, ideal for those who appreciate museum quality historical prints. Explore birch wall art in fine art. © Wayne Heim",
     "alt": "Woman aiming a rifle from a shadowed interior window at dawn, painterly Western fine art portrait.",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-x6rrj3V/0/MBQ9hdCn55qZPPHLQV7Fkpn74wKH5794vjT2PgLjn/XL/Where%20I%20Stand%2018%20x%2024-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-x6rrj3V/0/MBQ9hdCn55qZPPHLQV7Fkpn74wKH5794vjT2PgLjn/XL/Where%20I%20Stand%2018%20x%2024-XL.jpg",
@@ -192,7 +192,7 @@ export const storyData = [
   {
     "id": "i-J6Gdmr4",
     "title": "\"Special Delivery\"",
-    "description": "Immerse yourself in wood-mounted art with this stunning museum quality historical prints by Wayne Heim. Capturing historically inspired photo on wood, printed on birch, and museum quality historical prints, it's a must-have for collectors of wood-mounted art. Including baltic birch wall art themes. © Wayne Heim",
+    "description": "Immerse yourself in wood-mounted art with this stunning museum quality historical prints by Wayne Heim. Capturing historically inspired photo on wood, printed on birch, and museum quality historical prints, it's a must-have for collectors of wood-mounted art. Including birch wall art themes. © Wayne Heim",
     "alt": "Four men—intent, resolve, fortune, and neglect—stand in painterly fog before a halted night train, illuminated by a blazing headlamp; their faces obscured, each embodies power and flaw, as if a Western reckoning is about to unfold.",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-J6Gdmr4/0/KfRRCJRpH6tz8ztTMbp8d2hsckqBNnNqdj926NsgJ/XL/Welcome%20Party%2030%20x%2020-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-J6Gdmr4/0/KfRRCJRpH6tz8ztTMbp8d2hsckqBNnNqdj926NsgJ/XL/Welcome%20Party%2030%20x%2020-XL.jpg",
@@ -261,7 +261,7 @@ export const storyData = [
   {
     "id": "i-PnGsDQp",
     "title": "Till Death Do Us Part",
-    "description": "Immerse yourself in photo printed on wood panel with this stunning baltic birch wall art by Wayne Heim. Capturing museum quality historical prints, historically inspired photo on wood, and baltic birch wall art, it's a must-have for collectors of photo printed on wood panel. Including photo printed on wood panel themes. © Wayne Heim",
+    "description": "Immerse yourself in photo printed on wood panel with this stunning birch wall art by Wayne Heim. Capturing museum quality historical prints, historically inspired photo on wood, and birch wall art, it's a must-have for collectors of photo printed on wood panel. Including photo printed on wood panel themes. © Wayne Heim",
     "alt": "Painterly Western scene of a dying frontiersman held by his wife beside a lantern-lit cabin wall, their foreheads touching in a final moment of tenderness.",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-PnGsDQp/0/LkJhM74SGrQZdvMdLGwMXcbS38vGPsbccj6H2DWmD/XL/Till%20Death%20Do%20Us%20Part%2018%20x%2030-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-PnGsDQp/0/LkJhM74SGrQZdvMdLGwMXcbS38vGPsbccj6H2DWmD/XL/Till%20Death%20Do%20Us%20Part%2018%20x%2030-XL.jpg",
@@ -579,7 +579,7 @@ export const storyData = [
   {
     "id": "i-8pfC4qn",
     "title": "One Way Out",
-    "description": "Immerse yourself in wood-mounted art with this stunning wood-mounted art by Wayne Heim. Capturing baltic birch wall art, baltic birch wall art, and wood-mounted art, it's a must-have for collectors of wood-mounted art. Including baltic birch wall art themes. © Wayne Heim",
+    "description": "Immerse yourself in wood-mounted art with this stunning wood-mounted art by Wayne Heim. Capturing birch wall art, birch wall art, and wood-mounted art, it's a must-have for collectors of wood-mounted art. Including birch wall art themes. © Wayne Heim",
     "alt": "Cowboy standing beside a horse on rocky ground beneath a burning, smoke-filled sky—painterly Western fine art landscape.",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-8pfC4qn/0/Mf77hsNvZhWP94Rpf5x4jDmVKQPD7SKX3XDpctqwB/XL/One%20Way%20Out%2036%20x%2026%20copy-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-8pfC4qn/0/Mf77hsNvZhWP94Rpf5x4jDmVKQPD7SKX3XDpctqwB/XL/One%20Way%20Out%2036%20x%2026%20copy-XL.jpg",
@@ -642,7 +642,7 @@ export const storyData = [
   {
     "id": "i-Lk9XZKB",
     "title": "Worth Every Mile",
-    "description": "Wayne Heim's wood-mounted art captures the spirit of wood-mounted art in this wood panel art image. Featuring baltic birch wall art, photo printed on wood panel, and wood-mounted art, it's ideal for wood-mounted art enthusiasts. Discover photo printed on wood panel in photography. © Wayne Heim",
+    "description": "Wayne Heim's wood-mounted art captures the spirit of wood-mounted art in this wood panel art image. Featuring birch wall art, photo printed on wood panel, and wood-mounted art, it's ideal for wood-mounted art enthusiasts. Discover photo printed on wood panel in photography. © Wayne Heim",
     "alt": "Painterly Western fine art photograph of a cowboy embracing a woman outside a frontier homestead, conveying reunion, love, and the cost of distance in the American West",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-Lk9XZKB/0/MHPqRDqXckm64s6dtbz8j56FTXZjJrf246tntQgxM/XL/Worth%20Every%20Mile%2016%20x%2024-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-Lk9XZKB/0/MHPqRDqXckm64s6dtbz8j56FTXZjJrf246tntQgxM/XL/Worth%20Every%20Mile%2016%20x%2024-XL.jpg",

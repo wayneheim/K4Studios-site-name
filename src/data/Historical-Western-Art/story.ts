@@ -64,7 +64,7 @@ export const historicalStory = [
     subhead: "For Collectors",
     paragraphs: [
       "This collection is created for collectors who value historical depth over decoration and narrative integrity over trend. Each image is intended to live with the viewer\u2014revealing more through familiarity rather than immediate impact.",
-      "These works are produced with museum-quality materials and archival intent. Whether on archival paper, premium canvas, or Wayne\u2019s proprietary <a href='/Other/K4-Select-Series/Engrained'>Engrained wood panel prints</a>\u2014where the image is layered into Baltic birch using a five-layer UV process\u2014every print is numbered, signed, and hand-inspected for tonal fidelity."
+      "These works are produced with museum-quality materials and archival intent. Whether on archival paper, premium canvas, or Wayne\u2019s proprietary <a href='/Other/K4-Select-Series/Engrained'>Engrained wood panel prints</a>\u2014where the image is layered into birch using a five-layer UV process\u2014every print is numbered, signed, and hand-inspected for tonal fidelity."
     ]
   },
 

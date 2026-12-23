@@ -43,7 +43,7 @@ export const facingFAQ = [
   {
     q: "What makes the Engrained Series unique?",
     a: [
-      "The <a href=\"/Other/K4-Select-Series/Engrained\">Engrained Series</a> features select painterly and Western themed photographs printed directly onto Baltic Birch using a multi-layer UV process. Wayne controls the white underlayer so the wood grain shows through intentionally.",
+      "The <a href=\"/Other/K4-Select-Series/Engrained\">Engrained Series</a> features select painterly and Western themed photographs printed directly onto Birch using a multi-layer UV process. Wayne controls the white underlayer so the wood grain shows through intentionally.",
       "The result is a tactile, dimensional fine art object—where photography, material, and narrative craftsmanship merge into a singular presentation."
     ],
   },
@@ -61,7 +61,7 @@ export const facingFAQ = [
   {
     q: "Are additional print options available?",
     a: [
-      "Yes. In addition to the 5 × 7 Sketch Series print available online, selected images may be offered as larger archival paper prints, limited editions, or Engrained Baltic Birch prints.",
+      "Yes. In addition to the 5 × 7 Sketch Series print available online, selected images may be offered as larger archival paper prints, limited editions, or Engrained Birch prints.",
       "Print sizes, finishes, and current availability are listed on the <a href=\"/Other/Print-Options\">Print Materials &amp; Finishes</a> page."
     ],
   },

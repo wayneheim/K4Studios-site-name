@@ -42,7 +42,7 @@ export const wallArtFAQ = [
   {
     q: "What print options are available?",
     a: [
-      "Multiple presentation formats are available, including archival paper prints and the <a href='/Other/K4-Select-Series/Engrained' style='color:#8b5a2b; text-decoration:underline;'>Engrained Series</a> printed directly onto Baltic Birch wood.",
+      "Multiple presentation formats are available, including archival paper prints and the <a href='/Other/K4-Select-Series/Engrained' style='color:#8b5a2b; text-decoration:underline;'>Engrained Series</a> printed directly onto Birch wood.",
       "<a href='/Other/Print-Options' style='color:#8b5a2b; text-decoration:underline;'>Explore print options here</a>.",
     ],
   },

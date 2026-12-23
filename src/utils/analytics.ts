@@ -1,5 +1,4 @@
 import { normalizeCollectionControl } from './collectionControlEvent.mjs';
-import { ARMATURE_EVENT_TYPES } from './armatureEvents.mjs';
 
 /**
  * K4 Analytics - Client-side tracking helper
@@ -663,7 +662,8 @@ function sendTrackingPayload(payloadJson: string, debugLabel?: string): void {
   const sendViaFetch = () => fetch(TRACK_ENDPOINT, {
     method: 'POST',
     body: payloadJson,
-    headers: { 'Content-Type': debugLabel === 'collection_control' || ARMATURE_EVENT_TYPES.includes(debugLabel || '') ? 'text/plain;charset=UTF-8' : 'application/json' },
+    // The collector parses the body as JSON. A text/plain POST needs no CORS preflight.
+    headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
     keepalive: true,
     cache: 'no-store',
     mode: 'cors',

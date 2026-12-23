@@ -17,6 +17,21 @@ test('preflight preserves original parser results across escaped URLs, attribute
  ];
  for(const html of cases)assert.equal(normalizeMerchantHTML(html,routing).html,normalizeMerchantHTML(html,routing,{force:true}).html,html);
 });
+test('shared artwork links stay in their collection while Merchant links stay canonical', () => {
+  const facingHistory = '/Galleries/Painterly-Fine-Art-Photography/Facing-History';
+  const portrait = `${facingHistory}/Western-Cowboy-Portraits/Color/i-8BbMZjs`;
+  const narrative = `${facingHistory}/Wild-West/Western-Narratives/Color/i-8BbMZjs`;
+  const routing = { mode: 'shared', enabled: true, canonicalById: { 'i-8BbMZjs': narrative }, defaultPrintById: {} };
+
+  for (const chapter of [portrait, narrative]) {
+    const collectionLinks = `<a data-gallery-artwork-path href="${chapter}">Minding the Herd</a>`
+      + `<a href="${chapter}#collector-notes" data-gallery-artwork-path="">Collector notes</a>`;
+    const merchantLink = '<a href="' + portrait + '/print/sketch-5x7-pearl">Print</a>';
+    const canonicalPrintLink = `<a href="${narrative}?print=sketch-5x7-pearl">Print</a>`;
+    assert.equal(normalizeMerchantHTML(collectionLinks + merchantLink, routing).html, collectionLinks + canonicalPrintLink);
+  }
+});
+
 test('threaded HTML normalization is byte-identical to one-thread output',async t=>{
  const dir=await mkdtemp(path.join(os.tmpdir(),'k4-html-workers-'));t.after(()=>rm(dir,{recursive:true,force:true}));
  const routing={mode:'shared',enabled:true,canonicalById:{'i-One':'/Galleries/Canonical/i-One'},defaultPrintById:{}};

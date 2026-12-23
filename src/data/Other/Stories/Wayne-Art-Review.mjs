@@ -29,7 +29,7 @@ export const storyData = [
   {
     "id": "i-hntD8Vp",
     "title": "Wounded – Vengeance is Mine",
-    "description": "A tense, painterly portrait of a wounded cowboy—his resolve and pain rendered on Baltic birch for the Engrained Series. Limited edition rustic art, ready to hang or frame.",
+    "description": "A tense, painterly portrait of a wounded cowboy—his resolve and pain rendered on birch for the Engrained Series. Limited edition rustic art, ready to hang or frame.",
     "alt": "Wounded cowboy with determined gaze – painterly birch wood print, Engrained Series",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-hntD8Vp/0/KfdKn9HNgL2SkWBn4Dsf5kL39RfXrzp6HvqVtMW7w/XL/Cowboy-Wounded-ws-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-hntD8Vp/0/KfdKn9HNgL2SkWBn4Dsf5kL39RfXrzp6HvqVtMW7w/XL/Cowboy-Wounded-ws-XL.jpg",
@@ -58,7 +58,7 @@ export const storyData = [
   {
     "id": "i-PkspRGs",
     "title": "The Brain Trust",
-    "description": "Three seasoned cowboys swap stories and wisdom on the porch in this Engrained Series print. The image is brought to life with painterly detail and the texture of Baltic birch, merging Americana with artisan wall art.",
+    "description": "Three seasoned cowboys swap stories and wisdom on the porch in this Engrained Series print. The image is brought to life with painterly detail and the texture of birch, merging Americana with artisan wall art.",
     "alt": "Three old cowboys on porch – painterly birch wood print, Engrained Series",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-PkspRGs/1/LnwSGD3TJHMCTxfFz5fF7KSVpwMKjTS3SfdCMr7cx/XL/Cowboys-3-Wise-Men-ws-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-PkspRGs/1/LnwSGD3TJHMCTxfFz5fF7KSVpwMKjTS3SfdCMr7cx/XL/Cowboys-3-Wise-Men-ws-XL.jpg",
@@ -87,7 +87,7 @@ export const storyData = [
   {
     "id": "i-VrbD648",
     "title": "Three Wise Men",
-    "description": "Three cowboys, trouble brewing in their eyes. This Engrained Series wood print captures the mischief and camaraderie of the old West with painterly artistry on Baltic birch.",
+    "description": "Three cowboys, trouble brewing in their eyes. This Engrained Series wood print captures the mischief and camaraderie of the old West with painterly artistry on birch.",
     "alt": "Three cowboys plotting trouble – Western painterly wood print, Engrained Series",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-VrbD648/0/NJr29pfGhTbRXx9S5D2gRb3s6nBXSmStKmB6kxT32/XL/Cowobys-3-Amigos-ws-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-VrbD648/0/NJr29pfGhTbRXx9S5D2gRb3s6nBXSmStKmB6kxT32/XL/Cowobys-3-Amigos-ws-XL.jpg",
@@ -115,7 +115,7 @@ export const storyData = [
   {
     "id": "i-thTwwHZ",
     "title": "Over My Dead Body",
-    "description": "Vintage-style portrait of a cowboy in his cabin, gun in hand, ready for the showdown. This striking image is part of the Engrained Series—printed on Baltic birch with a process that lets the wood grain frame every story. Limited edition art for lovers of the old West.",
+    "description": "Vintage-style portrait of a cowboy in his cabin, gun in hand, ready for the showdown. This striking image is part of the Engrained Series—printed on birch with a process that lets the wood grain frame every story. Limited edition art for lovers of the old West.",
     "alt": "Cowboy with gun in cabin window – painterly birch wood print, Engrained Series",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-thTwwHZ/0/NgDqhj49pW87nLKcm2hLTV4xpLcxmfPnDfspB8JZL/XL/Cowboy-Over-My-Dead-Body-ws-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-thTwwHZ/0/NgDqhj49pW87nLKcm2hLTV4xpLcxmfPnDfspB8JZL/XL/Cowboy-Over-My-Dead-Body-ws-XL.jpg",
@@ -144,7 +144,7 @@ export const storyData = [
   {
     "id": "i-Shpfdbm",
     "title": "The Long Goodbye",
-    "description": "A lone cowboy watches a stagecoach vanish into the dusty distance, a moment of farewell frozen in painterly detail on Baltic birch. This Engrained Series print captures the bittersweet spirit of the old West in fine art for your home.",
+    "description": "A lone cowboy watches a stagecoach vanish into the dusty distance, a moment of farewell frozen in painterly detail on birch. This Engrained Series print captures the bittersweet spirit of the old West in fine art for your home.",
     "alt": "Cowboy watching stagecoach leave – painterly fine art wood print, Engrained Series",
     "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-Shpfdbm/1/LMBSDtzhV4Z9Phctd8qgSHzdDKNmng4X4VKdDLSjw/XL/Cowboy-Long-Goodbye-ws-XL.jpg",
     "buyLink": "https://wayne-heim.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-Shpfdbm/A",

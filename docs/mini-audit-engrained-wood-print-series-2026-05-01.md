@@ -77,7 +77,7 @@ The better move may be to strengthen `/Engrained` as the commercial parent rathe
 - western wood prints
 - fine art wood prints
 - photography printed on wood
-- Baltic birch wall art
+- birch wall art
 
 Guardrail: do not turn Engrained into generic Etsy-style wood decor copy. The page needs to keep the idea that the material participates in the story.
 

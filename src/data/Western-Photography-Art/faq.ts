@@ -38,7 +38,7 @@ export const westernArtFAQ = [
   {
     q: "What print formats are available for Western photography art?",
     a: [
-      "Every image is available as archival paper or select wood presentation - including the Engrained Series on Baltic Birch panels. The Sketch Series opens at $25. Signed Chronicle editions and ultra-limited Legend pieces are available for collectors who want provenance and permanence. Size and finish details are inside each image page.",
+      "Every image is available as archival paper or select wood presentation - including the Engrained Series on Birch panels. The Sketch Series opens at $25. Signed Chronicle editions and ultra-limited Legend pieces are available for collectors who want provenance and permanence. Size and finish details are inside each image page.",
     ],
   },
   {

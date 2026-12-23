@@ -284,7 +284,7 @@ export const semantic = {
       { phrase: "photography printed on wood", rating: 5, use: true },
       { phrase: "wood panel art", rating: 4, use: true },
       { phrase: "printed on birch", rating: 4, use: true },
-      { phrase: "baltic birch wall art", rating: 3, use: true },
+      { phrase: "birch wall art", rating: 3, use: true },
       { phrase: "wood-mounted art", rating: 3, use: true },
       { phrase: "historically inspired photo on wood", rating: 3, use: true },
       { phrase: "photo printed on wood panel", rating: 3, use: true },
@@ -833,7 +833,7 @@ export const semantic = {
       "wwii wall art", "wwii fine art", "vintage wartime prints", "men & machines photography"
     ],
     "engrained series": [
-      "photography on wood", "printed on birch", "baltic birch wall art", "photography on baltic birch"
+      "photography on wood", "printed on birch", "birch wall art", "photography on birch"
     ],
     "painterly photography": [
       "photo painting", "artistic photography", "emotional storytelling photography"

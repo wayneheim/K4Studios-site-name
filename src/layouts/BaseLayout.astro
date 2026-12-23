@@ -950,6 +950,9 @@ const jsonLdScripts = [
     </script>
     <script>
       import { trackPageView } from '../utils/analytics';
+      import { initArmatureTracking } from '../utils/armatureTracking';
+
+      initArmatureTracking();
 
       const runK4PageView = () => {
         try {

@@ -28,7 +28,7 @@ export const facingFAQ = [
   {
     q: "What makes the Engrained Series unique?",
     a: [
-      "The <a href='/Other/K4-Select-Series/Engrained'>Engrained Series</a> features painterly images printed directly onto Baltic Birch wood using a multi-layer UV process.",
+      "The <a href='/Other/K4-Select-Series/Engrained'>Engrained Series</a> features painterly images printed directly onto Birch wood using a multi-layer UV process.",
       "Wayne controls how the white underlayer is applied, allowing the natural wood grain to show through selected areas—creating a one-of-a-kind, tactile print unlike any typical wood photo."
     ],
   },

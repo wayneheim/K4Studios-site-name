@@ -52,7 +52,7 @@ export const westernStory = [
     subhead: "The Engrained Series: Western Fine Art Printed on Wood",
     tagline: "When Western Prints Meet Craftsmanship",
     paragraphs: [
-      `For collectors who crave something truly unique, the <strong>Engrained Series</strong> transforms select cowboy and Native American images into fine art wood prints. Printed directly onto Baltic Birch panels using a custom multi-layer process, these pieces fuse the tactile warmth of wood with painterly photographic depth—no two are alike.`,
+      `For collectors who crave something truly unique, the <strong>Engrained Series</strong> transforms select cowboy and Native American images into fine art wood prints. Printed directly onto Birch panels using a custom multi-layer process, these pieces fuse the tactile warmth of wood with painterly photographic depth—no two are alike.`,
       `Let the grain, texture, and color bring the spirit of the West off the wall and into your home.`
     ]
   },

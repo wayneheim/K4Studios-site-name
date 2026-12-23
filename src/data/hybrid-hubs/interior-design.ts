@@ -183,7 +183,7 @@ export const definition = {
     'This page targets western interior design not as a style category, but as a functional application. The focus is on artwork that performs inside real spaces—residential, hospitality, and commercial—where scale, tone, and narrative presence matter.',
     'The work itself is built differently. Rather than documenting a moment, each image is constructed with a painterly approach—layering light, composition, and atmosphere to create something closer to memory than record. The result is imagery that holds attention, invites interpretation, and reveals more over time.',
     'This is what allows the work to function as a conversation point within a room. It does not rely on scale or subject alone, but on the way the image holds attention and invites interpretation over time.<br><br>For those who have seen the expected versions of western art, these pieces offer something unfamiliar—images that feel lived-in, cinematic, and psychologically present rather than purely decorative.<br><br>This makes the work particularly suited for interiors that need a focal point with depth—spaces where the goal is not just cohesion, but presence.',
-    'The Engrained series is one material-forward expression of this approach, introducing depth through Baltic birch wood prints, while the broader painterly collection allows flexibility across modern, rustic, and transitional interiors.',
+    'The Engrained series is one material-forward expression of this approach, introducing depth through birch wood prints, while the broader painterly collection allows flexibility across modern, rustic, and transitional interiors.',
   ],
   essayHref: '/Western-Wall-Art',
   essayLabel: 'See the full Western Wall Art hub ->',

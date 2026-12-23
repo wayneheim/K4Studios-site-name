@@ -85,7 +85,7 @@ export const painterlyStory = [
   {
     subhead: "Engrained Series — Painted by Light, Carved by Truth, Printed on Wood",
     paragraphs: [
-      "Experience art that merges with the natural texture of Baltic Birch. Wayne Heim’s Engrained Series uses a five-layer UV process to fuse painterly photography with fine art wood prints—creating dimensional pieces that are as tactile as they are visually striking.",
+      "Experience art that merges with the natural texture of Birch. Wayne Heim’s Engrained Series uses a five-layer UV process to fuse painterly photography with fine art wood prints—creating dimensional pieces that are as tactile as they are visually striking.",
       "Each print is layered, textured, and crafted to feel like a relic unearthed from a timeless scrapbook. You don’t hang these pieces. You live with them."
     ]
   },

@@ -57,7 +57,7 @@ export const westernStory = [
     subhead: "The Engrained Series — Western Portraits Printed on Wood",
     tagline: "When the story settles into the grain.",
     paragraphs: [
-      `Some Western portraits feel right at home on wood. In the Engrained Series, select pieces are printed directly onto Baltic Birch so the natural grain becomes part of the image.`,
+      `Some Western portraits feel right at home on wood. In the Engrained Series, select pieces are printed directly onto Birch so the natural grain becomes part of the image.`,
       `The result is tactile, weathered, and a little closer to artifact than print — a good match for work already rooted in memory, dust, and time.`
     ]
   },

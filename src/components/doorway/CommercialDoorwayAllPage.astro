@@ -284,7 +284,7 @@ const seoDescription = alignDoorwayDescription(formatCopy(copy.seoDescription ||
 // ✅ Authoritative definition block (per Quill: scope, authorship, completeness)
 const indexDefinition = formatCopy(copy.indexDefinition || `This page presents the complete ${variantName.toLowerCase()} archive of ${collectionName} by Wayne Heim.`);
 const indexLinkNote = formatCopy(copy.indexLinkNote || `All ${imageCount} images link to individual image pages with full stories, metadata, and collector information.`);
-const printAvailabilityNote = alignDoorwayGateway(formatCopy(copy.printAvailabilityNote || `All works are available as fine art prints from ${getFormattedLowestStandardPrintPrice()}. Select images are also available in the Engrained Series - printed on Baltic Birch using a five-layer UV process - with pricing specific to each image.`), canonicalPath);
+const printAvailabilityNote = alignDoorwayGateway(formatCopy(copy.printAvailabilityNote || `All works are available as fine art prints from ${getFormattedLowestStandardPrintPrice()}. Select images are also available in the Engrained Series - printed on Birch using a five-layer UV process - with pricing specific to each image.`), canonicalPath);
 const commercialH1 = formatCopy(copy.commercialH1 || `${collectionName} Fine Art Series`);
 const commercialDeck = formatCopy(copy.commercialDeck || `A collection of painterly fine art photography by Wayne Heim.`);
 const gridIntroTitle = formatCopy(copy.gridIntroTitle || "");
@@ -346,7 +346,7 @@ const cornerstoneVariant = String(copy.cornerstoneVariant || "").trim();
 const gatewayKicker = formatCopy(copy.gatewayKicker || "K4 STUDIOS FINE ART PRINT CATALOG");
 const gatewayCollectionName = formatCopy(copy.gatewayCollectionName || collectionName);
 const gatewayBrandClass = String(copy.gatewayBrandClass || "").trim();
-const gatewayIntroCopy = alignDoorwayGateway(stripVisiblePriceAnchors(formatCopy(copy.gatewayIntroCopy || `${imageCount} painterly ${variantName.toLowerCase()} ${collectionName.toLowerCase()} fine art photographs by Wayne Heim, available as archival fine art prints from ${getFormattedLowestStandardPrintPrice()}. Four edition tiers - open-edition studies to ultra-limited signed collector works - on fine art paper and Baltic Birch wood panels.`)), canonicalPath);
+const gatewayIntroCopy = alignDoorwayGateway(stripVisiblePriceAnchors(formatCopy(copy.gatewayIntroCopy || `${imageCount} painterly ${variantName.toLowerCase()} ${collectionName.toLowerCase()} fine art photographs by Wayne Heim, available as archival fine art prints from ${getFormattedLowestStandardPrintPrice()}. Four edition tiers - open-edition studies to ultra-limited signed collector works - on fine art paper and Birch wood panels.`)), canonicalPath);
 const gatewaySupportingCopy = alignDoorwayGateway(stripVisiblePriceAnchors(formatCopy(copy.gatewaySupportingCopy || `Every image below is a complete story in a single frame. Click any work to read the narrative, explore collector notes, and view print details.`)), canonicalPath, true, gatewayIntroCopy.includes("presented first as signed and numbered"));
 const gatewaySupportingCopyHtml = Boolean(copy.gatewaySupportingCopyHtml);
 const gatewaySupportingParagraphs = gatewaySupportingCopy
@@ -401,8 +401,8 @@ const standardPrintSeries = getStandardPrintSeries() as Array<{
 }>;
 const engrainedPrintSeries = {
   name: "Engrained™ Series",
-  subtitle: "Ultra-limited Baltic Birch edition",
-  collectorSummary: "Ultra-limited Edition of five plus one artist proof, printed directly onto natural Baltic Birch so the wood's grain becomes part of the story.",
+  subtitle: "Ultra-limited Birch edition",
+  collectorSummary: "Ultra-limited Edition of five plus one artist proof, printed directly onto natural Birch so the wood's grain becomes part of the story.",
   symbol: "▧",
   learnMoreHref: "https://www.k4studios.com/Engrained",
   sizes: [],
@@ -411,7 +411,7 @@ const visiblePrintSeries = canonicalPath === "/cowboy-wall-art"
   ? [...standardPrintSeries, engrainedPrintSeries]
   : standardPrintSeries;
 const showFullSeriesTreatment = isCommercialDoorway || isHeldDoorway;
-const engrainedAvailabilityClause = `Select works are offered in <a href="https://www.k4studios.com/Engrained">Engrained</a>™ — an Ultra-limited Edition of five plus one artist proof, printed directly onto natural Baltic Birch so the wood's grain and texture become part of the story being told.`;
+const engrainedAvailabilityClause = `Select works are offered in <a href="https://www.k4studios.com/Engrained">Engrained</a>™ — an Ultra-limited Edition of five plus one artist proof, printed directly onto natural Birch so the wood's grain and texture become part of the story being told.`;
 const availabilityCopy = LIMITED_FIRST_DOORWAY_PATHS.has(canonicalPath) ? "" : isCommercialDoorway
   ? canonicalPath === "/cowboy-wall-art"
     ? `Archival paper prints range from 5 × 7 studies through larger wall formats, beginning at ${getFormattedLowestStandardPrintPrice()}. ${engrainedAvailabilityClause}`

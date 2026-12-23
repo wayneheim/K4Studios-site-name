@@ -77,7 +77,7 @@ export default function NativeCartPage() {
                       <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#8a3d2b]">{item.seriesLabel}</p>
                       <h2 className="mt-1 text-lg font-semibold leading-snug text-stone-900">{item.imageTitle}</h2>
                       <ImageId imageId={item.imageId} />
-                      <p className="mt-1 text-sm text-stone-500">{item.size} · {item.finish} · {item.seriesKey === "engrained" ? "Physical Baltic Birch wood-panel print" : "Physical photographic print"}</p>
+                      <p className="mt-1 text-sm text-stone-500">{item.size} · {item.finish} · {item.seriesKey === "engrained" ? "Physical Birch wood-panel print" : "Physical photographic print"}</p>
                     </div>
                     <button type="button" onClick={() => removeItem(item.lineId)} className="rounded p-2 text-stone-400 hover:bg-red-50 hover:text-red-700" aria-label={`Remove ${item.imageTitle}`}>
                       <Trash2 className="h-4 w-4" />

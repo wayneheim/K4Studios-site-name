@@ -10739,8 +10739,11 @@ __name(requireAuth2, "requireAuth2");
 __name2(requireAuth2, "requireAuth");
 var worker_default = {
   async scheduled(controller,env,ctx) {
-    ctx.waitUntil(runRetention(env).then(result=>console.log(JSON.stringify({job:'analytics-retention',ok:result.ok,status:result.status,deleted:result.deleted||0})))
-      .catch(()=>console.error('Analytics retention stopped: usage or storage verification unavailable')));
+    const finalRun = controller.cron==='58 * * * *' && new Date(controller.scheduledTime).getUTCHours()===23;
+    const job = finalRun?'analytics-retention-final':'analytics-retention';
+    ctx.waitUntil(runRetention(env,{finalScheduledTime:finalRun?controller.scheduledTime:undefined})
+      .then(result=>console.log(JSON.stringify({job,ok:result.ok,status:result.status,deleted:result.deleted||0})))
+      .catch(()=>console.error(`${job} stopped: usage or storage verification unavailable`)));
   },
   async fetch(request, env, ctx) {
     const url = new URL(request.url);

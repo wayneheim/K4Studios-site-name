@@ -4,10 +4,10 @@ Published Hank packet 3 at **6:42:43 p.m. EST**, after Wayne approved “the cop
 
 ## Published content
 
-- [Baltic Birch Art, Printed Into the Wood](https://www.k4studios.com/Engrained#baltic-birch-art): the two approved paragraphs appear verbatim after Engrained's lead intro and before the artwork grid. Its existing FAQ adds “What is Baltic birch art?” with the approved visible answer and matching FAQPage JSON-LD. The new material section links to the edition definition with the exact anchor “limited edition Western art prints.”
+- [Birch Art, Printed Into the Wood](https://www.k4studios.com/Engrained#birch-art): the two approved paragraphs appear verbatim after Engrained's lead intro and before the artwork grid. Its existing FAQ adds “What is birch art?” with the approved visible answer and matching FAQPage JSON-LD. The new material section links to the edition definition with the exact anchor “limited edition Western art prints.”
 - [Limited Edition Western Art Prints](https://www.k4studios.com/Other/Series#limited-edition-western-art-prints): the approved paragraphs and three-item edition list appear verbatim after the intro, before the existing series list. A new visible collector FAQ and the existing Article's FAQPage schema share the approved “How are K4 Studios limited editions structured?” answer. The section links to the definition FAQ with the exact anchor “photo-based Western art.”
 - [What is photo-based Western art?](https://www.k4studios.com/Blog/what-is-contemporary-western-art#photo-based-western-art): the approved FAQ follows “Can photography be contemporary Western art?” Visible answer and schema match word for word. Visible Updated date and Article dateModified both read December 13, 2026, matching this deployment date; the earlier packets were published on the same calendar date.
-- The definition post's storytelling section links to Engrained's new fragment with “Baltic birch art.” The Contemporary doorway links to the new edition fragment with “limited edition Western art prints.” Each of the four required anchor/destination pairs occurs once on its originating page, in body copy.
+- The definition post's storytelling section links to Engrained's new fragment with “birch art.” The Contemporary doorway links to the new edition fragment with “limited edition Western art prints.” Each of the four required anchor/destination pairs occurs once on its originating page, in body copy.
 
 Titles/H1s, every meta/Open Graph/Twitter/JSON-LD description layer, prices, edition policies, shared templates/components, routing, existing URLs, SSR, Workers, instrumentation, and schedules are unchanged.
 
@@ -49,9 +49,9 @@ No stale-copy or canonical corrections were made. This report describes the curr
 
 ## Search measurement
 
-The [measurement record](medium-collector-citation-measurement-2026-12-13.json) preserves Wayne's supplied vantages: weak Baltic birch incumbents; marketplace-led limited-edition results; K4 #1–4 for photo-based Western art. These baselines were not independently remeasured here.
+The [measurement record](medium-collector-citation-measurement-2026-12-13.json) preserves Wayne's supplied vantages: weak birch incumbents; marketplace-led limited-edition results; K4 #1–4 for photo-based Western art. These baselines were not independently remeasured here.
 
-A fresh signed-out Google observation at **6:43 p.m. EST** for “Baltic birch art” met an unusual-traffic challenge. No result set or AI answer was observable. The other two queries were not reobserved after that challenge. Recrawl remains unverified; movement is **unmeasured for all three queries**, and post-recrawl observation remains pending. No schedule was created. Confirm surprising future movement in a second fresh window; SERP readings are a vantage, not ground truth.
+A fresh signed-out Google observation at **6:43 p.m. EST** for “birch art” met an unusual-traffic challenge. No result set or AI answer was observable. The other two queries were not reobserved after that challenge. Recrawl remains unverified; movement is **unmeasured for all three queries**, and post-recrawl observation remains pending. No schedule was created. Confirm surprising future movement in a second fresh window; SERP readings are a vantage, not ground truth.
 
 ## Closing serving inventory
 

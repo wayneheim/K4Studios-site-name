@@ -28,7 +28,7 @@ export const facingFAQ = [
   {
     q: "What makes the Engrained Series unique?",
     a: [
-      "The <a href='/Other/K4-Select-Series/Engrained'>Engrained Series</a> features painterly images printed directly onto Baltic Birch wood using a multi-layer UV process.",
+      "The <a href='/Other/K4-Select-Series/Engrained'>Engrained Series</a> features painterly images printed directly onto Birch wood using a multi-layer UV process.",
       "Wayne controls how the white underlayer is applied, allowing the natural wood grain to show through selected areas—creating a one-of-a-kind, tactile print unlike any typical wood photo."
     ],
   },
@@ -76,7 +76,7 @@ export const facingFAQ = [
         <li><strong>Archival Paper:</strong> Classic fine art presentation. Warm tones, subtle texture, traditional framing. Best for collectors seeking museum-standard display.</li>
         <li><strong>Metal (Aluminum):</strong> Vivid, modern, durable. Colors pop with luminous depth. Suited for contemporary spaces and high-traffic environments.</li>
         <li><strong>Acrylic (Face-Mounted):</strong> Ultra-sharp, gallery-grade finish. The image floats behind polished acrylic for a dimensional, high-end presentation.</li>
-        <li><strong>Baltic Birch Wood (Engrained Series):</strong> The natural wood grain becomes part of the image. Warm, tactile, and entirely unique to each print.</li>
+        <li><strong>Birch Wood (Engrained Series):</strong> The natural wood grain becomes part of the image. Warm, tactile, and entirely unique to each print.</li>
       </ul>`,
       "Each format is produced on demand with archival materials. The right choice depends on your space, aesthetic, and how you want the work to live in your environment."
     ],

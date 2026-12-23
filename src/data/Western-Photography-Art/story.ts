@@ -75,7 +75,7 @@ export const westernArtStory = [
     subhead: "For Collectors of Western Art",
     paragraphs: [
       "Western photography art produced at K4 Studios is created for collectors who value narrative depth and artistic integrity.",
-      "Each image is available as a limited-edition archival print on museum-grade paper, premium canvas, or proprietary <a href=\"/Other/K4-Select-Series/Engrained\">Engrained™</a> hardwood panels, where imagery is layered directly into Baltic birch using a five-layer UV process.",
+      "Each image is available as a limited-edition archival print on museum-grade paper, premium canvas, or proprietary <a href=\"/Other/K4-Select-Series/Engrained\">Engrained™</a> hardwood panels, where imagery is layered directly into birch using a five-layer UV process.",
       "Every piece is numbered, signed, and inspected for tonal fidelity.",
       "These works are not decorative reproductions.",
       "They are authored pieces of Western art intended for long-term collection."

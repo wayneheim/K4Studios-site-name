@@ -4,7 +4,7 @@ import { describeArmatureClick } from './armatureEvents.mjs';
 let installed = false;
 
 export function initArmatureTracking() {
-  if (typeof document === 'undefined' || installed) return;
+  if (typeof document === 'undefined' || installed || !document.querySelector('[data-armature-widget], .armature-page')) return;
   installed = true;
 
   const handleClick = (event: MouseEvent) => {

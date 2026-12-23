@@ -184,7 +184,7 @@ export const definition = {
     'This page targets rustic western interior design as a functional application, where material presence, warmth, and visual weight are central to the space.',
     'The work itself is built to support that environment. Rather than relying on subject alone, each image is constructed with a painterly approach-layering light, atmosphere, and composition to create imagery that feels grounded, lived-in, and structurally present.',
     'This allows the work to carry more than visual interest. It becomes part of the room\'s material language, reinforcing tone, texture, and continuity across the space.',
-    'The Engrained series is one material-forward expression of this approach, introducing depth through Baltic birch wood prints, while the broader collection allows flexibility across rustic, transitional, and hybrid interiors.',
+    'The Engrained series is one material-forward expression of this approach, introducing depth through birch wood prints, while the broader collection allows flexibility across rustic, transitional, and hybrid interiors.',
     'Use this route when a room needs warmth, tactile presence, and grounded narrative weight.',
     'This direction is best suited for interiors where texture, material continuity, and human presence are part of the design language-spaces that benefit from visual weight rather than negative space.',
     'For a cleaner, more restrained direction, see <a href="/Modern-Western-Interior-Design-Art">Modern Western Interior Design Art</a>.',

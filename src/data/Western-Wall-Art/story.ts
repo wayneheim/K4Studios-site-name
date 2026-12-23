@@ -32,7 +32,7 @@ export const wallArtStory = [
     subhead: "Print formats, scale, and placement",
     paragraphs: [
       "Selected works are available as archival fine art prints and wood-based presentations through the <a href='/Other/Print-Options' style='color:#8b5a2b; text-decoration:underline;'>Print Options</a> path.",
-      "For warmer material presence, the <a href='/Other/K4-Select-Series/Engrained' style='color:#8b5a2b; text-decoration:underline;'>Engrained Series</a> prints selected images directly onto Baltic Birch wood panels. For project sourcing, see <a href='/Western-Wall-Art-for-Interior-Designers' style='color:#8b5a2b; text-decoration:underline;'>Western Wall Art for Interior Designers</a>.",
+      "For warmer material presence, the <a href='/Other/K4-Select-Series/Engrained' style='color:#8b5a2b; text-decoration:underline;'>Engrained Series</a> prints selected images directly onto Birch wood panels. For project sourcing, see <a href='/Western-Wall-Art-for-Interior-Designers' style='color:#8b5a2b; text-decoration:underline;'>Western Wall Art for Interior Designers</a>.",
       "The best route is simple: choose the subject family first, open the image pages that hold attention, then compare material, size, and presentation options."
     ],
   },

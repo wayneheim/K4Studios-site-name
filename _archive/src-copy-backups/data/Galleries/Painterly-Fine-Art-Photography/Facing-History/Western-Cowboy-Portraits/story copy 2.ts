@@ -91,7 +91,7 @@ export const westernStory = [
     subhead: "The Engrained Series",
     tagline: "Rustic Wall Art Etched in Wood",
     paragraphs: [
-      `The Engrained Series transforms Wayne’s cowboy photography into handcrafted <strong>Western wall decor</strong> by printing selected pieces directly onto Baltic Birch wood panels. The result is both tactile and timeless — painterly cowboy art and <strong>Western fine art photography</strong> that feels carved from the era itself. Select Native American portraits are also featured in this process — where grain meets grit, and legacy becomes tangible.`
+      `The Engrained Series transforms Wayne’s cowboy photography into handcrafted <strong>Western wall decor</strong> by printing selected pieces directly onto Birch wood panels. The result is both tactile and timeless — painterly cowboy art and <strong>Western fine art photography</strong> that feels carved from the era itself. Select Native American portraits are also featured in this process — where grain meets grit, and legacy becomes tangible.`
     ]
   },
 

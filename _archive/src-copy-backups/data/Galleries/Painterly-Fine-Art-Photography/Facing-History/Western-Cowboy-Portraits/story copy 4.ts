@@ -64,7 +64,7 @@ export const westernStory = [
     subhead: "The Engrained Series – Cowboy Portraits on Wood",
     tagline: "When Craftsmanship Meets Frontier Memory",
     paragraphs: [
-      `Some stories deserve to live in wood and light. Wayne’s <strong>Engrained Series</strong> transforms select cowboy and Native American portraits into fine-art wood prints — created with a custom five-layer UV process on Baltic Birch. The white underlayer is hand-controlled, allowing parts of the natural grain to breathe through the image like spirit through smoke.`,
+      `Some stories deserve to live in wood and light. Wayne’s <strong>Engrained Series</strong> transforms select cowboy and Native American portraits into fine-art wood prints — created with a custom five-layer UV process on Birch. The white underlayer is hand-controlled, allowing parts of the natural grain to breathe through the image like spirit through smoke.`,
       `The result is tactile, living art — <strong>Western fine art photography</strong> that feels as though it’s been weathered by the plains themselves. No two are alike; each is a relic of story and material joined in permanence.`
     ]
   },

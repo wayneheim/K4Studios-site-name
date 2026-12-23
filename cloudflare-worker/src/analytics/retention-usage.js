@@ -5,13 +5,14 @@ export const RETENTION_LIMITS = Object.freeze({
   storageGuard: 8_000_000_000, classAGuard: 800000, classBGuard: 8000000,
   workerGuard: 80000, perRunWrites: 3000,
 });
+const FINAL_WRITE_RESERVE = 5000;
 
 function number(value) {
   if (!Number.isFinite(value) || value < 0) throw Error('Invalid usage data; cleanup paused');
   return value;
 }
 
-export function retentionBudget(usage, ledger, now = new Date()) {
+export function retentionBudget(usage, ledger, now = new Date(), finalRun = false) {
   const limits = RETENTION_LIMITS;
   const age=now-new Date(usage?.checkedAt);
   if (!usage || !Number.isFinite(age) || age > 5 * 60000 || age < -30000)
@@ -35,9 +36,10 @@ export function retentionBudget(usage, ledger, now = new Date()) {
   // Keep ALL today's reservations on top of the provider total. This deliberately
   // double-counts reported cleanup rather than trusting lagging analytics.
   const hour = now.getUTCHours() + 1;
-  const available = Math.max(0, Math.min(cap - spent,
-    Math.floor(cap * hour / 24) - spent, limits.writes - writes - spent - reserve,
-    limits.perRunWrites));
+  const headroom = limits.writes - writes - spent;
+  const available = Math.max(0, Math.min(limits.perRunWrites, finalRun
+    ? Math.floor(Math.max(0, headroom - FINAL_WRITE_RESERVE) * .95)
+    : Math.min(cap - spent, Math.floor(cap * hour / 24) - spent, headroom - reserve)));
   const availableReads = Math.max(0, Math.min(limits.maintenanceReads - readSpent,
     limits.reads - reads - readSpent - 1000000));
   const r2 = usage.r2;

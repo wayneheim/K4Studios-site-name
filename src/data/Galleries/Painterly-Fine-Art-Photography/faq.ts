@@ -49,7 +49,7 @@ export const facingFAQ = [
     a: [
       "Yes — all painterly images are available as archival fine art prints on paper, metal, or as part of the <a href='/Other/K4-Select-Series/Engrained'>Engrained Series</a> printed on wood.",
       // CHANGED: reinforce themed pairing
-      "The Engrained Series uses a multi-layer UV process on Baltic Birch, allowing the natural grain to show through the image. This presentation pairs especially well with Western and historically themed photography, creating tactile, heirloom-quality artwork."
+      "The Engrained Series uses a multi-layer UV process on Birch, allowing the natural grain to show through the image. This presentation pairs especially well with Western and historically themed photography, creating tactile, heirloom-quality artwork."
     ],
   },
 

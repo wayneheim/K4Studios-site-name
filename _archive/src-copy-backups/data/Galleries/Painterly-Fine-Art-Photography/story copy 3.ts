@@ -98,7 +98,7 @@ export const painterlyStory = [
   {
     subhead: "The Engrained Series: Fine Art Printed on Wood Panels",
     paragraphs: [
-      "This limited-edition series prints painterly images directly onto half-inch Baltic Birch using a proprietary five-layer UV process — creating archival wood prints with dimensional depth and natural grain.",
+      "This limited-edition series prints painterly images directly onto half-inch Birch using a proprietary five-layer UV process — creating archival wood prints with dimensional depth and natural grain.",
       "Many Engrained pieces operate like tactile One-Image Movies™ — the wood amplifying mood, weight, and cinematic stillness. These fine art wood prints merge craft, atmosphere, and authenticity into something unmistakably original."
     ]
   },
@@ -115,7 +115,7 @@ export const painterlyStory = [
     subhead: "Why Painterly Photography Matters",
     paragraphs: [
       "In an era of AI simulations and mass-produced décor, painterly photography stands defiantly apart. It carries emotional depth, historical grounding, and narrative intention that cannot be automated. Wayne’s images are shaped by hand, rooted in real light, real people, and real moments.",
-      "Whether it’s the resolve in a Civil War portrait, the silence inside a Western horizon, or the warmth of Baltic Birch beneath a weathered hand, these images endure because they invite connection. They whisper. They linger. They spark imagination — often through the quiet architecture of a One-Image Movie™."
+      "Whether it’s the resolve in a Civil War portrait, the silence inside a Western horizon, or the warmth of Birch beneath a weathered hand, these images endure because they invite connection. They whisper. They linger. They spark imagination — often through the quiet architecture of a One-Image Movie™."
     ]
   },
 

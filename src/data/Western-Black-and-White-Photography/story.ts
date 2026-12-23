@@ -61,7 +61,7 @@
     subhead: "For Collectors",
     paragraphs: [
       "This collection is created for collectors who value restraint over spectacle—those drawn to imagery that rewards quiet attention and deepens with time. Black and white Western photographs carry a particular presence on the wall: they command attention without competing, becoming part of a space rather than dominating it.",
-      "These works are produced with museum-quality materials and archival intent. Whether on archival paper, premium canvas, or Wayne\u2019s proprietary <a href=\"/Other/K4-Select-Series/Engrained\">Engrained wood panel prints</a>—where the image is layered into Baltic birch using a five-layer UV process—every print is built to endure."
+      "These works are produced with museum-quality materials and archival intent. Whether on archival paper, premium canvas, or Wayne\u2019s proprietary <a href=\"/Other/K4-Select-Series/Engrained\">Engrained wood panel prints</a>—where the image is layered into birch using a five-layer UV process—every print is built to endure."
     ]
   },
 

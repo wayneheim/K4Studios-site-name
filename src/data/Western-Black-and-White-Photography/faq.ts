@@ -51,7 +51,7 @@ export const bwWesternFAQ = [
   {
     q: "Are black and white Western fine art prints available?",
     a: [
-      "Yes. Black and white Western photographs are available as archival fine art prints on paper, as well as select works in the Engrained Series — printed directly onto Baltic Birch.",
+      "Yes. Black and white Western photographs are available as archival fine art prints on paper, as well as select works in the Engrained Series — printed directly onto Birch.",
       "Monochrome images are particularly striking in the Engrained format, where natural wood grain adds warmth and physical texture to the tonal range."
     ],
   },
@@ -93,7 +93,7 @@ export const bwWesternFAQ = [
     q: "Where can I find black and white Western wall art?",
     a: [
       "Black and white Western wall art is available throughout the <a href='/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Black-White'>Black and White Cowboy Portraits</a> collection, with each image offered as an archival fine art print in multiple sizes.",
-      "For a tactile, material-driven presentation, the <a href='/Other/K4-Select-Series/Engrained'>Engrained Series</a> offers select monochrome Western images printed directly onto Baltic Birch."
+      "For a tactile, material-driven presentation, the <a href='/Other/K4-Select-Series/Engrained'>Engrained Series</a> offers select monochrome Western images printed directly onto Birch."
     ],
   },
 ];

@@ -380,7 +380,7 @@ function inferArtworkSchemaFields(data: any) {
   const text = imagePathText(data);
   const navTaxonomy = getArtworkNavTaxonomy(data);
   const taxonomyOrText = navTaxonomy || text;
-  const isEngrained = /engrained|wood print|wood panel|baltic birch/.test(text);
+  const isEngrained = /engrained|wood print|wood panel|birch/.test(text);
   const isPainterly = /painterly-fine-art-photography|painterly/.test(text);
   const isBlackWhite = /black-white|black white|black & white|monochrome|\bbw\b/.test(text);
   const isWesternCollection = /wild west|western narratives|western portraits/.test(taxonomyOrText);
@@ -409,7 +409,7 @@ function inferArtworkSchemaFields(data: any) {
 
   let artMedium = "Fine art photography";
   if (isEngrained) {
-    artMedium = "UV-printed painterly photography on Baltic birch wood panel";
+    artMedium = "UV-printed painterly photography on birch wood panel";
   } else if (isBlackWhite) {
     artMedium = "Black and white fine art photography";
   } else if (isPainterly) {
@@ -462,7 +462,7 @@ function inferArtworkSchemaFields(data: any) {
   return {
     artform: data?.artform || "Photograph",
     artMedium: data?.artMedium || artMedium,
-    artworkSurface: data?.artworkSurface || (isEngrained ? "Baltic birch wood panel" : undefined),
+    artworkSurface: data?.artworkSurface || (isEngrained ? "birch wood panel" : undefined),
     genre: resolvedGenres.length === 1 ? resolvedGenres[0] : resolvedGenres,
     additionalType,
   };

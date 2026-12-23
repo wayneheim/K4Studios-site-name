@@ -23,7 +23,7 @@ On `/Contemporary-Western-Art`, the visible question and answer match FAQPage sc
 
 **Is contemporary Western art for sale at K4 Studios?**
 
-Yes. Wayne Heim's contemporary Western art is sold artist-direct at K4 Studios in declared limited editions — the series is the tier, the size holds the edition — with Engrained Baltic birch pieces limited to five plus one artist proof. Prices and edition structure are stated on each piece and on the Editions & Series page.
+Yes. Wayne Heim's contemporary Western art is sold artist-direct at K4 Studios in declared limited editions — the series is the tier, the size holds the edition — with Engrained birch pieces limited to five plus one artist proof. Prices and edition structure are stated on each piece and on the Editions & Series page.
 
 ## Preview indexing and edition audit
 

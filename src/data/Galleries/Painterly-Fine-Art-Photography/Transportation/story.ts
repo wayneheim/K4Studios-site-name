@@ -57,7 +57,7 @@ export const westernStory = [
     subhead: "Embrace the Past… Live the Story.",
     paragraphs: [
       `From the rumble of steam engines to the sun-soaked curves of a 1950s classic, Wayne Heim’s transportation photography bridges eras. Every piece is meticulously composed and finished to honor both engineering achievement and the human stories behind it.`,
-      `Explore the gallery below—or continue your journey through collections like Western Cowboy Portraits, Roaring 20s Portraits, Civil War Photography, WWII Fine Art, and the tactile Engrained Series printed on Baltic Birch wood. Each collection expands the visual narrative of American heritage.`
+      `Explore the gallery below—or continue your journey through collections like Western Cowboy Portraits, Roaring 20s Portraits, Civil War Photography, WWII Fine Art, and the tactile Engrained Series printed on Birch wood. Each collection expands the visual narrative of American heritage.`
     ]
   },
 
@@ -68,7 +68,7 @@ export const westernStory = [
       "Roaring 20s Portraits – Jazz, rebellion, and the birth of modern style.",
       "Civil War Photography – Valor, sacrifice, and painterly remembrance.",
       "WWII Photography – Brotherhood, tension, and wartime legacy.",
-      "Engrained Series – Painterly art fused with Baltic Birch wood grain."
+      "Engrained Series – Painterly art fused with Birch wood grain."
     ]
   },
 

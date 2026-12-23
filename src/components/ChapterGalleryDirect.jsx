@@ -27,19 +27,7 @@ export default function ChapterGalleryDirect({
       throw new Error(`Missing gallery module loader for ${directConfig.galleryModulePath}`);
     }
 
-    if (!productGroup) return (await loader()).galleryData || [];
-
-    const [{ galleryData = [] }, routes] = await Promise.all([
-      loader(),
-      fetch('/merchant-canonical-paths.json').then(response => {
-        if (!response.ok) throw new Error('Canonical artwork navigation data unavailable');
-        return response.json();
-      }),
-    ]);
-    return galleryData.map(image => ({
-      ...image,
-      canonicalArtworkPath: routes.canonicalById[image.id] || `${galleryPath}/${image.id}`,
-    }));
+    return (await loader()).galleryData || [];
   };
 
   return (

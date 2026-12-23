@@ -64,7 +64,7 @@ export const westernStory = [
     tagline: "When story becomes artifact — Western Fine Art Wood Prints",
     paragraphs: [
       `Some stories shouldn't live on paper. They deserve something older, sturdier — something that once lived a life of its own.`,
-      `Wayne's Engrained Series prints Western portraits directly onto Baltic Birch, letting the grain whisper through the image like memory through smoke.`,
+      `Wayne's Engrained Series prints Western portraits directly onto Birch, letting the grain whisper through the image like memory through smoke.`,
       `No two are alike. Each is a relic — a piece of frontier myth you can hold.`
     ]
   },

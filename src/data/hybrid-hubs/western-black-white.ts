@@ -305,7 +305,7 @@ export const faqItems = [
 	{
 		q: 'What print formats and sizes are available?',
 		a: [
-			'Every image is available as archival paper or wood fine art prints - including the Engrained Series on Baltic Birch panels, which adds grain texture that complements the tonal atmosphere of monochrome work.',
+			'Every image is available as archival paper or wood fine art prints - including the Engrained Series on Birch panels, which adds grain texture that complements the tonal atmosphere of monochrome work.',
 			'The Sketch Series opens at $25. Size options and edition details are inside each image page.',
 		],
 	},

@@ -253,7 +253,7 @@ export const landingMetaDB = {
   },
   "/Galleries/Painterly-Fine-Art-Photography/Transportation": {
     ogTitle: "Painterly Transportation Art: Trains, Cars & Boats",
-    ogDescription: "Celebrate iconic American transportation—vintage trains, classic cars, and boats—through painterly photography by Wayne Heim. Prints available on paper or Baltic birch wood.",
+    ogDescription: "Celebrate iconic American transportation—vintage trains, classic cars, and boats—through painterly photography by Wayne Heim. Prints available on paper or birch wood.",
     ogImage: "https://k4studios.com/og/transportation.jpg",
     ogType: "website",
     twitterCard: "summary_large_image",
@@ -273,7 +273,7 @@ export const landingMetaDB = {
   },
   "/Other/K4-Select-Series/Engrained": {
     ogTitle: "Engrained Series – Fine Art Wood Prints by Wayne Heim",
-    ogDescription: "The Engrained Series by Wayne Heim features painterly photography—printed with archival UV inks on Baltic birch wood panels. Each piece is a unique blend of fine art, history, and the warmth of natural wood grain.",
+    ogDescription: "The Engrained Series by Wayne Heim features painterly photography—printed with archival UV inks on birch wood panels. Each piece is a unique blend of fine art, history, and the warmth of natural wood grain.",
     ogImage: "https://k4studios.com/og/engrained.jpg",
     ogType: "website",
     twitterCard: "summary_large_image",

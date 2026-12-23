@@ -77,7 +77,7 @@ export const americanWestFAQ = [
   {
     q: "How are prints produced?",
     a: [
-      "Prints are produced using archival materials and museum-quality processes. Available formats include archival paper prints, face-mounted acrylic, premium canvas, and the Engrained Series — portraits printed directly onto Baltic Birch wood using a proprietary five-layer UV process.",
+      "Prints are produced using archival materials and museum-quality processes. Available formats include archival paper prints, face-mounted acrylic, premium canvas, and the Engrained Series — portraits printed directly onto Birch wood using a proprietary five-layer UV process.",
       "Each print is signed, produced in limited editions, and created for long-term display. <a href='/Other/K4-Select-Series/Engrained'>Learn more about Engrained wood prints</a>."
     ],
   },

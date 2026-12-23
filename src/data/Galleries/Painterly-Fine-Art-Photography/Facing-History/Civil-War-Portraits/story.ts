@@ -69,7 +69,7 @@ export const westernStory = [
     subhead: "Engrained — Civil War Stories on Wood",
     tagline: "Material, Memory & Presence",
     paragraphs: [
-      `Selected Civil War portraits are available in the Engrained Series — printed directly onto Baltic Birch using a multi-layer UV process.`,
+      `Selected Civil War portraits are available in the Engrained Series — printed directly onto Birch using a multi-layer UV process.`,
       `The natural wood grain interacts with the painterly imagery, adding warmth, texture, and a tactile sense of permanence. These pieces feel less like prints and more like visual relics — stories etched into material that carries its own history.`
     ]
   },

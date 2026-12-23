@@ -20,7 +20,7 @@ export const westernArtPrintsFAQ = [
   {
     q: "What print formats and materials are available?",
     a: [
-      "Every image is available as archival paper or select wood presentation. Wood options include the Engrained Series on Baltic Birch panels. Material choice affects how the work holds light and how it reads in a room. Size and finish details are inside each image page.",
+      "Every image is available as archival paper or select wood presentation. Wood options include the Engrained Series on Birch panels. Material choice affects how the work holds light and how it reads in a room. Size and finish details are inside each image page.",
     ],
   },
   {

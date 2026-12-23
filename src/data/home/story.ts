@@ -10,7 +10,7 @@ export const painterlyStory = [
     "K4 Studios is the home of fine art photography by Wayne Heim—painterly and traditional, shaped by history, and created for collectors who value story, atmosphere, and authenticity.",
 
     // ✅ Reclassification framing sentence
-    "Wayne Heim creates narrative-driven fine art photography that explores the psychological lives of people, places, and time itself. From the American frontier to lesser-seen moments across history, each image is built to suggest more than what is seen.",
+    "<a href='/Western-Photographer-Wayne-Heim'>Western photographer Wayne Heim</a> creates narrative-driven fine art photography that explores the psychological lives of people, places, and time itself. From the American frontier to lesser-seen moments across history, each image is built to suggest more than what is seen.",
 
     "At the center of the work is a simple idea: a photograph grows stronger when it does more than describe a subject and begins to imply a larger story.",
 
@@ -102,7 +102,7 @@ export const painterlyStory = [
   {
     subhead: "Engrained Series — Painted by Light, Carved by Truth, Printed on Wood",
     paragraphs: [
-      "Experience art that merges with the natural texture of Baltic Birch. Wayne Heim’s Engrained Series uses a five-layer UV process to fuse painterly photography with fine art wood prints—creating dimensional pieces that are as tactile as they are visually striking.",
+      "Experience art that merges with the natural texture of Birch. Wayne Heim’s Engrained Series uses a five-layer UV process to fuse painterly photography with fine art wood prints—creating dimensional pieces that are as tactile as they are visually striking.",
       "Each print is layered, textured, and crafted to feel like a relic unearthed from a timeless scrapbook. You don’t hang these pieces. You live with them."
     ]
   },

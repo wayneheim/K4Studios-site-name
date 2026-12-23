@@ -272,10 +272,13 @@ Never substitute deployed personal Wrangler OAuth or other production tokens.
 Usage is measured account-wide, the complete 14-day baseline excludes only
 recorded maintenance, and reservations are durable before any archive/delete.
 The 75% write ceiling is a maximum; the Free CPU limit also restricts runs to
-one batch of at most 250 rows. A saved `defer_until` budget pause makes later
-hourly/manual runs return after one state read, skipping provider/API, archive
-and write work until retry. Daily stops wait for UTC reset; pacing stops wait
-for the next hour. The admin panel shows this retry time with brown accents.
+one batch of at most 250 rows. Scheduled checks run at minute 58. A saved
+`defer_until` budget pause makes regular hourly/manual runs return after one
+state read. The 23:58 UTC scheduled check can recheck a pause through midnight
+and use up to 95% of estimated headroom after today's cleanup reservations and
+a 5,000-write safety buffer, within the same batch, read and archive limits.
+The final deletion lease expires at 23:59:45 UTC. The admin panel shows the
+next scheduled usage check. Rollback steps are in the retention release notes.
 The 30-Eastern-day cutoff matches V3 reporting.
 Verified private Standard archives expire after 90 days; identity tuples and
 existing visitor/fraud/commerce/settings/SERP records are preserved. Run

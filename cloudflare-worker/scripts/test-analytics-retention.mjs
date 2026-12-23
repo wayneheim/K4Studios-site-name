@@ -1,14 +1,14 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {DatabaseSync} from 'node:sqlite';
-import {runRetention,retentionCutoff,retentionRetryAt,RETENTION_TABLES,selectionQuery,deleteQuery,getRetentionStatus} from '../src/analytics/retention.js';
+import {runRetention,retentionCutoff,retentionRetryAt,RETENTION_TABLES,selectionQuery,deleteQuery,getRetentionStatus,nextRetentionCheck} from '../src/analytics/retention.js';
 import {retentionBudget,readRetentionUsage} from '../src/analytics/retention-usage.js';
 import worker from '../src/analytics/worker.js';
 
 const now=new Date(),today=now.toISOString().slice(0,10),old='2020-01-01 00:00:00';
 function usage(){return {checkedAt:new Date().toISOString(),days:Array.from({length:15},(_,i)=>({day:new Date(now-i*86400000).toISOString().slice(0,10),writes:i?20000:1000,reads:1000})),r2:{bytes:3e9,classA:100000,classB:600000},workerRequests:30000};}
 const usageReader=async()=>usage();
-function fixture(tableName='image_proxy_fetch_log') {
+function fixture(tableName='image_proxy_fetch_log',sqlClock) {
   const db=new DatabaseSync(':memory:');
   db.exec(fs.readFileSync(new URL('../migrations/2026-12-13-add-analytics-retention.sql',import.meta.url),'utf8'));
   db.exec(fs.readFileSync(new URL('../migrations/2026-12-13-add-retention-backoff.sql',import.meta.url),'utf8'));
@@ -26,6 +26,7 @@ function fixture(tableName='image_proxy_fetch_log') {
   }
   function execute(sql,values,all){
     queries.push(sql);
+    if(sqlClock)sql=sql.replaceAll("'now'",`'${sqlClock().toISOString()}'`);
     const mutates=/^\s*(INSERT|UPDATE|DELETE)/i.test(sql);
     const results=all?db.prepare(sql).all(...values):[];
     let changes=0;
@@ -52,6 +53,9 @@ assert.throws(()=>retentionBudget({...usage(),r2:{bytes:1,classA:800000,classB:0
 assert.equal(retentionBudget(usage(),{reads_reserved:250000},now).availableReads,0);
 assert.equal(retentionRetryAt({cap:60000,accountWrites:79000,reserve:20000,availableReads:10000},{writes_reserved:1000},new Date('2026-12-13T20:00:00Z')),'2026-12-14T00:00:00.000Z');
 assert.equal(retentionRetryAt({cap:60000,accountWrites:1000,reserve:20000,availableReads:10000},{writes_reserved:1000},new Date('2026-12-13T01:20:00Z')),'2026-12-13T02:00:00.000Z');
+assert.equal(nextRetentionCheck(new Date('2026-12-13T23:15:00Z'),'2026-12-14T00:00:00Z'),'2026-12-13T23:58:00.000Z');
+assert.equal(nextRetentionCheck(new Date('2026-12-13T23:58:02Z'),'2026-12-14T00:00:00Z'),'2026-12-14T00:58:00.000Z');
+assert.equal(nextRetentionCheck(new Date('2026-12-13T18:20:00Z')),'2026-12-13T18:58:00.000Z');
 await assert.rejects(()=>readRetentionUsage({}),/Missing scoped/);
 await assert.rejects(()=>readRetentionUsage({RETENTION_USAGE_TOKEN:'test',RETENTION_ACCOUNT_ID:'a'.repeat(32)},
   {fetcher:async()=>({ok:true,json:async()=>({errors:[{message:'secret must never be echoed'}]})})}),/rejected/);
@@ -139,6 +143,54 @@ for(const mode of ['corrupt','changed','interrupted','missing','cursor-rollback'
  f.db.prepare("UPDATE analytics_retention_state SET defer_until='2020-01-01T00:00:00.000Z'").run();
  await runRetention(f.env,{usageReader:async()=>{checks++;return usage();}});assert.ok(checks>1,'An expired pause must allow fresh verification');
  f.db.close();
+}
+{
+ const finalTime=new Date(`${today}T23:58:00.000Z`);
+ const midnight=new Date(+finalTime+120000).toISOString();
+ let currentTime=new Date(+finalTime+1000),sqlTime;
+ const clock=()=>currentTime;
+ const finalSchedule={clock,finalScheduledTime:+finalTime};
+ const finalUsage=writes=>{
+   const data=usage();data.checkedAt=clock().toISOString();data.days[0].writes=writes;return data;
+ };
+ const baseline=finalUsage(94000),ledger={writes_reserved:500};
+ assert.equal(retentionBudget(baseline,ledger,clock()).available,0);
+ assert.equal(retentionBudget(baseline,ledger,clock(),true).available,475);
+ assert.equal(retentionBudget(finalUsage(95000),ledger,clock(),true).available,0);
+ assert.equal(retentionBudget(finalUsage(1000),ledger,clock(),true).available,3000);
+ assert.equal(retentionBudget(baseline,{...ledger,reads_reserved:250000},clock(),true).availableReads,0);
+
+ const f=fixture('image_proxy_fetch_log',()=>sqlTime||clock());
+ for(let id=1;id<=251;id++)f.insert('image_proxy_fetch_log',{id,created_at:old});
+ f.db.prepare('UPDATE analytics_retention_state SET defer_until=?').run(midnight);
+ let usageChecks=0;
+ const reader=async()=>{usageChecks++;return finalUsage(94000);};
+ const manual=await runRetention(f.env,{clock,usageReader:reader});
+ assert.equal(manual.paused,true);assert.equal(usageChecks,0);
+ const dry=await runRetention(f.env,{...finalSchedule,usageReader:async()=>finalUsage(95000)});
+ assert.equal(dry.paused,true);assert.deepEqual(f.io,[]);
+ assert.ok(!f.queries.some(s=>/^\s*(UPDATE|INSERT|DELETE)/.test(s)));
+ const result=await runRetention(f.env,{...finalSchedule,usageReader:reader});
+ assert.equal(result.deleted,250,result.status);
+ assert.equal(usageChecks,2);assert.deepEqual(f.io,['put','get']);
+ assert.equal(f.db.prepare('SELECT defer_until FROM analytics_retention_state').get().defer_until,midnight);
+ const duplicate=await runRetention(f.env,{...finalSchedule,usageReader:reader});
+ assert.match(duplicate.status,/already checked/);assert.equal(usageChecks,2);
+ f.db.close();
+
+ const delayed=fixture('image_proxy_fetch_log',()=>sqlTime||clock());
+ delayed.insert('image_proxy_fetch_log',{id:1,created_at:old});
+ // SQLite executes the delete after lease expiry, even though the Worker clock passed its check.
+ delayed.setAfterGet(()=>{sqlTime=new Date(+finalTime+105000);});
+ const expired=await runRetention(delayed.env,{...finalSchedule,usageReader:reader});
+ assert.equal(expired.ok,false);assert.equal(expired.deleted,0);
+ assert.equal(delayed.count('image_proxy_fetch_log'),1);assert.equal(delayed.objects.size,1);
+ assert.ok(delayed.db.prepare('SELECT pending FROM analytics_retention_state').get().pending);
+ const checksBeforeLateDelivery=usageChecks;
+ currentTime=new Date(midnight);
+ const late=await runRetention(delayed.env,{...finalSchedule,usageReader:reader});
+ assert.match(late.status,/outside its UTC window/);assert.equal(usageChecks,checksBeforeLateDelivery);
+ delayed.db.close();
 }
 // Exercise deletion and date protection for EVERY allowed table/key shape.
 for(const table of RETENTION_TABLES){

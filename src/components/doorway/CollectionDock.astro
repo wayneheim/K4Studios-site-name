@@ -8,6 +8,7 @@ const {
   currentTitle = "Explore Collections",
   centerIndex = 0,
   variant = "wall-art",
+  scrollable = false,
   ariaLabel = "K4 gallery all-page quick links",
   id = "collection-dock",
 } = Astro.props;
@@ -24,14 +25,14 @@ const forceImageSize = (src = "", size: string = "s") => {
 };
 ---
 
-<section id={id} class:list={["collection-dock", variant === "wall-art" && "collection-dock--wall-art"]} aria-labelledby={`${id}-heading`}>
+<section id={id} class:list={["collection-dock", variant === "wall-art" && "collection-dock--wall-art", scrollable && "collection-dock--scrollable"]} aria-labelledby={`${id}-heading`}>
   <div class="dock-heading">
     <div>
       <h2 id={`${id}-heading`}><span class="dock-active-prefix"></span><span class="dock-active-title">Explore Other Collections</span></h2>
     </div>
   </div>
   <div class="dock-shell">
-    <div class="dock-track" aria-label={ariaLabel}>
+    <div class="dock-track" role={scrollable ? "region" : undefined} aria-label={ariaLabel} tabindex={scrollable ? 0 : undefined}>
       <span id="dock-start" class="dock-anchor" aria-hidden="true"></span>
       {items.map((item: any, idx: number) => {
         if (item.separator) {
@@ -280,6 +281,15 @@ const forceImageSize = (src = "", size: string = "s") => {
   .collection-dock--wall-art .dock-card.is-current .dock-tombstone {
     border-color:#9b7451;
     box-shadow:0 18px 38px rgba(48,34,23,.2);
+  }
+  .collection-dock--scrollable .dock-track {
+    justify-content:flex-start;
+    overflow-x:scroll;
+    scrollbar-width:auto;
+  }
+  .collection-dock--scrollable .dock-track:focus-visible {
+    outline:2px solid #783f2a;
+    outline-offset:-2px;
   }
   @media (max-width: 768px) {
     .collection-dock {

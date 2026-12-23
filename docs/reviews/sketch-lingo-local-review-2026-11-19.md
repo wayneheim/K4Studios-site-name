@@ -113,10 +113,10 @@ The local baseline already had correct Limited/Open headings in mixed sample gri
 
 ### /Rustic-Western-Interior-Design-Art
 
-- **description** — updated: Rustic Western interior design art by Wayne Heim for lodge interiors, ranch homes, stone, leather, and raw wood rooms. Fine art prints in signed and numbered limited editions, with open-edition small works from $25 plus select Engrained Baltic Birch panels.
-- **og:description** — updated: Rustic Western interior design art by Wayne Heim for lodge interiors, ranch homes, stone, leather, and raw wood rooms. Fine art prints in signed and numbered limited editions, with open-edition small works from $25 plus select Engrained Baltic Birch panels.
-- **twitter:description** — updated: Rustic Western interior design art by Wayne Heim for lodge interiors, ranch homes, stone, leather, and raw wood rooms. Fine art prints in signed and numbered limited editions, with open-edition small works from $25 plus select Engrained Baltic Birch panels.
-- **JSON-LD[0].@graph.0.description** — updated: Rustic Western interior design art by Wayne Heim for lodge interiors, ranch homes, stone, leather, and raw wood rooms. Fine art prints in signed and numbered limited editions, with open-edition small works from $25 plus select Engrained Baltic Birch panels.
+- **description** — updated: Rustic Western interior design art by Wayne Heim for lodge interiors, ranch homes, stone, leather, and raw wood rooms. Fine art prints in signed and numbered limited editions, with open-edition small works from $25 plus select Engrained Birch panels.
+- **og:description** — updated: Rustic Western interior design art by Wayne Heim for lodge interiors, ranch homes, stone, leather, and raw wood rooms. Fine art prints in signed and numbered limited editions, with open-edition small works from $25 plus select Engrained Birch panels.
+- **twitter:description** — updated: Rustic Western interior design art by Wayne Heim for lodge interiors, ranch homes, stone, leather, and raw wood rooms. Fine art prints in signed and numbered limited editions, with open-edition small works from $25 plus select Engrained Birch panels.
+- **JSON-LD[0].@graph.0.description** — updated: Rustic Western interior design art by Wayne Heim for lodge interiors, ranch homes, stone, leather, and raw wood rooms. Fine art prints in signed and numbered limited editions, with open-edition small works from $25 plus select Engrained Birch panels.
 
 ### /Western-Wall-Art-for-Interior-Designers
 

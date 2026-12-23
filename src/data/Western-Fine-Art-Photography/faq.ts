@@ -66,7 +66,7 @@ export const facingFAQ = [
   {
     q: "Are Western fine art prints available for purchase?",
     a: [
-      "Yes. Western fine art photographs are available as archival fine art prints on paper, as well as select works in the Engrained Series - printed directly onto Baltic Birch. The dedicated <a href='/Western-Photography-Prints'>Western Photography Prints</a> page compares the print-facing routes more directly.",
+      "Yes. Western fine art photographs are available as archival fine art prints on paper, as well as select works in the Engrained Series - printed directly onto Birch. The dedicated <a href='/Western-Photography-Prints'>Western Photography Prints</a> page compares the print-facing routes more directly.",
       "In the Engrained Series, the natural wood grain becomes part of the image, adding material depth that complements the narrative weight of the work."
     ],
   },

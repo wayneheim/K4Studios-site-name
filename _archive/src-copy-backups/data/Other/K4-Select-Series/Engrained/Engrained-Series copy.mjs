@@ -2,11 +2,11 @@ export const galleryData = [
  {
  "id": "i-k4studios",
  "title": "Welcome to the Engrained Series",
- "description": "Step inside the Engrained Series: painterly fine art and Western photography, uniquely printed on Baltic birch wood with Wayne Heim’s signature UV layering process. Every grain tells a story.",
- "alt": "Welcome to the Engrained Series – Painterly fine art printed on Baltic birch wood panels",
+ "description": "Step inside the Engrained Series: painterly fine art and Western photography, uniquely printed on birch wood with Wayne Heim’s signature UV layering process. Every grain tells a story.",
+ "alt": "Welcome to the Engrained Series – Painterly fine art printed on birch wood panels",
  "src": "/images/gallery-intro-placeholder.jpg",
  "buyLink": "",
- "keywords": ["Engrained Series", "wood print", "fine art", "Baltic birch", "painterly", "Western wall art"],
+ "keywords": ["Engrained Series", "wood print", "fine art", "birch", "painterly", "Western wall art"],
  "story": "",
  "notes": "",
  "rating": 0,
@@ -20,7 +20,7 @@ export const galleryData = [
  "id": "i-xqbdC8P",
  "title": "Traditional Reenactment Photography Collection",
  "description": "Uncover traditional reenactment photography collection through this civil war paintings from Wayne Heim. Showcasing historic reenactor prints, 19th-century photography, and legacy portraits for collectors, it's perfect for enthusiasts of traditional reenactment photography collection. © Wayne Heim",
- "alt": "Civil War Union soldier riding into battle, printed on Baltic birch wood panel – Engrained Series",
+ "alt": "Civil War Union soldier riding into battle, printed on birch wood panel – Engrained Series",
  "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-xqbdC8P/0/MGSqVLk33VwBcNtRgpQGJ5q3QWGSDMsqzwkrPw5h4/XL/Civil-War-Heros-ride-ws-XL.jpg",
  "buyLink": "https://wayne-heim.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-xqbdC8P/A",
 
@@ -83,7 +83,7 @@ export const galleryData = [
  "id": "i-JfqzrnN",
  "title": "Hired Gun – Ranger on the Rails",
  "description": "Security my ass. Call it what you will. We all know what we signed up for. God forgive us all. Grizzled Texas Ranger cowboy riding the train. Embrace the spirit of the Old West with Wayne Heim’s captivating cowboy art and western photographs. Each piece of his fine art photography, infused with a unique painterly photography style, captures the raw emotion and timeless beauty of the frontier. Bring the essence of the Wild West into your space with stunning western art that immortalizes the cowboy spirit. © Wayne Heim",
- "alt": "Texas Ranger cowboy on train, printed on Baltic birch wood – Engrained Series",
+ "alt": "Texas Ranger cowboy on train, printed on birch wood – Engrained Series",
  "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-JfqzrnN/2/NJGkNn4VCmq9MR4qhphkJM6B5mJDFjVTcmMgGRBCt/XL/Cowboy-Hired-Gun-ws-XL.jpg",
  "buyLink": "https://wayne-heim.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-JfqzrnN/A",
 
@@ -125,7 +125,7 @@ export const galleryData = [
 {
  "id": "i-8hMzqz2",
  "title": "Just a Sip to Settle My Nerves",
- "description": "A lone cowboy with a heavy heart pours himself a final drink at the bar. This evocative portrait, part of the Engrained Series, is printed with painterly texture on Baltic birch—each wood print a unique work of art that blends story, history, and natural grain.",
+ "description": "A lone cowboy with a heavy heart pours himself a final drink at the bar. This evocative portrait, part of the Engrained Series, is printed with painterly texture on birch—each wood print a unique work of art that blends story, history, and natural grain.",
  "alt": "Older cowboy in a wide-brim hat pours whiskey at a wooden bar, warm lamplight on his weathered face and hands.",
  "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-8hMzqz2/1/KtZV6DxQSNx7XTq2x5bscZngKjgBbDbs2pRwWqFVD/XL/Cowboy-Just-a-Sip-ws-XL.jpg",
  "buyLink": "https://wayne-heim.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-8hMzqz2/A",
@@ -393,7 +393,7 @@ export const galleryData = [
 {
  "id": "i-ZNTzTJ7",
  "title": "Up to No Good",
- "description": "Big Jim waits on the porch, the light soft and patience worn thin—ready for whatever the West throws his way. This Engrained Series print fuses humor, grit, and artistry, uniquely rendered on Baltic birch wood.",
+ "description": "Big Jim waits on the porch, the light soft and patience worn thin—ready for whatever the West throws his way. This Engrained Series print fuses humor, grit, and artistry, uniquely rendered on birch wood.",
  "alt": "Big Jim cowboy waiting on porch – Western wood print, Engrained Series",
  "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-ZNTzTJ7/3/KV3BpbhWj7QtFnT5N9dn95VHRKsjFBnkGqDQBgRrR/XL/Cowboy-Up-to-No-Good-ws-XL.jpg",
  "buyLink": "https://wayne-heim.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-ZNTzTJ7/A",
@@ -648,7 +648,7 @@ export const galleryData = [
 {
  "id": "i-VGxwS5N",
  "title": "Aspen Grove",
- "description": "Towering aspens reach for the sky in this fine art landscape, captured with painterly finesse and printed on Baltic birch. The Engrained Series brings natural beauty and American wilderness into your space.",
+ "description": "Towering aspens reach for the sky in this fine art landscape, captured with painterly finesse and printed on birch. The Engrained Series brings natural beauty and American wilderness into your space.",
  "alt": "Tall aspen trees under blue sky – painterly wood print, Engrained Series",
  "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-VGxwS5N/1/LGMW7HBRsH59NBL3LwXb6xL3wGzLFr3hV5JD4zRzb/XL/Landscape-Aspens-ws-XL.jpg",
  "buyLink": "https://wayne-heim.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-VGxwS5N/A",
@@ -799,7 +799,7 @@ export const galleryData = [
 {
  "id": "i-xF7p92v",
  "title": "Painterly Mountain Photography: Crystal Mill 2",
- "description": "The historic Crystal Mill stands by the rushing water near Marble, Colorado, its story brought to life with painterly texture on Baltic birch. Part of the Engrained Series—mountain art with history and soul.",
+ "description": "The historic Crystal Mill stands by the rushing water near Marble, Colorado, its story brought to life with painterly texture on birch. Part of the Engrained Series—mountain art with history and soul.",
  "alt": "Painterly Mountain Photography: Crystal Mill B/W",
  "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-xF7p92v/1/LfzVnKWgbD5K2vBRfBsjsXLzPpSJMsVgXGdQWx7Rs/XL/Landscape-Crystal-mill-ws-XL.jpg",
  "buyLink": "https://wayne-heim.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-xF7p92v/A",
@@ -939,7 +939,7 @@ export const galleryData = [
 {
  "id": "i-Prk5NPT",
  "title": "Upper Yellowstone Falls",
- "description": "Painterly fine art photograph of Upper Yellowstone waterfall, printed with UV layers on Baltic birch. The Engrained Series celebrates America’s national parks and natural wonders in gallery-quality wall art.",
+ "description": "Painterly fine art photograph of Upper Yellowstone waterfall, printed with UV layers on birch. The Engrained Series celebrates America’s national parks and natural wonders in gallery-quality wall art.",
  "alt": "Upper Yellowstone waterfall – painterly birch wood print, Engrained Series",
  "src": "https://photos.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-Prk5NPT/1/MKg8XCN9xFc8bz3LjH9RQKjZWjbFDD3dQvGk8NbDB/XL/Landscape-Upper-Falls-ws-XL.jpg",
  "buyLink": "https://wayne-heim.smugmug.com/Other/K4-Select-Series/Engrained/Engrained-Series/i-Prk5NPT/A",

@@ -31,10 +31,9 @@ IMAGE_NATIVE_WAF_SYNC = "true"
 RETENTION_ENABLED = "true"
 RETENTION_ACCOUNT_ID = "c5ae1f4fcace74d8a47cae50fc60a198"
 
-# Approved hourly maintenance: 1 x 24 = 24 Cloudflare invocations/day;
-# zero Netlify calls. Missing usage secret or archive binding means no deletion.
+# One cron slot: 23 regular runs + the 23:58 UTC pass = 24/day; zero Netlify calls.
 [triggers]
-crons = ["0 * * * *"]
+crons = ["58 * * * *"]
 
 [[services]]
 binding = "K4_COMMERCE"
