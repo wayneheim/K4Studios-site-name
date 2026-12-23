@@ -25,8 +25,8 @@ export const galleryData = [
   {
     "id": "i-ncFcHDM",
     "title": "One Last Look",
-    "description": "A bearded man in a red shirt stands alone against an open landscape, his posture steady as soft morning light settles across his face and clothing.\n\n© Wayne Heim",
-    "alt": "A bearded cowboy in a red shirt and wide-brimmed hat stands alone in soft morning light, facing forward in an open Western landscape.",
+    "description": "He is still standing where the road took her. In this painterly Western cowboy portrait, a bearded man in a red bib-front shirt and wide-brimmed hat holds the center of a faded landscape, his figure dissolving into the ground below the belt. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent, built to be entered rather than merely looked at. © Wayne Heim",
+    "alt": "A bearded cowboy in a red bib-front shirt and wide-brimmed hat stands in a faded open landscape, gaze directed past the viewer, his lower body dissolving into the painterly ground.",
     "src": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/KNVfXXkzZWQPzsknRPt6jKWTWbr7q9gSJHFHLd8kr/XL/cowboy%20photography%20painting_HF29245-250-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/KNVfXXkzZWQPzsknRPt6jKWTWbr7q9gSJHFHLd8kr/XL/cowboy%20photography%20painting_HF29245-250-XL.jpg",
     "srcL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/KNVfXXkzZWQPzsknRPt6jKWTWbr7q9gSJHFHLd8kr/XL/cowboy%20photography%20painting_HF29245-250-XL.jpg",
@@ -34,6 +34,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/2/KPZv9kkdJZF5rb7mPGF7jmLV222CRxSzpC8n2qXJq/S/cowboy%20photography%20painting_HF29245-250-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ncFcHDM/A",
+
     "keywords": [
       "cowboy in red shirt",
       "bearded cowboy",
@@ -62,24 +63,30 @@ export const galleryData = [
       "cowboy painting art",
       "cowboy portrait"
     ],
+
     "story": "As the lone coach disappeared down the lonely road, he stood silent-rooted by more than trail dust. Would their paths ever cross again? As a man of few but deliberate words, had he said too little... too much? Should he have asked her not to go?\n\nThe questions would hang heavy on his heart - like the low-lying clouds blanketing the valley floor, choking out the day's first light.\n\nBut the decision was made. And the road ahead-was now his alone to walk.",
-    "notes": "The figure is presented frontally, meeting the viewer with a steady, unguarded presence. The composition avoids dramatic gesture, instead allowing stillness and directness to define the encounter. This creates a sense of quiet confrontation-less about action, more about what remains unsaid.\n\nThere is a strong connection to portrait traditions that favor psychological presence over narrative explanation. The softened edges and restrained palette echo pictorialist influence, while the subject's stance and isolation ground the image firmly in Western visual language. The result is a work that holds attention through simplicity, inviting the viewer to linger in the space between departure and memory.",
+    "notes": "The picture is built on one color decision: a single saturated red shirt set into a landscape drained to sepia and ash, so the man carries all the warmth the country has given up. Against that field Heim sets hard geometry — the flat bar of the hat brim, the black bib-front piping, the watch chain's diagonal — and then lets the figure dissolve below the belt, hands and legs surrendering to the ground he stands on. It is the hand-tinted portrait tradition turned inside out: color applied not to flatter the sitter but to measure what is leaving him. The non-traditional choice is the gaze, aimed past the viewer at something already gone, which stations you where the departure happened rather than where he stands. A collector can say it plainly: everything in the frame is fading except the red — and the red is what he is losing.",
     "rating": 5,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 0,
+
     "themes": {
       "the-long-watch-western-cowboy-portraits-color": 0,
       "standing-ground-western-cowboy-portraits-color": 0
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-k4b6c5b",
     "title": "What Remains",
-    "description": "An aging frontier figure emerges from soft dust and fading light, his weathered face carrying the quiet weight of years lived on the American frontier.\n\n© Wayne Heim",
-    "alt": "Elderly cowboy wearing a wide-brim hat, painterly Western fine art portrait with soft dust tones.",
+    "description": "The hat still fits. The man is fading into the light around him. In this painterly Western cowboy portrait, an elderly bearded man in a wide-brimmed hat emerges from a pale, dust-toned ground, his body dissolving below the beard. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Elderly bearded cowboy in a wide-brimmed dark hat, gaze lifted past the viewer, his beard and body dissolving into a pale painterly background.",
     "src": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b/1/MKtpHTnfrz4Djdr5DQJpMPzbkZvCHTfzjzSScSvDw/XL/Old%20West%20Cowboy%20Portrait%20_HF29248-Edit-Edit-2-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b/1/MKtpHTnfrz4Djdr5DQJpMPzbkZvCHTfzjzSScSvDw/XL/Old%20West%20Cowboy%20Portrait%20_HF29248-Edit-Edit-2-XL.jpg",
     "srcL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b/1/KVWcjhpkcjb29d7twrHzvmr6SdzMmf36XkfD4K7zm/L/Old%20West%20Cowboy%20Portrait%20_HF29248-Edit-Edit-2-L.jpg",
@@ -87,6 +94,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b/1/KPDk46KrV434kmp5tBKKggcBQbch8X2fjCJ3J2rnd/S/Old%20West%20Cowboy%20Portrait%20_HF29248-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-k4b6c5b/A",
+
     "keywords": [
       "western fine art photography",
       "cowboy art",
@@ -108,23 +116,29 @@ export const galleryData = [
       "frontier memory",
       "historic western prints"
     ],
+
     "story": "Time doesn't announce itself. \nIt just settles in.\n\nThe years collect quietly-behind the eyes, in the set of the jaw, in the spaces where words used to live. Some things were carried. Others were left behind on purpose.\n\nThe hat still fits. The past does too, though not the way it once did. What mattered stayed. What didn't fell away, one mile at a time.\n\nThis isn't sorrow. \nIt's accounting.\n\nWhat remains is enough.",
-    "notes": "This work distills the Western figure down to essence rather than myth. Heim resists nostalgia in favor of lived presence, allowing time itself to become the subject. The restrained palette and softened edges echo the erosion of years, while the gaze holds steady-neither longing nor remorseful. For collectors drawn to Western narratives of endurance, survival, and quiet reckoning, *What Remains* stands as a meditation on the dignity of having lived.",
+    "notes": "The hat does the composing: one dark ellipse filling the top half of a horizontal frame, the face held small beneath its shadow, eyes lifted past the viewer. Below the beard there is no body left to paint — Heim lets him dissolve into the cream ground, in the pictorialist vignette tradition but pushed further than the pictorialists dared. The non-traditional choice is withholding everything a Western portrait usually proves: no landscape, no gear, no stance. What a collector gets to say: the hat is still solid. The man is becoming memory.",
     "rating": 5,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 1,
+
     "themes": {
       "the-old-guard-western-cowboy-portraits-color": 0
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-3SxncXS",
     "title": "The Keeper of Old Winds",
-    "description": "A contemplative portrait of an elder rider whose weathered face and flowing beard carry the quiet authority of a lifetime spent under open skies. The scene uses saddle, rope, sky, and posture to keep the cowboy figure grounded in working frontier life.\n\n© Wayne Heim",
-    "alt": "Elder cowboy with long beard and hat looking to the side.",
+    "description": "He has heard the wind long enough to know which names still matter. In this painterly Western portrait, an elder cowboy with long silver hair and beard turns back toward the viewer beneath a weathered hat, tall grasses dissolving into pale light beside him. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Elder cowboy with long silver hair and beard in a weathered hat and red bandana, turning to look back at the viewer against pale grasses and hazy light.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-3SxncXS/0/MS9TVHWgJN3HsPDF3pjSqV75HX7GKPgvcnCWNQVCQ/XL/_HF29303-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-3SxncXS/0/MS9TVHWgJN3HsPDF3pjSqV75HX7GKPgvcnCWNQVCQ/XL/_HF29303-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-3SxncXS/0/KfzgkxHH8L45dNzHCCVmBWXLMnrWbd4Cx2RxvmRRS/L/_HF29303-Edit-L.jpg",
@@ -132,6 +146,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-3SxncXS/0/LDxsNTKCwHFrxfFQQBMSh4mQg76mbrkjHrxbwfdP8/S/_HF29303-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-3SxncXS/A",
+
     "keywords": [
       "western fine art",
       "American frontier",
@@ -156,21 +171,25 @@ export const galleryData = [
       "cowboy portraits",
       "cowboy artwork"
     ],
+
     "story": "He didn't speak much, not because he lacked words, but because he carried too many. The land had carved its lessons deep into him-etched into the creases around his eyes, threaded through the long silver of his beard, whispered in every slow turn of his gaze.\n\nSome men grow older. \nOthers become part of the horizon.\n\nHe was the latter.",
-    "notes": "Heim brings remarkable dignity to this portrait through his orchestration of light, texture, and restraint. The softened background isolates the subject while allowing his layered expression to anchor the frame. The tonal palette recalls the muted warmth of classic Western painters, yet the intimate rendering of age and presence is distinctly Heim's own. This work exemplifies the fusion of pictorialism and narrative portraiture, offering collectors a piece rich in character, authenticity, and emotional resonance.",
+    "notes": "The portrait turns on a single decision: the body angled away, the head turned back, so the viewer is caught in the act of being noticed. One blue eye carries the whole color argument, set off by the thin red line of the bandana under the hat brim and echoed in the rust vest — the only saturated notes in a field of bone and dust. The long hair and beard merge into one mass that dissolves at the edges, a late-style handling closer to Rembrandt's final self-portraits, where form gives way to light, than to Remington's hard-edged action. Where Edward Curtis posed his sitters as a vanishing race, Heim's living historian looks back. That returned gaze is the brag: this is not a relic. He is still on watch.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 2,
+
     "themes": {
       "the-old-guard-western-cowboy-portraits-color": 1
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-QWcX7JT",
     "title": "Eye Bound Promise",
-    "description": "A quiet portrait of a woman standing with calm resolve, her shawl wrapped close against the open air.\n\n© Wayne Heim",
-    "alt": "Painterly Western portrait of a woman in a shawl standing outdoors, looking directly at the viewer with a calm, confident expression.",
+    "description": "Not every vow needs saying. In this painterly Western portrait, a frontier woman in a striped dress and pale shawl stands with hands clasped, turning back to meet the viewer with a steady, half-smiling gaze. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Frontier woman in a brown striped dress and pale shawl, hands clasped, turning to look directly at the viewer in soft hazy light.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-QWcX7JT/0/NfC8J5LppNR736c269xz2HLd37dknhCzjHsfsPps9/XL/_HF20139-1291-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-QWcX7JT/0/NfC8J5LppNR736c269xz2HLd37dknhCzjHsfsPps9/XL/_HF20139-1291-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-QWcX7JT/0/NfC8J5LppNR736c269xz2HLd37dknhCzjHsfsPps9/XL/_HF20139-1291-XL.jpg",
@@ -178,6 +197,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-QWcX7JT/0/NbwcNcwW3TQCgBjPcbRSP59J9vrc3kBsQ2d9LnxN6/S/_HF20139-1291-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Fall-Cowboys-25/i-QWcX7JT/A",
+
     "keywords": [
       "western fine art",
       "painterly photography",
@@ -201,16 +221,20 @@ export const galleryData = [
       "photography western",
       "painterly Western images"
     ],
+
     "story": "A promise can be made in words, but it's the eyes that hold it fast. She stands calm, steady, a thousand miles of prairie and trouble behind her- yet her gaze never wavers.\n\nNot every vow needs saying. Some are carried, quietly, in every glance and every dawn.",
-    "notes": "This portrait draws its strength from restraint. The softened atmosphere and gentle tonal palette place the viewer's attention squarely on the subject's gaze-steady, direct, and quietly resolute. The composition balances intimacy with distance, allowing the figure to feel both present and timeless within the surrounding haze of light and landscape.\n\nThe work echoes the tradition of narrative portraiture found in classic Western painting, where character and inner life carry more weight than overt action. Subtle textures and painterly transitions give the image a contemplative quality, inviting viewers to linger with the subject's expression and imagine the unseen story that brought her to this moment.",
+    "notes": "The composition is a wrapped diagonal: the pale shawl cuts across the striped dress and delivers the eye to the clasped hands at the frame's center, the still point everything else turns on. Her body is angled away, her head turned back, the mouth holding the beginning of a smile she has not decided to give. In Russell and Remington, frontier women are scenery in a man's story; Heim follows Winslow Homer and Eakins instead, who painted women plain, working, and unidealized — and then goes one step further, giving her the direct gaze and the deciding vote. Russell painted women waiting for men to come home. Heim paints the woman deciding whether home is still on offer.",
     "rating": 4,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 3,
+
     "themes": {
       "women-of-the-west": 55,
       "frontier-women": 0
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-6xn5rMd",
@@ -308,8 +332,8 @@ export const galleryData = [
   {
     "id": "i-6Ffpw9t",
     "title": "Jane",
-    "description": "A confident frontier woman rests beneath a weathered wooden overhang, her relaxed stance and knowing expression framed by soft light and aged timber.\n\n© Wayne Heim",
-    "alt": "Frontier woman in hat and vest standing beneath a wooden overhang.",
+    "description": "This wink's for you. In this painterly Western portrait, a frontier woman in vest and neckerchief tips her hat beneath a wooden overhang, one hand on her hip above a holstered pistol, grinning straight at the viewer. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Frontier woman in a brown vest, neckerchief, and hat, tipping her hat and winking at the viewer, hand on hip above a holstered pistol beneath a wooden overhang.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-6Ffpw9t/6/LFXTP84DbsmGDzhB5PJ7mg5Hg33bgDdzX2qx6mZQz/XL/Old%20West%20Cowgirl%20Portrait%20Photography%20Edit%20_HF20297-Edit-2-Edit-2-2-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-6Ffpw9t/6/LFXTP84DbsmGDzhB5PJ7mg5Hg33bgDdzX2qx6mZQz/XL/Old%20West%20Cowgirl%20Portrait%20Photography%20Edit%20_HF20297-Edit-2-Edit-2-2-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-6Ffpw9t/6/LFXTP84DbsmGDzhB5PJ7mg5Hg33bgDdzX2qx6mZQz/XL/Old%20West%20Cowgirl%20Portrait%20Photography%20Edit%20_HF20297-Edit-2-Edit-2-2-XL.jpg",
@@ -317,6 +341,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-6Ffpw9t/6/Mf9JX56F9XbzJS3P7qRKCK96tGQdTTSxfdBP5TqrM/S/Old%20West%20Cowgirl%20Portrait%20Photography%20Edit%20_HF20297-Edit-2-Edit-2-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-6Ffpw9t/A",
+
     "keywords": [
       "American frontier",
       "cowboy art",
@@ -341,24 +366,30 @@ export const galleryData = [
       "western grit",
       "western painterly photography"
     ],
+
     "story": "This wink's for you, young fella.\nYou think the West is all dust and danger? Maybe it is. But out here, you make your own luck and you earn every smile.\nI've outridden storms, outshot trouble, and outlasted most who ever called me darlin'.\nAin't no shame in grinning through it. Now-are you just passing through, or do you plan to make your own story?",
-    "notes": "The portrait leans on posture and expression rather than gesture, allowing the subject's relaxed confidence to carry the frame. A slight tilt of the hat and the casual weight of her stance create the kind of quiet authority often found in classic Western portraiture.\n\nWarm tones and softened edges echo the influence of pictorialist photography and the character studies seen in frontier-era painting. The result feels less like a posed photograph and more like a moment encountered-an individual whose presence suggests a larger life just beyond the edge of the frame.",
+    "notes": "The pose is a triangle of elbows — one hand tipping the hat, the other planted on the hip above the holster — and the whole structure exists to deliver the wink. Heim frames her against the dark diagonal of the overhang and the pale post at left, so the grin lands like a lit window. The lineage is not the pictorialists; it is Frans Hals, whose laughing sitters broke portrait decorum three centuries ago by engaging the viewer directly, crossed with the Annie Oakley cabinet cards that sold the West as showmanship. The non-traditional choice is age and ease: no ingenue, no glamour, a woman who has outlasted the poster version of herself. Oakley sold tickets with that grin. Jane is collecting on it.",
     "rating": 4,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 6,
+
     "themes": {
       "frontier-women": 1,
       "smiles-tales-western-cowboy-portraits-color": 0
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-jcLJT4J",
     "title": "For Better or Worse",
-    "description": "A contemplative frontier woman stands beside a sunlit window, her crossed arms and distant gaze framed by soft natural light and muted interior tones. Muted color, period dress, and steady posture give the portrait its frontier presence.\n\n© Wayne Heim",
-    "alt": "Painterly Western fine art portrait of a frontier woman in vintage dress, arms crossed, standing in soft window.",
+    "description": "Henry is home. So are the others. In this painterly Western portrait, a frontier woman in a high-collared cream blouse stands in profile beside a sunlit window, arms crossed, gaze fixed on something beyond the frame. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Frontier woman in a high-collared cream blouse with a cameo brooch, arms crossed in profile beside a bright window, gazing out of frame.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2025/i-jcLJT4J/0/LsRCL77nstrL8JMJqBH5RqKnshprZwqRZpBbCFPwR/L/_HF23527-Edit-2-2-L.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2025/i-jcLJT4J/0/LsRCL77nstrL8JMJqBH5RqKnshprZwqRZpBbCFPwR/L/_HF23527-Edit-2-2-L.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2025/i-jcLJT4J/0/LsRCL77nstrL8JMJqBH5RqKnshprZwqRZpBbCFPwR/L/_HF23527-Edit-2-2-L.jpg",
@@ -366,6 +397,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2025/i-jcLJT4J/0/M3sdPMBxrsqw5Gb8Rd7JQSGSpSL2SK4Cfhnm5PLFr/S/_HF23527-Edit-2-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://www.k4studios.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Best-OF-OBV-25/n-swc6MX/i-jcLJT4J/A",
+
     "keywords": [
       "western art",
       "western fine art photography",
@@ -390,22 +422,26 @@ export const galleryData = [
       "painterly western photography",
       "Wayne Heim western art"
     ],
+
     "story": "Just when I thought these long nights and even longer days would never end, finally-over the hill-that unmistakable silhouette. No mistaking the set of those shoulders and that ugly hat. My man. Henry is home.\n\nBut-wait. A second, a third? Lord above, tell me it's not all of them. He said this was his last 'trip.' He promised he was done with them.\n\nWhen they said 'for better or worse,' this was not exactly what I had in mind. Some days I wonder if that vow was ever meant for a woman like me.",
-    "notes": "Echoing the quiet intensity found in the portraits of Wyeth and Eakins, this image balances classical composition with cinematic, lived-in realism. The interplay of light and texture is reminiscent of hand-tinted silver prints-each detail reinforcing the narrative weight. Heim's painterly process fuses the documentary clarity of historical photography with the ambiguity and emotional gravity of Western mythos, positioning this piece as both artifact and invitation: a window into the silent endurance of frontier women, and a testament to narrative-rich fine art in the tradition of Rockwell, Remington, and beyond.",
+    "notes": "Window light from the left, a woman in profile, arms crossed into an X that closes the body while the gaze goes out of the frame — the composition is a door shut and a window open. The cream-on-cream palette, high collar, and cameo brooch recall hand-tinted silver prints, and the interior stillness reaches back past Wyeth and Eakins to Vermeer's women by windows, caught mid-thought rather than posed. The non-traditional choice is withholding the men entirely: the homecoming the title promises happens off-canvas, and her face is where it lands. Vermeer painted women reading letters. Heim paints the moment before she decides what the letter means.",
     "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 7,
+
     "themes": {
       "frontier-women": 2,
       "the-long-watch-western-cowboy-portraits-color": 2
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-Dw6Z8ff",
     "title": "There's a Storm a Brewin'",
-    "description": "An aging lawman stands framed in the doorway of a weathered frontier building, his figure caught in warm, slanting light against the dark interior behind him.\n\n© Wayne Heim",
-    "alt": "Cowboy stands in golden light, watching silently from a doorway as tension builds-weathered wood, dust, and painterly tones frame the scene.",
+    "description": "He hasn't spoken in over an hour. In this painterly Western portrait, an aging lawman in spectacles, tweed vest, and star badge stands in a darkened doorway, warm light on his face, pistol held low at the frame's edge. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Aging lawman with white mustache and spectacles in a tweed vest and star badge, standing in a dark wooden doorway with a pistol held low, warm light on his face.",
     "src": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-Dw6Z8ff/2/KnjwVbTx5mRxZGBP6G4dFN5SQdbvJBhRGz5hkX2SJ/XL/Western%20Cowboy%20Portrait%20Photography%20_ANA8462-Edit-Edit-4-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-Dw6Z8ff/2/KnjwVbTx5mRxZGBP6G4dFN5SQdbvJBhRGz5hkX2SJ/XL/Western%20Cowboy%20Portrait%20Photography%20_ANA8462-Edit-Edit-4-XL.jpg",
     "srcL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-Dw6Z8ff/2/KnjwVbTx5mRxZGBP6G4dFN5SQdbvJBhRGz5hkX2SJ/XL/Western%20Cowboy%20Portrait%20Photography%20_ANA8462-Edit-Edit-4-XL.jpg",
@@ -413,6 +449,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-Dw6Z8ff/2/LhG7v3K24LhHnRv4TRDDZTBvjZvrrhz6fvX8V7N5b/S/Western%20Cowboy%20Portrait%20Photography%20_ANA8462-Edit-Edit-4-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-Dw6Z8ff/A",
+
     "keywords": [
       "Cowboy Art",
       "Cowboy Artwork",
@@ -454,24 +491,30 @@ export const galleryData = [
       "Wild West Portrait Photography",
       "Wild West Themed Photography"
     ],
+
     "story": "Dust hangs in the golden light like fireflies of warning.\n\nA board creaks as his spurs click-unbidden-against the rotted jamb.\n\nHe hasn't spoken in over an hour. Just stands there-listening, watching, waiting.\n\nHigh-level math, grit, stubbornness, or pure instinct...\n\nEither way, that storm's a-buildin'.",
-    "notes": "There's a hush in this image, a kind of visual breath-hold, echoed in the controlled light and tonal stillness. It recalls the tension of Edward Hopper, the earthy narrative of Frank Tenney Johnson, and the reverence Howard Terpning brings to solitary figures confronting fate.\n\nBut the real power lies in what's unsaid. This image invites the viewer to finish the scene themselves-to lean in, wonder, and write the rest of the story.",
+    "notes": "The doorway is a frame inside the frame, and Heim lights it like a stage: face and badge catching the last warm light, body surrendered to black, the pistol cropped low in a gloved hand at the picture's edge. That is tenebrism — Caravaggio's device of pulling a figure out of darkness with a single source — set down in a frontier doorway, and it is why the Edward Hopper comparison earns its keep: Hopper's figures wait in lit rooms for something that never arrives. The non-traditional choice is the spectacles and the tweed vest, a lawman dressed like a banker, intelligence before gunfire. Hopper's people are waiting. This one is armed, and the waiting is the weapon.",
     "rating": 4,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 8,
+
     "themes": {
       "the-long-watch-western-cowboy-portraits-color": 3,
       "standing-ground-western-cowboy-portraits-color": 2
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-8BbMZjs",
     "title": "Minding the Herd",
-    "description": "A seasoned rider stands against a broad sky, his weathered coat and steady posture conveying the quiet authority of a lifetime on the range. The image belongs to the language of cowboy portraits, where work, posture, and equipment speak to frontier life without needing overt action. Rendered as fine art Western photography with the texture of painterly Western photography, it carries the quiet strength collectors look for in Western wall art.\n\n© Wayne Heim",
-    "alt": "Weathered Western rancher in wide-brim hat standing against a dramatic sky.",
+    "description": "One day the devil's wire will close the open range. Not today. In this painterly Western cowboy portrait, a seasoned rancher in a tan leather coat and dark hat scans the horizon from a low, monumental angle, storm clouds building behind him. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Older rancher in a tan leather coat, blue neckerchief, and dark wide-brimmed hat, seen from below in profile against a cloudy sky.",
     "src": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-8BbMZjs/1/LvfvvgwhHczw9zz8tWzHn7mppJF2Sz3fNF4ckwz3T/XL/Western%20Cowboy%20Portrait%20Photography%20_DSF6899-Edit-Edit-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-8BbMZjs/1/LvfvvgwhHczw9zz8tWzHn7mppJF2Sz3fNF4ckwz3T/XL/Western%20Cowboy%20Portrait%20Photography%20_DSF6899-Edit-Edit-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-8BbMZjs/1/LvfvvgwhHczw9zz8tWzHn7mppJF2Sz3fNF4ckwz3T/XL/Western%20Cowboy%20Portrait%20Photography%20_DSF6899-Edit-Edit-Edit-XL.jpg",
@@ -479,6 +522,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-8BbMZjs/1/NTmDm8wc225FN8hF3SMLqtnvRp6DwsSSc38VzTGTB/S/Western%20Cowboy%20Portrait%20Photography%20_DSF6899-Edit-Edit-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-8BbMZjs/A",
+
     "keywords": [
       "Cowboy Art",
       "Cowboy Artwork",
@@ -515,24 +559,30 @@ export const galleryData = [
       "Wild West Portrait Photography",
       "Wild West Themed Photography"
     ],
+
     "story": "Wind tugs his brim, dust clings to his coat, and the smell of rain permeates the air. \n\nHe scans the horizon, counting what's his, dreading what's coming. One day that 'devil's wire' will close the open range, penning in the herds and the men alike. But not today. Victory belongs to the present-if only for a fleeting few.",
-    "notes": "This is the moment before the myth. The sheriff's steady grip, his weathered eyes just off frame, capture not action - but the weight of responsibility that precedes it. It's that breath before history gets written. Framed with compositional discipline and painterly finesse, this image evokes the tension of a John Ford still with the textural richness of a Wyeth painting.\n\nNotice the chiaroscuro-like lighting that carves dimension into the coat and hat - giving it sculptural presence. The wood backdrop and his upright posture form a visual anchor, letting the figure command the frame without theatrics. This is narrative power without spectacle.\n\nFor collectors, it's a masterclass in restraint - a rare fusion of cinematic tension and fine art structure. Whether you're building a Western collection or looking for a standout piece with quiet gravitas, this image doesn't shout... but it lingers long after you've looked away.",
+    "notes": "Heim shoots him from below, John Ford's angle, the one that turned actors into monuments against Monument Valley sky — and fills the lower frame with a single mass of tan leather, the coat doing the work a bronze would do in a Remington. Against that warm field the blue neckerchief is the one cool note, rhyming with the storm light in the clouds, and the chin strap draws a fine line from hat to jaw that keeps the profile from going soft. The non-traditional choice is the missing herd: a cattle portrait with no cattle, authority measured by what he is watching rather than what he owns. Ford needed a valley to make a man monumental. Heim needs a coat, a sky, and a gaze that owns the horizon.",
     "rating": 4,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 9,
+
     "themes": {
       "cowboys-at-work-western-cowboy-portraits-color": 0,
       "the-old-guard-western-cowboy-portraits-color": 3
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-T6bD4w7",
     "title": "Weathered",
-    "description": "A quiet three-quarter portrait reveals the lined face and steady gaze of a frontier rider beneath a wide-brimmed hat, the light soft against weathered skin and dusted sky. Range-worn clothing, weathered skin, and a steady gaze anchor the portrait in lived labor instead of costume. That grounded presence makes it cowboy art shaped by frontier life, painterly Western photography, and the American frontier.\n\n© Wayne Heim",
-    "alt": "Frontier rider with mustache and red bandana gazing toward the horizon beneath a wide-brimmed hat.",
+    "description": "A thousand miles behind him, and still he watches the horizon. In this painterly Western cowboy portrait, a weathered rider in a wide-brimmed hat and red bandana turns his lined face toward empty sky, sunlight catching every scar. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Weathered cowboy with mustache and goatee in a wide-brimmed hat and red bandana, gazing up and left into a pale cloudy sky.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-T6bD4w7/0/L29WdpFxN5xMRXT2xvnxQ7NJpDf8snXRwMPhKZLP8/XL/_HF28246-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-T6bD4w7/0/L29WdpFxN5xMRXT2xvnxQ7NJpDf8snXRwMPhKZLP8/XL/_HF28246-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-T6bD4w7/0/L29WdpFxN5xMRXT2xvnxQ7NJpDf8snXRwMPhKZLP8/XL/_HF28246-Edit-XL.jpg",
@@ -540,6 +590,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-T6bD4w7/0/MSzs8Pv5fphXj3htS4mBhZHRcGJMJGsKXCcF4LfBQ/S/_HF28246-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-T6bD4w7/A",
+
     "keywords": [
       "American frontier",
       "cowboy art",
@@ -563,22 +614,26 @@ export const galleryData = [
       "western grit",
       "western painterly photography"
     ],
+
     "story": "Sunlight on old scars. A thousand miles behind him - and still he watches the horizon like someone just might be coming.\n\nAll those years. All those names. Maybe today one rides back.",
-    "notes": "This portrait relies on restraint rather than spectacle. The subject is positioned in quiet three-quarter profile, allowing age and experience to carry the narrative instead of gesture or costume.\n\nThe weathered skin and guarded gaze function as historical record-time made visible rather than implied. There is no performative nostalgia here; the image treats age as earned authority, not sentiment.\n\nWhat sets this work apart within Western portraiture is its refusal to explain the man. The unanswered look toward the horizon places the story outside the frame, inviting the viewer to supply history rather than consume it.",
+    "notes": "Half the frame is empty sky, and that emptiness is the subject: the head set right, the eyes lifted left into the negative space, so the viewer looks where he is looking and finds nothing — yet. The red bandana rings the throat as the one saturated note, and the skin is rendered with a dry, etched texture closer to Andrew Wyeth's tempera drybrush, where every scar and pore is drawn, than to photographic smoothness. Dorothea Lange gave the Depression a face by moving in close; Heim borrows that closeness and then refuses her caption. Lange told you what the face meant. Heim leaves you watching the sky with him.",
     "rating": 5,
     "galleries": [],
     "visibility": "show",
     "sortOrder": 10,
+
     "themes": {
       "the-old-guard-western-cowboy-portraits-color": 4,
       "the-long-watch-western-cowboy-portraits-color": 4
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-b3vCXwR",
     "title": "Waiting for Action",
-    "description": "An older frontier lawman stands behind a wooden railing, hands braced on the weathered boards as he watches something just beyond the frame.\n\n© Wayne Heim",
-    "alt": "Western fine art portrait of a stoic cowboy sheriff standing at a wooden railing, hand near his belt, wearing a black coat and wide-brimmed hat, in painterly Old West style.",
+    "description": "Some men chase trouble. Others wait for it. In this painterly Western portrait, an aging lawman in spectacles, tweed vest, and star badge leans on a wooden railing before a log wall, gloved hands braced, eyes fixed beyond the frame. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Aging lawman with white mustache and spectacles in a black coat, tweed vest, and star badge, orange-gloved hands braced on a wooden railing before a log wall.",
     "src": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-b3vCXwR/3/K5F7gsKhfGvHsMRGpNLRrJ5NLx34PGSFR42n5tcFD/XL/Western%20Cowboy%20Portrait%20Photography%20Edit%20_DSF7013-Edit--XL.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-b3vCXwR/3/K5F7gsKhfGvHsMRGpNLRrJ5NLx34PGSFR42n5tcFD/XL/Western%20Cowboy%20Portrait%20Photography%20Edit%20_DSF7013-Edit--XL.jpg",
     "srcL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-b3vCXwR/3/K5F7gsKhfGvHsMRGpNLRrJ5NLx34PGSFR42n5tcFD/XL/Western%20Cowboy%20Portrait%20Photography%20Edit%20_DSF7013-Edit--XL.jpg",
@@ -586,6 +641,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-b3vCXwR/3/NBphpBBfTx647fJ3pckwtBK8FGC7JtTxjvx529bCd/S/Western%20Cowboy%20Portrait%20Photography%20Edit%20_DSF7013-Edit--S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-b3vCXwR/A",
+
     "keywords": [
       "Cowboy Art",
       "Cowboy Artwork",
@@ -622,24 +678,30 @@ export const galleryData = [
       "Wild West Portrait Photography",
       "Wild West Themed Photography"
     ],
+
     "story": "Some men chase trouble.\nOthers wait for it-quietly, like a storm builds behind the hills.\n\nHe's not nervous. Just still.\nThe kind of still that only comes after years of making hard decisions, and living with most of 'em.\n\nGun stays holstered-for now.\nBut his eyes already know how this ends.",
-    "notes": "This portrait exemplifies stillness as storytelling. The sheriff's posture-upright, balanced, hands braced with quiet certainty-conveys authority without motion. It's a study in compositional restraint: the clean vertical lines of the railing, wall boards, and the brim of his hat create a visual geometry that feels composed yet natural.\n\nThe lighting is painterly, not theatrical-highlighting texture, not dramatics. Like a moment plucked from a lost daguerreotype and rendered with the tonal mastery of Remington or Wyeth, it respects both history and high art. Wayne Heim's fusion of fine art photography and Western narrative gives this piece its gravity: a man waiting for trouble, or perhaps trying to hold it at bay. Either way, it endures.",
+    "notes": "The railing cuts the frame at the lower third, and Heim bookends it with the only saturated color in the picture — two orange gloves gripping the wood, arms forming an A-frame that funnels the eye up to the face. Log-wall horizontals stack behind him like a ruled page; the star badge and the pale gun butt at center are the two small bright accents the whole geometry serves. Sergio Leone built entire films out of men waiting like this, stretching the seconds before violence until the waiting became the event. The non-traditional choice is the spectacles again — this lawman reads before he shoots. Leone needed a soundtrack to make waiting unbearable. Heim does it with two gloves and a rail.",
     "rating": 3,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 11,
+
     "themes": {
       "law-outlaws": 0,
       "the-long-watch-western-cowboy-portraits-color": 5
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-NKdPDCg",
     "title": "Darn Socks",
-    "description": "A pioneer woman sits beside a window, mending socks as soft evening light falls across her face and hands.\n\n© Wayne Heim",
-    "alt": "Pioneer woman mending socks by window at dusk, waiting in hope.",
+    "description": "They're well past due now. In this painterly Western portrait, a pioneer woman in a shawl and white kerchief sits by a bright window mending socks, evening light across her profile and hands. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Pioneer woman in a gray shawl and white kerchief seated by a bright window, mending socks in her hands, gazing toward the light.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Photoshoot-Old-Bedford/Color/i-NKdPDCg/2/KHkSnfCNhdcMvZBSQfpFVnCcsNwMW2Ph38Nmz8XJz/XL/vintage%20western%20art%20_ANA0964-Edit-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Photoshoot-Old-Bedford/Color/i-NKdPDCg/2/KHkSnfCNhdcMvZBSQfpFVnCcsNwMW2Ph38Nmz8XJz/XL/vintage%20western%20art%20_ANA0964-Edit-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Photoshoot-Old-Bedford/Color/i-NKdPDCg/2/KHkSnfCNhdcMvZBSQfpFVnCcsNwMW2Ph38Nmz8XJz/XL/vintage%20western%20art%20_ANA0964-Edit-Edit-XL.jpg",
@@ -666,7 +728,7 @@ export const galleryData = [
       "western painterly photography"
     ],
     "story": "A watched pot never boils, but she can't help herself. Faith and hope fade with the last light of day. She tends to her mending, trying to hide one problem in another-threading that needle of distraction. They're well past due now. He promised he'd be here for dinner. She stands watch - every stitch a silent prayer for their safe return.",
-    "notes": "The painterly technique softens every edge, inviting the viewer to linger in the hush of this golden moment. The composition's close framing pulls us into her world, making us feel both the routine of mending and the tension of waiting. There's subtle storytelling in the balance of light and shadow: the soft glow of hope at the window, and the long shadows of worry cast across her face.\n\nThis image stands apart from typical Western iconography. Rather than mythic action or open landscapes, it honors the unsung heroism of domestic labor and the emotional endurance of those who waited. For the collector, it offers a rare glimpse of the West as lived-quiet, patient, and deeply human.",
+    "notes": "The window at right is blown nearly white, and Heim builds the portrait out of what that light touches on its way in: the profile, the white kerchief knot at her throat, the hands working low in the frame, while the chair back stands as a dark slab between her and the glass. It is the Millet move — Jean-François Millet scandalized Paris by giving peasant women's labor the scale and gravity of history painting — carried to a frontier interior, where mending a sock gets the chiaroscuro usually reserved for saints. The non-traditional choice is scale: the smallest possible task, held at the center of a Western portrait. Millet painted women gleaning what the harvest left. Heim paints a woman holding a household together one stitch past due.",
     "rating": 4,
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
@@ -744,8 +806,8 @@ export const galleryData = [
   {
     "id": "i-ZPmj5Wk",
     "title": "Frontier Huntress",
-    "description": "A determined frontier woman stands in a woodland clearing wearing period clothing, a vest, and a holstered sidearm at her waist.\n\n© Wayne Heim",
-    "alt": "Frontier woman standing confidently in woodland wearing period dress with a holstered revolver.",
+    "description": "They call her the Huntress because she's still here. In this painterly Western portrait, a frontier woman in a long skirt, pinstripe vest, and gun belt stands in a bare woodland clearing, chin raised, listening to the trees. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Frontier woman in a long checked skirt, dark pinstripe vest, and leather gun belt with holsters, standing in a woodland clearing with chin raised and eyes nearly closed.",
     "src": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ZPmj5Wk/1/NW7pKBWrmWrJSf33fsZMrgdRNRpkxGLq3D2D3qbdK/XL/Western%20Portrait%20Photography%20Edit%20_DSF9690-Edit-2-Edit-2-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ZPmj5Wk/1/NW7pKBWrmWrJSf33fsZMrgdRNRpkxGLq3D2D3qbdK/XL/Western%20Portrait%20Photography%20Edit%20_DSF9690-Edit-2-Edit-2-XL.jpg",
     "srcL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ZPmj5Wk/1/NW7pKBWrmWrJSf33fsZMrgdRNRpkxGLq3D2D3qbdK/XL/Western%20Portrait%20Photography%20Edit%20_DSF9690-Edit-2-Edit-2-XL.jpg",
@@ -753,6 +815,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ZPmj5Wk/1/Mf5ND27wmt8p8KKnLZ6gfMrdcBsdPPQ94qtLRzsKr/S/Western%20Portrait%20Photography%20Edit%20_DSF9690-Edit-2-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-ZPmj5Wk/A",
+
     "keywords": [
       "Cowboy Art",
       "Cowboy Artwork",
@@ -789,24 +852,30 @@ export const galleryData = [
       "Wild West Portrait Photography",
       "Wild West Themed Photography"
     ],
+
     "story": "They call me the Huntress. Not because I'm savage-because I'm still here.\n\nThey came for our land. Our water. Our pride. Left the men with excuses and the women with graves. But I learned the trees. I learned the quiet. And I learned that sometimes the only way to keep peace... is to track it down first. So go on. Let 'em look surprised when the one holding the rifle isn't the one they expect.",
-    "notes": "Frontier Huntress is an arresting study in power and restraint. Her pose-arms set, chin raised-evokes the classical composure of allegorical figures, yet remains grounded in the rugged realism of the West. Heim's control of natural light and painterly texture channels the Pictorialist tradition, where soft focus doesn't blur strength, but reveals it.\n\nThe muted palette and subtle grain give the image a dreamlike quality, as though pulled from the pages of an unwritten history. A strong female lead in a genre often defined by men, this piece reclaims narrative space with quiet authority. It belongs at the center of any serious collection of Western photography, feminist Americana, or painterly fine art portraiture.",
+    "notes": "The skirt builds a pyramid and the belt cuts it with the one hard horizontal, holsters riding both hips like punctuation. Above that architecture the head is tipped back, eyes nearly closed — she is listening to the treeline, and Heim lets the bare verticals of the woods rhyme with her stance until figure and forest share a rhythm. The comparison that earns its keep is Wyeth's Christina, another woman alone in a field rendered monumental by scale and stillness, except Christina crawls toward a house she cannot reach. The non-traditional choice is withholding the rifle the title promises; the weapons stay holstered and the threat is patience. Wyeth's woman is trying to get home. Heim's is deciding who gets to stay.",
     "rating": 4,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 14,
+
     "themes": {
       "women-of-the-west": 37,
       "frontier-women": 5
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-8zFZ3jn",
     "title": "Night Light",
-    "description": "A weathered cowboy sits quietly as he lights a cigar, the ember glowing beneath the brim of his hat while smoke drifts through the dim light.\n\n© Wayne Heim",
-    "alt": "Cowboy lighting a smoke at night, his face illuminated by a small flame in a quiet, contemplative frontier moment.",
+    "description": "Just enough fire to remind him where he is. In this painterly Western cowboy portrait, a mustached cowboy in a wide-brimmed hat and red neckerchief bows his head over a glowing cigar, smoke curling through warm, dim light. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Mustached cowboy in a wide-brimmed hat and red neckerchief, eyes closed, cigar ember glowing as smoke drifts across his face.",
     "src": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-8zFZ3jn/0/LcmqNZXGwdnbzTD9gWbJSHWrQBVmZwbz98Sv2pR3S/XL/_HF29184-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-8zFZ3jn/0/LcmqNZXGwdnbzTD9gWbJSHWrQBVmZwbz98Sv2pR3S/XL/_HF29184-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-8zFZ3jn/0/K3WPpMvZFZQGPbSns7hwHjnXL6HQ4XssskzFTFR55/L/_HF29184-Edit-L.jpg",
@@ -814,6 +883,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-8zFZ3jn/0/KnmTDhMV36fDZj7Qk3CZkNDhL3C7FWZvw2d8Lfmhp/S/_HF29184-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-8zFZ3jn/A",
+
     "keywords": [
       "cowboy art",
       "cowboy artwork",
@@ -841,17 +911,23 @@ export const galleryData = [
       "night ritual",
       "firelight"
     ],
+
     "story": "The match flares, then settles.\nJust enough fire to remind him where he is.\n\nSmoke curls back into his face, familiar as breath. The day is done, the noise spent. What remains is this small ritual-heat, light, and the slow sorting of thoughts he doesn't bother naming.\n\nSome things only need a moment to burn before they make sense.",
-    "notes": "This piece draws its strength from restraint and intimacy. The flame becomes both subject and symbol-brief, necessary, and controlled-casting light just long enough to reveal character without explanation.\n\nEchoing pictorialist traditions and cinematic low-key lighting, the image privileges atmosphere over action. It invites prolonged viewing, rewarding attention to texture, smoke, and expression. For collectors, *Night Light* offers a meditation on the quiet intervals that define the working West-moments where identity is shaped not by conflict, but by how one waits when the day finally goes dark.",
+    "notes": "The whole portrait is lit by a point of fire no bigger than a thumbnail — the cigar ember at the frame's center, smoke veiling the beard and drifting up past the hat brim, eyes closed against it. Heim sets that ember under the wide ellipse of the brim the way Georges de La Tour set a candle in a dark room three centuries ago: a single small source, faces emerging from brown shadow, devotion without a church. The non-traditional choice is making the light source the subject and the man its congregation of one. De La Tour painted saints by candlelight. Heim paints the same prayer, said with a cigar at the end of a working day.",
     "rating": 4,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 15,
+
     "themes": {
       "coffee-smoke-western-cowboy-portraits-color": 0
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-vGkvhmq",
@@ -1050,8 +1126,8 @@ export const galleryData = [
   {
     "id": "i-dwk4K8v",
     "title": "Now let's see you dance!",
-    "description": "A weathered gunman stands close to a wooden wall, his revolver aimed directly toward the viewer with steady focus.\n\n© Wayne Heim",
-    "alt": "Frontier gunman aiming a revolver straight ahead while standing against a rough wooden wall in a Western standoff.",
+    "description": "Move, and we'll see if luck is on your side tonight. In this painterly Western portrait, a gunman in a dark hat sights down a revolver aimed straight at the viewer, board wall at his back. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Gunman in a dark wide-brimmed hat aiming a revolver directly at the viewer, one eye sighting down the barrel, against a weathered board wall.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Photoshoot-Old-Bedford/Wild-West-Photoshoot-Old-Bedford-Village-PA/i-dwk4K8v/1/MLWGpwpx2GK2tcwFqHTXsbfz3tSfFCMMzzJF48B5D/XL/cowboy%20art%20_ANA9563-Edit-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Photoshoot-Old-Bedford/Wild-West-Photoshoot-Old-Bedford-Village-PA/i-dwk4K8v/1/MLWGpwpx2GK2tcwFqHTXsbfz3tSfFCMMzzJF48B5D/XL/cowboy%20art%20_ANA9563-Edit-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Photoshoot-Old-Bedford/Wild-West-Photoshoot-Old-Bedford-Village-PA/i-dwk4K8v/1/KtprFrLW8Qz5x5zw3jQn7cZNrDGfmtpjLtdHfB2d7/L/cowboy%20art%20_ANA9563-Edit-Edit-L.jpg",
@@ -1059,6 +1135,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/Photoshoot-Old-Bedford/Wild-West-Photoshoot-Old-Bedford-Village-PA/i-dwk4K8v/1/MTfcmKwkBjFhfC4cwC6ZkGsZNjK8Xzk99sHf925fS/S/cowboy%20art%20_ANA9563-Edit-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-dwk4K8v/A",
+
     "keywords": [
       "cowboy art",
       "cowboy artwork",
@@ -1072,24 +1149,30 @@ export const galleryData = [
       "outlaw portraits",
       "cinematic stills"
     ],
+
     "story": "No room left in this casual trouble. \nHis eyes stay steady, gun level. You can almost hear the boardwalk creak as boots slide sideways, tension in the chest and finger-one last warning, or maybe just the law taking its turn at fate. \nThere's no hurry in the way he stands, only the unspoken dare: move, and we'll see if luck is really on your side tonight.",
-    "notes": "The handling of this classic standoff channels both the bravado of Remington's gunfighters and the psychological tension of a Leone frame-yet avoids the caricature of dime novel pulp. Notice the formal control: the revolver's barrel aligns almost perfectly with the lens, inviting the viewer into a split-second of suspended consequence. The background texture softens just enough to evoke memory, not nostalgia, echoing the controlled restraint of pictorialist traditions.",
+    "notes": "The barrel is aligned with the lens and the hand is foreshortened into the foreground, a device painters have used since Mantegna to break the picture plane — except here what breaks through is aimed at you. One eye sights down the steel, the other stays open on the viewer, and the board wall behind him gives the head nowhere to hide. The lineage runs through Remington's gunfighters and Leone's standoffs, but the truest ancestor is film: the final shot of The Great Train Robbery in 1903, when Barnes fired straight into the camera and audiences ducked. The non-traditional choice is calm — no snarl, no flourish, a workingman's grip. In 1903 that shot made people duck in their seats. It still works.",
     "rating": 4,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 20,
+
     "themes": {
       "down-the-barrel-western-cowboy-portraits-color": 0,
       "standing-ground-western-cowboy-portraits-color": 4
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-J8Tr628",
     "title": "Steady Now",
-    "description": "A young marksman steadies his aim, squinting down the barrel of his rifle as the brim of his worn hat cuts the light across his face. The portrait keeps its cowboy art signal through posture, clothing, and the tension carried in the frame.\n\n© Wayne Heim",
-    "alt": "Young cowboy sighting down a rifle with focused expression beneath a worn frontier hat.",
+    "description": "Breath held, finger slack. In this painterly Western cowboy portrait, a young marksman in a rope-banded hat cocks his head to his rifle sight, one eye open, warm light dissolving the foreground. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Young cowboy in a rope-banded hat sighting along a rifle, head tilted, one eye squinted shut, warm hazy light around him.",
     "src": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-J8Tr628/1/KkmFR4hHq4X7h4KbwJWcCZJ2D3mFxv4KBNjz36LFC/XL/Western%20Cowboy%20Portrait%20Photography%20Edit%20_HF29273-228-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-J8Tr628/1/KkmFR4hHq4X7h4KbwJWcCZJ2D3mFxv4KBNjz36LFC/XL/Western%20Cowboy%20Portrait%20Photography%20Edit%20_HF29273-228-XL.jpg",
     "srcL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-J8Tr628/1/LZvrSdkT8KDTDf3ZrbJ7d7vVRvmLnr5pfj6chNnmQ/L/Western%20Cowboy%20Portrait%20Photography%20Edit%20_HF29273-228-L.jpg",
@@ -1097,6 +1180,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-J8Tr628/1/M3DGkjw7xssSqTXvXbDM5zV3sQwWtPfwqqmmjLmbj/S/Western%20Cowboy%20Portrait%20Photography%20Edit%20_HF29273-228-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-J8Tr628/A",
+
     "keywords": [
       "cowboy art",
       "cowboy artwork",
@@ -1110,24 +1194,30 @@ export const galleryData = [
       "cowboy artwork prints",
       "fine art western photography"
     ],
+
     "story": "Breath held. The world outside his hat's shadow falls away until only the barrel and the target remain.\nHe weighs the day-wind, grit, old lessons, the memory of misses-calculating quietly, finger slack on the trigger.\nNo words spoken. Out here, you learn to let the future arrive in its own time. Whatever moves next decides the rest.",
-    "notes": "This image leans into the Western tradition of restraint, where the drama lies in the moment before action rather than the action itself. The compressed perspective of the rifle barrel and the soft painterly treatment place the viewer directly in the line of sight, creating an immediate psychological tension. Rather than portraying bravado, the portrait focuses on concentration and discipline-the quiet skills that defined survival on the frontier. The result echoes the lineage of Western illustration while translating that narrative tension into a contemporary photographic language.",
+    "notes": "Everything in the frame tilts: the hat brim cuts a hard diagonal, the head cocks down to the sight line, one eye squinted shut and the other open, while the rifle itself dissolves into the warm foreground blur — Heim withholds the weapon and keeps the concentration. That diagonal energy is the illustrator's device, N.C. Wyeth and Harvey Dunn tilting horizons to make a still image move, translated here into painterly handling. The non-traditional choice is who holds the rifle: roughly one in four cowboys on the historical range was Black, a fact a century of Western imagery largely painted out. Remington's West had almost no Black faces in it. Heim's puts one at the center, sighting down the barrel, and lets the tilt do the talking.",
     "rating": 4,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 21,
+
     "themes": {
       "down-the-barrel-western-cowboy-portraits-color": 1,
       "the-young-ones-western-cowboy-portraits-color": 1
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-dqdZcnX",
     "title": "After All This Time",
-    "description": "Two frontier figures stand shoulder to shoulder, their weathered clothing and steady posture suggesting years of shared experience across the American West.\n\n© Wayne Heim",
-    "alt": "Painterly Western portrait of two cowboys standing together after years apart, conveying shared history and quiet loyalty on the American frontier.",
+    "description": "Some bonds survive distance, years, and trouble that doesn't leave receipts. In this painterly Western portrait, two frontier figures stand shoulder to shoulder — fringed buckskin and feather beside a red shirt — rifles in hand, one hand resting on the other's shoulder. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Two cowboys standing shoulder to shoulder, one in fringed buckskin with a feathered hat holding a rifle, his hand on the shoulder of a man in a red shirt holding a shotgun.",
     "src": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-dqdZcnX/1/LBvhMtZ4Md48WDNHRqqkkm5jcswCc3FJdnQZPTgdX/XL/Wild%20West%20Cowboy%20Portrait%20Photography%20_DSF9980-Edit-Edit-2-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-dqdZcnX/1/LBvhMtZ4Md48WDNHRqqkkm5jcswCc3FJdnQZPTgdX/XL/Wild%20West%20Cowboy%20Portrait%20Photography%20_DSF9980-Edit-Edit-2-XL.jpg",
     "srcL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-dqdZcnX/1/LkqCFJBMVKhLKs8Bfnn6NdCdWd3nwtdvX3ZhTn8FN/L/Wild%20West%20Cowboy%20Portrait%20Photography%20_DSF9980-Edit-Edit-2-L.jpg",
@@ -1135,6 +1225,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-dqdZcnX/1/MDR2Z7pBWScrJQqCMkbpBPXznCgKXWKtwPPcKPCWD/S/Wild%20West%20Cowboy%20Portrait%20Photography%20_DSF9980-Edit-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-dqdZcnX/A",
+
     "keywords": [
       "American frontier",
       "frontier life",
@@ -1161,17 +1252,23 @@ export const galleryData = [
       "western painterly photography",
       "western wall art for collectors"
     ],
+
     "story": "They don't say much when they meet.\nSome things don't need checking anymore.\n\nTime has changed the details-faces, weight, the way they stand-\nbut not the understanding.\nWhatever pulled them apart never managed to loosen that.\n\nThey stay where they are for a moment longer than necessary.\nNot celebrating.\nJust acknowledging that some bonds survive distance, years,\nand the kind of trouble that doesn't leave receipts.",
-    "notes": "This image draws its strength from restraint, aligning with the pictorialist tradition where atmosphere and implication outweigh explicit narrative. The softened tonal palette and controlled composition allow the relationship between the figures to emerge slowly, inviting sustained viewing rather than immediate interpretation.\n\nThe proximity of the two figures establishes a quiet equilibrium-neither dominant, neither diminished. Their shared presence suggests history without recounting it, positioning the work within a Western lineage that values endurance, loyalty, and the psychological weight of time over s",
+    "notes": "Two figures, one gesture: the hand on the other's shoulder is the bridge the composition hangs from, between fringed buckskin and feather at left and the red shirt at right, cartridge belts rhyming, rifles in opposing diagonals. Both gazes go past the camera in the same direction — the double portrait's oldest trick, from Holbein to Rembrandt: the relationship is the subject. The Western ancestor is the 1901 Fort Worth photograph of Butch and Sundance, outlaws dressed as bankers. Heim reverses it: working clothes, no performance. They posed for the camera that would hunt them. These two have already survived whatever did.",
     "rating": 4,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 22,
+
     "themes": {
       "side-by-side-western-cowboy-portraits-color": 0
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-HHxxcsM",
@@ -1400,8 +1497,8 @@ export const galleryData = [
   {
     "id": "i-3ppJNtd",
     "title": "Old Guard",
-    "description": "An older frontier cowboy sits quietly with cane in hand, his weathered face and steady posture illuminated by dramatic low light that emphasizes age, character, and authority. The portrait keeps its strength in atmosphere and restraint, allowing the cowboy figure to stay unresolved and alive.\n\n© Wayne Heim",
-    "alt": "Older Western cowboy seated with cane and hat in a dramatic portrait.",
+    "description": "Some men aren't merely remembered. They endure. In this painterly Western portrait, an aging lawman in spectacles, tweed vest, and star badge sits in dramatic low light, rifle upright beside him, an unseen hand resting on his shoulder. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Aging lawman with white mustache and spectacles seated in dark light, orange-gloved hands in his lap, rifle upright beside him, another person's hand on his shoulder.",
     "src": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-3ppJNtd/1/NPgsjRcSbLZGSGGqN89Pv6KmTwnJ7FNrhwZMJwPkp/XL/Painterly%20Cowboy%20Portrait%20Photography%20_DSF6724-Edit-2-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-3ppJNtd/1/NPgsjRcSbLZGSGGqN89Pv6KmTwnJ7FNrhwZMJwPkp/XL/Painterly%20Cowboy%20Portrait%20Photography%20_DSF6724-Edit-2-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-3ppJNtd/1/NPgsjRcSbLZGSGGqN89Pv6KmTwnJ7FNrhwZMJwPkp/XL/Painterly%20Cowboy%20Portrait%20Photography%20_DSF6724-Edit-2-Edit-XL.jpg",
@@ -1409,6 +1506,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-3ppJNtd/1/MJjshFCJjqNZRxCS8zdcj4qG8HJvsMPvxhwKMJRhT/S/Painterly%20Cowboy%20Portrait%20Photography%20_DSF6724-Edit-2-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-3ppJNtd/A",
+
     "keywords": [
       "Cowboy Art",
       "Cowboy Artwork",
@@ -1445,23 +1543,29 @@ export const galleryData = [
       "Wild West Portrait Photography",
       "Wild West Themed Photography"
     ],
+
     "story": "Every crease carries a memory, every glance a warning, every silence a story you'll never quite earn.\n\nThis isn't just the old guard. This is the line between then and now- a reminder that some men aren't merely remembered.\nThey endure.",
-    "notes": "The chiaroscuro recalls the pictorialist tradition, yet the directness of the gaze roots it in photographic truth. Like Remington's archetypal frontiersmen or Wyeth's weathered figures, the subject here stands as more than a likeness-he becomes emblematic. A reminder that the West was not just motion and mythic landscapes, but also endurance, wisdom, and presence hard-earned.\n\nFor collectors, this work underscores why painterly photography belongs in the canon of fine art: it captures character with the weight of history, and history with the intimacy of a living presence.",
+    "notes": "Seated, three-quarter, emerging from near-black: the pose is Whistler's arrangement portrait, authority stated in tonal restraint rather than props, the orange gloves and star badge the only warm accents. The masterstroke is at the frame's edge — a hand resting on his shoulder, its owner cropped out entirely, so succession enters the picture without a second face. Remington's frontiersmen stand alone against the landscape. Heim seats his in the dark with the next generation's hand already on him. The old guard is not being replaced. He is being relieved, and the difference is the picture.",
     "rating": 3,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 28,
+
     "themes": {
       "the-old-guard-western-cowboy-portraits-color": 7
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-XR9PZT5",
     "title": "Late for Dinner",
-    "description": "Interior portrait of a woman standing near a table, turned toward soft window light that falls across her face and clothing.\n\n© Wayne Heim",
-    "alt": "Woman in period dress standing by a table, looking toward window light in a softly lit Western interior portrait.",
+    "description": "She keeps the stove warm longer than she should. In this painterly Western portrait, a frontier woman in a checkered vest and cameo brooch stands by a table in raking window light, gaze fixed beyond the frame. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Frontier woman in a checkered vest, white blouse, and cameo brooch standing by a table in dark interior light, gazing out of frame.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-XR9PZT5/5/MTzXGNntMzJrHjbwB3RCmvqVDfg2hDXm3TX8KH238/XL/Western%20themed%20Portrait%20Photography%20Edit%20_HF20096-Edit-2-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-XR9PZT5/5/MTzXGNntMzJrHjbwB3RCmvqVDfg2hDXm3TX8KH238/XL/Western%20themed%20Portrait%20Photography%20Edit%20_HF20096-Edit-2-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-XR9PZT5/5/MTzXGNntMzJrHjbwB3RCmvqVDfg2hDXm3TX8KH238/XL/Western%20themed%20Portrait%20Photography%20Edit%20_HF20096-Edit-2-Edit-XL.jpg",
@@ -1469,6 +1573,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-XR9PZT5/5/KvKnMn9qg2Gzxb3484TPvCkqjtpFpnC963VfXmw52/S/Western%20themed%20Portrait%20Photography%20Edit%20_HF20096-Edit-2-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-XR9PZT5/A",
+
     "keywords": [
       "American frontier",
       "frontier life",
@@ -1490,19 +1595,25 @@ export const galleryData = [
       "western portrait art",
       "western themed portrait photography"
     ],
+
     "story": "She keeps the stove warm longer than she should.  \nNot out of hope-out of habit.\n\nThe light fades, then settles.  \nEverything that matters has already been prepared.\n\nIf they're late, it won't be for lack of waiting.",
-    "notes": "There is a quiet discipline to the way this figure holds space, where attention is directed not outward but toward something just beyond the frame. Light becomes the organizing force, shaping both form and mood while revealing subtle shifts in expression and texture. The piece draws from a lineage that values interiority over action, allowing presence and implication to carry the work. It invites a slower reading, where meaning gathers through stillness rather than declaration.",
+    "notes": "The checkered vest is the formal engine: a strict grid of pattern set against the soft bloom of the sleeve and the cameo at her throat, all of it pulled out of a brown-black interior by one raking light. Her gaze goes left, out of the frame, toward whoever is late, and the table edge cuts the lower corner like a held breath. Vilhelm Hammershøi built a career on women in quiet rooms, backs turned, meaning withheld; Heim turns her three-quarter toward us and withholds the other person instead. Hammershøi's rooms are empty. This one is waiting to be filled, and the waiting is wearing its best vest.",
     "rating": 5,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 29,
+
     "themes": {
       "women-of-the-west": 25,
       "frontier-women": 7,
       "the-long-watch-western-cowboy-portraits-color": 11
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-bFwNMZK",
@@ -1552,8 +1663,8 @@ export const galleryData = [
   {
     "id": "i-5BtMrfM",
     "title": "Running Out of Time",
-    "description": "A weathered frontier man sits along a rough wooden porch rail, his arm extended as he looks off into the fading afternoon light. The figure is framed as part of the working edge of the West, where survival, distance, and silence become the subject. Rendered through painterly Western photography, it reads as narrative Western art rooted in frontier life and fine art Western photography.\n\n© Wayne Heim",
-    "alt": "Weathered frontier man seated on a rustic porch rail, gazing outward in quiet reflection.",
+    "description": "What's left is measured in light on the porch rail. In this painterly Western portrait, a gray-bearded frontier man in a white shirt and dark vest leans along a wooden rail, hat held in his hand, gazing into fading afternoon light. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Gray-bearded frontier man in a white shirt and dark vest leaning on a porch rail, holding his black hat in the foreground, gazing into the distance.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-5BtMrfM/17/KGSH4WNcr2hcp7CgwTW84gzx6MgvLQTSFSDMLgCWV/XL/Old%20West%20themed%20photo%20_HF29137-Edit-2-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-5BtMrfM/17/KGSH4WNcr2hcp7CgwTW84gzx6MgvLQTSFSDMLgCWV/XL/Old%20West%20themed%20photo%20_HF29137-Edit-2-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-5BtMrfM/17/LQt9LW686cbFK4gT5ZDKK9GqFxq5WzLq4DJ93SpKN/L/Old%20West%20themed%20photo%20_HF29137-Edit-2-Edit-L.jpg",
@@ -1561,6 +1672,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-5BtMrfM/17/LdBsf3Jsbdd8vfLJHBHsdT9PKcfKPQp7bfdqVcvnT/S/Old%20West%20themed%20photo%20_HF29137-Edit-2-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-5BtMrfM/A",
+
     "keywords": [
       "cowboy art",
       "cowboy portrait",
@@ -1577,24 +1689,30 @@ export const galleryData = [
       "authentic frontier art prints",
       "western fine art prints"
     ],
+
     "story": "He counts things differently now.\nNot cards. Not money. Not favors owed.\n\nWhat's left is measured in light on the porch rail,\nin how long the afternoon holds before it slips away.\n\nSome losses don't come all at once.\nThey just stop waiting for you.",
-    "notes": "This piece leans into the Western tradition of consequence rather than confrontation. The subject is framed in a moment of pause, where age and experience replace action as narrative force. The muted palette and controlled lighting echo painterly realism, allowing time itself to become the central character. It is a contemplative piece-one that rewards close viewing and resonates through what is suggested rather than shown.",
+    "notes": "The hat is held in the foreground as a black, out-of-focus mass — a vanitas object, the thing he will not need much longer, set between the viewer and the man. Against it, the white sleeve stretches the full width of the frame along the porch rail, one long horizontal of light, while the log wall stacks its own horizontals behind him. Eakins painted old men with that same unsentimental attention to what a body can no longer do. The non-traditional choice is baring the head: the cowboy's defining silhouette, taken off and held like an offering. Every other portrait in this gallery wears the hat. This one is handing it back.",
     "rating": 4,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 31,
+
     "themes": {
       "the-old-guard-western-cowboy-portraits-color": 9,
       "the-long-watch-western-cowboy-portraits-color": 12
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-8VPQmkW",
     "title": "Anticipation",
-    "description": "A woman stands beside a bright window holding a small cup, her gaze turned outward as soft daylight fills the room.\n\n© Wayne Heim",
-    "alt": "Frontier woman standing at a window holding a cup in soft morning light in this painterly Western fine art photograph.",
+    "description": "Then a sound breaks through — children laughing in the dust. In this painterly Western portrait, a frontier woman in a pleated white blouse stands at a bright window, cup in hand, palm raised to the light as she listens. Contemporary Western art in Wayne Heim's One-Image Movie tradition — a real photograph, painterly handling, narrative intent. © Wayne Heim",
+    "alt": "Frontier woman in a pleated white blouse with a cameo brooch standing at a bright window, holding a cup, one hand raised to the light.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-8VPQmkW/4/MgrpKLNCNcfZQTz2V2hwhQVPvZvgwJG6JBWgQ7bVX/XL/Vintage%20Themed%20Western%20Portrait%20Photography%20_HF29529-Edit-2-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-8VPQmkW/4/MgrpKLNCNcfZQTz2V2hwhQVPvZvgwJG6JBWgQ7bVX/XL/Vintage%20Themed%20Western%20Portrait%20Photography%20_HF29529-Edit-2-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-8VPQmkW/4/MgrpKLNCNcfZQTz2V2hwhQVPvZvgwJG6JBWgQ7bVX/XL/Vintage%20Themed%20Western%20Portrait%20Photography%20_HF29529-Edit-2-XL.jpg",
@@ -1602,6 +1720,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/Pennsylvania/Old-Bedford-Historical-Village/OBV-Wild-West-Weekend-2024/i-8VPQmkW/4/KvWjzmxx6g7dkNbzNR46xRkVMNL5hz6WdHpTwnNKq/S/Vintage%20Themed%20Western%20Portrait%20Photography%20_HF29529-Edit-2-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color/i-8VPQmkW/A",
+
     "keywords": [
       "Cowboy Art",
       "Cowboy Artwork",
@@ -1638,19 +1757,25 @@ export const galleryData = [
       "Wild West Portrait Photography",
       "Wild West Themed Photography"
     ],
+
     "story": "Another day in an endless string of days, each one folding into the next like worn linens-quiet, steady, solitary. She moves through her morning ritual with the practiced grace of someone who's learned to carry silence like a second skin.\n\nThen, a sound breaks through. Laughter. Children outside-giggling, hollering, chasing each other in the dust as if sorrow and worry were stories for another time. She pauses at the window, hand resting lightly on the glass, eyes searching the light. A flicker of memory tugs at her chest.\n\nAll giggles and dust, chasing each other like sorrow and worry ain't even real. 'Oh, to be young and free again. God keep them, and guard that innocence a while longer.'",
-    "notes": "This portrait carries the quiet gravity of waiting - not with idle patience, but with purpose. Her stance, framed by the soft glow of the frontier morning, is firm yet elegant. She is not simply looking out - she is holding the line.\n\nThe crisp pleats of her blouse echo the window frame's sharp geometry, each fold a reminder of structure, order, and the burdens of those who stayed behind. Light brushes her profile with restraint, illuminating not just her features, but the tension between vulnerability and strength. Pride. Duty. A trace of worry she won't speak aloud.",
+    "notes": "White on white: pleated blouse, pale wall, blown window light, the whole portrait held in a narrow band of cream tones that Whistler called a symphony — his White Girl proved a picture could be built from near-monochrome and still hold a wall. Heim's version earns it with one gesture, the raised hand dissolving into the light at the glass, while the other keeps its grip on the cup and the day's routine. The non-traditional choice is sound: the children she is listening to are never shown. Whistler painted a woman in white and called it music. Heim paints one and lets you hear the yard outside.",
     "rating": 4,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color"
     ],
+
     "visibility": "show",
     "sortOrder": 32,
+
     "themes": {
       "women-of-the-west": 38,
       "frontier-women": 8,
       "the-long-watch-western-cowboy-portraits-color": 13
-    }
+    },
+
+    contentSource: "human"
   },
   {
     "id": "i-Cz82g6x",

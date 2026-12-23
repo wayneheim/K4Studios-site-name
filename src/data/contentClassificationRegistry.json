@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "1.0",
-    "lastUpdated": "2026-12-20T04:22:08.362Z"
+    "lastUpdated": "2026-12-23T02:04:06.687Z"
   },
   "images": {
     "i-FrDFN7V:/src/data/Galleries/Painterly-Fine-Art-Photography/Transportation/Trains-Black-White.mjs": {
@@ -14647,6 +14647,18 @@
     "i-ckkf2x2:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": {
       "classification": "scout",
       "updatedAt": "2026-12-20T04:22:08.362Z"
+    },
+    "i-Vhv8w9H:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": {
+      "classification": "oim",
+      "updatedAt": "2026-12-23T00:15:50.608Z"
+    },
+    "i-5j2Knmb:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": {
+      "classification": "oim",
+      "updatedAt": "2026-12-23T01:31:23.405Z"
+    },
+    "i-dzbLJ9N:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": {
+      "classification": "oim",
+      "updatedAt": "2026-12-23T02:04:06.687Z"
     }
   }
 }

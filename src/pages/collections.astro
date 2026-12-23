@@ -117,6 +117,9 @@ const clusters: ClusterShell[] = relatedCollectionsClusterOrder.map((clusterId) 
       href: slug,
       label: pageByPath[slug]?.label || fallbackLabel(slug),
     }));
+  if (clusterId === "C" && !pages.some((page) => page.href === "/Western-Photography-Prints")) {
+    pages.push({ href: "/Western-Photography-Prints", label: "Western Photography Prints" });
+  }
 
   return {
     id: clusterId,

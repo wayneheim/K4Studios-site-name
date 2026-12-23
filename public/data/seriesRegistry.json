@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "2.0",
-    "lastUpdated": "2026-12-19T22:06:38.975Z",
+    "lastUpdated": "2026-12-23T05:37:17.227Z",
     "editionDataMigrated": "2025-12-27T01:58:37.244Z",
     "lastSyncFrom": "Engrained-Series.mjs",
     "oneImageMovieMarkedAt": "2026-06-05T16:24:54.142Z"
@@ -4691,7 +4691,26 @@
     "i-BzksKgR:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-PL6cNRe",
     "i-DmX6WnR:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-dDwuhFB",
     "i-6NQ6hQZ:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-wuwwYLw",
-    "i-6NQ6hQZ:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs": "s-wuwwYLw"
+    "i-6NQ6hQZ:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs": "s-wuwwYLw",
+    "i-Lbd9fRD:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-YsfYhmW",
+    "i-8MWD9Zk:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-Nzs8dG8",
+    "i-rBM8m3p:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-zvyTBJt",
+    "i-nftNHC6:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-D8n7hK3",
+    "i-VmbmHdH:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-9DnwfCt",
+    "i-bFKhSX6:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-NWVVpm2",
+    "i-gJ9dPt9:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-N28zx5E",
+    "i-5gjnxXr:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-ETELeht",
+    "i-ckkf2x2:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-JKx2tPY",
+    "i-qCwtSpd:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-yCUJSxP",
+    "i-ckkf2x2:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-JKx2tPY",
+    "i-Dw9TGRH:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-kRQQQvT",
+    "i-gLWcq2c:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-N6v8CzT",
+    "i-5b4rs3N:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-WnerKYt",
+    "i-Vhv8w9H:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-bgWVxjE",
+    "i-5j2Knmb:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-CUQuLkb",
+    "i-gdmkLfh:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-5BhpXJd",
+    "i-7hD9CCh:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-UrYrJba",
+    "i-dzbLJ9N:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-CkAGgeJ"
   },
   "series": {
     "s-BB65wHk": {
@@ -26409,7 +26428,7 @@
         "foundation",
         "chronicle"
       ],
-      "title": "Western Canon In Fine Art",
+      "title": "Weathered",
       "src": "/img/i-T6bD4w7/l.jpg",
       "occurrences": [
         {
@@ -40592,7 +40611,6 @@
       "tiers": [
         "sketch",
         "chronicle",
-        "legend",
         "foundation"
       ],
       "title": "At the Water's Edge",
@@ -40603,9 +40621,15 @@
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
           "title": "At the Water's Edge",
           "src": "/img/i-7hD9CCh/l.jpg"
+        },
+        {
+          "imageId": "i-7hD9CCh",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+          "title": "At the Water's Edge",
+          "src": "/img/i-7hD9CCh/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {
         "legend": []
       },
@@ -40758,10 +40782,8 @@
     "s-CUQuLkb": {
       "primaryImageId": "i-5j2Knmb",
       "tiers": [
-        "sketch",
         "legend",
-        "chronicle",
-        "foundation"
+        "chronicle"
       ],
       "title": "Eye of the Hunt",
       "src": "/img/i-5j2Knmb/l.jpg",
@@ -40771,9 +40793,15 @@
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
           "title": "Eye of the Hunt",
           "src": "/img/i-5j2Knmb/l.jpg"
+        },
+        {
+          "imageId": "i-5j2Knmb",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+          "title": "Eye of the Hunt",
+          "src": "/img/i-5j2Knmb/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {
         "legend": []
       },
@@ -69633,10 +69661,9 @@
     "s-bgWVxjE": {
       "primaryImageId": "i-Vhv8w9H",
       "tiers": [
-        "sketch",
         "chronicle"
       ],
-      "title": "Of One Mind and Body",
+      "title": "Of One Mind",
       "src": "/img/i-Vhv8w9H/l.jpg",
       "occurrences": [
         {
@@ -69644,9 +69671,15 @@
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
           "title": "Of One Mind and Body",
           "src": "/img/i-Vhv8w9H/l.jpg"
+        },
+        {
+          "imageId": "i-Vhv8w9H",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+          "title": "Of One Mind",
+          "src": "/img/i-Vhv8w9H/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {
         "chronicle": [
           "20\" x 24\""
@@ -97166,7 +97199,7 @@
         "foundation",
         "chronicle"
       ],
-      "title": "The Red Flag",
+      "title": "Come and See",
       "src": "/img/i-WkSzw97/l.jpg",
       "occurrences": [
         {
@@ -97178,7 +97211,7 @@
         {
           "imageId": "i-WkSzw97",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
-          "title": "The Red Flag",
+          "title": "Come and See",
           "src": "/img/i-WkSzw97/l.jpg"
         }
       ],
@@ -97352,7 +97385,7 @@
         "foundation",
         "chronicle"
       ],
-      "title": "",
+      "title": "Show me the way.",
       "src": "/img/i-VmbmHdH/l.jpg",
       "occurrences": [
         {
@@ -97360,9 +97393,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-Expedition.mjs",
           "title": "",
           "src": "/img/i-VmbmHdH/l.jpg"
+        },
+        {
+          "imageId": "i-VmbmHdH",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "Show me the way.",
+          "src": "/img/i-VmbmHdH/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-01T19:44:58.918Z",
@@ -98336,7 +98375,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "She Turns",
+      "title": "Did You Call Me?",
       "src": "/img/i-pPwW7Tm/l.jpg",
       "occurrences": [
         {
@@ -98348,7 +98387,7 @@
         {
           "imageId": "i-pPwW7Tm",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "She Turns",
+          "title": "Did You Call Me?",
           "src": "/img/i-pPwW7Tm/l.jpg"
         }
       ],
@@ -98363,7 +98402,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "Both Hands Spoken For",
       "src": "/img/i-Lbd9fRD/l.jpg",
       "occurrences": [
         {
@@ -98371,9 +98410,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-Expedition.mjs",
           "title": "",
           "src": "/img/i-Lbd9fRD/l.jpg"
+        },
+        {
+          "imageId": "i-Lbd9fRD",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "Both Hands Spoken For",
+          "src": "/img/i-Lbd9fRD/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-01T21:37:18.915Z"
@@ -98564,7 +98609,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Two Generations",
+      "title": "What He Taught Me",
       "src": "/img/i-ckkf2x2/l.jpg",
       "occurrences": [
         {
@@ -98576,11 +98621,23 @@
         {
           "imageId": "i-ckkf2x2",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
-          "title": "Two Generations",
+          "title": "What He Taught Me",
+          "src": "/img/i-ckkf2x2/l.jpg"
+        },
+        {
+          "imageId": "i-ckkf2x2",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "What He Taught Me",
+          "src": "/img/i-ckkf2x2/l.jpg"
+        },
+        {
+          "imageId": "i-ckkf2x2",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+          "title": "What He Taught Me",
           "src": "/img/i-ckkf2x2/l.jpg"
         }
       ],
-      "linkedCount": 2,
+      "linkedCount": 4,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-01T21:42:26.543Z"
@@ -98988,7 +99045,8 @@
       "primaryImageId": "i-gdmkLfh",
       "tiers": [
         "sketch",
-        "foundation"
+        "foundation",
+        "chronicle"
       ],
       "title": "Standing Guard",
       "src": "/img/i-gdmkLfh/l.jpg",
@@ -99004,12 +99062,50 @@
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
           "title": "Standing Guard",
           "src": "/img/i-gdmkLfh/l.jpg"
+        },
+        {
+          "imageId": "i-gdmkLfh",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+          "title": "Standing Guard",
+          "src": "/img/i-gdmkLfh/l.jpg"
         }
       ],
-      "linkedCount": 2,
+      "linkedCount": 3,
       "excludeSizes": {},
       "yearCreated": "2026",
-      "createdAt": "2026-12-01T21:56:43.412Z"
+      "createdAt": "2026-12-01T21:56:43.412Z",
+      "editionData": {
+        "chronicle": {
+          "soldBySize": {},
+          "printedBySize": {},
+          "artistProofsBySize": {
+            "11\" x 17\"": {
+              "printed": 0,
+              "sold": 0,
+              "availableForSale": false,
+              "price": null,
+              "reserved": 1,
+              "designation": "AP"
+            },
+            "16\" x 20\"": {
+              "printed": 0,
+              "sold": 0,
+              "availableForSale": false,
+              "price": null,
+              "reserved": 1,
+              "designation": "AP"
+            },
+            "20\" x 24\"": {
+              "printed": 0,
+              "sold": 0,
+              "availableForSale": false,
+              "price": null,
+              "reserved": 1,
+              "designation": "AP"
+            }
+          }
+        }
+      }
     },
     "s-vPKMDh4": {
       "primaryImageId": "i-qbqVg6X",
@@ -99200,7 +99296,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Against the Tree",
+      "title": "Practicing Patience",
       "src": "/img/i-nftNHC6/l.jpg",
       "occurrences": [
         {
@@ -99212,11 +99308,17 @@
         {
           "imageId": "i-nftNHC6",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "Against the Tree",
+          "title": "Practicing Patience",
+          "src": "/img/i-nftNHC6/l.jpg"
+        },
+        {
+          "imageId": "i-nftNHC6",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "Practicing Patience",
           "src": "/img/i-nftNHC6/l.jpg"
         }
       ],
-      "linkedCount": 2,
+      "linkedCount": 3,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-01T22:04:09.376Z"
@@ -99435,7 +99537,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "The Whole Outfit, Waiting",
       "src": "/img/i-gJ9dPt9/l.jpg",
       "occurrences": [
         {
@@ -99443,9 +99545,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-Expedition.mjs",
           "title": "",
           "src": "/img/i-gJ9dPt9/l.jpg"
+        },
+        {
+          "imageId": "i-gJ9dPt9",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "The Whole Outfit, Waiting",
+          "src": "/img/i-gJ9dPt9/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-01T22:11:16.067Z"
@@ -100161,7 +100269,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Under the Brim",
+      "title": "Line of Sight",
       "src": "/img/i-NGJtWC2/l.jpg",
       "occurrences": [
         {
@@ -100173,7 +100281,7 @@
         {
           "imageId": "i-NGJtWC2",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "Under the Brim",
+          "title": "Line of Sight",
           "src": "/img/i-NGJtWC2/l.jpg"
         }
       ],
@@ -100236,7 +100344,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Grey Beard",
+      "title": "Last Defence",
       "src": "/img/i-HBFJHND/l.jpg",
       "occurrences": [
         {
@@ -100248,7 +100356,7 @@
         {
           "imageId": "i-HBFJHND",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "The Grey Beard",
+          "title": "Last Defence",
           "src": "/img/i-HBFJHND/l.jpg"
         }
       ],
@@ -100401,7 +100509,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "Between Questions",
       "src": "/img/i-Dw9TGRH/l.jpg",
       "occurrences": [
         {
@@ -100409,9 +100517,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "/img/i-Dw9TGRH/l.jpg"
+        },
+        {
+          "imageId": "i-Dw9TGRH",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "Between Questions",
+          "src": "/img/i-Dw9TGRH/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-01T23:29:17.173Z"
@@ -100488,11 +100602,9 @@
     "s-RF7rJrs": {
       "primaryImageId": "i-TPbKRCS",
       "tiers": [
-        "sketch",
-        "foundation",
         "chronicle"
       ],
-      "title": "The Tree Holds the Sky",
+      "title": "Still More Evening Conversation",
       "src": "/img/i-TPbKRCS/l.jpg",
       "occurrences": [
         {
@@ -100504,12 +100616,17 @@
         {
           "imageId": "i-TPbKRCS",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "The Tree Holds the Sky",
+          "title": "Still More Evening Conversation",
           "src": "/img/i-TPbKRCS/l.jpg"
         }
       ],
       "linkedCount": 2,
-      "excludeSizes": {},
+      "excludeSizes": {
+        "chronicle": [
+          "16\" x 20\"",
+          "20\" x 24\""
+        ]
+      },
       "yearCreated": "2026",
       "createdAt": "2026-12-01T23:33:09.574Z",
       "editionData": {
@@ -100578,7 +100695,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Aim Comes at You",
+      "title": "Your Move",
       "src": "/img/i-5csGp2n/l.jpg",
       "occurrences": [
         {
@@ -100590,7 +100707,7 @@
         {
           "imageId": "i-5csGp2n",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "The Aim Comes at You",
+          "title": "Your Move",
           "src": "/img/i-5csGp2n/l.jpg"
         }
       ],
@@ -100632,7 +100749,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Rusty-Red Dress",
+      "title": "Not Yet",
       "src": "/img/i-mvWmnkT/l.jpg",
       "occurrences": [
         {
@@ -100644,7 +100761,7 @@
         {
           "imageId": "i-mvWmnkT",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Rusty-Red Dress",
+          "title": "Not Yet",
           "src": "/img/i-mvWmnkT/l.jpg"
         }
       ],
@@ -100986,7 +101103,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Cloak on the Hill",
+      "title": "Listening Weather",
       "src": "/img/i-5SK7RDF/l.jpg",
       "occurrences": [
         {
@@ -100998,7 +101115,7 @@
         {
           "imageId": "i-5SK7RDF",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Cloak on the Hill",
+          "title": "Listening Weather",
           "src": "/img/i-5SK7RDF/l.jpg"
         }
       ],
@@ -101682,7 +101799,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Man with the Camera",
+      "title": "Ambiguous Intersection",
       "src": "/img/i-8Rhbq5s/l.jpg",
       "occurrences": [
         {
@@ -101694,7 +101811,7 @@
         {
           "imageId": "i-8Rhbq5s",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "The Man with the Camera",
+          "title": "Ambiguous Intersection",
           "src": "/img/i-8Rhbq5s/l.jpg"
         }
       ],
@@ -101928,7 +102045,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Stretch",
+      "title": "Before the Day Gets a Vote",
       "src": "/img/i-b3wKqDw/l.jpg",
       "occurrences": [
         {
@@ -101940,7 +102057,7 @@
         {
           "imageId": "i-b3wKqDw",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "The Stretch",
+          "title": "Before the Day Gets a Vote",
           "src": "/img/i-b3wKqDw/l.jpg"
         }
       ],
@@ -102851,7 +102968,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Reach at Sunset",
+      "title": "Home At Last",
       "src": "/img/i-8nNTpWp/l.jpg",
       "occurrences": [
         {
@@ -102863,7 +102980,7 @@
         {
           "imageId": "i-8nNTpWp",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "The Reach at Sunset",
+          "title": "Home At Last",
           "src": "/img/i-8nNTpWp/l.jpg"
         }
       ],
@@ -102974,7 +103091,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "In No Hurry to Arrive",
       "src": "/img/i-gLWcq2c/l.jpg",
       "occurrences": [
         {
@@ -102982,9 +103099,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "/img/i-gLWcq2c/l.jpg"
+        },
+        {
+          "imageId": "i-gLWcq2c",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "In No Hurry to Arrive",
+          "src": "/img/i-gLWcq2c/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T00:26:45.490Z"
@@ -103808,7 +103931,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Walking Stick",
+      "title": "One Pace",
       "src": "/img/i-RPrQXKL/l.jpg",
       "occurrences": [
         {
@@ -103820,7 +103943,7 @@
         {
           "imageId": "i-RPrQXKL",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Walking Stick",
+          "title": "One Pace",
           "src": "/img/i-RPrQXKL/l.jpg"
         }
       ],
@@ -104141,7 +104264,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Trust and Discovery",
+      "title": "Arrival and Expectations",
       "src": "/img/i-dzbLJ9N/l.jpg",
       "occurrences": [
         {
@@ -104155,9 +104278,15 @@
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
           "title": "Trust and Discovery",
           "src": "/img/i-dzbLJ9N/l.jpg"
+        },
+        {
+          "imageId": "i-dzbLJ9N",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+          "title": "Arrival and Expectations",
+          "src": "/img/i-dzbLJ9N/l.jpg"
         }
       ],
-      "linkedCount": 2,
+      "linkedCount": 3,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T00:58:38.174Z"
@@ -104398,7 +104527,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "On the Brown Horse",
+      "title": "Loose Reins",
       "src": "/img/i-Np88MRH/l.jpg",
       "occurrences": [
         {
@@ -104410,7 +104539,7 @@
         {
           "imageId": "i-Np88MRH",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "On the Brown Horse",
+          "title": "Loose Reins",
           "src": "/img/i-Np88MRH/l.jpg"
         }
       ],
@@ -104494,7 +104623,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "No Turning Back",
       "src": "/img/i-qCwtSpd/l.jpg",
       "occurrences": [
         {
@@ -104502,9 +104631,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "/img/i-qCwtSpd/l.jpg"
+        },
+        {
+          "imageId": "i-qCwtSpd",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "No Turning Back",
+          "src": "/img/i-qCwtSpd/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T01:09:22.517Z"
@@ -104542,7 +104677,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Red Train Car",
+      "title": "First Look",
       "src": "/img/i-TPNKMMJ/l.jpg",
       "occurrences": [
         {
@@ -104554,7 +104689,7 @@
         {
           "imageId": "i-TPNKMMJ",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Red Train Car",
+          "title": "First Look",
           "src": "/img/i-TPNKMMJ/l.jpg"
         }
       ],
@@ -104659,7 +104794,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Slung Across His Shoulders",
+      "title": "Blaze of Glory",
       "src": "/img/i-ZpMZkMC/l.jpg",
       "occurrences": [
         {
@@ -104671,7 +104806,7 @@
         {
           "imageId": "i-ZpMZkMC",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "Slung Across His Shoulders",
+          "title": "Blaze of Glory",
           "src": "/img/i-ZpMZkMC/l.jpg"
         }
       ],
@@ -104686,7 +104821,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "Trust, but Verify",
       "src": "/img/i-rBM8m3p/l.jpg",
       "occurrences": [
         {
@@ -104694,9 +104829,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "/img/i-rBM8m3p/l.jpg"
+        },
+        {
+          "imageId": "i-rBM8m3p",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "Trust, but Verify",
+          "src": "/img/i-rBM8m3p/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T01:16:08.564Z"
@@ -104881,10 +105022,9 @@
     "s-ETELeht": {
       "primaryImageId": "i-5gjnxXr",
       "tiers": [
-        "sketch",
-        "foundation"
+        "chronicle"
       ],
-      "title": "",
+      "title": "Evening Conversation, Once More",
       "src": "/img/i-5gjnxXr/l.jpg",
       "occurrences": [
         {
@@ -104892,12 +105032,39 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "/img/i-5gjnxXr/l.jpg"
+        },
+        {
+          "imageId": "i-5gjnxXr",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "Evening Conversation, Once More",
+          "src": "/img/i-5gjnxXr/l.jpg"
         }
       ],
-      "linkedCount": 1,
-      "excludeSizes": {},
+      "linkedCount": 2,
+      "excludeSizes": {
+        "chronicle": [
+          "16\" x 20\"",
+          "20\" x 24\""
+        ]
+      },
       "yearCreated": "2026",
-      "createdAt": "2026-12-02T01:21:18.693Z"
+      "createdAt": "2026-12-02T01:21:18.693Z",
+      "editionData": {
+        "chronicle": {
+          "soldBySize": {},
+          "printedBySize": {},
+          "artistProofsBySize": {
+            "11\" x 17\"": {
+              "printed": 0,
+              "sold": 0,
+              "availableForSale": false,
+              "price": null,
+              "reserved": 1,
+              "designation": "AP"
+            }
+          }
+        }
+      }
     },
     "s-WawYcUf": {
       "primaryImageId": "i-R6gkCKR",
@@ -105152,7 +105319,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "Fell Out of the Sky",
       "src": "/img/i-8MWD9Zk/l.jpg",
       "occurrences": [
         {
@@ -105160,9 +105327,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "/img/i-8MWD9Zk/l.jpg"
+        },
+        {
+          "imageId": "i-8MWD9Zk",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "Fell Out of the Sky",
+          "src": "/img/i-8MWD9Zk/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "createdAt": "2026-12-02T01:33:37.008Z",
       "yearCreated": "2026"
     },
@@ -105531,7 +105704,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "What the Fire Is For",
       "src": "/img/i-bFKhSX6/l.jpg",
       "occurrences": [
         {
@@ -105539,9 +105712,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "/img/i-bFKhSX6/l.jpg"
+        },
+        {
+          "imageId": "i-bFKhSX6",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "What the Fire Is For",
+          "src": "/img/i-bFKhSX6/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T02:16:43.045Z"
@@ -105579,7 +105758,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Eyes Closed",
+      "title": "Safe Enough",
       "src": "/img/i-JJHwJmS/l.jpg",
       "occurrences": [
         {
@@ -105591,7 +105770,7 @@
         {
           "imageId": "i-JJHwJmS",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "Eyes Closed",
+          "title": "Safe Enough",
           "src": "/img/i-JJHwJmS/l.jpg"
         }
       ],
@@ -106095,7 +106274,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "",
+      "title": "Steady, Now",
       "src": "/img/i-5b4rs3N/l.jpg",
       "occurrences": [
         {
@@ -106103,9 +106282,15 @@
           "galleryPath": "/src/data/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E.mjs",
           "title": "",
           "src": "/img/i-5b4rs3N/l.jpg"
+        },
+        {
+          "imageId": "i-5b4rs3N",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
+          "title": "Steady, Now",
+          "src": "/img/i-5b4rs3N/l.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T02:31:53.028Z"
@@ -106191,7 +106376,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Pistol Forward",
+      "title": "No Going Back",
       "src": "/img/i-ncB29Zj/l.jpg",
       "occurrences": [
         {
@@ -106203,7 +106388,7 @@
         {
           "imageId": "i-ncB29Zj",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "The Pistol Forward",
+          "title": "No Going Back",
           "src": "/img/i-ncB29Zj/l.jpg"
         }
       ],
@@ -106272,7 +106457,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Gray Water",
+      "title": "Wet Boots, Dry Powder",
       "src": "/img/i-WZ26bSb/l.jpg",
       "occurrences": [
         {
@@ -106284,7 +106469,7 @@
         {
           "imageId": "i-WZ26bSb",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "Gray Water",
+          "title": "Wet Boots, Dry Powder",
           "src": "/img/i-WZ26bSb/l.jpg"
         }
       ],
@@ -106326,7 +106511,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The White Horse Breaks the Water",
+      "title": "Early for the Argument",
       "src": "/img/i-dDtNsQN/l.jpg",
       "occurrences": [
         {
@@ -106338,7 +106523,7 @@
         {
           "imageId": "i-dDtNsQN",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "The White Horse Breaks the Water",
+          "title": "Early for the Argument",
           "src": "/img/i-dDtNsQN/l.jpg"
         }
       ],
@@ -106380,7 +106565,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Head-On Through the Water",
+      "title": "Double Cross",
       "src": "/img/i-PJKPfXv/l.jpg",
       "occurrences": [
         {
@@ -106392,7 +106577,7 @@
         {
           "imageId": "i-PJKPfXv",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "Head-On Through the Water",
+          "title": "Double Cross",
           "src": "/img/i-PJKPfXv/l.jpg"
         }
       ],
@@ -106407,7 +106592,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Log and the Rifle",
+      "title": "Nobody Assigned Me",
       "src": "/img/i-WHFm8dq/l.jpg",
       "occurrences": [
         {
@@ -106419,7 +106604,7 @@
         {
           "imageId": "i-WHFm8dq",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "The Log and the Rifle",
+          "title": "Nobody Assigned Me",
           "src": "/img/i-WHFm8dq/l.jpg"
         }
       ],
@@ -106572,7 +106757,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Hand at Her Ear",
+      "title": "Strictly Business",
       "src": "/img/i-GMqtxfJ/l.jpg",
       "occurrences": [
         {
@@ -106584,7 +106769,7 @@
         {
           "imageId": "i-GMqtxfJ",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "The Hand at Her Ear",
+          "title": "Strictly Business",
           "src": "/img/i-GMqtxfJ/l.jpg"
         }
       ],
@@ -106620,7 +106805,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Teacup",
+      "title": "Risky Business",
       "src": "/img/i-hzL3WfH/l.jpg",
       "occurrences": [
         {
@@ -106632,7 +106817,7 @@
         {
           "imageId": "i-hzL3WfH",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Teacup",
+          "title": "Risky Business",
           "src": "/img/i-hzL3WfH/l.jpg"
         }
       ],
@@ -106695,7 +106880,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Bowler at the Piano",
+      "title": "One More Song",
       "src": "/img/i-Wz5ChdB/l.jpg",
       "occurrences": [
         {
@@ -106707,7 +106892,7 @@
         {
           "imageId": "i-Wz5ChdB",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
-          "title": "The Bowler at the Piano",
+          "title": "One More Song",
           "src": "/img/i-Wz5ChdB/l.jpg"
         }
       ],
@@ -107875,7 +108060,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Star on His Vest",
+      "title": "Still Wearing It",
       "src": "/img/i-BJSXZm2/l.jpg",
       "occurrences": [
         {
@@ -107887,7 +108072,7 @@
         {
           "imageId": "i-BJSXZm2",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Western-Cowboy-Portraits/Color.mjs",
-          "title": "The Star on His Vest",
+          "title": "Still Wearing It",
           "src": "/img/i-BJSXZm2/l.jpg"
         }
       ],
@@ -108511,7 +108696,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "The Hand on His Shoulder",
+      "title": "Say It Again",
       "src": "/img/i-zhz33Wx/l.jpg",
       "occurrences": [
         {
@@ -108523,7 +108708,7 @@
         {
           "imageId": "i-zhz33Wx",
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Black-White.mjs",
-          "title": "The Hand on His Shoulder",
+          "title": "Say It Again",
           "src": "/img/i-zhz33Wx/l.jpg"
         }
       ],

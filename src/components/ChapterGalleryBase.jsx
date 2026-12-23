@@ -66,6 +66,7 @@ import blogImageMap from "../data/blogImageMap.js";
 import { getChapterDoorwayLink } from "../data/chapterDoorwayLinks.js";
 import { isWesternImagePath, westernImageAttributionText } from "../data/wayneEntity.js";
 import { getImageDimensions } from "../utils/getImageDimensions.js";
+import imageDeliveryReady from "../data/imageDeliveryReady.json";
 import { extractImageId, getSemanticImageUrl } from "../utils/imageProxy.js";
 import { sanitizeRepeatedSeoCopy } from "../utils/repetitiveSeoCopy";
 import { shouldUseNativeCollectionCart, shouldUseNativeMerchantCart } from "../config/commerce.js";
@@ -767,7 +768,6 @@ export default function ChapterGalleryBase({
   const initialGridPendingRef = useRef(false);
   const [isZoomed, setIsZoomed] = useState(false);
   const [showArrowHint, setShowArrowHint] = useState(false);
-  const [matColor, setMatColor] = useState("white");
   const [showMiniMenu, setShowMiniMenu] = useState(false);
   const [showArrows, setShowArrows] = useState(true);
 
@@ -824,7 +824,10 @@ export default function ChapterGalleryBase({
     })),
   };
   const chapterDoorwayLink = getChapterDoorwayLink(currentImageData, basePath);
-  const currentImageDimensions = getImageDimensions(currentImageData) || getValidImageDimensions(currentImageData);
+  const currentImageVariants = imageDeliveryReady.images?.[currentImageId]?.variants;
+  const currentImageDimensions = getImageDimensions(currentImageData)
+    || getValidImageDimensions(currentImageData)
+    || getValidImageDimensions(currentImageVariants?.l);
   const currentDisplayImageUrl = currentImageData
     ? getViewerDisplaySrc(currentImageData, basePath)
     : "";
@@ -949,8 +952,7 @@ export default function ChapterGalleryBase({
 
 
   const isCurrentLandscape = currentImageDimensions?.orientation === "horizontal";
-  const desktopLandscapeFrameMaxWidth = windowWidth >= 1280 ? "615px" : "585px";
-  const desktopLandscapeImageMaxWidth = windowWidth >= 1280 ? "590px" : "560px";
+  const desktopImageColumnMaxWidth = isCurrentLandscape ? "min(660px, 57vw)" : "min(635px, 55vw)";
   const desktopStoryColumnMaxWidth = isCurrentLandscape ? "24rem" : "28rem";
   const desktopStoryColumnFlexBasis = isCurrentLandscape ? "23rem" : "27rem";
 
@@ -1537,10 +1539,10 @@ export default function ChapterGalleryBase({
           <Suspense fallback={null}>
             <ZoomOverlay
               imageData={galleryData[currentIndex]}
+              previewSrc={currentDisplayImageUrl}
+              detailDimensions={currentImageVariants?.xl}
               commerce={currentCommerce}
               collectionLabel={sectionDisplayTitle}
-              matColor={matColor}
-              setMatColor={setMatColor}
               onClose={() => setIsZoomed(false)}
               onOrder={() => {
                 setShowNotes(false);
@@ -1658,7 +1660,7 @@ export default function ChapterGalleryBase({
                     <div className="w-full relative flex items-center justify-center mb-0 chapter-image-container-mobile" style={isMobile ? { maxWidth: '100%', overflowX: 'hidden' } : {}}>
                       {/* Removed absolute-positioned mobile arrows; moved to row near slideshow */}
 
-                      <div className="relative flex flex-row justify-center chapter-image-container-mobile" style={isMobile ? { maxWidth: '100%', overflowX: 'hidden', width: '100%' } : { maxWidth: isCurrentLandscape ? desktopLandscapeFrameMaxWidth : '575px', width: 'fit-content' }}> 
+                      <div className="relative flex flex-row justify-center chapter-image-container-mobile" style={isMobile ? { maxWidth: '100%', overflowX: 'hidden', width: '100%' } : { maxWidth: desktopImageColumnMaxWidth, width: 'fit-content' }}>
                         {/* Image container with absolutely positioned collector notes button outside/right of image edge */}
                         <div
                           className="relative flex justify-center items-center chapter-image-container-mobile image-detail-image-wrap"
@@ -1676,23 +1678,16 @@ export default function ChapterGalleryBase({
                             loading="eager"
                             fetchPriority="high"
                             decoding="async"
-                            style={
-                              (() => {
-                                const isLandscape = currentImageDimensions?.orientation === "horizontal";
-                                
-                                // Keep the image markup hydration-stable; mobile sizing is handled by CSS.
-                                return {
-                                  cursor: "zoom-in",
-                                  maxWidth: isLandscape ? desktopLandscapeImageMaxWidth : "100%",
-                                  width: "auto",
-                                  height: "auto",
-                                  maxHeight: "70vh",
-                                  transition: 'box-shadow .3s ease',
-                                  border: '1px solid rgba(110,110,110,0.28)',
-                                  boxShadow: '0 2px 5px rgba(0,0,0,0.10)'
-                                };
-                              })()
-                            }
+                            style={{
+                              cursor: "zoom-in",
+                              maxWidth: "100%",
+                              width: "auto",
+                              height: "auto",
+                              maxHeight: "75vh",
+                              transition: 'box-shadow .3s ease',
+                              border: '1px solid rgba(110,110,110,0.28)',
+                              boxShadow: '0 2px 5px rgba(0,0,0,0.10)'
+                            }}
                             draggable={false}
                             onDragStart={(e) => e.preventDefault()}
                             onContextMenu={(e) => e.preventDefault()}

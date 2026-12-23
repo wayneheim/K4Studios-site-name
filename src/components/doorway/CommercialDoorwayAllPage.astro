@@ -19,6 +19,7 @@ import { extractImageId, getSemanticImageUrl } from "@/utils/imageProxy.js";
 import { getJumpbarThumbnail } from "@/utils/jumpbarThumbnails.js";
 import { getArtworkAltForImageSource } from "@/utils/imageAltLookup";
 import {
+  formatPrice,
   getFormattedLowestStandardPrintPrice,
   getFormattedLowestSeriesPrintPrice,
   getStandardPrintSeries,
@@ -78,6 +79,7 @@ const {
   dockVariant = "",
   layoutVariant = "",
   relatedCollectionsSlug = "",
+  showArtworkPrices = false,
 } = Astro.props as {
   rawGalleryData: any[];
   entranceData?: any;
@@ -106,6 +108,7 @@ const {
   dockVariant?: string;
   layoutVariant?: string;
   relatedCollectionsSlug?: string;
+  showArtworkPrices?: boolean;
 };
 
 // ✅ Filter out ghosts and hidden (archived) images
@@ -521,6 +524,18 @@ const displayedGridSections = normalizedGridSections.map(section => ({
   ...section,
   displayCatalog: buildEditionCatalog(section.items.slice(0, section.limit), item => getCardSeries(item, section.galleryPath)),
 }));
+const artworkOffers = new Map<string, { series: string; size: string; price: number }>();
+if (showArtworkPrices) {
+  for (const section of displayedGridSections) {
+    for (const { item, cardSeries } of section.displayCatalog.orderedEntries) {
+      const options = cardSeries.flatMap((series: any) => (series.pricing || [])
+        .filter((entry: any) => Number.isFinite(entry.price) && entry.price > 0 && entry.remaining !== 0)
+        .map((entry: any) => ({ series: `${series.label} Series`, size: entry.size, price: entry.price })));
+      const lowest = options.sort((a, b) => a.price - b.price)[0];
+      if (lowest) artworkOffers.set(`${section.galleryPath}/${item.id}`, lowest);
+    }
+  }
+}
 const orderedCatalogEntries = editionCatalog.orderedEntries;
 const hasEditionSplit = editionCatalog.hasSplit;
 const limitedEditionEntries = editionCatalog.entries.filter(entry => !entry.openEditionOnly);
@@ -606,6 +621,7 @@ const itemListElement = schemaListItems
     const image = entry.image;
     const imageBaseUrl = `${siteOrigin}${entry.galleryPath || contentBasePath}`;
     const imagePageUrl = `${imageBaseUrl}/${image.id}`;
+    const offer = artworkOffers.get(`${entry.galleryPath || contentBasePath}/${image.id}`);
     const imageName = cleanForDisplay(image.title || image.id);
     const imageDescription = truncateBookendExcerpt(image.description || "", 100, 300);
 
@@ -615,7 +631,20 @@ const itemListElement = schemaListItems
       "url": imagePageUrl,
       "name": imageName,
       ...(imageDescription ? { description: imageDescription } : {}),
-      "item": { "@id": imagePageUrl },
+      "item": offer ? {
+        "@type": "Product",
+        name: imageName,
+        url: imagePageUrl,
+        image: toAbsoluteK4Url(getSectionProxySrc(image, entry.galleryPath, 'm')),
+        size: offer.size,
+        offers: {
+          "@type": "Offer",
+          name: `${offer.series}, ${offer.size}`,
+          url: imagePageUrl,
+          price: offer.price,
+          priceCurrency: "USD",
+        },
+      } : { "@id": imagePageUrl },
     };
   });
 const schemaListItemCount = itemListElement.length;
@@ -876,6 +905,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
         </div>
       </aside>
     )}
+    <slot name="before-catalog" />
     {showSeriesBeforeCatalog && showFullSeriesTreatment && (
       <>
         <p class="print-options-heading">K4 Series and Limited Editions &middot; Limited Edition Prints from {getFormattedLowestSeriesPrintPrice('chronicle')} &middot; Open Editions from {getFormattedLowestStandardPrintPrice()}</p>
@@ -1130,6 +1160,7 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
                     `${getSectionProxySrc(item, section.galleryPath, 'm')} 600w`
                   ].join(", ");
                   const linkUrl = `${section.galleryPath}/${item.id}`;
+                  const artworkOffer = artworkOffers.get(linkUrl);
                   const collectorNotesHref = `${linkUrl}#collector-notes`;
                   const title = cleanForDisplay(item.title);
 
@@ -1206,6 +1237,11 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
                             )}
                           </div>
                           <h3>{title}</h3>
+                          {artworkOffer && (
+                            <p class="artwork-starting-price">
+                              From <strong>{formatPrice(artworkOffer.price)}</strong> · {artworkOffer.series} · {artworkOffer.size}
+                            </p>
+                          )}
                           <p class="print-cue sr-only">Fine art print available</p>
                           {storyExcerpt && <p class="story-excerpt">{storyExcerpt}</p>}
                           <span class="card-cta">
@@ -3006,6 +3042,11 @@ const faqRight = visibleFaqItems.slice(faqSplitIndex);
       text-transform:uppercase;
       white-space:nowrap;
     }
+    .artwork-starting-price {
+      margin-block: 0.4rem;
+      font-size: 0.85rem;
+    }
+
     .card-meta-row {
       position:static;
       display:block;

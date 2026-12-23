@@ -10,32 +10,21 @@ export default function ZoomOverlay({
   onClose,
   onOrder,
   imageData,
+  previewSrc,
+  detailDimensions,
   commerce,
   collectionLabel,
-  matColor,
-  setMatColor,
   isEngrained = false,
   showLimitedPricing = true,
 }) {
   const [isMobile, setIsMobile] = useState(false);
-  const [maxImageHeight, setMaxImageHeight] = useState(() =>
-    Math.round(window.innerHeight * 0.8)
-  );
-  const [xlLoaded, setXlLoaded] = useState(false);
-  const frameRef = useRef(null);
-  const bottomRef = useRef(null);
+  const [matColor, setMatColor] = useState("white3");
+  const [loadedDetailSrc, setLoadedDetailSrc] = useState(null);
+  const detailRef = useRef(null);
   const lensRef = useRef(null);
-
-  // Preload XL image for crossfade (zoom tracking is counted from the zoom click beacon, not XL image loads)
-  useEffect(() => {
-    if (!imageData?.id) return;
-    
-    // Preload XL image for crossfade
-    setXlLoaded(false);
-    const xlImg = new Image();
-    xlImg.onload = () => setXlLoaded(true);
-    xlImg.src = getProxySrc(imageData.id, 'xl');
-  }, [imageData?.id]);
+  const imageId = imageData?.id;
+  const detailSrc = imageId ? getProxySrc(imageId, 'xl') : imageData?.src;
+  const detailLoaded = Boolean(detailSrc && detailSrc === loadedDetailSrc);
 
   // Detect mobile
   useEffect(() => {
@@ -45,42 +34,16 @@ export default function ZoomOverlay({
     return () => window.removeEventListener("resize", checkMobile);
   }, []);
 
-  // Lock scroll + set default mat color (start with black look via 'white3')
-  // Skip mat color for Engrained series - they display with built-in wood border
   useEffect(() => {
-    if (!isEngrained) {
-      setMatColor("white3");
-    }
     document.body.classList.add("zoom-open");
     return () => document.body.classList.remove("zoom-open");
-  }, [isEngrained]);
-
-  if (!imageData) return null;
-
-  // Compute available image height
-  useLayoutEffect(() => {
-    const compute = () => {
-      const vh = window.innerHeight;
-      const bottomH = bottomRef.current ? bottomRef.current.offsetHeight : 0;
-      const topExtras = 40;
-      let available = vh - bottomH - topExtras;
-      const upperCap = Math.round(vh * 0.9);
-      available = Math.min(available, upperCap);
-      available = Math.max(available, 140);
-      setMaxImageHeight(available);
-    };
-    compute();
-    window.addEventListener("resize", compute);
-    return () => window.removeEventListener("resize", compute);
-  }, [matColor]);
+  }, []);
 
   // Magnifier lens logic
   useEffect(() => {
-    if (isMobile) return; // disable loupe on mobile
+    if (isMobile || !detailLoaded) return;
 
-    // Target the XL image (second img), not the L placeholder
-    const imgs = frameRef.current?.querySelectorAll("img");
-    const img = imgs && imgs.length > 1 ? imgs[1] : imgs?.[0];
+    const img = detailRef.current;
     const lens = lensRef.current;
     if (!img || !lens) return;
 
@@ -117,13 +80,15 @@ export default function ZoomOverlay({
 
     img.addEventListener("mousemove", move);
     img.addEventListener("mouseenter", move);
-    img.addEventListener("mouseleave", () => (lens.style.opacity = 0));
+    const hide = () => { lens.style.opacity = 0; };
+    img.addEventListener("mouseleave", hide);
 
     return () => {
       img.removeEventListener("mousemove", move);
       img.removeEventListener("mouseenter", move);
+      img.removeEventListener("mouseleave", hide);
     };
-  }, [imageData, isMobile, xlLoaded, isEngrained]);
+  }, [detailLoaded, isMobile, isEngrained]);
 
   // Frame styles - Engrained series gets no matting but a float-mount drop shadow
   const frame = isEngrained ? {
@@ -270,6 +235,41 @@ export default function ZoomOverlay({
     }
   }, [isMobile]);
 
+  if (!imageData) return null;
+
+  // Resolve the width against the viewport so the mat and image use the same
+  // dimensions even before the browser has loaded the detail JPEG.
+  const edgeRoom = isEngrained ? '5rem' : isMobile ? '8rem' : '11.5rem';
+  const widthLimits = `840px, 73vw, calc(100vw - ${edgeRoom})`;
+  const aspectRatio = detailDimensions?.width / detailDimensions?.height;
+  const artWidth = aspectRatio > 0
+    ? `min(${widthLimits}, ${detailDimensions.width}px, ${88 * aspectRatio}vh, ${760 * aspectRatio}px)`
+    : 'auto';
+  const imageStyle = {
+    display: 'block',
+    width: artWidth,
+    height: 'auto',
+    aspectRatio: aspectRatio > 0 ? String(aspectRatio) : undefined,
+    maxWidth: `min(${widthLimits})`,
+    maxHeight: 'min(88vh, 760px)',
+    objectFit: 'contain',
+    border: isEngrained ? 'none' : '1px solid #bbb',
+    borderTop: isEngrained ? '3px solid rgba(220,200,180,0.75)' : undefined,
+    borderLeft: isEngrained ? '3px solid rgba(220,200,180,0.75)' : undefined,
+    borderBottom: isEngrained ? '3px solid rgba(140,120,100,0.6)' : undefined,
+    borderRight: isEngrained ? '3px solid rgba(140,120,100,0.6)' : undefined,
+    transition: 'opacity 0.3s ease',
+  };
+  const imageOverlayStyle = {
+    position: 'absolute',
+    inset: isEngrained ? 0 : 6,
+    width: isEngrained ? '100%' : 'calc(100% - 12px)',
+    height: isEngrained ? '100%' : 'calc(100% - 12px)',
+    maxWidth: 'none',
+    maxHeight: 'none',
+    pointerEvents: 'none',
+  };
+
   return (
     <div
       className="fixed inset-0 z-[9999] bg-white overflow-y-auto"
@@ -286,7 +286,7 @@ export default function ZoomOverlay({
           overflowX: "hidden",
         }}
       >
-        <div style={{ all: "unset", maxWidth: 1100, textAlign: "center" }}>
+        <div style={{ all: "unset", width: '100%', maxWidth: 1100, textAlign: "center" }}>
           <OimBadge imageId={imageData.id} placement="zoom" />
           {imageData.title && (
             <h2
@@ -307,57 +307,37 @@ export default function ZoomOverlay({
           )}
           {/* FRAME */}
           <div
-            ref={frameRef}
             style={{
               ...frame,
-              maxWidth: "calc(100vw - 2rem)",
+              maxWidth: "100%",
               boxSizing: "border-box",
               position: "relative", // needed for lens positioning
             }}
           >
             <div style={{ ...cutEdge, position: 'relative' }}>
-              {/* L image - shows immediately from cache, fades out when XL ready */}
+              {/* The chapter image fills in while the detail image loads. */}
               <img
-                src={imageData.id ? getProxySrc(imageData.id, 'l') : imageData.src}
-                alt={imageData.title}
+                src={previewSrc || (imageId ? getProxySrc(imageId, 'l') : imageData.src)}
+                alt={detailLoaded ? '' : imageData.title}
                 style={{
-                  maxWidth: "100%",
-                  maxHeight: maxImageHeight + "px",
-                  objectFit: "contain",
-                  display: "block",
-                  border: isEngrained ? "none" : "1px solid #bbb",
-                  borderTop: isEngrained ? "3px solid rgba(220,200,180,0.75)" : undefined,
-                  borderLeft: isEngrained ? "3px solid rgba(220,200,180,0.75)" : undefined,
-                  borderBottom: isEngrained ? "3px solid rgba(140,120,100,0.6)" : undefined,
-                  borderRight: isEngrained ? "3px solid rgba(140,120,100,0.6)" : undefined,
-                  opacity: xlLoaded ? 0 : 1,
-                  transition: 'opacity 0.3s ease-out',
+                  ...imageStyle,
+                  ...(detailLoaded ? imageOverlayStyle : null),
+                  opacity: detailLoaded ? 0 : 1,
                 }}
                 draggable={false}
                 onDragStart={(e) => e.preventDefault()}
                 onContextMenu={(e) => e.preventDefault()}
               />
-              {/* XL image - fades in when loaded */}
+              {/* The loaded detail image determines the frame size. */}
               <img
-                src={imageData.id ? getProxySrc(imageData.id, 'xl') : imageData.src}
-                alt={imageData.title}
+                ref={detailRef}
+                src={detailSrc}
+                alt={detailLoaded ? imageData.title : ''}
+                onLoad={() => setLoadedDetailSrc(detailSrc)}
                 style={{
-                  position: 'absolute',
-                  top: isEngrained ? 0 : 6, // match cutEdge padding
-                  left: isEngrained ? 0 : 6,
-                  right: isEngrained ? 0 : 6,
-                  bottom: isEngrained ? 0 : 6,
-                  maxWidth: isEngrained ? "100%" : "calc(100% - 12px)",
-                  maxHeight: maxImageHeight + "px",
-                  objectFit: "contain",
-                  display: "block",
-                  border: isEngrained ? "none" : "1px solid #bbb",
-                  borderTop: isEngrained ? "3px solid rgba(220,200,180,0.75)" : undefined,
-                  borderLeft: isEngrained ? "3px solid rgba(220,200,180,0.75)" : undefined,
-                  borderBottom: isEngrained ? "3px solid rgba(140,120,100,0.6)" : undefined,
-                  borderRight: isEngrained ? "3px solid rgba(140,120,100,0.6)" : undefined,
-                  opacity: xlLoaded ? 1 : 0,
-                  transition: 'opacity 0.3s ease-in',
+                  ...imageStyle,
+                  ...(!detailLoaded ? imageOverlayStyle : null),
+                  opacity: detailLoaded ? 1 : 0,
                 }}
                 draggable={false}
                 onDragStart={(e) => e.preventDefault()}
@@ -374,7 +354,7 @@ export default function ZoomOverlay({
                   borderRadius: "50%",
                   width: "180px",
                   height: "180px",
-                  background: `url(${imageData.id ? getProxySrc(imageData.id, 'xl') : imageData.src}) no-repeat`,
+                  background: detailLoaded ? `url(${detailSrc}) no-repeat` : undefined,
                   pointerEvents: "none",
                   boxShadow: "0 2px 6px rgba(0,0,0,0.6)",
                   zIndex: 10,
@@ -401,7 +381,6 @@ export default function ZoomOverlay({
 
           {/* SWATCH ROW - For Engrained series, only show Exit button */}
           <div
-            ref={bottomRef}
             style={{
               marginTop: 22,
               maxWidth: isMobile ? "88vw" : "60ch",

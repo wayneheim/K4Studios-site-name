@@ -265,7 +265,7 @@ export const galleryData = [
   },
   {
     "id": "i-Vhv8w9H",
-    "title": "Of One Mind and Body",
+    "title": "Of One Mind",
     "description": "Two Native American men work in complete unison from a birchbark canoe as one steadies their passage and the other draws his bow. Every element of the image-posture, balance, direction, and gaze-converges toward something beyond the frame.\n\nWayne Heim's painterly historical photograph captures the instant when preparation gives way to action and two separate roles become one shared purpose.",
     "alt": "Two Native American men moving as one in a birchbark canoe while the man in front draws a bow toward an unseen target.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Vhv8w9H/1/XL/_WHO6352-1722-1723-1730-XL.jpg",
@@ -275,6 +275,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Vhv8w9H/1/S/_WHO6352-1722-1723-1730-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Vhv8w9H/A",
+
     "keywords": [
       "native american",
       "man",
@@ -302,18 +303,24 @@ export const galleryData = [
       "south dakota",
       "painterly photography"
     ],
-    "story": "Of one mind and body, they move as though the decision had been made before either man acted.\n\nOne draws the bow. The other holds the canoe steady. Breath, balance, current, and intent narrow into a single line.\n\nThe moment has come.",
+
+    "story": "Of one mind and body, each move as though the decision had been made for them.\n\nBow drawn. Canoe steadied. Breath, balance, current move as one. \nLike morning light filtering through the reeds. Stray thoughts and focus now narrowed.\n\nThe moment has come.",
     "notes": "The power of the image lies in the coordination between the two men. One supplies aim, the other stability, yet neither action can succeed alone. The unseen target matters less than the instant of complete agreement between them.",
     "rating": 4,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color"
     ],
+
     "visibility": "normal",
     "sortOrder": 5,
+
     "themes": {
       "hunters-native-americans-na-narratives-color": 1
     },
-    "contentSource": "human"
+
+    "contentSource": "human",
+    noSketch: true
   },
   {
     "id": "i-Qz68CtR",
@@ -383,6 +390,7 @@ export const galleryData = [
     "srcS": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-5j2Knmb/2/LkdhkV7PvPKwKmwR6wbZR4sR877xm6r8TMWXN6B4W/S/_WHO6565-Edit-2-Edit-S.jpg",
     "srcOriginal": "",
     "buyLink": "https://wayne-heim.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-5j2Knmb/A",
+
     "keywords": [
       "Native American art prints",
       "Native American fine art photography",
@@ -394,17 +402,23 @@ export const galleryData = [
       "painterly Native American portraits",
       "spirit of the West"
     ],
+
     "story": "The air holds its breath. The bow, the hand, the heartbeat - all align.\nBut it's the eye that commands. Not the eye that aims, but the one that knows.\n\nIt sees beyond quarry or chase. It sees you. The watcher becomes the watched -\ncaught in the same stillness, the same fragile truth of being seen.\n\nHere, the hunt is not pursuit, but revelation.",
     "notes": "The diagonal line of the bow creates forward tension while the mirrored posture binds the two figures into a unified action. Rather than emphasizing motion, the image holds at the edge of release, where anticipation becomes the subject. It reflects a disciplined visual restraint, allowing alignment, breath, and focus to carry the narrative weight.",
     "rating": 5,
+
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color"
     ],
+
     "visibility": "show",
     "sortOrder": 7,
+
     "themes": {
       "hunters-native-americans-na-narratives-color": 2
-    }
+    },
+
+    noSketch: true
   },
   {
     "id": "i-jRxNbgX",
@@ -1218,9 +1232,9 @@ export const galleryData = [
   },
   {
     "id": "i-dzbLJ9N",
-    "title": "Trust and Discovery",
-    "description": "Two Native American women and a bearded man stand with two horses in a forest at Medora, North Dakota, one woman in a yellow fringed dress reaching up toward a horse's head while the other woman stands apart in the green light. The bearded man in a wide-brimmed hat watches from behind as the horse lowers its head to the woman's hand, the trees closing around them in a soft, painterly green. The tall frame holds the group close, the forest's leaves and branches filling the background, the reaching hand the center of the picture. This painterly narrative Western photograph is a One-Image Movie - a single interrupted moment that asks the viewer to step inside and finish the story.\n\n© Wayne Heim",
-    "alt": "Two Native American women and a bearded man stand with two horses in a forest, one woman reaching toward a horse's head.",
+    "title": "Arrival and Expectations",
+    "description": "A welcome is offered, but it is not offered by everyone. In this work of Native American fine art photography, made with living historians near Medora, North Dakota, painterly handling softens the forest into green light while leaving the human question sharp: who gets trusted, and how quickly? Contemporary Western art in Wayne Heim's One-Image Movie tradition, built to be entered rather than merely looked at. © Wayne Heim",
+    "alt": "A young Native American woman in a fringed dress stands apart in a green forest, looking toward the viewer, while an older woman in a yellow fringed dress touches the face of a brown horse. A bearded man in a wide-brimmed hat and long coat stands behind them, with a second horse partly visible at the left edge.",
     "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg",
     "srcXL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg",
     "srcL": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/NSZB8RkrqNjt5zcpHZh7WLZVHXzrpdsmpFPsfnPXp/L/_HF24509-Edit-L.jpg",
@@ -1249,8 +1263,8 @@ export const galleryData = [
       "North Dakota",
       "painterly photography"
     ],
-    "story": "Between the trees, a hand reaches up. The horse lowers its head to meet it, the bearded man watches from behind, and the other woman stands apart in the green light. The forest does not hurry. Neither does the hand.",
-    "notes": "The light is soft and green, filtering through the trees to fall across the women's dresses and the horses' coats while the forest dissolves into a painterly wash of leaves. The composition is a tall vertical, the group placed low in the frame with the horses rising on either side and the trees filling the upper half, the reaching arm giving a diagonal that carries the eye from the woman's hand to the horse's lowered head. In the lineage of the Pictorialist portrait, the image lets atmosphere carry the subject rather than detail. The non-traditional choice is the gentleness: no chase, no standoff, no open prairie - a hand reaching for a horse in the trees, the story held in the touch. The effect is quiet and tender; the viewer stands in the forest with the group, held by a touch that does not need words.",
+    "story": "Mama laughs like she has already decided. I have not.\nHis words, deep and smooth, he seems to grow taller with every story. \nSmiles and gestures, presented like his world belongs with ours now.\nWisdom, trust, or making do. The dance of discovery and hidden intention on full display. \n",
+    "notes": "Notice the dual center of interest: the young woman's direct gaze holds the left of the frame, while the mother's hand meeting the horse's face anchors the right — trust and caution given equal compositional weight. The two horses bookend the group, the cropped head at left acting as a repoussoir that pushes the viewer into the clearing, and the ochre and yellow of the dresses set against the green atmospheric wash create a near-complementary color tension that painterly handling keeps soft rather than sharp. Edges dissolve into foliage except where it matters — faces, fringe, beadwork, the point of contact — a subtractive use of texture in the Russell and Remington narrative tradition, updated through Wayne Heim's One-Image Movie approach: an interrupted moment the viewer must finish.",
     "rating": 4,
     "galleries": [
       "Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color"

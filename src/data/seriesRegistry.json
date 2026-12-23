@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "2.0",
-    "lastUpdated": "2026-12-20T04:51:00.364Z",
+    "lastUpdated": "2026-12-23T05:37:17.227Z",
     "editionDataMigrated": "2025-12-27T01:58:37.244Z",
     "lastSyncFrom": "Engrained-Series.mjs",
     "oneImageMovieMarkedAt": "2026-06-05T16:24:54.142Z"
@@ -4705,7 +4705,12 @@
     "i-ckkf2x2:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-JKx2tPY",
     "i-Dw9TGRH:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-kRQQQvT",
     "i-gLWcq2c:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-N6v8CzT",
-    "i-5b4rs3N:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-WnerKYt"
+    "i-5b4rs3N:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs": "s-WnerKYt",
+    "i-Vhv8w9H:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-bgWVxjE",
+    "i-5j2Knmb:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-CUQuLkb",
+    "i-gdmkLfh:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-5BhpXJd",
+    "i-7hD9CCh:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-UrYrJba",
+    "i-dzbLJ9N:/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs": "s-CkAGgeJ"
   },
   "series": {
     "s-BB65wHk": {
@@ -26423,8 +26428,8 @@
         "foundation",
         "chronicle"
       ],
-      "title": "Western Canon In Fine Art",
-      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-T6bD4w7/3/KGvbVmqJSMqxPG9q2Djtx9TmcVZXm63FTFSVjPGN7/XL/_HF28172-Edit-2-Edit-XL.jpg",
+      "title": "Weathered",
+      "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-T6bD4w7/0/L29WdpFxN5xMRXT2xvnxQ7NJpDf8snXRwMPhKZLP8/XL/_HF28246-Edit-XL.jpg",
       "occurrences": [
         {
           "imageId": "i-T6bD4w7",
@@ -40606,7 +40611,6 @@
       "tiers": [
         "sketch",
         "chronicle",
-        "legend",
         "foundation"
       ],
       "title": "At the Water's Edge",
@@ -40617,9 +40621,15 @@
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
           "title": "At the Water's Edge",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-7hD9CCh/0/Ng4bCdQhv8c3vf9fKxNCdDfq5P4n9MFTQsKrv4Sf4/XL/_WHO1626-886-XL.jpg"
+        },
+        {
+          "imageId": "i-7hD9CCh",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+          "title": "At the Water's Edge",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-7hD9CCh/0/Ng4bCdQhv8c3vf9fKxNCdDfq5P4n9MFTQsKrv4Sf4/XL/_WHO1626-886-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {
         "legend": []
       },
@@ -40772,10 +40782,8 @@
     "s-CUQuLkb": {
       "primaryImageId": "i-5j2Knmb",
       "tiers": [
-        "sketch",
         "legend",
-        "chronicle",
-        "foundation"
+        "chronicle"
       ],
       "title": "Eye of the Hunt",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-5j2Knmb/2/LDZZnxmV5Grh5VsVD6DbKCP6KRK6jgZZSMScd84Pd/XL/_WHO6565-Edit-2-Edit-XL.jpg",
@@ -40785,9 +40793,15 @@
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
           "title": "Eye of the Hunt",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-5j2Knmb/2/LDZZnxmV5Grh5VsVD6DbKCP6KRK6jgZZSMScd84Pd/XL/_WHO6565-Edit-2-Edit-XL.jpg"
+        },
+        {
+          "imageId": "i-5j2Knmb",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+          "title": "Eye of the Hunt",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-5j2Knmb/2/LDZZnxmV5Grh5VsVD6DbKCP6KRK6jgZZSMScd84Pd/XL/_WHO6565-Edit-2-Edit-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {
         "legend": []
       },
@@ -69647,10 +69661,9 @@
     "s-bgWVxjE": {
       "primaryImageId": "i-Vhv8w9H",
       "tiers": [
-        "sketch",
         "chronicle"
       ],
-      "title": "Of One Mind and Body",
+      "title": "Of One Mind",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Vhv8w9H/1/XL/_WHO6352-1722-1723-1730-XL.jpg",
       "occurrences": [
         {
@@ -69658,9 +69671,15 @@
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Western-Narratives/Color.mjs",
           "title": "Of One Mind and Body",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Vhv8w9H/1/XL/_WHO6352-1722-1723-1730-XL.jpg"
+        },
+        {
+          "imageId": "i-Vhv8w9H",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+          "title": "Of One Mind",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Artist-Ride-2025/i-Vhv8w9H/1/XL/_WHO6352-1722-1723-1730-XL.jpg"
         }
       ],
-      "linkedCount": 1,
+      "linkedCount": 2,
       "excludeSizes": {
         "chronicle": [
           "20\" x 24\""
@@ -99026,7 +99045,8 @@
       "primaryImageId": "i-gdmkLfh",
       "tiers": [
         "sketch",
-        "foundation"
+        "foundation",
+        "chronicle"
       ],
       "title": "Standing Guard",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/LZng5hHmrS472Dvn8GqFfqfG82zTTXbLjvjXLKG9g/XL/_HF26564-Edit-Edit-Edit-2-XL.jpg",
@@ -99042,12 +99062,50 @@
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
           "title": "Standing Guard",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/LZng5hHmrS472Dvn8GqFfqfG82zTTXbLjvjXLKG9g/XL/_HF26564-Edit-Edit-Edit-2-XL.jpg"
+        },
+        {
+          "imageId": "i-gdmkLfh",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+          "title": "Standing Guard",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/South-Dakota/Fiddlers-Green-26-E/i-gdmkLfh/0/LZng5hHmrS472Dvn8GqFfqfG82zTTXbLjvjXLKG9g/XL/_HF26564-Edit-Edit-Edit-2-XL.jpg"
         }
       ],
-      "linkedCount": 2,
+      "linkedCount": 3,
       "excludeSizes": {},
       "yearCreated": "2026",
-      "createdAt": "2026-12-01T21:56:43.412Z"
+      "createdAt": "2026-12-01T21:56:43.412Z",
+      "editionData": {
+        "chronicle": {
+          "soldBySize": {},
+          "printedBySize": {},
+          "artistProofsBySize": {
+            "11\" x 17\"": {
+              "printed": 0,
+              "sold": 0,
+              "availableForSale": false,
+              "price": null,
+              "reserved": 1,
+              "designation": "AP"
+            },
+            "16\" x 20\"": {
+              "printed": 0,
+              "sold": 0,
+              "availableForSale": false,
+              "price": null,
+              "reserved": 1,
+              "designation": "AP"
+            },
+            "20\" x 24\"": {
+              "printed": 0,
+              "sold": 0,
+              "availableForSale": false,
+              "price": null,
+              "reserved": 1,
+              "designation": "AP"
+            }
+          }
+        }
+      }
     },
     "s-vPKMDh4": {
       "primaryImageId": "i-qbqVg6X",
@@ -104206,7 +104264,7 @@
         "sketch",
         "foundation"
       ],
-      "title": "Trust and Discovery",
+      "title": "Arrival and Expectations",
       "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg",
       "occurrences": [
         {
@@ -104220,9 +104278,15 @@
           "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Color.mjs",
           "title": "Trust and Discovery",
           "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg"
+        },
+        {
+          "imageId": "i-dzbLJ9N",
+          "galleryPath": "/src/data/Galleries/Painterly-Fine-Art-Photography/Facing-History/Wild-West/Native-Americans/NA-Narratives-Color.mjs",
+          "title": "Arrival and Expectations",
+          "src": "https://photos.smugmug.com/Other/Photo-Shoots/North-Dakota/Echoes-of-the-West-2026-E/i-dzbLJ9N/1/Kf2CCnkhdrTDQ37Cdnmp7K2fb3LJz3MSR55JrJJnK/XL/_HF24509-Edit-XL.jpg"
         }
       ],
-      "linkedCount": 2,
+      "linkedCount": 3,
       "excludeSizes": {},
       "yearCreated": "2026",
       "createdAt": "2026-12-02T00:58:38.174Z"

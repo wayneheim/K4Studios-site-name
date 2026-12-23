@@ -3,6 +3,15 @@ export const prerender = true;
 
 import CommercialIntentDoorway from "@/components/doorway/CommercialIntentDoorway.astro";
 import { commercialIntentPages } from "@/data/doorway/commercialIntentPages.ts";
+
+const config = commercialIntentPages.cowboyArtworkPrints;
+const pageConfig = {
+  ...config,
+  copy: {
+    ...config.copy,
+    archiveContextCopy: `${config.copy.archiveContextCopy}\n\nCompare sizes, prices, and editions for <a href="/Western-Photography-Prints">Western photography prints</a>, including cowboy portraits and frontier scenes.`,
+  },
+};
 ---
 
-<CommercialIntentDoorway config={commercialIntentPages.cowboyArtworkPrints} />
+<CommercialIntentDoorway config={pageConfig} />
