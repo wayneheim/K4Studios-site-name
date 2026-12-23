@@ -313,21 +313,31 @@ const breadcrumb = '<a href="/">Home</a> / <span>' + name + '</span>';
 const breadcrumbsJSON = getBreadcrumbList([{ name: 'Home', item: origin + '/' }, { name, item: url }]);
 ---
 
-<BaseLayout title={title} description={description} meta={meta} structuredDataJSON={JSON.stringify(structuredData)} breadcrumbsJSON={breadcrumbsJSON}>
+<BaseLayout
+  title={title}
+  description={description}
+  meta={meta}
+  structuredDataJSON={JSON.stringify(structuredData)}
+  breadcrumbsJSON={breadcrumbsJSON}
+  enableKeywordLinking={{ internalOnly: true, preserveDetails: true }}
+>
   <main class="artist-page">
     <div class="drawer-mode">
       <LandingHeader client:load breadcrumb={breadcrumb} />
     </div>
 
     <section class="artist-hero page-width" aria-labelledby="artist-name">
-      <div class="hero-heading">
+      <header class="hero-heading">
         <p class="eyebrow">PAINTERLY FINE ART OF THE AMERICAN WEST</p>
         <h1 id="artist-name">Western Photographer Wayne Heim</h1>
         <p class="hero-headline">The West Beyond the Legend</p>
         <p class="hero-lead">The legends of the American West are familiar. The lives that gave rise to them are less so.</p>
-      </div>
+      </header>
       <figure class="hero-art">
-        <a href={hero.href}><img src={hero.src} alt={hero.alt} width="576" height="768" fetchpriority="high" /></a>
+        <a class="signed-artwork" href={hero.href}>
+          <img src={hero.src} alt={hero.alt} width="576" height="768" fetchpriority="high" />
+          <span class="image-price-signature" aria-hidden="true">©Wayne Heim</span>
+        </a>
         <figcaption class="art-caption">
           <strong>{hero.title}</strong>
           <span>{hero.caption}</span>
@@ -364,7 +374,10 @@ const breadcrumbsJSON = getBreadcrumbList([{ name: 'Home', item: origin + '/' },
           <p>Some Western photographers document the traditions and realities of the modern West. Others use photography to explore its history, mythology and enduring human stories.</p>
         </div>
         <figure class="history-lead-art span-4">
-          <a href={mindingTheHerd.href}><img src={mindingTheHerd.src} alt={mindingTheHerd.alt} loading="lazy" decoding="async" /></a>
+          <a class="signed-artwork" href={mindingTheHerd.href}>
+            <img src={mindingTheHerd.src} alt={mindingTheHerd.alt} loading="lazy" decoding="async" />
+            <span class="image-price-signature" aria-hidden="true">©Wayne Heim</span>
+          </a>
           <figcaption class="art-caption">
             <strong>{mindingTheHerd.title}</strong>
             <span>{mindingTheHerd.caption}</span>
@@ -413,7 +426,10 @@ const breadcrumbsJSON = getBreadcrumbList([{ name: 'Home', item: origin + '/' },
             </figcaption>
           </figure>
           <figure class="span-6">
-            <a href={restingEasy.href}><img src={restingEasy.src} alt={restingEasy.alt} loading="lazy" decoding="async" /></a>
+            <a class="signed-artwork" href={restingEasy.href}>
+              <img src={restingEasy.src} alt={restingEasy.alt} loading="lazy" decoding="async" />
+              <span class="image-price-signature" aria-hidden="true">©Wayne Heim</span>
+            </a>
             <figcaption class="art-caption">
               <strong>{restingEasy.title}</strong>
               <span>{restingEasy.caption}</span>
@@ -437,8 +453,9 @@ const breadcrumbsJSON = getBreadcrumbList([{ name: 'Home', item: origin + '/' },
           <p class="reading-links"><a href="/Painterly-Western-Photography">Painterly Western photography</a><a href="/western-storytelling-photography">Western storytelling photography</a></p>
         </div>
         <figure class="cinematic-art span-7">
-          <a href={nightRaid.href}>
+          <a class="signed-artwork" href={nightRaid.href}>
             <img src={nightRaid.src} alt={nightRaid.alt} loading="lazy" decoding="async" />
+            <span class="image-price-signature" aria-hidden="true">©Wayne Heim</span>
           </a>
           <figcaption class="art-caption">
             <strong>{nightRaid.title}</strong>
@@ -464,8 +481,9 @@ const breadcrumbsJSON = getBreadcrumbList([{ name: 'Home', item: origin + '/' },
         {works.map((work, index) => (
           <article class:list={['individual-work', index === 2 ? 'feature-work' : 'span-6 paired-work']}>
             <figure class:list={[index === 2 && 'editorial-grid']}>
-              <a class:list={['work-image', index === 2 && 'span-8']} href={work.href}>
+              <a class:list={['work-image', 'signed-artwork', index === 2 && 'span-8']} href={work.href}>
                 <img src={work.src} alt={work.alt} style={work.cropPosition && 'object-position: ' + work.cropPosition} loading="lazy" decoding="async" />
+                <span class="image-price-signature" aria-hidden="true">©Wayne Heim</span>
               </a>
               <figcaption class:list={['art-caption', index === 2 && 'span-4']}>
                 <h3>{work.title}</h3>
@@ -768,6 +786,16 @@ const breadcrumbsJSON = getBreadcrumbList([{ name: 'Home', item: origin + '/' },
   .collecting img,
   .press-image img {
     width: 100%;
+  }
+
+  .signed-artwork {
+    position: relative;
+    display: block;
+  }
+
+  .signed-artwork .image-price-signature {
+    color: white;
+    opacity: 0.65;
   }
 
   .actions,

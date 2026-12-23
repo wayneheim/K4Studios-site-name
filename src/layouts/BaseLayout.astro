@@ -191,7 +191,7 @@ const shouldLinkKeywordBody = Boolean(enableKeywordLinking)
 const enableSearchImages = !isImagePage && !/^\/(?:admin|internal|api)(?:\/|$)/i.test(pathname);
 const renderedPageBody = shouldLinkKeywordBody || enableSearchImages ? await Astro.slots.render('default') : '';
 const renderedKeywordBody = shouldLinkKeywordBody
-  ? linkKeywordBodyHtml(renderedPageBody, normalizedKeywordPath)
+  ? linkKeywordBodyHtml(renderedPageBody, normalizedKeywordPath, typeof enableKeywordLinking === 'object' ? enableKeywordLinking : undefined)
   : renderedPageBody;
 let finalTitle = cleanTitle;
 if (/^\/Other\/Show(?:\/|$)/i.test(pathname) && !/\|\s*Show$/i.test(finalTitle)) {

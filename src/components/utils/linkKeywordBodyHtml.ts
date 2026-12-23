@@ -160,7 +160,12 @@ const normalizeLabel = (value: string) => value
   .trim()
   .toLowerCase();
 
-export function linkKeywordBodyHtml(html: string, pagePath: string): string {
+type KeywordBodyOptions = {
+  internalOnly?: boolean;
+  preserveDetails?: boolean;
+};
+
+export function linkKeywordBodyHtml(html: string, pagePath: string, { internalOnly = false, preserveDetails = false }: KeywordBodyOptions = {}): string {
   if (!html) return html;
 
   html = applyAuthoredInterlinks(html, pagePath);
@@ -186,6 +191,7 @@ export function linkKeywordBodyHtml(html: string, pagePath: string): string {
 
   // Automatic links belong in readable body copy, not chrome, controls,
   // authored links, structured data, artwork cards, or headings.
+  if (preserveDetails) linkable = protect(linkable, /<details\b[\s\S]*?<\/details>/gi);
   linkable = protect(linkable, /<(script|style|nav|aside|figure|header|footer|button|form|h[1-6])\b[\s\S]*?<\/\1>/gi);
   linkable = protect(linkable, /<a\b[\s\S]*?<\/a>/gi);
   linkable = protect(linkable, /<[^>]+>/g);
@@ -196,5 +202,9 @@ export function linkKeywordBodyHtml(html: string, pagePath: string): string {
     alternateDestinations: false,
   });
 
-  return restoreProtectedFragments(linked, protectedFragments, /\uE100(\d+)\uE101/g);
+  const body = internalOnly
+    ? linked.replace(/<a href="([^"]+)" class="kw-link">([\s\S]*?)<\/a>/gi,
+      (anchor, href, label) => /^\/(?!\/)/.test(href) ? anchor : label)
+    : linked;
+  return restoreProtectedFragments(body, protectedFragments, /\uE100(\d+)\uE101/g);
 }
